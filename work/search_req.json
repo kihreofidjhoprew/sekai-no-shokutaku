@@ -1,12 +1,4 @@
 {
- "stollen": ["Stollen", "Striezelmarkt Dresden", "Dresdner Stollenfest", "Christstollen"],
- "panettone": ["Panettone", "Milan Christmas Duomo", "Panettone production", "Pandoro panettone"],
- "buchedenoel": ["Bûche de Noël", "Yule log fireplace", "Paris Christmas window patisserie", "Buche de Noel cake slice"],
- "xmaspudding": ["Christmas pudding", "Christmas pudding flaming brandy", "Stir-up Sunday", "Plum pudding Victorian"],
- "jansson": ["Janssons frestelse", "Julbord", "Ansjovis sprats tin", "Stockholm Christmas market"],
- "kutia": ["Kutia", "Sviata Vecheria", "Didukh", "Poppy seeds"],
- "tamales": ["Tamales Mexico", "Tamalada", "Corn husks tamales", "Las Posadas"],
- "lechon": ["Lechon", "Lechon Cebu", "Lechon belly", "Parol Christmas Philippines"],
- "hallaca": ["Hallaca", "Hallacas", "Venezuela Navidad", "Pan de jamón"],
- "rabanada": ["Rabanada", "Rabanadas", "Natal Rio de Janeiro", "Ceia de Natal"]
+ "rabanada2": ["Rabanadas de Natal", "Fatias douradas", "Rabanada canela açúcar", "Consoada Portugal"],
+ "melomakarona": ["Melomakarona", "Kourabiedes", "Greek Christmas boat", "Greek honey walnuts"]
 }
