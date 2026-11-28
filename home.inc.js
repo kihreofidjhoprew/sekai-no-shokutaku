@@ -2,7 +2,7 @@
 const GEN=[['noodle','麺','pho'],['rice','ご飯もの','paella'],['stew','スープ・煮込み','borscht'],['dough','包む・粉もの・パン','momo'],['meat','肉料理','jerk'],['fish','魚介','ceviche'],['veg','豆・野菜','falafel'],['sweet','チーズ・甘いもの','pavlova']];
 const GM={};for(const g of GEN)GM[g[0]]=D.filter(d=>(d.g||[]).includes(g[0])).map(d=>d.id);
 window.GENRE=k=>GEN.find(g=>g[0]===k)[1];window.inGen=(d,k)=>GM[k].includes(d.id);
-const RIMG={asia:'tomyum',mideast:'plov',europe:'margherita',africa:'tagine',america:'tacos',oceania:'kokoda'};
+const RIMG={asia:'tomyum',mideast:'falafel',centralasia:'plov',europe:'margherita',africa:'tagine',namerica:'clamchowder',camerica:'tacos',samerica:'asado',oceania:'kokoda'};
 const toList=()=>document.getElementById('list').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
 const img=(d,w)=>`<img src="img/${d.id}.jpg" alt="${d.n}の写真" loading="lazy" width="${w}" height="${w}">`;
 const mini=d=>`<a class="hc" href="dishes/${d.id}.html" data-id="${d.id}"><div class="hp">${img(d,400)}<span class="rg">${REG[d.r][0]}</span></div><h3>${d.n}</h3><div class="meta"><span>${fl(d)}${d.c}</span><span>${d.tm}</span></div></a>`;
@@ -27,7 +27,7 @@ document.getElementById('kw').addEventListener('click',e=>{const b=e.target.clos
 
 {
 const WM=__WM__;
-const RCOL={asia:'#e4572e',mideast:'#e09f1f',europe:'#4f7cac',africa:'#9a6b3c',america:'#3c9d6b',oceania:'#1fa3b3'};
+const RCOL={asia:'#e4572e',mideast:'#e09f1f',centralasia:'#8e6bbf',europe:'#4f7cac',africa:'#9a6b3c',namerica:'#2f8f5b',camerica:'#d4508f',samerica:'#7a9a2a',oceania:'#1fa3b3'};
 const CT={};
 for(const d of D)for(const [c,n] of (FLG[d.id]||[])){(CT[c]=CT[c]||{n,ds:[],r:d.r}).ds.push(d)}
 const NS='http://www.w3.org/2000/svg',mk=(t,a)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);return e};

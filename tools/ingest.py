@@ -12,7 +12,7 @@ dry='--dry' in sys.argv
 data=json.load(open('data.json'));H=json.load(open('hist.json'));I=json.load(open('inl.json'))
 F=json.load(open('flags2.json'));FC=json.load(open('flagcred.json')) if os.path.exists('flagcred.json') else {}
 MAN=set(json.load(open('imgs.json')))
-SUBS={'asia':['東アジア','東南アジア','南アジア'],'mideast':['中東','中央アジア','コーカサス'],'europe':['西ヨーロッパ','南ヨーロッパ','東ヨーロッパ'],'africa':['北アフリカ','西アフリカ','中部アフリカ','東アフリカ','南部アフリカ'],'america':['北アメリカ','メキシコ・カリブ','南アメリカ'],'oceania':['オーストラリア・NZ','太平洋の島々']}
+SUBS={'asia':['東アジア','東南アジア','南アジア'],'mideast':['中東'],'centralasia':['中央アジア諸国','コーカサス'],'europe':['北ヨーロッパ','西ヨーロッパ','南ヨーロッパ','東ヨーロッパ'],'africa':['北アフリカ','西アフリカ','中部アフリカ','東アフリカ','南部アフリカ'],'namerica':['北アメリカ'],'camerica':['メキシコ','中米','カリブ海'],'samerica':['南アメリカ'],'oceania':['オーストラリア・NZ','太平洋の島々']}
 GEN=['noodle','rice','stew','dough','meat','fish','veg','sweet']
 LIC=re.compile(r'^(CC BY(-SA)? [\d.]+|CC0( 1\.0)?|Public domain|PD.*)$',re.I)
 ids={d['id'] for d in data['D']};names={d['n'] for d in data['D']}
