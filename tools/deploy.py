@@ -1,0 +1,63 @@
+#!/usr/bin/env python3
+"""site/ をさくらの www へ FTPS で送る（前回から変わったファイルだけ）。
+環境変数: FTP_SERVER, FTP_USERNAME, FTP_PASSWORD
+使い方: python3 tools/deploy.py site www
+"""
+import hashlib, os, subprocess, sys, tempfile
+
+local, remote = sys.argv[1], sys.argv[2]
+MAN = ".deploy-manifest.txt"
+host, user = os.environ["FTP_SERVER"], os.environ["FTP_USERNAME"]
+os.environ["LFTP_PASSWORD"] = os.environ["FTP_PASSWORD"]
+
+SET = ("set ftp:ssl-force true; set ftp:ssl-protect-data true; "
+       "set ssl:verify-certificate yes; set net:max-retries 3; "
+       "set net:reconnect-interval-base 5; set net:timeout 30; ")
+
+def lftp(script):
+    return subprocess.run(["lftp", "--env-password", "-u", user, host, "-e", SET + script + "; bye"],
+                          capture_output=True, text=True)
+
+def sha(p):
+    h = hashlib.sha256()
+    with open(p, "rb") as f:
+        h.update(f.read())
+    return h.hexdigest()
+
+new = {n: sha(os.path.join(local, n)) for n in sorted(os.listdir(local))
+       if os.path.isfile(os.path.join(local, n))}
+
+tmp = tempfile.mkdtemp()
+old = {}
+r = lftp(f"get {remote}/{MAN} -o {tmp}/old.txt")
+if r.returncode == 0 and os.path.exists(f"{tmp}/old.txt"):
+    for line in open(f"{tmp}/old.txt", encoding="utf-8"):
+        h, _, n = line.rstrip("\n").partition("  ")
+        if n:
+            old[n] = h
+    print(f"前回の記録: {len(old)} ファイル")
+else:
+    print("前回の記録なし: すべて送ります")
+
+todo = [n for n, h in new.items() if old.get(n) != h]
+print(f"送るファイル: {len(todo)} / {len(new)}")
+
+with open(f"{tmp}/{MAN}", "w", encoding="utf-8") as f:
+    for n, h in new.items():
+        f.write(f"{h}  {n}\n")
+
+BATCH = 40
+for i in range(0, len(todo), BATCH):
+    part = todo[i:i + BATCH]
+    cmds = "; ".join(f'put -O {remote} "{os.path.join(local, n)}"' for n in part)
+    r = lftp(cmds)
+    if r.returncode != 0:
+        print(r.stdout[-2000:], r.stderr[-2000:])
+        sys.exit("アップロードに失敗しました")
+    print(f"  {min(i + BATCH, len(todo))}/{len(todo)} 完了")
+
+r = lftp(f"put -O {remote} {tmp}/{MAN}")
+if r.returncode != 0:
+    print(r.stderr[-2000:])
+    sys.exit("記録ファイルの保存に失敗しました")
+print("公開完了")
