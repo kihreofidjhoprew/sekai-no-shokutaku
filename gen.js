@@ -6,7 +6,7 @@ const SITE='世界の食卓図鑑';
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const jsonld=o=>`<script type="application/ld+json">${JSON.stringify(o).replace(/</g,'\\u003c')}</script>`;
 const abs=p=>BASE?BASE+'/'+p:'';
-const spice=s=>s?`辛さ ${'●'.repeat(s)}${'○'.repeat(3-s)}`:'辛さ なし';
+const spice=s=>s?`辛さ <span class="pep" role="img" aria-label="辛さ${s}">${'🌶️'.repeat(s)}</span>`:'';
 const MAN=new Set(fs.existsSync(path.join(__dirname,'imgs.json'))?JSON.parse(fs.readFileSync(path.join(__dirname,'imgs.json'),'utf8')):[]);
 const SLK=JSON.parse(fs.readFileSync(path.join(__dirname,'slides.json'),'utf8'));
 const _DU={};const DU=(p)=>_DU[p]||(_DU[p]=`data:${p.endsWith('.png')?'image/png':'image/jpeg'};base64,`+fs.readFileSync(path.join(__dirname,'img',p)).toString('base64'));
@@ -115,7 +115,7 @@ ${jsonld(crumbs)}
 <div class="where"><span class="flags">${flagH(d.id,"../")}</span>${esc(d.c)}・${esc(REG[d.r][0])}</div>
 <h1>${esc(d.n)}の作り方</h1>
 <p>${esc(d.d)}</p>
-<ul class="facts"><li>${esc(d.sv)}</li><li>調理 ${esc(d.tm)}</li><li class="chili">${spice(d.s)}</li></ul>
+<ul class="facts"><li>${esc(d.sv)}</li><li>調理 ${esc(d.tm)}</li>${d.s?`<li class="chili">${spice(d.s)}</li>`:''}</ul>
 </div>
 </div>
 <section class="hist"><h2>${esc(d.n)}の歴史と背景</h2><div class="story">${H[d.id]&&HAS('hist',d.id+'.jpg')?`<figure><img src="${DU('hist/'+d.id+'.jpg')}" alt="${esc(H[d.id].cap)}" width="960" height="540" loading="lazy"><figcaption>${esc(H[d.id].cap)}</figcaption></figure>`:''}<div class="tale">${d.bg.split(/\n\n/).map((t,k)=>`<p>${esc(t)}</p>`+(k<2?inlFig(d.id,k+1,'../'):'')).join('')}</div></div></section>
@@ -188,7 +188,7 @@ R("$('dBg').textContent=d.bg;","$('dBg').textContent=d.bg;setH('d',d);");
 R("$('tdBg').textContent=td.bg;","$('tdBg').textContent=td.bg;setH('td',td);");
 R('meta"><span>${d.c}</span>','meta"><span>${fl(d)}${d.c}</span>');
 R("$('dWhere').textContent=where(d);","$('dWhere').innerHTML=fl(d)+where(d);");
-R("$('tdWhere').textContent=where(td)","$('tdWhere').innerHTML=fl(td)+where(td)");
+R("$('tdWhere').textContent=[where(td)","$('tdWhere').innerHTML=fl(td)+[where(td)");
 R("const setH=","const FD="+JSON.stringify(FD())+";\nconst FLG="+JSON.stringify(FLG)+";\nconst fl=d=>(FLG[d.id]||[]).map(([c,n])=>`<img class=\"flag\" src=\"${FD[c]}\" alt=\"${n}の国旗\" title=\"${n}\" height=\"18\">`).join('');\nconst setH=");
 R('.steps{','.flag{height:16px;width:auto;border-radius:2px;margin-right:6px;vertical-align:-3px;box-shadow:0 0 0 1px rgba(0,0,0,.12)}#dWhere .flag,#tdWhere .flag{height:22px;vertical-align:-5px}\n.steps{');
 R('.card img,.dlg .pic img','.card .pic img,.dlg .pic img');
