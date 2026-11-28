@@ -1,0 +1,31 @@
+name: Commons画像の検索・取得
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: search または fetch
+        required: true
+        default: search
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: work
+      - name: 実行
+        run: |
+          pip install -q pillow
+          python3 tools/commons.py ${{ github.event.inputs.mode }}
+      - name: 結果を work ブランチに保存
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add -A work img || true
+          git commit -m "commons ${{ github.event.inputs.mode }}" || echo nothing
+          git push origin HEAD:work
