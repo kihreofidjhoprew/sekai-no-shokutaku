@@ -1,0 +1,3464 @@
+{
+ "stollen-0": {
+  "q": "Stollen",
+  "c": [
+   {
+    "f": "Stollen-Dresdner_Christstollen.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "Public domain",
+    "art": "Gürgi",
+    "desc": "Stollen-Dresdner Christstollen"
+   },
+   {
+    "f": "Stollen_in_the_making.jpg",
+    "w": 3456,
+    "h": 4608,
+    "lic": "CC BY-SA 4.0",
+    "art": "SWT666",
+    "desc": "Four stollen ready for the oven"
+   },
+   {
+    "f": "Stollen_im_Backofen.JPG",
+    "w": 4896,
+    "h": 3672,
+    "lic": "CC BY-SA 3.0",
+    "art": "ChristianSW",
+    "desc": "Stollen im Backofen"
+   },
+   {
+    "f": "Stollen_tradicional,_pan_dulce_alemán_de_Navidad_hecho_en_Capioví,_Misiones,_Argentina.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 3.0",
+    "art": "Horacio Cambeiro",
+    "desc": "Vista de un Stollen tradicional (pan dulce navideño de origen alemán) elaborado de forma artesanal en la localidad de Capioví, provincia de Misiones. La pieza p"
+   },
+   {
+    "f": "Stollen_tradicional,_pan_dulce_alemán_de_Navidad_hecho_en_Capioví,_Misiones,_Argentina_(vista_superior).jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 3.0",
+    "art": "Horacio Cambeiro",
+    "desc": "Vista superior en perspectiva de un Stollen tradicional (pan dulce navideño de origen alemán) de forma rectangular alargada, elaborado de manera artesanal en la"
+   },
+   {
+    "f": "Ilmenau_Wohngebiet_Am_Stollen.JPG",
+    "w": 3370,
+    "h": 2247,
+    "lic": "CC BY-SA 3.0",
+    "art": "DIBI2010",
+    "desc": "Germany, Thuringia, Ilmenau, quarter \"Am Stollen\", view from street \"Sturmheide\" to the quarter and the tower building (Stollenhochhaus)"
+   },
+   {
+    "f": "Stollen_2015_xy1.JPG",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "PeterBraun74",
+    "desc": "Altes Haus in Stollen"
+   },
+   {
+    "f": "Stollen_2015_xy2.JPG",
+    "w": 3000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "PeterBraun74",
+    "desc": "Altes Haus in Stollen"
+   },
+   {
+    "f": "Grube_Wilhelmine_2.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 3.0",
+    "art": "Presse03",
+    "desc": "ehem. Kupfergrube \"Wilhelmine\" in Sommerkahl bei Aschaffenburg, Deutschland - neuer Stollenmund"
+   },
+   {
+    "f": "Uranbergwerk_Weißenstadt_2016_xy4.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "PeterBraun74",
+    "desc": "Außengelände Uranbergwerk Weißenstadt"
+   },
+   {
+    "f": "Stollen_with_candied_fruits.jpg",
+    "w": 2304,
+    "h": 2304,
+    "lic": "CC BY 2.0",
+    "art": "Whitney",
+    "desc": "Stollen with candied fruits"
+   },
+   {
+    "f": "Schwimmhalle_Am_Stollen,_Ilmenau.jpg",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY-SA 4.0",
+    "art": "Giorno2",
+    "desc": "Naĝejo Am Stollen, Ilmenau"
+   }
+  ]
+ },
+ "stollen-1": {
+  "q": "Striezelmarkt Dresden",
+  "c": [
+   {
+    "f": "Dresden,_Striezelmarkt_--_2023_--_9367.jpg",
+    "w": 6417,
+    "h": 4020,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dietmar Rabich",
+    "desc": "Entrance to Striezelmarkt at the Altmarkt in Dresden, Saxony, Germany"
+   },
+   {
+    "f": "Dresden,_Striezelmarkt_--_2023_--_9306.jpg",
+    "w": 6720,
+    "h": 4480,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dietmar Rabich",
+    "desc": "Entrance to the 589th Striezelmarkt on the Altmarkt in Dresden, Saxony, Germany"
+   },
+   {
+    "f": "Dresden,_Striezelmarkt_--_2023_--_9361.jpg",
+    "w": 6720,
+    "h": 4480,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dietmar Rabich",
+    "desc": "Stars at the Striezelmarkt on the Altmarkt, Dresden, Saxony, Germany"
+   },
+   {
+    "f": "Dresden,_Striezelmarkt_--_2023_--_9310.jpg",
+    "w": 5973,
+    "h": 4480,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dietmar Rabich",
+    "desc": "Stars at the Striezelmarkt on the Altmarkt in Dresden, Saxony, Germany"
+   },
+   {
+    "f": "Dresden,_Striezelmarkt_--_2023_--_9362.jpg",
+    "w": 6720,
+    "h": 4480,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dietmar Rabich",
+    "desc": "Sales hut of the Striezelmarkt at the Altmarkt in Dresden, Saxony, Germany"
+   },
+   {
+    "f": "Striezelmarkt_2009_00950.jpg",
+    "w": 2362,
+    "h": 1575,
+    "lic": "CC BY-SA 3.0",
+    "art": "LH DD/Dittrich",
+    "desc": "575th Dresden Striezelmarkt 2009 from above"
+   },
+   {
+    "f": "20041202280DR_Dresden_Striezelmarkt_auf_dem_Altmarkt.jpg",
+    "w": 2560,
+    "h": 1911,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jörg Blobelt",
+    "desc": "02.12.2004 Dresden: 570. Striezelmarkt auf dem Altmarkt"
+   },
+   {
+    "f": "20041202320DR_Dresden_Striezelmarkt_auf_dem_Altmarkt.jpg",
+    "w": 2347,
+    "h": 1646,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jörg Blobelt",
+    "desc": "02.12.2004 Dresden: 570. Striezelmarkt auf dem Altmarkt"
+   },
+   {
+    "f": "20041202240DR_Dresden_Striezelmarkt_auf_dem_Altmarkt.jpg",
+    "w": 2522,
+    "h": 1884,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jörg Blobelt",
+    "desc": "02.12.2004 Dresden: 570. Striezelmarkt auf dem Altmarkt"
+   },
+   {
+    "f": "20041202300DR_Dresden_Striezelmarkt_auf_dem_Altmarkt.jpg",
+    "w": 2008,
+    "h": 1300,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jörg Blobelt",
+    "desc": "02.12.2004 Dresden: 570. Striezelmarkt auf dem Altmarkt"
+   },
+   {
+    "f": "20041202262DR_Dresden_Striezelmarkt_auf_dem_Altmarkt.jpg",
+    "w": 1821,
+    "h": 1268,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jörg Blobelt",
+    "desc": "02.12.2004 Dresden: 570. Striezelmarkt auf dem Altmarkt"
+   },
+   {
+    "f": "587th_Striezelmarkt_in_Dresden_-_Altmarkt_Dresden_-_Image_impression_of_a_street_photographer_-_November_2021.jpg",
+    "w": 13282,
+    "h": 22631,
+    "lic": "CC BY-SA 4.0",
+    "art": "Lupus in Saxonia",
+    "desc": "587th Striezelmarkt in Dresden - Altmarkt Dresden - Image impression of a street photographer - November 2021"
+   }
+  ]
+ },
+ "stollen-2": {
+  "q": "Dresdner Stollenfest",
+  "c": [
+   {
+    "f": "Großes_Dresdner_Stollenmesser_Nachbildung_2011.JPG",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY 3.0",
+    "art": "Paulae",
+    "desc": "Die Nachbildung des großes Dresdner Stollenmessers beim Dresdner Stollenfest 2011"
+   },
+   {
+    "f": "Dresdner_Stollenfest_2016.jpg",
+    "w": 1441,
+    "h": 1105,
+    "lic": "CC0",
+    "art": "TM™",
+    "desc": "Dresdner Stollenfest 2016. Eine Trachtengruppe beim Festumzug."
+   }
+  ]
+ },
+ "stollen-3": {
+  "q": "Christstollen",
+  "c": [
+   {
+    "f": "Stollen-Dresdner_Christstollen.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "Public domain",
+    "art": "Gürgi",
+    "desc": "Stollen-Dresdner Christstollen"
+   },
+   {
+    "f": "Dresdner_Stollen.jpg",
+    "w": 1900,
+    "h": 1343,
+    "lic": "CC BY-SA 4.0",
+    "art": "RalfUllrich",
+    "desc": "Dresdner Stollen im edlen Geschenkkarton mit dem Motiv (Dresden Zwinger). Unser Christstollen ist mit Bestnoten ausgezeichnet und verspricht Qualität auf höchst"
+   },
+   {
+    "f": "Kerststol_met_amandelspijs.jpg",
+    "w": 2154,
+    "h": 2448,
+    "lic": "CC BY-SA 3.0",
+    "art": "Rasbak",
+    "desc": "Kerststol met amandelspijs"
+   },
+   {
+    "f": "Stollen_in_the_making.jpg",
+    "w": 3456,
+    "h": 4608,
+    "lic": "CC BY-SA 4.0",
+    "art": "SWT666",
+    "desc": "Four stollen ready for the oven"
+   },
+   {
+    "f": "Stollen_im_Backofen.JPG",
+    "w": 4896,
+    "h": 3672,
+    "lic": "CC BY-SA 3.0",
+    "art": "ChristianSW",
+    "desc": "Stollen im Backofen"
+   },
+   {
+    "f": "Stollen_tradicional,_pan_dulce_alemán_de_Navidad_hecho_en_Capioví,_Misiones,_Argentina.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 3.0",
+    "art": "Horacio Cambeiro",
+    "desc": "Vista de un Stollen tradicional (pan dulce navideño de origen alemán) elaborado de forma artesanal en la localidad de Capioví, provincia de Misiones. La pieza p"
+   },
+   {
+    "f": "Stollen_tradicional,_pan_dulce_alemán_de_Navidad_hecho_en_Capioví,_Misiones,_Argentina_(vista_superior).jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 3.0",
+    "art": "Horacio Cambeiro",
+    "desc": "Vista superior en perspectiva de un Stollen tradicional (pan dulce navideño de origen alemán) de forma rectangular alargada, elaborado de manera artesanal en la"
+   },
+   {
+    "f": "Dresdner_Mandelstollen_2_141228_AW.jpg",
+    "w": 3863,
+    "h": 2855,
+    "lic": "CC BY-SA 4.0",
+    "art": "Alice Wiegand",
+    "desc": "Dresdner Mandelstollen (Konditorei Maaß)"
+   },
+   {
+    "f": "Flüsterstollen.jpg",
+    "w": 4392,
+    "h": 2305,
+    "lic": "CC BY-SA 4.0",
+    "art": "Andreas Lippold",
+    "desc": "Ein Flüsterstollen ist ein Rosinenstollen mit besonders vielen Rosinen. Der Name ist seit über 100 Jahren in Sachsen gebräuchlich."
+   },
+   {
+    "f": "Stollen_with_candied_fruits.jpg",
+    "w": 2304,
+    "h": 2304,
+    "lic": "CC BY 2.0",
+    "art": "Whitney",
+    "desc": "Stollen with candied fruits"
+   },
+   {
+    "f": "Stollen-w.jpg",
+    "w": 3456,
+    "h": 2304,
+    "lic": "CC BY-SA 3.0",
+    "art": "Cornischong at lb.wikipedia",
+    "desc": "Stollen."
+   },
+   {
+    "f": "Dresdner_Christstollen_(Gebäck)_2H1A8810WI.jpg",
+    "w": 5295,
+    "h": 3595,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kora27",
+    "desc": "Dresdner Christstollen (Gebäck). Weihnachtstradition aus Sachsen."
+   }
+  ]
+ },
+ "panettone-0": {
+  "q": "Panettone",
+  "c": [
+   {
+    "f": "Panettone_-_Nicolettone_2017_-_IMG_7085_(31752542285).jpg",
+    "w": 5164,
+    "h": 3443,
+    "lic": "CC BY 2.0",
+    "art": "N i c o l a from Fiumicino (Rome), Italy",
+    "desc": "Panettone is a type of sweet bread loaf originally from Milan (in Milanese dialect of the Lombard language it is called paneton, usually prepared and enjoyed fo"
+   },
+   {
+    "f": "Panettone_italiano._Pan_dulce_de_Navidad.jpg",
+    "w": 5184,
+    "h": 3888,
+    "lic": "CC BY 4.0",
+    "art": "Juan Emilio Prades Bel",
+    "desc": "Italian panettone. Christmas sweet bread."
+   },
+   {
+    "f": "Panettone_aufgeschnitten_freigestellt.jpg",
+    "w": 2000,
+    "h": 1500,
+    "lic": "Public domain",
+    "art": "Hartung",
+    "desc": "Panettone aufgeschnitten und freigestellt"
+   },
+   {
+    "f": "Panettone_Raúl_Asencio.jpg",
+    "w": 2080,
+    "h": 2080,
+    "lic": "CC BY-SA 4.0",
+    "art": "Francesc Fort",
+    "desc": "Panettone estil \"bombón\" de Raúl Asencio, mestre pastisser d'Asp."
+   },
+   {
+    "f": "Geschenkverpackung_Panettone_(Münger_2018).jpg",
+    "w": 3160,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Hp.Baumeler",
+    "desc": "Geschenkverpackung Panettone (Münger 2018)"
+   },
+   {
+    "f": "Man_eating_panettone.jpg",
+    "w": 3626,
+    "h": 2432,
+    "lic": "CC BY-SA 4.0",
+    "art": "Tarre10",
+    "desc": "Picture of a 27 year old norwegian man wearing a shirt and tie eating a panettone. Photo taken with a disposable camera."
+   },
+   {
+    "f": "Panettone_Coffee_Cream-Mascarpone_-_Milos_2025-11-16.jpg",
+    "w": 8160,
+    "h": 6144,
+    "lic": "CC0",
+    "art": "Andy Li",
+    "desc": "Panettone Coffee Cream-Mascarpone"
+   },
+   {
+    "f": "Panettone_consumed_at_home.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC0",
+    "art": "NoPhysicist",
+    "desc": "Photo of Panettone taken on 22 December 2023."
+   },
+   {
+    "f": "Panettone_(2)_by_Amanda_Slater.jpg",
+    "w": 2592,
+    "h": 3456,
+    "lic": "CC BY-SA 2.0",
+    "art": "Amanda Slater",
+    "desc": "Panettone"
+   },
+   {
+    "f": "Panetón_2.jpg",
+    "w": 3000,
+    "h": 4000,
+    "lic": "CC0",
+    "art": "Muago",
+    "desc": "Panetón de chocolate."
+   },
+   {
+    "f": "Panettone_mascarpone.jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ramagliolo9 at Italian Wikipedia",
+    "desc": "Fetta di panettone guarnita con mascarpone"
+   },
+   {
+    "f": "Panettone_all'Uvetta.jpg",
+    "w": 540,
+    "h": 960,
+    "lic": "CC BY-SA 4.0",
+    "art": "DinaBenedettoFerrandina",
+    "desc": "Panettone all'Uvetta"
+   }
+  ]
+ },
+ "panettone-1": {
+  "q": "Milan Christmas Duomo",
+  "c": [
+   {
+    "f": "Christmas_tree_in_Piazza_del_Duomo_to_Milan_in_2019.jpg",
+    "w": 1280,
+    "h": 1707,
+    "lic": "CC BY-SA 3.0",
+    "art": "FlavMi",
+    "desc": "Christmas tree in Piazza del Duomo to Milan in 2019."
+   },
+   {
+    "f": "300_degree_view_of_Piazza_del_Duomo_-_Milan,_Italy_-_December_6,_2009_(6189010914).jpg",
+    "w": 10000,
+    "h": 3304,
+    "lic": "CC BY-SA 2.0",
+    "art": "Giorgio Galeotti from Reggio Emilia, Italia",
+    "desc": "300 degree view of Piazza del Duomo - Milan, Italy - December 6, 2009"
+   },
+   {
+    "f": "Duomo_Milano_Natale.jpeg",
+    "w": 2031,
+    "h": 998,
+    "lic": "CC BY-SA 3.0",
+    "art": "Goldmund100",
+    "desc": "Piazza Duomo in Milan during Christmas holidays 2008. On the left a Christmas tree in front of the Galleria Vittorio Emanuele II"
+   },
+   {
+    "f": "Milano_Piazza_Duomo_gennaio_1981_4.jpg",
+    "w": 960,
+    "h": 651,
+    "lic": "CC BY 2.0",
+    "art": "Alan Denney",
+    "desc": "Piazza Duomo a Milano"
+   },
+   {
+    "f": "Milano_Piazza_Duomo_gennaio_1981_5.jpg",
+    "w": 960,
+    "h": 639,
+    "lic": "CC BY 2.0",
+    "art": "Alan Denney",
+    "desc": "Piazza Duomo a Milano"
+   },
+   {
+    "f": "Christmas_tree_(4150485835).jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 2.0",
+    "art": "artq55",
+    "desc": "Erection of the Christmas tree, Piazza del Duomo"
+   },
+   {
+    "f": "Milano_Piazza_Duomo_Presepe_Movibile_1980.jpg",
+    "w": 960,
+    "h": 640,
+    "lic": "CC BY 2.0",
+    "art": "Alan Denney",
+    "desc": "Persone in coda per visitare il \"Presepe movibile\" allestito dal Comune di Milano in Piazza Duomo"
+   },
+   {
+    "f": "Milano_Piazza_Duomo_gennaio_1981_6.jpg",
+    "w": 960,
+    "h": 635,
+    "lic": "CC BY 2.0",
+    "art": "Alan Denney",
+    "desc": "Piazza Duomo a Milano, Babbo Natale"
+   },
+   {
+    "f": "Duomo_Milano_guglie_di_notte.JPG",
+    "w": 2392,
+    "h": 1794,
+    "lic": "Public domain",
+    "art": "Larios",
+    "desc": "The roof of the Cathedral (Duomo) in Milan at night. You can see at right the Christmas tree of the city."
+   },
+   {
+    "f": "DUOMO_NATALE_01.jpg",
+    "w": 4032,
+    "h": 2268,
+    "lic": "CC BY-SA 4.0",
+    "art": "Laurab1985",
+    "desc": "portici settentrionali di piazza Duomo"
+   },
+   {
+    "f": "Albero_di_Natale,_Galleria_Vittorio_Emanuele_II,_piazza_Duomo,_Milano_(4398564322).jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 2.0",
+    "art": "Marco Assini from Italia",
+    "desc": "12 dicembre 2009"
+   },
+   {
+    "f": "DUOMO_NATALE_VIA_MERCANTI.jpg",
+    "w": 800,
+    "h": 1440,
+    "lic": "CC BY-SA 4.0",
+    "art": "Laurab1985",
+    "desc": "portici settentrionali di piazza Duomo"
+   }
+  ]
+ },
+ "panettone-2": {
+  "q": "Panettone production",
+  "c": [
+   {
+    "f": "Homemade_Panettone_IMG_2506_(15459336634).jpg",
+    "w": 5472,
+    "h": 3078,
+    "lic": "CC BY 2.0",
+    "art": "N i c o l a from Fiumicino (Rome), Italy",
+    "desc": "In the early 20th century, two enterprising Milanese bakers began to produce panettone in large quantities in the rest of Italy. In 1919, Angelo Motta started p"
+   },
+   {
+    "f": "Homemade_Panettone_IMG_2507_(15895550849).jpg",
+    "w": 5222,
+    "h": 3481,
+    "lic": "CC BY 2.0",
+    "art": "N i c o l a from Fiumicino (Rome), Italy",
+    "desc": "In the early 20th century, two enterprising Milanese bakers began to produce panettone in large quantities in the rest of Italy. In 1919, Angelo Motta started p"
+   },
+   {
+    "f": "Homemade_Panettone_IMG_2509_(15894358720).jpg",
+    "w": 5472,
+    "h": 3078,
+    "lic": "CC BY 2.0",
+    "art": "N i c o l a from Fiumicino (Rome), Italy",
+    "desc": "In the early 20th century, two enterprising Milanese bakers began to produce panettone in large quantities in the rest of Italy. In 1919, Angelo Motta started p"
+   },
+   {
+    "f": "NicolEttone_2013_-_IMG_0440_(11278804803).jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY 2.0",
+    "art": "N i c o l a from Fiumicino (Rome), Italy",
+    "desc": "In the early 20th century, two enterprising Milanese bakers began to produce panettone in large quantities in the rest of Italy. In 1919, Angelo Motta started p"
+   }
+  ]
+ },
+ "panettone-3": {
+  "q": "Pandoro panettone",
+  "c": [
+   {
+    "f": "Panettone_IMG_3619_(44319157480).jpg",
+    "w": 3589,
+    "h": 4171,
+    "lic": "CC BY 2.0",
+    "art": "N i c o l a from Fiumicino (Rome), Italy",
+    "desc": "Panettone (pronounced /ˌpænɪˈtoʊni/;[1][2][3] Lombard pronunciation: [panetˈtoːne]) is an Italian type of sweet bread loaf originally from Milan (in Milanese di"
+   },
+   {
+    "f": "Panettone_shaped_Muffins_(24128497507).jpg",
+    "w": 3354,
+    "h": 5031,
+    "lic": "CC BY 2.0",
+    "art": "N i c o l a from Fiumicino (Rome), Italy",
+    "desc": "A muffin is an individual-sized, baked product. It can refer to two distinct items, a part-raised flatbread and a cupcake-like quickbread. The flatbread is of B"
+   },
+   {
+    "f": "Panettone_2013_(8400330750).jpg",
+    "w": 2362,
+    "h": 2362,
+    "lic": "CC BY 2.0",
+    "art": "N i c o l a from Fiumicino (Rome), Italy",
+    "desc": "Panettone (pronounced /ˌpænəˈtoʊni/, Italian: [panetˈtoːne]) is a type of sweet bread loaf originally from Milan (in Milanese it is called \"paneton\" Milanese di"
+   },
+   {
+    "f": "Home_made_panettone_by_Nicola_(5300955223).jpg",
+    "w": 3888,
+    "h": 2187,
+    "lic": "CC BY 2.0",
+    "art": "N i c o l a from Fiumicino (Rome), Italy",
+    "desc": "Panettone (pronounced /pænəˈtoʊnə/) is a type of sweet bread loaf originally from Milan (in Milanese it is called panaton), usually prepared and enjoyed for Chr"
+   },
+   {
+    "f": "Panettone_shaped_Muffins_(24128492517).jpg",
+    "w": 3342,
+    "h": 5013,
+    "lic": "CC BY 2.0",
+    "art": "N i c o l a from Fiumicino (Rome), Italy",
+    "desc": "A muffin is an individual-sized, baked product. It can refer to two distinct items, a part-raised flatbread and a cupcake-like quickbread. The flatbread is of B"
+   },
+   {
+    "f": "Panettone_IMG_3617_(44319163580).jpg",
+    "w": 3582,
+    "h": 4310,
+    "lic": "CC BY 2.0",
+    "art": "N i c o l a from Fiumicino (Rome), Italy",
+    "desc": "Panettone (pronounced /ˌpænɪˈtoʊni/;[1][2][3] Lombard pronunciation: [panetˈtoːne]) is an Italian type of sweet bread loaf originally from Milan (in Milanese di"
+   },
+   {
+    "f": "Panettone_shaped_Muffins_(24128499227).jpg",
+    "w": 5472,
+    "h": 3078,
+    "lic": "CC BY 2.0",
+    "art": "N i c o l a from Fiumicino (Rome), Italy",
+    "desc": "A muffin is an individual-sized, baked product. It can refer to two distinct items, a part-raised flatbread and a cupcake-like quickbread. The flatbread is of B"
+   },
+   {
+    "f": "Panettone_IMG_3616_(31196638847).jpg",
+    "w": 5230,
+    "h": 3487,
+    "lic": "CC BY 2.0",
+    "art": "N i c o l a from Fiumicino (Rome), Italy",
+    "desc": "Panettone (pronounced /ˌpænɪˈtoʊni/;[1][2][3] Lombard pronunciation: [panetˈtoːne]) is an Italian type of sweet bread loaf originally from Milan (in Milanese di"
+   },
+   {
+    "f": "Panettone_shaped_Muffins_(24128489027).jpg",
+    "w": 3648,
+    "h": 5472,
+    "lic": "CC BY 2.0",
+    "art": "N i c o l a from Fiumicino (Rome), Italy",
+    "desc": "A muffin is an individual-sized, baked product. It can refer to two distinct items, a part-raised flatbread and a cupcake-like quickbread. The flatbread is of B"
+   },
+   {
+    "f": "Panettone_IMG_3618_(31196635717).jpg",
+    "w": 3590,
+    "h": 3590,
+    "lic": "CC BY 2.0",
+    "art": "N i c o l a from Fiumicino (Rome), Italy",
+    "desc": "Panettone (pronounced /ˌpænɪˈtoʊni/;[1][2][3] Lombard pronunciation: [panetˈtoːne]) is an Italian type of sweet bread loaf originally from Milan (in Milanese di"
+   },
+   {
+    "f": "Panettone_IMG_3621_(32264769918).jpg",
+    "w": 5082,
+    "h": 3388,
+    "lic": "CC BY 2.0",
+    "art": "N i c o l a from Fiumicino (Rome), Italy",
+    "desc": "Panettone (pronounced /ˌpænɪˈtoʊni/;[1][2][3] Lombard pronunciation: [panetˈtoːne]) is an Italian type of sweet bread loaf originally from Milan (in Milanese di"
+   },
+   {
+    "f": "Panettone_IMG_3607_(32264620218).jpg",
+    "w": 3248,
+    "h": 3248,
+    "lic": "CC BY 2.0",
+    "art": "N i c o l a from Fiumicino (Rome), Italy",
+    "desc": "Panettone (pronounced /ˌpænɪˈtoʊni/;[1][2][3] Lombard pronunciation: [panetˈtoːne]) is an Italian type of sweet bread loaf originally from Milan (in Milanese di"
+   }
+  ]
+ },
+ "buchedenoel-0": {
+  "q": "Bûche de Noël",
+  "c": [
+   {
+    "f": "Bûche_de_Noël_chocolat_framboise_maison.jpg",
+    "w": 3008,
+    "h": 2156,
+    "lic": "CC0",
+    "art": "Jebulon",
+    "desc": "A home made \"Bûche de Noël\" (yule log), this one is chocolate filled with raspberry jam. French traditional dessert for Christmas."
+   },
+   {
+    "f": "Bûche_de_Noël_ingredients.png",
+    "w": 1620,
+    "h": 2025,
+    "lic": "CC BY-SA 4.0",
+    "art": "GeoO",
+    "desc": "Bûche de Noël ingredients. The visual was created on the basis of free images."
+   },
+   {
+    "f": "Buche_de_Noel_(Yule_Log).jpg",
+    "w": 4496,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mitantig",
+    "desc": "A French homemade Yule log cake (Bûche de Noël) View Source"
+   },
+   {
+    "f": "December_29_2007,_bûches_de_Noël_in_Trégastel.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC0",
+    "art": "Syced",
+    "desc": "December 29 2007, bûches de Noël in Trégastel"
+   },
+   {
+    "f": "Yule_Log_Cake.jpg",
+    "w": 1536,
+    "h": 1592,
+    "lic": "CC BY-SA 3.0",
+    "art": "ChuKat600",
+    "desc": "A Yule Log cake with meringue mushrooms, baked December 25, 2014"
+   },
+   {
+    "f": "Bûche_de_Noël,_étape_3-4,_enrober_de_crème_fraîche_battue.jpg",
+    "w": 4080,
+    "h": 3072,
+    "lic": "CC0",
+    "art": "Syced",
+    "desc": "Bûche de Noël, étape 3/4, enrober de crème fraîche battue"
+   },
+   {
+    "f": "Bûche_de_Noël,_étape_4-4,_symboliser_l'écorce_avec_un_couteau_ou_une_fourchette,_ensuite_viendra_la_décoration.jpg",
+    "w": 4080,
+    "h": 3072,
+    "lic": "CC0",
+    "art": "Syced",
+    "desc": "Bûche de Noël, étape 4/4, symboliser l'écorce avec un couteau ou une fourchette, ensuite viendra la décoration"
+   },
+   {
+    "f": "Bûche_de_Noël,_étape_2-4,_cut_it_and_reassemble_it_so_that_it_looks_like_a_log_with_branches.jpg",
+    "w": 4080,
+    "h": 3072,
+    "lic": "CC0",
+    "art": "Syced",
+    "desc": "Bûche de Noël, étape 2/4, cut it and reassemble it so that it looks like a log with branches"
+   },
+   {
+    "f": "Bûche_de_Noël,_étape_1-4,_faire_une_génoise_oeufs-sucre-farine,_la_rouler_avec_une_ganache_chocolat-beurre.jpg",
+    "w": 4080,
+    "h": 3072,
+    "lic": "CC0",
+    "art": "Syced",
+    "desc": "Bûche de Noël, étape 1/4, faire une génoise oeufs/sucre/farine, la rouler avec une ganache chocolat/beurre"
+   },
+   {
+    "f": "Bûche_de_Noël_fraise.jpg",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC BY-SA 4.0",
+    "art": "Thomon",
+    "desc": "Bûche de Noël au chocolat et au massepain, au biscuit et à la gelée de fraises et macarons à la fraise."
+   },
+   {
+    "f": "Bûche_de_Noël_with_meringue_mushrooms.jpg",
+    "w": 3840,
+    "h": 2160,
+    "lic": "CC BY-SA 2.0",
+    "art": "Kelly Sue DeConnick",
+    "desc": "Bûche de Noël with meringue mushrooms."
+   },
+   {
+    "f": "Bûche_de_Noël_in_Colomars.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 3.0",
+    "art": "JIP",
+    "desc": "A traditional French bûche de Noël (Yule log cake) bought from a small bakery in Colomars, Alpes-Maritimes, France, served at a Christmas eve dinner."
+   }
+  ]
+ },
+ "buchedenoel-1": {
+  "q": "Yule log fireplace",
+  "c": [
+   {
+    "f": "Fireplace-RM.jpg",
+    "w": 3008,
+    "h": 2000,
+    "lic": "CC BY 2.0",
+    "art": "Ryan Mahle from Sherman Oaks, CA, USA",
+    "desc": "Fireplace."
+   },
+   {
+    "f": "(Barcelona)_Fireplace_with_Sculptural_Relief_by_Luis_Domènech_i_Montaner_-_Museu_Nacional_d'Art_de_Catalunya.jpg",
+    "w": 5138,
+    "h": 5934,
+    "lic": "Public domain",
+    "art": "Didier Descouens",
+    "desc": ""
+   },
+   {
+    "f": "Peasant_Woman_Cooking_by_a_Fireplace.jpeg",
+    "w": 3012,
+    "h": 3511,
+    "lic": "Public domain",
+    "art": "Vincent van Gogh",
+    "desc": ""
+   },
+   {
+    "f": "Fire,_Fireplace,_Rostov-on-Don,_Russia.jpg",
+    "w": 4912,
+    "h": 3264,
+    "lic": "CC BY 4.0",
+    "art": "Vyacheslav Argenberg",
+    "desc": "Fire. Fireplace. Wood fire. Rostov-on-Don, Russia."
+   },
+   {
+    "f": "Fireplace_in_the_Ivars_farmstead.jpg",
+    "w": 2000,
+    "h": 3022,
+    "lic": "CC BY-SA 2.5 ca",
+    "art": "Óðinn",
+    "desc": "Fireplace in the Ivars farmstead."
+   },
+   {
+    "f": "Frances_Benjamin_Johnston,_Self-Portrait_(as_\"New_Woman\"),_1896.jpg",
+    "w": 3680,
+    "h": 4637,
+    "lic": "Public domain",
+    "art": "Frances Benjamin Johnston / Adam Cuerden",
+    "desc": "Frances Benjamin Johnston's Self-Portrait (as \"New Woman\"), a full-length self-portrait of her seated in front of fireplace, facing left, holding cigarette in o"
+   },
+   {
+    "f": "Granite_Fireplace,_Armoury_Cottage,_Radford_Lake.jpg",
+    "w": 3985,
+    "h": 2657,
+    "lic": "CC BY-SA 4.0",
+    "art": ".mw-parser-output .messagebox{margin:4px 0;width:auto;border-collapse:collapse;b",
+    "desc": "Moulded granite fireplace with a carved fleur-de-lys and date 1640 inside Armoury Cottage, Radford Lake, Plymouth."
+   },
+   {
+    "f": "Niasviž_Castle_Fireplace_Room_2023-07-03_6192.jpg",
+    "w": 3611,
+    "h": 5417,
+    "lic": "CC BY-SA 3.0",
+    "art": "Mike1979 Russia",
+    "desc": "Fireplace room, Niasviž Castle, Niasviž."
+   },
+   {
+    "f": "Kraków_Wawel_Castle_Fireplace_in_the_Bird_Room.jpg",
+    "w": 718,
+    "h": 899,
+    "lic": "Public domain",
+    "art": "Unknown authorUnknown author",
+    "desc": "Photograph"
+   },
+   {
+    "f": "Fireplace_in_the_lounge_of_The_Vines,_Liverpool.jpg",
+    "w": 3368,
+    "h": 5116,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rodhullandemu",
+    "desc": "Fireplace in The Vines"
+   },
+   {
+    "f": "Fireplace_in_Gasparini_Room.jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY 4.0",
+    "art": "Joseolgon",
+    "desc": "Fireplace in the Royal Palace of Madrid Spain"
+   },
+   {
+    "f": "Fireplace_Gasparini_Room.jpg",
+    "w": 3648,
+    "h": 5472,
+    "lic": "CC BY 4.0",
+    "art": "Joseolgon",
+    "desc": "Fireplace in the Royal Palace of Madrid Spain"
+   }
+  ]
+ },
+ "buchedenoel-2": {
+  "q": "Paris Christmas window patisserie",
+  "c": []
+ },
+ "buchedenoel-3": {
+  "q": "Buche de Noel cake slice",
+  "c": [
+   {
+    "f": "Bûche_de_Noël_(2).jpg",
+    "w": 4288,
+    "h": 3216,
+    "lic": "CC BY-SA 4.0",
+    "art": "Gzen92",
+    "desc": "Bûche de Noël à Colmar (Haut-Rhin, France)."
+   }
+  ]
+ },
+ "xmaspudding-0": {
+  "q": "Christmas pudding",
+  "c": [
+   {
+    "f": "A_cook_of_the_Royal_Household_demonstrating_the_making_of_a_Christmas_Pudding_(Q_30235).png",
+    "w": 1300,
+    "h": 1010,
+    "lic": "Public domain",
+    "art": "Horace Nicholls",
+    "desc": "A cook of the Royal Household demonstrating the making of a Christmas Pudding, photographed during the First World War by Horace Nicholls"
+   },
+   {
+    "f": "Christmas_pudding_(Heston_from_Waitrose)_flaming.jpg",
+    "w": 3563,
+    "h": 5345,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ed g2s",
+    "desc": "A Christmas pudding being flamed"
+   },
+   {
+    "f": "A_cook_of_the_Royal_Household_demonstrating_the_making_of_a_Christmas_Pudding_(Q_30237).png",
+    "w": 1300,
+    "h": 993,
+    "lic": "Public domain",
+    "art": "Horace Nicholls",
+    "desc": "The British Home Front, 1914-1918 A cook of the Royal Household demonstrating the making of a Christmas Pudding."
+   },
+   {
+    "f": "Sergeants_of_the_Queens_Regiment_serving_their_men_with_Christmas_pudding.png",
+    "w": 657,
+    "h": 656,
+    "lic": "Public domain",
+    "art": "Sgt Matt, No. 2 Army Film and Photo Section, Army Film and Photographic Unit",
+    "desc": "British troops celebrate Christmas Day 1943 near the front. Sergeants of 2/6 The Queen's Royal Regiment (West Surrey) serving their men with Christmas pudding."
+   },
+   {
+    "f": "A_cook_of_the_Royal_Household_displaying_the_ingredients_used_in_the_making_of_a_Christmas_Pudding.png",
+    "w": 977,
+    "h": 1300,
+    "lic": "Public domain",
+    "art": "Horace Nicholls",
+    "desc": "A cook of the Royal Household displaying the ingredients used in the making of a Christmas Pudding, photographed during the First World War by Horace Nicholls"
+   },
+   {
+    "f": "Members_of_the_United_Cooks'_Society_preparing_plum_pudding._Wellcome_L0004802.jpg",
+    "w": 1530,
+    "h": 1308,
+    "lic": "CC BY 4.0",
+    "art": "The Illustrated London News",
+    "desc": "Members of the United Cooks' Society preparing a monster plum pudding at Marylebone Workhouse for the Lancashire Operatives. Members of the United Cooks' Societ"
+   },
+   {
+    "f": "Christmas_pudding_(11927643275).jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 2.0",
+    "art": "James Petts from London, England",
+    "desc": "Christmas pudding made by photographer's grandmother."
+   },
+   {
+    "f": "Plum_pudding.jpg",
+    "w": 3888,
+    "h": 2592,
+    "lic": "CC BY 2.0",
+    "art": "Lachlan Hardy",
+    "desc": "A plum pudding"
+   },
+   {
+    "f": "Jersey_Christmas_pudding_podîn_d'flieu.jpg",
+    "w": 603,
+    "h": 601,
+    "lic": "Public domain",
+    "art": "Man vyi",
+    "desc": "Christmas pudding, traditional Jersey recipe"
+   },
+   {
+    "f": "Christmas_pudding_from_Bracknell,_Berkshire.jpg",
+    "w": 2592,
+    "h": 1944,
+    "lic": "Public domain",
+    "art": "David",
+    "desc": "Christmas pudding from Bracknell, Berkshire."
+   },
+   {
+    "f": "ChristmasPuddingHardSauce.jpg",
+    "w": 2254,
+    "h": 1438,
+    "lic": "CC BY-SA 3.0",
+    "art": "Colin Henein",
+    "desc": "Christmas desserts including plum pudding and hard sauce"
+   },
+   {
+    "f": "Christmas_pudding_(11556447274).jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 2.0",
+    "art": "James Petts from London, England",
+    "desc": "Christmas pudding"
+   }
+  ]
+ },
+ "xmaspudding-1": {
+  "q": "Christmas pudding flaming brandy",
+  "c": [
+   {
+    "f": "Figgy_Pudding_with_flaming_brandy.jpg",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY 2.0",
+    "art": "Ted Kerwin",
+    "desc": "A Christmas pudding made with figs"
+   },
+   {
+    "f": "Christmas-pudding-flames.jpg",
+    "w": 1446,
+    "h": 992,
+    "lic": "CC BY-SA 2.0",
+    "art": "Matt Riggott from Edinburgh, Scotland",
+    "desc": "Ah, the pudding. Months in the making. Finally ready to have the brandy poured on, and then thrown to the lions."
+   },
+   {
+    "f": "Flaming_Pudding_(5302237704).jpg",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC BY-SA 2.0",
+    "art": "daryl_mitchell from Saskatoon, Saskatchewan, Canada",
+    "desc": "A real treat for dessert... Tim poured brandy on the pudding and lit it on fire! Look closely and you can see the actual flame in blue."
+   },
+   {
+    "f": "Christmas_Pudding_Being_Flamed.JPG",
+    "w": 3268,
+    "h": 2616,
+    "lic": "CC BY 3.0",
+    "art": "Jamesscottbrown",
+    "desc": "Christmas Pudding being flamed. Brandy has been set alight and poured over it."
+   },
+   {
+    "f": "-2019-12-25_Christmas_Pudding_being_flamed_on_Christmas_Day_(2).JPG",
+    "w": 5152,
+    "h": 3864,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you",
+    "desc": "Flaming the Christmas pudding with brandy served as the last course of a Christmas dinner served in town of Sheringham, Norfolk, England."
+   },
+   {
+    "f": "-2019-12-25_Christmas_Pudding_being_flamed_on_Christmas_Day_(1).JPG",
+    "w": 5152,
+    "h": 3864,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you",
+    "desc": "Flaming the Christmas pudding with brandy served as the last course of a Christmas dinner served in town of Sheringham, Norfolk, England."
+   },
+   {
+    "f": "Pudding_inferno_(11554673844).jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 2.0",
+    "art": "James Petts from London, England",
+    "desc": "Pudding inferno"
+   }
+  ]
+ },
+ "xmaspudding-2": {
+  "q": "Stir-up Sunday",
+  "c": [
+   {
+    "f": "Davit_Kajaia_in_Gravel_NASCAR_Euro_Series_V8GP_Race_-_Brands_Hatch_2026.jpg",
+    "w": 3648,
+    "h": 2052,
+    "lic": "CC BY 4.0",
+    "art": "BWard 1997",
+    "desc": "A promising top 10 result for David Kajaia met a disappointing end in Sunday's NASCAR Euro Series V8GP race as he went off at Paddock Hill Bend with 3 laps to g"
+   },
+   {
+    "f": "Garrett_Lowe_Spin_NASCAR_Euro_Series_V8GP_Race_-_Brands_Hatch_2026.jpg",
+    "w": 3648,
+    "h": 2052,
+    "lic": "CC BY 4.0",
+    "art": "BWard 1997",
+    "desc": "Contact in a battle for 6th place with Jack Davidson and Vinnie Meskelis sent Garrett Lowe into the gravel and spinning back into traffic but was thankfully avo"
+   },
+   {
+    "f": "Metro-North_Track_Restoration_(9390525753).jpg",
+    "w": 2592,
+    "h": 1936,
+    "lic": "CC BY 2.0",
+    "art": "Metropolitan Transportation Authority of the State of New York",
+    "desc": "Crews install new ballast on damaged Metro-North Railroad track in the Bronx as repairs to a freight derailment continue, Sunday, July 28, 2013."
+   },
+   {
+    "f": "Flaming_Tuba..._(24123624448).jpg",
+    "w": 3257,
+    "h": 4850,
+    "lic": "CC BY-SA 2.0",
+    "art": "Loco Steve from Bromley , UK",
+    "desc": "Krzysztof ‘Christopher' Werkowicz plays his flaming tuba Outside the Tate Modern on London's Southbank. With London’s South Bank full up with competing buskers "
+   },
+   {
+    "f": "Thomas_Butler_Gunn_Diaries-_Volume_7,_page_159,_October_20-24,_1855.jpg",
+    "w": 2926,
+    "h": 4419,
+    "lic": "Public domain",
+    "art": "Gunn, Thomas Butler, 1826-1903",
+    "desc": "Describes working on a book of comic poetry with James Parton. Transcription: [James] Parton's strongly urged with that I should supply an Editorial for the new"
+   },
+   {
+    "f": "Flickr_-_law_keven_-_Think_Pink.....jpg",
+    "w": 2900,
+    "h": 2592,
+    "lic": "CC BY-SA 2.0",
+    "art": "Keven Law from Los Angeles, USA",
+    "desc": "In Explore ~ Position Unknown ~ On October 17th 2008. Cuban Flamingo - Rare Species Centre, Kent, England - Sunday October 12th 2008. Click here to see the Larg"
+   },
+   {
+    "f": "Gordon_Fawcett_Hamby_in_the_Daily_News_of_New_York_City,_New_York_on_May_18,_1924,_part_2.jpg",
+    "w": 546,
+    "h": 3583,
+    "lic": "Public domain",
+    "art": "AnonymousUnknown author",
+    "desc": "Gordon Fawcett Hamby in the Daily News of New York City, New York on May 18, 1924, part 2"
+   },
+   {
+    "f": "Castle_of_Aggerhus_(JW_Edy_plate_53).jpg",
+    "w": 2332,
+    "h": 1456,
+    "lic": "Public domain",
+    "art": "John William Edy",
+    "desc": ".mw-parser-output .cot-header-mainspace{background:#F0F2F5;color:inherit}.mw-parser-output .cot-header-other{background:#CCFFCC;color:inherit}@media screen{html"
+   },
+   {
+    "f": "Thomas_Butler_Gunn_Diaries-_Volume_1,_page_44,_October_24-29,_1849.jpg",
+    "w": 2272,
+    "h": 3639,
+    "lic": "Public domain",
+    "art": "Gunn, Thomas Butler, 1826-1903",
+    "desc": "Comments on Alphonse de Lamartine's history of the French Revolution. Transcription: in the afternoon. [25. Thursday through 26. Friday] At work on the tract st"
+   },
+   {
+    "f": "Thomas_Butler_Gunn_Diaries-_Volume_1,_page_60,_December_1-4,_1849.jpg",
+    "w": 2278,
+    "h": 3665,
+    "lic": "Public domain",
+    "art": "Gunn, Thomas Butler, 1826-1903",
+    "desc": "Discusses seeing a burlesque and visiting Joe and the Greatbatch family. Transcription: December. 1. Saturday. Lithographing “Mose [among the Britishers].” In t"
+   },
+   {
+    "f": "Erica_(Thorp)_de_Berry_to_Anne_Allegra_(Longfellow)_Thorp,_6_April_1917_(c12a5395-8d13-47a2-902b-3b60a182b95b).jpg",
+    "w": 1658,
+    "h": 2461,
+    "lic": "Public domain",
+    "art": "Erica (Thorp) de Berry (1890-1943)",
+    "desc": "Manuscript letter Archives Number: 1006/004.006.002-005#011 Friday April 6th Darlingest Mamma, It is so long since I’ve really written you, and just think what "
+   },
+   {
+    "f": "Erica_(Thorp)_de_Berry_to_Anne_Allegra_(Longfellow)_Thorp,_6_April_1917_(a1d41923-0c65-4105-a5a3-60a228c2ec1a).jpg",
+    "w": 1604,
+    "h": 2463,
+    "lic": "Public domain",
+    "art": "Erica (Thorp) de Berry (1890-1943)",
+    "desc": "Manuscript letter Archives Number: 1006/004.006.002-005#011 Friday April 6th Darlingest Mamma, It is so long since I’ve really written you, and just think what "
+   }
+  ]
+ },
+ "xmaspudding-3": {
+  "q": "Plum pudding Victorian",
+  "c": [
+   {
+    "f": "Making_Plum_Pudding_-_McLoughlin_Bros_-_circa_1890s.jpg",
+    "w": 1564,
+    "h": 2228,
+    "lic": "Public domain",
+    "art": "McLoughlin Bros.",
+    "desc": "An illustration of a harried-looking woman, wearing an apron and a mob cap, standing over a large bowl, kneading dough. Three girls of various ages stand around"
+   },
+   {
+    "f": "Silk_Willoughby_church,_East_window_detail_(26367412205).jpg",
+    "w": 1958,
+    "h": 4180,
+    "lic": "CC BY 2.0",
+    "art": "Jules &amp; Jenny from Lincoln, UK",
+    "desc": "The east window is by Christopher Whall, from 1897. The window depicts the central figure of Christ holding the global of world in which are marked the seven st"
+   },
+   {
+    "f": "Silk_Willoughby_church,_East_window_tracery_detail_(26341497876).jpg",
+    "w": 1481,
+    "h": 3630,
+    "lic": "CC BY 2.0",
+    "art": "Jules &amp; Jenny from Lincoln, UK",
+    "desc": "The east window is by Christopher Whall, from 1897. The window depicts the central figure of Christ holding the global of world in which are marked the seven st"
+   },
+   {
+    "f": "Silk_Willoughby_church,_East_Window_detail_(26274887542).jpg",
+    "w": 4272,
+    "h": 2848,
+    "lic": "CC BY 2.0",
+    "art": "Jules &amp; Jenny from Lincoln, UK",
+    "desc": "The east window is by Christopher Whall, from 1897. The window depicts the central figure of Christ holding the global of world in which are marked the seven st"
+   },
+   {
+    "f": "Silk_Willoughby_church,_East_Window_detail_(25764517393).jpg",
+    "w": 4272,
+    "h": 2848,
+    "lic": "CC BY 2.0",
+    "art": "Jules &amp; Jenny from Lincoln, UK",
+    "desc": "The east window is by Christopher Whall, from 1897. The window depicts the central figure of Christ holding the global of world in which are marked the seven st"
+   },
+   {
+    "f": "Silk_Willoughby_church,_East_Window_detail_(25764507633).jpg",
+    "w": 4272,
+    "h": 2848,
+    "lic": "CC BY 2.0",
+    "art": "Jules &amp; Jenny from Lincoln, UK",
+    "desc": "The east window is by Christopher Whall, from 1897. The window depicts the central figure of Christ holding the global of world in which are marked the seven st"
+   },
+   {
+    "f": "Silk_Willoughby_church,_East_Window_detail_(25762408504).jpg",
+    "w": 4272,
+    "h": 2848,
+    "lic": "CC BY 2.0",
+    "art": "Jules &amp; Jenny from Lincoln, UK",
+    "desc": "The east window is by Christopher Whall, from 1897. The window depicts the central figure of Christ holding the global of world in which are marked the seven st"
+   },
+   {
+    "f": "Silk_Willoughby_church,_East_Window_detail_(26367237965).jpg",
+    "w": 4272,
+    "h": 2848,
+    "lic": "CC BY 2.0",
+    "art": "Jules &amp; Jenny from Lincoln, UK",
+    "desc": "The east window is by Christopher Whall, from 1897. The window depicts the central figure of Christ holding the global of world in which are marked the seven st"
+   },
+   {
+    "f": "Silk_Willoughby_church,_East_Window_detail_(25764517673).jpg",
+    "w": 4272,
+    "h": 2848,
+    "lic": "CC BY 2.0",
+    "art": "Jules &amp; Jenny from Lincoln, UK",
+    "desc": "The east window is by Christopher Whall, from 1897. The window depicts the central figure of Christ holding the global of world in which are marked the seven st"
+   },
+   {
+    "f": "Silk_Willoughby_church,_East_Window_detail_(25764505483).jpg",
+    "w": 4272,
+    "h": 2848,
+    "lic": "CC BY 2.0",
+    "art": "Jules &amp; Jenny from Lincoln, UK",
+    "desc": "The east window is by Christopher Whall, from 1897. The window depicts the central figure of Christ holding the global of world in which are marked the seven st"
+   },
+   {
+    "f": "Silk_Willoughby_church,_East_Window_detail_(26341325156).jpg",
+    "w": 4272,
+    "h": 2848,
+    "lic": "CC BY 2.0",
+    "art": "Jules &amp; Jenny from Lincoln, UK",
+    "desc": "The east window is by Christopher Whall, from 1897. The window depicts the central figure of Christ holding the global of world in which are marked the seven st"
+   },
+   {
+    "f": "Silk_Willoughby_church,_East_Window_detail_(25764510073).jpg",
+    "w": 4272,
+    "h": 2848,
+    "lic": "CC BY 2.0",
+    "art": "Jules &amp; Jenny from Lincoln, UK",
+    "desc": "The east window is by Christopher Whall, from 1897. The window depicts the central figure of Christ holding the global of world in which are marked the seven st"
+   }
+  ]
+ },
+ "jansson-0": {
+  "q": "Janssons frestelse",
+  "c": [
+   {
+    "f": "Janssons_frestelse.jpg",
+    "w": 1840,
+    "h": 1158,
+    "lic": "CC BY-SA 3.0",
+    "art": "No machine-readable author provided. Andejons assumed (based on copyright claims",
+    "desc": "Janssons Frestelse. Photographer:Anders Jonsson"
+   },
+   {
+    "f": "Janssons_frestelse_close-up.jpg",
+    "w": 800,
+    "h": 597,
+    "lic": "CC BY 2.0",
+    "art": "erik forsberg from Helsingborg, Sweden",
+    "desc": "Janssons frestelse"
+   },
+   {
+    "f": "Sigurd_Wallén_in_Janssons_frestelse_at_Folkteatern_1914_-_SMV_-_NV039.tif",
+    "w": 5779,
+    "h": 7879,
+    "lic": "Public domain",
+    "art": "Atelier Jaeger",
+    "desc": "Sigurd Wallén in the play Jansson's temptation, Folkteatern 1914. Scanned glass negative"
+   },
+   {
+    "f": "Sigurd_Wallén_in_Janssons_frestelse_at_Folkteatern_1914_-_SMV_-_NV038.tif",
+    "w": 5761,
+    "h": 7884,
+    "lic": "Public domain",
+    "art": "Atelier Jaeger",
+    "desc": "Sigurd Wallén i pjäsen Janssons frestelse, Folkteatern 1914. Skannat glasnegativ"
+   },
+   {
+    "f": "Kinkkukiusaus.jpg",
+    "w": 5021,
+    "h": 3622,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kotivalo",
+    "desc": "\"Ham temptation\", Finnish casserole made with potato julienne, smoked ham, onion and cream. A variation of the Swedish anchovy casserole, \"Jansson's temptation\""
+   },
+   {
+    "f": "Smörgåsbord_foods.jpg",
+    "w": 612,
+    "h": 612,
+    "lic": "CC BY 2.0",
+    "art": "Anders Porter",
+    "desc": "julbord! janssons frestelse, köttbullar, sill, prinskorv och ost!"
+   },
+   {
+    "f": "Julmat.jpg",
+    "w": 1836,
+    "h": 2448,
+    "lic": "CC BY-SA 3.0",
+    "art": "Anna M Johansson (SLU)",
+    "desc": "Svensk julmat: janssons frestelse, ägghalvor med rom, köttbullar, grönkål, rödbetssallad, skinka"
+   },
+   {
+    "f": "Julbord.jpg",
+    "w": 2304,
+    "h": 930,
+    "lic": "CC BY-SA 3.0",
+    "art": "No machine-readable author provided. Andejons assumed (based on copyright claims",
+    "desc": "Julbord with several traditional Swedish dishes"
+   },
+   {
+    "f": "Privat_julbord.JPG",
+    "w": 3561,
+    "h": 1947,
+    "lic": "CC0",
+    "art": "This image was produced by me, David Castor (user:dcastor). The pictures I submi",
+    "desc": "Swedish Christmas smörgåsbord in a home setting."
+   }
+  ]
+ },
+ "jansson-1": {
+  "q": "Julbord",
+  "c": [
+   {
+    "f": "Julbord_1990b.jpg",
+    "w": 1196,
+    "h": 1626,
+    "lic": "CC BY-SA 3.0",
+    "art": "Holger.Ellgaard",
+    "desc": "Julbord på \"Gustavsberg VII\" 1990"
+   },
+   {
+    "f": "Swedish_buffet-Smörgåsbord-01.jpg",
+    "w": 1632,
+    "h": 1224,
+    "lic": "CC BY-SA 2.0",
+    "art": "by bigmick",
+    "desc": "smörgåsbord), Swedish buffet"
+   },
+   {
+    "f": "Smörgåsbord.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY 2.0",
+    "art": "Jordan Klein from San Francisco, United States",
+    "desc": "Smörgåsbord, Swedish buffet-style foodPB190026"
+   },
+   {
+    "f": "Julbord_sill.jpg",
+    "w": 1590,
+    "h": 1193,
+    "lic": "CC BY-SA 2.5",
+    "art": "Udo Schröter",
+    "desc": "swedish Christmas food, diffrent kinds of herring"
+   },
+   {
+    "f": "Julbord_1990a.jpg",
+    "w": 1786,
+    "h": 1148,
+    "lic": "CC BY-SA 3.0",
+    "art": "Holger.Ellgaard",
+    "desc": "Julbord på \"Gustavsberg VII\" 1990"
+   },
+   {
+    "f": "Julbord_1990b_(cropped).jpg",
+    "w": 1196,
+    "h": 1263,
+    "lic": "CC BY-SA 3.0",
+    "art": "Holger.Ellgaard",
+    "desc": "Svenska: Julbord på \"Gustavsberg VII\" 1990"
+   },
+   {
+    "f": "Smörgåsbord_foods.jpg",
+    "w": 612,
+    "h": 612,
+    "lic": "CC BY 2.0",
+    "art": "Anders Porter",
+    "desc": "julbord! janssons frestelse, köttbullar, sill, prinskorv och ost!"
+   },
+   {
+    "f": "Swedish_buffet-Smörgåsbord-02.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 2.0",
+    "art": "by freddie boy",
+    "desc": "smörgåsbord), Swedish buffet"
+   },
+   {
+    "f": "Julbord.jpg",
+    "w": 2304,
+    "h": 930,
+    "lic": "CC BY-SA 3.0",
+    "art": "No machine-readable author provided. Andejons assumed (based on copyright claims",
+    "desc": "Julbord with several traditional Swedish dishes"
+   },
+   {
+    "f": "Swedish_buffet-Smörgåsbord-01_(cropped).jpg",
+    "w": 1312,
+    "h": 1182,
+    "lic": "CC BY-SA 2.0",
+    "art": "by bigmick",
+    "desc": "smörgåsbord), Swedish buffet"
+   },
+   {
+    "f": "Privat_julbord.JPG",
+    "w": 3561,
+    "h": 1947,
+    "lic": "CC0",
+    "art": "This image was produced by me, David Castor (user:dcastor). The pictures I submi",
+    "desc": "Swedish Christmas smörgåsbord in a home setting."
+   },
+   {
+    "f": "Smörgåsbord_Grand_Hotel_Stockholm_2009.jpg",
+    "w": 1360,
+    "h": 2048,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sloggi",
+    "desc": "Smörgåsbord Grand Hotel Stockholm 2009"
+   }
+  ]
+ },
+ "jansson-2": {
+  "q": "Ansjovis sprats tin",
+  "c": [
+   {
+    "f": "På_restaurant_Skandinavien.jpg",
+    "w": 2586,
+    "h": 1968,
+    "lic": "Public domain",
+    "art": "Edvard Forsström",
+    "desc": "The king and the crown prince are served Thornes tinned sprats. Waiter is prime minister Boström and minister for foreign affairs Douglas. The crown prince says"
+   }
+  ]
+ },
+ "jansson-3": {
+  "q": "Stockholm Christmas market",
+  "c": [
+   {
+    "f": "Skansen_ca_1950.jpg",
+    "w": 964,
+    "h": 593,
+    "lic": "Public domain",
+    "art": "Unknown authorUnknown author",
+    "desc": "Skansen. Seglora kyrka. Omkring 1950."
+   },
+   {
+    "f": "Christmas_market_in_Stockholm_Old_Town_(4206886224).jpg",
+    "w": 1000,
+    "h": 667,
+    "lic": "CC BY 2.0",
+    "art": "Michael Caven from Stockholm, Sweden",
+    "desc": "Traditional Christmas market in Stockholm Old Town, Sweden. Today it was quite cold outside (-10C) and snowy."
+   },
+   {
+    "f": "Christmas_market_at_Stortorget_in_Stockholm,_Uppland,_Sweden_(8251399571).jpg",
+    "w": 900,
+    "h": 604,
+    "lic": "Public domain",
+    "art": "Swedish National Heritage Board from Sweden",
+    "desc": "Christmas market at Stortorget (the Main Square) in the Old Town in Stockholm. To the right is Börshuset (the Stock exchange building) from the 1770s, currently"
+   },
+   {
+    "f": "52a_Market_Street,_Hoylake.jpg",
+    "w": 4250,
+    "h": 3395,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rodhullandemu",
+    "desc": "Grade II listed former Bank of Liverpool, Martins &amp; Barclays, now a cafe, on Market Street, Hoylake."
+   },
+   {
+    "f": "Crosswalk_of_Market_at_Third,_San_Francisco.jpg",
+    "w": 7241,
+    "h": 4538,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dllu",
+    "desc": "Pedestrian crossing on Market Street at Third Street, San Francisco, as seen from One Kearny St."
+   },
+   {
+    "f": "128_Balconies_of_1390_Market_Street,_San_Francisco.jpg",
+    "w": 6025,
+    "h": 3802,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dllu",
+    "desc": "Apartments of Fox Plaza at 1390 Market Street, San Francisco"
+   },
+   {
+    "f": "Christmas_Market_in_Old_Town_(5285604343).jpg",
+    "w": 900,
+    "h": 600,
+    "lic": "CC BY 2.0",
+    "art": "Michael Caven from Stockholm, Sweden",
+    "desc": "Christmas Market in Old Town in Stockholm, Sweden. \"Julmarknad i Gamla Stan\""
+   },
+   {
+    "f": "3_-_9_Market_Street,_Birkenhead.jpg",
+    "w": 4829,
+    "h": 3319,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rodhullandemu",
+    "desc": "View of the corner of Chester Street (to left) and Market Street with the Grade II listed group of shop incorporating the former Albion Hotel. c1837, by Edward "
+   },
+   {
+    "f": "Stockholm_by_night_2008b.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 3.0",
+    "art": "Holger.Ellgaard",
+    "desc": "Julmarknad i Kungsträdgården, Stockholm"
+   },
+   {
+    "f": "Gamla_Stockholm_1882_s31_Fig21.jpg",
+    "w": 1239,
+    "h": 1571,
+    "lic": "Public domain",
+    "art": "Wilh. Dahlbom.",
+    "desc": "Illustration on p. 31 of the 1882 book \"Gamla Stockholm\" (in Swedish), showing Christmas market booths on Stortorget square."
+   },
+   {
+    "f": "Skansen151.jpg",
+    "w": 3888,
+    "h": 2592,
+    "lic": "Public domain",
+    "art": "AleWi",
+    "desc": "Skansen in Stockholm, Sweden at National Day of Sweden. This file was uploaded with Commonist."
+   },
+   {
+    "f": "56_-_66_Market_Street,_Birkenhead.jpg",
+    "w": 8895,
+    "h": 3109,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rodhullandemu",
+    "desc": "Panorama of Grade II listed row of six shops and a pub dating to c. 1850. Stitch of two images."
+   }
+  ]
+ },
+ "kutia-0": {
+  "q": "Kutia",
+  "c": [
+   {
+    "f": "Kutia_kondh_woman_3.jpg",
+    "w": 2967,
+    "h": 2278,
+    "lic": "CC BY-SA 4.0",
+    "art": "PICQ, background blur by Samsara",
+    "desc": "An ethnic Adivasi woman from the Kutia Khond tribal group in Orissa, India."
+   },
+   {
+    "f": "Kutia_in_traditional_ukrainian_bowl_2023.jpg",
+    "w": 2400,
+    "h": 1600,
+    "lic": "CC BY-SA 4.0",
+    "art": "Віщун",
+    "desc": "Kutia, a traditional dish for Ukrainian Christmas"
+   },
+   {
+    "f": "Kutia_kondh_woman.JPG",
+    "w": 2967,
+    "h": 2278,
+    "lic": "CC BY-SA 4.0",
+    "art": "PICQ",
+    "desc": "An ethnic Adivasi from the Kutia Kondh tribal group in Orissa, India."
+   },
+   {
+    "f": "Kutia_Natalii.jpg",
+    "w": 1240,
+    "h": 1175,
+    "lic": "CC BY-SA 4.0",
+    "art": "Aw58",
+    "desc": "Kutia Natalii"
+   },
+   {
+    "f": "Ukrainian_Orthodox_Christmas_in_Poland_-_Kutia_-_Didukh.JPG",
+    "w": 1024,
+    "h": 739,
+    "lic": "CC BY-SA 4.0",
+    "art": "Janbies",
+    "desc": "Orthodox Christmas in Poland"
+   },
+   {
+    "f": "Holy_Eve_cooking._Kutia.jpg",
+    "w": 900,
+    "h": 602,
+    "lic": "CC BY 2.0",
+    "art": "https://www.flickr.com/photos/mandarina94/6653606379",
+    "desc": "In Ukraine we celebrate Christmas on 7th January, and before it ve have Holy Eve. This is Kutia - traditional sish which everyone cooks on Holy Eve. It is sweet"
+   },
+   {
+    "f": "20240113_Kutia.jpg",
+    "w": 2296,
+    "h": 4080,
+    "lic": "CC0",
+    "art": "Rakoon",
+    "desc": "Kutia"
+   },
+   {
+    "f": "20240107_093214_Kutia.jpg",
+    "w": 2717,
+    "h": 2151,
+    "lic": "CC0",
+    "art": "Rakoon",
+    "desc": "Kutia"
+   },
+   {
+    "f": "Kutia.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adam Sulich",
+    "desc": "This photo has been taken in the country: Poland"
+   },
+   {
+    "f": "Kutya.jpg",
+    "w": 800,
+    "h": 600,
+    "lic": "Public domain",
+    "art": "Oleh Petriv (talk · contribs)",
+    "desc": "Kutya - traditional ukrainian Christmas food Kutya is also traditional funeral food in Russia."
+   },
+   {
+    "f": "Украинская_кутя.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ростислав Александрович Луценко",
+    "desc": "Кутя которую делают в Украине"
+   },
+   {
+    "f": "Кутя.jpg",
+    "w": 4288,
+    "h": 1992,
+    "lic": "CC BY-SA 3.0",
+    "art": "Оля Гренюх",
+    "desc": "Презентація тонни куті на Різдвяному ярмарку у Львові 2013"
+   }
+  ]
+ },
+ "kutia-1": {
+  "q": "Sviata Vecheria",
+  "c": []
+ },
+ "kutia-2": {
+  "q": "Didukh",
+  "c": [
+   {
+    "f": "Didukh_in_Ealing_Picturehouse_Cinema_(01).jpg",
+    "w": 3013,
+    "h": 4477,
+    "lic": "CC BY-SA 4.0",
+    "art": "Doyle of London",
+    "desc": "A didukh created for Christmas by Ukrainians living in the Ealing area of West London, on display in the Ealing Picturehouse Cinema."
+   },
+   {
+    "f": "Didukh_in_Ealing_Picturehouse_Cinema_(02).jpg",
+    "w": 3130,
+    "h": 4545,
+    "lic": "CC BY-SA 4.0",
+    "art": "Doyle of London",
+    "desc": "A didukh created for Christmas by Ukrainians living in the Ealing area of West London, on display in the Ealing Picturehouse Cinema."
+   },
+   {
+    "f": "Didukh.jpg",
+    "w": 768,
+    "h": 1024,
+    "lic": "CC BY-SA 2.0",
+    "art": "Bo&amp;Ko",
+    "desc": "Ukrainian didukh with straw flowers."
+   },
+   {
+    "f": "Дідух.jpg",
+    "w": 720,
+    "h": 960,
+    "lic": "CC BY-SA 4.0",
+    "art": "Larisa Yushchenko",
+    "desc": "Дідух Бершадський"
+   },
+   {
+    "f": "Дідух_на_покуті.jpg",
+    "w": 1884,
+    "h": 4080,
+    "lic": "CC BY 4.0",
+    "art": "Berser25",
+    "desc": "Дідух на покуті"
+   },
+   {
+    "f": "Тернопіль_-_Театральний_майдан_-_Дідух_-_08018022.jpg",
+    "w": 1500,
+    "h": 2000,
+    "lic": "CC BY 4.0",
+    "art": "Микола Василечко",
+    "desc": "Дідух на Театральному майдані в Тернополі."
+   },
+   {
+    "f": "DIDUKH_Viktor_(UKR,M8)_IMG_6035_(36407412194).jpg",
+    "w": 3456,
+    "h": 5184,
+    "lic": "CC BY 2.0",
+    "art": "Gaël Marziou from Grenoble, France",
+    "desc": "DIDUKH Viktor (UKR,M8) IMG_6035"
+   },
+   {
+    "f": "DIDUKH_Viktor_(UKR,M8)_IMG_6032_(37073059592).jpg",
+    "w": 3456,
+    "h": 5184,
+    "lic": "CC BY 2.0",
+    "art": "Gaël Marziou from Grenoble, France",
+    "desc": "DIDUKH Viktor (UKR,M8) IMG_6032"
+   },
+   {
+    "f": "DIDUKH_Viktor_(UKR,M8)_IMG_6039_(37054577056).jpg",
+    "w": 3456,
+    "h": 5184,
+    "lic": "CC BY 2.0",
+    "art": "Gaël Marziou from Grenoble, France",
+    "desc": "DIDUKH Viktor (UKR,M8) IMG_6039"
+   },
+   {
+    "f": "Український_традиційний_Дідух-оберіг_-_Ukrainian_traditional_Didukh-amulet.jpg",
+    "w": 1800,
+    "h": 1441,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ifen Igor",
+    "desc": "Didukh resembles a tree. It has four tiers, each of which is a symbol of one season. On each tier there are three branches that symbolize the months of the year"
+   },
+   {
+    "f": "DIDUKH_Viktor_(UKR,M8)_IMG_6040_(37072949232).jpg",
+    "w": 3456,
+    "h": 5184,
+    "lic": "CC BY 2.0",
+    "art": "Gaël Marziou from Grenoble, France",
+    "desc": "DIDUKH Viktor (UKR,M8) IMG_6040"
+   },
+   {
+    "f": "DIDUKH_Viktor_(UKR,M8)_IMG_6059_(37102131601).jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY 2.0",
+    "art": "Gaël Marziou from Grenoble, France",
+    "desc": "DIDUKH Viktor (UKR,M8) IMG_6059"
+   }
+  ]
+ },
+ "kutia-3": {
+  "q": "Poppy seeds",
+  "c": [
+   {
+    "f": "Poppy_seeds.jpg",
+    "w": 1280,
+    "h": 959,
+    "lic": "Public domain",
+    "art": "Odedr",
+    "desc": "Opium poppy (Papaver somniferum) seeds. Poppy seeds, used to make poppyseed oil. Bulk poppy seeds, black."
+   },
+   {
+    "f": "Poppy_seeds_for_sale_in_West_Bengal,_India.jpg",
+    "w": 3052,
+    "h": 1936,
+    "lic": "CC BY-SA 4.0",
+    "art": "Billjones94",
+    "desc": "Poppy seeds for sale in West Bengal, India."
+   },
+   {
+    "f": "Poppy_seed_2025.jpg",
+    "w": 3686,
+    "h": 2455,
+    "lic": "CC BY-SA 4.0",
+    "art": "ThomasLendt",
+    "desc": "Mohnsamen Nahaufnahme"
+   },
+   {
+    "f": "Poppy_seeds_close_up.jpeg",
+    "w": 1698,
+    "h": 1358,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sanjay_ach",
+    "desc": "Close up of Poppy seeds used in Indian cooking."
+   },
+   {
+    "f": "Poppy_seeds_2.jpg",
+    "w": 3550,
+    "h": 2096,
+    "lic": "CC BY 3.0",
+    "art": "Thomas Bresson",
+    "desc": "This file was uploaded with Commonist. Graines de pavot somnifère (Papaver somniferum) : à gauche : photo prise avec le P7100 en position \"macro\" au centre : ph"
+   },
+   {
+    "f": "Poppy_seeds_1.jpg",
+    "w": 3635,
+    "h": 2096,
+    "lic": "CC BY 3.0",
+    "art": "Thomas Bresson",
+    "desc": "This file was uploaded with Commonist. Graines de pavot somnifère (Papaver somniferum) : à gauche : photo prise avec le P7100 en position \"macro\" au centre : ph"
+   },
+   {
+    "f": "Poppy_seeds_0.jpg",
+    "w": 2976,
+    "h": 1684,
+    "lic": "CC BY 3.0",
+    "art": "Thomas Bresson",
+    "desc": "This file was uploaded with Commonist. Graines de pavot somnifère (Papaver somniferum) : à gauche : photo prise avec le P7100 en position \"macro\" au centre : ph"
+   },
+   {
+    "f": "Poppy-seeds.jpg",
+    "w": 1752,
+    "h": 1168,
+    "lic": "CC BY-SA 3.0",
+    "art": "Sanjay Acharya",
+    "desc": "White poppy seeds used for culinary purposes."
+   },
+   {
+    "f": "Poppy_Seeds_from_Gallipoli_&_France_-_1923_(16984924248).jpg",
+    "w": 25679,
+    "h": 3910,
+    "lic": "CC BY-SA 2.0",
+    "art": "Archives New Zealand from New Zealand",
+    "desc": "The international symbol of remembrance, immortalised in verse by John McCrae’s ‘In Flanders Fields’, the red poppy sprung from earth at Gallipoli and France ag"
+   },
+   {
+    "f": "Production_of_poppy_seeds,_2023.png",
+    "w": 3400,
+    "h": 2400,
+    "lic": "CC BY 4.0",
+    "art": "Our World in Data",
+    "desc": "Global map of countries by poppy seed production, 2023"
+   },
+   {
+    "f": "Poppy_seed_5_of_10.jpg",
+    "w": 2160,
+    "h": 3840,
+    "lic": "CC BY-SA 4.0",
+    "art": "Carol Fenijn",
+    "desc": "Poppy seed"
+   },
+   {
+    "f": "Poppy_seed_6_of_10.jpg",
+    "w": 2160,
+    "h": 3840,
+    "lic": "CC BY-SA 4.0",
+    "art": "Carol Fenijn",
+    "desc": "Poppy seed"
+   }
+  ]
+ },
+ "tamales-0": {
+  "q": "Tamales Mexico",
+  "c": [
+   {
+    "f": "Tamales_Mexicanos_sweet_corn_tamales_05.jpg",
+    "w": 3096,
+    "h": 4128,
+    "lic": "CC BY-SA 4.0",
+    "art": "Usernet123u",
+    "desc": "Tamales Mexicanos sweet corn tamales made with young corn and milk"
+   },
+   {
+    "f": "Tamales_Mexicanos_sweet_corn_tamales_03.jpg",
+    "w": 4128,
+    "h": 3096,
+    "lic": "CC BY-SA 4.0",
+    "art": "Usernet123u",
+    "desc": "Tamales Mexicanos sweet corn tamales made with young corn and milk"
+   },
+   {
+    "f": "Tamales_Mexicanos_sweet_corn_tamales_06.jpg",
+    "w": 4128,
+    "h": 3096,
+    "lic": "CC BY-SA 4.0",
+    "art": "Usernet123u",
+    "desc": "Tamales Mexicanos sweet corn tamales made with young corn and milk"
+   },
+   {
+    "f": "Tamales_Mexicanos_sweet_corn_tamales_02.jpg",
+    "w": 3096,
+    "h": 4128,
+    "lic": "CC BY-SA 4.0",
+    "art": "Usernet123u",
+    "desc": "Tamales Mexicanos sweet corn tamales made with young corn and milk"
+   },
+   {
+    "f": "Tamales_Mexicanos_sweet_corn_tamales_01.jpg",
+    "w": 3096,
+    "h": 4128,
+    "lic": "CC BY-SA 4.0",
+    "art": "Usernet123u",
+    "desc": "Tamales Mexicanos sweet corn tamales made with young corn and milk"
+   },
+   {
+    "f": "Tamales_Mexicanos_sweet_corn_tamales_04.jpg",
+    "w": 4128,
+    "h": 3096,
+    "lic": "CC BY-SA 4.0",
+    "art": "Usernet123u",
+    "desc": "Tamales Mexicanos sweet corn tamales made with young corn and milk"
+   },
+   {
+    "f": "Tamales_norteños_con_salsa.jpg",
+    "w": 3803,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Alejandra Mendoza Santillan",
+    "desc": "Tamales"
+   },
+   {
+    "f": "Tamales_norteños.jpg",
+    "w": 1440,
+    "h": 810,
+    "lic": "CC BY-SA 4.0",
+    "art": "NachtBel",
+    "desc": "Unos tamalitos norteños en la olla, en una calle de Reynosa, México"
+   },
+   {
+    "f": "Tamales_de_frijol.JPG",
+    "w": 3240,
+    "h": 4320,
+    "lic": "CC BY-SA 3.0",
+    "art": "GABIEGUIN",
+    "desc": "tamales de frijol en San Pedro Atocpan, Distrito Federal, México"
+   },
+   {
+    "f": "People_buying_tamales_in_Mexico.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Cesces2010",
+    "desc": "People buying tamales in Mexico's city"
+   },
+   {
+    "f": "Tamales_calientitos.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nancy Denisse Mendoza Quintana",
+    "desc": "Olla de tamales calientes"
+   },
+   {
+    "f": "Tamales_oaxaqueños,_Mazatlán,_27_de_marzo_de_2023_04.jpg",
+    "w": 3744,
+    "h": 2322,
+    "lic": "CC0",
+    "art": "El Nuevo Doge",
+    "desc": "Dish: Oaxacan tamales. Location: Mazatlán. Date: March 27, 2023."
+   }
+  ]
+ },
+ "tamales-1": {
+  "q": "Tamalada",
+  "c": [
+   {
+    "f": "2ndQtrBBLatinoCityLunch001_(20164100279).jpg",
+    "w": 960,
+    "h": 720,
+    "lic": "CC BY 2.0",
+    "art": "Seattle.gov from Seattle",
+    "desc": "2ndQtrBBLatinoCityLunch001"
+   },
+   {
+    "f": "2ndQtrBBLatinoCityLunch010_(19729794513).jpg",
+    "w": 960,
+    "h": 720,
+    "lic": "CC BY 2.0",
+    "art": "Seattle.gov from Seattle",
+    "desc": "2ndQtrBBLatinoCityLunch010"
+   },
+   {
+    "f": "2ndQtrBBLatinoCityLunch004_(19729795223).jpg",
+    "w": 960,
+    "h": 720,
+    "lic": "CC BY 2.0",
+    "art": "Seattle.gov from Seattle",
+    "desc": "2ndQtrBBLatinoCityLunch004"
+   },
+   {
+    "f": "2ndQtrBBLatinoCityLunch006_(20164099689).jpg",
+    "w": 960,
+    "h": 720,
+    "lic": "CC BY 2.0",
+    "art": "Seattle.gov from Seattle",
+    "desc": "2ndQtrBBLatinoCityLunch006"
+   },
+   {
+    "f": "2ndQtrBBLatinoCityLunch003_(19729795353).jpg",
+    "w": 720,
+    "h": 960,
+    "lic": "CC BY 2.0",
+    "art": "Seattle.gov from Seattle",
+    "desc": "2ndQtrBBLatinoCityLunch003"
+   },
+   {
+    "f": "2ndQtrBBLatinoCityLunch005_(19728081984).jpg",
+    "w": 960,
+    "h": 720,
+    "lic": "CC BY 2.0",
+    "art": "Seattle.gov from Seattle",
+    "desc": "2ndQtrBBLatinoCityLunch005"
+   },
+   {
+    "f": "2ndQtrBBLatinoCityLunch011_(20350743895).jpg",
+    "w": 960,
+    "h": 720,
+    "lic": "CC BY 2.0",
+    "art": "Seattle.gov from Seattle",
+    "desc": "2ndQtrBBLatinoCityLunch011"
+   },
+   {
+    "f": "2ndQtrBBLatinoCityLunch009_(20164099369).jpg",
+    "w": 720,
+    "h": 960,
+    "lic": "CC BY 2.0",
+    "art": "Seattle.gov from Seattle",
+    "desc": "2ndQtrBBLatinoCityLunch009"
+   },
+   {
+    "f": "2ndQtrBBLatinoCityLunch008_(19729794713).jpg",
+    "w": 960,
+    "h": 789,
+    "lic": "CC BY 2.0",
+    "art": "Seattle.gov from Seattle",
+    "desc": "2ndQtrBBLatinoCityLunch008"
+   },
+   {
+    "f": "2ndQtrBBLatinoCityLunch015_(20164098389).jpg",
+    "w": 720,
+    "h": 960,
+    "lic": "CC BY 2.0",
+    "art": "Seattle.gov from Seattle",
+    "desc": "2ndQtrBBLatinoCityLunch015"
+   },
+   {
+    "f": "2ndQtrBBLatinoCityLunch014_(20342250092).jpg",
+    "w": 720,
+    "h": 960,
+    "lic": "CC BY 2.0",
+    "art": "Seattle.gov from Seattle",
+    "desc": "2ndQtrBBLatinoCityLunch014"
+   },
+   {
+    "f": "2ndQtrBBLatinoCityLunch007_(20162731438).jpg",
+    "w": 960,
+    "h": 720,
+    "lic": "CC BY 2.0",
+    "art": "Seattle.gov from Seattle",
+    "desc": "2ndQtrBBLatinoCityLunch007"
+   }
+  ]
+ },
+ "tamales-2": {
+  "q": "Corn husks tamales",
+  "c": [
+   {
+    "f": "Tamales_Mexicanos_sweet_corn_tamales_01.jpg",
+    "w": 3096,
+    "h": 4128,
+    "lic": "CC BY-SA 4.0",
+    "art": "Usernet123u",
+    "desc": "Tamales Mexicanos sweet corn tamales made with young corn and milk"
+   },
+   {
+    "f": "HusksSPAtocpan.JPG",
+    "w": 3872,
+    "h": 2592,
+    "lic": "CC BY-SA 3.0",
+    "art": "AlexandLeigh",
+    "desc": "dried corn husks for tamales for sale in San Pedro Atocpan, Milpa Alta, Mexico City"
+   },
+   {
+    "f": "Tamale_Oaxaqueño.jpg",
+    "w": 1840,
+    "h": 1404,
+    "lic": "CC BY-SA 3.0",
+    "art": "Nsaum75",
+    "desc": "Photo of wrapped and unwrapped Tamales Oaxaqueños. The tamales consists of masa, chicken and mole negro, wrapped in plantain leaves. Taken in Oaxaca, Mexico."
+   },
+   {
+    "f": "Tamales_wrapping-PICT0030.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jose Huwaidi",
+    "desc": "A lady cuts leaves that will later be used to wrap Tamales"
+   },
+   {
+    "f": "Tamale,_Mercado_Municipal,_Oxkutzcab,_Mexico_2021.jpg",
+    "w": 3667,
+    "h": 2641,
+    "lic": "CC BY 2.0",
+    "art": "Sharon Hahn Darlin",
+    "desc": "Oxkutzkab, Yucatan, Mexico"
+   },
+   {
+    "f": "Tamale_torta_sandwich.jpg",
+    "w": 2830,
+    "h": 2830,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jj saezdeo",
+    "desc": "This photo has been taken in the country: Mexico"
+   },
+   {
+    "f": "Pork_tamale_-_May_2024_-_Sarah_Stierch_01.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY 4.0",
+    "art": "Missvain",
+    "desc": "Pork tamale at the 2024 Cinco de Mayo Festival in Sonoma, California"
+   },
+   {
+    "f": "Tamale,_Mercado_Municipal,_Oxkutzcab,_Yucatan,_Mexico.jpg",
+    "w": 3657,
+    "h": 2591,
+    "lic": "CC BY 2.0",
+    "art": "Sharon Hahn Darlin",
+    "desc": "Oxkutzkab, Yucatan, Mexico"
+   },
+   {
+    "f": "Pork_tamale_-_May_2024_-_Sarah_Stierch.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY 4.0",
+    "art": "Missvain",
+    "desc": "Pork tamale at the 2024 Cinco de Mayo Festival in Sonoma, California"
+   },
+   {
+    "f": "Xoco_triangular_en_hoja_de_caballero.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Koffermejia",
+    "desc": "Xocos, tamal de pura masa para acompañar el mole."
+   },
+   {
+    "f": "Tamales_norteños.jpg",
+    "w": 1440,
+    "h": 810,
+    "lic": "CC BY-SA 4.0",
+    "art": "NachtBel",
+    "desc": "Unos tamalitos norteños en la olla, en una calle de Reynosa, México"
+   },
+   {
+    "f": "Tamales_Mexicanos_sweet_corn_tamales_05.jpg",
+    "w": 3096,
+    "h": 4128,
+    "lic": "CC BY-SA 4.0",
+    "art": "Usernet123u",
+    "desc": "Tamales Mexicanos sweet corn tamales made with young corn and milk"
+   }
+  ]
+ },
+ "tamales-3": {
+  "q": "Las Posadas",
+  "c": [
+   {
+    "f": "Las_Posadas_Pinata.jpg",
+    "w": 2802,
+    "h": 4305,
+    "lic": "CC BY-SA 3.0",
+    "art": "Nsaum75 at en.wikipedia",
+    "desc": "Children in Oaxaca, Mexico celebrate Las Posadas by breaking a Piñata."
+   },
+   {
+    "f": "CAMAC_-_Las_Posadas_(30637348423).jpg",
+    "w": 5290,
+    "h": 3527,
+    "lic": "CC BY 2.0",
+    "art": "Memorial Student Center Texas A&amp;M University",
+    "desc": "CAMAC - Las Posadas"
+   },
+   {
+    "f": "Arcángel_san_Gabriel,_Iglesia_de_la_Asunción_(Martín_Muñoz_de_las_Posadas).jpg",
+    "w": 2878,
+    "h": 3837,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jl FilpoC",
+    "desc": "Pintura mural en el antiguo atrio de la iglesia, finales del siglo XIII."
+   },
+   {
+    "f": "CAMAC_-_Las_Posadas_(31445385225).jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY 2.0",
+    "art": "Memorial Student Center Texas A&amp;M University",
+    "desc": "CAMAC - Las Posadas"
+   },
+   {
+    "f": "Ayuntamiento_Santo_Domingo_de_las_Posadas_Avila_01_by_Lou_02.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Lourdes Cardenal",
+    "desc": "Casa Consistorial del municipio de Santo Domingo de las Posadas en la provincia de Ávila, España"
+   },
+   {
+    "f": "Ayuntamiento_Santo_Domingo_de_las_Posadas_Avila_01_by_Lou_01.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Lourdes Cardenal",
+    "desc": "Casa Consistorial del municipio de Santo Domingo de las Posadas en la provincia de Ávila, España"
+   },
+   {
+    "f": "Posada_de_las_Ánimas,_Ronda.jpg",
+    "w": 3247,
+    "h": 2113,
+    "lic": "CC BY-SA 4.0",
+    "art": "Tyk",
+    "desc": "Posada de las Ánimas, Ronda"
+   },
+   {
+    "f": "Posadas_Mexicanas_II.jpg",
+    "w": 4000,
+    "h": 6000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Christian Enrique Ayala Nava",
+    "desc": "Las posadas mexicanas son una celebración de los mexicanos en la que la gente se reúne en un sentido religioso y festivo para rememorar el peregrinaje de la vir"
+   },
+   {
+    "f": "Karte_Gemeinde_Martín_Muñoz_de_las_Posadas_2022.png",
+    "w": 4000,
+    "h": 3425,
+    "lic": "CC BY-SA 3.0",
+    "art": "Tschubby",
+    "desc": "Gemeinde Martín Muñoz de las Posadas"
+   },
+   {
+    "f": "Karte_Gemeinde_Santo_Domingo_de_las_Posadas_2022.png",
+    "w": 4000,
+    "h": 4090,
+    "lic": "CC BY-SA 3.0",
+    "art": "Tschubby",
+    "desc": "Gemeinde Santo Domingo de las Posadas"
+   },
+   {
+    "f": "Martín_Muñoz_de_las_Posadas_-_Iglesia_de_Ntra._Sra._de_la_Asunción.jpg",
+    "w": 4608,
+    "h": 2592,
+    "lic": "CC BY 4.0",
+    "art": "Borjaanimal",
+    "desc": "Iglesia de Nuestra Señora de la Asunción en Martín Muñoz de las Posadas"
+   },
+   {
+    "f": "«Martín_Muñoz_de_las_Posadas»_-_panoramio.jpg",
+    "w": 4752,
+    "h": 3168,
+    "lic": "CC BY 3.0",
+    "art": "DnTrotaMundos ☮",
+    "desc": "«Martín Muñoz de las Posadas»"
+   }
+  ]
+ },
+ "lechon-0": {
+  "q": "Lechon",
+  "c": [
+   {
+    "f": "Contre-jour_photograph_of_a_standing_piglet_at_sunset_with_colorful_sky_in_Don_Det_Laos.jpg",
+    "w": 3863,
+    "h": 3639,
+    "lic": "CC BY-SA 4.0",
+    "art": "Basile Morin",
+    "desc": "Contre-jour photograph of a standing piglet (Sus domesticus juvenile) at sunset under a colorful sky, in the dry paddy fields of the countryside of Don Det, Si "
+   },
+   {
+    "f": "Lechon_Baboy_sa_Sugbo_Mercado.jpg",
+    "w": 1280,
+    "h": 722,
+    "lic": "CC BY 4.0",
+    "art": "IndayLiburan",
+    "desc": "Lechon Baboy at Sugbo Mercado is one of the most popular dishes. It is a whole roasted pig, seasoned with special spices and cooked until the skin is crispy and"
+   },
+   {
+    "f": "Lechón,_Zaragoza,_España,_2015-09-29,_JD_13.jpg",
+    "w": 5312,
+    "h": 2988,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jaime Calatayud",
+    "desc": "Lechón, Zaragoza, Spain"
+   },
+   {
+    "f": "Lechon_(restaurant),_Portland,_Oregon,_2020_-_2.jpg",
+    "w": 5312,
+    "h": 2988,
+    "lic": "CC BY-SA 4.0",
+    "art": "Another Believer",
+    "desc": "Lechon (restaurant), Portland, Oregon, 2020"
+   },
+   {
+    "f": "Lechon_Baboy_sa_Sugbo_Mercado_1.jpg",
+    "w": 1280,
+    "h": 722,
+    "lic": "CC BY 4.0",
+    "art": "IndayLiburan",
+    "desc": "Lechon Baboy sa Sugbo Mercado is one of the standout dishes at the market, showcasing the best of Cebu’s culinary heritage. This iconic Filipino dish features a"
+   },
+   {
+    "f": "Lechon_Baboy_(47769441072).jpg",
+    "w": 768,
+    "h": 1024,
+    "lic": "CC BY 2.0",
+    "art": "David Stanley from Nanaimo, Canada",
+    "desc": "Crispy roast pork on a spit (lechon baboy) is the specialty at Mila's Lechon in Quezon City, Manila, the Philippines."
+   },
+   {
+    "f": "Filipino_(Visayan)_lechon,_with_white_rice_02.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC0",
+    "art": "Obsidian Soul",
+    "desc": "Filipino (Visayan) lechon is usually eaten with white rice"
+   },
+   {
+    "f": "Filipino_(Visayan)_lechon,_with_white_rice_01.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC0",
+    "art": "Obsidian Soul",
+    "desc": "Filipino (Visayan) lechon is usually eaten with white rice"
+   },
+   {
+    "f": "Filipino_(Visayan)_lechon,_with_white_rice_03.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC0",
+    "art": "Obsidian Soul",
+    "desc": "Filipino (Visayan) lechon is usually eaten with white rice"
+   },
+   {
+    "f": "Lechon_Baboy,_June_2025_(1).jpg",
+    "w": 4080,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ralff Nestor Nacor",
+    "desc": "Lechon Baboy, June 2025 (1)"
+   },
+   {
+    "f": "Lechon_Cebu_1.jpg",
+    "w": 1536,
+    "h": 2048,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bim24",
+    "desc": "Lechon Cebu is a famous roasted pig dish known for its crispy skin and flavorful meat, and is one of the local specialties commonly sold in food stalls and eate"
+   },
+   {
+    "f": "Lechon_Baboy,_June_2025_(2).jpg",
+    "w": 4080,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ralff Nestor Nacor",
+    "desc": "Lechon Baboy, June 2025 (2)"
+   }
+  ]
+ },
+ "lechon-1": {
+  "q": "Lechon Cebu",
+  "c": [
+   {
+    "f": "Lechon_Cebu_1.jpg",
+    "w": 1536,
+    "h": 2048,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bim24",
+    "desc": "Lechon Cebu is a famous roasted pig dish known for its crispy skin and flavorful meat, and is one of the local specialties commonly sold in food stalls and eate"
+   },
+   {
+    "f": "Lechon_Cebu_2.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bim24",
+    "desc": "Lechon Cebu is a famous roasted pig dish known for its crispy skin and flavorful meat, and is one of the local specialties commonly sold in food stalls and eate"
+   },
+   {
+    "f": "Sacks_of_Charcoal_at_the_Cebu_Lechon_Festival.jpg",
+    "w": 3472,
+    "h": 4640,
+    "lic": "CC BY-SA 4.0",
+    "art": "QueenCityCebu",
+    "desc": "Stacked neatly near an outdoor brick roasting pit, several large white and blue sacks filled with charcoal await use during the preparations for the culinary ev"
+   },
+   {
+    "f": "Lechon_Cebu_(whole)_in_MCIA,_Cebu.jpg",
+    "w": 3588,
+    "h": 2347,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ralffralff",
+    "desc": "Lechon Cebu (whole) in MCIA, Cebu"
+   },
+   {
+    "f": "Official_Sign_for_the_10th_Cebu_Lechon_Festival.jpg",
+    "w": 4624,
+    "h": 2604,
+    "lic": "CC BY-SA 4.0",
+    "art": "RizaCPH",
+    "desc": "Encased within a bold circular frame, an official event sign proudly announces the 10th Cebu Lechon Festival held at The Mactan Newtown. The typography features"
+   },
+   {
+    "f": "Lechon_Cebu_in_MCIA,_Lapu-Lapu_City.jpg",
+    "w": 3919,
+    "h": 3069,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ralffralff",
+    "desc": "Lechon Cebu in MCIA, Lapu-Lapu City"
+   },
+   {
+    "f": "Ayers_Lechon_at_the_Mactan-Cebu_International_Airport_(01)_(2025-03-02).jpg",
+    "w": 4608,
+    "h": 3072,
+    "lic": "CC BY 4.0",
+    "art": "Wide Awake!",
+    "desc": "Ayers Lechon located at the Mactan-Cebu International Airport is located in Lapu-Lapu City."
+   },
+   {
+    "f": "Ayers_Lechon_at_the_Mactan-Cebu_International_Airport_(02)_(2025-03-02).jpg",
+    "w": 4608,
+    "h": 3072,
+    "lic": "CC BY 4.0",
+    "art": "Wide Awake!",
+    "desc": "Ayers Lechon located at the Mactan-Cebu International Airport is located in Lapu-Lapu City."
+   },
+   {
+    "f": "Lechon_sa_Cebu.jpg",
+    "w": 1280,
+    "h": 576,
+    "lic": "CC BY 4.0",
+    "art": "Bim24",
+    "desc": "Lechon sa Cebu is a whole roasted pig cooked slowly over charcoal, resulting in crispy skin and flavorful, tender meat. Unlike other versions, Cebu’s lechon doe"
+   },
+   {
+    "f": "Lechon_De_Cebu.jpg",
+    "w": 2680,
+    "h": 3915,
+    "lic": "CC BY-SA 4.0",
+    "art": "EMMAN A. FORONDA",
+    "desc": "Lechon De Cebu is a young pig stuffed with a secret mix of herbs and spices, skewered on a bamboo pole and roasted whole over hot coals."
+   },
+   {
+    "f": "Lechon_Paksiw_in_Cooking_WOk_at_Talisay,_Cebu.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bjeweld",
+    "desc": "Lechon paksiw in a large cooking pan, prepared at Talisay, Cebu."
+   },
+   {
+    "f": "Talisay_Lechon_Close-up.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bjeweld",
+    "desc": "Traditional Cebuano lechon in Talisay Cebu"
+   }
+  ]
+ },
+ "lechon-2": {
+  "q": "Lechon belly",
+  "c": [
+   {
+    "f": "Lechon_Kawali_-_BRUHA_2024-05-23.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC0",
+    "art": "Andy Li",
+    "desc": "Description on menu: \"Slow cooked pork belly deep fried served with jasmine rice &amp; spiced coconut vinegar\""
+   },
+   {
+    "f": "Pork_Lechon_Belly.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "KDCwrites",
+    "desc": "Pork Lechon Belly is one of the Filipino food being served in several holiday occassions in the Philippines. Mostly, during fiestas, Noche Buena and Media Noche"
+   },
+   {
+    "f": "Lechon_Kawali.jpg",
+    "w": 900,
+    "h": 675,
+    "lic": "CC BY 2.0",
+    "art": "punctuated",
+    "desc": "Filipino food from a Filipino Food Truck in Los Angeles, California Image taken on January 17, 2012"
+   },
+   {
+    "f": "Lechong_Kawali_at_La_Herencia_Comida.jpg",
+    "w": 4608,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ymirazudis",
+    "desc": "The photo highlights a plate of Lechong Kawali, a mouthwatering Filipino dish featuring crispy and succulent deep-fried pork belly."
+   },
+   {
+    "f": "Lechon_Belly_of_the_Philippines.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Micluna",
+    "desc": "An oven roasted pork belly rolled and stuffed with herbs and spices."
+   },
+   {
+    "f": "Lechon_Kawali,_Mar_2024.jpg",
+    "w": 4080,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ralff Nestor Nacor",
+    "desc": "Lechon Kawali, Mar 2024"
+   },
+   {
+    "f": "Lechon_Kawali_Chula_Vista.jpg",
+    "w": 5312,
+    "h": 2988,
+    "lic": "CC BY-SA 4.0",
+    "art": "RightCowLeftCoast",
+    "desc": "Lechon Kawali served at Jochi Resto Grill in Chula Vista"
+   },
+   {
+    "f": "Lechon_Kawali_meal.jpg",
+    "w": 3120,
+    "h": 4160,
+    "lic": "CC BY-SA 4.0",
+    "art": "RaywollesenFortes",
+    "desc": "Lechon Kawali meal served in a sizzling dish. Dish is composed of java rice and corn and added with gravy."
+   },
+   {
+    "f": "2602Eggplant_young_corn_with_Campbell's_Cream_of_Shrimp_Lechon_Kawali_24.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC0",
+    "art": "Judgefloro",
+    "desc": "Cooking eggplant and young corn with Campbell's Condensed Soup Cream of Shrimp Lechon Kawali (Note: Judge Florentino Floro, the owner, to repeat, Donor Florenti"
+   },
+   {
+    "f": "2602Eggplant_young_corn_with_Campbell's_Cream_of_Shrimp_Lechon_Kawali_07.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC0",
+    "art": "Judgefloro",
+    "desc": "Cooking eggplant and young corn with Campbell's Condensed Soup Cream of Shrimp Lechon Kawali (Note: Judge Florentino Floro, the owner, to repeat, Donor Florenti"
+   },
+   {
+    "f": "Lechon_liempo_(pork_belly_lechon)_Philippines.jpg",
+    "w": 1600,
+    "h": 1066,
+    "lic": "CC0",
+    "art": "Obsidian Soul",
+    "desc": "Lechon liempo (pork belly lechon) Philippines"
+   },
+   {
+    "f": "Lechon_Kawali_-mothersday_-FilipinoFood_(17495437251).jpg",
+    "w": 640,
+    "h": 640,
+    "lic": "CC BY 2.0",
+    "art": "Arnold Gatilao from Oakland, CA, USA",
+    "desc": "Lechon Kawali #mothersday #FilipinoFood"
+   }
+  ]
+ },
+ "lechon-3": {
+  "q": "Parol Christmas Philippines",
+  "c": [
+   {
+    "f": "Parol_Maker.jpg",
+    "w": 3600,
+    "h": 2400,
+    "lic": "CC BY-SA 4.0",
+    "art": "Richmond Chi",
+    "desc": "A Parol (Christmas Lantern) maker in the Philippines preparing his stocks for the coming Christmas season."
+   },
+   {
+    "f": "Simple_capiz_parol.jpg",
+    "w": 2272,
+    "h": 1704,
+    "lic": "CC BY-SA 4.0",
+    "art": "Eugene Alvin Villar (seav)",
+    "desc": "A simple parol made with capiz shells."
+   },
+   {
+    "f": "Trio_of_traditional_parols.jpg",
+    "w": 1704,
+    "h": 2272,
+    "lic": "CC BY-SA 4.0",
+    "art": "Eugene Alvin Villar (seav)",
+    "desc": "A trio of lighted traditional-style parols."
+   },
+   {
+    "f": "Electronic_parol_covered_with_colored_plastic.jpg",
+    "w": 2272,
+    "h": 1704,
+    "lic": "CC BY-SA 4.0",
+    "art": "Eugene Alvin Villar (seav)",
+    "desc": "Picture of an electronic parol covered with colored plastic."
+   },
+   {
+    "f": "Parol_lanterns_in_Consunji_Street,_San_Fernando_Pampanga_(26_December_1904,_Luther_Parker_Collection,_National_Library_of_the_Philippines)_01.jpg",
+    "w": 590,
+    "h": 642,
+    "lic": "Public domain",
+    "art": "Luther Parker (1872-1948)",
+    "desc": "Parol lanterns in Consunji Street, San Fernando Pampanga (26 December 1904, Luther Parker Collection, National Library of the Philippines)"
+   },
+   {
+    "f": "Homemade_Filipino_Parol_lit_at_night.jpg",
+    "w": 4160,
+    "h": 3120,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ggferkinez",
+    "desc": "A Philippine Christmas lantern (known as a parol) with Christmas lights at night."
+   },
+   {
+    "f": "Electric_Parol.png",
+    "w": 1569,
+    "h": 1235,
+    "lic": "CC BY 2.0",
+    "art": "bingbing",
+    "desc": "Christmas spirit in the Philippines comes early. As soon as the \"ber\" months start (September to December), Christmas songs fill the air. And for a place known "
+   },
+   {
+    "f": "Christmas_lanterns.jpg",
+    "w": 4640,
+    "h": 3472,
+    "lic": "CC BY-SA 4.0",
+    "art": "Lady01v",
+    "desc": "Christmas lanterns or parol as they call it in the Philippines"
+   },
+   {
+    "f": "Man_making_Parol_2.jpg",
+    "w": 4002,
+    "h": 2668,
+    "lic": "CC BY-SA 4.0",
+    "art": "Elmer B. Domingo",
+    "desc": "Man making Parol in the Philippines"
+   },
+   {
+    "f": "Christmas_Parol_Sampernandu_JASA.jpg",
+    "w": 1536,
+    "h": 2048,
+    "lic": "CC BY-SA 4.0",
+    "art": "Potomac1201",
+    "desc": "This parols are currently illuminating the city of san fernando"
+   },
+   {
+    "f": "Christmas_2012_at_the_Mabalacat_City_Hall_in_Xevera,_Mabalacat_City,_Pampanga,_Philippines.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC0",
+    "art": "Pancit Canton Media",
+    "desc": "Christmas 2012 at the Mabalacat City Hall in Xevera, Mabalacat City, Pampanga, Philippines"
+   },
+   {
+    "f": "Parols_of_Pampanga_Capitol,_S.F.,_Pampanga,_Nov_2025.jpg",
+    "w": 3820,
+    "h": 2876,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ralff Nestor Nacor",
+    "desc": "Parols of Pampanga Capitol, S.F., Pampanga, Nov 2025"
+   }
+  ]
+ },
+ "hallaca-0": {
+  "q": "Hallaca",
+  "c": [
+   {
+    "f": "Hallacas_con_pan_de_jamon,_plato_Venezuelano.jpg",
+    "w": 5733,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Wilfredor",
+    "desc": "Hallacas con pan de jamon, Venezuelan food"
+   },
+   {
+    "f": "Hallaca,_Venezuelan_Christmas_food.jpg",
+    "w": 5557,
+    "h": 3909,
+    "lic": "CC BY-SA 4.0",
+    "art": "Wilfredor",
+    "desc": "Hallaca, Venezuelan Christmas food"
+   },
+   {
+    "f": "Christmas_food.jpg",
+    "w": 5313,
+    "h": 3457,
+    "lic": "CC BY-SA 4.0",
+    "art": "Wilfredor",
+    "desc": "Christmas food, Venezuela"
+   },
+   {
+    "f": "Hallaca_venozelana.jpg",
+    "w": 720,
+    "h": 1280,
+    "lic": "CC0",
+    "art": "Continentaleurope",
+    "desc": "Hallacas of Venezuela"
+   },
+   {
+    "f": "Hallaca_de_caraota_y_queso,_Venezuela.jpg",
+    "w": 960,
+    "h": 540,
+    "lic": "CC BY-SA 3.0",
+    "art": "Oara",
+    "desc": "Hallaca of bean and cheese"
+   },
+   {
+    "f": "HALLACAS_GUANTEÑAS.jpg",
+    "w": 720,
+    "h": 540,
+    "lic": "CC BY-SA 3.0",
+    "art": "Gastronomia del Municipio Guanta",
+    "desc": "comida tipica de Navidad en Guanta"
+   },
+   {
+    "f": "Hallacas.jpg",
+    "w": 2976,
+    "h": 3968,
+    "lic": "CC BY-SA 3.0",
+    "art": "ClementB",
+    "desc": "Plato tradicional navideño en Venezuela"
+   },
+   {
+    "f": "Hallacas_cocidas.jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC BY 2.0",
+    "art": "jlastras",
+    "desc": "Hallacas recien cocidas"
+   },
+   {
+    "f": "Hallacas_venezolanas231224.jpg",
+    "w": 2718,
+    "h": 1836,
+    "lic": "CC BY-SA 4.0",
+    "art": "Venezuelametro",
+    "desc": "Hallacas venezolanas, listas para hervir"
+   },
+   {
+    "f": "Hayaca_o_Hallaca.jpg",
+    "w": 2592,
+    "h": 3717,
+    "lic": "CC BY-SA 3.0",
+    "art": "Elmer Junior Zambrano",
+    "desc": "Plato típico, tradicional en toda Venezuela, los ingredientes varian de acuerdo a la región. Generalmente se prepara para las fiestas decembrinas, pero puede co"
+   },
+   {
+    "f": "Hallaca_ecuatoriana.jpg",
+    "w": 8000,
+    "h": 6000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ceibos",
+    "desc": "Hallaca ecuatoriana"
+   },
+   {
+    "f": "Hallaca_pile.JPG",
+    "w": 4288,
+    "h": 3216,
+    "lic": "CC BY-SA 3.0",
+    "art": "Roberto J. Galindo",
+    "desc": "Uncooked wrapped hallacas"
+   }
+  ]
+ },
+ "hallaca-1": {
+  "q": "Hallacas",
+  "c": [
+   {
+    "f": "Hallacas_con_pan_de_jamon,_plato_Venezuelano.jpg",
+    "w": 5733,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Wilfredor",
+    "desc": "Hallacas con pan de jamon, Venezuelan food"
+   },
+   {
+    "f": "Hallaca,_Venezuelan_Christmas_food.jpg",
+    "w": 5557,
+    "h": 3909,
+    "lic": "CC BY-SA 4.0",
+    "art": "Wilfredor",
+    "desc": "Hallaca, Venezuelan Christmas food"
+   },
+   {
+    "f": "Christmas_food.jpg",
+    "w": 5313,
+    "h": 3457,
+    "lic": "CC BY-SA 4.0",
+    "art": "Wilfredor",
+    "desc": "Christmas food, Venezuela"
+   },
+   {
+    "f": "HALLACAS_GUANTEÑAS.jpg",
+    "w": 720,
+    "h": 540,
+    "lic": "CC BY-SA 3.0",
+    "art": "Gastronomia del Municipio Guanta",
+    "desc": "comida tipica de Navidad en Guanta"
+   },
+   {
+    "f": "Hallacas_cocidas.jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC BY 2.0",
+    "art": "jlastras",
+    "desc": "Hallacas recien cocidas"
+   },
+   {
+    "f": "Hallacas_venezolanas231224.jpg",
+    "w": 2718,
+    "h": 1836,
+    "lic": "CC BY-SA 4.0",
+    "art": "Venezuelametro",
+    "desc": "Hallacas venezolanas, listas para hervir"
+   },
+   {
+    "f": "Hallacas.jpg",
+    "w": 2976,
+    "h": 3968,
+    "lic": "CC BY-SA 3.0",
+    "art": "ClementB",
+    "desc": "Plato tradicional navideño en Venezuela"
+   },
+   {
+    "f": "Hallaca_venozelana.jpg",
+    "w": 720,
+    "h": 1280,
+    "lic": "CC0",
+    "art": "Continentaleurope",
+    "desc": "Hallacas of Venezuela"
+   },
+   {
+    "f": "Hallaca_de_caraota_y_queso,_Venezuela.jpg",
+    "w": 960,
+    "h": 540,
+    "lic": "CC BY-SA 3.0",
+    "art": "Oara",
+    "desc": "Hallaca of bean and cheese"
+   },
+   {
+    "f": "Hayaca_o_Hallaca.jpg",
+    "w": 2592,
+    "h": 3717,
+    "lic": "CC BY-SA 3.0",
+    "art": "Elmer Junior Zambrano",
+    "desc": "Plato típico, tradicional en toda Venezuela, los ingredientes varian de acuerdo a la región. Generalmente se prepara para las fiestas decembrinas, pero puede co"
+   },
+   {
+    "f": "Hallacas,_hallacas,_hallacas..jpg",
+    "w": 2400,
+    "h": 3200,
+    "lic": "CC BY-SA 3.0",
+    "art": "Stf Jackson",
+    "desc": "Cena típica navideña"
+   },
+   {
+    "f": "Elaboración_de_hallacas_4.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 3.0",
+    "art": "Libny de Romero",
+    "desc": "El guiso que se vierte sobre la masa de maíz extendida"
+   }
+  ]
+ },
+ "hallaca-2": {
+  "q": "Venezuela Navidad",
+  "c": [
+   {
+    "f": "Venezuela_-_Caracas_-_Plaza_Altamira_Navidad_2011.jpg",
+    "w": 6277,
+    "h": 1641,
+    "lic": "CC BY-SA 3.0",
+    "art": "Paolo Costa Baldi",
+    "desc": "Plaza altamira de noche en Navidad, año 2011. caracas, Venezuela"
+   },
+   {
+    "f": "Adornos_de_navidad_I.JPG",
+    "w": 4757,
+    "h": 2591,
+    "lic": "CC BY-SA 3.0",
+    "art": "Rjcastillo",
+    "desc": "Adornos ubicados en la av. Bella Vista. Maracaibo"
+   },
+   {
+    "f": "Plaza_Francia_Altamira_navidad_2011_Caracas_chacao_Venezuela_2.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Warairarepano&amp;Guaicaipuro",
+    "desc": "plaza Francia (Francia Square) in the municipality of Chacao, east of Caracas, Miranda State, in the north of Venezuela part 2"
+   },
+   {
+    "f": "Plaza_Francia_Altamira_navidad_2011_Caracas_chacao_Venezuela_1.jpg",
+    "w": 3264,
+    "h": 1749,
+    "lic": "CC BY-SA 4.0",
+    "art": "Warairarepano&amp;Guaicaipuro",
+    "desc": "plaza Francia (Francia Square) in the municipality of Chacao, east of Caracas, Miranda State, in the north of Venezuela part 1"
+   },
+   {
+    "f": "Preparing_hallacas_for_Christmas_in_Venezuela.jpg",
+    "w": 2816,
+    "h": 2112,
+    "lic": "CC BY-SA 2.0",
+    "art": "JoséMa Orsini from Porlamar, Venezuela",
+    "desc": "Woman spreading maize dough on a banana leaf while preparing Venezuelan hallacas, beside bowls of meat stew, raisins, olives, capers, chopped ingredients, and a"
+   },
+   {
+    "f": "Novena_de_navidad_Estación_de_Policía_Chapinero_(11533973476).jpg",
+    "w": 2848,
+    "h": 4272,
+    "lic": "CC BY-SA 2.0",
+    "art": "National Police of Colombia",
+    "desc": "Novena de navidad Estación de Policía Chapinero"
+   },
+   {
+    "f": "Novena_de_navidad_Estación_de_Policía_Chapinero_(11534025123).jpg",
+    "w": 4272,
+    "h": 2848,
+    "lic": "CC BY-SA 2.0",
+    "art": "National Police of Colombia",
+    "desc": "Novena de navidad Estación de Policía Chapinero"
+   },
+   {
+    "f": "Novena_de_navidad_Estación_de_Policía_Chapinero_(11533939804).jpg",
+    "w": 2848,
+    "h": 4272,
+    "lic": "CC BY-SA 2.0",
+    "art": "National Police of Colombia",
+    "desc": "Novena de navidad Estación de Policía Chapinero"
+   },
+   {
+    "f": "Novena_de_navidad_Estación_de_Policía_Chapinero_(11533892555).jpg",
+    "w": 4272,
+    "h": 2848,
+    "lic": "CC BY-SA 2.0",
+    "art": "National Police of Colombia",
+    "desc": "Novena de navidad Estación de Policía Chapinero"
+   },
+   {
+    "f": "Novena_de_navidad_Estación_de_Policía_Chapinero_(11533973796).jpg",
+    "w": 4272,
+    "h": 2848,
+    "lic": "CC BY-SA 2.0",
+    "art": "National Police of Colombia",
+    "desc": "Novena de navidad Estación de Policía Chapinero"
+   },
+   {
+    "f": "Novena_de_navidad_Estación_de_Policía_Chapinero_(11533885685).jpg",
+    "w": 4272,
+    "h": 2848,
+    "lic": "CC BY-SA 2.0",
+    "art": "National Police of Colombia",
+    "desc": "Novena de navidad Estación de Policía Chapinero"
+   },
+   {
+    "f": "Novena_de_navidad_Estación_de_Policía_Chapinero_(11534019123).jpg",
+    "w": 2848,
+    "h": 4272,
+    "lic": "CC BY-SA 2.0",
+    "art": "National Police of Colombia",
+    "desc": "Novena de navidad Estación de Policía Chapinero"
+   }
+  ]
+ },
+ "hallaca-3": {
+  "q": "Pan de jamón",
+  "c": [
+   {
+    "f": "Pan_de_jamon,_Venezuelan_food.jpg",
+    "w": 6000,
+    "h": 3663,
+    "lic": "CC BY-SA 4.0",
+    "art": "Wilfredor",
+    "desc": "Pan de jamon, Venezuelan food"
+   },
+   {
+    "f": "Hallacas_con_pan_de_jamon,_plato_Venezuelano.jpg",
+    "w": 5733,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Wilfredor",
+    "desc": "Hallacas con pan de jamon, Venezuelan food"
+   },
+   {
+    "f": "Open,_raw,_pan_de_jamón.jpg",
+    "w": 3072,
+    "h": 4080,
+    "lic": "CC BY 4.0",
+    "art": "Eanngalindo",
+    "desc": "Open, uncooked set up of pan de jamón: bacon, olives, raisins."
+   },
+   {
+    "f": "Pan_de_jamón_casero.JPG",
+    "w": 723,
+    "h": 661,
+    "lic": "CC BY-SA 3.0",
+    "art": "Laura Fiorucci",
+    "desc": "Es un pan típico de Venezuela, que forma parte de la gastronomía navideña del país."
+   },
+   {
+    "f": "Elaboración_de_pan_de_jamón_4.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 3.0",
+    "art": "Libny de Romero",
+    "desc": "Los panes listos para hornear 2"
+   },
+   {
+    "f": "Elaboración_de_pan_de_jamón_2.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 3.0",
+    "art": "Libny de Romero",
+    "desc": "El relleno del pan"
+   },
+   {
+    "f": "Elaboración_de_pan_de_jamón_3.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 3.0",
+    "art": "Libny de Romero",
+    "desc": "Los panes listos para llevar al horno 1"
+   },
+   {
+    "f": "Elaboración_de_pan_de_jamón_7.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 3.0",
+    "art": "Libny de Romero",
+    "desc": "Los panes terminados"
+   },
+   {
+    "f": "Elaboración_de_pan_de_jamón_1.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 3.0",
+    "art": "Libny de Romero",
+    "desc": "Las aceitunas en la masa"
+   },
+   {
+    "f": "Elaboración_de_pan_de_jamón_6.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 3.0",
+    "art": "Libny de Romero",
+    "desc": "Los panes una vez horneados 2"
+   },
+   {
+    "f": "Relleno_del_Pan_de_Jamón_por_Clara.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY 2.0",
+    "art": "Luis Miguel Cisneros",
+    "desc": "Relleno del Pan de Jamón por Clara"
+   },
+   {
+    "f": "Cena_Navideña_2013_Pan_de_Jamón_Casero.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 3.0",
+    "art": "Azuajel",
+    "desc": "Pan de jamón casero realizado en la navidad en mi ksa 2013"
+   }
+  ]
+ },
+ "rabanada-0": {
+  "q": "Rabanada",
+  "c": [
+   {
+    "f": "French_toast_001.jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "CC0",
+    "art": "Ocdp",
+    "desc": "典型的なフレンチトーストの参考画像"
+   },
+   {
+    "f": "French_toast_003.jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "CC0",
+    "art": "Ocdp",
+    "desc": "典型的なフレンチトーストの参考画像"
+   },
+   {
+    "f": "French_Toast_with_banana_&_frangelico_cream_cheesestuffed_french_toast_topped_with_hazelnut_chocolate.jpg",
+    "w": 1867,
+    "h": 2800,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kaush949",
+    "desc": "French Toast with banana &amp; frangelico cream cheesestuffed french toast topped with hazelnut chocolate"
+   },
+   {
+    "f": "French_toast_from_Japan.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "LR0725",
+    "desc": "French toast from Japan"
+   },
+   {
+    "f": "FrenchToast.JPG",
+    "w": 2851,
+    "h": 2036,
+    "lic": "CC BY-SA 3.0",
+    "art": "Jonathunder",
+    "desc": "French toast served at Mac's Restaurant in Rochester, Minnesota, United States"
+   },
+   {
+    "f": "Masala_French_Toast_-_Malt_Cafe_2025-11-30.jpg",
+    "w": 8160,
+    "h": 6144,
+    "lic": "CC0",
+    "art": "Andy Li",
+    "desc": "Description on menu: \"Masala French toast, Bombay potatoes, cucumber &amp; mint raita, mango chutney\""
+   },
+   {
+    "f": "French_toast_of_Argentina.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY 4.0",
+    "art": "Horacio Cambeiro",
+    "desc": "French toast of Argentina."
+   },
+   {
+    "f": "Bananas_Foster_French_Toast_-_8988499584.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 2.0",
+    "art": "Navin75",
+    "desc": "Pesce, St Thomas, USVI"
+   },
+   {
+    "f": "State_Fair_of_Texas_September_2019_11_(Deep_Fried_Nutella_Custard_Stuffed_French_Toast).jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Michael Barera",
+    "desc": "Deep Fried Nutella Custard Stuffed French Toast at the State Fair of Texas in Dallas, Texas (United States)."
+   },
+   {
+    "f": "FRENCH_TOAST_-_Keys_&_Co._2025-03-27.jpg",
+    "w": 8160,
+    "h": 6144,
+    "lic": "CC0",
+    "art": "Andy Li",
+    "desc": "\"Deux tranches de pain perdu brioché, fruits frais &amp; sirop d'érable\""
+   },
+   {
+    "f": "HK_style_French_toast_with_blueberry_jam_2015.jpg",
+    "w": 640,
+    "h": 640,
+    "lic": "CC BY-SA 2.0",
+    "art": "theblueli",
+    "desc": "有新野一定試 BlueBerry 西多 試過先知奶野 囧"
+   },
+   {
+    "f": "Bananas_Foster_French_Toast_-_delicious!.jpg",
+    "w": 640,
+    "h": 640,
+    "lic": "CC BY 2.0",
+    "art": "Naotake Murayama",
+    "desc": "Bananas Foster French Toast"
+   }
+  ]
+ },
+ "rabanada-1": {
+  "q": "Rabanadas",
+  "c": [
+   {
+    "f": "French_toast_001.jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "CC0",
+    "art": "Ocdp",
+    "desc": "典型的なフレンチトーストの参考画像"
+   },
+   {
+    "f": "French_toast_003.jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "CC0",
+    "art": "Ocdp",
+    "desc": "典型的なフレンチトーストの参考画像"
+   },
+   {
+    "f": "French_Toast_with_banana_&_frangelico_cream_cheesestuffed_french_toast_topped_with_hazelnut_chocolate.jpg",
+    "w": 1867,
+    "h": 2800,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kaush949",
+    "desc": "French Toast with banana &amp; frangelico cream cheesestuffed french toast topped with hazelnut chocolate"
+   },
+   {
+    "f": "French_toast_from_Japan.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "LR0725",
+    "desc": "French toast from Japan"
+   },
+   {
+    "f": "FrenchToast.JPG",
+    "w": 2851,
+    "h": 2036,
+    "lic": "CC BY-SA 3.0",
+    "art": "Jonathunder",
+    "desc": "French toast served at Mac's Restaurant in Rochester, Minnesota, United States"
+   },
+   {
+    "f": "Masala_French_Toast_-_Malt_Cafe_2025-11-30.jpg",
+    "w": 8160,
+    "h": 6144,
+    "lic": "CC0",
+    "art": "Andy Li",
+    "desc": "Description on menu: \"Masala French toast, Bombay potatoes, cucumber &amp; mint raita, mango chutney\""
+   },
+   {
+    "f": "French_toast_of_Argentina.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY 4.0",
+    "art": "Horacio Cambeiro",
+    "desc": "French toast of Argentina."
+   },
+   {
+    "f": "Bananas_Foster_French_Toast_-_8988499584.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 2.0",
+    "art": "Navin75",
+    "desc": "Pesce, St Thomas, USVI"
+   },
+   {
+    "f": "State_Fair_of_Texas_September_2019_11_(Deep_Fried_Nutella_Custard_Stuffed_French_Toast).jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Michael Barera",
+    "desc": "Deep Fried Nutella Custard Stuffed French Toast at the State Fair of Texas in Dallas, Texas (United States)."
+   },
+   {
+    "f": "FRENCH_TOAST_-_Keys_&_Co._2025-03-27.jpg",
+    "w": 8160,
+    "h": 6144,
+    "lic": "CC0",
+    "art": "Andy Li",
+    "desc": "\"Deux tranches de pain perdu brioché, fruits frais &amp; sirop d'érable\""
+   },
+   {
+    "f": "HK_style_French_toast_with_blueberry_jam_2015.jpg",
+    "w": 640,
+    "h": 640,
+    "lic": "CC BY-SA 2.0",
+    "art": "theblueli",
+    "desc": "有新野一定試 BlueBerry 西多 試過先知奶野 囧"
+   },
+   {
+    "f": "Bananas_Foster_French_Toast_-_delicious!.jpg",
+    "w": 640,
+    "h": 640,
+    "lic": "CC BY 2.0",
+    "art": "Naotake Murayama",
+    "desc": "Bananas Foster French Toast"
+   }
+  ]
+ },
+ "rabanada-2": {
+  "q": "Natal Rio de Janeiro",
+  "c": [
+   {
+    "f": "Petrópolis,_Rio_de_Janeiro,_Brazil_0188_04.jpg",
+    "w": 8107,
+    "h": 5405,
+    "lic": "CC0",
+    "art": "Wilfredor",
+    "desc": "The bar of the Churrascaria Majórica, its bottles ranged on shelves of painted tiles. Petrópolis, Rio de Janeiro, Brazil."
+   },
+   {
+    "f": "Mosteiro_de_São_Bento_do_Rio_de_Janeiro_-_Natal_de_2009.jpg",
+    "w": 3888,
+    "h": 2592,
+    "lic": "CC BY-SA 3.0",
+    "art": "Halley Pacheco de Oliveira",
+    "desc": "Mosteiro de São Bento do Rio de Janeiro - Missa de Natal de 2009."
+   },
+   {
+    "f": "Árvore_de_natal_na_Galeria_Solar_de_Laranjeiras.jpg",
+    "w": 3240,
+    "h": 4320,
+    "lic": "CC BY-SA 3.0",
+    "art": "Eduardo P",
+    "desc": "Árvore de natal na Galeria nº 43, situado na Rua das Laranjeiras e rua Conde de Baependi, Laranjeiras, Rio de Janeiro, Brasil."
+   },
+   {
+    "f": "Decoração_de_natal_na_Praia_de_Botafogo,_Rio_de_Janeiro.jpg",
+    "w": 3240,
+    "h": 4320,
+    "lic": "CC BY-SA 3.0",
+    "art": "Eduardo P",
+    "desc": "Decoração de natal na Praia de Botafogo, Rio de Janeiro, Brasil."
+   },
+   {
+    "f": "Árvore_de_natal_na_Galeria_Condor,_Largo_do_Machado_-_Rio_de_Janeiro.JPG",
+    "w": 3240,
+    "h": 4320,
+    "lic": "CC BY-SA 3.0",
+    "art": "Eduardo P",
+    "desc": "Árvore de natal na Galeria Condor, Largo do Machado, Catete, Rio de Janeiro, Brasil."
+   },
+   {
+    "f": "Rio_de_Janeiro_-_Hotel_Glória_(2130333470).jpg",
+    "w": 1536,
+    "h": 2048,
+    "lic": "CC BY-SA 2.0",
+    "art": "Stella Dauer from São Bernardo do Campo, Brasil",
+    "desc": "Enfeite de Natal"
+   },
+   {
+    "f": "Rio_de_Janeiro_-_Hotel_Glória_(2129563607).jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 2.0",
+    "art": "Stella Dauer from São Bernardo do Campo, Brasil",
+    "desc": "Entrada do hotel enfeitada para o Natal"
+   },
+   {
+    "f": "Ponte_dos_Namorados_-_Lagoa_Rodrigo_de_Freitas_-_Rio_de_Janeiro_-_Brazil.jpg",
+    "w": 960,
+    "h": 720,
+    "lic": "CC BY-SA 4.0",
+    "art": "Walter da Sustentabilidade",
+    "desc": "Esta fotografia foi feita em dezembro de 2015 durante um passeio, na lagoa Rodrigo de Freitas no Rio de Janeiro, para ver a famosa árvore de natal da lagoa. Est"
+   },
+   {
+    "f": "Árvore_de_natal_no_Botafogo_Praia_Shopping.jpg",
+    "w": 3240,
+    "h": 4320,
+    "lic": "CC BY-SA 3.0",
+    "art": "Eduardo P",
+    "desc": "Árvore de natal no Botafogo Praia Shopping, no bairro homônimo, Rio de Janeiro, Brasil."
+   },
+   {
+    "f": "Refugiados_sírios_no_Rio_de_Janeiro.jpg",
+    "w": 4256,
+    "h": 2832,
+    "lic": "CC BY 3.0 br",
+    "art": "Fernando Frazão/Agência Brasil",
+    "desc": "Família síria vende esfirras no Rio de Janeiro, onde vivem refugiados da guerra no país natal."
+   },
+   {
+    "f": "Árvore_de_natal_na_Galeria_Catete_228.jpg",
+    "w": 3240,
+    "h": 4320,
+    "lic": "CC BY-SA 3.0",
+    "art": "Eduardo P",
+    "desc": "Árvore de natal na Galeria Catete 228, situado na Rua do Catete, Catete, Rio de Janeiro, Brasil."
+   },
+   {
+    "f": "Decorações_de_natal_na_Galeria_Catete_228.jpg",
+    "w": 4320,
+    "h": 3240,
+    "lic": "CC BY-SA 3.0",
+    "art": "Eduardo P",
+    "desc": "Decorações de natal na Galeria Catete 228, situado na Rua do Catete, Catete, Rio de Janeiro, Brasil."
+   }
+  ]
+ },
+ "rabanada-3": {
+  "q": "Ceia de Natal",
+  "c": [
+   {
+    "f": "Божићна_вечера_(traditional_Christmas_dinner;_Folklore_of_Serbia).jpg",
+    "w": 5332,
+    "h": 3986,
+    "lic": "CC BY-SA 4.0",
+    "art": "Petar Milošević",
+    "desc": "Christmas dinner with the candles. Cooked&amp;grilled potato with chicken, cooked vegetables and Gurabije cookies. Decorated with Icon \"Our Lady of Kazan\" and B"
+   },
+   {
+    "f": "Gurabija_(гурабија,Qurabiya;_Cuisine_of_Serbia).jpg",
+    "w": 5176,
+    "h": 3880,
+    "lic": "CC BY-SA 4.0",
+    "art": "Petar Milošević",
+    "desc": "Gurabija biscuit (a.k.a. Qurabiya) as a part of Christmas dinner. Cuisine of Serbia. Dish of mixed gurabijas; walnut, honig, sugar, hazelnuts."
+   },
+   {
+    "f": "Homeless_Christmas_Dinner_2024.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY 4.0",
+    "art": "Hemlosa",
+    "desc": "Homeless visitors during the Homeless Christmas Dinner 2024"
+   },
+   {
+    "f": "NAVSTA_Rota_Christmas_Dinner_(6000836).jpg",
+    "w": 2166,
+    "h": 3032,
+    "lic": "Public domain",
+    "art": "U.S. Navy photo by Courtney Pollock",
+    "desc": "Naval Station Rota, Spain’s Galley held a Christmas meal for the community, Dec. 25, 2019. Naval Station Rota sustains the fleet, enables the fighter and suppor"
+   },
+   {
+    "f": "A_Christmas_Dinner.jpg",
+    "w": 10007,
+    "h": 7009,
+    "lic": "Public domain",
+    "art": "Edwin Forbes",
+    "desc": "Print of a man in uniform sitting by a fire cooking something on a stick in front of a make-shift shelter. There is another man visible in the background to the"
+   },
+   {
+    "f": "Ceia_de_Natal._(18333994839).jpg",
+    "w": 2592,
+    "h": 1936,
+    "lic": "CC BY-SA 2.0",
+    "art": "Luis Cozeto from Portugal",
+    "desc": "ceia de Natal."
+   },
+   {
+    "f": "Ceia_de_Natal.jpg",
+    "w": 738,
+    "h": 1600,
+    "lic": "CC BY-SA 4.0",
+    "art": "Roberta.msa",
+    "desc": "Ceia de Natal"
+   },
+   {
+    "f": "Goat_Slaughter_for_Christmas_Dinner-_A_Margarita_Island_Tradition.jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "CC0",
+    "art": "Wilfredor",
+    "desc": "Goat for Christmas. Each end of the year for more than 100 years is celebrated goat for Christmas dinner in Margarita Island, Venezuela. The goat can be killed "
+   },
+   {
+    "f": "Ceia_de_Natal_-_Dezembro_-_São_Paulo_03.jpg",
+    "w": 1280,
+    "h": 720,
+    "lic": "CC BY-SA 4.0",
+    "art": "Roberta.msa",
+    "desc": "Ceia de Natal - Dezembro - São Paulo"
+   },
+   {
+    "f": "Ceia_de_Natal_-_Dezembro_-_São_Paulo_01.jpg",
+    "w": 900,
+    "h": 1600,
+    "lic": "CC BY-SA 4.0",
+    "art": "Roberta.msa",
+    "desc": "Ceia de Natal - Dezembro - São Paulo"
+   },
+   {
+    "f": "Ceia_de_Natal_-_Dezembro_-_São_Paulo_02.jpg",
+    "w": 1280,
+    "h": 720,
+    "lic": "CC BY-SA 4.0",
+    "art": "Roberta.msa",
+    "desc": "Ceia de Natal - Dezembro - São Paulo"
+   },
+   {
+    "f": "Lithuanian_Christmas_dinner_1.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Zykasaa",
+    "desc": "Lithuanian Christmas dinner"
+   }
+  ]
+ }
+}
