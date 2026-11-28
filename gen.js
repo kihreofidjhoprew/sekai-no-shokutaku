@@ -323,7 +323,7 @@ s=s.replace(/<p class="lead">[^<]*<\/p>/,'<p class="lead"><strong class="upd">�
 s=s.replace('\n</footer>','\n  <div class="wrap"><p class="slcr" id="slcr"></p></div>\n</footer>');
 R('.steps{','.upd{display:inline-flex;align-items:center;gap:10px;background:var(--sun);color:#1c1410;padding:10px 22px;border-radius:999px;margin-bottom:8px;text-shadow:none;font-size:clamp(17px,2vw,22px);font-weight:900;letter-spacing:.04em;box-shadow:0 0 0 4px rgba(255,255,255,.28),0 6px 18px rgba(0,0,0,.25)}.upd::before{content:"NEW";background:#c8321f;color:#fff;font-size:.62em;font-weight:900;padding:3px 9px;border-radius:999px;letter-spacing:.08em;animation:updp 1.6s ease-in-out infinite}@keyframes updp{50%{transform:scale(1.12)}}@media(prefers-reduced-motion:reduce){.upd::before{animation:none}}footer .slcr{margin:16px 0 0;opacity:.7}\n.steps{');
 R('    </form>\n  </div>','    </form>\n    <p class="slcap" id="slcap"></p>\n  </div>');
-R('.steps{','.slcap{font-size:12px;opacity:.8;margin:14px 0 0;min-height:1.6em}\n.steps{');
+R('.steps{','.slcap{font-size:clamp(14px,1.4vw,16px);font-weight:700;opacity:.92;margin:14px 0 0;min-height:1.6em;text-shadow:0 1px 4px rgba(0,0,0,.6)}\n.steps{');
 {
 const SUBS={asia:['東アジア','東南アジア','南アジア'],mideast:['中東','中央アジア','コーカサス'],europe:['西ヨーロッパ','南ヨーロッパ','東ヨーロッパ'],africa:['北アフリカ','西アフリカ','中部アフリカ','東アフリカ','南部アフリカ'],america:['北アメリカ','メキシコ・カリブ','南アメリカ'],oceania:['オーストラリア・NZ','太平洋の島々']};
 const SUB=Object.fromEntries(D.map(d=>[d.id,d.sb]));
