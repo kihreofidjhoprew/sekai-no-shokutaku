@@ -6,7 +6,7 @@ const SITE='世界の食卓図鑑';
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const jsonld=o=>`<script type="application/ld+json">${JSON.stringify(o).replace(/</g,'\\u003c')}</script>`;
 const abs=p=>BASE?BASE+'/'+p:'';
-const spice=s=>s?`辛さ <span class="pep" role="img" aria-label="辛さ${s}">${'🌶️'.repeat(s)}</span>`:'';
+const spice=s=>s?`<span class="pep" role="img" aria-label="辛さ${s}">${'🌶️'.repeat(s)}</span>`:'';
 const MAN=new Set(fs.existsSync(path.join(__dirname,'imgs.json'))?JSON.parse(fs.readFileSync(path.join(__dirname,'imgs.json'),'utf8')):[]);
 const SLK=JSON.parse(fs.readFileSync(path.join(__dirname,'slides.json'),'utf8'));
 const _DU={};const DU=(p)=>_DU[p]||(_DU[p]=`data:${p.endsWith('.png')?'image/png':'image/jpeg'};base64,`+fs.readFileSync(path.join(__dirname,'img',p)).toString('base64'));
