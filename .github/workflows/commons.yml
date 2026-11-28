@@ -21,7 +21,9 @@ jobs:
       - name: 実行
         run: |
           pip install -q pillow
-          python3 tools/commons.py ${{ github.event.inputs.mode }}
+          git fetch -q --depth=1 origin main
+          git show origin/main:tools/commons.py > /tmp/commons.py
+          python3 /tmp/commons.py ${{ github.event.inputs.mode }}
       - name: 結果を work ブランチに保存
         run: |
           git config user.name "github-actions"
