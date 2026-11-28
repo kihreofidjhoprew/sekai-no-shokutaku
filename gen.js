@@ -149,7 +149,7 @@ const R=(a,b)=>{if(!s.includes(a))throw new Error('missing: '+a.slice(0,60));s=s
  s=s.replace(/const RC=\{[\s\S]*?\};\n/,()=>'const RC='+J(rc)+';\n');
  s=s.replace(/const D=\[[\s\S]*?\n\];\n/,()=>'const D='+J(D.map(d=>Object.fromEntries(keys.filter(k=>k in d).map(k=>[k,d[k]]))))+';\n');
  s=s.replace(/const CR=\[[\s\S]*?\];\n/,()=>'const CR='+J(CR)+';\n');
- s=s.replace('<span class="sub">～52皿～</span>','<span class="sub">～'+D.length+'皿～</span>');
+ s=s.replace('<span class="sub">～52皿～</span>','<span class="sub">～全'+D.length+'皿～</span>');
 }
 
 const ttl=`${SITE}|世界の料理${D.length}皿の本格レシピと歴史を写真で紹介`;
@@ -305,7 +305,7 @@ R('<button class="ghost" id="tdOpen" type="button" style="border-color:rgba(0,0,
 R('<div class="row"><button class="ghost" id="dPrev"','<div class="pcr" id="dCr"></div>\n      <div class="row"><button class="ghost" id="dPrev"');
 R("const setH=","const crLine=(t,x,m)=>{const u=licU(x.lic);return'<li><b>'+esc(t)+'</b>:'+esc(x.art||'作者不明')+' / '+(u?'<a href=\"'+u+'\">'+esc(x.lic)+'</a>':esc(x.lic))+' / <a href=\"https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(x.f)+'\">Wikimedia Commons</a>('+m+')</li>'};\nconst crAll=d=>{const c=CR.find(x=>x.id===d.id),L=[];if(c)L.push(crLine('料理の写真',c,'正方形に切り抜き'));if(HI[d.id])L.push(crLine(HI[d.id].cap,HI[d.id],'切り抜き'));[1,2].forEach(k=>{const x=IN[d.id+'-'+k];if(x)L.push(crLine(x.cap,x,'切り抜き'))});return L.length?'<b class=\"pcrh\">写真のクレジット</b><ul>'+L.join('')+'</ul>':''};\nconst setH=");
 R('.steps{','.pcr{font-size:11px;line-height:1.6;color:var(--mute);opacity:.7;margin-top:18px;border-top:1px solid var(--line);padding-top:10px}.pcr ul{margin:2px 0 0;padding:0;list-style:none}.pcr li{margin-bottom:2px}.pcr li b{font-weight:400}.pcr a{color:inherit;text-decoration-color:color-mix(in srgb,currentColor 40%,transparent)}.pcrh{font-size:11px}.today .pcr{color:inherit;opacity:.6;border-color:rgba(0,0,0,.15)}\n.steps{');
-R('.steps{','.hero h1 .sub{margin-right:.3em;white-space:nowrap}\n.steps{');
+R('.steps{','.hero h1{white-space:nowrap;max-width:none;font-size:clamp(14px,4.4vw,52px)}.hero h1 .sub{margin-right:.5em}\n.steps{');
 {
 const SL=[...Object.entries(HI).filter(([k])=>SLK.includes(k)).map(([k,v])=>['img/hist/'+k+'.jpg',v])].map(([src,v])=>[src,v.cap,v.art||'作者不明',v.lic]);
 R('<header class="band hero" id="top">\n  <div class="wrap">','<header class="band hero" id="top">\n  <div class="slides" aria-hidden="true"><div class="sl on"></div><div class="sl"></div></div>\n  <div class="wrap">');
@@ -321,7 +321,7 @@ R('.after-hero{padding-top:calc(10% + 24px)}','.after-hero{padding-top:28px}');
 R('.hero{background:var(--red);color:#fff;padding-bottom:0;','.hero{background:var(--red);color:#fff;padding-bottom:clamp(20px,2.5vw,36px);');
 s=s.replace(/<p class="lead">[^<]*<\/p>/,'<p class="lead"><strong class="upd">毎日10皿ずつ追加更新中!</strong></p>');
 s=s.replace('\n</footer>','\n  <div class="wrap"><p class="slcr" id="slcr"></p></div>\n</footer>');
-R('.steps{','.upd{display:inline-block;background:var(--sun);color:#1c1410;padding:2px 12px;border-radius:999px;margin-bottom:8px;text-shadow:none;font-size:15px}footer .slcr{margin:16px 0 0;opacity:.7}\n.steps{');
+R('.steps{','.upd{display:inline-flex;align-items:center;gap:10px;background:var(--sun);color:#1c1410;padding:10px 22px;border-radius:999px;margin-bottom:8px;text-shadow:none;font-size:clamp(17px,2vw,22px);font-weight:900;letter-spacing:.04em;box-shadow:0 0 0 4px rgba(255,255,255,.28),0 6px 18px rgba(0,0,0,.25)}.upd::before{content:"NEW";background:#c8321f;color:#fff;font-size:.62em;font-weight:900;padding:3px 9px;border-radius:999px;letter-spacing:.08em;animation:updp 1.6s ease-in-out infinite}@keyframes updp{50%{transform:scale(1.12)}}@media(prefers-reduced-motion:reduce){.upd::before{animation:none}}footer .slcr{margin:16px 0 0;opacity:.7}\n.steps{');
 R('    </form>\n  </div>','    </form>\n    <p class="slcap" id="slcap"></p>\n  </div>');
 R('.steps{','.slcap{font-size:12px;opacity:.8;margin:14px 0 0;min-height:1.6em}\n.steps{');
 {
