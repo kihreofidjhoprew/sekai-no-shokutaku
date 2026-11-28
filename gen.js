@@ -1,0 +1,352 @@
+// 静的サイト生成: node gen.js <出力先> [BASE_URL]
+const fs=require('fs'),path=require('path');
+const OUT=process.argv[2]||'out', BASE=(process.argv[3]||'').replace(/\/$/,'');
+const {REG,D,CR}=JSON.parse(fs.readFileSync(path.join(__dirname,'data.json'),'utf8'));
+const SITE='世界の食卓図鑑';
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const jsonld=o=>`<script type="application/ld+json">${JSON.stringify(o).replace(/</g,'\\u003c')}</script>`;
+const abs=p=>BASE?BASE+'/'+p:'';
+const spice=s=>s?`辛さ ${'●'.repeat(s)}${'○'.repeat(3-s)}`:'辛さ なし';
+const MAN=new Set(fs.existsSync(path.join(__dirname,'imgs.json'))?JSON.parse(fs.readFileSync(path.join(__dirname,'imgs.json'),'utf8')):[]);
+const SLK=JSON.parse(fs.readFileSync(path.join(__dirname,'slides.json'),'utf8'));
+const _DU={};const DU=(p)=>_DU[p]||(_DU[p]=`data:${p.endsWith('.png')?'image/png':'image/jpeg'};base64,`+fs.readFileSync(path.join(__dirname,'img',p)).toString('base64'));
+const FD=()=>Object.fromEntries(fs.readdirSync(path.join(__dirname,'img','flags')).filter(f=>f.endsWith('.png')).map(f=>[f.slice(0,-4),DU('flags/'+f)]));
+const HAS=(...p)=>fs.existsSync(path.join(__dirname,'img',...p))||MAN.has(p.join('/'));
+const H=fs.existsSync(path.join(__dirname,'hist.json'))?JSON.parse(fs.readFileSync(path.join(__dirname,'hist.json'),'utf8')):{};
+const FCR=Object.fromEntries(Object.entries(fs.existsSync(path.join(__dirname,'flagcred.json'))?JSON.parse(fs.readFileSync(path.join(__dirname,'flagcred.json'),'utf8')):{}).filter(([k,v])=>v&&v.f));
+const FLG=JSON.parse(fs.readFileSync(path.join(__dirname,'flags2.json'),'utf8'));
+const flagH=(id,pre)=>(FLG[id]||[]).map(([c,n])=>`<img class="flag" src="${DU('flags/'+c+'.png')}" alt="${n}の国旗" title="${n}" height="18">`).join('');
+const licUrl=l=>{const m=/^CC (BY(?:-SA)?) ([\d.]+)/i.exec(l||'');if(m)return`https://creativecommons.org/licenses/${m[1].toLowerCase()}/${m[2]}/deed.ja`;if(/^CC0/i.test(l||''))return'https://creativecommons.org/publicdomain/zero/1.0/deed.ja';if(/GFDL/i.test(l||''))return'https://www.gnu.org/licenses/fdl-1.3.html';return''};
+const licH=l=>licUrl(l)?`<a href="${licUrl(l)}">${esc(l)}</a>`:esc(l);
+const fileUrl=f=>`https://commons.wikimedia.org/wiki/File:${encodeURIComponent(f)}`;
+const INL=fs.existsSync(path.join(__dirname,'inl.json'))?JSON.parse(fs.readFileSync(path.join(__dirname,'inl.json'),'utf8')):{};
+const inlFig=(id,k,pre)=>{const x=INL[id+'-'+k];if(!x||!HAS('inl',id+'-'+k+'.jpg'))return'';return`<figure class="inl"><img src="${DU('inl/'+id+'-'+k+'.jpg')}" alt="${esc(x.cap)}" width="960" height="540" loading="lazy"><figcaption>${esc(x.cap)}</figcaption></figure>`};
+const GL=JSON.parse(fs.readFileSync(path.join(__dirname,'glossary.json'),'utf8'));
+const GLI=JSON.parse(fs.readFileSync(path.join(__dirname,'glimg.json'),'utf8'));
+const glFor=name=>GL.filter(g=>g.m.some(m=>name.includes(m)));
+const glLink=(name,pre)=>glFor(name).map(g=>` <a class="gl" href="${pre}glossary.html#g-${g.id}" title="${esc(g.n)}の解説">解説</a>`).join('');
+const cred=Object.fromEntries(CR.map(c=>[c.id,c]));
+fs.mkdirSync(path.join(OUT,'dishes'),{recursive:true});
+fs.mkdirSync(path.join(OUT,'img','flags'),{recursive:true});
+if(fs.existsSync(path.join(__dirname,'img','flags')))for(const f of fs.readdirSync(path.join(__dirname,'img','flags')))fs.copyFileSync(path.join(__dirname,'img','flags',f),path.join(OUT,'img','flags',f));
+if(fs.existsSync(path.join(__dirname,'img')))for(const f of fs.readdirSync(path.join(__dirname,'img')))if(f.endsWith('.jpg'))fs.copyFileSync(path.join(__dirname,'img',f),path.join(OUT,'img',f));
+for(const sub of ['inl','gl'])if(HAS(sub)){fs.mkdirSync(path.join(OUT,'img',sub),{recursive:true});for(const f of fs.readdirSync(path.join(__dirname,'img',sub)))fs.copyFileSync(path.join(__dirname,'img',sub,f),path.join(OUT,'img',sub,f))}
+if(HAS('hist')){fs.mkdirSync(path.join(OUT,'img','hist'),{recursive:true});for(const f of fs.readdirSync(path.join(__dirname,'img','hist')))fs.copyFileSync(path.join(__dirname,'img','hist',f),path.join(OUT,'img','hist',f))}
+
+/* ---------- 料理ページ ---------- */
+const css=`:root{color-scheme:light dark;--bg:light-dark(#fff,#17110e);--ink:light-dark(#1c1410,#f4ece4);--mute:light-dark(#6b5d55,#b5a69b);--red:light-dark(#c8321f,#8f2216);--sun:light-dark(#f2b632,#d39a1c);--card:light-dark(#fbf7f2,#221a16);--line:light-dark(#ece3da,#3a2e27)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Zen Kaku Gothic New",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}h1,h2,.logo{font-family:"Dela Gothic One",sans-serif;font-weight:400;line-height:1.15;text-wrap:balance;margin:0}
+.wrap{max-width:1100px;margin:0 auto;padding:0 max(5vw,16px)}
+header{background:var(--red);color:#fff;padding:14px 0}header .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;align-items:center}
+header a{color:#fff;text-decoration:none}.logo{font-size:20px}header nav a{padding:10px 10px;display:inline-block}
+.crumb{font-size:14px;color:var(--mute);margin:18px 0 0}.crumb a{color:var(--mute)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,48px);align-items:center;margin:20px 0 32px}
+.ph{margin:0}.ph figcaption{font-size:12px;color:var(--mute);text-align:center;margin-top:8px}.ph img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:18px;display:block;box-shadow:0 10px 28px rgba(0,0,0,.14)}
+h1{font-size:clamp(32px,5vw,50px);margin:6px 0 10px}.where{color:var(--mute)}.flags{display:inline-flex;gap:6px;vertical-align:-4px;margin-right:8px}.flags img{height:22px;width:auto;border-radius:3px;box-shadow:0 0 0 1px rgba(0,0,0,.12)}.rel .flag{height:14px;width:auto;border-radius:2px;margin-right:4px;vertical-align:-2px;box-shadow:0 0 0 1px rgba(0,0,0,.12)}.chili{color:var(--red)}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding:0;list-style:none}.facts li{padding:4px 12px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:14px}
+.cols{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(20px,4vw,48px);align-items:start}
+h2{font-size:clamp(24px,3vw,30px);margin:0 0 12px}section{margin:0 0 36px}
+.ing{width:100%;border-collapse:collapse;font-size:15px}.ing td{padding:7px 0;border-bottom:1px solid var(--line);vertical-align:top}.ing td:last-child{text-align:right;padding-left:12px;width:34%}.gl{font-size:12px;padding:1px 8px;border-radius:999px;border:1px solid var(--line);text-decoration:none;color:var(--red);white-space:nowrap;margin-left:4px}.ing th{text-align:left;padding:14px 0 4px;font-size:14px;color:var(--red)}
+.steps{margin:0;padding:0;list-style:none;counter-reset:st}.steps li{counter-increment:st;position:relative;padding:0 0 14px 44px}.steps li::before{content:counter(st);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-size:14px;font-weight:700}
+.story{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,3vw,32px);max-width:820px}.story figure{margin:0 0 22px}.story img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px;display:block}.story figcaption{font-size:14px;margin-top:6px}.story small{color:var(--mute);font-size:12px}.tale{max-width:none}.inl{margin:6px 0 26px}.inl img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px;display:block}.inl figcaption{font-size:14px;margin-top:6px}.inl small{display:block;color:var(--mute);font-size:12px}.tale p{margin:0 0 1.1em;font-size:17px;line-height:1.95}.tale>p:first-child{font-size:20px;line-height:1.8;font-weight:700}.tale p:last-child{margin-bottom:0}
+
+.share{display:flex;flex-wrap:wrap;gap:8px}.share a{min-height:44px;display:inline-flex;align-items:center;padding:0 18px;border-radius:999px;border:2px solid var(--line);text-decoration:none}
+.rel{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(160px,100%),1fr));gap:14px}.rel a{text-decoration:none;display:block}.rel a>img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:12px;display:block}.rel span{display:block;margin-top:6px;font-weight:700}
+.pn{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:18px}
+.note{font-size:13px;color:var(--mute)}.pcred{font-size:11px;line-height:1.6;color:var(--mute);opacity:.7;border-top:1px solid var(--line);padding-top:14px;margin-top:28px}.pcred h2{font-size:11px;font-family:inherit;font-weight:700;color:inherit;margin:0 0 4px}.pcred ul{margin:0 0 6px;padding:0;list-style:none}.pcred li{margin-bottom:2px}.pcred li b{font-weight:400}.pcred p{margin:0}.pcred a{color:inherit;text-decoration-color:color-mix(in srgb,currentColor 40%,transparent)}
+footer{background:var(--red);color:#fff;padding:28px 0;margin-top:40px}footer a{color:#fff}
+@media(max-width:700px){.hero,.cols{grid-template-columns:1fr}.hero img{max-width:320px;margin:auto}}`;
+fs.writeFileSync(path.join(OUT,'dishes','dish.css'),css);
+
+const head=(title,desc,url,img)=>`<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${esc(title)}</title>
+<meta name="description" content="${esc(desc)}">
+${BASE?`<link rel="canonical" href="${url}">`:''}
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="${SITE}">
+<meta property="og:title" content="${esc(title)}">
+<meta property="og:description" content="${esc(desc)}">
+${BASE?`<meta property="og:url" content="${url}">
+<meta property="og:image" content="${img}">`:''}
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap" rel="stylesheet">`;
+
+D.forEach((d,i)=>{
+  const url=abs(`dishes/${d.id}.html`), img=abs(`img/${d.id}.jpg`);
+  const title=`${d.n}の作り方と歴史|${d.c}の本格レシピ - ${SITE}`;
+  const desc=`${d.c}の${d.n}を本格レシピで。${d.d} 材料と分量(${d.sv})、作り方の手順、料理の歴史と背景を写真付きで紹介します。`.slice(0,160);
+  const ingRows=d.ing.map(x=>Array.isArray(x)?`<tr><td>${esc(x[0])}${glLink(x[0],'../')}</td><td>${esc(x[1])}</td></tr>`:`<tr><th colspan="2">${esc(x)}</th></tr>`).join('');
+  const rel=D.filter(x=>x.r===d.r&&x.id!==d.id).slice(0,6);
+  const prev=D[(i-1+D.length)%D.length],next=D[(i+1)%D.length];
+  const c=cred[d.id];
+  const shareText=encodeURIComponent(`${d.n}(${d.c})の本格レシピと歴史|${SITE}`);
+  const shareUrl=encodeURIComponent(url);
+  const ld={'@context':'https://schema.org','@type':'Recipe',name:d.n,description:d.d,recipeCuisine:d.c,recipeCategory:'メイン料理',
+    keywords:[d.n,d.c,REG[d.r][0],'本格レシピ','作り方','歴史'].join(','),recipeYield:d.sv,
+    recipeIngredient:d.ing.filter(Array.isArray).map(x=>`${x[0]} ${x[1]}`),
+    recipeInstructions:d.h.map((t,k)=>({'@type':'HowToStep',position:k+1,text:t})),
+    author:{'@type':'Organization',name:SITE},inLanguage:'ja'};
+  if(BASE){ld.image=[img];ld.url=url}
+  const crumbs={'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[
+    {'@type':'ListItem',position:1,name:SITE,...(BASE?{item:abs('')}:{})},
+    {'@type':'ListItem',position:2,name:REG[d.r][0],...(BASE?{item:abs('#list')}:{})},
+    {'@type':'ListItem',position:3,name:d.n}]};
+  const html=`${head(title,desc,url,img)}
+<link rel="stylesheet" href="dish.css">
+${jsonld(ld)}
+${jsonld(crumbs)}
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="../index.html">${SITE}</a><nav><a href="../index.html#list">料理一覧</a><a href="../glossary.html">食材・スパイス辞典</a><a href="../index.html#today">今日の一皿</a></nav></div></header>
+<main class="wrap">
+<p class="crumb"><a href="../index.html">${SITE}</a> › <a href="../index.html#list">${esc(REG[d.r][0])}</a> › ${esc(d.n)}</p>
+<article>
+<div class="hero">
+<figure class="ph"><img src="../img/${d.id}.jpg" alt="${esc(d.c)}の料理「${esc(d.n)}」の写真" width="600" height="600"></figure>
+<div>
+<div class="where"><span class="flags">${flagH(d.id,"../")}</span>${esc(d.c)}・${esc(REG[d.r][0])}</div>
+<h1>${esc(d.n)}の作り方</h1>
+<p>${esc(d.d)}</p>
+<ul class="facts"><li>${esc(d.sv)}</li><li>調理 ${esc(d.tm)}</li><li class="chili">${spice(d.s)}</li></ul>
+</div>
+</div>
+<section class="hist"><h2>${esc(d.n)}の歴史と背景</h2><div class="story">${H[d.id]&&HAS('hist',d.id+'.jpg')?`<figure><img src="${DU('hist/'+d.id+'.jpg')}" alt="${esc(H[d.id].cap)}" width="960" height="540" loading="lazy"><figcaption>${esc(H[d.id].cap)}</figcaption></figure>`:''}<div class="tale">${d.bg.split(/\n\n/).map((t,k)=>`<p>${esc(t)}</p>`+(k<2?inlFig(d.id,k+1,'../'):'')).join('')}</div></div></section>
+<div class="cols">
+<section><h2>材料(${esc(d.sv)})</h2><table class="ing">${ingRows}</table></section>
+<section><h2>作り方</h2><ol class="steps">${d.h.map(t=>`<li>${esc(t)}</li>`).join('')}</ol></section>
+</div>
+<section><h2>この料理をシェアする</h2><div class="share">
+<a href="https://twitter.com/intent/tweet?text=${shareText}${BASE?`&url=${shareUrl}`:''}">Xでポスト</a>
+${BASE?`<a href="https://social-plugins.line.me/lineit/share?url=${shareUrl}">LINEで送る</a>
+<a href="https://www.facebook.com/sharer/sharer.php?u=${shareUrl}">Facebookでシェア</a>`:''}
+</div></section>
+</article>
+<section><h2>${esc(REG[d.r][0])}のほかの料理</h2><div class="rel">${rel.map(x=>`<a href="${x.id}.html"><img src="../img/${x.id}.jpg" alt="${esc(x.n)}の写真" loading="lazy" width="600" height="600"><span>${esc(x.n)}</span><small>${flagH(x.id,'../')}${esc(x.c)}</small></a>`).join('')}</div></section>
+<nav class="pn"><a href="${prev.id}.html">← ${esc(prev.n)}</a><a href="${next.id}.html">${esc(next.n)} →</a></nav>
+<section class="pcred"><h2>写真のクレジット</h2><ul>${[[ '料理の写真',c,'正方形に切り抜き'],H[d.id]&&HAS('hist',d.id+'.jpg')?[H[d.id].cap,H[d.id],'切り抜き']:null,...[1,2].map(k=>INL[d.id+'-'+k]&&HAS('inl',d.id+'-'+k+'.jpg')?[INL[d.id+'-'+k].cap,INL[d.id+'-'+k],'切り抜き']:null)].filter(Boolean).map(([t,x,m])=>`<li><b>${esc(t)}</b>:${esc(x.art||'作者不明')} / ${licH(x.lic)} / <a href="${fileUrl(x.f)}">Wikimedia Commons</a>(${m})</li>`).join('')}</ul><p>レシピは現地の伝統的な作り方をもとに独自にまとめたものです。分量や時間は目安です。<a href="../credits.html">サイト内の画像の著作権表示一覧</a></p></section>
+</main>
+<footer><div class="wrap"><a href="../index.html">${SITE}</a> | <a href="../glossary.html">食材・スパイス辞典</a> | <a href="../credits.html">画像の著作権表示</a> | 世界各地の料理${D.length}皿を、本格レシピと歴史で紹介しています。</div></footer>
+</body>
+</html>`;
+  fs.writeFileSync(path.join(OUT,'dishes',`${d.id}.html`),html);
+});
+
+/* ---------- トップページ ---------- */
+let s=fs.readFileSync(path.join(__dirname,'index.src.html'),'utf8');
+const R=(a,b)=>{if(!s.includes(a))throw new Error('missing: '+a.slice(0,60));s=s.replace(a,b)};
+{const J=o=>JSON.stringify(o).replace(/</g,'\\u003c');
+ const keys=['id','n','c','r','s','d','i','b','t','v','vc','sb','g','ad','no'];
+ const rc=Object.fromEntries(D.map(d=>[d.id,{sv:d.sv,tm:d.tm,ing:d.ing,h:d.h}]));
+ const n0=s.length;
+ s=s.replace(/const RC=\{[\s\S]*?\};\n/,()=>'const RC='+J(rc)+';\n');
+ s=s.replace(/const D=\[[\s\S]*?\n\];\n/,()=>'const D='+J(D.map(d=>Object.fromEntries(keys.filter(k=>k in d).map(k=>[k,d[k]]))))+';\n');
+ s=s.replace(/const CR=\[[\s\S]*?\];\n/,()=>'const CR='+J(CR)+';\n');
+ s=s.replace('<span class="sub">～52皿～</span>','<span class="sub">～'+D.length+'皿～</span>');
+}
+
+const ttl=`${SITE}|世界の料理${D.length}皿の本格レシピと歴史を写真で紹介`;
+const dsc=`フォー、パエリア、ビリヤニ、インジェラ、モレ・ポブラーノまで。アジア・中東・ヨーロッパ・アフリカ・アメリカ大陸・オセアニアの料理${D.length}皿を、材料と分量つきの本格レシピ、作り方、歴史と背景とともに写真で紹介する料理図鑑です。`;
+const itemList={'@context':'https://schema.org','@type':'ItemList',name:`世界の料理${D.length}皿`,itemListElement:D.map((d,k)=>({'@type':'ListItem',position:k+1,name:d.n,...(BASE?{url:abs(`dishes/${d.id}.html`)}:{})}))};
+const site={'@context':'https://schema.org','@type':'WebSite',name:SITE,inLanguage:'ja',description:dsc,...(BASE?{url:abs('')}:{})};
+R('<title>世界の食卓図鑑</title>',`<title>${ttl}</title>
+<meta name="description" content="${dsc}">
+${BASE?`<link rel="canonical" href="${abs('')}">`:''}
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="${SITE}">
+<meta property="og:title" content="${ttl}">
+<meta property="og:description" content="${dsc}">
+${BASE?`<meta property="og:url" content="${abs('')}">
+<meta property="og:image" content="${abs('img/paella.jpg')}">`:''}
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+${jsonld(site)}
+${jsonld(itemList)}`);
+const cardTpl=d=>`<a class="card" href="dishes/${d.id}.html" data-id="${d.id}"><div class="pic"><img src="img/${d.id}.jpg" alt="${esc(d.n)}の写真" loading="lazy" width="600" height="600"></div><h3>${esc(d.n)}</h3><div class="meta"><span>${flagH(d.id,"")}${esc(d.c)}</span><span class="chili">${spice(d.s)}</span></div><div class="meta"><span>調理 ${esc(d.tm)}</span></div><p>${esc(d.d)}</p></a>`;
+R('<div class="grid" id="grid"></div>',`<div class="grid" id="grid">${D.map(cardTpl).join('')}</div>`);
+R('`<button class="card" type="button" data-id="${d.id}">','`<a class="card" href="dishes/${d.id}.html" data-id="${d.id}">');
+R('<p>${d.d}</p></button>`','<p>${d.d}</p></a>`');
+R("grid.addEventListener('click',e=>{const b=e.target.closest('.card');if(b)open(b.dataset.id)});","");
+R('<button class="ghost" id="dNext" type="button">次の皿 →</button></div>','<button class="ghost" id="dNext" type="button">次の皿 →</button><a class="ghost" id="dPage" href="#" style="display:inline-flex;align-items:center;text-decoration:none">この料理のページ・シェア</a></div>');
+R("$('dTime').textContent=","$('dPage').href='dishes/'+d.id+'.html';$('dTime').textContent=");
+R('.card{background:var(--card);','.card{color:inherit;text-decoration:none;background:var(--card);');
+R('      <strong>歴史・背景</strong>\n      <p class="bg" id="dBg"></p>\n','');
+R('<strong>材料</strong> <span class="count" id="dSv"></span>','<strong>歴史・背景</strong>\n      <p class="bg" id="dBg" style="margin-bottom:18px"></p>\n      <strong>材料</strong> <span class="count" id="dSv"></span>');
+const HI={};for(const [k,v] of Object.entries(H))if(HAS('hist',k+'.jpg'))HI[k]=v;
+R('<p class="bg" id="dBg" style="margin-bottom:18px"></p>','<figure class="hfig" id="dHf" hidden><img id="dHi" alt=""><figcaption id="dHc"></figcaption></figure>\n      <p class="bg" id="dBg" style="margin-bottom:18px"></p>');
+R('<p id="tdBg" style="font-size:15px;opacity:.85;margin:0"></p>','<p id="tdBg" style="font-size:15px;opacity:.85;margin:0"></p>\n      <figure class="hfig" id="tdHf" hidden><img id="tdHi" alt=""><figcaption id="tdHc"></figcaption></figure>');
+R('.steps{','.hfig{margin:8px 0 0}.hfig img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px;display:block}.hfig figcaption{font-size:13px;margin-top:4px;opacity:.85}.hfig figcaption small{display:block;font-size:11px;opacity:.8}\n.steps{');
+R("D.forEach(d=>{const r=RC[d.id];","const HI={};\nconst setH=(pre,d)=>{const h=HI[d.id],f=document.getElementById(pre+'Hf');if(!h){f.hidden=true;return}f.hidden=false;const im=document.getElementById(pre+'Hi');im.src='img/hist/'+d.id+'.jpg';im.alt=h.cap;const c=document.getElementById(pre+'Hc');c.textContent=h.cap;};\nD.forEach(d=>{const r=RC[d.id];");
+R("$('dBg').textContent=d.bg;","$('dBg').textContent=d.bg;setH('d',d);");
+R("$('tdBg').textContent=td.bg;","$('tdBg').textContent=td.bg;setH('td',td);");
+R('meta"><span>${d.c}</span>','meta"><span>${fl(d)}${d.c}</span>');
+R("$('dWhere').textContent=where(d);","$('dWhere').innerHTML=fl(d)+where(d);");
+R("$('tdWhere').textContent=where(td)","$('tdWhere').innerHTML=fl(td)+where(td)");
+R("const setH=","const FD="+JSON.stringify(FD())+";\nconst FLG="+JSON.stringify(FLG)+";\nconst fl=d=>(FLG[d.id]||[]).map(([c,n])=>`<img class=\"flag\" src=\"${FD[c]}\" alt=\"${n}の国旗\" title=\"${n}\" height=\"18\">`).join('');\nconst setH=");
+R('.steps{','.flag{height:16px;width:auto;border-radius:2px;margin-right:6px;vertical-align:-3px;box-shadow:0 0 0 1px rgba(0,0,0,.12)}#dWhere .flag,#tdWhere .flag{height:22px;vertical-align:-5px}\n.steps{');
+R('.card img,.dlg .pic img','.card .pic img,.dlg .pic img');
+R('<a href="#top">ページの先頭へ</a>','<a href="credits.html">画像の著作権表示</a> <a href="#top">ページの先頭へ</a>');
+R('<details class="credits" id="credits"><summary>写真のクレジットとライセンス</summary>','<p class="note"><a href="credits.html">サイト内のすべての画像の著作権表示・ライセンス一覧はこちら</a></p>\n    <details class="credits" id="credits"><summary>料理写真のクレジットとライセンス</summary>');
+R('<div id="tdPic"></div>','<div><div id="tdPic"></div><p class="cr" id="tdCr"></p></div>');
+R("$('dPic').innerHTML=svg(d);","$('dPic').innerHTML=svg(d)+crH(d);");
+R("$('tdPic').innerHTML=svg(td);","$('tdPic').innerHTML=svg(td);$('tdCr').innerHTML=crH(td);");
+R("const setH=","const licU=l=>{const m=/^CC (BY(?:-SA)?) ([\\d.]+)/i.exec(l||'');if(m)return`https://creativecommons.org/licenses/${m[1].toLowerCase()}/${m[2]}/deed.ja`;if(/^CC0/i.test(l||''))return'https://creativecommons.org/publicdomain/zero/1.0/deed.ja';return''};\nconst crH=d=>{const c=CR.find(x=>x.id===d.id);if(!c)return'';const u=licU(c.lic);return`<p class=\"cr\">写真:${esc(c.art||'作者不明')} / ${u?`<a href=\"${u}\">${esc(c.lic)}</a>`:esc(c.lic)} / <a href=\"https://commons.wikimedia.org/wiki/File:${encodeURIComponent(c.f)}\">Wikimedia Commons</a>(正方形に切り抜き)</p>`};\nconst setH=");
+R('.steps{','.cr{font-size:12px;opacity:.75;margin:8px 12px 0;text-align:center}.cr a{color:inherit}.dlg .pic .cr{padding:0 12px 14px}\n.steps{');
+{
+const row=(id,c,src,kind)=>{const d=D.find(x=>x.id===id);return`<tr><td>${src?`<img src="${src}" alt="" width="96" height="96" loading="lazy">`:''}</td><td><a href="dishes/${id}.html">${esc(d.n)}</a>${c.cap?`<br><small>${esc(c.cap)}</small>`:''}</td><td><a href="${fileUrl(c.f)}">${esc(c.f.replace(/_/g,' '))}</a></td><td>${esc(c.art||'作者不明')}</td><td>${licH(c.lic)}</td><td>${kind==='hist'?'16:9に切り抜き・縮小':'正方形に切り抜き・縮小'}</td></tr>`};
+const head2=`<thead><tr><th>画像</th><th>料理</th><th>元の作品(Wikimedia Commons)</th><th>作者</th><th>ライセンス</th><th>改変</th></tr></thead>`;
+const html=`<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>画像の著作権表示 - ${SITE}</title><meta name="description" content="${SITE}で使用している写真の作者、出典、ライセンスの一覧です。">
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="dishes/dish.css">
+<style>table.cl{width:100%;border-collapse:collapse;font-size:14px}.cl th,.cl td{text-align:left;padding:8px 10px 8px 0;border-bottom:1px solid var(--line);vertical-align:top}.cl td:nth-child(3){overflow-wrap:anywhere}.cl img{border-radius:6px;object-fit:cover;display:block}.scroll{overflow-x:auto}</style>
+</head><body>
+<header><div class="wrap"><a class="logo" href="index.html">${SITE}</a><nav><a href="index.html#list">料理一覧</a></nav></div></header>
+<main class="wrap">
+<h1 style="font-size:clamp(28px,4vw,40px);margin:28px 0 12px">画像の著作権表示</h1>
+<p>このサイトの料理写真と、歴史・背景の写真は、Wikimedia Commonsで公開されている画像を、それぞれのライセンスの条件に従って使用しています。著作権は各作者に帰属します。サイトでの表示にあたり、切り抜きと縮小を行っています。</p>
+<p>CC BY / CC BY-SA の画像は作者名の表示を条件に利用できます。CC BY-SA の画像を改変したもの(切り抜いた画像)は、同じ CC BY-SA ライセンスで提供されます。パブリックドメイン・CC0 の画像は著作権の制約なく利用できるものですが、出典として作者名を記載しています。</p>
+<section><h2>料理の写真(${D.length}点)</h2><div class="scroll"><table class="cl">${head2}<tbody>${D.map(d=>cred[d.id]&&row(d.id,cred[d.id],`img/${d.id}.jpg`,'dish')).filter(Boolean).join('')}</tbody></table></div></section>
+<section><h2>歴史・背景の写真(${Object.keys(HI).length}点)</h2><div class="scroll"><table class="cl">${head2}<tbody>${D.filter(d=>HI[d.id]).map(d=>row(d.id,HI[d.id],null,'hist')).join('')}</tbody></table></div></section>
+${Object.keys(INL).length?`<section><h2>本文中の写真</h2><div class="scroll"><table class="cl">${head2}<tbody>${D.flatMap(d=>[1,2].filter(k=>INL[d.id+'-'+k]&&HAS('inl',d.id+'-'+k+'.jpg')).map(k=>row(d.id,INL[d.id+'-'+k],null,'hist'))).join('')}</tbody></table></div></section>`:''}<section><h2>食材・スパイス辞典の写真(${Object.keys(GLI).length}点)</h2><div class="scroll"><table class="cl"><thead><tr><th>画像</th><th>食材</th><th>元の作品(Wikimedia Commons)</th><th>作者</th><th>ライセンス</th><th>改変</th></tr></thead><tbody>${GL.filter(g=>GLI[g.id]).map(g=>{const c=GLI[g.id];return`<tr><td></td><td><a href="glossary.html#g-${g.id}">${esc(g.n)}</a></td><td><a href="${fileUrl(c.f)}">${esc(c.f.replace(/_/g,' '))}</a></td><td>${esc(c.art||'作者不明')}</td><td>${licH(c.lic)}</td><td>正方形に切り抜き・縮小</td></tr>`}).join('')}</tbody></table></div></section><section><h2>国旗の画像</h2><p>国旗の画像は、運営者が用意した国旗素材を縮小して使用しています。${Object.keys(FCR).length?'次の国旗はWikimedia Commonsの画像を縮小して使用しています。':''}</p>${Object.keys(FCR).length?`<ul>${Object.entries(FCR).map(([k,c])=>`<li>${esc(c.n||k)}:<a href="${fileUrl(c.f)}">${esc(c.f.replace(/_/g,' '))}</a> / ${esc(c.art||'作者不明')} / ${licH(c.lic)}</li>`).join('')}</ul>`:''}</section>
+<section><h2>文章とレシピ</h2><p>料理の説明、歴史・背景、レシピの文章は、${SITE}が独自に作成したものです。</p></section>
+</main>
+<footer><div class="wrap"><a href="index.html">${SITE}</a></div></footer>
+</body></html>`;
+fs.writeFileSync(path.join(OUT,'credits.html'),html);
+}
+s=s.replace(/const BG=\{[\s\S]*?\};\n/,()=>'const BG='+JSON.stringify(Object.fromEntries(D.map(d=>[d.id,d.bg]))).replace(/</g,'\\u003c')+';\n');
+R('<p class="bg" id="dBg" style="margin-bottom:18px"></p>','<div class="bg" id="dBg" style="margin-bottom:18px"></div>');
+R("$('dBg').textContent=d.bg;","$('dBg').innerHTML=d.bg.split(/\\n\\n/).map(t=>'<p>'+esc(t)+'</p>').join('');");
+R("$('tdBg').textContent=td.bg;","$('tdBg').textContent=td.bg.split(/\\n\\n/)[0];");
+R('.steps{','#dBg p{margin:0 0 .9em;line-height:1.9}#dBg p:first-child{font-weight:700;font-size:17px}#dBg p:last-child{margin:0}\n.steps{');
+{const IN={};for(const [k,v] of Object.entries(INL))if(HAS('inl',k+'.jpg'))IN[k]=v;
+R("$('dBg').innerHTML=d.bg.split(/\\n\\n/).map(t=>'<p>'+esc(t)+'</p>').join('');","$('dBg').innerHTML=d.bg.split(/\\n\\n/).map((t,k)=>'<p>'+esc(t)+'</p>'+(k<2?inF(d.id,k+1):'')).join('');");
+R("const setH=","const IN={};\nconst inF=(id,k)=>{const x=IN[id+'-'+k];if(!x)return'';return'<figure class=\"hfig\"><img src=\"img/inl/'+id+'-'+k+'.jpg\" alt=\"'+esc(x.cap)+'\" loading=\"lazy\"><figcaption>'+esc(x.cap)+'</figcaption></figure>'};\nconst setH=");
+R('#dBg p{','#dBg .hfig{margin:4px 0 16px}#dBg p{');}
+R('<div class="links"><a href="#list">料理一覧</a>','<div class="links"><a href="#list">料理一覧</a><a href="glossary.html">食材・スパイス辞典</a>');
+R('<a href="credits.html">画像の著作権表示</a> <a href="#top">','<a href="glossary.html">食材・スパイス辞典</a> <a href="credits.html">画像の著作権表示</a> <a href="#top">');
+R("Array.isArray(x)?`<tr><td>${x[0]}</td>","Array.isArray(x)?`<tr><td>${x[0]}${glL(x[0])}</td>");
+R("const setH=","const GLM="+JSON.stringify(GL.map(g=>[g.id,g.n,g.m])).replace(/</g,'\\u003c')+";\nconst glL=n=>GLM.filter(g=>g[2].some(m=>n.includes(m))).map(g=>` <a class=\"gl\" href=\"glossary.html#g-${g[0]}\" title=\"${g[1]}の解説\">解説</a>`).join('');\nconst setH=");
+R('.steps{','.gl{font-size:12px;padding:1px 8px;border-radius:999px;border:1px solid var(--line);text-decoration:none;color:var(--red);white-space:nowrap;margin-left:4px}\n.steps{');
+{
+const CATS=['スパイス・ハーブ','唐辛子','調味料・ソース','乳製品・油脂','穀物・豆・粉','野菜・果物・木の実','肉・魚・加工品','パン・その他'];
+const use=Object.fromEntries(GL.map(g=>[g.id,D.filter(d=>d.ing.some(x=>Array.isArray(x)&&g.m.some(m=>x[0].includes(m))))]));
+const card=g=>{const im=GLI[g.id];return`<article class="gcard" id="g-${g.id}" data-c="${esc(g.c)}" data-t="${esc([g.n,g.o,g.d,g.j,...use[g.id].map(d=>d.n)].join(' ').toLowerCase())}"><div class="gtop">${im?`<img class="gimg" src="${DU('gl/'+g.id+'.jpg')}" alt="${esc(g.n)}の写真" width="480" height="480" loading="lazy">`:''}<div class="gti"><div class="gh"><h2>${esc(g.n)}</h2><span class="tag">${esc(g.c)}</span></div><p class="orig">${esc(g.o)}</p></div></div><p>${esc(g.d)}</p><div class="jp"><b>日本での入手・代用</b><p>${esc(g.j)}</p></div><div class="uses"><b>使う料理</b>${use[g.id].map(d=>`<a href="dishes/${d.id}.html">${flagH(d.id,'')}${esc(d.n)}</a>`).join('')}</div>${im?`<p class="gcr">写真:${esc(im.art||'作者不明')} / ${licH(im.lic)} / <a href="${fileUrl(im.f)}">Wikimedia Commons</a>(切り抜き)</p>`:''}</article>`};
+const ttl2=`食材・スパイス辞典|世界の料理に出てくる${GL.length}の食材 - ${SITE}`;
+const dsc2='ベルベレ、ラス・エル・ハヌート、ケチャップマニス、ガランガル、ジャミードなど、世界の料理に出てくる珍しい食材とスパイスを解説。日本での入手方法や代用品、使う料理もまとめています。';
+const glLd={'@context':'https://schema.org','@type':'DefinedTermSet',name:'食材・スパイス辞典',inLanguage:'ja',hasDefinedTerm:GL.map(g=>({'@type':'DefinedTerm',name:g.n,alternateName:g.o,description:g.d}))};
+const html=`<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${ttl2}</title><meta name="description" content="${dsc2}">
+${BASE?`<link rel="canonical" href="${abs('glossary.html')}">`:''}
+<meta property="og:type" content="website"><meta property="og:site_name" content="${SITE}"><meta property="og:title" content="${ttl2}"><meta property="og:description" content="${dsc2}">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="dishes/dish.css">
+${jsonld(glLd)}
+<style>
+.ghero{padding:28px 0 8px}.ghero h1{font-size:clamp(32px,5vw,48px);margin:0 0 10px}
+.tools{position:sticky;top:0;z-index:2;background:var(--bg);padding:12px 0;border-bottom:1px solid var(--line);margin-bottom:20px}
+.tools input{width:100%;max-width:520px;height:48px;border-radius:999px;border:2px solid var(--line);padding:0 20px;font:inherit;font-size:16px;background:var(--card);color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.chips button{min-height:40px;padding:0 14px;border-radius:999px;border:2px solid var(--line);background:transparent;color:inherit;font:inherit;font-size:14px;cursor:pointer}.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.idx{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:14px;margin:0 0 24px}.idx a{color:var(--mute)}
+.ggrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(340px,100%),1fr));gap:18px}
+.gcard{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;scroll-margin-top:150px}
+.gcard:target{outline:3px solid var(--sun)}
+.gh{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}.gh h2{font-size:24px;margin:0}
+.tag{font-size:12px;padding:2px 10px;border-radius:999px;background:var(--red);color:#fff;white-space:nowrap}
+.orig{color:var(--mute);font-size:14px;margin:2px 0 8px}.gcard p{margin:0 0 10px}
+.jp{background:var(--bg);border-radius:10px;padding:10px 14px;margin:10px 0;font-size:15px}.jp p{margin:4px 0 0}
+.uses{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:14px}.uses b{margin-right:4px}.uses a{text-decoration:none;padding:3px 10px;border-radius:999px;border:1px solid var(--line);display:inline-flex;align-items:center}
+.uses .flag{height:12px;width:auto;margin-right:5px;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.12)}
+.gtop{display:flex;gap:16px;align-items:center;margin-bottom:10px}.gimg{width:112px;height:112px;border-radius:12px;object-fit:cover;flex:none;display:block}.gti{flex:1}.gcr{font-size:11px;color:var(--mute);opacity:.75;margin:12px 0 0!important}.gcr a{color:inherit}.gimg{cursor:zoom-in;transition:transform .15s}.gimg:hover{transform:scale(1.04)}#zoom{border:0;border-radius:18px;padding:0;background:var(--bg);color:var(--ink);max-width:min(560px,94vw);width:100%;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.4)}#zoom::backdrop{background:rgba(0,0,0,.7)}#zoom img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;display:block}#zoom p{margin:0;padding:12px 18px 16px;display:flex;flex-direction:column;gap:4px}#zoom p b{font-size:18px}#zoom small{font-size:12px;color:var(--mute)}#zoom small a{color:inherit}.zx{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;font-size:24px;line-height:1;cursor:pointer}@media(max-width:500px){.gimg{width:76px;height:76px}.gtop{gap:12px}.gh h2{font-size:21px}}.none{color:var(--mute);padding:30px 0}@media(max-width:700px){.tools{position:static}.gcard{scroll-margin-top:16px}}
+</style>
+</head><body>
+<header><div class="wrap"><a class="logo" href="index.html">${SITE}</a><nav><a href="index.html#list">料理一覧</a><a href="glossary.html">食材・スパイス辞典</a></nav></div></header>
+<main class="wrap">
+<div class="ghero"><h1>食材・スパイス辞典</h1><p>レシピに出てくる、日本ではなじみの薄い食材やスパイス${GL.length}種を解説しています。どんな味や香りか、日本ではどこで手に入るか、手に入らないときに何で代用するか、そしてどの料理に使うかがわかります。</p></div>
+<div class="tools"><input id="q" type="search" placeholder="食材名・料理名・国名で探す(例:唐辛子、モロッコ)" aria-label="食材を検索"><div class="chips" id="chips"><button type="button" data-c="" aria-pressed="true">すべて</button>${CATS.map(c=>`<button type="button" data-c="${c}" aria-pressed="false">${c}</button>`).join('')}</div></div>
+<nav class="idx" aria-label="五十音順の索引">${[...GL].sort((a,b)=>a.n.localeCompare(b.n,'ja')).map(g=>`<a href="#g-${g.id}">${esc(g.n)}</a>`).join('')}</nav>
+${CATS.map(c=>{const gs=GL.filter(g=>g.c===c);return gs.length?`<section class="gsec" data-c="${c}"><h2 style="font-size:clamp(24px,3vw,30px);margin:8px 0 14px">${c}</h2><div class="ggrid">${gs.map(card).join('')}</div></section>`:''}).join('')}
+<p class="none" id="none" hidden>該当する食材が見つかりませんでした。</p>
+<dialog id="zoom" aria-label="写真の拡大表示"><button type="button" class="zx" aria-label="閉じる">×</button><img id="zimg" alt=""><p id="zcap"></p></dialog>
+<p class="note">解説は、各料理のレシピに合わせて独自にまとめたものです。入手先は時期や地域によって変わります。</p>
+</main>
+<footer><div class="wrap"><a href="index.html">${SITE}</a> | <a href="credits.html">画像の著作権表示</a></div></footer>
+<script>
+{
+const q=document.getElementById('q'),chips=document.getElementById('chips');let cat='';
+function f(){const t=q.value.trim().toLowerCase();let n=0;
+ document.querySelectorAll('.gcard').forEach(c=>{const ok=(!cat||c.dataset.c===cat)&&(!t||c.dataset.t.includes(t));c.hidden=!ok;if(ok)n++});
+ document.querySelectorAll('.gsec').forEach(s=>{s.hidden=![...s.querySelectorAll('.gcard')].some(c=>!c.hidden)});
+ document.getElementById('none').hidden=n>0;}
+q.addEventListener('input',f);
+const z=document.getElementById('zoom'),zi=document.getElementById('zimg'),zc=document.getElementById('zcap');
+document.addEventListener('click',e=>{const im=e.target.closest('.gimg');if(im){const card=im.closest('.gcard');zi.src=im.src;zi.alt=im.alt;const cr=card.querySelector('.gcr');zc.innerHTML='<b>'+card.querySelector('h2').textContent+'</b>'+(cr?'<small>'+cr.innerHTML+'</small>':'');z.showModal();return}if(e.target===z||e.target.closest('.zx'))z.close()});
+chips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cat=b.dataset.c;chips.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));f()});
+}
+</script>
+</body></html>`;
+fs.writeFileSync(path.join(OUT,'glossary.html'),html);
+}
+R("$('dPic').innerHTML=svg(d)+crH(d);","$('dPic').innerHTML=svg(d);$('dCr').innerHTML=crAll(d);");
+R("$('tdPic').innerHTML=svg(td);$('tdCr').innerHTML=crH(td);","$('tdPic').innerHTML=svg(td);$('tdCr').innerHTML=crAll(td);");
+R('<div><div id="tdPic"></div><p class="cr" id="tdCr"></p></div>','<div id="tdPic"></div>');
+R('<button class="ghost" id="tdOpen" type="button" style="border-color:rgba(0,0,0,.25)">作り方を見る</button>\n      </div>','<button class="ghost" id="tdOpen" type="button" style="border-color:rgba(0,0,0,.25)">作り方を見る</button>\n      </div>\n      <div class="pcr" id="tdCr"></div>');
+R('<div class="row"><button class="ghost" id="dPrev"','<div class="pcr" id="dCr"></div>\n      <div class="row"><button class="ghost" id="dPrev"');
+R("const setH=","const crLine=(t,x,m)=>{const u=licU(x.lic);return'<li><b>'+esc(t)+'</b>:'+esc(x.art||'作者不明')+' / '+(u?'<a href=\"'+u+'\">'+esc(x.lic)+'</a>':esc(x.lic))+' / <a href=\"https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(x.f)+'\">Wikimedia Commons</a>('+m+')</li>'};\nconst crAll=d=>{const c=CR.find(x=>x.id===d.id),L=[];if(c)L.push(crLine('料理の写真',c,'正方形に切り抜き'));if(HI[d.id])L.push(crLine(HI[d.id].cap,HI[d.id],'切り抜き'));[1,2].forEach(k=>{const x=IN[d.id+'-'+k];if(x)L.push(crLine(x.cap,x,'切り抜き'))});return L.length?'<b class=\"pcrh\">写真のクレジット</b><ul>'+L.join('')+'</ul>':''};\nconst setH=");
+R('.steps{','.pcr{font-size:11px;line-height:1.6;color:var(--mute);opacity:.7;margin-top:18px;border-top:1px solid var(--line);padding-top:10px}.pcr ul{margin:2px 0 0;padding:0;list-style:none}.pcr li{margin-bottom:2px}.pcr li b{font-weight:400}.pcr a{color:inherit;text-decoration-color:color-mix(in srgb,currentColor 40%,transparent)}.pcrh{font-size:11px}.today .pcr{color:inherit;opacity:.6;border-color:rgba(0,0,0,.15)}\n.steps{');
+R('.steps{','.hero h1 .sub{margin-right:.3em;white-space:nowrap}\n.steps{');
+{
+const SL=[...Object.entries(HI).filter(([k])=>SLK.includes(k)).map(([k,v])=>['img/hist/'+k+'.jpg',v])].map(([src,v])=>[src,v.cap,v.art||'作者不明',v.lic]);
+R('<header class="band hero" id="top">\n  <div class="wrap">','<header class="band hero" id="top">\n  <div class="slides" aria-hidden="true"><div class="sl on"></div><div class="sl"></div></div>\n  <div class="wrap">');
+
+R('.hero{background:var(--red);color:#fff;padding-bottom:0}','.hero{background:var(--red);color:#fff;padding-bottom:0;position:relative;isolation:isolate}.hero>.wrap,.hero>.table{position:relative;z-index:1}.slides{position:absolute;inset:0;z-index:0;overflow:hidden}.sl{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1.8s ease;transform:scale(1.04)}.sl.on{opacity:1;animation:kb 22s ease-out forwards}@keyframes kb{from{transform:scale(1.08)}to{transform:scale(1)}}.slides::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(25,10,6,.82) 0%,rgba(25,10,6,.6) 45%,rgba(25,10,6,.28) 100%),linear-gradient(0deg,rgba(150,35,20,.55) 0%,rgba(150,35,20,0) 40%)}.hero h1,.hero .lead{text-shadow:0 2px 12px rgba(0,0,0,.45)}.slcr{font-size:11px;opacity:.75;margin:14px 0 0;min-height:1.6em;max-width:60em}.slcr a{color:inherit}@media(prefers-reduced-motion:reduce){.sl{transition:none}.sl.on{animation:none}}');
+R("renderTabs();render();renderToday();","renderTabs();render();renderToday();\n{const SL="+JSON.stringify(SL).replace(/</g,'\\u003c')+";for(let i=SL.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[SL[i],SL[j]]=[SL[j],SL[i]]}\nconst ls=document.querySelectorAll('.sl'),cr=document.getElementById('slcr'),cp=document.getElementById('slcap');let k=0,cur=0;\nconst show=n=>{const [src,cap,art,lic]=SL[n%SL.length];const im=new Image();im.onload=()=>{const nx=ls[1-cur];nx.style.backgroundImage='url(\"'+src+'\")';nx.classList.remove('on');void nx.offsetWidth;nx.classList.add('on');ls[cur].classList.remove('on');cur=1-cur;const u=licU(lic);cr.innerHTML='背景写真「'+esc(cap)+'」:'+esc(art)+' / '+(u?'<a href=\"'+u+'\">'+esc(lic)+'</a>':esc(lic))+'(Wikimedia Commons)';cp.textContent='背景写真:'+cap};im.src=src};\nif(SL.length){show(0);if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(()=>{if(!document.hidden)show(++k)},20000)}}");
+}
+R('\n  <div class="table" id="tableSvg" aria-hidden="true"></div>','');
+R("const tbl=document.getElementById('tableSvg');","");
+s=s.replace("tbl.innerHTML=pick.map(id=>`<img src=\"img/${id}.jpg\" alt=\"\">`).join('');","");
+R('.after-hero{padding-top:calc(6% + 32px)}','.after-hero{padding-top:clamp(28px,4vw,56px)}');
+R('.after-hero{padding-top:calc(10% + 24px)}','.after-hero{padding-top:28px}');
+R('.hero{background:var(--red);color:#fff;padding-bottom:0;','.hero{background:var(--red);color:#fff;padding-bottom:clamp(20px,2.5vw,36px);');
+s=s.replace(/<p class="lead">[^<]*<\/p>/,'<p class="lead"><strong class="upd">毎日10皿ずつ追加更新中!</strong></p>');
+s=s.replace('\n</footer>','\n  <div class="wrap"><p class="slcr" id="slcr"></p></div>\n</footer>');
+R('.steps{','.upd{display:inline-block;background:var(--sun);color:#1c1410;padding:2px 12px;border-radius:999px;margin-bottom:8px;text-shadow:none;font-size:15px}footer .slcr{margin:16px 0 0;opacity:.7}\n.steps{');
+R('    </form>\n  </div>','    </form>\n    <p class="slcap" id="slcap"></p>\n  </div>');
+R('.steps{','.slcap{font-size:12px;opacity:.8;margin:14px 0 0;min-height:1.6em}\n.steps{');
+{
+const SUBS={asia:['東アジア','東南アジア','南アジア'],mideast:['中東','中央アジア','コーカサス'],europe:['西ヨーロッパ','南ヨーロッパ','東ヨーロッパ'],africa:['北アフリカ','西アフリカ','中部アフリカ','東アフリカ','南部アフリカ'],america:['北アメリカ','メキシコ・カリブ','南アメリカ'],oceania:['オーストラリア・NZ','太平洋の島々']};
+const SUB=Object.fromEntries(D.map(d=>[d.id,d.sb]));
+for(const d of D){if(!SUB[d.id])throw new Error('nosub '+d.id);if(!SUBS[d.r].includes(SUB[d.id]))throw new Error('badsub '+d.id)}
+R('    <div class="tabs" id="tabs" role="group" aria-label="地域で絞り込む"></div>\n    <div class="grid" id="grid">','    <div class="lay"><aside class="side"><div class="tabs" id="tabs" role="group" aria-label="地域と国で絞り込む"></div></aside><div class="lmain"><div class="achips" id="achips"></div><div class="grid" id="grid">');
+s=s.replace(/(<div class="grid" id="grid">[\s\S]*?<\/div>)(\s*<p class="note">)/,(m,a,b)=>a+'</div></div>'+b);
+R("function renderTabs(){\n  const items=[['all','すべて',D.length],...Object.entries(REG).map(([k,v])=>[k,v[0],D.filter(d=>d.r===k).length])];\n  tabs.innerHTML=items.map(([k,l,n])=>`<button class=\"tab\" type=\"button\" data-r=\"${k}\" aria-pressed=\"${k===region}\">${l}<small>${n}</small></button>`).join('');\n}",fs.readFileSync(path.join(__dirname,"nav.inc.js"),"utf8").replace("__SUBS__",JSON.stringify(SUBS)).replace("__SUB__",JSON.stringify(SUB)));
+R("return D.filter(d=>(region==='all'||d.r===region)&&","return D.filter(d=>inSel(d)&&");
+R("tabs.addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;region=b.dataset.r;renderTabs();render()});","tabs.addEventListener('click',e=>{const b=e.target.closest('.nv');if(!b)return;const {t,v,s}=b.dataset;if(t==='r'||t==='s'){const key=t==='r'?v:'s:'+v;if(isOn(t,v)&&OPN.has(key))OPN.delete(key);else OPN.add(key)}SEL=t==='all'?{t}:{t,v,s};renderTabs();render()});\ndocument.getElementById('achips').addEventListener('click',e=>{if(e.target.closest('[data-a=all]')){SEL={t:'all'};renderTabs();render()}});");
+R('.steps{',fs.readFileSync(path.join(__dirname,'nav.inc.css'),'utf8')+'.steps{');
+}
+
+R('<section class="band after-hero" id="list">',fs.readFileSync(path.join(__dirname,'home.inc.html'),'utf8')+'<section class="band" id="list">');
+R('    <p class="slcap" id="slcap"></p>','    <div class="kw" id="kw"><span>人気の食材</span>'+['ココナッツミルク','ライム','ヨーグルト','ひよこ豆','羊肉','クミン','パクチー','チーズ'].map(w=>`<button type="button">${w}</button>`).join('')+'</div>\n    <p class="slcap" id="slcap"></p>');
+R('<div class="links"><a href="#list">料理一覧</a><a href="glossary.html">食材・スパイス辞典</a><a href="#today">今日の一皿</a></div>','<div class="links"><a href="#pick">ピックアップ</a><a href="#genre">ジャンル</a><a href="#area">地域</a><a href="#list">料理一覧</a><a href="glossary.html">食材・スパイス辞典</a></div>');
+R('.steps{',fs.readFileSync(path.join(__dirname,'home.inc.css'),'utf8')+'.steps{');
+R('renderTabs();render();renderToday();',fs.readFileSync(path.join(__dirname,'home.inc.js'),'utf8')+'\nrenderTabs();render();renderToday();');
+R("$('tdOpen').onclick=()=>open(td.id);","$('tdOpen').onclick=()=>{location.href='dishes/'+td.id+'.html'};");
+fs.writeFileSync(path.join(OUT,'index.html'),s);
+
+if(BASE){
+  const urls=['','glossary.html','credits.html',...D.map(d=>`dishes/${d.id}.html`)];
+  fs.writeFileSync(path.join(OUT,'sitemap.xml'),`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u=>`<url><loc>${abs(u)}</loc></url>`).join('\n')}\n</urlset>\n`);
+  fs.writeFileSync(path.join(OUT,'robots.txt'),`User-agent: *\nAllow: /\nSitemap: ${abs('sitemap.xml')}\n`);
+}
+console.log('done',OUT,BASE||'(no base)');

@@ -1,0 +1,64 @@
+#!/usr/bin/env python3
+"""out/ (フォルダ構成) を、さくらのファイルマネージャー向けの平らな構成に並べ直す。
+使い方: python3 tools/flatten.py out site
+- dishes/*.html, img/*.jpg は同じ階層へ
+- img/hist/<k>.jpg は slide-<k>.jpg へ（ページから参照されているものだけ）
+- HTML/CSS/JS 内のパスも書き換える
+"""
+import os, re, shutil, sys
+
+src, dst = sys.argv[1], sys.argv[2]
+if os.path.exists(dst):
+    shutil.rmtree(dst)
+os.makedirs(dst)
+
+PRE = r"(?<=[\"'`(=])"
+RULES = [
+    (re.compile(PRE + r"(\.\./)?img/hist/"), "slide-"),
+    (re.compile(PRE + r"(\.\./)?img/"), ""),
+    (re.compile(PRE + r"(\.\./)?dishes/"), ""),
+    (re.compile(r"\.\./(index|glossary|credits)\.html"), r"\1.html"),
+]
+TEXT = (".html", ".css", ".js", ".xml", ".txt")
+
+def rewrite(s):
+    for rx, rep in RULES:
+        s = rx.sub(rep, s)
+    return s
+
+def put(path, name):
+    out = os.path.join(dst, name)
+    if os.path.exists(out):
+        sys.exit(f"名前が重複しています: {name}")
+    if path.endswith(TEXT):
+        with open(path, encoding="utf-8") as f:
+            txt = rewrite(f.read())
+        with open(out, "w", encoding="utf-8") as f:
+            f.write(txt)
+    else:
+        shutil.copy2(path, out)
+
+for name in os.listdir(src):
+    p = os.path.join(src, name)
+    if os.path.isfile(p):
+        put(p, name)
+for sub in ("dishes", "img"):
+    d = os.path.join(src, sub)
+    for name in sorted(os.listdir(d)):
+        p = os.path.join(d, name)
+        if os.path.isfile(p):
+            put(p, name)
+
+# 参照されている slide-*.jpg だけコピー
+used = set()
+for name in os.listdir(dst):
+    if name.endswith(TEXT):
+        with open(os.path.join(dst, name), encoding="utf-8") as f:
+            used |= set(re.findall(r"slide-([A-Za-z0-9_-]+)\.jpg", f.read()))
+for k in sorted(used):
+    p = os.path.join(src, "img", "hist", k + ".jpg")
+    if not os.path.exists(p):
+        sys.exit(f"スライド画像がありません: {p}")
+    shutil.copy2(p, os.path.join(dst, f"slide-{k}.jpg"))
+
+print(f"{len(os.listdir(dst))} files -> {dst}")

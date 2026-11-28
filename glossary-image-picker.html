@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>食材・スパイス辞典の画像を集める</title>
+<style>
+body{margin:0;font:15px/1.6 system-ui,sans-serif;background:#fff;color:#1c1410}
+header{position:sticky;top:0;background:#c8321f;color:#fff;padding:14px 20px;display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;z-index:2}
+header h1{font-size:18px;margin:0}
+button{font:inherit;min-height:40px;padding:0 16px;border-radius:999px;border:0;cursor:pointer}
+.main{background:#f2b632;color:#1c1410;font-weight:700}
+#status{font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;padding:20px}
+.c{border:1px solid #ece3da;border-radius:14px;overflow:hidden;background:#fbf7f2}
+.c img{width:100%;aspect-ratio:1;object-fit:cover;display:block;background:#ddd}
+.c .t{padding:10px 12px}
+.c b{display:block}
+.c small{color:#6b5d55;word-break:break-all}
+.c .row{display:flex;gap:6px;margin-top:8px}
+.c .row button{min-height:34px;font-size:13px;background:#fff;border:1px solid #ccc}
+.c.none img{opacity:.2}
+p.help{padding:0 20px;max-width:900px}
+</style>
+</head>
+<body>
+<header><h1>食材・スパイス辞典の画像を集める(101項目)</h1><button class="main" id="dl" disabled>選んだ画像を保存する</button><span id="status">読み込み中…</span></header>
+<p class="help">Wikimedia Commonsから、再利用できるライセンス(CC BY / CC BY-SA / CC0 / パブリックドメイン)の画像だけを自動で探しています。説明文と合わない画像があれば「次の候補」で切り替えてください。人物が大きく写っている画像や、説明と合わない画像は「次の候補」で替えるか「使わない」にしてください。最後に上の「選んだ画像を保存する」を押すと、<b>world-food-glossary-images.json</b> がダウンロードされます。そのファイルをClaudeのチャットに添付してください。</p>
+<div class="grid" id="grid"></div>
+<script>
+{
+const Q=[["berbere", "berbere spice", "ベルベレ"], ["rasel", "ras el hanout spice", "ラス・エル・ハヌート"], ["baharat", "baharat spice mix", "バハラット"], ["garam", "garam masala spices", "ガラムマサラ"], ["kashmiri", "Kashmiri chili powder", "カシミールチリパウダー"], ["kasuri", "kasuri methi dried fenugreek leaves", "カスリメティ"], ["saffron", "saffron threads", "サフラン"], ["sumac", "sumac spice", "スマック"], ["timur", "timur pepper Zanthoxylum armatum", "ティムール"], ["korarima", "korarima Aframomum corrorima", "コラリマ"], ["besobila", "holy basil dried", "ベソビラ"], ["shahjeera", "black cumin seeds Bunium", "シャージーラ"], ["blackcardamom", "black cardamom pods", "ブラックカルダモン"], ["staranise", "star anise", "八角(スターアニス)"], ["allspice", "allspice berries", "オールスパイス(ピメント)"], ["caraway", "caraway seeds", "キャラウェイ"], ["paprika", "paprika powder", "パプリカパウダー"], ["achiote", "achiote annatto seeds", "アチョーテ"], ["mexoregano", "Lippia graveolens Mexican oregano", "メキシカンオレガノ"], ["lemongrass", "lemongrass stalks", "レモングラス"], ["galangal", "galangal rhizome", "ガランガル"], ["kaffir", "kaffir lime leaves", "こぶみかんの葉"], ["laksaleaf", "Persicaria odorata leaves", "ラクサリーフ"], ["ngogai", "culantro Eryngium foetidum", "ノコギリコリアンダー"], ["kewra", "Pandanus odorifer", "ケウラ水"], ["scotchbonnet", "scotch bonnet peppers", "スコッチボネット"], ["prikkinu", "bird's eye chili", "プリッキーヌ"], ["ajilimo", "aji limo pepper", "アヒ・リモ"], ["mexchili", "dried guajillo ancho chiles", "メキシコの乾燥唐辛子"], ["piripiri", "piri piri peppers", "ピリピリ"], ["ajimolido", "crushed red pepper flakes", "アヒ・モリド"], ["eros", "Erős Pista", "エルーシュ・ピシュタ"], ["salca", "biber salçası pepper paste", "ビベル・サルチャス"], ["kecapmanis", "kecap manis", "ケチャップマニス"], ["terasi", "belacan shrimp paste", "トラシ・ブラチャン"], ["fishsauce", "fish sauce bottle", "ヌクマム・ナンプラー"], ["namprik", "nam phrik phao", "ナムプリックパオ"], ["gochujang", "gochujang", "コチュジャン"], ["gukganjang", "Korean soy sauce ganjang", "国醤油(クッカンジャン)"], ["seeiudam", "thai dark soy sauce", "黒醤油(シーイウダム)"], ["palmsugar", "palm sugar", "パームシュガー"], ["zhenjiang", "Zhenjiang vinegar", "鎮江香醋"], ["sambal", "sambal oelek", "サンバル"], ["tahini", "tahini", "タヒニ"], ["maltvinegar", "malt vinegar", "モルトビネガー"], ["sukang", "sukang iloko vinegar", "スカン・イロコ"], ["chutney", "mango chutney", "マンゴーチャツネ"], ["vegemite", "vegemite", "ベジマイト"], ["pastis", "pastis glass", "パスティス"], ["kirsch", "kirschwasser", "キルシュ"], ["ghee", "ghee", "ギー"], ["niterkibbeh", "niter kibbeh", "ニテル・キベ"], ["samneh", "smen clarified butter", "サムネ・スマン"], ["jameed", "jameed dried yogurt", "ジャミード"], ["sulguni", "sulguni cheese", "スルグニ・イメルリ"], ["twarog", "twaróg cheese", "トファルク"], ["smetana", "smetana sour cream", "スメタナ"], ["cheesecurd", "cheese curds", "チーズカード"], ["gruyere", "Gruyère cheese", "グリュイエール・ヴァシュラン"], ["kefalotyri", "kefalotyri cheese", "ケファロティリ"], ["bufala", "mozzarella di bufala", "モッツァレラ・ディ・ブーファラ"], ["suet", "suet", "スエット"], ["mustardoil", "mustard oil", "マスタードオイル"], ["palmoil", "red palm oil", "パームオイル・パームナッツクリーム"], ["teff", "teff grain", "テフ"], ["basmati", "basmati rice grains", "バスマティ米"], ["bomba", "bomba rice", "ボンバ米・セニア米"], ["devzira", "devzira rice", "デブジラ米"], ["tipo00", "flour tipo 00", "00粉"], ["harinapan", "harina PAN cornmeal", "下茹で済みのとうもろこし粉"], ["couscousgrain", "couscous grains", "クスクス"], ["cassava", "cassava roots", "キャッサバ"], ["plantain", "plantains", "プランテン"], ["oats", "steel cut oats", "ピンヘッドオーツ"], ["marrowfat", "marrowfat peas", "マローファットピー"], ["farofa", "farofa", "ファロッファ"], ["choclo", "choclo Peruvian corn", "チョクロ・カンチャ"], ["garrofo", "garrofó beans", "ガロフォン"], ["blackbean", "black turtle beans", "黒いんげん豆"], ["beet", "beetroot", "ビーツ"], ["swede", "rutabaga swede", "スウェード"], ["rootveg", "parsnips", "パースニップ・セロリアック"], ["tomatillo", "tomatillos", "トマティーヨ"], ["preservedlemon", "preserved lemons", "塩漬けレモン"], ["gardenegg", "garden egg Solanum aethiopicum", "ガーデンエッグ"], ["kumara", "kumara sweet potato", "クマラ"], ["aehobak", "Korean zucchini aehobak", "エホバク"], ["pakkadong", "phak kat dong pickled mustard greens", "パッカドーン"], ["candlenut", "candlenuts", "キャンドルナッツ・ククイナッツ"], ["limu", "Hawaiian limu seaweed", "リム(ハワイの海藻)"], ["alaea", "alaea salt", "アラエア塩"], ["carneseca", "carne seca", "カルネ・セッカ"], ["linguica", "linguiça sausage", "リングイッサ・パイオ"], ["andouille", "andouille sausage", "アンドゥイユ"], ["salo", "salo Ukrainian", "サーロ"], ["taupok", "tau pok fried tofu puffs", "タウポック"], ["krupuk", "krupuk crackers", "クルプック"], ["flatbread", "pide bread", "中東・北アフリカのパン"], ["mexchoc", "Mexican chocolate tablet", "メキシカンチョコレート"], ["tej", "tej honey wine", "タッジ"], ["file", "filé powder sassafras", "フィレパウダー"]];
+const ok=l=>/^(CC BY(-SA)? [\d.]+|CC0|Public domain|PD.*)$/i.test(l||'')&&!/NC|ND/.test(l);
+const strip=t=>(t||'').replace(/<[^>]+>/g,'').replace(/\s+/g,' ').trim();
+const grid=document.getElementById('grid'),st=document.getElementById('status'),dl=document.getElementById('dl');
+const S={};
+function draw(id){
+  const s=S[id],c=document.getElementById('c-'+id),cur=s.list[s.i];
+  c.classList.toggle('none',!cur||s.skip);
+  c.querySelector('img').src=cur?cur.thumb:'';
+  c.querySelector('small').textContent=s.skip?'使わない':cur?`${cur.f} / ${cur.lic} / ${cur.art||'作者不明'}(候補 ${s.i+1}/${s.list.length})`:'候補が見つかりませんでした';
+}
+Q.forEach(([id,q,cap])=>{
+  const c=document.createElement('div');c.className='c';c.id='c-'+id;
+  c.innerHTML=`<img alt=""><div class="t"><b></b><small>検索中…</small><div class="row"><button data-a="prev">前の候補</button><button data-a="next">次の候補</button><button data-a="skip">使わない</button></div></div>`;
+  c.querySelector('b').textContent=cap;
+  c.addEventListener('click',e=>{const a=e.target.dataset.a,s=S[id];if(!a||!s)return;
+    if(a==='skip')s.skip=!s.skip;else if(s.list.length){s.skip=false;s.i=(s.i+(a==='next'?1:-1)+s.list.length)%s.list.length}draw(id)});
+  grid.appendChild(c);
+});
+async function search(id,q){
+  const u='https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrnamespace=6&gsrlimit=20&gsrsearch='+encodeURIComponent(q+' filetype:bitmap')+'&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=640&iiextmetadatafilter=LicenseShortName|Artist';
+  const r=await fetch(u).then(r=>r.json());
+  const pages=Object.values(r.query?.pages||{}).sort((a,b)=>a.index-b.index);
+  return pages.map(p=>{const ii=p.imageinfo?.[0];if(!ii)return null;const lic=ii.extmetadata?.LicenseShortName?.value;
+    return{f:p.title.replace(/^File:/,'').replace(/ /g,'_'),lic,art:strip(ii.extmetadata?.Artist?.value).slice(0,80),w:ii.width,h:ii.height,thumb:ii.thumburl}})
+    .filter(x=>x&&ok(x.lic)&&x.w>=400&&x.thumb);
+}
+(async()=>{
+  let n=0;
+  const queue=[...Q];
+  await Promise.all([0,1,2,3].map(async()=>{while(queue.length){const [id,q]=queue.shift();
+    try{S[id]={list:await search(id,q),i:0,skip:false}}catch(e){S[id]={list:[],i:0,skip:false}}
+    draw(id);st.textContent=`検索中 ${++n}/${Q.length}`;}}));
+  st.textContent='候補がそろいました。確認してから保存してください。';dl.disabled=false;
+})();
+dl.addEventListener('click',async()=>{
+  dl.disabled=true;const out={};let n=0;
+  for(const [id,,cap] of Q){
+    const s=S[id],cur=s&&!s.skip&&s.list[s.i];st.textContent=`画像を処理中 ${++n}/${Q.length}`;
+    if(!cur)continue;
+    try{
+      const b=await fetch(cur.thumb).then(r=>{if(!r.ok)throw r.status;return r.blob()});
+      const bm=await createImageBitmap(b),W=480,H=480;
+      const sc=Math.max(W/bm.width,H/bm.height),w=W/sc,h=H/sc;
+      const cv=document.createElement('canvas');cv.width=W;cv.height=H;
+      cv.getContext('2d').drawImage(bm,(bm.width-w)/2,(bm.height-h)/2,w,h,0,0,W,H);
+      out[id]={cap,f:cur.f,lic:cur.lic,art:cur.art,data:cv.toDataURL('image/jpeg',.72)};
+    }catch(e){console.warn(id,e)}
+  }
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(out)],{type:'application/json'}));
+  a.download='world-food-glossary-images.json';document.body.appendChild(a);a.click();
+  st.textContent=`${Object.keys(out).length}枚を保存しました。ダウンロードしたファイルをClaudeに添付してください。`;dl.disabled=false;
+});
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>歴史・背景の画像を集める(追加分)</title>
+<style>
+body{margin:0;font:15px/1.6 system-ui,sans-serif;background:#fff;color:#1c1410}
+header{position:sticky;top:0;background:#c8321f;color:#fff;padding:14px 20px;display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;z-index:2}
+header h1{font-size:18px;margin:0}
+button{font:inherit;min-height:40px;padding:0 16px;border-radius:999px;border:0;cursor:pointer}
+.main{background:#f2b632;color:#1c1410;font-weight:700}
+#status{font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;padding:20px}
+.c{border:1px solid #ece3da;border-radius:14px;overflow:hidden;background:#fbf7f2}
+.c img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#ddd}
+.c .t{padding:10px 12px}
+.c b{display:block}
+.c small{color:#6b5d55;word-break:break-all}
+.c .row{display:flex;gap:6px;margin-top:8px}
+.c .row button{min-height:34px;font-size:13px;background:#fff;border:1px solid #ccc}
+.c.none img{opacity:.2}
+p.help{padding:0 20px;max-width:900px}
+</style>
+</head>
+<body>
+<header><h1>歴史・背景の画像を集める</h1><button class="main" id="dl" disabled>選んだ画像を保存する</button><span id="status">読み込み中…</span></header>
+<p class="help">Wikimedia Commonsから、再利用できるライセンス(CC BY / CC BY-SA / CC0 / パブリックドメイン)の画像だけを自動で探しています。説明文と合わない画像があれば「次の候補」で切り替えてください。人物が大きく写っている画像は避けてください。どうしても合うものがない皿は「使わない」にできます。最後に上の「選んだ画像を保存する」を押すと、<b>world-food-history-images-2.json</b> がダウンロードされます。そのファイルをClaudeのチャットに添付してください。</p>
+<div class="grid" id="grid"></div>
+<script>
+{
+const Q=[["pho", "Hoan Kiem Lake Hanoi", "ハノイのホアンキエム湖"], ["nasigoreng", "Bali rice terraces Jatiluwih", "バリ島の棚田(インドネシア)"], ["adobo", "Fort Santiago Intramuros", "マニラのサンティアゴ要塞(スペイン統治時代)"], ["momo", "Patan Durbar Square", "パタンのダルバール広場(ネワール族の古都)"], ["xiaolongbao", "bamboo steamer dim sum", "竹の蒸籠"], ["khachapuri", "Adjara mountains village Georgia", "アジャラ地方の山あいの村(ジョージア)"], ["pierogi", "Sukiennice Cloth Hall Kraków", "クラクフの織物会館(ポーランド)"], ["jollof", "Faidherbe Bridge Saint-Louis Senegal", "サン=ルイのフェデルブ橋(セネガル)"], ["jerk", "Blue Mountains Jamaica", "ジャマイカのブルーマウンテン(マルーンの人々が暮らした山地)"], ["fufu", "cassava plants field", "キャッサバの畑"], ["moambe", "oil palm tree Elaeis guineensis", "アブラヤシの木"], ["paella", "Albufera lake Valencia", "アルブフェラ湖(バレンシア)"], ["tagine", "tajine clay pots", "タジン鍋"]];
+const ok=l=>/^(CC BY(-SA)? [\d.]+|CC0|Public domain|PD.*)$/i.test(l||'')&&!/NC|ND/.test(l);
+const strip=t=>(t||'').replace(/<[^>]+>/g,'').replace(/\s+/g,' ').trim();
+const grid=document.getElementById('grid'),st=document.getElementById('status'),dl=document.getElementById('dl');
+const S={};
+function draw(id){
+  const s=S[id],c=document.getElementById('c-'+id),cur=s.list[s.i];
+  c.classList.toggle('none',!cur||s.skip);
+  c.querySelector('img').src=cur?cur.thumb:'';
+  c.querySelector('small').textContent=s.skip?'使わない':cur?`${cur.f} / ${cur.lic} / ${cur.art||'作者不明'}(候補 ${s.i+1}/${s.list.length})`:'候補が見つかりませんでした';
+}
+Q.forEach(([id,q,cap])=>{
+  const c=document.createElement('div');c.className='c';c.id='c-'+id;
+  c.innerHTML=`<img alt=""><div class="t"><b></b><small>検索中…</small><div class="row"><button data-a="prev">前の候補</button><button data-a="next">次の候補</button><button data-a="skip">使わない</button></div></div>`;
+  c.querySelector('b').textContent=cap;
+  c.addEventListener('click',e=>{const a=e.target.dataset.a,s=S[id];if(!a||!s)return;
+    if(a==='skip')s.skip=!s.skip;else if(s.list.length){s.skip=false;s.i=(s.i+(a==='next'?1:-1)+s.list.length)%s.list.length}draw(id)});
+  grid.appendChild(c);
+});
+async function search(id,q){
+  const u='https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrnamespace=6&gsrlimit=20&gsrsearch='+encodeURIComponent(q+' filetype:bitmap')+'&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=960&iiextmetadatafilter=LicenseShortName|Artist';
+  const r=await fetch(u).then(r=>r.json());
+  const pages=Object.values(r.query?.pages||{}).sort((a,b)=>a.index-b.index);
+  return pages.map(p=>{const ii=p.imageinfo?.[0];if(!ii)return null;const lic=ii.extmetadata?.LicenseShortName?.value;
+    return{f:p.title.replace(/^File:/,'').replace(/ /g,'_'),lic,art:strip(ii.extmetadata?.Artist?.value).slice(0,80),w:ii.width,h:ii.height,thumb:ii.thumburl}})
+    .filter(x=>x&&ok(x.lic)&&x.w>=800&&x.w>x.h*1.15&&x.thumb);
+}
+(async()=>{
+  let n=0;
+  for(const [id,q] of Q){
+    try{S[id]={list:await search(id,q),i:0,skip:false}}catch(e){S[id]={list:[],i:0,skip:false}}
+    draw(id);st.textContent=`検索中 ${++n}/${Q.length}`;
+  }
+  st.textContent='候補がそろいました。確認してから保存してください。';dl.disabled=false;
+})();
+dl.addEventListener('click',async()=>{
+  dl.disabled=true;const out={};let n=0;
+  for(const [id,,cap] of Q){
+    const s=S[id],cur=s&&!s.skip&&s.list[s.i];st.textContent=`画像を処理中 ${++n}/${Q.length}`;
+    if(!cur)continue;
+    try{
+      const b=await fetch(cur.thumb).then(r=>{if(!r.ok)throw r.status;return r.blob()});
+      const bm=await createImageBitmap(b),W=960,H=540;
+      const sc=Math.max(W/bm.width,H/bm.height),w=W/sc,h=H/sc;
+      const cv=document.createElement('canvas');cv.width=W;cv.height=H;
+      cv.getContext('2d').drawImage(bm,(bm.width-w)/2,(bm.height-h)/2,w,h,0,0,W,H);
+      out[id]={cap,f:cur.f,lic:cur.lic,art:cur.art,data:cv.toDataURL('image/jpeg',.8)};
+    }catch(e){console.warn(id,e)}
+  }
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(out)],{type:'application/json'}));
+  a.download='world-food-history-images-2.json';document.body.appendChild(a);a.click();
+  st.textContent=`${Object.keys(out).length}枚を保存しました。ダウンロードしたファイルをClaudeに添付してください。`;dl.disabled=false;
+});
+}
+</script>
+</body>
+</html>
