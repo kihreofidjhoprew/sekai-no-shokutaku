@@ -98,10 +98,15 @@ def fetch():
     res = []
     for r in req:
         url = "https://commons.wikimedia.org/wiki/Special:FilePath/" + urllib.parse.quote(r["f"]) + "?width=1600"
-        im = Image.open(io.BytesIO(get(url))).convert("RGB")
-        out = crop(im, r["mode"], r.get("fx", .5), r.get("fy", .5))
         os.makedirs(os.path.dirname(r["out"]), exist_ok=True)
-        out.save(r["out"], quality=82, optimize=True, progressive=True)
+        if r["mode"] == "flag":
+            im = Image.open(io.BytesIO(get(url.replace("width=1600", "width=480")))).convert("RGBA")
+            im = im.resize((max(1, round(im.width * 72 / im.height)), 72), Image.LANCZOS)
+            im.save(r["out"], optimize=True)
+        else:
+            im = Image.open(io.BytesIO(get(url))).convert("RGB")
+            out = crop(im, r["mode"], r.get("fx", .5), r.get("fy", .5))
+            out.save(r["out"], quality=82, optimize=True, progressive=True)
         p = info(["File:" + r["f"].replace("_", " ")])[0]
         md = (p.get("imageinfo") or [{}])[0].get("extmetadata", {})
         res.append({"out": r["out"], "f": r["f"], "lic": strip(md.get("LicenseShortName", {}).get("value")),
