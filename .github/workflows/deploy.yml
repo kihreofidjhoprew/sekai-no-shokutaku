@@ -21,8 +21,9 @@ jobs:
 
       - name: サイトを組み立てる
         run: |
-          node gen.js out
-          python3 tools/flatten.py out site
+          node gen.js out https://sekainoshokutaku.sakura.ne.jp
+          python3 tools/flatten.py out site https://sekainoshokutaku.sakura.ne.jp
+          cp static/* site/
 
       - name: さくらのサーバーへアップロード
         env:

@@ -8,6 +8,7 @@
 import os, re, shutil, sys
 
 src, dst = sys.argv[1], sys.argv[2]
+BASE = (sys.argv[3] if len(sys.argv) > 3 else "").rstrip("/")
 if os.path.exists(dst):
     shutil.rmtree(dst)
 os.makedirs(dst)
@@ -19,6 +20,13 @@ RULES = [
     (re.compile(PRE + r"(\.\./)?dishes/"), ""),
     (re.compile(r"\.\./(index|glossary|credits)\.html"), r"\1.html"),
 ]
+if BASE:
+    B = re.escape(BASE) + "/"
+    RULES = [
+        (re.compile("(?<=" + B + ")img/hist/"), "slide-"),
+        (re.compile("(?<=" + B + ")img/"), ""),
+        (re.compile("(?<=" + B + ")dishes/"), ""),
+    ] + RULES
 TEXT = (".html", ".css", ".js", ".xml", ".txt")
 
 def rewrite(s):
