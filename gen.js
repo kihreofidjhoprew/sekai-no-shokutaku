@@ -9,7 +9,9 @@ const abs=p=>BASE?BASE+'/'+p:'';
 const spice=s=>s?`<span class="pep" role="img" aria-label="辛さ${s}">${'🌶️'.repeat(s)}</span>`:'';
 const MAN=new Set(fs.existsSync(path.join(__dirname,'imgs.json'))?JSON.parse(fs.readFileSync(path.join(__dirname,'imgs.json'),'utf8')):[]);
 const SLK=JSON.parse(fs.readFileSync(path.join(__dirname,'slides.json'),'utf8'));
-const _DU={};const DU=(p)=>_DU[p]||(_DU[p]=`data:${p.endsWith('.png')?'image/png':'image/jpeg'};base64,`+fs.readFileSync(path.join(__dirname,'img',p)).toString('base64'));
+const IMGREF=process.argv[3]?true:false;
+if(IMGREF){const _w=fs.writeFileSync;fs.writeFileSync=(f,c,...a)=>_w(f,typeof c==='string'?(P=>c.split('\u0001IMG/').join(P).split('\\u0001IMG/').join(P))(String(f).includes(path.sep+'dishes'+path.sep)?'../img/':'img/'):c,...a)}
+const _DU={};const DU=(p)=>IMGREF?'\u0001IMG/'+p:_DU[p]||(_DU[p]=`data:${p.endsWith('.png')?'image/png':'image/jpeg'};base64,`+fs.readFileSync(path.join(__dirname,'img',p)).toString('base64'));
 const FD=()=>Object.fromEntries(fs.readdirSync(path.join(__dirname,'img','flags')).filter(f=>f.endsWith('.png')).map(f=>[f.slice(0,-4),DU('flags/'+f)]));
 const HAS=(...p)=>fs.existsSync(path.join(__dirname,'img',...p))||MAN.has(p.join('/'));
 const H=fs.existsSync(path.join(__dirname,'hist.json'))?JSON.parse(fs.readFileSync(path.join(__dirname,'hist.json'),'utf8')):{};
@@ -89,12 +91,14 @@ D.forEach((d,i)=>{
   const c=cred[d.id];
   const shareText=encodeURIComponent(`${d.n}(${d.c})の本格レシピと歴史|${SITE}`);
   const shareUrl=encodeURIComponent(url);
-  const ld={'@context':'https://schema.org','@type':'Recipe',name:d.n,description:d.d,recipeCuisine:d.c,recipeCategory:'メイン料理',
+  const tmm=(d.tm||'').split('(')[0],th=(tmm.match(/(\d+)時間/)||[])[1],tmi=(tmm.match(/(\d+)分/)||[])[1];
+  const ld={'@context':'https://schema.org','@type':'Recipe',name:d.n,description:d.d,recipeCuisine:d.c,recipeCategory:d.g&&d.g.includes('sweet')?'デザート・お菓子':'メイン料理',
+    ...((th||tmi)?{totalTime:'PT'+(th?th+'H':'')+(tmi?tmi+'M':'')}:{}),...(d.ad?{datePublished:d.ad}:{}),
     keywords:[d.n,d.c,REG[d.r][0],'本格レシピ','作り方','歴史'].join(','),recipeYield:d.sv,
     recipeIngredient:d.ing.filter(Array.isArray).map(x=>`${x[0]} ${x[1]}`),
     recipeInstructions:d.h.map((t,k)=>({'@type':'HowToStep',position:k+1,text:t})),
     author:{'@type':'Organization',name:SITE},inLanguage:'ja'};
-  if(BASE){ld.image=[img];ld.url=url}
+  if(BASE){ld.image=[img,...(HAS('hist',d.id+'.jpg')?[abs('img/hist/'+d.id+'.jpg')]:[])];ld.url=url}
   const crumbs={'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[
     {'@type':'ListItem',position:1,name:SITE,...(BASE?{item:abs('')}:{})},
     {'@type':'ListItem',position:2,name:REG[d.r][0],...(BASE?{item:abs('#list')}:{})},
@@ -347,7 +351,7 @@ fs.writeFileSync(path.join(OUT,'index.html'),s);
 
 if(BASE){
   const urls=['','glossary.html','credits.html',...D.map(d=>`dishes/${d.id}.html`)];
-  fs.writeFileSync(path.join(OUT,'sitemap.xml'),`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u=>`<url><loc>${abs(u)}</loc></url>`).join('\n')}\n</urlset>\n`);
+  fs.writeFileSync(path.join(OUT,'sitemap.xml'),`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u=>{const dd=D.find(x=>u==='dishes/'+x.id+'.html');const lm=dd&&dd.ad?dd.ad:new Date().toISOString().slice(0,10);return`<url><loc>${abs(u)}</loc><lastmod>${lm}</lastmod></url>`}).join('\n')}\n</urlset>\n`);
   fs.writeFileSync(path.join(OUT,'robots.txt'),`User-agent: *\nAllow: /\nSitemap: ${abs('sitemap.xml')}\n`);
 }
 console.log('done',OUT,BASE||'(no base)');

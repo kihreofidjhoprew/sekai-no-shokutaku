@@ -16,6 +16,9 @@ os.makedirs(dst)
 PRE = r"(?<=[\"'`(=])"
 RULES = [
     (re.compile(PRE + r"(\.\./)?img/hist/"), "slide-"),
+    (re.compile(PRE + r"(\.\./)?img/inl/"), "inl-"),
+    (re.compile(PRE + r"(\.\./)?img/flags/"), "flag-"),
+    (re.compile(PRE + r"(\.\./)?img/gl/"), "gl-"),
     (re.compile(PRE + r"(\.\./)?img/"), ""),
     (re.compile(PRE + r"(\.\./)?dishes/"), ""),
     (re.compile(r"\.\./(index|glossary|credits)\.html"), r"\1.html"),
@@ -24,6 +27,9 @@ if BASE:
     B = re.escape(BASE) + "/"
     RULES = [
         (re.compile("(?<=" + B + ")img/hist/"), "slide-"),
+        (re.compile("(?<=" + B + ")img/inl/"), "inl-"),
+        (re.compile("(?<=" + B + ")img/flags/"), "flag-"),
+        (re.compile("(?<=" + B + ")img/gl/"), "gl-"),
         (re.compile("(?<=" + B + ")img/"), ""),
         (re.compile("(?<=" + B + ")dishes/"), ""),
     ] + RULES
@@ -57,16 +63,17 @@ for sub in ("dishes", "img"):
         if os.path.isfile(p):
             put(p, name)
 
-# 参照されている slide-*.jpg だけコピー
+# 参照されている slide-/inl-/flag-/gl- の画像だけコピー
+SUBS = {"slide-": "hist", "inl-": "inl", "flag-": "flags", "gl-": "gl"}
 used = set()
 for name in os.listdir(dst):
     if name.endswith(TEXT):
         with open(os.path.join(dst, name), encoding="utf-8") as f:
-            used |= set(re.findall(r"slide-([A-Za-z0-9_-]+)\.jpg", f.read()))
-for k in sorted(used):
-    p = os.path.join(src, "img", "hist", k + ".jpg")
+            used |= set(re.findall(r"(slide-|inl-|flag-|gl-)([A-Za-z0-9_.-]+?\.(?:jpg|png))", f.read()))
+for pre, fn in sorted(used):
+    p = os.path.join(src, "img", SUBS[pre], fn)
     if not os.path.exists(p):
-        sys.exit(f"スライド画像がありません: {p}")
-    shutil.copy2(p, os.path.join(dst, f"slide-{k}.jpg"))
+        sys.exit(f"画像がありません: {p}")
+    shutil.copy2(p, os.path.join(dst, pre + fn))
 
 print(f"{len(os.listdir(dst))} files -> {dst}")
