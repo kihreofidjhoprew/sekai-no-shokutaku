@@ -71,6 +71,13 @@ def lazy(s):
         return '<img loading="lazy" decoding="async" '
     return re.sub(r"<img (?![^>]*loading=)(?![^>]*fetchpriority=)", rep, s)
 
+# CSS の更新がすぐ反映されるよう、ファイルの中身に応じた ?v= を付ける
+import hashlib
+CSSV = {f: hashlib.md5(open(os.path.join(SITE, f), "rb").read()).hexdigest()[:8]
+        for f in os.listdir(SITE) if f.endswith(".css")}
+def cssver(s):
+    return re.sub(r'href="([a-z0-9_-]+\.css)(?:\?v=[0-9a-f]+)?"', lambda m: f'href="{m.group(1)}?v={CSSV[m.group(1)]}"' if m.group(1) in CSSV else m.group(0), s)
+
 total = 0
 for f in sorted(os.listdir(SITE)):
     if not f.endswith(".html"):
@@ -79,6 +86,7 @@ for f in sorted(os.listdir(SITE)):
     s = open(p, encoding="utf-8").read()
     t, n = rewrite(s)
     t = lazy(t)
+    t = cssver(t)
     if t != s:
         open(p, "w", encoding="utf-8").write(t)
     total += n
