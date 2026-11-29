@@ -1,800 +1,602 @@
 [
  {
-  "out": "img/bastilla.jpg",
-  "f": "Moroccan_Pastilla.jpg",
+  "out": "img/amok.jpg",
+  "f": "2016_Phnom_Penh,_Amok_trey_(02).jpg",
   "lic": "CC BY-SA 4.0",
-  "art": "Weetjesman"
+  "art": "Marcin Konsek"
  },
  {
-  "out": "img/hist/bastilla.jpg",
-  "f": "Medina_of_Fes,_Marocco.jpg",
+  "out": "img/hist/amok.jpg",
+  "f": "Angkor_Wat_with_its_reflection_(cropped).jpg",
   "lic": "CC BY-SA 4.0",
-  "art": "Petar Milošević"
+  "art": "Satdeep Gill"
  },
  {
-  "out": "img/inl/bastilla-1.jpg",
-  "f": "Medina_of_Fez_062023_146.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Yamen"
- },
- {
-  "out": "img/inl/bastilla-2.jpg",
-  "f": "Pastilla_au_poulet.jpg",
-  "lic": "CC BY-SA 2.0",
-  "art": "drea from Vancouver, Canada"
- },
- {
-  "out": "img/brik.jpg",
-  "f": "Brik_tunisien,_mai_2020.jpg",
-  "lic": "CC BY-SA 3.0",
-  "art": "Habib M'henni"
- },
- {
-  "out": "img/hist/brik.jpg",
-  "f": "Sidi_Bou_Said,_Tunisia,_19_March_2018_DSC_8004.jpg",
-  "lic": "CC BY 4.0",
-  "art": "Habib M'henni"
- },
- {
-  "out": "img/inl/brik-1.jpg",
-  "f": "ملسوقة.JPG",
-  "lic": "CC BY-SA 4.0",
-  "art": "Ovva olfa"
- },
- {
-  "out": "img/inl/brik-2.jpg",
-  "f": "Door_Sidi_Bou_Said.jpg",
-  "lic": "CC BY-SA 3.0",
-  "art": "Bernard Gagnon"
- },
- {
-  "out": "img/fulmedames.jpg",
-  "f": "Foul_Mohamed_Ahmed_-_foul.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Marsupium"
- },
- {
-  "out": "img/hist/fulmedames.jpg",
-  "f": "Khan_el-Khalili,_Cairo_Egypt_-_panoramio_(7).jpg",
-  "lic": "CC BY 3.0",
-  "art": "The Erica Chang"
- },
- {
-  "out": "img/inl/fulmedames-1.jpg",
-  "f": "Foul_Mdammis,_Tunisie.jpg",
-  "lic": "CC BY-SA 3.0",
-  "art": "Habib M'henni"
- },
- {
-  "out": "img/inl/fulmedames-2.jpg",
-  "f": "Ful_medames.jpg",
-  "lic": "CC BY-SA 3.0",
-  "art": "Zachbe at en.wikipedia"
- },
- {
-  "out": "img/bazeen.jpg",
-  "f": "Bazin.jpg",
-  "lic": "CC BY-SA 3.0",
-  "art": "Libiya11"
- },
- {
-  "out": "img/hist/bazeen.jpg",
-  "f": "The_Clock_Tower_in_the_city_of_Tripoli,Libya.._and_the_minaret_of_Sidi_Hammouda_Mosque.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Wafa Fennir"
- },
- {
-  "out": "img/inl/bazeen-1.jpg",
-  "f": "Street_in_old_Tripoli_(5282720373).jpg",
-  "lic": "CC BY 2.0",
-  "art": "David Stanley from Nanaimo, Canada"
- },
- {
-  "out": "img/inl/bazeen-2.jpg",
-  "f": "بازين.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Fajria Derbash"
- },
- {
-  "out": "img/flags/ly.png",
-  "f": "Flag_of_Libya.svg",
-  "lic": "Public domain",
-  "art": "Various The SVG code is valid. This vector image was created with a text editor."
- },
- {
-  "out": "img/harira.jpg",
-  "f": "Harira_oranaise.png",
-  "lic": "CC BY-SA 3.0",
-  "art": "وهراني"
- },
- {
-  "out": "img/hist/harira.jpg",
-  "f": "Jemaa_el-Fnaa_at_night.jpg",
-  "lic": "CC BY 2.0",
-  "art": "procsilas"
- },
- {
-  "out": "img/inl/harira-1.jpg",
-  "f": "مائدة_افطار_رمضان.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Samira hiba"
- },
- {
-  "out": "img/inl/harira-2.jpg",
-  "f": "حريرة.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "إيان"
- },
- {
-  "out": "img/kisra.jpg",
-  "f": "الكسره.jpg",
-  "lic": "CC0",
-  "art": "شيراز شوشو"
- },
- {
-  "out": "img/hist/kisra.jpg",
-  "f": "Faculty_of_Science_(University_of_Khartoum)_002.jpg",
-  "lic": "CC BY-SA 3.0 cz",
-  "art": "Petr Adam Dohnálek"
- },
- {
-  "out": "img/inl/kisra-1.jpg",
-  "f": "Tepelná_úprava_jídla_(Súdán)_001.jpg",
-  "lic": "CC BY-SA 3.0 cz",
-  "art": "Dominik HES"
- },
- {
-  "out": "img/inl/kisra-2.jpg",
-  "f": "صينة_غداء_سوداني.jpg",
-  "lic": "CC0",
-  "art": "شيراز شوشو"
- },
- {
-  "out": "img/flags/sd.png",
-  "f": "Flag_of_Sudan.svg",
-  "lic": "Public domain",
-  "art": "See File history below for details."
- },
- {
-  "out": "img/thieboudienne.jpg",
-  "f": "Senegalese_Thieboudienne.JPG",
-  "lic": "CC BY-SA 4.0",
-  "art": "Mariel.cg"
- },
- {
-  "out": "img/hist/thieboudienne.jpg",
-  "f": "Saint-Louis_-_Ile_sud_(1).JPG",
-  "lic": "CC BY 3.0",
-  "art": "Remi Jouan"
- },
- {
-  "out": "img/inl/thieboudienne-1.jpg",
-  "f": "Fishing_Fleet,_Saint_Louis,_Senegal.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Nsoderblom"
- },
- {
-  "out": "img/inl/thieboudienne-2.jpg",
-  "f": "Partage_d'un_repas_de_Thiéboudienne_rouge_à_Ndiaganiao,_Sénégal.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "CelmaKoumba"
- },
- {
-  "out": "img/mafe.jpg",
-  "f": "African_Chicken_Peanut_Stew_(37673757141).jpg",
-  "lic": "CC BY-SA 2.0",
-  "art": "A Healthier Michigan from Detroit, United States"
- },
- {
-  "out": "img/hist/mafe.jpg",
-  "f": "Grand_Marché_-_Bamako,_MALI.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Carolinerre"
- },
- {
-  "out": "img/inl/mafe-1.jpg",
-  "f": "Food_sales_stand_in_Mali's_capital_Bamako.._(23965606197).jpg",
-  "lic": "CC BY 2.0",
-  "art": "Ralf Steinberger from Northern Italy and Berlin"
- },
- {
-  "out": "img/inl/mafe-2.jpg",
-  "f": "Bamako-Le_Marché_(AOF)_(1).jpg",
-  "lic": "Public domain",
-  "art": "François-Edmond Fortier (1862-1928)"
- },
- {
-  "out": "img/flags/ml.png",
-  "f": "Flag_of_Mali.svg",
-  "lic": "Public domain",
-  "art": "SKopp"
- },
- {
-  "out": "img/suya.jpg",
-  "f": "SuyavarietiesTX.JPG",
-  "lic": "CC0",
-  "art": "WhisperToMe"
- },
- {
-  "out": "img/hist/suya.jpg",
-  "f": "Aerial_view_of_Kano,_Nigeria_2.png",
-  "lic": "Public domain",
-  "art": "Eliot Elisofon"
- },
- {
-  "out": "img/inl/suya-1.jpg",
-  "f": "Yajin_Abakuru.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Salma kyari"
- },
- {
-  "out": "img/inl/suya-2.jpg",
-  "f": "Suya_preparation_for_grilling_1.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Kambai Akau"
- },
- {
-  "out": "img/kelewele.jpg",
-  "f": "“Kelewele”_in_Ghana.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Edithobayaa1"
- },
- {
-  "out": "img/hist/kelewele.jpg",
-  "f": "Makola_Market,_Accra.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Nii Adama Armah"
- },
- {
-  "out": "img/inl/kelewele-1.jpg",
-  "f": "A_ripe_plantain.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Rhodadara"
- },
- {
-  "out": "img/inl/kelewele-2.jpg",
-  "f": "Kelewele_and_chicken.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Afimaame"
- },
- {
-  "out": "img/waakye.jpg",
-  "f": "Waakye101.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Xibitgh"
- },
- {
-  "out": "img/hist/waakye.jpg",
-  "f": "2007_Accra_Fast_Food_001.jpg",
-  "lic": "CC BY 2.0",
-  "art": "Bill Bliss on Flickr"
- },
- {
-  "out": "img/inl/waakye-1.jpg",
-  "f": "Waakye_in_leaves.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "daSupremo"
- },
- {
-  "out": "img/inl/waakye-2.jpg",
-  "f": "Waakye,_egg,_spaghetti_and_shitor.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": ""
- },
- {
-  "out": "img/attieke.jpg",
-  "f": "Attieke_and_chicken.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Prillytee"
- },
- {
-  "out": "img/hist/attieke.jpg",
-  "f": "Plateau_2010,_Abidjan.jpg",
-  "lic": "CC BY-SA 3.0",
-  "art": "RyansWorld"
- },
- {
-  "out": "img/inl/attieke-1.jpg",
-  "f": "Attiéké_2.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Cca Raheem"
- },
- {
-  "out": "img/inl/attieke-2.jpg",
-  "f": "Attiéké_en_Côte_d'Ivoire_01.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Kod B"
- },
- {
-  "out": "img/flags/ci.png",
-  "f": "Flag_of_Côte_d'Ivoire.svg",
-  "lic": "Public domain",
-  "art": "See File history below for details."
- },
- {
-  "out": "img/alloco.jpg",
-  "f": "Aloko.jpg",
-  "lic": "CC BY 2.0",
-  "art": "Krista"
- },
- {
-  "out": "img/hist/alloco.jpg",
-  "f": "Grand_Bassam_-_Rue_de_France_(Collection_L._Meteyer,_a_Grand-Bassam).jpg",
-  "lic": "Public domain",
-  "art": "Unknown photographer"
- },
- {
-  "out": "img/inl/alloco-1.jpg",
-  "f": "Grand_Bassam_ap_004.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Slav4|Ariel Palmon"
- },
- {
-  "out": "img/inl/alloco-2.jpg",
-  "f": "Alloco_(frites_de_bananes).jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Chado07"
- },
- {
-  "out": "img/cachupa.jpg",
-  "f": "Cachupa_2.jpg",
-  "lic": "Public domain",
-  "art": "Xandu"
- },
- {
-  "out": "img/hist/cachupa.jpg",
-  "f": "Mindelo_(S_Vicente,_Cabo_Verde).JPG",
-  "lic": "CC BY-SA 3.0",
-  "art": "Manuel de Sousa"
- },
- {
-  "out": "img/inl/cachupa-1.jpg",
-  "f": "São_Filipe-Légumes_pour_cachupa_(1).jpg",
-  "lic": "CC BY-SA 3.0",
-  "art": "Ji-Elle"
- },
- {
-  "out": "img/inl/cachupa-2.jpg",
-  "f": "Качупа_-_традиционално_јадење_од_Зеленортски_острови.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "TravelerMK"
- },
- {
-  "out": "img/flags/cv.png",
-  "f": "Flag_of_Cape_Verde.svg",
-  "lic": "Public domain",
-  "art": "Original: Pedro Gregório Vector: SKopp"
- },
- {
-  "out": "img/to.jpg",
-  "f": "Tô_de_sorgho.jpg",
-  "lic": "CC0",
-  "art": "Vineke"
- },
- {
-  "out": "img/hist/to.jpg",
-  "f": "Ouagadougou_street_in_2004_2.jpg",
-  "lic": "CC0",
-  "art": "Syced"
- },
- {
-  "out": "img/inl/to-1.jpg",
-  "f": "Un_champ_de_mil.jpg",
-  "lic": "CC0",
-  "art": "Vineke"
- },
- {
-  "out": "img/inl/to-2.jpg",
-  "f": "Préparation_du_tô.jpg",
-  "lic": "CC0",
-  "art": "Saidouzorom"
- },
- {
-  "out": "img/flags/bf.png",
-  "f": "Flag_of_Burkina_Faso.svg",
-  "lic": "Public domain",
-  "art": "Drawn by SKopp, rewritten by Gabbe and Андрей Перцев"
- },
- {
-  "out": "img/pouletdg.jpg",
-  "f": "Poulet_DG.JPG",
-  "lic": "CC BY-SA 3.0",
-  "art": "Affirebecca"
- },
- {
-  "out": "img/hist/pouletdg.jpg",
-  "f": "Lake_parcour_vita_douala_Cameroon.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Blaizo 237"
- },
- {
-  "out": "img/inl/pouletdg-1.jpg",
-  "f": "Bayam_Sellam_woman_selling_green_banana_and_ripe_plantain.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Minette Lontsie"
- },
- {
-  "out": "img/inl/pouletdg-2.jpg",
-  "f": "Poulet_D.G_du_Chef_Alex_Bella_Ola.jpeg",
-  "lic": "CC BY-SA 4.0",
-  "art": "MarieroseNN"
- },
- {
-  "out": "img/chikwangue.jpg",
-  "f": "Haumania_liebrechtsiana_-_leaves_used_to_wrap_cassava_dough_for_chikwangue.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "T.K. Naliaka"
- },
- {
-  "out": "img/hist/chikwangue.jpg",
-  "f": "Quartier_OCH.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Prével EPOTA"
- },
- {
-  "out": "img/inl/chikwangue-1.jpg",
-  "f": "Chikwangue_(_manioc_en_bâton).jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Zakalingba"
- },
- {
-  "out": "img/inl/chikwangue-2.jpg",
-  "f": "Chikwangue_-_cooked_cassava,_showing_detail_of_popular_leaves_for_wrapping.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "T.K. Naliaka"
- },
- {
-  "out": "img/flags/cg.png",
-  "f": "Flag_of_the_Republic_of_the_Congo.svg",
-  "lic": "Public domain",
-  "art": "See File history below for details."
- },
- {
-  "out": "img/nyamachoma.jpg",
-  "f": "Nyama_choma_barbeque.jpg",
-  "lic": "CC0",
-  "art": "safaritravelplus"
- },
- {
-  "out": "img/hist/nyamachoma.jpg",
-  "f": "Buffalo_Nairobi_Skyline_Savannah_Kenya_May19_R1600769.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would much appreciate if you send me an email tagooty@yahoo.com or write on my talk page, for my information. Please contact me before commercial use. Please do not upload an edited image here without consulting me. I would like to make corrections only at my own source to ensure that the changes improve the image and are preserved.Otherwise you may upload an edited image with a new name. Please use one of the templates derivative or extract."
- },
- {
-  "out": "img/inl/nyamachoma-1.jpg",
-  "f": "Kachumbari.jpg",
-  "lic": "CC BY-SA 2.0",
-  "art": "Charles Haynes"
- },
- {
-  "out": "img/inl/nyamachoma-2.jpg",
-  "f": "Nyama_choma_during_a_christmas_past_9.JPG",
-  "lic": "CC BY-SA 4.0",
-  "art": "Ahero dala"
- },
- {
-  "out": "img/mandazi.jpg",
-  "f": "Andazi.jpg",
-  "lic": "CC BY-SA 3.0",
-  "art": "Orrling"
- },
- {
-  "out": "img/hist/mandazi.jpg",
-  "f": "Mombasa_old_town_view.JPG",
-  "lic": "CC BY-SA 3.0",
-  "art": "FredD"
- },
- {
-  "out": "img/inl/mandazi-1.jpg",
-  "f": "Mandazi_Production.JPG",
-  "lic": "CC BY-SA 4.0",
-  "art": "SkyJumperNr1"
- },
- {
-  "out": "img/inl/mandazi-2.jpg",
-  "f": "Kenyan_chai.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "RookMicah"
- },
- {
-  "out": "img/flags/tz.png",
-  "f": "Flag_of_Tanzania.svg",
-  "lic": "Public domain",
-  "art": ""
- },
- {
-  "out": "img/matoke.jpg",
-  "f": "Matoke_and_Chicken.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Krugen"
- },
- {
-  "out": "img/hist/matoke.jpg",
-  "f": "Matoke_transport.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "LouiseThelma"
- },
- {
-  "out": "img/inl/matoke-1.jpg",
-  "f": "A_banana_plantation_in_Bushenyi_district_next_to_Bushenyi_to_Kasese_road_in_western_Uganda.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "BalukuBrian"
- },
- {
-  "out": "img/inl/matoke-2.jpg",
-  "f": "Matoke_in_Kamuli_market.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Erinamukuta"
- },
- {
-  "out": "img/tibs.jpg",
-  "f": "Tibs_1.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Sofia.jahn"
- },
- {
-  "out": "img/hist/tibs.jpg",
-  "f": "Churchill_Avenue,_Addis_Ababa,_September_2022.jpg",
-  "lic": "CC BY 4.0",
-  "art": "Mjr74"
- },
- {
-  "out": "img/inl/tibs-1.jpg",
-  "f": "BerbereRedPeppers.JPG",
-  "lic": "CC BY-SA 3.0",
-  "art": "Gyrofrog"
- },
- {
-  "out": "img/inl/tibs-2.jpg",
-  "f": "Tibs_in_Yod_Abyssinia.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Jean Rebiffé"
- },
- {
-  "out": "img/zigni.jpg",
-  "f": "Zigni.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "LittleT889"
- },
- {
-  "out": "img/hist/zigni.jpg",
-  "f": "Tour_of_Asmara_Cycling_race,_Asmara_Eritrea.jpg",
-  "lic": "CC0",
-  "art": "Carlos Oliveira Reis;"
- },
- {
-  "out": "img/inl/zigni-1.jpg",
-  "f": "Market_of_Asmara_(1890s).jpg",
-  "lic": "Public domain",
-  "art": "Unknown authorUnknown author"
- },
- {
-  "out": "img/inl/zigni-2.jpg",
-  "f": "A_formal_serving_of_wat_atop_injera_in_Brussels,_Belgium.jpg",
-  "lic": "CC BY-SA 2.0",
-  "art": "Miguel Discart"
- },
- {
-  "out": "img/flags/er.png",
-  "f": "Flag_of_Eritrea.svg",
-  "lic": "Public domain",
-  "art": "Unknown authorUnknown author"
- },
- {
-  "out": "img/dhollpuri.jpg",
-  "f": "Dholl_puri.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Yoann74"
- },
- {
-  "out": "img/hist/dhollpuri.jpg",
-  "f": "Chinatown_in_Port_Louis,_Mauritius_1960s.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Fenous"
- },
- {
-  "out": "img/inl/dhollpuri-1.jpg",
-  "f": "Goya_yellow_split_peas.jpg",
+  "out": "img/inl/amok-1.jpg",
+  "f": "Phnom_Penh_Central_Market_-_January_2020_-_3.jpg",
   "lic": "CC0",
   "art": "Mx. Granger"
  },
  {
-  "out": "img/inl/dhollpuri-2.jpg",
-  "f": "DSCN2542_2_(5580425381).jpg",
-  "lic": "CC BY 2.0",
-  "art": "carrotmadman6 from Mauritius"
- },
- {
-  "out": "img/flags/mu.png",
-  "f": "Flag_of_Mauritius.svg",
-  "lic": "Public domain",
-  "art": "Zscout370"
- },
- {
-  "out": "img/ravitoto.jpg",
-  "f": "Ravitoto.jpg",
-  "lic": "CC BY 2.0",
-  "art": "lovarakotomalala"
- },
- {
-  "out": "img/hist/ravitoto.jpg",
-  "f": "Lake_Anosy,_Central_Antananarivo,_Capital_of_Madagascar,_Photo_by_Sascha_Grabow.jpg",
+  "out": "img/inl/amok-2.jpg",
+  "f": "A_spoonful_of_green_kroeung.jpg",
   "lic": "CC BY-SA 3.0",
-  "art": "Sascha Grabow www.saschagrabow.com"
+  "art": "Goomba King (en:User:Trilinguist)"
  },
  {
-  "out": "img/inl/ravitoto-1.jpg",
-  "f": "Piétinage_(4990813646).jpg",
-  "lic": "CC BY-SA 2.0",
-  "art": "Paolo Crosetto from Roma - Torino, Italia"
+  "out": "img/flags/kh.png",
+  "f": "Flag_of_Cambodia.svg",
+  "lic": "Public domain",
+  "art": "Unknown authorUnknown author"
  },
  {
-  "out": "img/inl/ravitoto-2.jpg",
-  "f": "Saka-saka_-_cassava_leaves_in_mortar_and_pestle.jpg",
+  "out": "img/mohinga.jpg",
+  "f": "IMG_Mohinga.JPG",
+  "lic": "CC BY-SA 3.0",
+  "art": "Wagaung"
+ },
+ {
+  "out": "img/hist/mohinga.jpg",
+  "f": "Shwedagon_Zedi_Daw_Yangon_4.jpg",
   "lic": "CC BY-SA 4.0",
-  "art": "T.K. Naliaka"
+  "art": "kallerna"
  },
  {
-  "out": "img/boerewors.jpg",
-  "f": "Boerewors_braai.jpg",
+  "out": "img/inl/mohinga-1.jpg",
+  "f": "20160801_Bagan_temples_6701.jpg",
   "lic": "CC BY-SA 4.0",
-  "art": "Ossewa"
+  "art": "Jakub Hałun"
  },
  {
-  "out": "img/hist/boerewors.jpg",
-  "f": "Cape_Town_(ZA),_Table_Mountain_--_2024_--_2794+96+98+2800+01.jpg",
+  "out": "img/inl/mohinga-2.jpg",
+  "f": "YangonDowntownYeKyawMarket49thStreet_2.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "own work"
+ },
+ {
+  "out": "img/flags/mm.png",
+  "f": "Flag_of_Myanmar.svg",
+  "lic": "Public domain",
+  "art": "Unknown authorUnknown author"
+ },
+ {
+  "out": "img/nihari.jpg",
+  "f": "নিহারী_হালিম.jpg",
   "lic": "CC BY-SA 4.0",
-  "art": "Dietmar Rabich"
+  "art": "Munni Akter Mim"
  },
  {
-  "out": "img/inl/boerewors-1.jpg",
-  "f": "Engogo_braai_fire.jpg",
+  "out": "img/hist/nihari.jpg",
+  "f": "Lahore_Fort_Food_Street.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "Sohaib Tahir"
+ },
+ {
+  "out": "img/inl/nihari-1.jpg",
+  "f": "Jama_Masjid,_Domes_and_minarets,_Old_Delhi,_India.jpg",
   "lic": "CC BY 4.0",
-  "art": "Ossewa"
+  "art": "Vyacheslav Argenberg"
  },
  {
-  "out": "img/inl/boerewors-2.jpg",
-  "f": "Braai_Boerewors.JPG",
-  "lic": "CC BY-SA 3.0",
-  "art": "Conrad88 at English Wikipedia"
+  "out": "img/inl/nihari-2.jpg",
+  "f": "Badshahi_mosque_of_Lahore,_Pakistan.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Zapata1000"
  },
  {
-  "out": "img/malva.jpg",
-  "f": "Malva_pudding_1.jpg",
-  "lic": "CC0",
-  "art": "Valereee"
- },
- {
-  "out": "img/hist/malva.jpg",
-  "f": "Stellenbosch-region.JPG",
+  "out": "img/flags/pk.png",
+  "f": "Flag_of_Pakistan.svg",
   "lic": "Public domain",
-  "art": ""
+  "art": "User:Zscout370"
  },
  {
-  "out": "img/inl/malva-1.jpg",
-  "f": "-2020-11-14_Homemade_Apricot_Jam,_Trimingham.JPG",
-  "lic": "CC BY-SA 4.0",
-  "art": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you want to use this picture out of the Wikimedia project scope. This file is licensed under the Creative Commons Attribution-Share Alike 4.0 International license. You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. share alike – If you remix, transform, or build upon the material, you must distribute your contributions under the same or compatible license as the original.https://creativecommons.org/licenses/by-sa/4.0CC BY-SA 4.0 Creative Commons Attribution-Share Alike 4.0 truetrue"
- },
- {
-  "out": "img/inl/malva-2.jpg",
-  "f": "Malva_pudding_Nairobi.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Superchilum"
- },
- {
-  "out": "img/sadza.jpg",
-  "f": "Sadza_and_Boora.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Shark2025"
- },
- {
-  "out": "img/hist/sadza.jpg",
-  "f": "Harare_movers_and_shakers.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Brandon Mushori"
- },
- {
-  "out": "img/inl/sadza-1.jpg",
-  "f": "8._Effect_of_urine_on_maize_growth_(5622103690).jpg",
+  "out": "img/kabulipulao.jpg",
+  "f": "Qabuli_palao_(rice_with_carrots_&_raisins)_with_lamb_-_Afghanistan_-_04272008.jpg",
   "lic": "CC BY 2.0",
-  "art": "SuSanA Secretariat"
+  "art": "Chen Zhao"
  },
  {
-  "out": "img/inl/sadza-2.jpg",
-  "f": "Goat_Offal.JPG",
-  "lic": "CC BY-SA 4.0",
-  "art": "Tamuka Hwami"
+  "out": "img/hist/kabulipulao.jpg",
+  "f": "Melon_mountain_-_Herat,_Afghanistan.jpg",
+  "lic": "CC BY-SA 2.0",
+  "art": "Marius Arnesen"
  },
  {
-  "out": "img/flags/zw.png",
-  "f": "Flag_of_Zimbabwe.svg",
+  "out": "img/inl/kabulipulao-1.jpg",
+  "f": "Masjid-e_Jami,_Herat,_Afghanistan.jpg",
+  "lic": "CC BY-SA 2.0",
+  "art": "Marius Arnesen"
+ },
+ {
+  "out": "img/inl/kabulipulao-2.jpg",
+  "f": "Azur_Afghan_(Lyon)_-_un_nan.jpg",
+  "lic": "CC0",
+  "art": "Benoît Prieur"
+ },
+ {
+  "out": "img/flags/af.png",
+  "f": "Flag_of_Afghanistan.svg",
   "lic": "Public domain",
-  "art": "See File history below for details."
+  "art": "Original: Taliban Vector: Lexicon"
  },
  {
-  "out": "img/seswaa.jpg",
-  "f": "Seswaa_meal.jpg",
+  "out": "img/khorovats.jpg",
+  "f": "Khorovats_in_Gyumri.jpg",
   "lic": "CC BY-SA 4.0",
-  "art": "Shoodho"
+  "art": "Armineaghayan"
  },
  {
-  "out": "img/hist/seswaa.jpg",
-  "f": "Gaborone,_Botswana_High_Court.jpg",
-  "lic": "Public domain",
-  "art": "Jota @ BRAZIL"
- },
- {
-  "out": "img/inl/seswaa-1.jpg",
-  "f": "Cattle_in_side_the_kraal.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Oratile Leipego"
- },
- {
-  "out": "img/inl/seswaa-2.jpg",
-  "f": "Seswaa.jpg",
+  "out": "img/hist/khorovats.jpg",
+  "f": "Mount_Ararat_and_the_Yerevan_skyline.jpg",
   "lic": "CC BY-SA 3.0",
-  "art": "Kalanga"
+  "art": "Սէրուժ Ուրիշեան (Serouj Ourishian)"
  },
  {
-  "out": "img/flags/bw.png",
-  "f": "Flag_of_Botswana.svg",
-  "lic": "Public domain",
-  "art": "SKopp, Gabbe, Madden"
- },
- {
-  "out": "img/kapana.jpg",
-  "f": "Kapana_Braai.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Fdimolloy"
- },
- {
-  "out": "img/hist/kapana.jpg",
-  "f": "Iglesia_de_Cristo,_Windhoek,_Namibia,_2018-08-04,_DD_02.jpg",
+  "out": "img/inl/khorovats-1.jpg",
+  "f": "Templo_de_Garni,_Armenia,_2016-10-02,_DD_03.jpg",
   "lic": "CC BY-SA 4.0",
   "art": "Diego Delso"
  },
  {
-  "out": "img/inl/kapana-1.jpg",
-  "f": "Kapana_cooking.jpg",
+  "out": "img/inl/khorovats-2.jpg",
+  "f": "Lavash_in_a_tonir_oven_Armenia_2026.jpg",
   "lic": "CC BY-SA 4.0",
-  "art": "Fdimolloy"
+  "art": "Furkan Akkurt"
  },
  {
-  "out": "img/inl/kapana-2.jpg",
-  "f": "Chopping_tomatoes,_onions_and_green_peppers_for_kapana_salsa_sauce.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Martin Hipangwa"
- },
- {
-  "out": "img/flags/na.png",
-  "f": "Flag_of_Namibia.svg",
+  "out": "img/flags/am.png",
+  "f": "Flag_of_Armenia.svg",
   "lic": "Public domain",
-  "art": "SVG by Vzb83~commonswiki et al."
+  "art": "Original: Stepan Malkhasyants Vector: SKopp"
  },
  {
-  "out": "img/chakalaka.jpg",
-  "f": "Chakalaka.jpg",
+  "out": "img/saltah.jpg",
+  "f": "Saltah.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Rania al-Bahara"
+ },
+ {
+  "out": "img/hist/saltah.jpg",
+  "f": "Old_city_of_Sana'a_(10874148435).jpg",
   "lic": "CC BY 2.0",
-  "art": "philipp from cape town, south africa"
+  "art": "Julian-G. Albert"
  },
  {
-  "out": "img/hist/chakalaka.jpg",
-  "f": "Welcome_to_Soweto.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Nolabob"
+  "out": "img/inl/saltah-1.jpg",
+  "f": "Shibam_Wadi_Hadhramaut_Yemen.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "Jialiang Gao www.peace-on-earth.org [dead link]"
  },
  {
-  "out": "img/inl/chakalaka-1.jpg",
-  "f": "Chakalaka_vegetable.jpg",
+  "out": "img/inl/saltah-2.jpg",
+  "f": "Trigonella_foenum-graecum_kz05.jpg",
   "lic": "CC BY-SA 4.0",
-  "art": "Original flame"
+  "art": "Krzysztof Ziarnek, Kenraiz"
  },
  {
-  "out": "img/inl/chakalaka-2.jpg",
-  "f": "Putu_pap_and_beans_with_chakalaka.JPG",
+  "out": "img/flags/ye.png",
+  "f": "Flag_of_Yemen.svg",
+  "lic": "Public domain",
+  "art": "Nightstallion et al., see File history below for details."
+ },
+ {
+  "out": "img/machboos.jpg",
+  "f": "Machboos_(cropped).JPG",
+  "lic": "CC0",
+  "art": "Miansari66"
+ },
+ {
+  "out": "img/hist/machboos.jpg",
+  "f": "Kuwait_Towers2025.jpg",
   "lic": "CC BY-SA 4.0",
-  "art": "Lucinda jolly"
+  "art": "Gladiator2030"
+ },
+ {
+  "out": "img/inl/machboos-1.jpg",
+  "f": "Kuwait_City_Souq_al-Mubarakeya_3.jpg",
+  "lic": "CC BY 4.0",
+  "art": "Zairon"
+ },
+ {
+  "out": "img/inl/machboos-2.jpg",
+  "f": "Loomi_at_market_in_Bahrain.JPG",
+  "lic": "CC BY 3.0",
+  "art": "Theinfo"
+ },
+ {
+  "out": "img/flags/kw.png",
+  "f": "Flag_of_Kuwait.svg",
+  "lic": "Public domain",
+  "art": ""
+ },
+ {
+  "out": "img/stamppot.jpg",
+  "f": "Boerenkool_met_worst.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Amin"
+ },
+ {
+  "out": "img/hist/stamppot.jpg",
+  "f": "Amsterdam_city,_wit_a_view_over_old_canal_street_Prinsengracht_in_the_city-center,_photo_by_Fons_Heijnsbroek,_jan._2022.jpg",
+  "lic": "CC0",
+  "art": "Fons Heijnsbroek"
+ },
+ {
+  "out": "img/inl/stamppot-1.jpg",
+  "f": "The_windmills_of_Kinderdijk.JPG",
+  "lic": "CC BY-SA 3.0 nl",
+  "art": "Tarod"
+ },
+ {
+  "out": "img/inl/stamppot-2.jpg",
+  "f": "Rookworst.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Flanamsterdam"
+ },
+ {
+  "out": "img/flags/nl.png",
+  "f": "Flag_of_the_Netherlands.svg",
+  "lic": "Public domain",
+  "art": "Zscout370"
+ },
+ {
+  "out": "img/moulesfrites.jpg",
+  "f": "Moules_frites_wth_rose_and_pastis.JPG",
+  "lic": "Public domain",
+  "art": "LittleGun"
+ },
+ {
+  "out": "img/hist/moulesfrites.jpg",
+  "f": "Grand_Place_1-7_during_civil_twilight,_Brussels_(DSCF1982).jpg",
+  "lic": "CC BY 4.0",
+  "art": "Trougnouf (Benoit Brummer)"
+ },
+ {
+  "out": "img/inl/moulesfrites-1.jpg",
+  "f": "Cooking_mussels_from_Zeeland_(Netherlands_2016)_(28999314565).jpg",
+  "lic": "CC BY 2.0",
+  "art": "Paul Arps from The Netherlands"
+ },
+ {
+  "out": "img/inl/moulesfrites-2.jpg",
+  "f": "020220327_141702_Belgian_fries.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Silar"
+ },
+ {
+  "out": "img/flags/be.png",
+  "f": "Flag_of_Belgium.svg",
+  "lic": "Public domain",
+  "art": "Dbenbenn and others"
+ },
+ {
+  "out": "img/smorrebrod.jpg",
+  "f": "Smørrebrød_med_tatar_og_hønsesalat_(5485563164).jpg",
+  "lic": "CC BY-SA 2.0",
+  "art": "cyclonebill from Copenhagen, Denmark"
+ },
+ {
+  "out": "img/hist/smorrebrod.jpg",
+  "f": "2018_-_Nyhavn_on_sunset.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Moahim"
+ },
+ {
+  "out": "img/inl/smorrebrod-1.jpg",
+  "f": "Flickr_-_cyclonebill_-_Rugbrød,_bolle,_frikadeller,_spegepølse,_camembert_og_øl.jpg",
+  "lic": "CC BY-SA 2.0",
+  "art": "cyclonebill"
+ },
+ {
+  "out": "img/inl/smorrebrod-2.jpg",
+  "f": "Torvehallerne_februar_2026.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Orf3us"
+ },
+ {
+  "out": "img/flags/dk.png",
+  "f": "Flag_of_Denmark.svg",
+  "lic": "Public domain",
+  "art": "Madden and others"
+ },
+ {
+  "out": "img/pelmeni.jpg",
+  "f": "Pelmeni_Russian.jpg",
+  "lic": "CC BY 2.0",
+  "art": "Eugene Kim @ Flickr"
+ },
+ {
+  "out": "img/hist/pelmeni.jpg",
+  "f": "Red_Square,_winter,_Moscow,_Russia.jpg",
+  "lic": "CC BY 4.0",
+  "art": "Vyacheslav Argenberg"
+ },
+ {
+  "out": "img/inl/pelmeni-1.jpg",
+  "f": "The_river_Entl'Punygl_(16102093722).jpg",
+  "lic": "CC BY-SA 2.0",
+  "art": "Tatiana Bulyonkova"
+ },
+ {
+  "out": "img/inl/pelmeni-2.jpg",
+  "f": "Домашние_пельмени.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Shsdesu"
+ },
+ {
+  "out": "img/flags/ru.png",
+  "f": "Flag_of_Russia.svg",
+  "lic": "Public domain",
+  "art": "Peter the Great"
+ },
+ {
+  "out": "img/sarmale.jpg",
+  "f": "Sarmalute_mamaliguta.JPG",
+  "lic": "CC BY-SA 2.5",
+  "art": "User:Themightyquill"
+ },
+ {
+  "out": "img/hist/sarmale.jpg",
+  "f": "Sibiu_Christmas_Market_opening_2008.JPG",
+  "lic": "Public domain",
+  "art": "Andreidragan"
+ },
+ {
+  "out": "img/inl/sarmale-1.jpg",
+  "f": "Typical_village_house_in_Transylvania.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Rokaso"
+ },
+ {
+  "out": "img/inl/sarmale-2.jpg",
+  "f": "Bucharest_-_Old_Town.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Tiia Monto"
+ },
+ {
+  "out": "img/flags/ro.png",
+  "f": "Flag_of_Romania.svg",
+  "lic": "Public domain",
+  "art": "AdiJapan"
+ },
+ {
+  "out": "img/bariis.jpg",
+  "f": "SOMALI_FAVORITE_MAIN_FOOD.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Naimaisse"
+ },
+ {
+  "out": "img/hist/bariis.jpg",
+  "f": "Mogadishu_Liido_beach.JPG",
+  "lic": "CC BY-SA 4.0",
+  "art": "Khadija Isse"
+ },
+ {
+  "out": "img/inl/bariis-1.jpg",
+  "f": "Bosaso_Port.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Omar Gadood"
+ },
+ {
+  "out": "img/inl/bariis-2.jpg",
+  "f": "Street_Market_Hargeisa,_Somaliland_(29322262370).jpg",
+  "lic": "CC BY-SA 2.0",
+  "art": "Clay Gilliland from Chandler, U.S.A."
+ },
+ {
+  "out": "img/flags/so.png",
+  "f": "Flag_of_Somalia.svg",
+  "lic": "Public domain",
+  "art": "see upload history"
+ },
+ {
+  "out": "img/domoda.jpg",
+  "f": "Domoda_Senegal.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Marshiayers"
+ },
+ {
+  "out": "img/hist/domoda.jpg",
+  "f": "Sunrise_at_the_Gambia_River_in_Banjul,_the_Gambia_-_2010.jpg",
+  "lic": "CC BY 4.0",
+  "art": "Forbes Johnston"
+ },
+ {
+  "out": "img/inl/domoda-1.jpg",
+  "f": "RiverGambia_Janjanbureh_20190122_Riverbank.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Wmtribe2015"
+ },
+ {
+  "out": "img/inl/domoda-2.jpg",
+  "f": "Groundnut_Paste_2025.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Ssemmanda will"
+ },
+ {
+  "out": "img/flags/gm.png",
+  "f": "Flag_of_The_Gambia.svg",
+  "lic": "Public domain",
+  "art": "Vzb83 iThe source code of the previous SVG was invalid due to 39 errors."
+ },
+ {
+  "out": "img/pepian.jpg",
+  "f": "Catalinos_Restaurant_New_Orleans_October_2018_Pepian.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Infrogmation of New Orleans"
+ },
+ {
+  "out": "img/hist/pepian.jpg",
+  "f": "Santa_Catalina_Arch_-_Antigua_Guatemala_Feb_2020.jpg",
+  "lic": "CC BY-SA 2.0",
+  "art": "Chad Davis"
+ },
+ {
+  "out": "img/inl/pepian-1.jpg",
+  "f": "Chichicastenango_market.jpg",
+  "lic": "CC BY-SA 2.0",
+  "art": "Toby Argüelles"
+ },
+ {
+  "out": "img/inl/pepian-2.jpg",
+  "f": "Atitlan_Lake.jpg",
+  "lic": "CC BY 3.0",
+  "art": "Epiovesan: Emilio Piovesan"
+ },
+ {
+  "out": "img/flags/gt.png",
+  "f": "Flag_of_Guatemala.svg",
+  "lic": "Public domain",
+  "art": "K21edgo"
+ },
+ {
+  "out": "img/baleada.jpg",
+  "f": "Cross-section_of_baleada_with_beef,_beans,_queso,_and_crema.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "Ser Amantio di Nicolao"
+ },
+ {
+  "out": "img/hist/baleada.jpg",
+  "f": "Tegucigalpa_desde_el_picacho_en_septiembre.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Descubriasintiniaparaserfelix"
+ },
+ {
+  "out": "img/inl/baleada-1.jpg",
+  "f": "Copán_Ruinas_detail.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "JurriaanH"
+ },
+ {
+  "out": "img/inl/baleada-2.jpg",
+  "f": "LencaMarket.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "Nsitko"
+ },
+ {
+  "out": "img/flags/hn.png",
+  "f": "Flag_of_Honduras.svg",
+  "lic": "Public domain",
+  "art": "Kes47"
+ },
+ {
+  "out": "img/doubles.jpg",
+  "f": "FOOD_Doubles_2.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Grueslayer"
+ },
+ {
+  "out": "img/hist/doubles.jpg",
+  "f": "Port_of_Spain_-_55435468977.jpg",
+  "lic": "CC BY 4.0",
+  "art": "xiquinhosilva"
+ },
+ {
+  "out": "img/inl/doubles-1.jpg",
+  "f": "Doubles_vendor_-_Debe,_Trinidad_&_Tobago.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Kalamazadkhan"
+ },
+ {
+  "out": "img/inl/doubles-2.jpg",
+  "f": "Chana_masala_gravy.JPG",
+  "lic": "CC BY-SA 4.0",
+  "art": "Seena.ge"
+ },
+ {
+  "out": "img/flags/tt.png",
+  "f": "Flag_of_Trinidad_and_Tobago.svg",
+  "lic": "Public domain",
+  "art": "See File history, below, for details."
+ },
+ {
+  "out": "img/chivito.jpg",
+  "f": "Chivito_Uruguayo_casero.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Diosverde"
+ },
+ {
+  "out": "img/hist/chivito.jpg",
+  "f": "Vista_del_faro_desde_la_rambla_en_Montevideo.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "Pablao19"
+ },
+ {
+  "out": "img/inl/chivito-1.jpg",
+  "f": "Plaza_de_Independencia.jpg",
+  "lic": "CC BY 2.0",
+  "art": "LWY"
+ },
+ {
+  "out": "img/inl/chivito-2.jpg",
+  "f": "2016_Mercado_del_Puerto_de_Montevideo.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Felipe Restrepo Acosta"
+ },
+ {
+  "out": "img/flags/uy.png",
+  "f": "Flag_of_Uruguay.svg",
+  "lic": "Public domain",
+  "art": "See File history below for details."
+ },
+ {
+  "out": "img/sopaparaguaya.jpg",
+  "f": "Sopa_paraguaya_(servida_en_tabla_de_madera).jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Horacio Cambeiro"
+ },
+ {
+  "out": "img/hist/sopaparaguaya.jpg",
+  "f": "Boat_in_river_Paraguay_1390.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Cmasi"
+ },
+ {
+  "out": "img/inl/sopaparaguaya-1.jpg",
+  "f": "Panteón_nacional_de_los_Héroes_-_Paraguay.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Garcia.dennis"
+ },
+ {
+  "out": "img/inl/sopaparaguaya-2.jpg",
+  "f": "Paraguayan_chipa_guazú.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Amambay T"
+ },
+ {
+  "out": "img/flags/py.png",
+  "f": "Flag_of_Paraguay.svg",
+  "lic": "Public domain",
+  "art": "Republica del Paraguay"
+ },
+ {
+  "out": "img/palusami.jpg",
+  "f": "Lau_lau.jpg",
+  "lic": "CC BY 2.0",
+  "art": "arnold | inuyaki"
+ },
+ {
+  "out": "img/hist/palusami.jpg",
+  "f": "View_of_Apia,_Samoa,_with_rainbow_-_August_2016.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Rickard Törnblad"
+ },
+ {
+  "out": "img/inl/palusami-1.jpg",
+  "f": "Pig_on_the_Samoan_Umu.jpg",
+  "lic": "CC BY 2.0",
+  "art": "Neil"
+ },
+ {
+  "out": "img/inl/palusami-2.jpg",
+  "f": "Water_in_taro_leaves_04.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Nafiz6167"
+ },
+ {
+  "out": "img/flags/ws.png",
+  "f": "Flag_of_Samoa.svg",
+  "lic": "Public domain",
+  "art": "Original: Malietoa Tanumafili II and Tupua Tamasese Meaʻole Vector: See the file history below for details."
  }
 ]
