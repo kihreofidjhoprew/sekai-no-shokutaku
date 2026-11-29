@@ -1,344 +1,3663 @@
 {
- "pondu-0": {
-  "q": "Pondu",
+ "bastilla-0": {
+  "q": "Pastilla Moroccan",
   "c": [
    {
-    "f": "Pondu_bio.jpg",
-    "w": 992,
-    "h": 744,
-    "lic": "CC BY-SA 4.0",
-    "art": "Nicaciel",
-    "desc": "pondu bio pour rendre service à la population. facile à préparer avec tous les ingrédients dedans. bon appétit."
-   },
-   {
-    "f": "PONDU_1.jpg",
-    "w": 5184,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "Emmanuelmbelani18",
-    "desc": "La brise transporte les parfums de la terre humide et des feuilles vertes."
-   },
-   {
-    "f": "Pondu_bio_1.jpg",
-    "w": 864,
-    "h": 1080,
-    "lic": "CC BY-SA 4.0",
-    "art": "Nicaciel",
-    "desc": "Une autre façon de préparer le pondu avec pondu bio de one Hope service"
-   },
-   {
-    "f": "Pondus_store_in_Torp_shopping_mall,_Uddevalla.jpg",
-    "w": 5080,
-    "h": 3387,
-    "lic": "CC BY-SA 4.0",
-    "art": "W.carter",
-    "desc": "Entrance of Pondus, a men's wear store in Torp shopping mall, Uddevalla Municipality, Sweden."
-   },
-   {
-    "f": "Œuf_de_Pâques_1871._Cet_œuf_a_été_pondu_le_19_juillet_1870_et_est_éclos_le_28_janvier_1871._Paris_Musées_20231031064348.jpg",
-    "w": 3075,
-    "h": 3993,
-    "lic": "CC0",
-    "art": "Anonyme, dessinateur-lithographe",
-    "desc": "Auteur(s): Anonyme, dessinateur-lithographe Bellavoine, Eugène Félix (03–09–1835), imprimeur-lithographe Madré, editeur Autre titre: Médailles et revers (Titre "
-   },
-   {
-    "f": "PONDU.jpg",
-    "w": 3456,
-    "h": 5184,
-    "lic": "CC BY-SA 4.0",
-    "art": "Emmanuelmbelani18",
-    "desc": "Les fleurs sauvages parsèment les collines et inspirent la créativité des habitants."
-   },
-   {
-    "f": "Pondus_Aluminiumsbåt.jpg",
-    "w": 2063,
-    "h": 1498,
-    "lic": "CC BY-SA 4.0",
-    "art": "Lbrun",
-    "desc": "Pondus båt ved oppdrett"
-   },
-   {
-    "f": "Pondus_1.1_-_Anthony_Rich,_Illustrated_Companion_to_the_Latin_Dictionary,_and_Greek_Lexicon,_p._514.jpg",
-    "w": 954,
-    "h": 867,
-    "lic": "Public domain",
-    "art": "AnonymousUnknown author",
-    "desc": "Pondus"
-   },
-   {
-    "f": "Pondus_2.1_-_Anthony_Rich,_Illustrated_Companion_to_the_Latin_Dictionary,_and_Greek_Lexicon,_p._514.jpg",
-    "w": 1501,
-    "h": 1807,
-    "lic": "Public domain",
-    "art": "AnonymousUnknown author",
-    "desc": "Pondus"
-   },
-   {
-    "f": "El-Forau-de-la-Tuta-pondus-grapa.jpg",
-    "w": 6936,
-    "h": 9248,
-    "lic": "CC BY-SA 4.0",
-    "art": "Suna no onna",
-    "desc": "El Forau de la Tutan aurkitutako erromatar garaiko pondus (ehungailu-pisu) bat eta grapa bat, Museo de la Torre museoan, Artiedan."
-   },
-   {
-    "f": "Sello_y_\"pondus\"._Museu_Monogràfic_de_l'Alcúdia_(Elx).jpg",
-    "w": 4000,
-    "h": 2667,
-    "lic": "CC BY-SA 4.0",
-    "art": "Dorieo",
-    "desc": "Sello y \"pondus\" impreso de carácter votivo. Siglo I a. C. Museu Monogràfic de l'Alcúdia (Elx)."
-   },
-   {
-    "f": "ALECSN_32_-_adultes_avec_des_œufs_pondus_sur_feuille_de_Mandarinier.jpg",
-    "w": 1024,
-    "h": 714,
-    "lic": "CC BY-SA 4.0",
-    "art": "By Courtesy of : -Francesco Porcelli, Università di Bari (IT). (ALECSN_31, ALECS",
-    "desc": "Un mâle adulte et un accouplement avec des œufs pondus sur la face inférieure d’une feuille de mandarinier"
-   }
-  ]
- },
- "pondu-1": {
-  "q": "Saka-saka",
-  "c": [
-   {
-    "f": "Saka-saka_-_pounded_and_cooked_cassava_leaves.jpg",
-    "w": 851,
-    "h": 791,
-    "lic": "CC BY-SA 4.0",
-    "art": "T.K. Naliaka",
-    "desc": "Soaked, rinsed, then pounded with a wood mortar and pestle, shown a serving bowl with cooked green cassava (manioc) leaves cooked together with a type of Africa"
-   },
-   {
-    "f": "Saka-saka_-_cassava_leaves_in_mortar_and_pestle.jpg",
-    "w": 796,
-    "h": 883,
-    "lic": "CC BY-SA 4.0",
-    "art": "T.K. Naliaka",
-    "desc": "Fresh cassava leaves contain cyanide so they must be soaked and rinsed multiple times to leech it out, discarding the rinse water after each rinse and squeezing"
-   },
-   {
-    "f": "Le_saka-saka_plus_le_pain_et_le_foufou_pour_le_concours_de_photo_wiki_loves_Africa_2025_en_Angola.jpg",
-    "w": 4160,
-    "h": 3120,
-    "lic": "CC0",
-    "art": "Pangou Stephane",
-    "desc": "Le saka-saka plus le poisson et le pain pour le concours de photo wiki loves Africa 2025 en Angola"
-   },
-   {
-    "f": "Le_saka-saka_plus_le_poisson_et_le_foufou_pour_le_concours_de_photo_wiki_loves_Africa_2025_en_Angola.jpg",
-    "w": 3120,
-    "h": 4160,
-    "lic": "CC0",
-    "art": "Pangou Stephane",
-    "desc": "Le saka-saka plus le poisson et le foufou pour le concours de photo wiki loves Africa 2025 en Angola"
-   },
-   {
-    "f": "Sunstar_Hall_Saka_Hiroshima.JPG",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 4.0",
-    "art": "スゥ",
-    "desc": "坂町立町民交流センター named Sunstar Hall in Saka Town, Hiroshima Prefecture, Japan"
-   },
-   {
-    "f": "Saka_gold.png",
-    "w": 2726,
-    "h": 1566,
-    "lic": "CC BY-SA 4.0",
-    "art": "Yan Liu, Rui Li, Junchang Yang, Ruiliang Liu, Guoxing Zhao &amp; Panpan Tan",
-    "desc": "Saka gold"
-   },
-   {
-    "f": "Feijão_com_saka_saka_e_peixe_02.jpg",
-    "w": 2448,
-    "h": 3264,
-    "lic": "CC0",
-    "art": "Maryleine",
-    "desc": "Feijão com saka saka e peixe"
-   },
-   {
-    "f": "Saka_incense_burner,_Almaty,_2nd-1st_century_BCE.jpg",
-    "w": 1905,
-    "h": 2580,
-    "lic": "CC BY-SA 2.0",
-    "art": "eggry",
-    "desc": "Saka plate. Incense Burner with Horse-Rider Decorations"
-   },
-   {
-    "f": "Le_riz_et_le_saka-saka.jpg",
-    "w": 3120,
-    "h": 4160,
-    "lic": "CC0",
-    "art": "Pangou Stephane",
-    "desc": "Photo de nourriture de riz et le saka-saka pour le concours wiki love africa en Angola"
-   },
-   {
-    "f": "Saka_cataphract.jpg",
-    "w": 1394,
-    "h": 2056,
-    "lic": "CC BY-SA 2.0",
-    "art": "ALFGRN",
-    "desc": "Saka cataphract"
-   },
-   {
-    "f": "Feijão_com_saka_saka_e_peixe_01.jpg",
+    "f": "Fish_pastilla,_Beni_Mellal,_Morocco.jpg",
     "w": 3264,
     "h": 2448,
-    "lic": "CC0",
-    "art": "Maryleine",
-    "desc": "Feijão com saka saka e peixe"
+    "lic": "CC BY-SA 4.0",
+    "art": "Vassia Atanassova - Spiritia",
+    "desc": "Fish dish in Beni Mellal, Morocco"
    },
    {
-    "f": "Saka_kurgan_dates.png",
-    "w": 958,
-    "h": 1346,
+    "f": "Pastilla_from_Souk_Jmiaa_in_Casablanca_14.jpg",
+    "w": 1765,
+    "h": 1749,
     "lic": "CC BY-SA 4.0",
-    "art": "Saltanat Amir, Rebecca C. Roberts",
-    "desc": "Saka kurgan dates"
-   }
-  ]
- },
- "pondu-2": {
-  "q": "Cassava leaves",
-  "c": [
-   {
-    "f": "Sombe_sauce_with_meat_and_ovacado_01.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "BalukuBrian",
-    "desc": "Sombe sauce with meat and ovacado in it. Sombe is made using pounded cassava leaves and prepared with palm oil and any type of meat of fish. It is commonly eate"
-   },
-   {
-    "f": "Sombe_-_boiled_pounded_cassava_leaves_01.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "B722N",
-    "desc": "Sombe - boiled pounded cassava leaves"
-   },
-   {
-    "f": "Pounding_of_cassava_leaves_for_sombe_preparation.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "B722N",
-    "desc": "Cassava leaves that are going to be used for sombe (cassava leaves stew) are usually harvested in the evening"
-   },
-   {
-    "f": "Sombe_-_boiled_pounded_cassava_leaves_03.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "B722N",
-    "desc": "Sombe - boiled pounded cassava leaves"
-   },
-   {
-    "f": "Sombe_-_boiled_pounded_cassava_leaves_02.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "B722N",
-    "desc": "Sombe - boiled pounded cassava leaves"
-   },
-   {
-    "f": "Sombe_-_boiled_pounded_cassava_leaves_04.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "B722N",
-    "desc": "Sombe - boiled pounded cassava leaves"
-   },
-   {
-    "f": "Sombe_-_boiled_pounded_cassava_leaves_05.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "B722N",
-    "desc": "Sombe - boiled pounded cassava leaves"
-   },
-   {
-    "f": "Harvested_cassava_leaves_for_sombe_sauce_preparation.jpg",
-    "w": 2160,
-    "h": 3840,
-    "lic": "CC BY-SA 4.0",
-    "art": "B722N",
-    "desc": "Cassava leaves that are going to be used for sombe (cassava leaves stew) are usually harvested in the evening"
-   },
-   {
-    "f": "Cassava_leaves_to_be_pounded_to_make_sombe.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "B722N",
-    "desc": "Cassava leaves that are going to be used for sombe (cassava leaves stew) are usually harvested in the evening"
-   },
-   {
-    "f": "Pounded_cassava_leaves_mixed_with_palm_oil.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "B722N",
-    "desc": "Cassava leaves that are going to be used for sombe (cassava leaves stew) are usually harvested in the evening"
-   },
-   {
-    "f": "Pounded_cassava_leaves_mixed_with_palm_oil_02.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "B722N",
-    "desc": "Cassava leaves that are going to be used for sombe (cassava leaves stew) are usually harvested in the evening"
-   },
-   {
-    "f": "Sombe_sauce_with_meat_and_ovacado_02.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "BalukuBrian",
-    "desc": "Sombe sauce with meat and ovacado in it. Sombe is made using pounded cassava leaves and prepared with palm oil and any type of meat of fish. It is commonly eate"
-   }
-  ]
- },
- "pondu-3": {
-  "q": "Kinshasa market",
-  "c": [
-   {
-    "f": "Central_Market,_Kinshasa,_ZNTO.jpg",
-    "w": 2656,
-    "h": 2028,
-    "lic": "Public domain",
-    "art": "Zaire National Tourism Office",
-    "desc": "Central Market, Kinshasa, Zaire"
-   },
-   {
-    "f": "Kinshasa_Farmers'_Market.jpg",
-    "w": 4932,
-    "h": 3283,
-    "lic": "CC BY-SA 4.0",
-    "art": "OussamaHamama",
+    "art": "Mounir Neddi",
     "desc": "This is an image with the theme \"Farm to Plate\" from:"
    },
    {
-    "f": "1974_market_Kinshasa_4334475205.jpg",
-    "w": 640,
-    "h": 629,
-    "lic": "CC BY 2.0",
-    "art": "Warren Long from Saskatoon, Canada",
-    "desc": "Le Grand Marche, Kinshasa, in 1974"
+    "f": "Pastilla_sheets_from_Souk_Jmiaa_in_Casablanca_13.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mounir Neddi",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
    },
    {
-    "f": "Local_Market-_Kinshasa-DRC.jpg",
-    "w": 809,
+    "f": "Pastilla_from_Souk_Jmiaa_in_Casablanca_17.jpg",
+    "w": 2583,
+    "h": 1789,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mounir Neddi",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Pastilla_Seafood.jpg",
+    "w": 5082,
+    "h": 2409,
+    "lic": "CC BY-SA 4.0",
+    "art": "AmelGhouila",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Moroccan_Pastilla.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Weetjesman",
+    "desc": "Moroccan pastilla"
+   },
+   {
+    "f": "Moroccan_traditional_dishes.jpg",
+    "w": 4048,
+    "h": 3036,
+    "lic": "CC BY-SA 4.0",
+    "art": "Abdeaitali",
+    "desc": "Traditional Moroccan dishes such as Tajine, Bissara, Bastila and Lentils, served with Moroccan mint tea."
+   },
+   {
+    "f": "Pastilla_d'agneau.jpg",
+    "w": 1024,
+    "h": 613,
+    "lic": "CC BY-SA 2.0",
+    "art": "le vrai Mister Jack",
+    "desc": "Pastilla d'agneau"
+   },
+   {
+    "f": "بسطيلة_د_الدجاج.jpg",
+    "w": 2859,
+    "h": 2860,
+    "lic": "CC BY-SA 4.0",
+    "art": "إيان",
+    "desc": "A slice of chicken pastilla."
+   },
+   {
+    "f": "Pastilla_marocaine_recouverte_de_sucre_glace.jpg",
+    "w": 1024,
+    "h": 658,
+    "lic": "CC BY-SA 2.0",
+    "art": "kochtopf",
+    "desc": "Pastilla recouverte de sucre glace"
+   },
+   {
+    "f": "Pastilla_au_poulet_et_sucre_glace.jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY 2.0",
+    "art": "Bex.Walton",
+    "desc": "Pastilla au poulet et sucre glace"
+   },
+   {
+    "f": "Pastilla_au_poulet.jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC BY-SA 2.0",
+    "art": "drea from Vancouver, Canada",
+    "desc": "Chicken pastilla"
+   }
+  ]
+ },
+ "bastilla-1": {
+  "q": "Fes medina",
+  "c": [
+   {
+    "f": "Medina_of_Fes,_Marocco.jpg",
+    "w": 4592,
+    "h": 2694,
+    "lic": "CC BY-SA 4.0",
+    "art": "Petar Milošević",
+    "desc": "Medina of Fes, Marocco"
+   },
+   {
+    "f": "Looking_Upon_The_Medina_in_Fes,_Morocco.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 2.0",
+    "art": "Sim Br",
+    "desc": "Fez, Morocco shared with pixbuf.com"
+   },
+   {
+    "f": "Old_medina_fes_city.jpg",
+    "w": 3456,
+    "h": 4608,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mohammed.salhi",
+    "desc": "Pont old medina fes"
+   },
+   {
+    "f": "Fes_medina_street_DSCF3721.jpg",
+    "w": 2700,
+    "h": 3572,
+    "lic": "CC BY-SA 4.0",
+    "art": "R Prazeres",
+    "desc": "House in a small public square in Fes el-Bali, across from the Funduq Sagha"
+   },
+   {
+    "f": "Fes_el_Bali(js).jpg",
+    "w": 5610,
+    "h": 3681,
+    "lic": "CC BY 3.0",
+    "art": "Jerzystrzelecki",
+    "desc": "Fez. Widok na Starą Medinę(Fes el Bali) z czwartego piętra karawanseraju"
+   },
+   {
+    "f": "Medina_of_Fez_062023_309.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Yamen",
+    "desc": "Medina of Fe"
+   },
+   {
+    "f": "Medina_of_Fez_062023_250.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Yamen",
+    "desc": "Medina of Fe"
+   },
+   {
+    "f": "Medina_of_Fez_062023_307.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Yamen",
+    "desc": "Medina of Fe"
+   },
+   {
+    "f": "Medina_of_Fez_062023_264.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Yamen",
+    "desc": "Medina of Fe"
+   },
+   {
+    "f": "Medina_of_Fez_062023_216.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Yamen",
+    "desc": "Medina of Fe"
+   },
+   {
+    "f": "Medina_of_Fez_062023_146.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Yamen",
+    "desc": "Medina of Fe"
+   },
+   {
+    "f": "Medina_of_Fez_062023_290.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Yamen",
+    "desc": "Medina of Fe"
+   }
+  ]
+ },
+ "bastilla-2": {
+  "q": "Warqa pastry",
+  "c": [
+   {
+    "f": "Aïn_Ouarka_-_3562854978.jpg",
+    "w": 4272,
+    "h": 2848,
+    "lic": "CC BY-SA 2.0",
+    "art": "Denis Chupau",
+    "desc": "Aïn Ouarka"
+   },
+   {
+    "f": "Sebkha_d'Ain_Ouarka_(Naama_-_Algérie).jpg",
+    "w": 2816,
+    "h": 2112,
+    "lic": "CC BY-SA 4.0",
+    "art": "Asma1430",
+    "desc": "La fameuse Sebkha d'Ain Ouarka (Naama - Algérie)"
+   },
+   {
+    "f": "Aïn_Ouarka.jpg",
+    "w": 4272,
+    "h": 2848,
+    "lic": "CC BY-SA 2.0",
+    "art": "Denis Chupau",
+    "desc": "Aïn Ouarka"
+   },
+   {
+    "f": "Ain_ouarka.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Generation1971",
+    "desc": "une magnifique region appelée ain ouarka au sud algerien. avec station thermale"
+   },
+   {
+    "f": "Aïn_Ouarka1.jpg",
+    "w": 4272,
+    "h": 2848,
+    "lic": "CC BY-SA 2.0",
+    "art": "Denis Chupau",
+    "desc": "Aïn Ouarka"
+   },
+   {
+    "f": "Ain_Ouerka_2_عين_ورقة.jpg",
+    "w": 2500,
+    "h": 1667,
+    "lic": "CC0",
+    "art": "Habib kaki",
+    "desc": "فرع بلدي بعين ورقة ببلدية عسلة ولاية النعامة Ain Ourka dans la commune de Asla, wilaya de Nâama"
+   },
+   {
+    "f": "Ain_Ouerka_1_عين_ورقة.jpg",
+    "w": 2500,
+    "h": 1667,
+    "lic": "CC0",
+    "art": "Habib kaki",
+    "desc": "فرع بلدي بعين ورقة ببلدية عسلة ولاية النعامة Ain Ourka dans la commune de Asla, wilaya de Nâama"
+   },
+   {
+    "f": "Ain_Ouerka_عين_ورقة_5.jpg",
+    "w": 3000,
+    "h": 1688,
+    "lic": "CC0",
+    "art": "Habib kaki",
+    "desc": "Ain Ouerka, commune de Ain Sefra, wilaya de Naama عين ورقة، بلدية عين الصفراء، ولاية النعامة"
+   },
+   {
+    "f": "Ain_Ouerka_عين_ورقة_3.jpg",
+    "w": 3000,
+    "h": 1688,
+    "lic": "CC0",
+    "art": "Habib kaki",
+    "desc": "عين ورقة، بلدية عين الصفراء، ولاية النعامة"
+   },
+   {
+    "f": "Ain_Ouerka_4_عين_ورقة.jpg",
+    "w": 3500,
+    "h": 1632,
+    "lic": "CC0",
+    "art": "Habib kaki",
+    "desc": "عين ورقة ببلدية عسلة ولاية النعامة Ain Ourka dans la commune de Asla, wilaya de Nâama"
+   },
+   {
+    "f": "Ain_Ouerka_عين_ورقة_2.jpg",
+    "w": 3000,
+    "h": 1687,
+    "lic": "CC0",
+    "art": "Habib kaki",
+    "desc": "Ain Ouerka, commune de Ain Sefra, wilaya de Naama عين ورقة، بلدية عين الصفراء، ولاية النعامة"
+   },
+   {
+    "f": "Ain_Ouerka_عين_ورقة_1.jpg",
+    "w": 2500,
+    "h": 1666,
+    "lic": "CC0",
+    "art": "Habib kaki",
+    "desc": "Ain Ouerka, commune de Ain Sefra, wilaya de Naama عين ورقة، بلدية عين الصفراء، ولاية النعامة"
+   }
+  ]
+ },
+ "brik-0": {
+  "q": "Brik tunisien",
+  "c": [
+   {
+    "f": "Brik_tunisien,_mai_2020.jpg",
+    "w": 3780,
+    "h": 3024,
+    "lic": "CC BY-SA 3.0",
+    "art": "Habib M'henni",
+    "desc": "Plat de briks"
+   },
+   {
+    "f": "Cuisine_tunisien.jpg",
+    "w": 2592,
+    "h": 1936,
+    "lic": "CC BY-SA 4.0",
+    "art": "Djoyusef",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Un_maçonnier_tunisien.jpg",
+    "w": 4432,
+    "h": 2948,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mou3dh",
+    "desc": "This is an image of \"African people at work\" from"
+   }
+  ]
+ },
+ "brik-1": {
+  "q": "Sidi Bou Said",
+  "c": [
+   {
+    "f": "Door_Sidi_Bou_Said.jpg",
+    "w": 1712,
+    "h": 2288,
+    "lic": "CC BY-SA 3.0",
+    "art": "Bernard Gagnon",
+    "desc": "Door in Sidi Bou Said village, Tunisia"
+   },
+   {
+    "f": "(Narbonne)_Vue_de_Sidi_Bou_Saïd_-_1920_-_Paul_Sibra,_Musée_des_Beaux-Arts_de_Narbonne.jpg",
+    "w": 4810,
+    "h": 5963,
+    "lic": "Public domain",
+    "art": "Didier Descouens",
+    "desc": ""
+   },
+   {
+    "f": "Sidi_Bou_Said_Roundabout_Fountain_2010.jpg",
+    "w": 3980,
+    "h": 1839,
+    "lic": "CC BY-SA 3.0",
+    "art": "Cayambe",
+    "desc": "Tunisia, Sidi Bou Said: roundabout with fountain in 2010."
+   },
+   {
+    "f": "L’arc_de_Sidi_bou_said.jpg",
+    "w": 2208,
+    "h": 1242,
+    "lic": "CC BY 4.0",
+    "art": "Elh Katcha",
+    "desc": "L'arc de Sidi Bou Saïd est un élément architectural emblématique situé à l'entrée du pittoresque village de Sidi Bou Saïd, en Tunisie. Perché sur une colline su"
+   },
+   {
+    "f": "Sidi_Bou_Said,_Tunis_Governorate,_Tunisia_2024_-_Chocolate.jpg",
+    "w": 3971,
+    "h": 2978,
+    "lic": "CC BY 2.0",
+    "art": "Sharon Hahn Darlin",
+    "desc": "Sidi Bou Said, Tunis Governorate, Tunisia 2024"
+   },
+   {
+    "f": "Sidi_Bou_Said,_Tunisia,_19_March_2018_DSC_8004.jpg",
+    "w": 4634,
+    "h": 3076,
+    "lic": "CC BY 4.0",
+    "art": "Habib M'henni",
+    "desc": "Sidi Bou Said, Tunisie"
+   },
+   {
+    "f": "Sidi_Bou_Said,_Tunis_Governorate,_Tunisia_2024_-_Arrow_sign.jpg",
+    "w": 3941,
+    "h": 2956,
+    "lic": "CC BY 2.0",
+    "art": "Sharon Hahn Darlin",
+    "desc": "Sidi Bou Said, Tunis Governorate, Tunisia 2024 - Arrow sign"
+   },
+   {
+    "f": "Fontaine_Sidi_Bou_Said.JPG",
+    "w": 1024,
+    "h": 768,
+    "lic": "Public domain",
+    "art": "Credits to Mourad Ben Abdallah / Wikimedia Commons",
+    "desc": "Fontaine dominant le giratoire à l'entrée du village de Sidi Bou Saïd (Tunisie)"
+   },
+   {
+    "f": "Malfouf_ready_to_eat,_Sidi_Bou_Said_Tunisia,_2024.jpg",
+    "w": 3507,
+    "h": 2688,
+    "lic": "CC BY 2.0",
+    "art": "Sharon Hahn Darlin",
+    "desc": "Delicious Tunisian fast food in Sidi Bou Said"
+   },
+   {
+    "f": "Malfouf_preparation-_Sidi_Bou_Said,_Tunis_Governorate,_Tunisia_2024.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY 2.0",
+    "art": "Sharon Hahn Darlin",
+    "desc": "Delicious Tunisian fast food in Sidi Bou Said"
+   },
+   {
+    "f": "Sidi_Bou_Said,_Tunis_Governorate,_Tunisia_2024_-_Original_Hot_Dog_Restaurant.jpg",
+    "w": 3935,
+    "h": 2951,
+    "lic": "CC BY 2.0",
+    "art": "Sharon Hahn Darlin",
+    "desc": "Sidi Bou Said, Tunis Governorate, Tunisia 2024 - Original Hot Dog Restaurant"
+   },
+   {
+    "f": "Sidi_Bou_Said,_Tunis_Governorate,_Tunisia_January_2024_-_Flowers_and_lot.jpg",
+    "w": 3918,
+    "h": 2938,
+    "lic": "CC BY 2.0",
+    "art": "Sharon Hahn Darlin",
+    "desc": "Sidi Bou Said, Tunesia"
+   }
+  ]
+ },
+ "brik-2": {
+  "q": "Malsouka feuille de brick",
+  "c": [
+   {
+    "f": "ملسوقة.JPG",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ovva olfa",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Moroccan_way_to_prepare_warqa_culinary_leaves.jpg",
+    "w": 3456,
+    "h": 4608,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ekaterina Kvelidze",
+    "desc": "Traditional Moroccan leaves called \"warqa\". It is used for the preparation of many dishes including the famous and delicious Moroccan Pastilla but also the trad"
+   },
+   {
+    "f": "Al_Warqa_Skyline.jpg",
+    "w": 9760,
+    "h": 2128,
+    "lic": "CC BY-SA 4.0",
+    "art": "Challiyan",
+    "desc": "A view of Al warqa Town centre"
+   },
+   {
+    "f": "Warqa_overthrows_a_warrior_of_Aden.jpg",
+    "w": 2048,
+    "h": 751,
+    "lic": "Public domain",
+    "art": "13th century artist",
+    "desc": "Warqa overthrows a warrior of Aden"
+   },
+   {
+    "f": "Q1_Mall_Al_warqa-Night_view.jpg",
+    "w": 4032,
+    "h": 1320,
+    "lic": "CC BY-SA 4.0",
+    "art": "Vicharam",
+    "desc": "Q1 Mall at Al warqa, Dubai, UAE"
+   },
+   {
+    "f": "Grave_of_ABDOULAYE_Dioul_-_Tielt_Communal_Cemetery.jpg",
+    "w": 2250,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Score Beethoven",
+    "desc": "Grave of Abdoulaye Dioul, Senegalese tirailleur, Tielt Communal Cemetery, Belgium."
+   },
+   {
+    "f": "Grave_of_ABDOULAYE_Dioul_-_Tielt_Communal_Cemetery_(13).jpg",
+    "w": 2250,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Score Beethoven",
+    "desc": "Grave of Abdoulaye Dioul, Senegalese tirailleur, Tielt Communal Cemetery, Belgium."
+   },
+   {
+    "f": "Grave_of_ABDOULAYE_Dioul_-_Tielt_Communal_Cemetery_(11).jpg",
+    "w": 2250,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Score Beethoven",
+    "desc": "Grave of Abdoulaye Dioul, Senegalese tirailleur, Tielt Communal Cemetery, Belgium."
+   },
+   {
+    "f": "Grave_of_ABDOULAYE_Dioul_-_Tielt_Communal_Cemetery_(3).jpg",
+    "w": 1991,
+    "h": 3539,
+    "lic": "CC BY-SA 4.0",
+    "art": "Score Beethoven",
+    "desc": "Grave of Abdoulaye Dioul, Senegalese tirailleur, Tielt Communal Cemetery, Belgium."
+   },
+   {
+    "f": "Grave_of_ABDOULAYE_Dioul_-_Tielt_Communal_Cemetery_(4).jpg",
+    "w": 2250,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Score Beethoven",
+    "desc": "Grave of Abdoulaye Dioul, Senegalese tirailleur, Tielt Communal Cemetery, Belgium."
+   },
+   {
+    "f": "Grave_of_ABDOULAYE_Dioul_-_Tielt_Communal_Cemetery_(8).jpg",
+    "w": 4000,
+    "h": 2250,
+    "lic": "CC BY-SA 4.0",
+    "art": "Score Beethoven",
+    "desc": "Grave of Abdoulaye Dioul, Senegalese tirailleur, Tielt Communal Cemetery, Belgium."
+   },
+   {
+    "f": "Al_Warqa_2_-_Dubai_-_United_Arab_Emirates_-_panoramio.jpg",
+    "w": 3664,
+    "h": 2748,
+    "lic": "CC BY 3.0",
+    "art": "Bin Al Stroker",
+    "desc": "Al Warqa 2 - Dubai - United Arab Emirates"
+   }
+  ]
+ },
+ "fulmedames-0": {
+  "q": "Ful medames",
+  "c": [
+   {
+    "f": "Foul_Mdammis,_Tunisie.jpg",
+    "w": 4644,
+    "h": 3084,
+    "lic": "CC BY-SA 3.0",
+    "art": "Habib M'henni",
+    "desc": "Plat de fèves de Tunisie"
+   },
+   {
+    "f": "Ful_Medames.JPG",
+    "w": 2034,
+    "h": 2073,
+    "lic": "CC0",
+    "art": "Miansari66",
+    "desc": "Ful Medames"
+   },
+   {
+    "f": "Ful_medames.jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC BY-SA 3.0",
+    "art": "Zachbe at en.wikipedia",
+    "desc": "Typical fūl medames breakfast as served by an Egyptian street vendor with bread &amp; pickled vegetables and fresh rocket leaves on the side."
+   },
+   {
+    "f": "Ful_medames_(cropped).jpg",
+    "w": 979,
+    "h": 560,
+    "lic": "CC BY-SA 3.0",
+    "art": "Zachbe at en.wikipedia",
+    "desc": "Typical fūl medames breakfast as served by an Egyptian street vendor with bread &amp; pickled vegetables and fresh rocket leaves on the side."
+   },
+   {
+    "f": "Qwaider_al_nabulsi_foul_medames_(11389639565).jpg",
+    "w": 2048,
+    "h": 1365,
+    "lic": "CC BY 2.0",
+    "art": "Krista",
+    "desc": "Dubai, UAE."
+   },
+   {
+    "f": "Breakfast_in_Cairo.jpg",
+    "w": 3120,
+    "h": 4160,
+    "lic": "CC BY-SA 4.0",
+    "art": "H. Hakan Atik",
+    "desc": "Indispensable for a breakfast table in Cairo: \"ful medames\", a boiled broad beans dish, \"aish baladi\", a local bread, and tea with lots of sugar."
+   },
+   {
+    "f": "فول_مدمس_سوداني.jpg",
+    "w": 3468,
+    "h": 4624,
+    "lic": "CC0",
+    "art": "Marwa Siddig Aljally Altaueb",
+    "desc": "فول مدمس سوداني"
+   },
+   {
+    "f": "Foul_Mohamed_Ahmed_-_foul.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Marsupium",
+    "desc": "Foul Mohamed Ahmed - foul"
+   },
+   {
+    "f": "Hummus_and_Ful.jpg",
+    "w": 777,
+    "h": 1166,
+    "lic": "CC BY-SA 3.0",
+    "art": "News From Jerusalem",
+    "desc": "Hummus and Ful"
+   },
+   {
+    "f": "Ful_Mudammas.jpg",
+    "w": 3568,
+    "h": 2368,
+    "lic": "CC0",
+    "art": "Tarboosh",
+    "desc": "Arabic Ful medames"
+   },
+   {
+    "f": "Flickr_-_dlisbona_-_Farek_and_I_eat_our_ful.jpg",
+    "w": 600,
+    "h": 800,
+    "lic": "CC BY 2.0",
+    "art": "David Lisbona from Haifa, Israel",
+    "desc": "from en.wikipedia.org/wiki/Ful_medames Ful consists of fava beans slow-cooked in a copper pot that have been partially or completely mashed. Olive oil is often "
+   },
+   {
+    "f": "Foul_mdammis,_Tunisie,_30_mars_2017.jpg",
+    "w": 3278,
+    "h": 3052,
+    "lic": "CC BY-SA 4.0",
+    "art": "Habib M'henni",
+    "desc": "Plat de foul mdammis de Tunisie"
+   }
+  ]
+ },
+ "fulmedames-1": {
+  "q": "Khan el-Khalili Cairo",
+  "c": [
+   {
+    "f": "The_Khan_el-Khalili_market_in_Cairo,_Egypt_(2743501345).jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY 2.0",
+    "art": "V Manninen from Funland",
+    "desc": "The Khan el-Khalili market in Cairo, Egypt"
+   },
+   {
+    "f": "Cairo_-_Khan_al-Khalili_spice_market_1994.jpg",
+    "w": 1370,
+    "h": 962,
+    "lic": "CC BY-SA 2.0",
+    "art": "Jon Gudorf Photography",
+    "desc": "Cairo - Khan al-Khalili spice market 1994"
+   },
+   {
+    "f": "Khan_el-Khalili,_Cairo_Egypt_-_panoramio_(7).jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY 3.0",
+    "art": "The Erica Chang",
+    "desc": "Khan el-Khalili, Cairo Egypt"
+   },
+   {
+    "f": "El_Cairo,_Khan_al-Khalili_1999_04.jpg",
+    "w": 720,
+    "h": 1074,
+    "lic": "CC BY-SA 4.0",
+    "art": "LBM1948",
+    "desc": "Perfume shop window at Khan al-Khalily Bazaar. Cairo, Egypt"
+   },
+   {
+    "f": "El_Cairo,_Khan_al-Khalili_1999_03.jpg",
+    "w": 1068,
+    "h": 701,
+    "lic": "CC BY-SA 4.0",
+    "art": "LBM1948",
+    "desc": "Perfume shop window at Khan al-Khalily Bazaar. Cairo, Egypt"
+   },
+   {
+    "f": "Khan_el-Khalili,_Old_Cairo,_al-Qāhirah,_CG,_EGY_(40944963223).jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC0",
+    "art": "Warren LeMay from Cincinnati, OH, United States",
+    "desc": "Cairo (al-Qahira), capital of Egypt"
+   },
+   {
+    "f": "Khan_el-Khalili,_Old_Cairo,_al-Qāhirah,_CG,_EGY_(40944891953).jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC0",
+    "art": "Warren LeMay from Cincinnati, OH, United States",
+    "desc": "Cairo (al-Qahira), capital of Egypt"
+   },
+   {
+    "f": "Khan_el-Khalili,_Old_Cairo,_al-Qāhirah,_CG,_EGY_(46995553775).jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC0",
+    "art": "Warren LeMay from Cincinnati, OH, United States",
+    "desc": "Cairo (al-Qahira), capital of Egypt. Upper floors of a building in Khan al-Khalili, the Rab' al-Badistan, next to Bab al-Ghuri."
+   },
+   {
+    "f": "Khan_el-Khalili,_Old_Cairo,_al-Qāhirah,_CG,_EGY_(47859570472).jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC0",
+    "art": "Warren LeMay from Cincinnati, OH, United States",
+    "desc": "Cairo (al-Qahira), capital of Egypt"
+   },
+   {
+    "f": "Khan_el-Khalili,_Old_Cairo,_al-Qāhirah,_CG,_EGY_(47859551622).jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC0",
+    "art": "Warren LeMay from Cincinnati, OH, United States",
+    "desc": "Cairo (al-Qahira), capital of Egypt"
+   },
+   {
+    "f": "Khan_el-Khalili,_Old_Cairo,_al-Qāhirah,_CG,_EGY_(47122235604).jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC0",
+    "art": "Warren LeMay from Cincinnati, OH, United States",
+    "desc": "Cairo (al-Qahira), capital of Egypt"
+   },
+   {
+    "f": "Khan_el-Khalili,_Old_Cairo,_al-Qāhirah,_CG,_EGY_(40944892443).jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC0",
+    "art": "Warren LeMay from Cincinnati, OH, United States",
+    "desc": "Cairo (al-Qahira), capital of Egypt"
+   }
+  ]
+ },
+ "fulmedames-2": {
+  "q": "Fava beans cart Egypt",
+  "c": []
+ },
+ "bazeen-0": {
+  "q": "Bazeen Libya",
+  "c": [
+   {
+    "f": "Bazin.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 3.0",
+    "art": "Libiya11",
+    "desc": "bazin"
+   },
+   {
+    "f": "Bazeen_Sfax.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "MedaliKaouaja",
+    "desc": "Cuisine traditionnelle Tunisienne"
+   },
+   {
+    "f": "بازين_بالحوت.jpg",
+    "w": 720,
+    "h": 960,
+    "lic": "CC BY-SA 4.0",
+    "art": "Fajria Derbash",
+    "desc": "أكلة ليبية"
+   },
+   {
+    "f": "طبيخة_البطاطا.jpg",
+    "w": 715,
+    "h": 1530,
+    "lic": "CC BY-SA 4.0",
+    "art": "Fajria Derbash",
+    "desc": "أكلة ليبية"
+   },
+   {
+    "f": "بازين.jpg",
+    "w": 4096,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Fajria Derbash",
+    "desc": "أكلة ليبية"
+   },
+   {
+    "f": "Arabic-Shells-Dips-Sauces-Dumplings-Appetizers-Vegetables-1626976.jpg",
+    "w": 4800,
+    "h": 3600,
+    "lic": "CC0",
+    "art": "TheUjulala on Pixabay",
+    "desc": "Arabic Shells Dips Sauces Dumplings Appetizers Vegetables"
+   },
+   {
+    "f": "François_Bazin_par_Carjat_BNF_Gallica.png",
+    "w": 1000,
+    "h": 1592,
+    "lic": "Public domain",
+    "art": "Étienne Carjat",
+    "desc": "François Bazin (1816-1878), french composer and pedagogue."
+   },
+   {
+    "f": "Rene_Bazin.jpg",
+    "w": 1557,
+    "h": 2263,
+    "lic": "Public domain",
+    "art": "from photo by pirot",
+    "desc": "Rene Bazin"
+   },
+   {
+    "f": "Bazin_fabric.jpg",
+    "w": 1000,
+    "h": 1000,
+    "lic": "CC0",
+    "art": "Jeemala",
+    "desc": "Bazin fabric"
+   },
+   {
+    "f": "Bazin_fabric.webp",
+    "w": 1000,
+    "h": 1000,
+    "lic": "CC0",
+    "art": "FromSenegal",
+    "desc": "Bazin fabric"
+   },
+   {
+    "f": "René_Bazin_Sitting.jpg",
+    "w": 856,
+    "h": 1289,
+    "lic": "Public domain",
+    "art": "not stated",
+    "desc": "René Bazin"
+   },
+   {
+    "f": "Damien_Bazin_2023.jpg",
+    "w": 720,
     "h": 1080,
+    "lic": "CC0",
+    "art": "Krainagrzybow",
+    "desc": "Portrait de Damien Bazin, sur le tournage du court-métrage Les Anges Sauvages, en septembre 2023."
+   }
+  ]
+ },
+ "bazeen-1": {
+  "q": "Tripoli Libya old city",
+  "c": [
+   {
+    "f": "Location_map_Libya_Tripoli_Old_City.png",
+    "w": 864,
+    "h": 929,
+    "lic": "CC BY-SA 2.0",
+    "art": "Dr. Blofeld",
+    "desc": "Map of Tripoli Geographic limits of the map: N: 33.91247° S: 32.88498° W: 13.16729° E: 13.19772° This file is licensed under the Creative Commons Attribution-Sh"
+   },
+   {
+    "f": "Libya,_Tripoli,_the_Old_City.jpg",
+    "w": 1517,
+    "h": 1798,
+    "lic": "CC BY-SA 4.0",
+    "art": "Lojain HB",
+    "desc": "Hadrza"
+   },
+   {
+    "f": "Clock_tower_in_tripoli_libya_05.jpg",
+    "w": 2160,
+    "h": 3840,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ridda Basheer",
+    "desc": "Old city tripoli libya"
+   },
+   {
+    "f": "Clock_tower_in_tripoli_libya_02.jpg",
+    "w": 2268,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ridda Basheer",
+    "desc": "Old city tripoli libya"
+   },
+   {
+    "f": "Clock_tower_in_tripoli_libya_04.jpg",
+    "w": 2160,
+    "h": 3840,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ridda Basheer",
+    "desc": "Old city tripoli libya"
+   },
+   {
+    "f": "Clock_tower_in_tripoli_libya_03.jpg",
+    "w": 2160,
+    "h": 3840,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ridda Basheer",
+    "desc": "Old city tripoli libya"
+   },
+   {
+    "f": "Clock_tower_in_tripoli_libya_01.jpg",
+    "w": 2268,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ridda Basheer",
+    "desc": "Old city tripoli libya"
+   },
+   {
+    "f": "Clock_tower_in_tripoli_libya_06.jpg",
+    "w": 2160,
+    "h": 3840,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ridda Basheer",
+    "desc": "Old city tripoli libya"
+   },
+   {
+    "f": "The_Clock_Tower_in_the_city_of_Tripoli,Libya.._and_the_minaret_of_Sidi_Hammouda_Mosque.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Wafa Fennir",
+    "desc": "A low-angle, vertical shot of the historic Clock Tower in the Old City of Tripoli, Libya. The Ottoman-style tower is white with prominent golden decorative deta"
+   },
+   {
+    "f": "Street_in_old_Tripoli_(5282720373).jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC BY 2.0",
+    "art": "David Stanley from Nanaimo, Canada",
+    "desc": "A street in the Medina (old city), Tripoli."
+   },
+   {
+    "f": "Plan_de_la_ville_de_Tripoli_en_Barbarie..jpg",
+    "w": 6537,
+    "h": 5452,
+    "lic": "CC0",
+    "art": "Inconnu, dessinateur",
+    "desc": "Auteur(s): Inconnu, dessinateur Autre titre: Evénements (ordre chronologique) (Titre de la série) Date de production: 1685 Type(s) d'objet(s): Estampe, Arts gra"
+   },
+   {
+    "f": "Market_in_Tripoli_(5282720387).jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC BY 2.0",
+    "art": "David Stanley from Nanaimo, Canada",
+    "desc": "A Souq (market) in the old city of Tripoli."
+   }
+  ]
+ },
+ "bazeen-2": {
+  "q": "Libyan food",
+  "c": [
+   {
+    "f": "Libyan_Mahshi_أكلة_المحشي_اليبية.JPG",
+    "w": 1936,
+    "h": 2592,
+    "lic": "CC BY-SA 4.0",
+    "art": "699Taha",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "المبطن.jpg",
+    "w": 684,
+    "h": 614,
+    "lic": "CC BY-SA 4.0",
+    "art": "Fajria Derbash",
+    "desc": "أكلة ليبية"
+   },
+   {
+    "f": "Libyan_almonds.jpg",
+    "w": 1080,
+    "h": 1080,
+    "lic": "CC BY-SA 4.0",
+    "art": "Selimee",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Libyan_orange.jpg",
+    "w": 1080,
+    "h": 1080,
+    "lic": "CC BY-SA 4.0",
+    "art": "Selimee",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Bazin.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 3.0",
+    "art": "Libiya11",
+    "desc": "bazin"
+   },
+   {
+    "f": "Fast_Food_in_Libya.jpg",
+    "w": 1632,
+    "h": 1224,
+    "lic": "CC BY-SA 2.0",
+    "art": "crucially",
+    "desc": "A Fast Food in Tripoli, Libya"
+   },
+   {
+    "f": "Traditional_Libyan_Breakfast_Outdoors.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mhmd.abdrzg",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "طبق_اعداد_كبدة_الدجاج_مع_السلطة.jpg",
+    "w": 1863,
+    "h": 1072,
+    "lic": "CC BY-SA 4.0",
+    "art": "HGGI 777",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "وجبات_شعبيه_22.jpg",
+    "w": 1920,
+    "h": 1280,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mhjwbyabrahy",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Tomato_Greenhouse_in_a_Libyan_Farm.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mhmd.abdrzg",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Libyan_Youth_Fishing_on_the_Mediterranean_Shore.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mhmd.abdrzg",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "رشدة_مسقية.jpg",
+    "w": 1280,
+    "h": 720,
+    "lic": "CC BY-SA 4.0",
+    "art": "https://www.google.com/search?q=%D8%B1%D8%B4%D8%AF%D8%A9+%D9%85%D8%B3%D9%82%D9%8",
+    "desc": "libyan cuisine"
+   }
+  ]
+ },
+ "thieboudienne-0": {
+  "q": "Thieboudienne",
+  "c": [
+   {
+    "f": "Thieboudienne.JPG",
+    "w": 2816,
+    "h": 2112,
+    "lic": "Public domain",
+    "art": "KVDP",
+    "desc": "Senegal cuisine - Senegals second famous dish, the thiéboudienne"
+   },
+   {
+    "f": "Ceebu_Jen,_Senegalese_dish.jpg",
+    "w": 1224,
+    "h": 1632,
+    "lic": "CC BY-SA 4.0",
+    "art": "Alweaver2",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Ceebu_jen,_Senegalese_cuisine.JPG",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Alweaver2",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Partage_d'un_repas_de_Thiéboudienne_rouge_à_Ndiaganiao,_Sénégal.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "CelmaKoumba",
+    "desc": "This is an image with the theme \"Rites and Rituals\" from:"
+   },
+   {
+    "f": "Le_plat_de_Thiébou_dieune_05.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kalamuh 045",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Le_plat_de_Thiébou_dieune_03.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kalamuh 045",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Le_plat_de_Thiébou_dieune_01.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kalamuh 045",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Le_plat_de_Thiébou_dieune_04.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kalamuh 045",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Le_plat_de_Thiébou_dieune_06.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kalamuh 045",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "White_Thieboudienne.JPG",
+    "w": 2592,
+    "h": 3888,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dbilakovic",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Thiéboudiene_01.jpg",
+    "w": 2268,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Akodarc",
+    "desc": "This is an image with the theme \"Rites and Rituals\" from:"
+   },
+   {
+    "f": "Senegalese_Thieboudienne.JPG",
+    "w": 4288,
+    "h": 3216,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mariel.cg",
+    "desc": "This is an image of food from"
+   }
+  ]
+ },
+ "thieboudienne-1": {
+  "q": "Saint-Louis Senegal",
+  "c": [
+   {
+    "f": "Claudius_Lavergne_-_Saint_Louis_-_Senlis.jpg",
+    "w": 3770,
+    "h": 1980,
+    "lic": "CC BY-SA 3.0",
+    "art": "BastienM",
+    "desc": "Notre-Dame de Senlis cathedral (Oise, France). Detail of the stained glass in the chapel of Saint-Louis, made in 1863 by Claude Lavergne."
+   },
+   {
+    "f": "Saint-Louis_(Sénégal)_01.png",
+    "w": 885,
+    "h": 853,
+    "lic": "CC BY-SA 4.0",
+    "art": "DescriptionSaint-Louis (Sénégal) 01.png This map was created from OpenStreetMap ",
+    "desc": "Carte OSM de Saint-Louis (Sénégal)"
+   },
+   {
+    "f": "Saint-Louis_-_Ile_sud_(1).JPG",
+    "w": 1280,
+    "h": 853,
+    "lic": "CC BY 3.0",
+    "art": "Remi Jouan",
+    "desc": "Ile sud à Saint-Louis du Sénégal"
+   },
+   {
+    "f": "Saint-Louis,_Senegal_-_Religious_service_for_the_victims_of_the_expedition_against_Amadou_Sekou_(1875).jpg",
+    "w": 992,
+    "h": 1138,
+    "lic": "Public domain",
+    "art": "Alexandre Ferdinandus",
+    "desc": "Saint-Louis, Senegal - Religious service for the victims of the last expedition against Amadou Sekou (Drawing by A. Ferdinandus, sketch by Albert Sainte-Marie)"
+   },
+   {
+    "f": "Saint-Louis,_Senegal_(10042).jpg",
+    "w": 1387,
+    "h": 1943,
+    "lic": "CC BY-SA 3.0",
+    "art": "Adjoajo",
+    "desc": "Street Scene"
+   },
+   {
+    "f": "Saint-Louis,_Senegal_(Women).jpg",
+    "w": 3060,
+    "h": 4080,
+    "lic": "CC BY-SA 3.0",
+    "art": "Adjoajo",
+    "desc": "Women"
+   },
+   {
+    "f": "Saint-Louis,Senegal._Senegal_River.jpg",
+    "w": 919,
+    "h": 584,
+    "lic": "CC BY-SA 4.0",
+    "art": "T.K. Naliaka",
+    "desc": "A clear morning view from Ile Sud across the Senegal River."
+   },
+   {
+    "f": "Saint-Louis,_Senegal_(89148).jpg",
+    "w": 3060,
+    "h": 4080,
+    "lic": "CC BY-SA 3.0",
+    "art": "Adjoajo",
+    "desc": "Charrette"
+   },
+   {
+    "f": "Saint-Louis,_Gare.JPG",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 3.0",
+    "art": "HaguardDuNord",
+    "desc": "This document was produced using the Canon PowerShot SX230 HS lent by Wikimedia France."
+   },
+   {
+    "f": "Saint-Louis,_Senegal_(11698).jpg",
+    "w": 3060,
+    "h": 4080,
+    "lic": "CC BY-SA 3.0",
+    "art": "Adjoajo",
+    "desc": "A street scene in Saint-Louis, Senegal"
+   },
+   {
+    "f": "Saint-Louis,_Senegal_(51596).jpg",
+    "w": 3060,
+    "h": 3733,
+    "lic": "CC BY-SA 3.0",
+    "art": "Adjoajo",
+    "desc": "Children playing outside"
+   },
+   {
+    "f": "Saint-Louis,_Senegal_(92353).jpg",
+    "w": 2828,
+    "h": 3805,
+    "lic": "CC BY-SA 3.0",
+    "art": "Adjoajo",
+    "desc": "Street scene"
+   }
+  ]
+ },
+ "thieboudienne-2": {
+  "q": "Pirogues Senegal fishing",
+  "c": [
+   {
+    "f": "Fishing_Fleet,_Saint_Louis,_Senegal.jpg",
+    "w": 4176,
+    "h": 2784,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nsoderblom",
+    "desc": "These fishing boats, pirogues, sit at dock in the inner bay of Saint Louis, at the northern coast of Senegal. Although Senegal has a large fishing industry, alm"
+   },
+   {
+    "f": "08_Course_pirogues_traditionnelles_vue_lointaine_mer_Dialaw_Festival_Toubab_Dialaw_Senegal_2026.jpg",
+    "w": 1152,
+    "h": 2048,
+    "lic": "CC BY-SA 4.0",
+    "art": "Stany93",
+    "desc": "This is an image with the theme \"Rites and Rituals\" from:"
+   },
+   {
+    "f": "05_Course_pirogues_traditionnelles_rameurs_mer_Dialaw_Festival_Toubab_Dialaw_Senegal_2026.jpg",
+    "w": 1152,
+    "h": 2048,
+    "lic": "CC BY-SA 4.0",
+    "art": "Stany93",
+    "desc": "This is an image with the theme \"Rites and Rituals\" from:"
+   },
+   {
+    "f": "07_Course_pirogues_traditionnelles_equipes_mer_Dialaw_Festival_Toubab_Dialaw_Senegal_2026.jpg",
+    "w": 1152,
+    "h": 2048,
+    "lic": "CC BY-SA 4.0",
+    "art": "Stany93",
+    "desc": "This is an image with the theme \"Rites and Rituals\" from:"
+   },
+   {
+    "f": "06_Course_pirogues_traditionnelles_progression_mer_Dialaw_Festival_Toubab_Dialaw_Senegal_2026.jpg",
+    "w": 1152,
+    "h": 2048,
+    "lic": "CC BY-SA 4.0",
+    "art": "Stany93",
+    "desc": "This is an image with the theme \"Rites and Rituals\" from:"
+   },
+   {
+    "f": "09_Course_pirogues_traditionnelles_action_mer_Dialaw_Festival_Toubab_Dialaw_Senegal_2026.jpg",
+    "w": 1152,
+    "h": 2048,
+    "lic": "CC BY-SA 4.0",
+    "art": "Stany93",
+    "desc": "This is an image with the theme \"Rites and Rituals\" from:"
+   },
+   {
+    "f": "Hundreds_of_Senegalese_traditional_canoes_(\"pirogues\")_at_Ouakam_beach.jpg",
+    "w": 5184,
+    "h": 2912,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ruth Zurielly Jennings",
+    "desc": "This is an image with the theme \"Africa on the Move or Transport\" from: Senegal"
+   },
+   {
+    "f": "Pirogues_in_Saint-Louis_photo_1_by_Serdiuk.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kateryna Serdiuk",
+    "desc": "For many small cities/villages fishing is one of the main activities for men"
+   },
+   {
+    "f": "17_Pirogue_traditionnelle_repos_plage_Dialaw_Festival_Toubab_Dialaw_Senegal_2026.jpg",
+    "w": 1152,
+    "h": 2048,
+    "lic": "CC BY-SA 4.0",
+    "art": "Stany93",
+    "desc": "This is an image with the theme \"Rites and Rituals\" from:"
+   },
+   {
+    "f": "16_Pirogue_traditionnelle_manutention_plage_Dialaw_Festival_Toubab_Dialaw_Senegal_2026.jpg",
+    "w": 1152,
+    "h": 2048,
+    "lic": "CC BY-SA 4.0",
+    "art": "Stany93",
+    "desc": "This is an image with the theme \"Rites and Rituals\" from:"
+   },
+   {
+    "f": "01_Pirogue_traditionnelle_preparation_plage_Dialaw_Festival_Toubab_Dialaw_Senegal_2026.jpg",
+    "w": 1152,
+    "h": 2048,
+    "lic": "CC BY-SA 4.0",
+    "art": "Stany93",
+    "desc": "This is an image with the theme \"Rites and Rituals\" from:"
+   },
+   {
+    "f": "02_Pirogue_traditionnelle_transport_plage_Dialaw_Festival_Toubab_Dialaw_Senegal_2026.jpg",
+    "w": 1152,
+    "h": 2048,
+    "lic": "CC BY-SA 4.0",
+    "art": "Stany93",
+    "desc": "This is an image with the theme \"Rites and Rituals\" from:"
+   }
+  ]
+ },
+ "mafe-0": {
+  "q": "Maafe",
+  "c": [
+   {
+    "f": "Mafé_Sénégalais.jpg",
+    "w": 2232,
+    "h": 3696,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nicolas PHULPIN",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "African_Chicken_Peanut_Stew_(37673757141).jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 2.0",
+    "art": "A Healthier Michigan from Detroit, United States",
+    "desc": "&lt;a href=\"http://www.ahealthiermichigan.org/2017/09/13/african-chicken-peanut-stew/\" rel=\"nofollow\"&gt;Find the recipe here.&lt;/a&gt;"
+   },
+   {
+    "f": "Mafé_domoda_Resto-UCAD_12.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adamplume",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Mafé_domoda_Resto-UCAD_05.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adamplume",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Mafé_domoda_Resto-UCAD_11.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adamplume",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Mafé_domoda_Resto-UCAD_25.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adamplume",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Mafé_domoda_Resto-UCAD_22.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adamplume",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Mafé_domoda_Resto-UCAD_09.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adamplume",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Mafé_domoda_Resto-UCAD_07.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adamplume",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Mafé_domoda_Resto-UCAD_14.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adamplume",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Mafé_domoda_Resto-UCAD_10.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adamplume",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Mafé_domoda_Resto-UCAD_31.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adamplume",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   }
+  ]
+ },
+ "mafe-1": {
+  "q": "Bamako market",
+  "c": [
+   {
+    "f": "Monkey_skull_at_a_voodoo_market_stand_in_Bamako,_Mali._(27035816649).jpg",
+    "w": 2624,
+    "h": 1745,
+    "lic": "CC BY 2.0",
+    "art": "Ralf Steinberger from Northern Italy and Berlin",
+    "desc": "At a general market in Bamako, I found two stands selling animal parts for medical purposes, including skulls, paws and horns. For more photos of Mali, go to my"
+   },
+   {
+    "f": "Bamako_Metalworker_(48446115902).jpg",
+    "w": 4000,
+    "h": 6000,
+    "lic": "CC BY-SA 2.0",
+    "art": "Mark Fischer",
+    "desc": "A metalworker in the Recycling Market in Bamako, Mali. This area is home to hundreds of blacksmiths and metalworkers who break down old metal items and refashio"
+   },
+   {
+    "f": "Bamako-Le_Marché_(AOF)_(2).jpg",
+    "w": 1632,
+    "h": 1043,
+    "lic": "Public domain",
+    "art": "François-Edmond Fortier (1862-1928)",
+    "desc": "*François-Edmond Fortier, Bamako. Le Marché. Afrique Occidentale - Soudan."
+   },
+   {
+    "f": "Bamako-Le_Marché_(AOF)_(1).jpg",
+    "w": 1634,
+    "h": 1048,
+    "lic": "Public domain",
+    "art": "François-Edmond Fortier (1862-1928)",
+    "desc": "*François-Edmond Fortier, Bamako. Le Marché. Afrique Occidentale - Soudan."
+   },
+   {
+    "f": "Bamako-Le_Marché_(AOF)_(3).jpg",
+    "w": 1624,
+    "h": 1041,
+    "lic": "Public domain",
+    "art": "François-Edmond Fortier (1862-1928)",
+    "desc": "*François-Edmond Fortier, Bamako. Le Marché. Afrique Occidentale - Soudan."
+   },
+   {
+    "f": "Marché_de_Bamako_(AOF).jpg",
+    "w": 1610,
+    "h": 1040,
+    "lic": "Public domain",
+    "art": "François-Edmond Fortier (1862-1928)",
+    "desc": "*François-Edmond Fortier, Marché de Bamako. Afrique Occidentale - Soudan."
+   },
+   {
+    "f": "Masks_at_the_bamako_market.jpg",
+    "w": 2368,
+    "h": 4224,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pshegubj",
+    "desc": "This is an image of Cultural Fashion or Adornment from"
+   },
+   {
+    "f": "Grand_Marché_-_Bamako,_MALI.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Carolinerre",
+    "desc": "This is an image with the theme \"Africa on the Move or Transport\" from: Mali"
+   },
+   {
+    "f": "Food_sales_stand_in_Mali's_capital_Bamako.._(23965606197).jpg",
+    "w": 3008,
+    "h": 2000,
+    "lic": "CC BY 2.0",
+    "art": "Ralf Steinberger from Northern Italy and Berlin",
+    "desc": "For more photos of Mali, go to my &lt;a href=\"https://www.flickr.com/photos/ralf-steinberger/albums/72157678759639200\"&gt;Mali album&lt;/a&gt;."
+   },
+   {
+    "f": "Marché_-_Bamako,_MALI.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Carolinerre",
+    "desc": "This is an image with the theme \"Africa on the Move or Transport\" from: Mali"
+   },
+   {
+    "f": "Marché_aux_poteries_de_Bamako_-_Paul_Deringère_-_btv1b10103822q.jpg",
+    "w": 6144,
+    "h": 3619,
+    "lic": "Public domain",
+    "art": "Deringère, Paul. Photographe",
+    "desc": "Sujet : Artisanat Économie domestique Agronomie -- Histoire Commerce de détail Femmes Bamako (Mali) Mali Numérisé par le partenaire Appartient à l’ensemble docu"
+   },
+   {
+    "f": "Quartier_de_Korofina_à_Bamako_MALI_(5).jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Carolinerre",
+    "desc": "This is an image with the theme \"Africa on the Move or Transport\" from: Mali"
+   }
+  ]
+ },
+ "mafe-2": {
+  "q": "Peanuts groundnuts Mali",
+  "c": []
+ },
+ "suya-0": {
+  "q": "Suya Nigeria",
+  "c": [
+   {
+    "f": "Suya_Seller.jpg",
+    "w": 2048,
+    "h": 1365,
+    "lic": "CC BY-SA 4.0",
+    "art": "FischerFotos",
+    "desc": "This is an image of \"African people at work\" from"
+   },
+   {
+    "f": "Suya_and_Apples.jpg",
+    "w": 810,
+    "h": 1080,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bukky658",
+    "desc": "This is an image with the theme \"Health and Wellness in Africa\" from:"
+   },
+   {
+    "f": "Suya_preparation_for_grilling_1.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kambai Akau",
+    "desc": "Suya meat being spiced in preparation for grilling later in the evening in Barnawa market, Kaduna, Kaduna State, Nigeria."
+   },
+   {
+    "f": "Suya_preparation_for_grilling_4.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kambai Akau",
+    "desc": "Suya meat being spiced in preparation for grilling later in the evening in Barnawa market, Kaduna, Kaduna State, Nigeria."
+   },
+   {
+    "f": "Suya_preparation_for_grilling_5.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kambai Akau",
+    "desc": "Suya meat being spiced in preparation for grilling later in the evening in Barnawa market, Kaduna, Kaduna State, Nigeria."
+   },
+   {
+    "f": "Suya_preparation_for_grilling_3.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kambai Akau",
+    "desc": "Suya meat being spiced in preparation for grilling later in the evening in Barnawa market, Kaduna, Kaduna State, Nigeria."
+   },
+   {
+    "f": "Suya_preparation_for_grilling_2.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kambai Akau",
+    "desc": "Suya meat being spiced in preparation for grilling later in the evening in Barnawa market, Kaduna, Kaduna State, Nigeria."
+   },
+   {
+    "f": "SuyavarietiesTX.JPG",
+    "w": 2272,
+    "h": 1704,
+    "lic": "CC0",
+    "art": "WhisperToMe",
+    "desc": "Varieties of Suya: Beef, Gizzard, and Chicken"
+   },
+   {
+    "f": "Ready-to-eat_Suya_at_the_Suya_production_site_in_Nigeria_03.jpg",
+    "w": 4000,
+    "h": 1800,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ewatomi1",
+    "desc": "Ready-to-eat Suya at the Suya production site in Nigeria"
+   },
+   {
+    "f": "SUYA_SPOT_AT_JOS_WILDLIFE_PARK.jpg",
+    "w": 3456,
+    "h": 2304,
+    "lic": "CC BY-SA 4.0",
+    "art": "Yusufdavid",
+    "desc": "This is an image with the theme \"Home + Habitat in Africa\" from:"
+   },
+   {
+    "f": "Suya_production_in_Nigeria_2.jpg",
+    "w": 4000,
+    "h": 1800,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ewatomi1",
+    "desc": "Ready-to-eat Suya at the Suya production site in Nigeria"
+   },
+   {
+    "f": "Ready-to-eat_Suya_at_the_Suya_production_site_in_Nigeria_02.jpg",
+    "w": 4000,
+    "h": 1800,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ewatomi1",
+    "desc": "Ready-to-eat Suya at the Suya production site in Nigeria"
+   }
+  ]
+ },
+ "suya-1": {
+  "q": "Kano Nigeria",
+  "c": [
+   {
+    "f": "Kano_municipal_council_gate.jpg",
+    "w": 1776,
+    "h": 2463,
+    "lic": "CC BY-SA 2.0",
+    "art": "Jonathan Riddell uploaded and derivative work: MrPanyGoff",
+    "desc": "The municipal council gate and clock tower in the city of Kano, Nigeria."
+   },
+   {
+    "f": "Kano_Eitoku_-_Cypress_Trees.jpg",
+    "w": 20880,
+    "h": 7822,
+    "lic": "Public domain",
+    "art": "Attributed to Kanō Eitoku",
+    "desc": ""
+   },
+   {
+    "f": "KanofromDalaHill.jpg",
+    "w": 1712,
+    "h": 1286,
+    "lic": "CC BY-SA 2.0",
+    "art": "Shiraz Chakera",
+    "desc": "en:Kano, Nigeria. Photo by Shariz Chakera. Found at https://www.flickr.com/photos/shirazc/130084759/"
+   },
+   {
+    "f": "Kano,_Kano_State,_Nigeria.jpg",
+    "w": 896,
+    "h": 669,
+    "lic": "Public domain",
+    "art": "Bohr",
+    "desc": "Satellite map of Kano, Nigeria, with the city wall"
+   },
+   {
+    "f": "Aerial_view_of_Kano,_Nigeria_2.png",
+    "w": 2462,
+    "h": 1636,
+    "lic": "Public domain",
+    "art": "Eliot Elisofon",
+    "desc": "Aerial view of Kano, Nigeria"
+   },
+   {
+    "f": "Aerial_view_of_Kano,_Nigeria_3.png",
+    "w": 2462,
+    "h": 1636,
+    "lic": "Public domain",
+    "art": "Eliot Elisofon",
+    "desc": "Aerial view of Kano, Nigeria"
+   },
+   {
+    "f": "Local_keke_marwa_(tricycle),_Kano,_Nigeria._(photo_by_Noyor_Amorighoye).jpg",
+    "w": 810,
+    "h": 1080,
+    "lic": "CC BY-SA 4.0",
+    "art": "Noyor Amor",
+    "desc": "Popular tricycle \"keke marwa\" &amp; ice-cream bicycle in Kano State, Nigeria."
+   },
+   {
+    "f": "Muslims_at_prayer_at_Central_Mosque_of_Kano,_Nigeria_2.png",
+    "w": 2620,
+    "h": 1744,
+    "lic": "Public domain",
+    "art": "Forman, Harrison",
+    "desc": "Muslims at prayer at Central Mosque of Kano, Nigeria"
+   },
+   {
+    "f": "Nigeria,_passengers_leaving_a_plane_at_Kano_Airport.png",
+    "w": 2514,
+    "h": 1670,
+    "lic": "Public domain",
+    "art": "Forman, Harrison",
+    "desc": "Nigeria, passengers leaving a plane at Kano Airport (now Mallam Aminu Kano International Airport)"
+   },
+   {
+    "f": "Kano_Poly.jpg",
+    "w": 1024,
+    "h": 1024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Abubakar A Gwanki",
+    "desc": "Tambarin Kwalejin Kimiyya da fasaha ta Jihar Kano"
+   },
+   {
+    "f": "An_empty_road_at_night_in_kano_city,_Northern_Nigeria.jpg",
+    "w": 4160,
+    "h": 3120,
+    "lic": "CC BY-SA 4.0",
+    "art": "Chuckwilliam07",
+    "desc": "Streetlight at night Empty road Road at night Kano city road"
+   },
+   {
+    "f": "Kano,_Nigeria_neighborhood_(taken_in_1995).jpg",
+    "w": 1728,
+    "h": 1158,
+    "lic": "CC BY-SA 2.0",
+    "art": "David Holt; Flickr User: zongo; https://www.flickr.com/photos/zongo/",
+    "desc": "Image of a neighborhood in Kano, Nigeria (1995)."
+   }
+  ]
+ },
+ "suya-2": {
+  "q": "Yaji spice",
+  "c": [
+   {
+    "f": "Yaji_pepper.jpg",
+    "w": 3456,
+    "h": 4608,
+    "lic": "CC0",
+    "art": "Sman099",
+    "desc": "Yaji is a spicy Hausa seasoning made by mixing ground pepper, seasoning cubes, and various local spices"
+   },
+   {
+    "f": "Yajin_Abakuru.jpg",
+    "w": 1440,
+    "h": 3200,
+    "lic": "CC BY-SA 4.0",
+    "art": "Salma kyari",
+    "desc": "Hoton Yajin Abakuru"
+   },
+   {
+    "f": "A_Northern_Nigeria_food_called_Dan_wake_9.jpg",
+    "w": 582,
+    "h": 753,
+    "lic": "CC BY-SA 4.0",
+    "art": "Hajjare",
+    "desc": "Dan wake, cut tomatoes,cut onion, cut salad, oil, maggi, pepper"
+   },
+   {
+    "f": "Yaji_River_Hachioji,_Tokyo.jpg",
+    "w": 1440,
+    "h": 960,
+    "lic": "CC BY-SA 4.0",
+    "art": "根川孝太郎",
+    "desc": "ja:谷地川 (東京都)の画像。 東京都ja:八王子市ja:石川町 (八王子市)で撮影。"
+   },
+   {
+    "f": "West_peak_of_Yaji_Mountain_(20200501121018).jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "N509FZ",
+    "desc": "The western part has larger space to hold a temple."
+   },
+   {
+    "f": "Yaji_Mountain_from_the_entrance_(20200501100450).jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "N509FZ",
+    "desc": "Steep stairs!"
+   },
+   {
+    "f": "Yaji-River&Hino-Channel_01.JPG",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 3.0",
+    "art": "根川孝太郎 (Kotaro Negawa)",
+    "desc": "谷地川 (東京都) と日野用水の立体交差地点。新旭橋付近より撮影。"
+   },
+   {
+    "f": "Kameyama_en_Seki_Een_tocht_over_de_Tokaido_met_Yaji_(serietitel)_Tokaidochu_kurige_no_Yuji_uma_(serietitel_op_object),_RP-P-OB-JAP-77.jpg",
+    "w": 4514,
+    "h": 6452,
+    "lic": "CC0",
+    "art": "Rijksmuseum",
+    "desc": "IdentificatieTitel(s): Kameyama en Seki. Een tocht over de Tokaido met Yaji (serietitel). Tokaidochu kurige no Yuji uma (serietitel op object)Objecttype: prent "
+   },
+   {
+    "f": "Gona_yaji_yawure.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Abdoulgirafe",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Ishiyakushi_en_Shono_Een_tocht_over_de_Tokaido_met_Yaji_(serietitel)_Tokaidochu_kurige_no_Yuji_uma_(serietitel_op_object),_RP-P-OB-JAP-76.jpg",
+    "w": 4422,
+    "h": 6666,
+    "lic": "CC0",
+    "art": "Rijksmuseum",
+    "desc": "IdentificatieTitel(s): Ishiyakushi en Shono. Een tocht over de Tokaido met Yaji (serietitel). Tokaidochu kurige no Yuji uma (serietitel op object)Objecttype: pr"
+   },
+   {
+    "f": "Vos_op_paard_Nihonbo_(titel_op_object)_Een_tocht_over_de_Tokaido_met_Yaji_(serietitel)_Tokaidochu_kurige_no_Yuji_uma_(serietitel_op_object),_RP-P-OB-JAP-71.jpg",
+    "w": 4514,
+    "h": 6664,
+    "lic": "CC0",
+    "art": "Rijksmuseum",
+    "desc": "IdentificatieTitel(s): Vos op paard. Nihonbo (titel op object). Een tocht over de Tokaido met Yaji (serietitel). Tokaidochu kurige no Yuji uma (serietitel op ob"
+   },
+   {
+    "f": "Shirasuke_en_Futagawa_Een_tocht_over_de_Tokaido_met_Yaji_(serietitel)_Tokaidochu_kurige_no_Yuji_uma_(serietitel_op_object),_RP-P-OB-JAP-74.jpg",
+    "w": 4434,
+    "h": 6664,
+    "lic": "CC0",
+    "art": "Rijksmuseum",
+    "desc": "IdentificatieTitel(s): Shirasuke en Futagawa. Een tocht over de Tokaido met Yaji (serietitel). Tokaidochu kurige no Yuji uma (serietitel op object)Objecttype: p"
+   }
+  ]
+ },
+ "kelewele-0": {
+  "q": "Kelewele",
+  "c": [
+   {
+    "f": "“Kelewele”_in_Ghana.jpg",
+    "w": 1242,
+    "h": 1225,
+    "lic": "CC BY-SA 4.0",
+    "art": "Edithobayaa1",
+    "desc": "This is an image with the theme \"Health and Wellness in Africa\" from:"
+   },
+   {
+    "f": "Waakye_with_kelewele,_spaghetti,_salad,_stew_and_shito.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Maame1Yaa",
+    "desc": "Waakye(Rice and beans) with kelewele(fried spiced Riped plantains), spaghetti, salad, stew and shito"
+   },
+   {
+    "f": "Kelewele_with_roasted_Groundnuts_A_Ghanaian_Delicacy.jpg",
+    "w": 607,
+    "h": 1080,
+    "lic": "CC BY-SA 4.0",
+    "art": "Randybaah",
+    "desc": "This is an image of \"African people at work\" from"
+   },
+   {
+    "f": "A_table_of_waakye,_salad,_spaghetti,_shito,_stew,_eggs_and_kelewele.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Maame1Yaa",
+    "desc": "A table of waakye, salad, spaghetti, shito, stew, eggs and kelewele"
+   },
+   {
+    "f": "Kelewele_and_chicken.jpg",
+    "w": 1320,
+    "h": 1848,
+    "lic": "CC BY-SA 4.0",
+    "art": "Afimaame",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "FRIED_PLANTAIN_FISH.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Offordile234",
+    "desc": "A display of fried plantain and fish"
+   },
+   {
+    "f": "A_taste_of_Fried_Plantain.jpg",
+    "w": 5760,
+    "h": 3840,
+    "lic": "CC BY-SA 4.0",
+    "art": "OnyekeEjike",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Dodo(Fried_ripe_plantains)_and_Chicken.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC0",
+    "art": "Adesolive",
+    "desc": "Dodo and Chicken"
+   },
+   {
+    "f": "Fried_Plantain,_Moimoi_and_cabbage.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "ChimaBee",
+    "desc": "Fried Plantain, Moimoi, cabbage and mayonnaise... A rare Nigerian good combination"
+   },
+   {
+    "f": "Platano_frito.JPG",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dtarazona",
+    "desc": "Plantano frito."
+   },
+   {
+    "f": "Fried_ripe_plantain_Ja.jpg",
+    "w": 768,
+    "h": 864,
+    "lic": "CC BY-SA 4.0",
+    "art": "Xaymacan",
+    "desc": "Fried ripe plantain, in Jamaica."
+   },
+   {
+    "f": "African_Fried_Rice_with_Fried_Plantain_and_Beef.jpg",
+    "w": 2952,
+    "h": 2951,
+    "lic": "CC BY-SA 4.0",
+    "art": "Globalgab",
+    "desc": "This image was uploaded as part of Wiki Loves Africa 2025 photographic contest."
+   }
+  ]
+ },
+ "kelewele-1": {
+  "q": "Accra Makola market",
+  "c": [
+   {
+    "f": "Makola_Market_Entrance,_Accra,_Ghana.JPG",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 3.0",
+    "art": "Benggriff",
+    "desc": "Makola Market Entrance, Accra, Ghana"
+   },
+   {
+    "f": "Snails,_Makola_Market,_Accra,_Ghana.JPG",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 3.0",
+    "art": "Benggriff",
+    "desc": "Snails, Makola Market, Accra, Ghana"
+   },
+   {
+    "f": "Jewelry_and_Fruit,_Makola_Market,_Accra,_Ghana.JPG",
+    "w": 3456,
+    "h": 5184,
+    "lic": "CC BY-SA 3.0",
+    "art": "Benggriff",
+    "desc": "Jewelry and Fruit, Makola Market, Accra, Ghana"
+   },
+   {
+    "f": "Pots_Section,_Makola_Market,_Accra,_Ghana.JPG",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 3.0",
+    "art": "Benggriff",
+    "desc": "Pots Section, Makola Market, Accra, Ghana"
+   },
+   {
+    "f": "Street_Outside_Makola_Market,_Accra,_Ghana.JPG",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 3.0",
+    "art": "Benggriff",
+    "desc": "Street Outside Makola Market, Accra, Ghana"
+   },
+   {
+    "f": "Makola_Market,_Accra,_Ghana.jpg",
+    "w": 1080,
+    "h": 608,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nii Adama Armah",
+    "desc": "Makola Market, Accra, Ghana"
+   },
+   {
+    "f": "Vegetables,_Makola_Market,_Accra,_Ghana.jpg",
+    "w": 1080,
+    "h": 608,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nii Adama Armah",
+    "desc": "A Woman selling Vegetables, Makola Market, Accra, Ghana"
+   },
+   {
+    "f": "Pots_and_Wooden_Spatula,_Makola_Market,_Accra,_Ghana.jpg",
+    "w": 1080,
+    "h": 608,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nii Adama Armah",
+    "desc": "Pots and Wooden Spatula, Makola Market, Accra, Ghana"
+   },
+   {
+    "f": "Makola_Market.jpg",
+    "w": 1960,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adelaide3030",
+    "desc": "Spices and earthenware pots and ladles in Accra Ghana open air market called Makola. Makola is the busiest markets in Ghana."
+   },
+   {
+    "f": "Makola_Market,_Accra.jpg",
+    "w": 1080,
+    "h": 607,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nii Adama Armah",
+    "desc": "Makola Market, Accra"
+   },
+   {
+    "f": "MAKOLA.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Amuzujoe",
+    "desc": "MAKOLA, is a market place in Accra Central where people shop. It has shops where people sale all sort of items and goods."
+   },
+   {
+    "f": "A_trader_at_Makola_Market.jpg",
+    "w": 2048,
+    "h": 1152,
+    "lic": "CC BY-SA 4.0",
+    "art": "Vrinda Khushu",
+    "desc": "A trader waiting for her customer at Makola Market"
+   }
+  ]
+ },
+ "kelewele-2": {
+  "q": "Ripe plantains",
+  "c": [
+   {
+    "f": "Ripe_plantains_bunches.jpg",
+    "w": 3840,
+    "h": 1728,
+    "lic": "CC0",
+    "art": "Fatimah Bello",
+    "desc": "Ripe plantains"
+   },
+   {
+    "f": "Ripe_plantains_02.jpg",
+    "w": 9040,
+    "h": 5200,
+    "lic": "CC BY-SA 4.0",
+    "art": "Vis M",
+    "desc": "Ripe plantain bananas as a culinary fruit in Kerala"
+   },
+   {
+    "f": "Fried_ripe_plantain_and_beans_stew.jpg",
+    "w": 2160,
+    "h": 3840,
+    "lic": "CC BY-SA 4.0",
+    "art": "Maame1Yaa",
+    "desc": "Fried ripe plantain and beans stew, a local Ghanaian food"
+   },
+   {
+    "f": "Unripe_and_ripe_plantain.jpg",
+    "w": 3060,
+    "h": 4080,
+    "lic": "CC BY-SA 4.0",
+    "art": "Daniel Paullll",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Dodo(Fried_ripe_plantains)_and_Chicken.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC0",
+    "art": "Adesolive",
+    "desc": "Dodo and Chicken"
+   },
+   {
+    "f": "Poulet_GD_(fried_chicken_with_ripe_plantains_and_mixed_vegetables).jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adesolive",
+    "desc": "Poulet DG is a traditional dish of Cameroun cuisine. It is a fried chicken stew served with a cocktail of plantain fries, vegetables (carrots, peppers, green be"
+   },
+   {
+    "f": "Ripe_Plantain_for_sale.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY 4.0",
+    "art": "Iwai-Dialax",
+    "desc": "Ripe Plantain"
+   },
+   {
+    "f": "A_ripe_plantain.jpg",
+    "w": 1080,
+    "h": 810,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rhodadara",
+    "desc": "This is an image with the theme \"Health and Wellness in Africa\" from:"
+   },
+   {
+    "f": "Gari,_beans_and_ripe_plantain.jpg",
+    "w": 768,
+    "h": 1024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Robertjamal12",
+    "desc": "Gari, beans and ripe plantain"
+   },
+   {
+    "f": "Ripe_plantain.jpg",
+    "w": 3072,
+    "h": 4080,
+    "lic": "CC0",
+    "art": "Attahokah",
+    "desc": "A ripe plantain, from the banana family"
+   },
+   {
+    "f": "Charcoal_Roasted_Ripe_Plantain.jpg",
+    "w": 1024,
+    "h": 1024,
+    "lic": "CC BY-SA 3.0",
+    "art": "SandisterTei",
+    "desc": "Charcoal Roasted Riped Plantain also know in Akan as Kɔkɔ a y'ato to. It is a Ghanaian snack made by roasting ripe plantain on a charcoal grill."
+   },
+   {
+    "f": "Ripe_plantains.jpg",
+    "w": 6936,
+    "h": 9248,
+    "lic": "CC BY-SA 4.0",
+    "art": "Vis M",
+    "desc": "Ripe plantain bananas as a culinary fruit in Kerala"
+   }
+  ]
+ },
+ "waakye-0": {
+  "q": "Waakye",
+  "c": [
+   {
+    "f": "Waakye_in_Ghana.jpg",
+    "w": 810,
+    "h": 1080,
+    "lic": "CC BY-SA 4.0",
+    "art": "Edithobayaa1",
+    "desc": "This is an image with the theme \"Health and Wellness in Africa\" from:"
+   },
+   {
+    "f": "Waakye_in_a_leaf.jpg",
+    "w": 1170,
+    "h": 2208,
+    "lic": "CC BY-SA 4.0",
+    "art": "Maame1Yaa",
+    "desc": "Waakye with sausage, fish, fried plantain and salads all in a leaf with shito and tomato stew on the side"
+   },
+   {
+    "f": "Waakye_with_kelewele,_spaghetti,_salad,_stew_and_shito.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Maame1Yaa",
+    "desc": "Waakye(Rice and beans) with kelewele(fried spiced Riped plantains), spaghetti, salad, stew and shito"
+   },
+   {
+    "f": "A_table_of_waakye,_salad,_spaghetti,_shito,_stew,_eggs_and_kelewele.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Maame1Yaa",
+    "desc": "A table of waakye, salad, spaghetti, shito, stew, eggs and kelewele"
+   },
+   {
+    "f": "Waakye101.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Xibitgh",
+    "desc": "Waakye food in Ghana"
+   },
+   {
+    "f": "Waakye_Festival_04.jpg",
+    "w": 3645,
+    "h": 2471,
+    "lic": "CC BY-SA 4.0",
+    "art": "NanaYawBotar",
+    "desc": "Waakye festival celebrated at Mmofra park in dzorwulu in Accra, Ghana."
+   },
+   {
+    "f": "Waakye_in_leaf.jpg",
+    "w": 1284,
+    "h": 1970,
+    "lic": "CC BY-SA 4.0",
+    "art": "Afimaame",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Waakye_Festival_02.jpg",
+    "w": 2720,
+    "h": 3250,
+    "lic": "CC BY-SA 4.0",
+    "art": "NanaYawBotar",
+    "desc": "Waakye festival celebrated at Mmofra park in dzorwulu in Accra, Ghana."
+   },
+   {
+    "f": "Waakye_Festival_03.jpg",
+    "w": 3645,
+    "h": 2438,
+    "lic": "CC BY-SA 4.0",
+    "art": "NanaYawBotar",
+    "desc": "Waakye festival celebrated at Mmofra park in dzorwulu in Accra, Ghana."
+   },
+   {
+    "f": "Waakye,_egg,_spaghetti_and_shitor.jpg",
+    "w": 3024,
+    "h": 4032,
     "lic": "CC BY-SA 4.0",
     "art": "",
     "desc": ""
    },
    {
-    "f": "GG_Mart_Super_Market_at_Kinshasa,_DRC.jpg",
+    "f": "Waakye_in_leaves.jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "daSupremo",
+    "desc": "Waakye"
+   },
+   {
+    "f": "Waakye_and_shito.jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "daSupremo",
+    "desc": "Waakye"
+   }
+  ]
+ },
+ "waakye-1": {
+  "q": "Accra street food",
+  "c": [
+   {
+    "f": "2007_Accra_Fast_Food_001.jpg",
+    "w": 1280,
+    "h": 853,
+    "lic": "CC BY 2.0",
+    "art": "Bill Bliss on Flickr",
+    "desc": "Religion's a big deal in Ghana - 1"
+   },
+   {
+    "f": "Accra_Ghana_2.jpg",
+    "w": 4160,
+    "h": 2000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Quofi Dubai",
+    "desc": "Ghana is a country also known as Gold Cost in historical of Africa, Ghana was named by Osaagyefo Dr. Kwame Nkromah who was president, Ghana it's a country and a"
+   },
+   {
+    "f": "Food_Vendor_on_Wheels_in_Accra.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kwameghana",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Accra_Metropolitan_Assemble.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Richest Kid",
+    "desc": "Accra Metropolitan Assemble"
+   },
+   {
+    "f": "Accra_Metropolitan_Assembly_Office.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Agbleyjill",
+    "desc": "Back to your village food bazaar paintings"
+   },
+   {
+    "f": "A_way_side_food_joint.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kwameghana",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Back_To_Your_Village_Food_Bazar_6.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Richest Kid",
+    "desc": "Food Bazar"
+   },
+   {
+    "f": "Wla_photowalk_nima_accra_34.jpg",
+    "w": 3936,
+    "h": 5248,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nkansahrexford",
+    "desc": "Wiki Loves Africa photowalk Nima, Accra"
+   },
+   {
+    "f": "Food_Garage,_Ayawaso_West_(P1100525).jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Matti Blume",
+    "desc": "Vespa scooters at a restaurant in East Legon, Ghana"
+   },
+   {
+    "f": "Food_Garage,_Ayawaso_West_(P1100526).jpg",
+    "w": 3093,
+    "h": 3866,
+    "lic": "CC BY-SA 4.0",
+    "art": "Matti Blume",
+    "desc": "Volkswagen T2 bus at a restaurant in East Legon, Ghana"
+   },
+   {
+    "f": "Pineapple_displayed_on_the_streets_of_Osu_in_Accra.jpg",
+    "w": 4000,
+    "h": 1800,
+    "lic": "CC BY-SA 4.0",
+    "art": "Uprising Man",
+    "desc": ""
+   },
+   {
+    "f": "Tema_-_Accra_Motorway_toolbooth.jpeg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 3.0",
+    "art": "Enock4seth",
+    "desc": "Toolbooth on Tema - Accra motorway"
+   }
+  ]
+ },
+ "waakye-2": {
+  "q": "Sorghum leaves waakye",
+  "c": [
+   {
+    "f": "Waakye_001.jpg",
+    "w": 750,
+    "h": 1000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ruby Kodie",
+    "desc": "waakye is a Ghanaian food made with rice, beans and sorghum leaf."
+   }
+  ]
+ },
+ "attieke-0": {
+  "q": "Attiéké",
+  "c": [
+   {
+    "f": "Attiéké_Bénin.jpg",
+    "w": 1040,
+    "h": 780,
+    "lic": "CC0",
+    "art": "Chado07",
+    "desc": "Plat d'attiéké au Bénin"
+   },
+   {
+    "f": "Attieke_and_chicken.jpg",
+    "w": 960,
+    "h": 698,
+    "lic": "CC BY-SA 4.0",
+    "art": "Prillytee",
+    "desc": "This is an image from"
+   },
+   {
+    "f": "Packaged_Attieke.jpg",
+    "w": 756,
+    "h": 1008,
+    "lic": "CC BY-SA 4.0",
+    "art": "daSupremo",
+    "desc": "Packaged attieke"
+   },
+   {
+    "f": "Attiéké_2.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 4.0",
+    "art": "Cca Raheem",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Attiéké.jpg",
+    "w": 2560,
+    "h": 1440,
+    "lic": "CC BY-SA 4.0",
+    "art": "Blessingedi76",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Attiéké_en_Côte_d'Ivoire_01.jpg",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kod B",
+    "desc": "Photograph of balls of Attiéké in a tea saucer on a table in Ivory Coast"
+   },
+   {
+    "f": "Attiéké_3.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 4.0",
+    "art": "Cca Raheem",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Attieke_with_fish.jpg",
+    "w": 1008,
+    "h": 756,
+    "lic": "CC BY-SA 4.0",
+    "art": "daSupremo",
+    "desc": "Attieke with fish, oil, meat, shito, vegetables and salt"
+   },
+   {
+    "f": "Woman_using_fan_to_remove_impurities_in_attieke.jpg",
+    "w": 3008,
+    "h": 2000,
+    "lic": "CC BY-SA 4.0",
+    "art": "ILovePastries",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Attiéké_Bénin_2.jpg",
+    "w": 1040,
+    "h": 780,
+    "lic": "CC0",
+    "art": "Chado07",
+    "desc": "Un plat d'attiéké"
+   },
+   {
+    "f": "Attiéké-poissons.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Zak Le Messager",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Attiéké_poisson_fumé_(APF).jpg",
+    "w": 1728,
+    "h": 3840,
+    "lic": "CC0",
+    "art": "Samigolden07",
+    "desc": "Met ivoirien"
+   }
+  ]
+ },
+ "attieke-1": {
+  "q": "Abidjan Plateau",
+  "c": [
+   {
+    "f": "Plateau_2010,_Abidjan.jpg",
+    "w": 1600,
+    "h": 961,
+    "lic": "CC BY-SA 3.0",
+    "art": "RyansWorld",
+    "desc": "View of Le Plateau, the central business district of Abidjan, former official capital of Côte d'Ivoire and current economic and administrative capital."
+   },
+   {
+    "f": "Plateau_Abidjan_de_nuit.jpg",
+    "w": 3840,
+    "h": 2160,
+    "lic": "CC BY 2.0",
+    "art": "abdallahh",
+    "desc": "Night view of the Plateau district skyline, Abidjan, Côte d'Ivoire"
+   },
+   {
+    "f": "Plateau,_Abidjan,_Côte_d'Ivoire.JPG",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 3.0",
+    "art": "Gillian Zouzoukov",
+    "desc": "vue en hauteur du centre des affaires de la capitale économique de la Côte d'Ivoire."
+   },
+   {
+    "f": "Plateau,_Abidjan,Sud_de_la_Côte_d'Ivoire.JPG",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 3.0",
+    "art": "Gillian Zouzoukov",
+    "desc": "vue en hauteur du centre des affaires de la capitale économique de la Côte d'Ivoire."
+   },
+   {
+    "f": "PlateauSudAbidjanApril2016.JPG",
+    "w": 4288,
+    "h": 2848,
+    "lic": "CC BY 3.0",
+    "art": "Citizen59",
+    "desc": "Vue du sud du quartier 'Le Plateau' d'Abdijan"
+   },
+   {
+    "f": "Le_Plateau_depuis_le_Pont_ADO_–_Abidjan.jpg",
+    "w": 5831,
+    "h": 2756,
+    "lic": "CC BY 4.0",
+    "art": "Edison McCullen",
+    "desc": "Le Plateau depuis le Pont ADO à Abidjan"
+   },
+   {
+    "f": "La_commune_du_Plateau_-_Abidjan_03.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kod B",
+    "desc": "Nous souhaitons mettre ce fichier sous licence libre"
+   },
+   {
+    "f": "La_commune_du_Plateau_-_Abidjan_21.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kod B",
+    "desc": "Nous souhaitons mettre ce fichier sous licence libre"
+   },
+   {
+    "f": "La_commune_du_Plateau_-_Abidjan_11.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kod B",
+    "desc": "Nous souhaitons mettre ce fichier sous licence libre"
+   },
+   {
+    "f": "PlateauSudAbidjanMai2016_2.JPG",
+    "w": 6016,
+    "h": 4016,
+    "lic": "CC BY 3.0",
+    "art": "Citizen59",
+    "desc": "Vue du sud du quartier 'Le Plateau' d'Abdijan"
+   },
+   {
+    "f": "La_commune_du_Plateau_-_Abidjan_31.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kod B",
+    "desc": "Nous souhaitons mettre ce fichier sous licence libre"
+   },
+   {
+    "f": "La_commune_du_Plateau_-_Abidjan_14.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kod B",
+    "desc": "Nous souhaitons mettre ce fichier sous licence libre"
+   }
+  ]
+ },
+ "attieke-2": {
+  "q": "Cassava grated Ivory Coast",
+  "c": []
+ },
+ "alloco-0": {
+  "q": "Alloco",
+  "c": [
+   {
+    "f": "Aloko.jpg",
+    "w": 800,
+    "h": 600,
+    "lic": "CC BY 2.0",
+    "art": "Krista",
+    "desc": "mariam aloko"
+   },
+   {
+    "f": "FRIED_PLANTAIN_FISH.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Offordile234",
+    "desc": "A display of fried plantain and fish"
+   },
+   {
+    "f": "A_taste_of_Fried_Plantain.jpg",
+    "w": 5760,
+    "h": 3840,
+    "lic": "CC BY-SA 4.0",
+    "art": "OnyekeEjike",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Dodo(Fried_ripe_plantains)_and_Chicken.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC0",
+    "art": "Adesolive",
+    "desc": "Dodo and Chicken"
+   },
+   {
+    "f": "Fried_Plantain,_Moimoi_and_cabbage.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "ChimaBee",
+    "desc": "Fried Plantain, Moimoi, cabbage and mayonnaise... A rare Nigerian good combination"
+   },
+   {
+    "f": "Platano_frito.JPG",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dtarazona",
+    "desc": "Plantano frito."
+   },
+   {
+    "f": "Fried_ripe_plantain_Ja.jpg",
+    "w": 768,
+    "h": 864,
+    "lic": "CC BY-SA 4.0",
+    "art": "Xaymacan",
+    "desc": "Fried ripe plantain, in Jamaica."
+   },
+   {
+    "f": "African_Fried_Rice_with_Fried_Plantain_and_Beef.jpg",
+    "w": 2952,
+    "h": 2951,
+    "lic": "CC BY-SA 4.0",
+    "art": "Globalgab",
+    "desc": "This image was uploaded as part of Wiki Loves Africa 2025 photographic contest."
+   },
+   {
+    "f": "Fried_Plantain_in_Bouake.jpg",
+    "w": 4200,
+    "h": 2479,
+    "lic": "CC BY-SA 4.0",
+    "art": "Hanay",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Beans,_fried_plantain_with_egg.jpg",
+    "w": 1242,
+    "h": 1423,
+    "lic": "CC BY-SA 4.0",
+    "art": "Edithobayaa1",
+    "desc": "This is an image with the theme \"Health and Wellness in Africa\" from:"
+   },
+   {
+    "f": "Alloco_(frites_de_bananes).jpg",
+    "w": 3060,
+    "h": 4080,
+    "lic": "CC BY-SA 4.0",
+    "art": "Chado07",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Fried_plantain,_potatoes_and_egg.jpg",
+    "w": 720,
+    "h": 876,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bukky658",
+    "desc": "This is an image with the theme \"Health and Wellness in Africa\" from:"
+   }
+  ]
+ },
+ "alloco-1": {
+  "q": "Grand-Bassam",
+  "c": [
+   {
+    "f": "Grand-Bassam_travel_map.png",
+    "w": 2273,
+    "h": 1841,
+    "lic": "CC BY-SA 3.0",
+    "art": "James Adams",
+    "desc": "Travel map of the town of w:Grand Bassam, Cote d'Ivoire. For use on Wikivoyage"
+   },
+   {
+    "f": "Village_of_Information_Technology_and_Biotechnology,_conference_room,_Grand_Bassam,_Ivory_Coast.jpg",
+    "w": 1040,
+    "h": 780,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kateregga1",
+    "desc": "Village of Information Technology and Biotechnology Grand Bassam"
+   },
+   {
+    "f": "Grand-Bassam_traffic.jpg",
+    "w": 800,
+    "h": 600,
+    "lic": "CC BY-SA 2.0",
+    "art": "Oluniyi Ajao from Accra, Ghana",
+    "desc": "Grand Bassam, Cote d'Ivoire."
+   },
+   {
+    "f": "Grand_Bassam_ap_008.jpg",
+    "w": 720,
+    "h": 960,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ariel Palmon",
+    "desc": "סניף הבנק שעבר שימור בגראן-בסאם"
+   },
+   {
+    "f": "Grand_Bassam_-_Rue_de_France_(Collection_L._Meteyer,_a_Grand-Bassam).jpg",
+    "w": 910,
+    "h": 599,
+    "lic": "Public domain",
+    "art": "Unknown photographer",
+    "desc": "Grand Bassam - Rue de France (Collection L. Meteyer, a Grand-Bassam)"
+   },
+   {
+    "f": "Lycée_d'excellence_Alassane_Ouattara_(Grand-Bassam)_en_2026_01.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dadrik",
+    "desc": "This image shows the Alassane Ouattara Lycée d'Excellence. It is a co-educational public secondary school specializing in academic excellence, located in Grand-"
+   },
+   {
+    "f": "Grand_Bassam_ap_003.jpg",
+    "w": 1280,
+    "h": 1280,
+    "lic": "CC BY-SA 4.0",
+    "art": "Slav4|Ariel Palmon",
+    "desc": "Grand Bassam Beach, being attacked by terrorists 3/2016"
+   },
+   {
+    "f": "WikiConvFr23_Visite_Bâtiments_sites_historiques_de_Grand-Bassam_(bobliothèque_municicpale_de_Grand-Bassam_)_02.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adoscam",
+    "desc": "WikiConvFr23 Visite Bâtiments sites historiques de Grand-Bassam (bibliothèque municipal de Grand-Bassam )"
+   },
+   {
+    "f": "Grand_Bassam_ap_005.jpg",
+    "w": 1280,
+    "h": 1280,
+    "lic": "CC BY-SA 4.0",
+    "art": "Slav4|Ariel Palmon",
+    "desc": "Southern Star Hotel - Grand Bassam, being attacked by terrorists 3/2016"
+   },
+   {
+    "f": "Grand_Bassam_ap_004.jpg",
+    "w": 1280,
+    "h": 1280,
+    "lic": "CC BY-SA 4.0",
+    "art": "Slav4|Ariel Palmon",
+    "desc": "Grand Bassam Beach, being attacked by terrorists 3/2016"
+   },
+   {
+    "f": "Grand_Bassam_ap_002.jpg",
+    "w": 1280,
+    "h": 1280,
+    "lic": "CC BY-SA 4.0",
+    "art": "Slav4|Ariel Palmon",
+    "desc": "Southern Star Hotel - Grand Bassam, being attacked by terrorists 3/2016"
+   },
+   {
+    "f": "Grand-Bassam_women.jpg",
+    "w": 800,
+    "h": 600,
+    "lic": "CC BY-SA 2.0",
+    "art": "Oluniyi Ajao from Accra, Ghana",
+    "desc": "On the way to Grand Bassam beach side, Cote d'Ivoire."
+   }
+  ]
+ },
+ "alloco-2": {
+  "q": "Fried plantain street Ivory Coast",
+  "c": []
+ },
+ "cachupa-0": {
+  "q": "Cachupa",
+  "c": [
+   {
+    "f": "Cachupa_2.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "Public domain",
+    "art": "Xandu",
+    "desc": "Cachupa"
+   },
+   {
+    "f": "Cachupa_frita.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY 3.0",
+    "art": "Adriao",
+    "desc": "\"Cachupa frita\" (fried \"Cachupa\"), a dish from Cape Verde."
+   },
+   {
+    "f": "Cachupa_guisada_com_peixe.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY 3.0",
+    "art": "Adriao",
+    "desc": "Fried cachupa with fried fish, a dish from Cape Verde."
+   },
+   {
+    "f": "Cachupa_em_Sal_Rei.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY 3.0",
+    "art": "Adriao",
+    "desc": "Cachupa at Sal Rei, Cape Verde."
+   },
+   {
+    "f": "São_Filipe-Légumes_pour_cachupa_(1).jpg",
+    "w": 2705,
+    "h": 2705,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ji-Elle",
+    "desc": "Marché de São Filipe (île de Fogo, Cap-Vert) : légumes pour la cachupa"
+   },
+   {
+    "f": "Качупа_-_традиционално_јадење_од_Зеленортски_острови.jpg",
+    "w": 3468,
+    "h": 4624,
+    "lic": "CC BY-SA 4.0",
+    "art": "TravelerMK",
+    "desc": "Cachupa - a dish of corn, beans, blood sausage and egg"
+   },
+   {
+    "f": "São_Filipe-Marchande_de_légumes.jpg",
+    "w": 2736,
+    "h": 3648,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ji-Elle",
+    "desc": "Marché de São Filipe (île de Fogo, Cap-Vert) : légumes pour la cachupa"
+   },
+   {
+    "f": "WiKi_CachupaEu.jpg",
+    "w": 1000,
+    "h": 666,
+    "lic": "CC BY 4.0",
+    "art": "Photograph Henryk Kotowski",
+    "desc": "Traditional meal from Cape Verde islands called cachupa as cooked in Europe on canned corn."
+   },
+   {
+    "f": "José_Araújo_Ribeiro_(Visconde_de_Rio_Grande).jpg",
+    "w": 1060,
+    "h": 1211,
+    "lic": "Public domain",
+    "art": "Unknown authorUnknown author",
+    "desc": "José Araújo Ribeiro (Visconde de Rio Grande)."
+   },
+   {
+    "f": "US_Navy_030819-N-9593R-228_Civilian_technician,_Jose_Araujo_watches_as_a_patient_goes_through_a_Magnetic_Resonance_Imaging,_(MRI)_machine.jpg",
+    "w": 2346,
+    "h": 1500,
+    "lic": "Public domain",
+    "art": "U.S. Navy photo",
+    "desc": "National Naval Medical Center, Bethesda, Md., (Aug. 19, 2003) -- Civilian technician, Jose Araujo watches as a patient goes through a Magnetic Resonance Imaging"
+   },
+   {
+    "f": "Shahter-Braga_(1).jpg",
+    "w": 900,
+    "h": 600,
+    "lic": "CC BY-SA 3.0",
+    "art": "Богдан Заяц",
+    "desc": "Sporting Clube de Braga"
+   },
+   {
+    "f": "Chinak-Meru_(Aponguao).jpg",
+    "w": 4612,
+    "h": 2314,
+    "lic": "CC BY-SA 2.0",
+    "art": "Tony Jose Araujo",
+    "desc": "Chinak-Meru Aponguao (río que sube y baja)."
+   }
+  ]
+ },
+ "cachupa-1": {
+  "q": "Mindelo Cape Verde",
+  "c": [
+   {
+    "f": "Mindelo_(S_Vicente,_Cabo_Verde).JPG",
+    "w": 1929,
+    "h": 1286,
+    "lic": "CC BY-SA 3.0",
+    "art": "Manuel de Sousa",
+    "desc": "View from Fortim to Mindelo bay and town, São Vicente island, Cape Verde"
+   },
+   {
+    "f": "Carnival_participant_in_Mindelo,_Cape_Verde.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Swimming with turtles",
+    "desc": "A woman from the Mandinga troupe dressed as a policewoman during the carnival in Mindelo, Cape Verde"
+   },
+   {
+    "f": "Rainbow_pedestrian_crossing_in_Mindelo,_Cape_Verde.jpg",
+    "w": 4032,
+    "h": 2268,
+    "lic": "CC BY-SA 4.0",
+    "art": "Waldyrious",
+    "desc": "Rainbow pedestrian crossing in Mindelo, Cape Verde"
+   },
+   {
+    "f": "Praia_da_Laginha,_Mindelo,_São_Vicente,_Cape_Verde,_2025.jpg",
+    "w": 2250,
+    "h": 1500,
+    "lic": "CC BY-SA 4.0",
+    "art": "VanSky Studio",
+    "desc": "A woman standing on the shore of Praia da Laginha, the town beach of Mindelo on the island of São Vicente, Cape Verde."
+   },
+   {
+    "f": "Mindelo,_São_Vicente,_Cape_Verde_(16696353652).jpg",
+    "w": 3844,
+    "h": 2439,
+    "lic": "CC BY-SA 2.0",
+    "art": "Caroline Granycome from Bishops Stortford, UK",
+    "desc": "A little bit of paradise"
+   },
+   {
+    "f": "Mindelo_montage.jpg",
+    "w": 1500,
+    "h": 1999,
+    "lic": "CC BY-SA 4.0",
+    "art": "Foxy1219 (montage)",
+    "desc": "Montage of Mindelo, Cape Verde."
+   },
+   {
+    "f": "Maiden_in_Mindelo,_Cape_Verde,_2022.jpg",
+    "w": 4640,
+    "h": 3472,
+    "lic": "CC BY-SA 4.0",
+    "art": "Addshore",
+    "desc": "Maiden in Mindelo, Cape Verde, 2022"
+   },
+   {
+    "f": "Maiden_in_Mindelo,_Cape_Verde,_2022_2.jpg",
+    "w": 4640,
+    "h": 3472,
+    "lic": "CC BY-SA 4.0",
+    "art": "Addshore",
+    "desc": "Maiden in Mindelo, Cape Verde, 2022"
+   },
+   {
+    "f": "Maiden_in_Mindelo,_Cape_Verde,_2022_4.jpg",
+    "w": 4640,
+    "h": 3472,
+    "lic": "CC BY-SA 4.0",
+    "art": "Addshore",
+    "desc": "Maiden in Mindelo, Cape Verde, 2022"
+   },
+   {
+    "f": "Maiden_in_Mindelo,_Cape_Verde,_2022_3.jpg",
+    "w": 3472,
+    "h": 4640,
+    "lic": "CC BY-SA 4.0",
+    "art": "Addshore",
+    "desc": "Maiden in Mindelo, Cape Verde, 2022"
+   },
+   {
+    "f": "Garbage_dump_294A0062_São_Vicente.jpg",
+    "w": 6001,
+    "h": 4001,
+    "lic": "CC BY-SA 4.0",
+    "art": "Christian Pirkl",
+    "desc": "Garbage dump in Mindelo, São Vicente, Cape Verde"
+   },
+   {
+    "f": "Cape_Verde_Coast_Guard_patrol_vessel_Guardião_(P511)_moored_in_Mindelo_on_9_August_2019_190809-N-UN744-0063.jpg",
+    "w": 4176,
+    "h": 2784,
+    "lic": "Public domain",
+    "art": "Chief Mass Communication Specialist Travis Simmons",
+    "desc": "190809-N-UN744-0063 MINDELO, Cabo Verde (Aug. 9, 2019) Members of the U.S. Coast Guard Tactical Law Enforcement Detachment Pacific, embarked aboard the Spearhea"
+   }
+  ]
+ },
+ "cachupa-2": {
+  "q": "Cape Verde corn beans",
+  "c": [
+   {
+    "f": "Etzalcualiztli,_Meal_of_Maize_and_Beans,_the_Sixth_Month_of_the_Aztec_Solar_Calendar_WDL6737.png",
+    "w": 1024,
+    "h": 1378,
+    "lic": "Public domain",
+    "art": "Tovar, Juan de, circa 1546-circa 1626",
+    "desc": "The Tovar Codex, attributed to the 16th-century Mexican Jesuit Juan de Tovar, contains detailed information about the rites and ceremonies of the Aztecs (also k"
+   }
+  ]
+ },
+ "to-0": {
+  "q": "Tô Burkina Faso",
+  "c": [
+   {
+    "f": "Tô_de_sorgho.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC0",
+    "art": "Vineke",
+    "desc": "Met local burkinabè"
+   },
+   {
+    "f": "Tô_de_petit_mil.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC0",
+    "art": "Vineke",
+    "desc": "met local burkinabè"
+   },
+   {
+    "f": "Tô_de_sorgho_avec_sauce_sésame.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC0",
+    "art": "Vineke",
+    "desc": "met local burkinabè"
+   },
+   {
+    "f": "Tô_de_petit_mil_avec_sauce_baobab_sec.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC0",
+    "art": "Vineke",
+    "desc": "met local burkinabè"
+   },
+   {
+    "f": "Le_to_bio_du_Burkina.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 4.0",
+    "art": "Royaume Saraï",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "S.abderhalden4.jpg",
+    "w": 1451,
+    "h": 2179,
+    "lic": "CC BY-SA 4.0",
+    "art": "Simona Abderhalden",
+    "desc": "This is an image of \"African people at work\" from"
+   },
+   {
+    "f": "Préparation_du_tô.jpg",
+    "w": 2449,
+    "h": 2848,
+    "lic": "CC0",
+    "art": "Saidouzorom",
+    "desc": "La manière de malaxer la bouillie de mais pour obtenir une pâte plus dure pour la préparation du tô à Ouahigouya"
+   },
+   {
+    "f": "Sini_zindo.jpg",
+    "w": 3456,
+    "h": 4608,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ibrahim Somgalia Guitti",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "L'âme_du_to,_la_douce_farine_de_Maïs_bio.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 4.0",
+    "art": "Royaume Saraï",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Pâte_de_maïs,un_repas_complet_et_sain.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 4.0",
+    "art": "Royaume Saraï",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Femme_au_foyer.jpg",
+    "w": 1333,
+    "h": 2000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Anthony Labouriaux",
+    "desc": "This is an image of \"African people at work\" from"
+   },
+   {
+    "f": "COLLECTIE_TROPENMUSEUM_Een_vrouw_vervoert_via_een_draagstel_hout_op_haar_hoofd_nabij_To_TMnr_20010513.jpg",
+    "w": 700,
+    "h": 669,
+    "lic": "CC BY-SA 3.0",
+    "art": "Jan Broekhuijse",
+    "desc": "De opname is gemaakt tijdens één van de twee verzamelexpedities die het Tropenmuseum in 1970-1971 ondernam ter voorbereiding op de grote tentoonstelling in 1971"
+   }
+  ]
+ },
+ "to-1": {
+  "q": "Ouagadougou",
+  "c": [
+   {
+    "f": "Ouagadougou_street_in_2004.jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC0",
+    "art": "Syced",
+    "desc": "Ouagadougou street in 2004"
+   },
+   {
+    "f": "July_2004_Ouagadougou_11.jpg",
+    "w": 768,
+    "h": 1024,
+    "lic": "CC0",
+    "art": "Syced",
+    "desc": "July 2004 Ouagadougou"
+   },
+   {
+    "f": "July_2004_Ouagadougou_5.jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC0",
+    "art": "Syced",
+    "desc": "July 2004 Ouagadougou"
+   },
+   {
+    "f": "July_2004_Ouagadougou_streets_12.jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC0",
+    "art": "Syced",
+    "desc": "July 2004 Ouagadougou streets"
+   },
+   {
+    "f": "Ouagadougou_street_in_2004_8.jpg",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC0",
+    "art": "Syced",
+    "desc": "Ouagadougou street in 2004"
+   },
+   {
+    "f": "Sleeping_man_in_Ouagadougou.jpg",
+    "w": 2991,
+    "h": 1977,
+    "lic": "CC BY-SA 4.0",
+    "art": "This photo was taken by Roman Bonnefoy ( Romanceor [parlons-en]). Feel free to u",
+    "desc": "Man sleeping siesta under mango trees in irrigated zone of Kolog'Naaba (Ouagadougou, Burkina Faso)."
+   },
+   {
+    "f": "Ouagadougou_street_in_2004_2.jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC0",
+    "art": "Syced",
+    "desc": "Ouagadougou street in 2004"
+   },
+   {
+    "f": "July_2004_Ouagadougou_6.jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC0",
+    "art": "Syced",
+    "desc": "July 2004 Ouagadougou"
+   },
+   {
+    "f": "Ouagadougou_street_in_2004_6.jpg",
+    "w": 768,
+    "h": 1024,
+    "lic": "CC0",
+    "art": "Syced",
+    "desc": "Ouagadougou street in 2004"
+   },
+   {
+    "f": "Ouagadougou_street_in_2004_5.jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC0",
+    "art": "Syced",
+    "desc": "Ouagadougou street in 2004"
+   },
+   {
+    "f": "Ouagadougou_street_in_2004_7.jpg",
+    "w": 768,
+    "h": 1024,
+    "lic": "CC0",
+    "art": "Syced",
+    "desc": "Ouagadougou street in 2004"
+   },
+   {
+    "f": "2004,_unpacking_second-hand_computers_from_France,_at_CIJEF_in_Ouagadougou_3.jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC0",
+    "art": "Syced",
+    "desc": "2004, unpacking second-hand computers from France, at CIJEF in Ouagadougou"
+   }
+  ]
+ },
+ "to-2": {
+  "q": "Millet field Burkina",
+  "c": [
+   {
+    "f": "ASC_Leiden_-_F._van_der_Kraaij_Collection_-_07_-_002_-_Épis_et_tiges_de_millet_dans_un_champ_-_Mossi_Plateau,_Plateau-Central,_Burkina_Faso,_1982.tif",
+    "w": 4358,
+    "h": 6589,
+    "lic": "CC BY-SA 4.0",
+    "art": "Fred van der Kraaij",
+    "desc": "Millet spikes and stems in the field. Clouds in the background."
+   },
+   {
+    "f": "ASC_Leiden_-_F._van_der_Kraaij_Collection_-_07_-_001_-_Un_épi_de_millet_dans_un_champ_-_Mossi_Plateau,_Plateau-Central,_Burkina_Faso,_1982.tif",
+    "w": 4358,
+    "h": 6589,
+    "lic": "CC BY-SA 4.0",
+    "art": "Fred van der Kraaij",
+    "desc": "A millet spike in the field."
+   },
+   {
+    "f": "ASC_Leiden_-_F._van_der_Kraaij_Collection_-_07_-_005_-_Tiges_de_millet_avec_des_épis_dans_un_champ_-_Mossi_Plateau,_Plateau-Central,_Burkina_Faso,_1982.tif",
+    "w": 4358,
+    "h": 6589,
+    "lic": "CC BY-SA 4.0",
+    "art": "Fred van der Kraaij",
+    "desc": "Millet stems with spikes in a field."
+   },
+   {
+    "f": "ASC_Leiden_-_F._van_der_Kraaij_Collection_-_07_-_003_-_Un_champ_de_millet_avec_des_épis_et_des_tiges_-_Mossi_Plateau,_Plateau-Central,_Burkina_Faso,_1982.tif",
+    "w": 6589,
+    "h": 4358,
+    "lic": "CC BY-SA 4.0",
+    "art": "Fred van der Kraaij",
+    "desc": "A field of millet with spikes and stems."
+   },
+   {
+    "f": "Un_sentier_tortueux.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC0",
+    "art": "Vineke",
+    "desc": "Un sentier tortueux à Louda"
+   },
+   {
+    "f": "Un_champ_de_mil.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC0",
+    "art": "Vineke",
+    "desc": "Un champ de mil sur la route de Louda"
+   },
+   {
+    "f": "ASC_Leiden_-_F._van_der_Kraaij_Collection_-_07_-_004_-_Un_épi_de_sorgho_dans_un_champ_de_mil_-_Mossi_Plateau,_Plateau-Central,_Burkina_Faso,_1982.tif",
+    "w": 6589,
+    "h": 4358,
+    "lic": "CC BY-SA 4.0",
+    "art": "Fred van der Kraaij",
+    "desc": "An ear of sorghum in a field with millet."
+   },
+   {
+    "f": "ASC_Leiden_-_F._van_der_Kraaij_Collection_-_07_-_011_-_Un_agriculteur_parle_à_trois_vulgarisateurs_agricoles_-_Mossi_Plateau,_Plateau-Central,_Burkina_Faso,_1982.tif",
+    "w": 6589,
+    "h": 4358,
+    "lic": "CC BY-SA 4.0",
+    "art": "Fred van der Kraaij",
+    "desc": "A farmer is talking to three agricultural extension workers, one in a postal uniform, in a field of millet."
+   },
+   {
+    "f": "ASC_Leiden_-_F._van_der_Kraaij_Collection_-_03_-_035_-_Un_champ_de_mil_avec_un_visiteur_de_la_Banque_mondiale_-_Mossi_Plateau,_Burkina_Faso,_1981.tiff",
+    "w": 4358,
+    "h": 6589,
+    "lic": "CC BY-SA 4.0",
+    "art": "Fred van der Kraaij",
+    "desc": "A millet field with a World Bank visitor."
+   },
+   {
+    "f": "ASC_Leiden_-_F._van_der_Kraaij_Collection_-_07_-_009_-_Six_hommes_dans_un_champ_de_mil_près_d'un_break_Peugeot_504_-_Mossi_Plateau,_Plateau-Central,_Burkina_Faso,_1982.tif",
+    "w": 6589,
+    "h": 4358,
+    "lic": "CC BY-SA 4.0",
+    "art": "Fred van der Kraaij",
+    "desc": "Six men in a field of millet near a Peugeot 504 break car."
+   },
+   {
+    "f": "ASC_Leiden_-_F._van_der_Kraaij_Collection_-_03_-_037_-_Un_champ_de_mil_avec_des_visiteurs_-_Mossi_Plateau,_Burkina_Faso,_1981.tif",
+    "w": 4358,
+    "h": 6589,
+    "lic": "CC BY-SA 4.0",
+    "art": "Fred van der Kraaij",
+    "desc": "A millet field with visitors."
+   },
+   {
+    "f": "ASC_Leiden_-_F._van_der_Kraaij_Collection_-_03_-_038_-_Un_champ_de_mil_avec_des_agriculteurs_-_Mossi_Plateau,_Burkina_Faso,_1981.tif",
+    "w": 6589,
+    "h": 4358,
+    "lic": "CC BY-SA 4.0",
+    "art": "Fred van der Kraaij",
+    "desc": "A millet field with farmers."
+   }
+  ]
+ },
+ "pouletdg-0": {
+  "q": "Poulet DG",
+  "c": [
+   {
+    "f": "Poulet_DG.JPG",
+    "w": 4552,
+    "h": 2984,
+    "lic": "CC BY-SA 3.0",
+    "art": "Affirebecca",
+    "desc": "Le poulet DG est une spécialité du Cameroun (poulet et plantin)"
+   },
+   {
+    "f": "Poulet_DG_servi_à_Paris_(1).jpg",
+    "w": 1840,
+    "h": 2084,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ji-Elle",
+    "desc": "Poulet DG (=Directeur Général), plat camerounais servi au café du musée du quai Branly dans le cadre de l'exposition Sur la route des chefferies du Cameroun."
+   },
+   {
+    "f": "Poulet_DG_servi_à_Paris_(2).jpg",
+    "w": 2584,
+    "h": 2541,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ji-Elle",
+    "desc": "Poulet DG (=Directeur Général), plat camerounais servi au café du musée du quai Branly dans le cadre de l'exposition Sur la route des chefferies du Cameroun."
+   },
+   {
+    "f": "DG_with_fried_Irish_potatoes_with_tomato_sauce.JPG",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC BY-SA 4.0",
+    "art": "Xurant",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Poulet_D.G_du_Chef_Alex_Bella_Ola.jpeg",
+    "w": 1080,
+    "h": 1247,
+    "lic": "CC BY-SA 4.0",
+    "art": "MarieroseNN",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Poulet_GD_(fried_chicken_with_ripe_plantains_and_mixed_vegetables).jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adesolive",
+    "desc": "Poulet DG is a traditional dish of Cameroun cuisine. It is a fried chicken stew served with a cocktail of plantain fries, vegetables (carrots, peppers, green be"
+   },
+   {
+    "f": "2015-08-03_20-05-28_vespula.jpg",
+    "w": 3316,
+    "h": 2562,
+    "lic": "CC BY 3.0",
+    "art": "Thomas Bresson",
+    "desc": "This file was uploaded with Commonist. Guêpe germanique (Vespula germanica) mangeant un morceau de poulet."
+   },
+   {
+    "f": "2015-08-03_19-53-33_vespula.jpg",
+    "w": 3230,
+    "h": 3341,
+    "lic": "CC BY 3.0",
+    "art": "Thomas Bresson",
+    "desc": "This file was uploaded with Commonist. Guêpe germanique (Vespula germanica) mangeant un morceau de poulet."
+   },
+   {
+    "f": "2015-08-03_20-01-58_vespula.jpg",
+    "w": 4602,
+    "h": 2819,
+    "lic": "CC BY 3.0",
+    "art": "Thomas Bresson",
+    "desc": "Quality image This image has been assessed using the Quality image guidelines and is considered a Quality image."
+   },
+   {
+    "f": "2015-08-03_19-32-23_vespula.jpg",
+    "w": 3595,
+    "h": 2443,
+    "lic": "CC BY 3.0",
+    "art": "Thomas Bresson",
+    "desc": "Quality image This image has been assessed using the Quality image guidelines and is considered a Quality image."
+   },
+   {
+    "f": "2015-08-03_19-52-37_vespula.jpg",
+    "w": 3042,
+    "h": 2610,
+    "lic": "CC BY 3.0",
+    "art": "Thomas Bresson",
+    "desc": "This file was uploaded with Commonist. Guêpe germanique (Vespula germanica) mangeant un morceau de poulet."
+   },
+   {
+    "f": "2015-08-03_19-33-44_vespula.jpg",
+    "w": 4080,
+    "h": 3071,
+    "lic": "CC BY 3.0",
+    "art": "Thomas Bresson",
+    "desc": "This file was uploaded with Commonist. Guêpe germanique (Vespula germanica) mangeant un morceau de poulet."
+   }
+  ]
+ },
+ "pouletdg-1": {
+  "q": "Douala Cameroon",
+  "c": [
+   {
+    "f": "Mount_Cameroon_from_douala_Cameroon.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Blaizo 237",
+    "desc": "Mount Cameroon is an active volcano in the South West region of Cameroon next to the city of Buea near the Gulf of Guinea. Mount Cameroon is also known as Camer"
+   },
+   {
+    "f": "Monument_Enset_(cropped).JPG",
+    "w": 1548,
+    "h": 1011,
+    "lic": "CC BY-SA 4.0",
+    "art": "Geugeor",
+    "desc": "Monument présentant l'ENSET de Douala"
+   },
+   {
+    "f": "WIKI_Loves_Africa_2022_KHOMBISA_PHOTO_House_in_Douala_Cameroon.jpg",
+    "w": 726,
+    "h": 896,
+    "lic": "CC BY-SA 4.0",
+    "art": "Khombisa",
+    "desc": "This is an image with the theme \"Home + Habitat in Africa\" from:"
+   },
+   {
+    "f": "Cameroon_independence.jpg",
+    "w": 1015,
+    "h": 772,
+    "lic": "Public domain",
+    "art": "AnonymousUnknown author",
+    "desc": "A parade in the streets of Douala on the day of independence"
+   },
+   {
+    "f": "Sunset_off_the_coast_of_Cameroon,_Douala_in_the_Littoral_Region.jpg",
+    "w": 702,
+    "h": 923,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adesolive",
+    "desc": "Sunset off the coast of Cameroon, Douala in the Littoral Region."
+   },
+   {
+    "f": "Mount_Cameroon_from_Douala_Bessengué.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC0",
+    "art": "Edouard Tamba",
+    "desc": "Le Mont Cameroun vu depuis la gare de Douala Bessengué"
+   },
+   {
+    "f": "Wiki_Indaba_2026_-_Douala_Cameroun_02.jpg",
+    "w": 4128,
+    "h": 3096,
+    "lic": "CC BY-SA 4.0",
+    "art": "Tchoumegni",
+    "desc": "Rencontre de travail des Wikimédiens camerounais à Wetech Deido, Douala, à l'occasion de Wiki Indaba 2026 à Abidjan."
+   },
+   {
+    "f": "Patineur_à_Douala_31.jpg",
+    "w": 4928,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "Photokadaffi",
+    "desc": "This is an image with the theme \"Play\" from: Cameroon"
+   },
+   {
+    "f": "Wiki_Indaba_2026_-_Douala_Cameroun_06.jpg",
+    "w": 4128,
+    "h": 3096,
+    "lic": "CC BY-SA 4.0",
+    "art": "Tchoumegni",
+    "desc": "Rencontre de travail des Wikimédiens camerounais à Wetech Deido, Douala, à l'occasion de Wiki Indaba 2026 à Abidjan."
+   },
+   {
+    "f": "Wiki_Indaba_2026_-_Douala_Cameroun_10.jpg",
+    "w": 3096,
+    "h": 4128,
+    "lic": "CC BY-SA 4.0",
+    "art": "Tchoumegni",
+    "desc": "Rencontre de travail des Wikimédiens camerounais à Wetech Deido, Douala, à l'occasion de Wiki Indaba 2026 à Abidjan."
+   },
+   {
+    "f": "Wiki_Indaba_2026_-_Douala_Cameroun_08.jpg",
+    "w": 1588,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "Tchoumegni",
+    "desc": "Rencontre de travail des Wikimédiens camerounais à Wetech Deido, Douala, à l'occasion de Wiki Indaba 2026 à Abidjan."
+   },
+   {
+    "f": "Lake_parcour_vita_douala_Cameroon.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Blaizo 237",
+    "desc": "This lake is located at the center of the parcour vita, which is a sports facility created by the government for the people to be able to exercise freely and at"
+   }
+  ]
+ },
+ "pouletdg-2": {
+  "q": "Plantain Cameroon market",
+  "c": [
+   {
+    "f": "Yams_and_Plantains_sold_in_the_West_Region_of_Cameroon_(2014).jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY 2.0",
+    "art": "Jasmine Halki",
+    "desc": "Shown is a market stall of yams and plantains sold in Cameroon."
+   },
+   {
+    "f": "Plantain_seller_in_the_market.jpg",
+    "w": 1908,
+    "h": 4032,
+    "lic": "CC0",
+    "art": "Adesolive",
+    "desc": "Plantain seller in the market"
+   },
+   {
+    "f": "Bayam_Sellam_qui_vend_plantain,_patate,_banane,_arachides.jpg",
+    "w": 4608,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Minette Lontsie",
+    "desc": "This is an image of \"African people at work\" from"
+   },
+   {
+    "f": "Femme_qui_grille_du_plantain_et_prunes.jpg",
+    "w": 4608,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Minette Lontsie",
+    "desc": "This is an image of \"African people at work\" from"
+   },
+   {
+    "f": "Banane_Plantain.jpg",
+    "w": 1280,
+    "h": 1252,
+    "lic": "CC BY-SA 4.0",
+    "art": "Le Zeno",
+    "desc": "Exposition vente de bananes plantains du Cameroun dans un marché"
+   },
+   {
+    "f": "Bayam_Sellam_woman_selling_green_banana_and_ripe_plantain.jpg",
+    "w": 4608,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Minette Lontsie",
+    "desc": "This is an image of \"African people at work\" from"
+   },
+   {
+    "f": "Peanut_Vendor_in_Bafia_-_Cameroon.jpg",
+    "w": 3814,
+    "h": 3441,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bediong",
+    "desc": "This is an image of \"African people at work\" from"
+   },
+   {
+    "f": "Mixed_fruits_sold_in_a_local_community_in_Cameroon.jpg",
+    "w": 1242,
+    "h": 2208,
+    "lic": "CC0",
+    "art": "Adesolive",
+    "desc": "Mixed fruits"
+   },
+   {
+    "f": "GTaK10.jpg",
+    "w": 1044,
+    "h": 696,
+    "lic": "CC BY-SA 4.0",
+    "art": "GTankam1",
+    "desc": "Commerçante de plantains brûlés"
+   }
+  ]
+ },
+ "chikwangue-0": {
+  "q": "Chikwangue",
+  "c": [
+   {
+    "f": "Kikwanga_(chikwangue)_à_la_façon_de_la_RDC_mais_sans_sauce_et_coupé.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Lyokoï",
+    "desc": "Baton de kikwanga (chikwangue) coupé en morceau et sans sauce."
+   },
+   {
+    "f": "Chikwangue_-_cooked_cassava,_showing_detail_of_popular_leaves_for_wrapping.jpg",
+    "w": 888,
+    "h": 732,
+    "lic": "CC BY-SA 4.0",
+    "art": "T.K. Naliaka",
+    "desc": "A cooked chikwangue, purchased from a Congo street vendor. Chikwangue is a popular starchy food from a recipe for cooking a roll of cassava dough (oftentimes ca"
+   },
+   {
+    "f": "Cassava_Bread_-_cassava_cooked_in_leaf_wrap_(Kwanga,_Chikwangue).jpg",
+    "w": 924,
+    "h": 818,
+    "lic": "CC BY-SA 4.0",
+    "art": "T.K. Naliaka",
+    "desc": "A stack of fully-cooked, leaf-wrapped packets as sold on the street, also with the leaves unwrapped to show the ready-to-eat cassava 'bread.' If kept in the coo"
+   },
+   {
+    "f": "Tchikwange.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC0",
+    "art": "Edsonasante",
+    "desc": "Chikwangue (kwanga), a traditional Congolese food made from fermented cassava, commonly consumed in the Democratic Republic of the Congo."
+   },
+   {
+    "f": "Kuanga.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC0",
+    "art": "Edsonasante",
+    "desc": "Chikwangue (kwanga), a traditional Congolese food made from fermented cassava, commonly consumed in the Democratic Republic of the Congo."
+   },
+   {
+    "f": "Chikwangue_(_manioc_en_bâton).jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Zakalingba",
+    "desc": "Cuisine Centrafricaine"
+   },
+   {
+    "f": "Kwanga.jpg",
+    "w": 4596,
+    "h": 3070,
+    "lic": "CC BY-SA 4.0",
+    "art": "OussamaHamama",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Leaf_-_Lasimorpha_senegalensis_-_wrap_for_chikwangue.jpg",
+    "w": 867,
+    "h": 760,
+    "lic": "CC BY-SA 4.0",
+    "art": "T.K. Naliaka",
+    "desc": "A fresh leaf from kilodi or kityokolo (Lasimorpha senegalensis) used to bundle a roll of cassava dough to be cooked. Six leaves were used to wrap and keep the c"
+   },
+   {
+    "f": "Haumania_liebrechtsiana_-_leaves_used_to_wrap_cassava_dough_for_chikwangue.jpg",
+    "w": 888,
+    "h": 720,
+    "lic": "CC BY-SA 4.0",
+    "art": "T.K. Naliaka",
+    "desc": "Cooked almost hermetically sealed inside a layered leaf wrap of leaves called 'nzomfi' in Kikongo, a roll of cassava 'bread' or 'roll' called 'chikwangue' is un"
+   },
+   {
+    "f": "Chikwangue-_Traditional_African_Food_prepared_in_Leaves.jpg",
     "w": 780,
     "h": 1040,
     "lic": "CC BY-SA 4.0",
@@ -346,367 +3665,1432 @@
     "desc": "This is an image with the theme \"Africa on the Move or Transport\" from: Democratic Republic of the Congo"
    },
    {
-    "f": "Local_Market_at_Kinshasa_full_of_Soap.jpg",
-    "w": 607,
-    "h": 1080,
-    "lic": "CC BY-SA 4.0",
-    "art": "",
-    "desc": ""
+    "f": "Tervueren._Musée_du_Congo_Belge._Préparation_de_la_chikwangue_-_Bereiding_der_chikwangue_-_Preparation_of_the_chikwangue,_GP069610.jpg",
+    "w": 1619,
+    "h": 2380,
+    "lic": "Public domain",
+    "art": "Unknown authorUnknown author",
+    "desc": "TitleTervueren. Musée du Congo Belge. Préparation de la chikwangue - Bereiding der chikwangue - Preparation of the chikwangueDate[date de publication inconnue]P"
    },
    {
-    "f": "Vegetable_Market_at_Kinshasa,_DRC.jpg",
-    "w": 670,
-    "h": 813,
-    "lic": "CC BY-SA 4.0",
-    "art": "uploaded by Rahtilak123",
-    "desc": "Vegetable market at Kinshasa, DRC."
-   },
-   {
-    "f": "Local_Market_Part_21_at_Kinshasa,_DRC.jpg",
-    "w": 540,
-    "h": 1080,
-    "lic": "CC BY-SA 4.0",
-    "art": "",
-    "desc": ""
-   },
-   {
-    "f": "Local_Market_Part_18_at_Kinshasa,_DRC.jpg",
-    "w": 607,
-    "h": 1080,
-    "lic": "CC BY-SA 4.0",
-    "art": "Rahul Tilak",
-    "desc": "This is an image with the theme \"Africa on the Move or Transport\" from: Democratic Republic of the Congo"
-   },
-   {
-    "f": "Local_Market_Part_24_at_Kinshasa,_DRC.jpg",
-    "w": 810,
-    "h": 1080,
-    "lic": "CC BY-SA 4.0",
-    "art": "",
-    "desc": ""
-   },
-   {
-    "f": "Local_Market_Part_256_at_Kinshasa,_DRC.jpg",
-    "w": 809,
-    "h": 1080,
-    "lic": "CC BY-SA 4.0",
-    "art": "",
-    "desc": ""
-   },
-   {
-    "f": "Local_Market_Part_19_at_Kinshasa,_DRC.jpg",
-    "w": 607,
-    "h": 1080,
-    "lic": "CC BY-SA 4.0",
-    "art": "",
-    "desc": ""
+    "f": "Tervueren._Musée_du_Congo_Belge._Préparation_de_la_chikwangue_-_Berinding_der_chikwangue_-_Preparation_of_the_chikwangue_(02),_GP069589_(2).jpg",
+    "w": 2446,
+    "h": 1619,
+    "lic": "Public domain",
+    "art": "Unknown authorUnknown author",
+    "desc": "TitleTervueren. Musée du Congo Belge. Préparation de la chikwangue - Berinding der chikwangue - Preparation of the chikwangue [02]Date[date de publication incon"
    }
   ]
  },
- "rhubarb2-0": {
-  "q": "Rhubarb plant",
+ "chikwangue-1": {
+  "q": "Kwanga cassava",
   "c": [
    {
-    "f": "CSA-Rhubarb.jpg",
-    "w": 4470,
-    "h": 2580,
-    "lic": "Public domain",
-    "art": "Evan-Amos",
-    "desc": "A bundle of rhubarb, from an organic food co-op."
-   },
-   {
-    "f": "Rheum_rhabarbarum.2006-04-27.uellue.jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY-SA 3.0",
-    "art": "Dieter Weber (User:Uellue)",
-    "desc": "Rheum rhabarbarum leaves and shafts"
-   },
-   {
-    "f": "Rheum_rhabarbarum_sprouting_001.jpg",
-    "w": 1200,
-    "h": 1103,
-    "lic": "Public domain",
-    "art": "User:Amada44",
-    "desc": "sprouting rhubarb"
-   },
-   {
-    "f": "Rheum_rhabarbarum_sprouting_002.jpg",
-    "w": 2100,
-    "h": 1396,
-    "lic": "Public domain",
-    "art": "User:Amada44",
-    "desc": "sprouting rhubarb"
-   },
-   {
-    "f": "-2021-07-24_Rhubarb_plant_(Rheum_rhabarbarum),_Trimingham.JPG",
-    "w": 3981,
-    "h": 3267,
+    "f": "Cassava_Bread_-_cassava_cooked_in_leaf_wrap_(Kwanga,_Chikwangue).jpg",
+    "w": 924,
+    "h": 818,
     "lic": "CC BY-SA 4.0",
-    "art": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you",
-    "desc": "A Rhubarb plant (Rheum rhabarbarum) grown in a garden located in the village of Trimingham, Norfolk, England."
+    "art": "T.K. Naliaka",
+    "desc": "A stack of fully-cooked, leaf-wrapped packets as sold on the street, also with the leaves unwrapped to show the ready-to-eat cassava 'bread.' If kept in the coo"
    },
    {
-    "f": "-2021-07-20_Rhubarb_plant_(Rheum_rhabarbarum),_Trimingham.JPG",
-    "w": 5152,
-    "h": 3864,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you",
-    "desc": "A Rhubarb plant (Rheum rhabarbarum) grown in a garden located in the village of Trimingham, Norfolk, England."
+    "f": "Girl_selling_Cassava_Bread_(Kwanga)_in_Basankusu.jpg",
+    "w": 729,
+    "h": 1506,
+    "lic": "CC BY 3.0",
+    "art": "Francish7",
+    "desc": "A girl delivers 'kwanga' - Cassava bread - wrapped in banana leaves. Basankusu, DRC."
    },
    {
-    "f": "Rheum_rhabarbarum_01.JPG",
-    "w": 3456,
-    "h": 4608,
-    "lic": "CC BY-SA 3.0",
-    "art": "AfroBrazilian",
-    "desc": "Rheum rhabarbarum. Found in Latvia."
-   },
-   {
-    "f": "Caryophyllales_-_Rheum_rhabarbarum_-_2.jpg",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY-SA 4.0",
-    "art": "DenesFeri",
-    "desc": "Rhubarb (Rheum rhabarbarum) in Lónyaytelep, Transylvania."
-   },
-   {
-    "f": "Caryophyllales_-_Rheum_rhabarbarum_01.jpg",
-    "w": 1200,
-    "h": 1600,
-    "lic": "CC BY-SA 4.0",
-    "art": "DenesFeri",
-    "desc": "Young Rhubarb (Rheum rhabarbarum) in Lónyaytelep, Transylvania."
-   },
-   {
-    "f": "Rheum_rhabarbarum_15-p.bot-rheum.rhap-04.jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ayotte, Gilles, 1948-",
-    "desc": "Nom français : rhubarbe. Nom anglais : rhubarb. Portion d'inflorescence (fleurs) de rhubarbe."
-   },
-   {
-    "f": "Rheum_rhabarbarum_kz03.jpg",
-    "w": 3072,
-    "h": 4608,
-    "lic": "CC BY-SA 4.0",
-    "art": "Krzysztof Ziarnek, Kenraiz",
-    "desc": "Rheum rhabarbarum in the Botanischer Garten, Berlin-Dahlem"
-   },
-   {
-    "f": "Rheum_rhabarbarum_kz02.jpg",
-    "w": 3072,
-    "h": 4608,
-    "lic": "CC BY-SA 4.0",
-    "art": "Krzysztof Ziarnek, Kenraiz",
-    "desc": "Rheum rhabarbarum in the Botanischer Garten, Berlin-Dahlem"
-   }
-  ]
- },
- "rhubarb2-1": {
-  "q": "Forced rhubarb shed candlelight",
-  "c": []
- },
- "rhubarb2-2": {
-  "q": "Rheum rhabarbarum leaves",
-  "c": [
-   {
-    "f": "Rheum_rhabarbarum_Victoria_0zz.jpg",
-    "w": 3504,
-    "h": 2336,
-    "lic": "CC BY-SA 4.0",
-    "art": "Photo by David J. Stang",
-    "desc": "Location taken: Behnke Nurseries, Potomac MD USA. Names: Rheum rhabarbarum 'Victoria' Linnaeus, Da Huang, Pieplant, Rhubar Classification: Plantae &gt; Tracheop"
-   },
-   {
-    "f": "Rheum_rhabarbarum_Victoria_1zz.jpg",
-    "w": 3504,
-    "h": 2336,
-    "lic": "CC BY-SA 4.0",
-    "art": "Photo by David J. Stang",
-    "desc": "Location taken: Behnke Nurseries, Potomac MD USA. Names: Rheum rhabarbarum 'Victoria' Linnaeus, Da Huang, Pieplant, Rhubar Classification: Plantae &gt; Tracheop"
-   },
-   {
-    "f": "Rheum_rhabarbarum_(34165728511).jpg",
-    "w": 2695,
-    "h": 3593,
-    "lic": "CC BY 2.0",
-    "art": "Luc.T from Buggenhout, België",
-    "desc": "Rabarber komt oorspronkelijk uit de Aziatische steppen en was vroeger alleen bekend als geneesmiddel: uit de wortel wordt een sterk purgeermiddel gewonnen. De b"
-   },
-   {
-    "f": "Caryophyllales_-_Rheum_rhabarbarum_3_-_2011.05.09.jpg",
-    "w": 1200,
-    "h": 1600,
-    "lic": "CC BY-SA 4.0",
-    "art": "DenesFeri",
-    "desc": "Rhubarb (Rheum rhabarbarum) leaves in my garden in Lónyaytelep, Transylvania."
-   },
-   {
-    "f": "Caryophyllales_-_Rheum_rhabarbarum_2_-_2011.05.09.jpg",
-    "w": 1200,
-    "h": 1600,
-    "lic": "CC BY-SA 4.0",
-    "art": "DenesFeri",
-    "desc": "Rhubarb (Rheum rhabarbarum) leaves in my garden in Lónyaytelep, Transylvania."
-   },
-   {
-    "f": "Rheum_rhabarbarum.2006-04-27.uellue.jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY-SA 3.0",
-    "art": "Dieter Weber (User:Uellue)",
-    "desc": "Rheum rhabarbarum leaves and shafts"
-   },
-   {
-    "f": "Rhubarb_-_Rheum_rhabarbarum.jpg",
-    "w": 2304,
-    "h": 3456,
-    "lic": "CC BY-SA 3.0",
-    "art": "Blue Elf",
-    "desc": "Rhubarb - Rheum rhabarbarum - in autumn"
-   },
-   {
-    "f": "Green_leaf_of_young_Rheum_rhabarbarum.jpg",
-    "w": 1279,
-    "h": 959,
-    "lic": "CC BY 2.0",
-    "art": "Andrew from Sheffield, UK",
-    "desc": "Rheum rhabarbarum - Rhubarb"
-   },
-   {
-    "f": "Rheum_rhabarbarum_-_rhubarb_-_53588614846.jpg",
-    "w": 3000,
-    "h": 4000,
-    "lic": "CC BY-SA 2.0",
-    "art": "Matt Lavin",
-    "desc": "Rhubarb left to produce fruiting stems along West Arthur Street, Bozeman, Gallatin County, Montana. Leafy stems stood over 1.5 m tall, which likely diminished t"
-   },
-   {
-    "f": "Rheum_rhabarbarum_-_rhubarb.jpg",
+    "f": "Kikwanga_(chikwangue)_à_la_façon_de_la_RDC_mais_sans_sauce_et_coupé.jpg",
     "w": 4000,
     "h": 3000,
-    "lic": "CC BY-SA 2.0",
-    "art": "Matt Lavin",
-    "desc": "Rhubarb left to produce fruiting stems along West Arthur Street, Bozeman, Gallatin County, Montana. Leafy stems stood over 1.5 m tall, which likely diminished t"
+    "lic": "CC BY-SA 4.0",
+    "art": "Lyokoï",
+    "desc": "Baton de kikwanga (chikwangue) coupé en morceau et sans sauce."
    },
    {
-    "f": "Rheum_rhabarbarum_-_rhubarb_-_53588823393.jpg",
-    "w": 3000,
-    "h": 4000,
-    "lic": "CC BY-SA 2.0",
-    "art": "Matt Lavin",
-    "desc": "Rhubarb left to produce fruiting stems along West Arthur Street, Bozeman, Gallatin County, Montana. Leafy stems stood over 1.5 m tall, which likely diminished t"
+    "f": "Kwanga.jpg",
+    "w": 4596,
+    "h": 3070,
+    "lic": "CC BY-SA 4.0",
+    "art": "OussamaHamama",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
    },
    {
-    "f": "Rheum_rhabarbarum_-_rhubarb_-_53588934604.jpg",
-    "w": 3000,
-    "h": 4000,
-    "lic": "CC BY-SA 2.0",
-    "art": "Matt Lavin",
-    "desc": "Rhubarb left to produce fruiting stems along West Arthur Street, Bozeman, Gallatin County, Montana. Leafy stems stood over 1.5 m tall, which likely diminished t"
+    "f": "Cassava_flour_-_making_dough_in_mortar.jpg",
+    "w": 827,
+    "h": 720,
+    "lic": "CC BY-SA 4.0",
+    "art": "T.K. Naliaka",
+    "desc": "Using a wood mortar loaded with dry, fermented cassava flour blended with water and pounded with a pestle to form a dough to be used in the chikwangue (cassava "
+   },
+   {
+    "f": "Chikwangue_-_cooked_cassava,_showing_detail_of_popular_leaves_for_wrapping.jpg",
+    "w": 888,
+    "h": 732,
+    "lic": "CC BY-SA 4.0",
+    "art": "T.K. Naliaka",
+    "desc": "A cooked chikwangue, purchased from a Congo street vendor. Chikwangue is a popular starchy food from a recipe for cooking a roll of cassava dough (oftentimes ca"
+   },
+   {
+    "f": "Cassava_flour_-_rolling_dough.jpg",
+    "w": 962,
+    "h": 729,
+    "lic": "CC BY-SA 4.0",
+    "art": "T.K. Naliaka",
+    "desc": "Cassava flour wetted and pounded in a mortar, partially cooked, then kneaded together with a portion of uncooked dough is now formed into rolls that will be wra"
+   },
+   {
+    "f": "Cassava_flour_-_roll_of_dough_on_leaf_wrap.jpg",
+    "w": 921,
+    "h": 720,
+    "lic": "CC BY-SA 4.0",
+    "art": "T.K. Naliaka",
+    "desc": "Cassava flour with added water and pounded in a mortar, partially cooked, then kneaded together with a portion of uncooked dough is now formed into rolls that w"
+   },
+   {
+    "f": "Kwanga-chikwangue.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "OussamaHamama",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Haumania_liebrechtsiana_-_leaves_used_to_wrap_cassava_dough_for_chikwangue.jpg",
+    "w": 888,
+    "h": 720,
+    "lic": "CC BY-SA 4.0",
+    "art": "T.K. Naliaka",
+    "desc": "Cooked almost hermetically sealed inside a layered leaf wrap of leaves called 'nzomfi' in Kikongo, a roll of cassava 'bread' or 'roll' called 'chikwangue' is un"
+   },
+   {
+    "f": "Kuanga.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC0",
+    "art": "Edsonasante",
+    "desc": "Chikwangue (kwanga), a traditional Congolese food made from fermented cassava, commonly consumed in the Democratic Republic of the Congo."
+   },
+   {
+    "f": "Tchikwange.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC0",
+    "art": "Edsonasante",
+    "desc": "Chikwangue (kwanga), a traditional Congolese food made from fermented cassava, commonly consumed in the Democratic Republic of the Congo."
    }
   ]
  },
- "rhubarb2-3": {
-  "q": "Wakefield cathedral",
+ "chikwangue-2": {
+  "q": "Brazzaville",
   "c": [
    {
-    "f": "Wakefield_Cathedral_Choir,_West_Yorkshire,_UK_-_Diliff.jpg",
-    "w": 7940,
-    "h": 5614,
-    "lic": "CC BY-SA 3.0",
-    "art": "Diliff",
-    "desc": "The choir of Wakefield Cathedral in West Yorkshire, England."
-   },
-   {
-    "f": "Wakefield_Cathedral_Nave_2,_West_Yorkshire,_UK_-_Diliff.jpg",
-    "w": 8001,
-    "h": 5610,
-    "lic": "CC BY-SA 3.0",
-    "art": "Diliff",
-    "desc": "The nave of Wakefield Cathedral looking west in West Yorkshire, England."
-   },
-   {
-    "f": "Wakefield_Cathedral_Rood_Screen,_West_Yorkshire,_UK_-_Diliff.jpg",
-    "w": 9886,
-    "h": 7034,
-    "lic": "CC BY-SA 3.0",
-    "art": "Diliff",
-    "desc": "The front of the nave and rood screen of Wakefield Cathedral looking east in West Yorkshire, England."
-   },
-   {
-    "f": "Wakefield_Cathedral_(8th_December_2020)_017.jpg",
-    "w": 3864,
-    "h": 5152,
+    "f": "Brazzaville_la_verte_depuis_45km.jpg",
+    "w": 1080,
+    "h": 810,
     "lic": "CC BY-SA 4.0",
-    "art": "Mtaylor848",
-    "desc": "Wakefield Cathedral, Wakefield, West Yorkshire. Taken on the afternoon of Tuesday the 8th of December 2020."
+    "art": "Beauté verte",
+    "desc": "Brazzaville la verte"
    },
    {
-    "f": "Wakefield_Cathedral_(8th_December_2020)_004.jpg",
-    "w": 3864,
-    "h": 5152,
+    "f": "Rotaract_club_Brazzaville_32.jpg",
+    "w": 2560,
+    "h": 1706,
+    "lic": "CC0",
+    "art": "Africany",
+    "desc": "Action d'arbre de Noël"
+   },
+   {
+    "f": "Mission_catholique_de_Brazzaville-Le_transport_des_bois_à_la_Mission_de_la_Sainte-Famille-Congo_Français.jpg",
+    "w": 1612,
+    "h": 1039,
+    "lic": "Public domain",
+    "art": "Unknown authorUnknown author",
+    "desc": "* Mission catholique de Brazzaville. Le transport des bois à la Mission de la Sainte-Famille. Haut Oubanghi. pas de mention d'auteur, d'éditeur ou de date Congo"
+   },
+   {
+    "f": "Quartier_OCH.jpg",
+    "w": 4000,
+    "h": 2250,
     "lic": "CC BY-SA 4.0",
-    "art": "Mtaylor848",
-    "desc": "Wakefield Cathedral, Wakefield, West Yorkshire. Taken on the afternoon of Tuesday the 8th of December 2020."
+    "art": "Prével EPOTA",
+    "desc": "This is an image with the theme \"Home + Habitat in Africa\" from:"
    },
    {
-    "f": "Wakefield_Cathedral_-_5534865109.jpg",
-    "w": 2399,
-    "h": 1599,
+    "f": "Accueil_gouverneur_general_brazzaville_1936.jpg",
+    "w": 861,
+    "h": 1785,
+    "lic": "CC BY-SA 4.0",
+    "art": "Willyle45",
+    "desc": "Accueil du gouverneur général de l'AEF (à gauche) à Brazzaville en 1936. Emile est à droite sur la photo"
+   },
+   {
+    "f": "Poto-Poto_(arrondissement_3),_Brazzaville_(municipality),_Brazzaville_(department),_Congo-Brazzaville_(CAPELLA_C09_SP_GEO_HH_20241122001705_20241122001731).png",
+    "w": 2271,
+    "h": 2255,
+    "lic": "CC BY 4.0",
+    "art": "Capella Space",
+    "desc": "Poto-Poto (arrondissement 3), Brazzaville (municipality), Brazzaville (department), Congo-Brazzaville"
+   },
+   {
+    "f": "Poto-Poto_(arrondissement_3),_Brazzaville_(municipality),_Brazzaville_(department),_Congo-Brazzaville_(CAPELLA_C09_SP_GEO_HH_20241122001705_20241122001731).tiff",
+    "w": 45421,
+    "h": 45110,
+    "lic": "CC BY 4.0",
+    "art": "Capella Space",
+    "desc": "Poto-Poto (arrondissement 3), Brazzaville (municipality), Brazzaville (department), Congo-Brazzaville"
+   },
+   {
+    "f": "Brazzaville_(50637).jpg",
+    "w": 3968,
+    "h": 2976,
+    "lic": "CC BY-SA 4.0",
+    "art": "Detsed1",
+    "desc": "Brazzaville aéroport pancarte de bienvenue"
+   },
+   {
+    "f": "Les_endroits_publics_de_Brazzaville,_République_du_Congo_23.jpg",
+    "w": 1600,
+    "h": 1204,
+    "lic": "CC0",
+    "art": "Africany",
+    "desc": "Brazzaville capitale politique de la République du Congo."
+   },
+   {
+    "f": "Poste_Brazzaville.jpg",
+    "w": 3840,
+    "h": 2160,
+    "lic": "CC BY-SA 4.0",
+    "art": "Alacoolwiki",
+    "desc": "La Poste de Brazzaville en fin de journée"
+   },
+   {
+    "f": "Les_endroits_publics_de_Brazzaville,_République_du_Congo_22.jpg",
+    "w": 1600,
+    "h": 1204,
+    "lic": "CC0",
+    "art": "Africany",
+    "desc": "Brazzaville capitale politique de la République du Congo."
+   },
+   {
+    "f": "Kinshasa_2.jpg",
+    "w": 2976,
+    "h": 3968,
+    "lic": "CC BY-SA 4.0",
+    "art": "Detsed1",
+    "desc": "Kinshasa vu depuis l'autre rive, Brazzaville"
+   }
+  ]
+ },
+ "nyamachoma-0": {
+  "q": "Nyama choma",
+  "c": [
+   {
+    "f": "Nyama_choma_barbeque.jpg",
+    "w": 3984,
+    "h": 2656,
+    "lic": "CC0",
+    "art": "safaritravelplus",
+    "desc": "Nyama choma."
+   },
+   {
+    "f": "Nyama_choma_-_Chapati.JPG",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Shiku Ngigi",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Nyama_Choma_at_Coco_Beach..jpg",
+    "w": 638,
+    "h": 639,
+    "lic": "CC BY-SA 4.0",
+    "art": "Zizounyc",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Nyama_choma_Festival.jpg",
+    "w": 720,
+    "h": 960,
+    "lic": "CC BY-SA 4.0",
+    "art": "Frank R. Mwasalukwa",
+    "desc": "This is an image from"
+   },
+   {
+    "f": "Nyama_Choma_(BBQ_the_Kenyan_way).jpg",
+    "w": 2592,
+    "h": 1286,
+    "lic": "CC BY-SA 4.0",
+    "art": "Shyqo",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Jay_nyama_Choma.jpg",
+    "w": 5184,
+    "h": 3168,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jayquins",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Nyama_choma_in_nairobi_kenya.jpg",
+    "w": 3456,
+    "h": 2304,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kengitau254",
+    "desc": "Nyama choma, a popular Kenya term used to refer to grilled meat. photo by ken gitau"
+   },
+   {
+    "f": "Nyama_choma_during_a_christmas_past_9.JPG",
+    "w": 4320,
+    "h": 3240,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ahero dala",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Nyama_choma_during_a_christmas_past_7.JPG",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ahero dala",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Nyama_Choma.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Samuel Kiongo",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Nyama_choma.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nmitei",
+    "desc": "This is an image of \"African people at work\" from"
+   },
+   {
+    "f": "Barbecue_kenya.jpg",
+    "w": 3984,
+    "h": 2656,
+    "lic": "CC0",
+    "art": "safaritravelplus",
+    "desc": "A barbecue being prepared in ongata rongai, Kenya"
+   }
+  ]
+ },
+ "nyamachoma-1": {
+  "q": "Nairobi skyline",
+  "c": [
+   {
+    "f": "Buffalo_Nairobi_Skyline_Savannah_Kenya_May19_R1600769.jpg",
+    "w": 5202,
+    "h": 3468,
+    "lic": "CC BY-SA 4.0",
+    "art": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl",
+    "desc": "Buffalo and Nairobi skyline, Nairobi National Park, Kenya"
+   },
+   {
+    "f": "Male_maasai_Ostrich_facing_the_Nairobi_Skyline_from_the_Nairobi_National_park.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY 4.0",
+    "art": "Shadychiri",
+    "desc": "Male Maasai Ostrich facing the Nairobi Skyline from the Nairobi National park"
+   },
+   {
+    "f": "Skyline_of_Nairobi_06.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY 4.0",
+    "art": "Cynthia Omondi",
+    "desc": "An elevated panoramic view of Nairobi, Kenya, taken from the rooftop helipad of the Kenyatta International Convention Centre (KICC)."
+   },
+   {
+    "f": "Skyline_of_Nairobi_08.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY 4.0",
+    "art": "Cynthia Omondi",
+    "desc": "An elevated panoramic view of Nairobi, Kenya, taken from the rooftop helipad of the Kenyatta International Convention Centre (KICC)."
+   },
+   {
+    "f": "Skyline_of_Nairobi_05.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY 4.0",
+    "art": "Cynthia Omondi",
+    "desc": "An elevated panoramic view of Nairobi, Kenya, taken from the rooftop helipad of the Kenyatta International Convention Centre (KICC)."
+   },
+   {
+    "f": "Nairobi_Skyline_Savannah_Kenya_May19_R1600687.jpg",
+    "w": 5314,
+    "h": 2989,
+    "lic": "CC BY-SA 4.0",
+    "art": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl",
+    "desc": "Nairboi skyline from the savannah of Nairobi National Park, Kenya"
+   },
+   {
+    "f": "A_clash_of_worlds_-_Nairobi_skyline_from_the_Nairobi_National_park.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY 4.0",
+    "art": "Shadychiri",
+    "desc": "a clash of worlds - Nairobi skyline from the Nairobi National park"
+   },
+   {
+    "f": "Skyline_of_Nairobi_07.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY 4.0",
+    "art": "Cynthia Omondi",
+    "desc": "An elevated panoramic view of Nairobi, Kenya, taken from the rooftop helipad of the Kenyatta International Convention Centre (KICC)."
+   },
+   {
+    "f": "Skyline_of_Nairobi_03.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY 4.0",
+    "art": "Cynthia Omondi",
+    "desc": "An elevated panoramic view of Nairobi, Kenya, taken from the rooftop helipad of the Kenyatta International Convention Centre (KICC)."
+   },
+   {
+    "f": "Skyline_of_Nairobi_02.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY 4.0",
+    "art": "Cynthia Omondi",
+    "desc": "An elevated panoramic view of Nairobi, Kenya, taken from the rooftop helipad of the Kenyatta International Convention Centre (KICC)."
+   },
+   {
+    "f": "Skyline_of_Nairobi_04.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY 4.0",
+    "art": "Cynthia Omondi",
+    "desc": "An elevated panoramic view of Nairobi, Kenya, taken from the rooftop helipad of the Kenyatta International Convention Centre (KICC)."
+   },
+   {
+    "f": "Skyline_of_Nairobi_01.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY 4.0",
+    "art": "Cynthia Omondi",
+    "desc": "An elevated panoramic view of Nairobi, Kenya, taken from the rooftop helipad of the Kenyatta International Convention Centre (KICC)."
+   }
+  ]
+ },
+ "nyamachoma-2": {
+  "q": "Kachumbari",
+  "c": [
+   {
+    "f": "Kachumbari.jpg",
+    "w": 1024,
+    "h": 768,
     "lic": "CC BY-SA 2.0",
-    "art": "Tony oldroyd",
-    "desc": "The Cathedral has the tallest Cathedral spire in Yorkshire, and is the tallest building in the City of Wakefield. The cathedral we see today is the work of thre"
+    "art": "Charles Haynes",
+    "desc": "Kachumbari is a fresh tomato and onion salad dish in East and Southern African cuisine. It is an uncooked salad dish consisting of chopped tomatoes, onions, and"
    },
    {
-    "f": "Wakefield_Cathedral_(8th_December_2020)_022.jpg",
-    "w": 5152,
-    "h": 3864,
+    "f": "East_African_Garnish_Kachumbari.jpg",
+    "w": 2400,
+    "h": 1600,
+    "lic": "CC0",
+    "art": "safaritravelplus",
+    "desc": "Kachumbari is a fresh tomato and onion garnish prepared in East and Southern African cuisine. Its made of uncooked salad consisting of chopped tomatoes, onions,"
+   },
+   {
+    "f": "Tomato-onion_salad_in_Ankara.jpg",
+    "w": 2560,
+    "h": 1920,
     "lic": "CC BY-SA 4.0",
-    "art": "Mtaylor848",
-    "desc": "Wakefield Cathedral, Wakefield, West Yorkshire. Taken on the afternoon of Tuesday the 8th of December 2020."
+    "art": "E4024",
+    "desc": "Tomato-onion salad in Turkey."
    },
    {
-    "f": "Wakefield_Cathedral_(3rd_December_2022)_019.jpg",
-    "w": 3864,
-    "h": 5152,
+    "f": "Tomato-onion_salad.jpg",
+    "w": 2560,
+    "h": 1920,
     "lic": "CC BY-SA 4.0",
-    "art": "Mtaylor848",
-    "desc": "Wakefield Cathedral, Wakefield, West Yorkshire. Taken on the the afternoon of Saturday the 3rd December 2022."
+    "art": "E4024",
+    "desc": "A simple salad with tomato, onions and coriander."
    },
    {
-    "f": "Wakefield_Cathedral_(5th_August_2023)_026.jpg",
-    "w": 3864,
-    "h": 5152,
+    "f": "Tomato_onion_salad.jpg",
+    "w": 1280,
+    "h": 718,
     "lic": "CC BY-SA 4.0",
-    "art": "Mtaylor848",
-    "desc": "Wakefield Cathedral, Wakefield, West Yorkshire. Taken on the afternoon of Saturday the 5th August 2023."
+    "art": "Fatimahope",
+    "desc": "Tomato onion salad"
    },
    {
-    "f": "Wakefield_Cathedral_-_33207267228.jpg",
+    "f": "The_\"Kachumbari\".jpg",
+    "w": 4128,
+    "h": 2322,
+    "lic": "CC BY-SA 4.0",
+    "art": "Masaichris",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Kachumbari_Mix.JPG",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Shiku Ngigi",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Kachumbari_ya_Pilau.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kerigo",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Corn_Meal_02.jpg",
+    "w": 3048,
+    "h": 4064,
+    "lic": "CC BY-SA 4.0",
+    "art": "Coolbrizzy",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Fried_Tilapia,_Ugali,_Sukuma_Wiki_and_Kachumbari_(From_Kisumu).JPG",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Napendakukula",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Corn_Meal_01.jpg",
+    "w": 3048,
+    "h": 4064,
+    "lic": "CC BY-SA 4.0",
+    "art": "Coolbrizzy",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Weka_nyanya.jpg",
+    "w": 1920,
+    "h": 3412,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dru Msanii",
+    "desc": "This is an image with the theme \"Rites and Rituals\" from:"
+   }
+  ]
+ },
+ "pilau-0": {
+  "q": "Pilau Zanzibar",
+  "c": [
+   {
+    "f": "Ark_is_docking_from_Bagamoyo_Tanzania.jpg",
+    "w": 4864,
+    "h": 2736,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sarumakame",
+    "desc": "This is an image of \"African people at work\" from"
+   }
+  ]
+ },
+ "pilau-1": {
+  "q": "Stone Town Zanzibar",
+  "c": [
+   {
+    "f": "Sail_Boat_Sunset_Stone_Town_Zanzibar_Oct26_OM3_1123.jpg",
+    "w": 4083,
+    "h": 3062,
+    "lic": "CC BY-SA 4.0",
+    "art": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl",
+    "desc": "Fishing boat sailing past the setting sun, Stone Town harbour, Unguja Urban West, Zanzibar"
+   },
+   {
+    "f": "Zanzibar_1_Ferry_Stone_Town_Harbour_Oct26_OM3_1114.jpg",
+    "w": 3450,
+    "h": 1380,
+    "lic": "CC BY-SA 4.0",
+    "art": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl",
+    "desc": "Zanzibar 1, IMO 9862243, Zan Fast Ferries, arriving at Stone Town harbour, Zanzibar"
+   },
+   {
+    "f": "Azam_Sea_Link_2_Ferry_Stone_Town_Oct26_OM3_1121.jpg",
+    "w": 4929,
+    "h": 2773,
+    "lic": "CC BY-SA 4.0",
+    "art": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl",
+    "desc": "Azam Sea Link 2 ferry anchored off Stone Town harbour, Zanzibar"
+   },
+   {
+    "f": "Beach_Stone_Town_Zanzibar_Oct26_A7CR_14408.jpg",
+    "w": 8653,
+    "h": 5769,
+    "lic": "CC BY-SA 4.0",
+    "art": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl",
+    "desc": "Beach with boats and people swimming, Stone Town harbour, Zanzibar"
+   },
+   {
+    "f": "Narrow_Street_Stone_Town_Zanzibar_Oct26_A7CR_14422.jpg",
+    "w": 5965,
+    "h": 8948,
+    "lic": "CC BY-SA 4.0",
+    "art": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl",
+    "desc": "Kenyatta Road, Balcony House restaurant on the right. Stone Town, Zanzibar"
+   },
+   {
+    "f": "Narrow_Street_Stone_Town_Zanzibar_Oct26_A7CR_14404.jpg",
+    "w": 5346,
+    "h": 9504,
+    "lic": "CC BY-SA 4.0",
+    "art": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl",
+    "desc": "Narrow street, Stone Town, Zanzibar"
+   },
+   {
+    "f": "Cat_Sitting_Street_Stone_Town_Zanzibar_Oct26_A7CR_14664.jpg",
+    "w": 7443,
+    "h": 4652,
+    "lic": "CC BY-SA 4.0",
+    "art": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl",
+    "desc": "Domestic cat (Felis catus) lying in a street in Stone Town, Zanzibar"
+   },
+   {
+    "f": "Puerto_de_Stone_Town,_Zanzíbar,_Tanzania,_2024-05-31,_DD_03.jpg",
+    "w": 8688,
+    "h": 2230,
+    "lic": "CC BY-SA 4.0",
+    "art": "Diego Delso",
+    "desc": "Harbour of Stone Town, Zanzibar, Tanzania"
+   },
+   {
+    "f": "Puerto_de_Stone_Town,_Zanzíbar,_Tanzania,_2024-05-31,_DD_01.jpg",
+    "w": 8533,
+    "h": 2991,
+    "lic": "CC BY-SA 4.0",
+    "art": "Diego Delso",
+    "desc": "Harbour of Stone Town, Zanzibar, Tanzania"
+   },
+   {
+    "f": "Puerto_de_Stone_Town,_Zanzíbar,_Tanzania,_2024-05-31,_DD_02.jpg",
+    "w": 8564,
+    "h": 3083,
+    "lic": "CC BY-SA 4.0",
+    "art": "Diego Delso",
+    "desc": "Harbour of Stone Town, Zanzibar, Tanzania"
+   },
+   {
+    "f": "Tembo_Hotel_Stone_Town_Zanzibar_Oct26_A7CR_14409.jpg",
+    "w": 8359,
+    "h": 5845,
+    "lic": "CC BY-SA 4.0",
+    "art": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl",
+    "desc": "Facade, Tembo Hotel, Stone Town, Zanzibar"
+   },
+   {
+    "f": "Fuerte_Viejo,_Stone_Town,_Zanzíbar,_Tanzania,_2024-05-31,_DD_32.jpg",
+    "w": 7164,
+    "h": 5647,
+    "lic": "CC BY-SA 4.0",
+    "art": "Diego Delso",
+    "desc": "Old Fort, Stone Town, Zanzibar, Tanzania"
+   }
+  ]
+ },
+ "pilau-2": {
+  "q": "Zanzibar spices",
+  "c": [
+   {
+    "f": "2024-06-15_Zanzibar_spices_092025526.jpg",
+    "w": 3337,
+    "h": 2225,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bärbel Miemietz",
+    "desc": "Lipstick tree (Bixa orellana) with fruits in a spice farm on the island of Zanzibar"
+   },
+   {
+    "f": "Makunduchi,_Zanzibar.jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC BY 2.0",
+    "art": "Oleg",
+    "desc": "Beach in Makunduchi — in the Unguja Central South Region of Unguja island (Zanzibar Island)."
+   },
+   {
+    "f": "2024-06-15_Zanzibar_spices_0334.JPG",
+    "w": 1904,
+    "h": 1269,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bärbel Miemietz",
+    "desc": "Annatto-fruits of Annatto (Bixa orellana) in a spice farm on the island of Zanzibar"
+   },
+   {
+    "f": "2024-06-15_Zanzibar_spices_0459.JPG",
+    "w": 5385,
+    "h": 3590,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bärbel Miemietz",
+    "desc": "Clove fruits (Syzygium aromaticum) at a spice farm on the island of Zanzibar"
+   },
+   {
+    "f": "2024-06-15_Zanzibar_Spices_105008798.jpg",
+    "w": 2299,
+    "h": 1533,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bärbel Miemietz",
+    "desc": "Freshly picked and peeled fruit of the nutmeg tree (myristica fragrans) with seed coat (‘mace’) at a spice farm on the island of Zanzibar"
+   },
+   {
+    "f": "2024-06-15_Zanzibar_spices_0336.JPG",
+    "w": 5684,
+    "h": 3790,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bärbel Miemietz",
+    "desc": "Lipstick tree fruits (Bixa orellana) in a spice farm on the island of Zanzibar"
+   },
+   {
+    "f": "2024-06-15_Zanzibar_Spices_105020547.jpg",
+    "w": 3088,
+    "h": 2058,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bärbel Miemietz",
+    "desc": "Fruits at myristica fragrans at a spice farm on the island of Zanzibar"
+   },
+   {
+    "f": "2024-06-15_Zanzibar_spices_0460.JPG",
+    "w": 5268,
+    "h": 3512,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bärbel Miemietz",
+    "desc": "Clove fruits (syzygium aromaticum) at a spice farm on the island of Zanzibar"
+   },
+   {
+    "f": "2024-06-15_Zanzibar_Spices_0431.JPG",
+    "w": 5481,
+    "h": 3649,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bärbel Miemietz",
+    "desc": "Cinnamon tree with scraped bark at a spice farm on the island of Zanzibar"
+   },
+   {
+    "f": "2024-06-15_Zanzibar_spices_091426828.jpg",
+    "w": 3255,
+    "h": 2170,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bärbel Miemietz",
+    "desc": "Opened fruit of the Lipstick tree (Bixa orellana) in a spice farm on the island of Zanzibar"
+   },
+   {
+    "f": "Cloves-penang-zanzibar.png",
+    "w": 1699,
+    "h": 2472,
+    "lic": "Public domain",
+    "art": "McCormick and company",
+    "desc": "Describes cloves of Zanzibar and Penang with flowers."
+   },
+   {
+    "f": "2024-06-15_Zanzibar_spices_0331.JPG",
+    "w": 5317,
+    "h": 3545,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bärbel Miemietz",
+    "desc": "Flowers and fruits of Lipstick tree (Bixa orellana) in a spice farm on the island of Zanzibar"
+   }
+  ]
+ },
+ "mandazi-0": {
+  "q": "Mandazi",
+  "c": [
+   {
+    "f": "Mandazi_Production.JPG",
+    "w": 4288,
+    "h": 2848,
+    "lic": "CC BY-SA 4.0",
+    "art": "SkyJumperNr1",
+    "desc": "Describes the production of Mandazi, a typical Swahili meal."
+   },
+   {
+    "f": "Mandazi.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 2.0",
+    "art": "neajjean",
+    "desc": "Mandazi (also known as maandazi, mahamri, or mamri) is a form of fried bread that originated in Eastern Africa in the Swahili coastal areas of Kenya and Tanzani"
+   },
+   {
+    "f": "Tea_and_mandazi.jpg",
+    "w": 1536,
+    "h": 2048,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kengee8",
+    "desc": "tea and mandazi in kenya"
+   },
+   {
+    "f": "Andazi.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 3.0",
+    "art": "Orrling",
+    "desc": "Back to Lake Tanganyika. Fresh mandazi (plural; singular: andazi). You're most lucky and happy when you get them hot!"
+   },
+   {
+    "f": "Woman_frying_bofrots_001.jpg",
+    "w": 6016,
+    "h": 4012,
+    "lic": "CC BY-SA 4.0",
+    "art": "Creative Gurus",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "MANDAZI_UGANDAN_BREAKFAST_SNACK.jpg",
+    "w": 3456,
+    "h": 4608,
+    "lic": "CC0",
+    "art": "Rebeccananonof",
+    "desc": "MANDAZISPLITINTOTWO"
+   },
+   {
+    "f": "2013_07_11_Ramadan_H.jpg_(9268731784).jpg",
+    "w": 5146,
+    "h": 3431,
+    "lic": "CC0",
+    "art": "AMISOM Public Information",
+    "desc": "A young woman cooks samosas on a small stove at a market in Mogadishu, Somalia, during the holy month of Ramadan on July 11. AU UN IST PHOTO / ILYAS A. ABUKAR"
+   },
+   {
+    "f": "She_runs_a_\"provision_store\".jpg",
+    "w": 6016,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Onyemaechi Kester Kanayo",
+    "desc": "This is an image of \"African people at work\" from"
+   },
+   {
+    "f": "2013_07_11_Ramadan_H.jpg_(9268731784)_(cropped).jpg",
+    "w": 1258,
+    "h": 846,
+    "lic": "CC0",
+    "art": "AMISOM Public Information",
+    "desc": "A young woman cooks samosas on a small stove at a market in Mogadishu, Somalia, during the holy month of Ramadan on July 11. AU UN IST PHOTO / ILYAS A. ABUKAR"
+   },
+   {
+    "f": "Mandazis.jpg",
+    "w": 1200,
+    "h": 1600,
+    "lic": "CC BY-SA 4.0",
+    "art": "@sadq70",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Kenyan_breakfast.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC0",
+    "art": "Roxanne.heston",
+    "desc": "Mahamri/mandazi (Swahili doughnuts) served with roasted groundnuts (peanuts), tubers, white bread, chai in Kisumu, Kenya"
+   },
+   {
+    "f": "Kenyan_breakfast_2.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC0",
+    "art": "Roxanne.heston",
+    "desc": "Mahamri/mandazi (Swahili doughnuts) served with miagna (cassava), cooked chickpeas and lentils, and chai"
+   }
+  ]
+ },
+ "mandazi-1": {
+  "q": "Mombasa Old Town",
+  "c": [
+   {
+    "f": "Entering_the_old_town,_Mombasa.jpg",
+    "w": 800,
+    "h": 600,
+    "lic": "CC BY-SA 2.0",
+    "art": "Shiraz Chakera",
+    "desc": "Entering the old town, Mombasa"
+   },
+   {
+    "f": "Mombasa_Old_Town_map.jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mohanaaman",
+    "desc": "This is an image with the theme \"Play\" from: Kenya"
+   },
+   {
+    "f": "Mombasa_Old_Town_Map.jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mohanaaman",
+    "desc": "This is an image with the theme \"Play\" from: Kenya"
+   },
+   {
+    "f": "Mombasa_Old_Town_Map_02.jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mohanaaman",
+    "desc": "This is an image with the theme \"Play\" from: Kenya"
+   },
+   {
+    "f": "Mombasa_old_town_1.JPG",
+    "w": 1800,
+    "h": 2400,
+    "lic": "CC BY-SA 3.0",
+    "art": "Daryona",
+    "desc": "Mombasa old town, Kenya"
+   },
+   {
+    "f": "Mombasa_old_town_view.JPG",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 3.0",
+    "art": "FredD",
+    "desc": "A view of Mombasa old town, Kenya."
+   },
+   {
+    "f": "Mombasa_old_Town_Building.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mutisya Maingi",
+    "desc": "This is an image from"
+   },
+   {
+    "f": "Mombasa_old_town_3.JPG",
+    "w": 1800,
+    "h": 2400,
+    "lic": "CC BY-SA 3.0",
+    "art": "Daryona",
+    "desc": "Mombasa old town, Kenya"
+   },
+   {
+    "f": "Old_Town,_Mombasa,_Kenya.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mutisya Maingi",
+    "desc": "This is an image from"
+   },
+   {
+    "f": "Burda_Recitation_at_Mombasa_Old_Town.jpg",
+    "w": 4080,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mwendwa.andrew",
+    "desc": "Join us in the heart of Old Town Mombasa for a soulful recitation of the Burda, a timeless ode of praise for the Prophet Muhammad (peace be upon him). Immerse y"
+   },
+   {
+    "f": "Mombasa_old_town_2.JPG",
+    "w": 2400,
+    "h": 1799,
+    "lic": "CC BY-SA 3.0",
+    "art": "Daryona",
+    "desc": "Mombasa old town, Kenya"
+   },
+   {
+    "f": "Views_from_Fort_Jesus,_2025_(12).jpg",
+    "w": 6016,
+    "h": 4016,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bahnfrend",
+    "desc": "View from Fort Jesus, Mombasa, Kenya, towards the Old Town"
+   }
+  ]
+ },
+ "mandazi-2": {
+  "q": "Chai Kenya",
+  "c": [
+   {
+    "f": "The_Kenyan_Chai.jpg",
+    "w": 1414,
+    "h": 1919,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mikkilynx",
+    "desc": "The chai is very common in Kenyan homes, it is served almost any time of the day."
+   },
+   {
+    "f": "Kenyan_chai.jpg",
+    "w": 1200,
+    "h": 1600,
+    "lic": "CC BY-SA 4.0",
+    "art": "RookMicah",
+    "desc": "This is an image with the theme \"Rites and Rituals\" from:"
+   },
+   {
+    "f": "Professor_Jonathan_Chai-Pwani_University.jpg",
+    "w": 5568,
+    "h": 3578,
+    "lic": "CC BY-SA 4.0",
+    "art": "Queen Asali",
+    "desc": "Professor Jonathan Chai from Pwani University speaking during the launch of A+F 2025 campaign in Kenya"
+   },
+   {
+    "f": "Kenyan_breakfast.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC0",
+    "art": "Roxanne.heston",
+    "desc": "Mahamri/mandazi (Swahili doughnuts) served with roasted groundnuts (peanuts), tubers, white bread, chai in Kisumu, Kenya"
+   },
+   {
+    "f": "Kenyan_breakfast_2.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC0",
+    "art": "Roxanne.heston",
+    "desc": "Mahamri/mandazi (Swahili doughnuts) served with miagna (cassava), cooked chickpeas and lentils, and chai"
+   },
+   {
+    "f": "Boy_with_chai_and_stickers.jpg",
+    "w": 2048,
+    "h": 3072,
+    "lic": "CC BY 2.0",
+    "art": "genvessel from Waco, TX, United States",
+    "desc": "Young boy in Kibera drinking tea with stickers all over his face."
+   },
+   {
+    "f": "Professor_Jonathan_Chai,_Chair_of_Department_-_Languages,_Linguistics_and_Literature_at_Pwani_University_2026.jpg",
+    "w": 4888,
+    "h": 8192,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mmaua1",
+    "desc": "Professor Jonathan Chai, Chair of Department - Languages, Linguistics and Literature at Pwani University at Mekatilili wa Menza Cultural Festival 23rd edition a"
+   },
+   {
+    "f": "Tea_Bush_Bloom_in_Kenya.jpg",
+    "w": 2112,
+    "h": 4608,
+    "lic": "CC BY-SA 4.0",
+    "art": "Yganyana",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Professor_Jonathan_Chai.jpg",
+    "w": 5568,
+    "h": 3712,
+    "lic": "CC BY-SA 4.0",
+    "art": "Queen Asali",
+    "desc": "Professor Jonathan Chai, Chair of Department - Languages, Linguistics and Literature at Pwani University"
+   },
+   {
+    "f": "A_bud_and_two_leaves,_tea_plucking_in_Kenya.jpg",
+    "w": 2112,
+    "h": 4608,
+    "lic": "CC BY-SA 4.0",
+    "art": "Yganyana",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Tea_plantation_in_Embu,kenya.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "JobWanjira",
+    "desc": "Ukuzi wa majani chai Embu"
+   },
+   {
+    "f": "Tea_carpet_plantation_of_Kericho_highlands,_in_Kenya.jpg",
+    "w": 4160,
+    "h": 2080,
+    "lic": "CC BY-SA 4.0",
+    "art": "Carter.Maina",
+    "desc": "The Kericho highlands (in Kenya, East Africa) isn one of the largest source of green tea popularly sold in most European countries as \"chai tea\" the word \"chai\""
+   }
+  ]
+ },
+ "urojo-0": {
+  "q": "Urojo Zanzibar mix",
+  "c": []
+ },
+ "urojo-1": {
+  "q": "Forodhani Gardens",
+  "c": [
+   {
+    "f": "Forodhani_jubilee_gardens_Zanzibar.jpg",
+    "w": 3747,
+    "h": 2232,
+    "lic": "Public domain",
+    "art": "Moongateclimber",
+    "desc": "The Forodhani (harbour) Gardens in Stone Town, Zanzibar, as seen from the balconies of the House of Wonders"
+   },
+   {
+    "f": "Forodhani_Gardens_Sea_Front_Sunset_-_Zanzibar.jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "ObonyoML",
+    "desc": "Late evening sunset over the seafront from Forodhani Gardens, Zanzibar's Old Town"
+   },
+   {
+    "f": "Cannons_overlooking_the_water_at_Forodhani_Gardens_park_in_Stone_Town,.jpg",
+    "w": 2110,
+    "h": 1000,
+    "lic": "CC BY-SA 3.0",
+    "art": "Steve Bennett",
+    "desc": "Cannons overlooking the water at Forodhani Gardens park — in Stone Town, Zanzibar City, Zanzibar."
+   },
+   {
+    "f": "Forodhani_Gardens_(34023630713).jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC BY 2.0",
+    "art": "David Stanley from Nanaimo, Canada",
+    "desc": "A row of old cannon overlooks the anchorage off the Forodhani Gardens in Stone Town at Zanzibar, Tanzania."
+   },
+   {
+    "f": "Food_Vendor_in_Forodhani_Gardens_at_Night_-_Stone_Town_-_Zanzibar_-_Tanzania_(8868676141).jpg",
     "w": 3648,
     "h": 2736,
     "lic": "CC BY-SA 2.0",
-    "art": "Amanda Slater",
-    "desc": "All Saints' Church was largely rebuilt in the Perpendicular Gothic style in the early 15th century and after years of neglect in the 18th century, owes its curr"
+    "art": "Adam Jones from Kelowna, BC, Canada",
+    "desc": "Food Vendor in Forodhani Gardens at Night - Stone Town - Zanzibar - Tanzania"
    },
    {
-    "f": "Wakefield_Cathedral_(8th_December_2020)_003.jpg",
-    "w": 5152,
-    "h": 3864,
-    "lic": "CC BY-SA 4.0",
-    "art": "Mtaylor848",
-    "desc": "Wakefield Cathedral, Wakefield, West Yorkshire. Taken on the afternoon of Tuesday the 8th of December 2020."
+    "f": "Food_Market,_Stone_Town_(10164244853).jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "CC BY-SA 2.0",
+    "art": "Rod Waddington from Kergunyah, Australia",
+    "desc": "Food Market in Forodhani Gardens park — in Stone Town, Zanzibar City."
    },
    {
-    "f": "Wakefield_Cathedral_(5th_August_2023)_001.jpg",
-    "w": 3864,
-    "h": 5152,
+    "f": "Zanzibar_2012_06_06_4173_(7592259786).jpg",
+    "w": 3872,
+    "h": 2592,
+    "lic": "CC BY-SA 2.0",
+    "art": "Harvey Barrison from Massapequa, NY, USA",
+    "desc": "On a walk around Stone Town, Zanzibar City, Zanzibar — in Forodhani Gardens park. Forodhani Gardens' ship cannons scattered about the site were restored for the"
+   },
+   {
+    "f": "Zanzibar_2012_06_06_4229_(7592222146).jpg",
+    "w": 3872,
+    "h": 2592,
+    "lic": "CC BY-SA 2.0",
+    "art": "Harvey Barrison from Massapequa, NY, USA",
+    "desc": "Along the beach in Stone Town, Zanzibar / / a recently revitalized stone gazebo in Forodhani Gardens"
+   },
+   {
+    "f": "Zanzibar_2012_06_06_4169_(7592263718).jpg",
+    "w": 3054,
+    "h": 2036,
+    "lic": "CC BY-SA 2.0",
+    "art": "Harvey Barrison from Massapequa, NY, USA",
+    "desc": "On a walk around Stone Town, Zanzibar. The Old Fort (Swahili: Ngome Kongwe) as viewed from Forodhani Gardens."
+   },
+   {
+    "f": "Zanzibari_bread.JPG",
+    "w": 5184,
+    "h": 3456,
     "lic": "CC BY-SA 4.0",
-    "art": "Mtaylor848",
-    "desc": "Wakefield Cathedral, Kirkgate, Wakefield, West Yorkshire. Taken on the afternoon of Saturday the 5th August 2023."
+    "art": "AmelGhouila",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Zanzibar_2012_06_06_4170_(7592263082).jpg",
+    "w": 3561,
+    "h": 2374,
+    "lic": "CC BY-SA 2.0",
+    "art": "Harvey Barrison from Massapequa, NY, USA",
+    "desc": "On a walk around Stone Town, Zanzibar. A recently revitalized stone gazebo in Forodhani Gardens"
+   },
+   {
+    "f": "Parque_Forodhani,_Stone_Town,_Zanzíbar,_Tanzania,_2024-05-31,_DD_29-31_HDR.jpg",
+    "w": 6218,
+    "h": 4529,
+    "lic": "CC BY-SA 4.0",
+    "art": "Diego Delso",
+    "desc": "Forodhani Park, Stone Town, Zanzibar, Tanzania"
+   }
+  ]
+ },
+ "urojo-2": {
+  "q": "Zanzibar food market night",
+  "c": [
+   {
+    "f": "Zanzibar_Night_Market_01.jpg",
+    "w": 5991,
+    "h": 3994,
+    "lic": "CC BY-SA 4.0",
+    "art": "Hussein Simba",
+    "desc": "This is an image of \"African people at work\" from"
+   },
+   {
+    "f": "Zanzibar_Night_Market_02.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Hussein Simba",
+    "desc": "This is an image of \"African people at work\" from"
+   },
+   {
+    "f": "Zanzibar_Night_Market_03.jpg",
+    "w": 1024,
+    "h": 683,
+    "lic": "CC BY-SA 4.0",
+    "art": "Hussein Simba",
+    "desc": "This is an image of \"African people at work\" from"
+   },
+   {
+    "f": "Food_Vendor_in_Forodhani_Gardens_at_Night_-_Stone_Town_-_Zanzibar_-_Tanzania_(8868676141).jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 2.0",
+    "art": "Adam Jones from Kelowna, BC, Canada",
+    "desc": "Food Vendor in Forodhani Gardens at Night - Stone Town - Zanzibar - Tanzania"
+   },
+   {
+    "f": "Food_Market,_Stone_Town_(10164244853).jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "CC BY-SA 2.0",
+    "art": "Rod Waddington from Kergunyah, Australia",
+    "desc": "Food Market in Forodhani Gardens park — in Stone Town, Zanzibar City."
+   }
+  ]
+ },
+ "matoke-0": {
+  "q": "Matoke",
+  "c": [
+   {
+    "f": "Matoke.JPG",
+    "w": 1200,
+    "h": 1600,
+    "lic": "CC BY-SA 3.0",
+    "art": "Wikistallion",
+    "desc": "This is Matoke, green banana, or Plantain. It is traditional stock food in East Africa, e.g. Uganda. Quantity shown: lower half of banana fruit. It is peeled an"
+   },
+   {
+    "f": "Matoke_and_Chicken.jpg",
+    "w": 1936,
+    "h": 1936,
+    "lic": "CC BY-SA 4.0",
+    "art": "Krugen",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Harvested_matooke_(omusisa_gwe_ekitookye).jpg",
+    "w": 4032,
+    "h": 1960,
+    "lic": "CC BY-SA 4.0",
+    "art": "MEvalyn",
+    "desc": "The image shows a bunch of matooke ready to undergo the next steps before being consumed as food"
+   },
+   {
+    "f": "Harvested_matooke(omusisa_gwe_ekitookye).jpg",
+    "w": 4032,
+    "h": 1960,
+    "lic": "CC BY-SA 4.0",
+    "art": "MEvalyn",
+    "desc": "The image shows a bunch of matooke ready to undergo the next steps before being consumed as food"
+   },
+   {
+    "f": "A_bunch_of_matooke.jpg",
+    "w": 4032,
+    "h": 1960,
+    "lic": "CC BY-SA 4.0",
+    "art": "MEvalyn",
+    "desc": "A harvested bunch of matooke ready to be prepared for cooking"
+   },
+   {
+    "f": "Matoke_in_Kamuli_market.jpg",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC BY-SA 4.0",
+    "art": "Erinamukuta",
+    "desc": "Fresh food: matoke"
+   },
+   {
+    "f": "Katogo_of_fried_matoke.jpg",
+    "w": 3120,
+    "h": 4160,
+    "lic": "CC0",
+    "art": "Rebeccananonof",
+    "desc": "Katogo of fried matoke"
+   },
+   {
+    "f": "Cooking_matooke.jpg",
+    "w": 2999,
+    "h": 3999,
+    "lic": "CC BY-SA 4.0",
+    "art": "SharonDawn",
+    "desc": "Cooking matooke(plantain)"
+   },
+   {
+    "f": "Matoke_market_in_kampala_uganda.jpg",
+    "w": 1024,
+    "h": 685,
+    "lic": "Public domain",
+    "art": "Moongateclimber",
+    "desc": "Matoke (or matooke; i.e., plaintain bananas) in Kampala, Uganda. Matoke is the main staple food of the country."
+   },
+   {
+    "f": "Ugandan_farmer_transporting_matoke_to_the_market_on_his_bicycle.jpg",
+    "w": 3348,
+    "h": 1883,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bikeshed",
+    "desc": "This is an image of \"African people at work\" from"
+   },
+   {
+    "f": "Matoke,_2010.jpg",
+    "w": 3016,
+    "h": 2255,
+    "lic": "CC BY-SA 2.0",
+    "art": "Michele Zanin",
+    "desc": "Matoke, garniert mit Tomatenscheiben."
+   },
+   {
+    "f": "Ripe_\"matoke\",_bananas.jpg",
+    "w": 4096,
+    "h": 2304,
+    "lic": "CC BY-SA 4.0",
+    "art": "Re-sendings",
+    "desc": "Ripe bananas."
+   }
+  ]
+ },
+ "matoke-1": {
+  "q": "Matooke bananas bicycle",
+  "c": [
+   {
+    "f": "Two_men_pushing_matooke_(bananas)-_Flickr_-_Dave_Proffer.jpg",
+    "w": 2223,
+    "h": 2220,
+    "lic": "CC BY 2.0",
+    "art": "Dave Proffer",
+    "desc": "africa0703-0907a"
+   },
+   {
+    "f": "Matooke_seller.JPG",
+    "w": 1536,
+    "h": 2048,
+    "lic": "CC BY 3.0",
+    "art": "Julienls",
+    "desc": "Matooke seller on the Kabale-Mbarara road"
+   },
+   {
+    "f": "Matooke_for_sale_by_local_Farmers.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bukulu Steven",
+    "desc": "This is an image of \"African people at work\" from"
+   },
+   {
+    "f": "Matoke_transport.jpg",
+    "w": 2580,
+    "h": 2042,
+    "lic": "CC BY-SA 4.0",
+    "art": "LouiseThelma",
+    "desc": "Njem matooke"
+   }
+  ]
+ },
+ "matoke-2": {
+  "q": "Uganda banana plantation",
+  "c": [
+   {
+    "f": "Coffee_and_banana_plantation_in_Uganda.jpg",
+    "w": 4032,
+    "h": 2268,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kateregga1",
+    "desc": "Mixed farming of coffee and bananas in Uganda"
+   },
+   {
+    "f": "Banana_plantation_with_coffee.jpg",
+    "w": 720,
+    "h": 1080,
+    "lic": "CC BY 4.0",
+    "art": "Denis kasozi",
+    "desc": "A banana plantation mixed with coffee in Bushenyi DIstrict, Uganda."
+   },
+   {
+    "f": "A_Banana_Plantation_in_Masaka.jpg",
+    "w": 3235,
+    "h": 2266,
+    "lic": "CC BY-SA 4.0",
+    "art": "Emma Oruk",
+    "desc": "Banana Plantation in Masaka"
+   },
+   {
+    "f": "A_banana_plantation_in_Bushenyi_district_next_to_Bushenyi_to_Kasese_road_in_western_Uganda.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "BalukuBrian",
+    "desc": "ebe a na-akụ banana na mpaghara Bushenyi n'akụkụ okporo ụzọ Bushenyi ruo Kasese na ọdịda anyanwụ Uganda"
+   },
+   {
+    "f": "A_banana_plantation_near_Kampala_International_University.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sandra Aceng",
+    "desc": "A banana plantation near Kampala International University"
+   },
+   {
+    "f": "Banana_garden.jpg",
+    "w": 720,
+    "h": 1080,
+    "lic": "CC BY 4.0",
+    "art": "Denis kasozi",
+    "desc": "Banana plantation in Bushenyi district, Uganda"
+   },
+   {
+    "f": "A_banana_plantation_on_a_hilly_slopes_in_Bushenyi_district_next_to_Bushenyi_to_Kasese_road_in_western_Uganda.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "BalukuBrian",
+    "desc": "ebe a na-akụ banana na mpaghara Bushenyi n'akụkụ okporo ụzọ Bushenyi ruo Kasese na ọdịda anyanwụ Uganda"
+   },
+   {
+    "f": "Banana_plantation2.jpg",
+    "w": 720,
+    "h": 1080,
+    "lic": "CC BY 4.0",
+    "art": "Denis kasozi",
+    "desc": "banana plantations near someone's home in Bushenyi district in Uganda"
+   },
+   {
+    "f": "A_banana_platation_with_clouds_above_a_green_mountainous_scenery_in_Western_Uganda_02.jpg",
+    "w": 3672,
+    "h": 2066,
+    "lic": "CC BY-SA 4.0",
+    "art": "BalukuBrian",
+    "desc": "ubi banana nke nwere ígwé ojii n'elu ugwu ahịhịa ndụ na Western Uganda"
+   },
+   {
+    "f": "Bananas_plantation.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sandra Aceng",
+    "desc": "Bananas plantation"
+   },
+   {
+    "f": "A_banana_platation_with_clouds_above_a_green_mountainous_scenery_in_Western_Uganda.jpg",
+    "w": 3672,
+    "h": 2066,
+    "lic": "CC BY-SA 4.0",
+    "art": "BalukuBrian",
+    "desc": "ubi banana nke nwere ígwé ojii n'elu ugwu ahịhịa ndụ na Western Uganda"
+   },
+   {
+    "f": "Banana_Plantation_01.jpg",
+    "w": 2664,
+    "h": 3252,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ssemmanda will",
+    "desc": "A growing banana sucker"
    }
   ]
  }
