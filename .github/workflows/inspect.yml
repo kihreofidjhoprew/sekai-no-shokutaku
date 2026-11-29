@@ -22,3 +22,6 @@ jobs:
           curl -sI https://sekainoshokutaku.sakura.ne.jp/tessa.html | grep -i cache
           echo ---- counter
           curl -s -A "Mozilla/5.0 test" "https://sekainoshokutaku.sakura.ne.jp/count.php?id=larb&inc=0"; echo; curl -s -A "Mozilla/5.0 test" "https://sekainoshokutaku.sakura.ne.jp/rank.php"
+          echo ---- webp
+          curl -sI "https://sekainoshokutaku.sakura.ne.jp/pepian.webp" | grep -iE "^HTTP|content-type|content-length"
+          curl -s "https://sekainoshokutaku.sakura.ne.jp/pepian.html" | grep -o 'src="[^"]*pepian[^"]*"' | head -3
