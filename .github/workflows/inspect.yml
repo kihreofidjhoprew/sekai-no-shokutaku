@@ -21,4 +21,4 @@ jobs:
           echo ---- headers html
           curl -sI https://sekainoshokutaku.sakura.ne.jp/tessa.html | grep -i cache
           echo ---- counter
-          curl -s -A "Mozilla/5.0 test" "https://sekainoshokutaku.sakura.ne.jp/count.php?id=larb&inc=0"
+          curl -s -A "Mozilla/5.0 test" "https://sekainoshokutaku.sakura.ne.jp/count.php?id=larb&inc=0"; echo; curl -s -A "Mozilla/5.0 test" "https://sekainoshokutaku.sakura.ne.jp/rank.php"
