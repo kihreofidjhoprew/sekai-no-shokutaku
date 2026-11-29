@@ -1,0 +1,14 @@
+name: サーバーの中身を確認
+on: workflow_dispatch
+jobs:
+  ls:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 一覧
+        env:
+          LFTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+        run: |
+          sudo apt-get install -y -qq lftp >/dev/null
+          lftp --env-password -u ${{ secrets.FTP_USERNAME }} ${{ secrets.FTP_SERVER }} -e "set ftp:ssl-force true; set ftp:ssl-protect-data true; cls -la --sort=date www | head -n 15; echo ----; cls -la www | grep -iE 'index|htaccess|dishes|img$| dish' ; echo ----; cls -la . ; bye"
+          curl -sI https://sekainoshokutaku.sakura.ne.jp/ | head -20
+          curl -s https://sekainoshokutaku.sakura.ne.jp/ | grep -o '～[^<]*皿～' | head -2
