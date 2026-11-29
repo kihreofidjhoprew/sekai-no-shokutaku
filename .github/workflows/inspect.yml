@@ -20,3 +20,5 @@ jobs:
           curl -s https://sekainoshokutaku.sakura.ne.jp/index.html | grep -o '～[^<]*皿～' | head -2
           echo ---- headers html
           curl -sI https://sekainoshokutaku.sakura.ne.jp/tessa.html | grep -i cache
+          echo ---- counter
+          curl -s -A "Mozilla/5.0 test" "https://sekainoshokutaku.sakura.ne.jp/count.php?id=larb&inc=0"
