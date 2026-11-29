@@ -23,7 +23,7 @@ jobs:
         run: |
           node gen.js out https://sekainoshokutaku.sakura.ne.jp
           python3 tools/flatten.py out site https://sekainoshokutaku.sakura.ne.jp
-          cp static/* site/
+          cp -a static/. site/
 
       - name: さくらのサーバーへアップロード
         env:

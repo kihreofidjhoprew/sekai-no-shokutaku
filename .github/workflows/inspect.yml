@@ -18,3 +18,5 @@ jobs:
           curl -s https://sekainoshokutaku.sakura.ne.jp/ | grep -o '～[^<]*皿～' | head -2
           echo ---- index.html title
           curl -s https://sekainoshokutaku.sakura.ne.jp/index.html | grep -o '～[^<]*皿～' | head -2
+          echo ---- headers html
+          curl -sI https://sekainoshokutaku.sakura.ne.jp/tessa.html | grep -i cache
