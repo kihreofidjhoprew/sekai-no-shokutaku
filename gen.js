@@ -152,7 +152,7 @@ ${BASE?`<a class="sh sh-line" href="https://social-plugins.line.me/lineit/share?
 (async()=>{const el=document.getElementById('pv');if(!el)return;const id=el.dataset.id;
   let inc='1';try{const k='pv:'+id+':'+new Date().toISOString().slice(0,10);if(localStorage.getItem(k))inc='0';else localStorage.setItem(k,'1')}catch(e){}
   try{const r=await fetch('/count.php?id='+encodeURIComponent(id)+'&inc='+inc,{cache:'no-store'});if(!r.ok)return;const j=await r.json();
-    if(typeof j.n==='number'&&j.n>0){el.textContent='👀 '+j.n.toLocaleString('ja-JP')+'回 読まれました';el.hidden=false}}catch(e){}})();
+    if(typeof j.n==='number'&&j.n>0){el.textContent=j.n.toLocaleString('ja-JP')+' PV';el.hidden=false}}catch(e){}})();
 document.querySelectorAll('.sh-ig').forEach(b=>b.addEventListener('click',async ev=>{ev.preventDefault();
   const url=b.dataset.url,t=document.getElementById('toast');
   const say=m=>{t.textContent=m;t.classList.add('on');clearTimeout(say.k);say.k=setTimeout(()=>t.classList.remove('on'),3500)};
