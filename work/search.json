@@ -1,1489 +1,4576 @@
 {
- "sarmale-0": {
-  "q": "Sarmale",
+ "chilicrab-0": {
+  "q": "Chilli crab Singapore",
   "c": [
    {
-    "f": "Postna_sarma_(vegetarian_sarma,_Cuisine_of_Serbia).jpg",
-    "w": 5232,
-    "h": 3790,
+    "f": "Chilli_crab-01.jpg",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY-SA 2.0",
+    "art": "Dekcuf",
+    "desc": "You cannot ever be in Singapore and not try the chilli crab! It's amazingingly delicious!"
+   },
+   {
+    "f": "Chili_crab_zz.jpg",
+    "w": 567,
+    "h": 552,
+    "lic": "CC BY-SA 3.0",
+    "art": "chensiyuan",
+    "desc": "Chili Crab."
+   }
+  ]
+ },
+ "chilicrab-1": {
+  "q": "Singapore Marina Bay night",
+  "c": [
+   {
+    "f": "Puente_Helix,_museo_ArtScience_y_hotel_Marina_Bay_Sands,_Marina_Bay,_Singapur,_2023-08-17,_DD_67-69_HDR.jpg",
+    "w": 7533,
+    "h": 4279,
     "lic": "CC BY-SA 4.0",
-    "art": "Petar Milošević",
-    "desc": "vegetarian sarma, Cuisine of Serbia; filling made of walnut and rice, flavours onions, garlic (among others - see Serbian description)"
+    "art": "Diego Delso",
+    "desc": "View of the Helix Bridge, the Marina Bay Sands Hotel and the ArtScience Museum during the blue hour, Marina Bay, Singapore."
    },
    {
-    "f": "Sarmale_with_polenta_and_sour_cream.jpg",
-    "w": 565,
-    "h": 640,
+    "f": "Apple_Marina_Bay_Sands,_Marina_Bay,_Singapur,_2023-08-16,_DD_105-107_HDR.jpg",
+    "w": 8125,
+    "h": 4426,
     "lic": "CC BY-SA 4.0",
-    "art": "Alucard 7.33",
-    "desc": "Traditional Romanian sarmale made with minced pork, minced beef, rice, and thyme rolled in cabbage leaf. The sarmale are next to polenta and sour cream."
+    "art": "Diego Delso",
+    "desc": "Apple Marina Bay Sands, Marina Bay, Singapore"
    },
    {
-    "f": "Stuffed_grape_leaves.jpg",
-    "w": 1000,
-    "h": 750,
-    "lic": "Public domain",
-    "art": "Jon Sullivan",
-    "desc": "Image title: Stuffed grapes leaves Image from Public domain images website, http://www.public-domain-image.com/full-image/food-and-drink-public-domain-images-pi"
-   },
-   {
-    "f": "Romanian_sarmale_with_polenta.jpg",
-    "w": 4032,
-    "h": 3024,
+    "f": "Puente_Helix,_Marina_Bay,_Singapur,_2023-08-16,_DD_144-146_HDR.jpg",
+    "w": 8291,
+    "h": 4868,
     "lic": "CC BY-SA 4.0",
-    "art": "Lauren Stephan",
-    "desc": "Romanian sarmale with polenta"
+    "art": "Diego Delso",
+    "desc": "Marina Bay, Singapore"
    },
    {
-    "f": "Sarmalute_mamaliguta.JPG",
-    "w": 2592,
-    "h": 1944,
+    "f": "Merlión,_Marina_Bay,_Singapur,_2023-08-18,_DD_45-47_HDR.jpg",
+    "w": 6513,
+    "h": 5325,
+    "lic": "CC BY-SA 4.0",
+    "art": "Diego Delso",
+    "desc": "Merlion, Marina Bay, Singapore"
+   },
+   {
+    "f": "Marina_Bay_Singapore-3499.jpg",
+    "w": 6131,
+    "h": 4087,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bijay Chaurasia",
+    "desc": "Skyline of the Central Business District of Singapore, Marina Bay Singapore"
+   },
+   {
+    "f": "1_singapore_national_day_parade_2011_fireworks.jpg",
+    "w": 4256,
+    "h": 2832,
+    "lic": "CC BY-SA 4.0",
+    "art": "chensiyuan",
+    "desc": "Singapore National Day Parade 2011 fireworks preview marina bay sands floating platform"
+   },
+   {
+    "f": "Teatro_Victoria,_Marina_Bay,_Singapur,_2023-08-16,_DD_74-76_HDR.jpg",
+    "w": 7564,
+    "h": 5447,
+    "lic": "CC BY-SA 4.0",
+    "art": "Diego Delso",
+    "desc": "Victoria Theatre, Singapore"
+   },
+   {
+    "f": "Singapore_(SG),_Marina_Bay,_Night_View_--_2019_--_4573-81.jpg",
+    "w": 15310,
+    "h": 3629,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dietmar Rabich",
+    "desc": "Marina Bay, Singapore"
+   },
+   {
+    "f": "Singapore_(SG),_Marina_Bay,_Night_View_--_2019_--_4682.jpg",
+    "w": 6720,
+    "h": 3780,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dietmar Rabich",
+    "desc": "Marina Bay, Singapore"
+   },
+   {
+    "f": "Singapore_Marina-Bay-at-night-01.jpg",
+    "w": 5737,
+    "h": 3825,
+    "lic": "CC BY-SA 3.0",
+    "art": "CEphoto, Uwe Aranas",
+    "desc": "Marina Bay, Singapore: View over Marina Bay at night, short time before the firework display for Chinese New Year 2015 is launched"
+   },
+   {
+    "f": "Singapore_(SG),_Marina_Bay_--_2019_--_4561-9.jpg",
+    "w": 15880,
+    "h": 3527,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dietmar Rabich",
+    "desc": "Marina Bay, Singapore"
+   },
+   {
+    "f": "Aerial_photographs_of_The_Fullerton_Hotel_of_Singapore_at_night.jpg",
+    "w": 6107,
+    "h": 3435,
+    "lic": "CC BY-SA 4.0",
+    "art": "Basile Morin",
+    "desc": "Photographs of The Fullerton Hotel of Singapore at night with colorful lights reflecting in the water (view from the Marina Bay Sands observation deck)"
+   }
+  ]
+ },
+ "chilicrab-2": {
+  "q": "Singapore hawker centre",
+  "c": [
+   {
+    "f": "Seah_Im_Food_Centre.JPG",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY 2.5",
+    "art": "Terence Ong",
+    "desc": "Seah Im Food Centre."
+   },
+   {
+    "f": "Seah_Im_Food_Centre,_interior.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kbseah",
+    "desc": "Seah Im Food Centre (hawker centre in Bukit Merah, Singapore)"
+   },
+   {
+    "f": "Seah_Im_Food_Centre_(77259).jpg",
+    "w": 3000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kbseah",
+    "desc": "Seah Im Food Centre (hawker centre in Bukit Merah, Singapore)"
+   },
+   {
+    "f": "Seah_Im_Food_Centre,_walkway_from_pedestrian_bridge.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kbseah",
+    "desc": "Seah Im Food Centre (hawker centre in Bukit Merah, Singapore)"
+   },
+   {
+    "f": "Seah_Im_Food_Centre.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kbseah",
+    "desc": "Seah Im Food Centre (hawker centre in Bukit Merah, Singapore)"
+   },
+   {
+    "f": "Singapore_Hawker_Alexandra_Food_Centre.jpg",
+    "w": 4000,
+    "h": 1800,
+    "lic": "CC BY-SA 4.0",
+    "art": "Exec8",
+    "desc": "Singapore Hawker Alexandra Food Centre"
+   },
+   {
+    "f": "Woodleigh_Village_Hawker_Centre,_exterior.jpg",
+    "w": 3885,
+    "h": 2914,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kbseah",
+    "desc": "Woodleigh Village Hawker Centre, located in a mixed use building in Woodleigh, Singapore, viewed from across pedestrian bridge"
+   },
+   {
+    "f": "Woodleigh_Village_Hawker_Centre,_interior.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kbseah",
+    "desc": "Food stalls at Woodleigh Village Hawker Centre, located in a mixed use building in Woodleigh, Singapore"
+   },
+   {
+    "f": "Singapore-Hawker_Centre-1973-74-WUS08221.jpg",
+    "w": 5745,
+    "h": 3830,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rainer Halama",
+    "desc": "Singapore-Hawker Centre in 1973/74"
+   },
+   {
+    "f": "Woodleigh_Village_Hawker_Centre,_exterior_(46714).jpg",
+    "w": 3833,
+    "h": 2875,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kbseah",
+    "desc": "Woodleigh Village Hawker Centre, located in a mixed use building in Woodleigh, Singapore, viewed from across pedestrian bridge"
+   },
+   {
+    "f": "Singapore-Hawker_Centre.1973-74-WUS08151.jpg",
+    "w": 5859,
+    "h": 3906,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rainer Halama",
+    "desc": "Singapore - Hawker Centre - 1973/74"
+   },
+   {
+    "f": "One_Punggol_Hawker_Centre_(57892).jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kbseah",
+    "desc": "One Punggol Hawker Centre, a hawker centre located in a multipurpose community building in Singapore"
+   }
+  ]
+ },
+ "chilicrab-3": {
+  "q": "Mud crab Scylla serrata",
+  "c": [
+   {
+    "f": "Red_mangrove_crab_(Neosarmatium_meinerti).jpg",
+    "w": 4197,
+    "h": 2798,
+    "lic": "CC BY-SA 4.0",
+    "art": "Charles J. Sharp",
+    "desc": "Red mangrove crab (Neosarmatium meinerti), (formerly Sesarma meinerti), iSimangaliso, South Africa"
+   },
+   {
+    "f": "Boiled_mud_crab_(Scylla_serrata)_on_plate.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC0",
+    "art": "JaredMcKenzie",
+    "desc": "Boiled Australian mud crab (Scylla serrata) served whole on a dinner plate after cooking."
+   },
+   {
+    "f": "Mud_crab,_Scylla_serrate.jpg",
+    "w": 789,
+    "h": 638,
+    "lic": "PDM-owner",
+    "art": "Queensland State Archives",
+    "desc": "Mud crab, colour. Scylla serrata (Forsskål, 1775). Grant's \"Guide to Fishes\" (1965) p.244 and p.224 Artwork by Frank Olsen Also known as the mangrove crab or bl"
+   },
+   {
+    "f": "Scylla_serrata_by_OpenCage.jpg",
+    "w": 2736,
+    "h": 2736,
     "lic": "CC BY-SA 2.5",
-    "art": "User:Themightyquill",
-    "desc": "A plate of Romanian food: Sarma and Mamaliga."
+    "art": "",
+    "desc": ""
    },
    {
-    "f": "Vişneli_Yaprak_Sarma.jpg",
+    "f": "Scylla_serrata_-_Giant_mud_crab_(নোনা_কাঁকড়া)_01.jpg",
+    "w": 3260,
+    "h": 4958,
+    "lic": "CC BY-SA 4.0",
+    "art": "JIBON",
+    "desc": "Scylla serrata - Giant mud crab"
+   },
+   {
+    "f": "Mud_crab_2.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 3.0",
+    "art": "Vengolis",
+    "desc": "Mud crab"
+   },
+   {
+    "f": "Scylla_serrata_-_Giant_mud_crab_(নোনা_কাঁকড়া)_02.jpg",
+    "w": 3199,
+    "h": 4451,
+    "lic": "CC BY-SA 4.0",
+    "art": "JIBON",
+    "desc": "Scylla serrata - Giant mud crab"
+   },
+   {
+    "f": "Scylla_serrata_240810517.jpg",
+    "w": 2048,
+    "h": 2048,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rosemary Harrison",
+    "desc": "Mud Crab (Scylla serrata) in South Africa"
+   },
+   {
+    "f": "Scylla_serrata_232304332.jpg",
+    "w": 1536,
+    "h": 2048,
+    "lic": "CC BY-SA 4.0",
+    "art": "Catarina Lobato",
+    "desc": "Mud Crab (Scylla serrata) in Tanzania"
+   },
+   {
+    "f": "Scylla_serrata_154869300.jpg",
+    "w": 1790,
+    "h": 2048,
+    "lic": "CC BY 4.0",
+    "art": "Tim",
+    "desc": "Mud Crab (Scylla serrata) in Australia"
+   },
+   {
+    "f": "Scylla_serrata_170442556.jpg",
+    "w": 1536,
+    "h": 2048,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rosemary Harrison",
+    "desc": "Mud Crab (Scylla serrata) in South Africa"
+   },
+   {
+    "f": "Scylla_serrata_464395434.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY 4.0",
+    "art": "Mark Clarke",
+    "desc": "Mud Crab (Scylla serrata) in Australia"
+   }
+  ]
+ },
+ "banhxeo-0": {
+  "q": "Bánh xèo",
+  "c": [
+   {
+    "f": "Bánh_xèo_1.jpg",
+    "w": 2289,
+    "h": 1584,
+    "lic": "CC BY-SA 2.0",
+    "art": "Kent Wang from Austin, TX",
+    "desc": "A bánh xèo."
+   },
+   {
+    "f": "Bánh_xèo_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg",
+    "w": 4096,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ser Amantio di Nicolao",
+    "desc": "At Pho Number 1 Authentic Vietnamese Restaurant in Springfield, Virginia"
+   },
+   {
+    "f": "Bánh_xèo_with_nước_mắm.jpg",
+    "w": 1000,
+    "h": 667,
+    "lic": "CC BY-SA 2.0",
+    "art": "Vivian D Nguyen",
+    "desc": "Bánh xèo pancake with nước mắm sauce"
+   },
+   {
+    "f": "Bánh_xèo_nhân_Mực,_Nha_Trang.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 3.0",
+    "art": "vi:User:ASM~viwiki",
+    "desc": "en:Bánh xèo made with cuttlefish"
+   },
+   {
+    "f": "Bánh_xèo_2.jpg",
+    "w": 1080,
+    "h": 1920,
+    "lic": "CC BY-SA 2.0",
+    "art": "Thang Nguyen from Nottingham, United Kingdom",
+    "desc": "A bánh xèo."
+   },
+   {
+    "f": "Bánh_xèo_(20-8-2020).jpg",
+    "w": 960,
+    "h": 1280,
+    "lic": "CC BY-SA 4.0",
+    "art": "Baoothersks",
+    "desc": "Bánh xèo"
+   },
+   {
+    "f": "Bánh_xèo_(15826153307).jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY-SA 2.0",
+    "art": "pelican from Tokyo, Japan",
+    "desc": "Bánh xèo"
+   },
+   {
+    "f": "Bánh_xèo_at_Dinh_Son_Quán.jpg",
+    "w": 5312,
+    "h": 2988,
+    "lic": "CC BY-SA 4.0",
+    "art": "Orderinchaos",
+    "desc": "Bánh xèo as served at the original Đỉnh Sơn Quán restaurant at Little Saigon Market, 2016. (The market burned down later in 2016, and DSQ has opened in another "
+   },
+   {
+    "f": "Bánh_xèo_2014-07-10_10-39.jpg",
+    "w": 1536,
+    "h": 2048,
+    "lic": "CC BY-SA 3.0",
+    "art": "User:Jangnguyenjo",
+    "desc": "Bánh xèo"
+   },
+   {
+    "f": "Bánh_xèo_at_Mirrabooka_Village_2023.jpg",
+    "w": 4624,
+    "h": 3468,
+    "lic": "CC BY-SA 4.0",
+    "art": "Orderinchaos",
+    "desc": "Bánh xèo served at the Hủ Tiếu Thanh Liêm Vietnamese restaurant at Mirrabooka Village shopping centre Mirrabooka, Western Australia."
+   },
+   {
+    "f": "Crispy_Vietnamese_Pancake_(Banh_Xeo)_-_Xin_Chao,_Eastbourne_2026-08-14_(2).jpg",
+    "w": 8160,
+    "h": 6144,
+    "lic": "CC0",
+    "art": "Andy Li",
+    "desc": "Description on menu: The name refers to the loud sound of rice batter pouring in the hot pan. Crispy rice pancake with Chicken OR Prawns, Vietnamese mushroom, b"
+   },
+   {
+    "f": "Cửa_hàng_bánh_xèo_2.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY 2.0",
+    "art": "Martin Lewison from Forest Hills, NY, U.S.A.",
+    "desc": ""
+   }
+  ]
+ },
+ "banhxeo-1": {
+  "q": "Ho Chi Minh City street",
+  "c": [
+   {
+    "f": "Silverland,_Ho_Chi_Minh_(LRM_20230822_092603).jpg",
+    "w": 2507,
+    "h": 3347,
+    "lic": "CC BY-SA 4.0",
+    "art": "Matti Blume",
+    "desc": "Silverland Hotel in Ho Chi Minh City"
+   },
+   {
+    "f": "Ho_Chi_Minh_City,_Ho_Chi_Minh_Statue,_2020-01_CN-01.jpg",
+    "w": 2763,
+    "h": 3524,
+    "lic": "CC BY-SA 4.0",
+    "art": "Steffen Schmitz (more photos)",
+    "desc": "Ho Chi Minh City (Vietnam) – statue of Ho Chi Minh in front of the Ho Chi Minh City Hall (People's Committee Building)"
+   },
+   {
+    "f": "Hongqi_H9,_Ho_Chi_Minh_City_(LRM_20230826_155017).jpg",
+    "w": 3273,
+    "h": 2618,
+    "lic": "CC BY-SA 4.0",
+    "art": "MB-one",
+    "desc": "Hongqi H9 in Ho Chi Minh City"
+   },
+   {
+    "f": "District_3,_Ho_Chi_Minh_(LRM_20230822_091333).jpg",
+    "w": 2789,
+    "h": 3486,
+    "lic": "CC BY-SA 4.0",
+    "art": "Matti Blume",
+    "desc": "Victory Hotel in Ho Chi Minh City"
+   },
+   {
+    "f": "Ho_Chi_Minh_City,_Nguyen_Thi_Minh_Khai_Street,_2020-01_CN-01.jpg",
+    "w": 3988,
+    "h": 2852,
+    "lic": "CC BY-SA 4.0",
+    "art": "Steffen Schmitz (more photos)",
+    "desc": "Ho Chi Minh City (Vietnam) – Nguyen Thi Minh Khai Street – rush hour"
+   },
+   {
+    "f": "Ho_Chi_Minh_City,_Nguyen_Hue_Street,_2020-01_CN-02.jpg",
+    "w": 4054,
+    "h": 2470,
+    "lic": "CC BY-SA 4.0",
+    "art": "Steffen Schmitz (more photos)",
+    "desc": "Ho Chi Minh City (Vietnam) – Nguyen Hue Street with a fountain and the high-rises Saigon Times Square and Sunwah Tower"
+   },
+   {
+    "f": "Ho_Chi_Minh_City,_Nguyen_Hue_Street,_2020-01_CN-04.jpg",
+    "w": 4123,
+    "h": 2793,
+    "lic": "CC BY-SA 4.0",
+    "art": "Steffen Schmitz (more photos)",
+    "desc": "Ho Chi Minh City (Vietnam) – Nguyen Hue Street – fountain in front of the Ho Chi Minh City Hall"
+   },
+   {
+    "f": "Police_motorcycle,_Ho_Chi_Minh_(LRM_20230826_171335).jpg",
+    "w": 2770,
+    "h": 2075,
+    "lic": "CC BY-SA 4.0",
+    "art": "MB-one",
+    "desc": "Police motorcycle in Saigon"
+   },
+   {
+    "f": "Go_Vap_District,_Ho_Chi_Minh_(LRM_20230822_160758).jpg",
+    "w": 4080,
+    "h": 3056,
+    "lic": "CC BY-SA 4.0",
+    "art": "Matti Blume",
+    "desc": "Traffic at Làng Hoa Park in Go Vap District, Ho Chi Minh City"
+   },
+   {
+    "f": "Ho_Chi_Minh_City,_Ho_Chi_Minh_Statue,_2020-01_CN-04.jpg",
+    "w": 3961,
+    "h": 2625,
+    "lic": "CC BY-SA 4.0",
+    "art": "Steffen Schmitz (more photos)",
+    "desc": "Ho Chi Minh City (Vietnam) – statue of Ho Chi Minh in front of the Ho Chi Minh City Hall (People's Committee Building)"
+   },
+   {
+    "f": "Ho_Chi_Minh_City,_Nguyen_Hue_Street,_2020-01_CN-03.jpg",
+    "w": 4063,
+    "h": 2761,
+    "lic": "CC BY-SA 4.0",
+    "art": "Steffen Schmitz (more photos)",
+    "desc": "Ho Chi Minh City (Vietnam) – Nguyen Hue Street – closed pedestrian area during the preparation of Tết"
+   },
+   {
+    "f": "Ho_Chi_Minh_City,_Vietcombank_Tower,_2020-01_CN-01.jpg",
+    "w": 2206,
+    "h": 4349,
+    "lic": "CC BY-SA 4.0",
+    "art": "Steffen Schmitz (more photos)",
+    "desc": "Ho Chi Minh City (Vietnam) – high-rise Vietcombank Tower"
+   }
+  ]
+ },
+ "banhxeo-2": {
+  "q": "Mekong Delta floating market",
+  "c": [
+   {
+    "f": "Vietnam,_Phong_Dien,_Floating_market_in_Mekong_Delta,_Woman.jpg",
+    "w": 3072,
+    "h": 2048,
+    "lic": "CC BY 4.0",
+    "art": "Vyacheslav Argenberg",
+    "desc": "\"I am a woman and when I think, I must speak\". Phong Điền, Cần Thơ, Mekong delta of Vietnam. Floating market early in the morning."
+   },
+   {
+    "f": "Can_Tho,_Vietnam,_Floating_Market,_Boats.jpg",
+    "w": 3072,
+    "h": 2048,
+    "lic": "CC BY 4.0",
+    "art": "Vyacheslav Argenberg",
+    "desc": "Cần Thơ, Vietnam. Can Tho floating market early in the morning (Cái Răng)."
+   },
+   {
+    "f": "Vietnam,_Phong_Dien,_Mekong_Delta,_River.jpg",
+    "w": 3072,
+    "h": 2048,
+    "lic": "CC BY 4.0",
+    "art": "Vyacheslav Argenberg",
+    "desc": "Phong Điền, Cần Thơ, Mekong delta of Vietnam."
+   },
+   {
+    "f": "Can_Tho,_Vietnam,_Floating_Market,_Rawing.jpg",
+    "w": 3072,
+    "h": 2048,
+    "lic": "CC BY 4.0",
+    "art": "Vyacheslav Argenberg",
+    "desc": "Cần Thơ, Vietnam. Can Tho floating market early in the morning (Cái Răng)."
+   },
+   {
+    "f": "Vietnam,_Phong_Dien,_Floating_market,_Boats.jpg",
+    "w": 3072,
+    "h": 2048,
+    "lic": "CC BY 4.0",
+    "art": "Vyacheslav Argenberg",
+    "desc": "Phong Điền, Cần Thơ, Mekong delta of Vietnam. Floating market early in the morning."
+   },
+   {
+    "f": "Floating_Market_in_Can_Tho_(Mekong_delta)_(27068160979).jpg",
+    "w": 1620,
+    "h": 1080,
+    "lic": "CC BY 2.0",
+    "art": "Peter Addor from underway; mailnly Switzerland, Italy and Sri Lanka, world",
+    "desc": "Floating Market in Can Tho (Mekong delta)"
+   },
+   {
+    "f": "Floating_Market_in_Can_Tho_(Mekong_delta)_-_Flickr_-_paaddor.jpg",
+    "w": 1620,
+    "h": 1080,
+    "lic": "CC BY 2.0",
+    "art": "Peter Addor from underway, world",
+    "desc": "Floating Market in Can Tho (Mekong delta)"
+   },
+   {
+    "f": "Can_Tho,_Vietnam,_Floating_Market_2.jpg",
+    "w": 3072,
+    "h": 2048,
+    "lic": "CC BY 4.0",
+    "art": "Vyacheslav Argenberg",
+    "desc": "Cần Thơ, Vietnam. Can Tho floating market early in the morning (Cái Răng)."
+   },
+   {
+    "f": "Can_Tho,_Vietnam,_Floating_market,_Early_morning.jpg",
+    "w": 3072,
+    "h": 2048,
+    "lic": "CC BY 4.0",
+    "art": "Vyacheslav Argenberg",
+    "desc": "Cần Thơ, Vietnam. Can Tho floating market early in the morning (Cái Răng)."
+   },
+   {
+    "f": "Vietnam,_Phong_Dien,_Floating_market,_Women.jpg",
+    "w": 3072,
+    "h": 2048,
+    "lic": "CC BY 4.0",
+    "art": "Vyacheslav Argenberg",
+    "desc": "Phong Điền, Cần Thơ, Mekong delta of Vietnam. Floating market early in the morning."
+   },
+   {
+    "f": "Can_Tho,_Vietnam,_Floating_Market,_Rawing_2.jpg",
+    "w": 3072,
+    "h": 2048,
+    "lic": "CC BY 4.0",
+    "art": "Vyacheslav Argenberg",
+    "desc": "Cần Thơ, Vietnam. Can Tho floating market early in the morning (Cái Răng)."
+   },
+   {
+    "f": "Vietnam_08_-_137-_Cai_Be_floating_market_(3185923410).jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY 2.0",
+    "art": "McKay Savage from London, UK",
+    "desc": "Unloading pineapple. Not the biggest in the region, nonetheless the floating market at Cai Be was bustling with activity as boats came and went and traded and s"
+   }
+  ]
+ },
+ "banhxeo-3": {
+  "q": "Vietnamese herbs rau",
+  "c": [
+   {
+    "f": "Rau_Dang_stir_fried_with_Sambal_Belacan.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 2.0",
+    "art": "Alpha",
+    "desc": "Julia and I decided to be a bit adventurous as get this bitter vegetable for a stir fry. When I asked the lady in the shop, in Cantonese, what this was called, "
+   },
+   {
+    "f": "Glinus_oppositifolius_(Bitter_cumin)_W2_IMG_0462.jpg",
+    "w": 924,
+    "h": 600,
+    "lic": "CC BY 3.0",
+    "art": "J.M.Garg",
+    "desc": "Glinus oppositifolius (syn. Mollugo oppositifolia, Mollugo spergula)- bitter cumin, bitter leaf, Indian chickweed • Chinese: 长梗星粟草 chang geng xing su cao • Hind"
+   },
+   {
+    "f": "Glinus_oppositifolius_(Bitter_cumin)_W_IMG_0461.jpg",
+    "w": 900,
+    "h": 600,
+    "lic": "CC BY 3.0",
+    "art": "J.M.Garg",
+    "desc": "Glinus oppositifolius (syn. Mollugo oppositifolia, Mollugo spergula)- bitter cumin, bitter leaf, Indian chickweed • Chinese: 长梗星粟草 chang geng xing su cao • Hind"
+   },
+   {
+    "f": "Glinus_oppositifolius_(Bitter_cumin)_W_IMG_0462.jpg",
+    "w": 1200,
+    "h": 570,
+    "lic": "CC BY 3.0",
+    "art": "J.M.Garg",
+    "desc": "Glinus oppositifolius (syn. Mollugo oppositifolia, Mollugo spergula)- bitter cumin, bitter leaf, Indian chickweed • Chinese: 长梗星粟草 chang geng xing su cao • Hind"
+   },
+   {
+    "f": "Glinus_oppositifolius_(Bitter_cumin)_W2_IMG_0463.jpg",
+    "w": 817,
+    "h": 600,
+    "lic": "CC BY 3.0",
+    "art": "J.M.Garg",
+    "desc": "Glinus oppositifolius (syn. Mollugo oppositifolia, Mollugo spergula)- bitter cumin, bitter leaf, Indian chickweed • Chinese: 长梗星粟草 chang geng xing su cao • Hind"
+   },
+   {
+    "f": "Glinus_oppositifolius_(Bitter_cumin)_W_IMG_0463.jpg",
+    "w": 928,
+    "h": 600,
+    "lic": "CC BY 3.0",
+    "art": "J.M.Garg",
+    "desc": "Glinus oppositifolius (syn. Mollugo oppositifolia, Mollugo spergula)- bitter cumin, bitter leaf, Indian chickweed • Chinese: 长梗星粟草 chang geng xing su cao • Hind"
+   },
+   {
+    "f": "ဖက်ဖယ်ရွက်.jpg",
+    "w": 2992,
+    "h": 4000,
+    "lic": "CC0",
+    "art": "စာကလေး SarKaLay",
+    "desc": "Persicaria odorata is a species of flowering plant in the knotweed family, Polygonaceae Yes, Persicaria odorata is a species of flowering plant in the an aromat"
+   },
+   {
+    "f": "ဖက်ဖယ်ပင်.jpg",
+    "w": 4000,
+    "h": 2992,
+    "lic": "CC0",
+    "art": "စာကလေး SarKaLay",
+    "desc": "Persicaria odorata is a species of flowering plant in the knotweed family, Polygonaceae Yes, Persicaria odorata is a species of flowering plant in the an aromat"
+   }
+  ]
+ },
+ "lahmacun-0": {
+  "q": "Lahmacun",
+  "c": [
+   {
+    "f": "Lahmacun.jpg",
+    "w": 2488,
+    "h": 1810,
+    "lic": "CC BY-SA 3.0",
+    "art": "No machine-readable author provided. Rainer Zenz assumed (based on copyright cla",
+    "desc": "Lahmacun, a Turkish bread similar to pizza (this picture also used at Lahmacun pdf)"
+   },
+   {
+    "f": "Sebzeli_Lahmacun_with_quartered_lemon.png",
+    "w": 952,
+    "h": 1072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rumana22",
+    "desc": "circular flat bread made flour, yeast, water, olive oil topped with a mixture of ground beef, ripe tomatoes, fresh red peppers, parsley, garlic, and various sea"
+   },
+   {
+    "f": "Wrapped_Lahmacun.jpg",
     "w": 3888,
     "h": 2592,
     "lic": "CC BY-SA 4.0",
     "art": "Garrett Ziegler",
-    "desc": "Zeytinyağlı yaprak sarması (stuffed leaves with olive oil) is the sarma made with vine leaves stuffed with a rice-spice mixture and cooked with olive oil."
+    "desc": "Lahmacun (meaning dough with meat in Arabic) is a thin flatbread covered with a layer of spiced minced meat, tomato, pepper, onion or garlic."
    },
    {
-    "f": "Stuffed_grape_leaves_(Dolma)_and_vegetables_in_a_pot.jpg",
-    "w": 4032,
-    "h": 1960,
+    "f": "Acılı_Lahmacun.jpg",
+    "w": 3888,
+    "h": 2592,
     "lic": "CC BY-SA 4.0",
-    "art": "Armineaghayan",
-    "desc": "Stuffed grape leaves (Dolma) and vegetables in a pot"
+    "art": "Garrett Ziegler",
+    "desc": "Lahmacun is a Turkish dish. (meaning dough with meat in Arabic) made from a thin flatbread covered with a layer of spiced minced meat, tomato, pepper, onion or "
    },
    {
-    "f": "Liat_Portal_for_Foodie_Disorder_-_Stuffed_grape_leaves_(dolma)_from_San_Francisco_farmers_market.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "HaJunkiyada",
-    "desc": "High-quality photograph by Liat Portal showing stuffed grape leaves purchased at a San Francisco farmers' market and plated for serving. The image documents a t"
-   },
-   {
-    "f": "Sarmale_Romania.jpg",
-    "w": 3785,
-    "h": 2819,
+    "f": "Turkish_Lahmacun_Baked_in_a_Stone_Oven.jpg",
+    "w": 1080,
+    "h": 1350,
     "lic": "CC0",
-    "art": "Andrei",
-    "desc": "Romanian food, sarmale."
+    "art": "Polatovic",
+    "desc": "Lahmacun is a traditional Turkish flatbread topped with minced meat, vegetables, and spices. Usually baked in a stone oven, it is a staple of Turkish cuisine of"
    },
    {
-    "f": "Sarmale_în_dovleac.jpg",
-    "w": 1800,
-    "h": 1200,
+    "f": "Lahmacun_being_served.JPG",
+    "w": 2048,
+    "h": 1536,
     "lic": "CC BY-SA 3.0",
-    "art": "Nicubunu",
-    "desc": "Sarmale gătite în doveac."
+    "art": "This image was taken by Kenneth Jorgensen (gallery).Please attribute this image ",
+    "desc": "Image of an Armenian pizza, or lahmacun."
    },
    {
-    "f": "Sarmale_1.png",
-    "w": 913,
-    "h": 775,
+    "f": "Armenian_lahmacun_(1).JPG",
+    "w": 4514,
+    "h": 2895,
+    "lic": "CC0",
+    "art": "Benoît Prieur",
+    "desc": "Armenian lahmacun."
+   },
+   {
+    "f": "Lahmacun_(Turkish_Pizza).jpg",
+    "w": 3072,
+    "h": 1728,
+    "lic": "CC BY 2.0",
+    "art": "Christopher",
+    "desc": "Commonly referred to as Turkish Pizza this stuff was rolled up and served similar to a burrito or taco. It was quite tasty and great value for the money at only"
+   },
+   {
+    "f": "Mosul_Lahmacun.jpg",
+    "w": 792,
+    "h": 594,
     "lic": "CC BY-SA 4.0",
-    "art": "Sacha47",
-    "desc": "Rumänische Sarmale"
+    "art": "Eng Omer Akram",
+    "desc": "Lahmacun from Mosul with an egg on top of it."
    },
    {
-    "f": "Turkish_stuffed_grape_leaves.jpg",
-    "w": 2745,
-    "h": 3821,
-    "lic": "CC BY 4.0",
-    "art": "Wiki leylek",
-    "desc": "Turkish stuffed grape leaves with olive oil."
+    "f": "Lahmacun_8357.jpg",
+    "w": 4608,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Chris Light",
+    "desc": "Miss Cafe, Armenian (Mediterranean) food, in the Sanitary Market."
+   },
+   {
+    "f": "Tarsus_fındık_lahmacunu_20250206.jpg",
+    "w": 3056,
+    "h": 3056,
+    "lic": "CC0",
+    "art": "Basak",
+    "desc": "Tarsys fındık lahmacunu (kuş gözü)"
+   },
+   {
+    "f": "Lahmacun_-_Ankara.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 4.0",
+    "art": "E4024",
+    "desc": "Lahmacun in Ankara, Turkey."
    }
   ]
  },
- "sarmale-1": {
-  "q": "Transylvania village",
+ "lahmacun-1": {
+  "q": "Şanlıurfa",
   "c": [
    {
-    "f": "Typical_village_house_in_Transylvania.jpg",
+    "f": "Şanlıurfa_Mevlevihanesi_6.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Satirdan kahraman",
+    "desc": "Şanlıurfa Mevlevihanesi'nin Konya Panorama Müzesi bahçesindeki modeli."
+   },
+   {
+    "f": "Şanlıurfa_Geleneksel_El_Sanatları_Merkezi.jpg",
+    "w": 1728,
+    "h": 1150,
+    "lic": "Public domain",
+    "art": "A. Cihat Kürkçüoğlu, S. Sabri Kürkçüoğlu",
+    "desc": "1901 yılında İsviçreli misyoner Dr. Hermann Christ tarafından hastane olarak (İsviçre Misyoner Hastanesi) yaptırılmış, Şanlıurfa Valiliği tarafından 2002 yılınd"
+   },
+   {
+    "f": "Şanlıurfa_skyline.jpg",
+    "w": 2816,
+    "h": 1880,
+    "lic": "CC BY-SA 2.0",
+    "art": "Damien Halleux Radermecker",
+    "desc": "Picture of the Şanlıurfa/Urfa skyline."
+   },
+   {
+    "f": "Şanlıurfa_location_districts.png",
+    "w": 700,
+    "h": 560,
+    "lic": "CC BY-SA 4.0",
+    "art": "Batuhan duz",
+    "desc": "Şanlıurfa ilçeleri gösteren harita"
+   },
+   {
+    "f": "Şanlıurfa_Fırat_Nehri_Üstünde.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "BoraPhotoVerse",
+    "desc": "Photograph taken in Sanlıurfa Firat River"
+   },
+   {
+    "f": "HEAVEN_ON_EARTH.jpg",
+    "w": 720,
+    "h": 1560,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sakr144",
+    "desc": "The Beauty of turkey &amp; how can the right men turn a desert into a oasis, Euphrates River"
+   },
+   {
+    "f": "Güvercinler,_Urfa_2015.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC0",
+    "art": "Hamdigumus",
+    "desc": "Pigeons, Urfa 2015"
+   },
+   {
+    "f": "Şanlıurfa,_Şanlıurfa_Merkez-Şanlıurfa_Province,_Turkey_-_panoramio_(20).jpg",
+    "w": 1148,
+    "h": 2048,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ben Bender",
+    "desc": "Şanlıurfa, Şanlıurfa Merkez/Şanlıurfa Province, Turkey"
+   },
+   {
+    "f": "Şanlıurfa,_Şanlıurfa_Merkez-Şanlıurfa_Province,_Turkey_-_panoramio_(22).jpg",
+    "w": 2048,
+    "h": 1148,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ben Bender",
+    "desc": "Şanlıurfa, Şanlıurfa Merkez/Şanlıurfa Province, Turkey"
+   },
+   {
+    "f": "Şanlıurfa_topographic_location_map.png",
+    "w": 733,
+    "h": 561,
+    "lic": "CC BY-SA 3.0",
+    "art": "Tschubby, GrandEscogriffe",
+    "desc": "Topographic location map of Şanlıurfa province, Turkey."
+   },
+   {
+    "f": "Şanlıurfa,_Şanlıurfa_Merkez-Şanlıurfa_Province,_Turkey_-_panoramio_(14).jpg",
+    "w": 2048,
+    "h": 1148,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ben Bender",
+    "desc": "Şanlıurfa, Şanlıurfa Merkez/Şanlıurfa Province, Turkey"
+   },
+   {
+    "f": "Urfa_museum_Sphinx_from_Central-_Çamlıdere_Iron_Age.jpg",
+    "w": 810,
+    "h": 1080,
+    "lic": "CC BY-SA 4.0",
+    "art": "Carotisque",
+    "desc": "Urfa museum Sphinx from Central- Çamlıdere Iron Age"
+   }
+  ]
+ },
+ "lahmacun-2": {
+  "q": "Gaziantep old city",
+  "c": [
+   {
+    "f": "Detail_of_Door_in_Old_City_-_Gaziantep_(Antep)_-_Turkey_(5768978976)_(2).jpg",
+    "w": 3456,
+    "h": 2304,
+    "lic": "CC BY-SA 2.0",
+    "art": "Adam Jones from Kelowna, BC, Canada",
+    "desc": "Detail of Door in Old City - Gaziantep (Antep) - Turkey"
+   },
+   {
+    "f": "Derelict_Mansion_in_Old_City_-_Gaziantep_(Antep)_-_Turkey_(5768417655).jpg",
+    "w": 3456,
+    "h": 2304,
+    "lic": "CC BY-SA 2.0",
+    "art": "Adam Jones from Kelowna, BC, Canada",
+    "desc": "Derelict Mansion in Old City - Gaziantep (Antep) - Turkey"
+   },
+   {
+    "f": "Street_Scene_-_Old_City_-_Gaziantep_(Antep)_-_Turkey_-_01_(5768973170)_(2).jpg",
+    "w": 2304,
+    "h": 3456,
+    "lic": "CC BY-SA 2.0",
+    "art": "Adam Jones from Kelowna, BC, Canada",
+    "desc": "Street Scene - Old City - Gaziantep (Antep) - Turkey - 01"
+   },
+   {
+    "f": "Street_Scene_-_Old_City_-_Gaziantep_(Antep)_-_Turkey_-_02_(5768440777)_(2).jpg",
+    "w": 2304,
+    "h": 3456,
+    "lic": "CC BY-SA 2.0",
+    "art": "Adam Jones from Kelowna, BC, Canada",
+    "desc": "Street Scene - Old City - Gaziantep (Antep) - Turkey - 02"
+   },
+   {
+    "f": "Gaziantep_Old_station_Interior_in_2025_1355.jpg",
+    "w": 8256,
+    "h": 5504,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dosseman",
+    "desc": "Articles in Wikipedia’s carry pictures of the building I show (and knew for years as being the station, though I never travelled to or from it). The articles ma"
+   },
+   {
+    "f": "Gaziantep_Old_station_Interior_in_2025_1354.jpg",
+    "w": 8256,
+    "h": 5504,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dosseman",
+    "desc": "Articles in Wikipedia’s carry pictures of the building I show (and knew for years as being the station, though I never travelled to or from it). The articles ma"
+   },
+   {
+    "f": "Gaziantep_Old_station_Interior_in_2025_1351.jpg",
+    "w": 8256,
+    "h": 5504,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dosseman",
+    "desc": "Articles in Wikipedia’s carry pictures of the building I show (and knew for years as being the station, though I never travelled to or from it). The articles ma"
+   },
+   {
+    "f": "Metal-Framed_Balcony_and_Mosque_Minaret_-_Old_City_-_Gaziantep_(Antep)_-_Turkey_(5768429337)_(2).jpg",
+    "w": 2304,
+    "h": 3456,
+    "lic": "CC BY-SA 2.0",
+    "art": "Adam Jones from Kelowna, BC, Canada",
+    "desc": "Metal-Framed Balcony and Mosque Minaret - Old City - Gaziantep (Antep) - Turkey"
+   },
+   {
+    "f": "Gaziantep_Old_station_Interior_in_2025_1352.jpg",
+    "w": 8256,
+    "h": 5504,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dosseman",
+    "desc": "Articles in Wikipedia’s carry pictures of the building I show (and knew for years as being the station, though I never travelled to or from it). The articles ma"
+   },
+   {
+    "f": "Gaziantep_Old_station_Exterior_in_2025_1356.jpg",
+    "w": 5504,
+    "h": 8256,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dosseman",
+    "desc": "Articles in Wikipedia’s carry pictures of the building I show (and knew for years as being the station, though I never travelled to or from it). The articles ma"
+   },
+   {
+    "f": "Gaziantep_Old_station_Exterior_in_2025_1357.jpg",
+    "w": 8256,
+    "h": 5504,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dosseman",
+    "desc": "Articles in Wikipedia’s carry pictures of the building I show (and knew for years as being the station, though I never travelled to or from it). The articles ma"
+   },
+   {
+    "f": "Gaziantep_Old_station_Interior_in_2025_1353.jpg",
+    "w": 8256,
+    "h": 5504,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dosseman",
+    "desc": "Articles in Wikipedia’s carry pictures of the building I show (and knew for years as being the station, though I never travelled to or from it). The articles ma"
+   }
+  ]
+ },
+ "lahmacun-3": {
+  "q": "Turkish stone oven pide",
+  "c": []
+ },
+ "qurutob-0": {
+  "q": "Qurutob",
+  "c": [
+   {
+    "f": "Kurutob_Tajikistan.JPG",
     "w": 4928,
     "h": 3264,
-    "lic": "CC BY-SA 4.0",
-    "art": "Rokaso",
-    "desc": "Typical village house in Transylvania in displayed in Ethnographic park in Cluj-Napoca"
+    "lic": "CC BY-SA 3.0",
+    "art": "Ibrahim Rustamov",
+    "desc": "Kurutob (Qurutob) one of the national meals in Tajikistan"
    },
    {
-    "f": "Kirchenburg_Birthälm.jpg",
-    "w": 2332,
-    "h": 1772,
-    "lic": "Public domain",
-    "art": "Otto Schemmel",
-    "desc": "The fortified church of Biertan, Transylvania"
+    "f": "Tajik_qurutob_with_meat.png",
+    "w": 1408,
+    "h": 1117,
+    "lic": "CC0",
+    "art": "Zosya95",
+    "desc": "Tajik qurutob with meat"
    },
    {
-    "f": "Transylvania_Village2014.jpg",
+    "f": "Курутоб.jpg",
+    "w": 736,
+    "h": 920,
+    "lic": "CC0",
+    "art": "Muhammad 9009",
+    "desc": "Kurutob"
+   },
+   {
+    "f": "Kurutob_eating_with_hands.jpg",
     "w": 1600,
     "h": 1200,
-    "lic": "CC BY-SA 4.0",
-    "art": "BenBowser",
-    "desc": "Photo of the village section of the Transylvania area after a major two year refurbishment. Chessington World of Adventures, Surrey."
-   },
-   {
-    "f": "Romania,_Transylvania,_Sic_Fortepan_31833.jpg",
-    "w": 2933,
-    "h": 1992,
     "lic": "CC BY-SA 3.0",
-    "art": "FOTO:Fortepan — ID 31833: Adományozó/Donor: Urbán Tamás.",
-    "desc": "Location: Romania, Transylvania, Sic Tags: colorful, folk costume, women, men, newborn, village, wedding"
+    "art": "Zlerman",
+    "desc": "Qurutob: eating the traditional way with one's hands"
    },
    {
-    "f": "Prellpfosten_Kirchenburg.jpg",
-    "w": 1956,
-    "h": 1398,
+    "f": "Курутоб_с_мясом.jpg",
+    "w": 736,
+    "h": 981,
+    "lic": "CC0",
+    "art": "Muhammad 9009",
+    "desc": "Kurutob with meat"
+   },
+   {
+    "f": "Qurut_2.jpg",
+    "w": 3072,
+    "h": 4096,
     "lic": "CC BY-SA 4.0",
-    "art": "Meinhard Missbach",
-    "desc": "Wooden bouncing support built into a crenel in a Transsylvanian church fortification to absorb the rebound of an archebus when fired."
+    "art": "Shavkat Kholov",
+    "desc": "A type of food product, the main ingredient of which is milk"
    },
    {
-    "f": "1720_Homann_Map_of_Transylvania_(_Romania_)_-_Geographicus_-_PrincipatusTransilvaniae-homann-1716.jpg",
-    "w": 5000,
-    "h": 4198,
-    "lic": "Public domain",
-    "art": "Johann Homann",
-    "desc": "A striking example of J. B. Homann’s c. 1716 map of Transylvania. Covers what is today the northern part of Romania from the Bereton River eastward as far as Ca"
+    "f": "Шакароб,_курутоб.jpg",
+    "w": 2268,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sammmsammm212",
+    "desc": "This photo has been taken in the country: Tajikistan"
    },
    {
-    "f": "Nagy_Village_Scene_in_Transylvania.jpg",
+    "f": "UrgutGus_(19)_Qurut.jpg",
+    "w": 3120,
+    "h": 4160,
+    "lic": "CC BY-SA 4.0",
+    "art": "Muxriddin Azimov",
+    "desc": "Takhtaqoracha pass, Urgut district. It is made from cow's and goat's milk"
+   },
+   {
+    "f": "Шакароб,_курутоб_с_острым_перцом.jpg",
+    "w": 2268,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sammmsammm212",
+    "desc": "This photo has been taken in the country: Tajikistan"
+   },
+   {
+    "f": "Qurutob_-_Nationalgericht_Tadschikistan.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Schokifaktor",
+    "desc": "Qurutob - Nationalgericht Tadschikistan"
+   }
+  ]
+ },
+ "qurutob-1": {
+  "q": "Dushanbe",
+  "c": [
+   {
+    "f": "Dushanbe_park.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC0",
+    "art": "Nikolamikovic82",
+    "desc": "Dushanbe park"
+   },
+   {
+    "f": "Tulip_of_Dushanbe_(96322).jpg",
+    "w": 1800,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Zolfeqar Fatihzadeh",
+    "desc": "Tulip of Dushanbe"
+   },
+   {
+    "f": "Tulip_of_Dushanbe_(89670).jpg",
+    "w": 4000,
+    "h": 1800,
+    "lic": "CC BY-SA 4.0",
+    "art": "Zolfeqar Fatihzadeh",
+    "desc": "Tulip of Dushanbe"
+   },
+   {
+    "f": "Tulip_of_Dushanbe_(36507).jpg",
+    "w": 1800,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Zolfeqar Fatihzadeh",
+    "desc": "Tulip of Dushanbe"
+   },
+   {
+    "f": "Novruz_2022_in_Dushanbe_01.jpg",
+    "w": 2615,
+    "h": 2531,
+    "lic": "CC BY-SA 4.0",
+    "art": "Шухрат Саъдиев",
+    "desc": "Майдони Дӯстӣ дар шаҳри Душанбе, марти соли 2022"
+   },
+   {
+    "f": "Buildings_in_the_city_of_Dushanbe_05.jpg",
+    "w": 3096,
+    "h": 3271,
+    "lic": "CC BY-SA 4.0",
+    "art": "Шухрат Саъдиев",
+    "desc": "Здания в г. Душанбе, Таджикистан"
+   },
+   {
+    "f": "Tulip_of_Dushanbe.jpg",
+    "w": 4000,
+    "h": 1800,
+    "lic": "CC BY-SA 4.0",
+    "art": "Zolfeqar Fatihzadeh",
+    "desc": "Tulip of Dushanbe"
+   },
+   {
+    "f": "Nowruz_in_Dushanbe_20.jpg",
+    "w": 4032,
+    "h": 3016,
+    "lic": "CC BY-SA 4.0",
+    "art": "Шухрат Саъдиев",
+    "desc": "Праздник Навруз. Национальные традиции. Мероприятия мужчин. Угощения по случаю праздника. г. Душанбе. 2021 год."
+   },
+   {
+    "f": "US_Embassy_in_Dushanbe,_Tajikistan.png",
     "w": 944,
-    "h": 660,
+    "h": 628,
     "lic": "Public domain",
-    "art": "István Nagy",
-    "desc": ""
+    "art": "United States Department of State",
+    "desc": "Embassy of the United States in Tajikistan"
    },
    {
-    "f": "Cantor,_or_a_village_schoolmaster.jpg",
-    "w": 702,
-    "h": 1000,
-    "lic": "Public domain",
-    "art": "Unknown authorUnknown author",
-    "desc": ""
+    "f": "Nowruz_in_Dushanbe_03.jpg",
+    "w": 4032,
+    "h": 3016,
+    "lic": "CC BY-SA 4.0",
+    "art": "Шухрат Саъдиев",
+    "desc": "Праздник Навруз, праздничное оформление улиц и площадей г. Душанбе"
    },
    {
-    "f": "Transylvania_Landscape_(256013393).jpeg",
-    "w": 2048,
-    "h": 1365,
-    "lic": "CC BY 3.0",
-    "art": "Dave Haas",
-    "desc": "500px provided description: Full moon painting the sky above the Transylvanian village [#landscape ,#nature ,#village ,#countryside ,#mountain ,#valley ,#hill ,"
+    "f": "Avenues_in_Dushanbe_12.jpg",
+    "w": 2576,
+    "h": 1932,
+    "lic": "CC BY-SA 4.0",
+    "art": "Шухрат Саъдиев",
+    "desc": "Проспекты в Душанбе, И. Самани"
    },
    {
-    "f": "Costume_of_a_Saxon_village_priest.jpg",
-    "w": 646,
-    "h": 1000,
-    "lic": "Public domain",
-    "art": "Unknown authorUnknown author",
-    "desc": ""
-   },
-   {
-    "f": "Costume_of_a_Roumanian_village_pope.jpg",
-    "w": 659,
-    "h": 1000,
-    "lic": "Public domain",
-    "art": "Unknown authorUnknown author",
-    "desc": ""
-   },
-   {
-    "f": "Full_Moon_In_Transylvania_(256013395).jpeg",
-    "w": 2048,
-    "h": 1365,
-    "lic": "CC BY 3.0",
-    "art": "Dave Haas",
-    "desc": "500px provided description: Full moon painting the sky above the Transylvanian village [#landscape ,#nature ,#village ,#countryside ,#mountain ,#valley ,#hill ,"
+    "f": "Grand_Masjid_Imam_Tirmizi,_Dushanbe_(2).jpg",
+    "w": 1932,
+    "h": 2576,
+    "lic": "CC BY-SA 4.0",
+    "art": "Шухрат Саъдиев",
+    "desc": "Переход на Главную мечеть Имама Тирмизи, Душанбе"
    }
   ]
  },
- "sarmale-2": {
-  "q": "Bucharest",
+ "qurutob-2": {
+  "q": "Pamir Mountains Tajikistan",
   "c": [
    {
-    "f": "Grave_of_the_Păunescu_and_Rotaru_Families_in_the_Bellu_Cemetery_in_Bucharest,_Romania_(05).jpg",
-    "w": 3520,
-    "h": 2953,
+    "f": "Pamir_Mountains,_Tajikistan,_06-04-2008.jpg",
+    "w": 3888,
+    "h": 2600,
+    "lic": "CC BY 2.0",
+    "art": "Irene2005",
+    "desc": "A view of the Pamir Mountains of Tajikistan from a Tajik Air airplane."
+   },
+   {
+    "f": "Pamir_Mountains,_Lake_Yashikul_viewed_from_the_south_(August_2017).jpg",
+    "w": 3696,
+    "h": 2464,
     "lic": "CC BY-SA 4.0",
-    "art": "Neoclassicism Enthusiast",
-    "desc": "Grave of the Păunescu and Rotaru Families in the Bellu Cemetery in Bucharest, Romania"
+    "art": "Kondephy",
+    "desc": "Pamir-Gebirge, Yashikul-See von Süden aus gesehen"
    },
    {
-    "f": "Grave_of_the_D._Bungetzianu_Family_in_the_Bellu_Cemetery_in_Bucharest,_Romania_(12).jpg",
-    "w": 3988,
-    "h": 2683,
-    "lic": "CC BY-SA 4.0",
-    "art": "Neoclassicism Enthusiast",
-    "desc": "Grave of the D. Bungetzianu Family in the Bellu Cemetery in Bucharest, Romania"
-   },
-   {
-    "f": "Grave_of_the_Manicatide_Family_in_the_Bellu_Cemetery_in_Bucharest,_Romania_(01).jpg",
-    "w": 2866,
-    "h": 3352,
-    "lic": "CC BY-SA 4.0",
-    "art": "Neoclassicism Enthusiast",
-    "desc": "Grave of the Manicatide Family in the Bellu Cemetery in Bucharest, Romania"
-   },
-   {
-    "f": "Grave_of_Toma_Stelian_in_the_Bellu_Cemetery_in_Bucharest,_Romania_(02).jpg",
-    "w": 2764,
-    "h": 3978,
-    "lic": "CC BY-SA 4.0",
-    "art": "Neoclassicism Enthusiast",
-    "desc": "Grave of Toma Stelian in the Bellu Cemetery in Bucharest, Romania"
-   },
-   {
-    "f": "Grave_of_the_Visarion_Alexa_Family_in_the_Bellu_Cemetery_in_Bucharest,_Romania_(01).jpg",
-    "w": 2922,
-    "h": 3519,
-    "lic": "CC BY-SA 4.0",
-    "art": "Neoclassicism Enthusiast",
-    "desc": "Grave of the Visarion Alexa Family in the Bellu Cemetery in Bucharest, Romania"
-   },
-   {
-    "f": "Grave_of_the_Visarion_Alexa_Family_in_the_Bellu_Cemetery_in_Bucharest,_Romania_(02).jpg",
-    "w": 3670,
-    "h": 3046,
-    "lic": "CC BY-SA 4.0",
-    "art": "Neoclassicism Enthusiast",
-    "desc": "Grave of the Visarion Alexa Family in the Bellu Cemetery in Bucharest, Romania"
-   },
-   {
-    "f": "Grave_of_the_G._Ghinea_Dumitrescu_Family_in_the_Bellu_Cemetery_in_Bucharest,_Romania_(01).jpg",
-    "w": 2683,
-    "h": 3723,
-    "lic": "CC BY-SA 4.0",
-    "art": "Neoclassicism Enthusiast",
-    "desc": "Grave of the G. Ghinea Dumitrescu Family in the Bellu Cemetery in Bucharest, Romania"
-   },
-   {
-    "f": "Grave_of_the_Costin_Petrescu_Family_in_the_Bellu_Cemetery_in_Bucharest,_Romania_(02).jpg",
-    "w": 2863,
-    "h": 3891,
-    "lic": "CC BY-SA 4.0",
-    "art": "Neoclassicism Enthusiast",
-    "desc": "Grave of the Costin Petrescu Family in the Bellu Cemetery in Bucharest, Romania"
-   },
-   {
-    "f": "Grave_of_the_Hornoff-Tomoroga_Family_in_the_Bellu_Cemetery_in_Bucharest,_Romania_(01).jpg",
-    "w": 2587,
-    "h": 3999,
-    "lic": "CC BY-SA 4.0",
-    "art": "Neoclassicism Enthusiast",
-    "desc": "Grave of the Hornoff-Tomoroga Family in the Bellu Cemetery in Bucharest, Romania"
-   },
-   {
-    "f": "Grave_of_Ella_Gr._Cara-Costea_in_the_Bellu_Cemetery_in_Bucharest,_Romania_(01).jpg",
-    "w": 2727,
-    "h": 3562,
-    "lic": "CC BY-SA 4.0",
-    "art": "Neoclassicism Enthusiast",
-    "desc": "Grave of Ella Gr. Cara-Costea in the Bellu Cemetery in Bucharest, Romania"
-   },
-   {
-    "f": "Grave_of_Ella_Gr._Cara-Costea_in_the_Bellu_Cemetery_in_Bucharest,_Romania_(03).jpg",
-    "w": 3458,
-    "h": 2732,
-    "lic": "CC BY-SA 4.0",
-    "art": "Neoclassicism Enthusiast",
-    "desc": "Grave of Ella Gr. Cara-Costea in the Bellu Cemetery in Bucharest, Romania"
-   },
-   {
-    "f": "Grave_of_the_Ciobanu_Family_in_the_Bellu_Cemetery_in_Bucharest,_Romania_(01).jpg",
-    "w": 2909,
-    "h": 2959,
-    "lic": "CC BY-SA 4.0",
-    "art": "Neoclassicism Enthusiast",
-    "desc": "Grave of the Ciobanu Family in the Bellu Cemetery in Bucharest, Romania"
-   }
-  ]
- },
- "sarmale-3": {
-  "q": "Sauerkraut cabbage leaves",
-  "c": [
-   {
-    "f": "Workers_cleaning_cabbage,_ca_1925_(MOHAI_5543).jpg",
-    "w": 563,
-    "h": 700,
-    "lic": "Public domain",
-    "art": "Webster &amp; Stevens",
-    "desc": "In the 1920s, some of the produce from the fertile farmland around Kent, Washington went directly to Seattle markets, and some was processed locally. The Libby,"
-   },
-   {
-    "f": "Chemistry_of_red_cabbage.jpg",
-    "w": 1208,
-    "h": 906,
-    "lic": "CC BY-SA 3.0",
-    "art": "Yves.brenner",
-    "desc": "Red Cabbage's juice with: water, chlorhydric acid, acetic acid, ammoniac, sodium hydroxyde"
-   },
-   {
-    "f": "Расолница,јува.jpg",
-    "w": 2046,
-    "h": 2448,
-    "lic": "CC BY 4.0",
-    "art": "Emilija Pandovski",
-    "desc": "cabbage juice"
-   },
-   {
-    "f": "Lëng_Rasoji.jpg",
-    "w": 4990,
-    "h": 3918,
-    "lic": "CC BY-SA 4.0",
-    "art": "Rrahmani.v",
-    "desc": "Cabbage juice, or as it is known by its Albanian name Rasoj is a drink that has been present on our tables for a long time. It continues to be present even toda"
-   },
-   {
-    "f": "Rasoj.jpg",
-    "w": 4906,
-    "h": 4463,
-    "lic": "CC BY-SA 4.0",
-    "art": "Rrahmani.v",
-    "desc": "Cabbage juice, or as it is known by its Albanian name Rasoj is a drink that has been present on our tables for a long time. It continues to be present even toda"
-   },
-   {
-    "f": "Rode_kool_pH-indicator.jpg",
-    "w": 1024,
-    "h": 768,
-    "lic": "Public domain",
-    "art": "Laundry",
-    "desc": "red cabbage juice as pH indicator (red=acid -&gt; blue -&gt; geen -&gt; yellow=basic)"
-   },
-   {
-    "f": "Zitrone_Anthotypie_Chemigramm.jpg",
-    "w": 1168,
-    "h": 1748,
-    "lic": "CC BY-SA 4.0",
-    "art": "Hutschi",
-    "desc": "The photogram is a method in which the object is placed directly on the photographic paper. Its shadow prevents or reduces the exposure. In the chemigram, chemi"
-   },
-   {
-    "f": "Folio_of_a_composition_documenting_the_recipe_for_a_mercury_potion_from_the_Kartarpur_Bir_(1).jpg",
-    "w": 838,
-    "h": 1440,
-    "lic": "Public domain",
-    "art": "Guru Arjan Dev and Bhai Gurdas Bhalla (this particular composition may have been",
-    "desc": "Folio of a composition documenting the recipe for a mercury potion from the Kartarpur Bir. It is written in an archaic form of Gurmukhi, where interpuncts are u"
-   },
-   {
-    "f": "Folio_of_a_composition_documenting_the_recipe_for_a_mercury_potion_from_the_Kartarpur_Bir_(2).jpg",
-    "w": 898,
-    "h": 1440,
-    "lic": "Public domain",
-    "art": "Guru Arjan Dev and Bhai Gurdas Bhalla (this particular composition may have been",
-    "desc": "Folio of a composition documenting the recipe for a mercury potion from the Kartarpur Bir. It is written in an archaic form of Gurmukhi, where interpuncts are u"
-   }
-  ]
- },
- "bariis-0": {
-  "q": "Bariis iskukaris",
-  "c": [
-   {
-    "f": "Somalicamelmeat.jpg",
+    "f": "Pamir_Mountains_panorama.jpg",
     "w": 2592,
-    "h": 1936,
-    "lic": "CC BY 2.0",
-    "art": "Richard Faulder",
-    "desc": "A Somali camel meat dish."
+    "h": 1728,
+    "lic": "CC BY 3.0",
+    "art": "AmanovDmitry",
+    "desc": ""
    },
    {
-    "f": "SOMALI_FAVORITE_MAIN_FOOD.jpg",
-    "w": 2528,
-    "h": 1422,
+    "f": "Border_Pamir_highway_China.jpg",
+    "w": 5184,
+    "h": 3888,
+    "lic": "CC0",
+    "art": "Benoît Vicart",
+    "desc": "The Pamir Highway in Tadjikistan, with on the left the fence marking the border with China."
+   },
+   {
+    "f": "Pamir_Mountains_(6).jpg",
+    "w": 6600,
+    "h": 2498,
+    "lic": "CC BY 3.0",
+    "art": "AmanovDmitry",
+    "desc": "Pamir Mountains п.1"
+   },
+   {
+    "f": "Pamir_Mountains_(4).jpg",
+    "w": 2592,
+    "h": 1728,
+    "lic": "CC BY 3.0",
+    "art": "AmanovDmitry",
+    "desc": "Pamir Mountains п.1"
+   },
+   {
+    "f": "Map_of_Pamir_languages.png",
+    "w": 3180,
+    "h": 2120,
     "lic": "CC BY-SA 4.0",
-    "art": "Naimaisse",
-    "desc": "SOMALI FAVORITE MAIN FOOD"
+    "art": "DrHolsow",
+    "desc": "This map shows areals of the Pamir languages and the 'Iranian languages of the surrounding areas', that is, languages whose inclusion in the Pamir taxon is cont"
    },
    {
-    "f": "Photo_Portal_of_the_Lions_in_the_Basilica_of_San_Nicola_in_Bari_1936_-_Touring_Club_Italiano_s05978-01.jpg",
-    "w": 833,
-    "h": 1125,
-    "lic": "CC BY-SA 4.0",
-    "art": "Unknown authorUnknown author",
-    "desc": "Portal of the Lions in the Basilica of San Nicola in Bari."
+    "f": "Pamir_Mountains_(5).jpg",
+    "w": 2592,
+    "h": 1728,
+    "lic": "CC BY 3.0",
+    "art": "AmanovDmitry",
+    "desc": "Pamir Mountains п.2"
    },
    {
-    "f": "La_petite_these_-_Inc._-_Iubilatio_triumphi_Virginis_Deiparae_sub_Urbano_VIII_P.P._Max_1625_(19095366).jpg",
-    "w": 9219,
-    "h": 13554,
+    "f": "Pamir_Mountains_(1).jpg",
+    "w": 2592,
+    "h": 1728,
+    "lic": "CC BY 3.0",
+    "art": "AmanovDmitry",
+    "desc": "Pamir Mountains п.1"
+   },
+   {
+    "f": "Pamir_Mountains_(3).jpg",
+    "w": 2592,
+    "h": 1728,
+    "lic": "CC BY 3.0",
+    "art": "AmanovDmitry",
+    "desc": "Pamir Mountains п.1"
+   },
+   {
+    "f": "Pamir_Mountains_(2).jpg",
+    "w": 2592,
+    "h": 1728,
+    "lic": "CC BY 3.0",
+    "art": "AmanovDmitry",
+    "desc": "Pamir Mountains п.1"
+   },
+   {
+    "f": "ISS043-E-101900_-_View_of_Tajikistan_-_Pamir_Mountains_-_mountain_shadows_on_Fedchenko_Glacier_-_pik_Kovsovyh_-_Geppa_-_Anosova_-_Zlatoust_-_Skvorcova_-_pik_Malys_-_lednik_Klin_(cropped).jpg",
+    "w": 2539,
+    "h": 2115,
     "lic": "Public domain",
-    "art": "Jacques Callot",
-    "desc": "Tytuł: La petite thèse : Inc.: Iubilatio triumphi Virginis Deiparæ sub Urbano VIII P.P. Max ...Adres wydawniczy: Nanceij : Jac. Callot [...] excudit [...], 1625"
+    "art": "Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center",
+    "desc": "View of Tajikistan taken during ISS Expedition 43."
    }
   ]
  },
- "bariis-1": {
-  "q": "Mogadishu",
+ "qurutob-3": {
+  "q": "Qurut dried yogurt",
   "c": [
    {
-    "f": "A_man_carries_a_huge_hammerhead_through_the_streets_of_Mogadishu.jpg",
-    "w": 5000,
-    "h": 3333,
+    "f": "Qurut,_Aaruul_(or_khuruud),_chortan,_dried_yogurt,_jameed,_shilanch,_kishk,_qqet,_kurut_106.jpg",
+    "w": 6000,
+    "h": 4000,
     "lic": "CC BY-SA 4.0",
-    "art": "Marco Gualazzini",
-    "desc": "This is an image of \"African people at work\" from"
+    "art": "MarjonaKhidirova",
+    "desc": "Qurut, Aaruul (or khuruud), chortan, dried yogurt, jameed, shilanch, kishk, qqet, kurut"
    },
    {
-    "f": "Mogadishu_Somalia_1938.webp",
-    "w": 1140,
-    "h": 744,
-    "lic": "Public domain",
-    "art": "Italian Tourist Association",
-    "desc": "Old map of Mogadishu Somalia from 1938"
-   },
-   {
-    "f": "Mogadishu.png",
-    "w": 1024,
-    "h": 1024,
-    "lic": "CC BY 4.0",
-    "art": "AMISOM, Welimo28, AU-UN IST / STUART PRICE.",
-    "desc": "Collage of Mogadishu"
-   },
-   {
-    "f": "Mogadishu,_Somalia_water.jpg",
-    "w": 3840,
-    "h": 2311,
-    "lic": "CC BY 2.0",
-    "art": "SentinelHub",
-    "desc": "Mogadishu, Somalia Date: 2020-01-20 Sentinel-2 L2A + Enhanced True Color Composite Author: Monja Šebela Contains modified Copernicus Sentinel data [2019], proce"
-   },
-   {
-    "f": "UNPOS_CONFERENCE_SEPT_5th_and_6th,_Mogadishu_Somalia_(6129443215).jpg",
-    "w": 3000,
-    "h": 2000,
-    "lic": "CC0",
-    "art": "AMISOM Public Information",
-    "desc": "Press handout - au/Un ist/Anthony hunt PRESS HANDOUT - AU/UN IST/ANTHONY HUNT THE AU/UN IST IS A UN-CONTRACTED CAPABILITY THAT PROVIDES STRATEGIC COMMUNICATIONS"
-   },
-   {
-    "f": "UNPOS_CONFERENCE_SEPT_5th_and_6th,_Mogadishu_Somalia_(6129799608).jpg",
-    "w": 3000,
-    "h": 2000,
-    "lic": "CC0",
-    "art": "AMISOM Public Information",
-    "desc": "Press handout - au/Un ist/Anthony hunt the au/Un ist is a un-contracted capability that provides strategic communications support to the african union. Mission "
-   },
-   {
-    "f": "Former_parliament_building_of_Mogadishu,_Somalia_on_5_August_2013.jpg",
-    "w": 3766,
-    "h": 2511,
-    "lic": "CC0",
-    "art": "AMISOM Public Information",
-    "desc": "Two women walk past bombed-out and destroyed buildings in the Boondheere district of the Somali capital Mogadishu, 05 August, 2013. 06 August marks 2 years sinc"
-   },
-   {
-    "f": "UNPOS_CONFERENCE_SEPT_5th_and_6th,_Mogadishu_Somalia_(6129433337).jpg",
-    "w": 3000,
-    "h": 2000,
-    "lic": "CC0",
-    "art": "AMISOM Public Information",
-    "desc": "Signing of the agreement PRESS HANDOUT - AU/UN IST/ANTHONY HUNT THE AU/UN IST IS A UN-CONTRACTED CAPABILITY THAT PROVIDES STRATEGIC COMMUNICATIONS SUPPORT TO TH"
-   },
-   {
-    "f": "UNPOS_CONFERENCE_SEPT_5th_and_6th,_Mogadishu_Somalia_(6129987010).jpg",
-    "w": 3000,
-    "h": 2000,
-    "lic": "CC0",
-    "art": "AMISOM Public Information",
-    "desc": "Press handout - au/Un ist/Anthony hunt the au/Un ist is a un-contracted capability that provides strategic communications support to the african union. Mission "
-   },
-   {
-    "f": "UNPOS_CONFERENCE_SEPT_5th_and_6th,_Mogadishu_Somalia_(6129983492).jpg",
-    "w": 3000,
-    "h": 2000,
-    "lic": "CC0",
-    "art": "AMISOM Public Information",
-    "desc": "Signing of the agreement by Arab League representative PRESS HANDOUT - AU/UN IST/ANTHONY HUNT THE AU/UN IST IS A UN-CONTRACTED CAPABILITY THAT PROVIDES STRATEGI"
-   },
-   {
-    "f": "UNPOS_CONFERENCE_SEPT_5th_and_6th,_Mogadishu_Somalia_(6129810434).jpg",
-    "w": 3000,
-    "h": 2000,
-    "lic": "CC0",
-    "art": "AMISOM Public Information",
-    "desc": "Press handout - au/Un ist/Anthony hunt the au/Un ist is a un-contracted capability that provides strategic communications support to the african union. Mission "
-   },
-   {
-    "f": "UNPOS_CONFERENCE_SEPT_5th_and_6th,_Mogadishu_Somalia_(6129798916).jpg",
-    "w": 3000,
-    "h": 2000,
-    "lic": "CC0",
-    "art": "AMISOM Public Information",
-    "desc": "Press handout - au/Un ist/Anthony hunt the au/Un ist is a un-contracted capability that provides strategic communications support to the african union. Mission "
-   }
-  ]
- },
- "bariis-2": {
-  "q": "Somali food",
-  "c": [
-   {
-    "f": "Somalian_food.jpg",
-    "w": 1280,
-    "h": 720,
+    "f": "Qurut,_Aaruul_(or_khuruud),_chortan,_dried_yogurt,_jameed,_shilanch,_kishk,_qqet,_kurut_107.jpg",
+    "w": 6000,
+    "h": 4000,
     "lic": "CC BY-SA 4.0",
-    "art": "Rigan123",
-    "desc": "This is an image with the theme \"Health and Wellness in Africa\" from:"
+    "art": "MarjonaKhidirova",
+    "desc": "Qurut, Aaruul (or khuruud), chortan, dried yogurt, jameed, shilanch, kishk, qqet, kurut"
    },
    {
-    "f": "1936_Somali_Mogadishu_Food_Preparation.jpg",
-    "w": 882,
-    "h": 1196,
-    "lic": "Public domain",
-    "art": "Unknown authorUnknown author",
-    "desc": "1936 ITALY COLONY ITALIAN SOMALIA MOGADISHU FOOD PREPARATION"
-   },
-   {
-    "f": "1936_Somali_Mogadishu_Food_Preparation_B.jpg",
-    "w": 766,
-    "h": 1052,
-    "lic": "CC0",
-    "art": "Own work",
-    "desc": "1936 ITALY COLONY ITALIAN SOMALIA MOGADISHU FOOD PREPARATION"
-   },
-   {
-    "f": "Yemeni_Food_-_Muto_wot(sauce)_and_bread.jpg",
-    "w": 2774,
-    "h": 3397,
+    "f": "Qurut,_Aaruul_(or_khuruud),_chortan,_dried_yogurt,_jameed,_shilanch,_kishk,_qqet,_kurut_109.jpg",
+    "w": 6000,
+    "h": 4000,
     "lic": "CC BY-SA 4.0",
-    "art": "Jforauer",
-    "desc": "This is an image of food from"
+    "art": "MarjonaKhidirova",
+    "desc": "Oʻzbek qurti"
    },
    {
-    "f": "Somali_girls_with_food_aid.jpg",
-    "w": 960,
-    "h": 1280,
+    "f": "Qurut,_Aaruul_(or_khuruud),_chortan,_dried_yogurt,_jameed,_shilanch,_kishk,_qqet,_kurut_105.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "MarjonaKhidirova",
+    "desc": "Qurut, Aaruul (or khuruud), chortan, dried yogurt, jameed, shilanch, kishk, qqet, kurut"
+   },
+   {
+    "f": "Qurut,_Aaruul_(or_khuruud),_chortan,_dried_yogurt,_jameed,_shilanch,_kishk,_qqet,_kurut_108.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "MarjonaKhidirova",
+    "desc": "Qurut, Aaruul (or khuruud), chortan, dried yogurt, jameed, shilanch, kishk, qqet, kurut"
+   },
+   {
+    "f": "Dried_Salty_Yogurt_Curd_(5324568164).jpg",
+    "w": 1200,
+    "h": 896,
     "lic": "CC BY-SA 2.0",
-    "art": "New Ways Merka",
-    "desc": "Two Somali girls in Merca with food aid"
+    "art": "Peretz Partensky from San Francisco, USA",
+    "desc": "for narrative visit - jalalagood.com"
    },
    {
-    "f": "A_Somali_woman_shows_traditional_food_during_an_event_to_showcase_traditional_Somali_culture_week.jpg",
-    "w": 3984,
-    "h": 2656,
+    "f": "Mongolian_dried_yogurt.jpg",
+    "w": 4080,
+    "h": 3072,
+    "lic": "CC0",
+    "art": "Syced",
+    "desc": "Mongolian dried yogurt"
+   },
+   {
+    "f": "Qurut_(WLF).jpg",
+    "w": 5659,
+    "h": 3773,
     "lic": "CC BY-SA 4.0",
-    "art": "Faaris Adam",
-    "desc": "This is an image with the theme \"Play\" from: Somalia"
+    "art": "Sinchalak Musulmon",
+    "desc": "Handmade qurut, a traditional Central Asian dairy product made from strained and dried yogurt or sour milk."
    },
    {
-    "f": "Mashmash.jpg",
-    "w": 2287,
-    "h": 1515,
+    "f": "Kurt_in_Osh_market.jpg",
+    "w": 6000,
+    "h": 4000,
     "lic": "CC BY-SA 4.0",
-    "art": "Hussein el akaber",
-    "desc": "This is an image of food from"
+    "art": "Adam Harangozó",
+    "desc": "Kurt in a Kyrgyz market"
    },
    {
-    "f": "Hilib_Geel.jpg",
-    "w": 2988,
-    "h": 5312,
-    "lic": "CC BY-SA 4.0",
-    "art": "Abdifatah7",
-    "desc": "This is an image of food from"
+    "f": "Kurt_Vonnegut_by_Bernard_Gotfryd_(1965).jpg",
+    "w": 3243,
+    "h": 4815,
+    "lic": "Public domain",
+    "art": "Bernard Gotfryd / Adam Cuerden",
+    "desc": "Kurt Vonnegut by Bernard Gotfryd, colour transparency 35mm slide format. On mount: 71089392; Gotfryd set no.: C-720-001-A. Restoration: Colours adjusted to deal"
    },
    {
-    "f": "Soorcornmeal3.jpg",
-    "w": 1080,
+    "f": "Fromage_kyrghize.jpg",
+    "w": 2560,
     "h": 1920,
     "lic": "CC BY-SA 3.0",
-    "art": "Middayexpress",
-    "desc": "Bag of traditional Somali soor (cornmeal) manufactured by Somali Foods Inc."
+    "art": "Paul Munhoven",
+    "desc": "KURUT Traditonnal cheese of Kyrgyzstan."
    },
    {
-    "f": "Soorcornmeal1.jpg",
-    "w": 1080,
-    "h": 1920,
+    "f": "Kurt_Koch_par_Claude_Truong-Ngoc_décembre_2016.jpg",
+    "w": 3200,
+    "h": 4800,
     "lic": "CC BY-SA 3.0",
-    "art": "Middayexpress",
-    "desc": "Bag of traditional Somali soor (cornmeal) manufactured by Somali Foods Inc."
-   },
-   {
-    "f": "Soorcornmeal2.jpg",
-    "w": 1080,
-    "h": 1920,
-    "lic": "CC BY-SA 3.0",
-    "art": "Middayexpress",
-    "desc": "Bag of traditional Somali soor (cornmeal) manufactured by Somali Foods Inc."
-   },
-   {
-    "f": "SOMALI_FAVORITE_MAIN_FOOD.jpg",
-    "w": 2528,
-    "h": 1422,
-    "lic": "CC BY-SA 4.0",
-    "art": "Naimaisse",
-    "desc": "SOMALI FAVORITE MAIN FOOD"
+    "art": "Photo Claude TRUONG-NGOC",
+    "desc": "Kurt Koch par Claude Truong-Ngoc décembre 2016"
    }
   ]
  },
- "bariis-3": {
-  "q": "Hargeisa",
+ "tortilla-0": {
+  "q": "Tortilla de patatas",
   "c": [
    {
-    "f": "Hargeisa_Capital_of_Somaliland.jpg",
-    "w": 1000,
-    "h": 666,
-    "lic": "Public domain",
-    "art": "Yusuf Dahir",
-    "desc": "Hargeisa Capital of Somaliland"
+    "f": "Bocadillo_de_Tortilla_de_patatas_-_34.jpg",
+    "w": 3888,
+    "h": 2592,
+    "lic": "CC BY 3.0",
+    "art": "Tamorlan",
+    "desc": "Bocadillo de tortilla de patatas"
    },
    {
-    "f": "Sheikh_Madar_of_Hargeisa_(right).jpg",
-    "w": 551,
-    "h": 810,
-    "lic": "Public domain",
-    "art": "Ralph E Drake Brockman",
-    "desc": "Sheikh Madar of Hargeisa (right) with Sultan Deria Hassan photographed in 1912 by Ralph E Brockman"
+    "f": "Tortilla_de_Patatas_(Corte_transversal).jpg",
+    "w": 3888,
+    "h": 2592,
+    "lic": "CC BY-SA 3.0",
+    "art": "Tamorlan",
+    "desc": "Corte transversal de una tortilla de patatas"
    },
    {
-    "f": "Hargeisa_Somaliland_Map.jpg",
-    "w": 4096,
-    "h": 3256,
-    "lic": "Public domain",
-    "art": "UK Ministry of Defence",
-    "desc": "old map of Hargeisa Somaliland from 1959"
-   },
-   {
-    "f": "Hargeisa_War_Memorial_2007.jpg",
-    "w": 2592,
-    "h": 1944,
+    "f": "Tortilla_de_patatas_con_cebolla.jpg",
+    "w": 3753,
+    "h": 3117,
     "lic": "CC BY-SA 4.0",
-    "art": "Didzis Šēnbergs",
-    "desc": "The Hargeisa War Memorial, located in the center of Somaliland's capital Hargeisa, commemorates the Somaliland War of Independence."
+    "art": "Mentxuwiki",
+    "desc": "Tortilla de patatas con cebolla en el Bar Emar (Vitoria-Gasteiz)"
    },
    {
-    "f": "Street_Market_Hargeisa,_Somaliland_(29322262370).jpg",
+    "f": "Tortilla_de_patata_típica_de_Betanzos.jpg",
+    "w": 1960,
+    "h": 4032,
+    "lic": "CC0",
+    "art": "Bea.miau",
+    "desc": "Tortilla de patata al estilo de Betanzos: sin cebolla y muy poco cuajada pero con las patatas bien hechas. Se hace todos los años una fiesta en la localidad que"
+   },
+   {
+    "f": "Tortilla_de_patata_-_San_Sebastián.jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY-SA 2.0",
+    "art": "Kent Wang",
+    "desc": "Tortilla de patat, dividida en 'pintxos'. San Sebastián"
+   },
+   {
+    "f": "Tortilla_Española.jpg",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY-SA 4.0",
+    "art": "Juan Emilio Prades Bel",
+    "desc": "Tortilla Española. Tortilla de patatas. Tortilla española, ingredientes básicos: huevos, patatas, aceite de oliva virgen extra, cebolla (opcional) y sal."
+   },
+   {
+    "f": "Open_toast_-_spanish_omelette.JPG",
+    "w": 3888,
+    "h": 2592,
+    "lic": "CC BY-SA 3.0",
+    "art": "Tamorlan",
+    "desc": "Semitostas de tortilla española"
+   },
+   {
+    "f": "Tortilla_española_con_patatas_y_cebolla.jpg",
+    "w": 5184,
+    "h": 3888,
+    "lic": "CC BY 4.0",
+    "art": "Juan Emilio Prades Bel",
+    "desc": "Tortilla española con patatas y cebolla"
+   },
+   {
+    "f": "Tortilla_patatas_alioli.JPG",
+    "w": 3888,
+    "h": 2592,
+    "lic": "CC BY-SA 3.0",
+    "art": "Mikespanish",
+    "desc": "Bocadillo prepared with spanish omelette covered with alioli."
+   },
+   {
+    "f": "Spanish_Omelette_Broken_Eggs.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC0",
+    "art": "HuevosRotos1991",
+    "desc": "Tortilla de patatas en Londres en Broken Eggs"
+   },
+   {
+    "f": "Tortilla_española_kuku_sabzi_hybrid.jpg",
+    "w": 1536,
+    "h": 2048,
+    "lic": "CC0",
+    "art": "Jarrod Baniqued",
+    "desc": "Kuku sabzi with potato slices"
+   },
+   {
+    "f": "Tortilla_de_Patatas_Vegana.png",
+    "w": 1920,
+    "h": 2560,
+    "lic": "CC BY-SA 4.0",
+    "art": "Uvulum",
+    "desc": "Un plato con tres cuartos de una tortilla de patatas vegana redonda con un cuchillo en un alféizar."
+   }
+  ]
+ },
+ "tortilla-1": {
+  "q": "Madrid Plaza Mayor",
+  "c": [
+   {
+    "f": "Plaza_Mayor_de_Madrid_-_01.jpg",
+    "w": 3888,
+    "h": 2916,
+    "lic": "CC BY-SA 3.0",
+    "art": "Carlos Delgado",
+    "desc": "Plaza Mayor, Madrid, Spain."
+   },
+   {
+    "f": "Felipe_III_-_Plaza_Mayor_de_Madrid_-_01.jpg",
+    "w": 2250,
+    "h": 3000,
+    "lic": "CC BY-SA 3.0",
+    "art": "Carlos Delgado",
+    "desc": "Statue of Felipe III in the Plaza Mayor, Madrid, Spain."
+   },
+   {
+    "f": "Windows_at_Plaza_Mayor_-_Madrid_(2).JPG",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 3.0",
+    "art": "José Luiz",
+    "desc": "Janelas"
+   },
+   {
+    "f": "Plaza_Mayor,_Madrid,_España,_2023-01-03,_DD_78.jpg",
+    "w": 6936,
+    "h": 5372,
+    "lic": "CC BY-SA 4.0",
+    "art": "Diego Delso",
+    "desc": "Plaza Mayor, Madrid, Spain"
+   },
+   {
+    "f": "Plaza_Mayor,_Madrid_20180720.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Suicasmo",
+    "desc": "Plaza Mayor, Madrid"
+   },
+   {
+    "f": "Madrid,_Plaza_Mayor,_2016,_(02).jpg",
+    "w": 4272,
+    "h": 2848,
+    "lic": "CC BY-SA 4.0",
+    "art": "Draceane",
+    "desc": "Plaza Mayor, Madrid"
+   },
+   {
+    "f": "Plaza_Mayor_De_Madrid_(215862629).jpeg",
+    "w": 2048,
+    "h": 1362,
+    "lic": "CC BY 3.0",
+    "art": "Francisco Anzola",
+    "desc": "500px provided description: Plaza Mayor De Madrid [#sky ,#city ,#street ,#travel ,#old ,#tourism ,#tourist ,#urban ,#architecture ,#building ,#square ,#town ,#c"
+   },
+   {
+    "f": "Casa_de_la_Panadería,_Plaza_Mayor,_Madrid,_Spain.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Artem Vynohradov",
+    "desc": "Plaza Mayor is a major public space in the heart of Madrid, the capital of Spain."
+   },
+   {
+    "f": "Detail_of_Plaza_Mayor_in_Madrid,_Spain.jpg",
+    "w": 1530,
+    "h": 2291,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jan Kranendonk (https://www.jankranendonk.nl)",
+    "desc": "Detail of Plaza Mayor in Madrid, Spain"
+   },
+   {
+    "f": "Plaza_Mayor_de_Madrid,_Oct_1999_-_05.jpg",
+    "w": 4586,
+    "h": 7121,
+    "lic": "CC BY-SA 4.0",
+    "art": "Infrogmation",
+    "desc": "Plaza Mayor,Madrid, Oct 1999"
+   },
+   {
+    "f": "Plaza_Mayor_de_Madrid_(panorámica).jpg",
+    "w": 10844,
+    "h": 4904,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nemo",
+    "desc": "Plaza Mayor de Madrid (panorámica)"
+   },
+   {
+    "f": "Plaza_Mayor_de_Madrid,_Oct_1999_-_03.jpg",
+    "w": 7155,
+    "h": 4735,
+    "lic": "CC BY-SA 4.0",
+    "art": "Infrogmation",
+    "desc": "Plaza Mayor,Madrid, Oct 1999"
+   }
+  ]
+ },
+ "tortilla-2": {
+  "q": "Spanish tapas bar",
+  "c": [
+   {
+    "f": "(_Tapas_in_Spain,_Madrid_).jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "David Adam Kess",
+    "desc": "( Tapas in Spain, Madrid )"
+   },
+   {
+    "f": "(_Heineken,_a_glass_of_Heineken,_at_a_Tapas_bar_in_Madrid._behind_the_glass_of_Heineken_is_a_plate_of_tapas._).jpg",
+    "w": 3456,
+    "h": 4608,
+    "lic": "CC BY-SA 4.0",
+    "art": "David Adam Kess",
+    "desc": "Tapas Madrid"
+   },
+   {
+    "f": "(_Madrid,_Spain,_Tapas_)_best_of_the_best_of_the_best.jpg",
+    "w": 3456,
+    "h": 4608,
+    "lic": "CC BY-SA 4.0",
+    "art": "David Adam Kess",
+    "desc": "Tapas Madrid, Spain, tapas"
+   },
+   {
+    "f": "Tapas_Bar_and_Dog_-_Seville_-_Spain.jpg",
+    "w": 3456,
+    "h": 2304,
+    "lic": "CC BY-SA 3.0",
+    "art": "Adam Jones, Ph.D.",
+    "desc": "Tapas Bar and Dog - Seville - Spain"
+   },
+   {
+    "f": "Simply_Spanish_Tapas_Bar_at_56th_Paella_Contest_in_Sueca_01.jpg",
+    "w": 8000,
+    "h": 6124,
+    "lic": "CC BY-SA 3.0",
+    "art": "Dorieo",
+    "desc": "Simply Spanish Tapas Bar, Melbourne, Australia, at 56th Paella Contest in Sueca, 2016."
+   },
+   {
+    "f": "(_Madrid,_Spain,_tapas,_Jamón_serrano_is_a_type_of_dry-cured_Spanish_jamón_).jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "David Adam Kess",
+    "desc": "Tapas Madrid"
+   },
+   {
+    "f": "(_a_plate_of_tapas_in_Madrid,_Spain_behind_a_glass_of_Heineken_).jpg",
+    "w": 3456,
+    "h": 4608,
+    "lic": "CC BY-SA 4.0",
+    "art": "David Adam Kess",
+    "desc": "a plate of tapas in Madrid, Spain behind a glass of Heineken"
+   },
+   {
+    "f": "Wedding_Party_at_a_Tapas_Bar_-_Seville_-_Spain.jpg",
+    "w": 3456,
+    "h": 2304,
+    "lic": "CC BY-SA 3.0",
+    "art": "Adam Jones, Ph.D.",
+    "desc": "Wedding Party at a Tapas Bar - Seville - Spain"
+   },
+   {
+    "f": "Palo_Santo_Cafe,_Aranda_de_Duero,_Spain,_Jamón_serrano,_Tapas_Bar_&_Restaurant.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "David Adam Kess",
+    "desc": "Palo Santo Cafe, Aranda de Duero, Spain Europe Tapas Bar"
+   },
+   {
+    "f": "Tapas_Bar_&_Restaurant,_Palo_Santo_Cafe,_Aranda_de_Duero.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "David Adam Kess",
+    "desc": "Spanish omelette, (English) Tortilla Espanola, (Spanish) Palo Santo Cafe Aranda de Duero, Spain Europe Tapas Bar Photography by David Adam Kess"
+   },
+   {
+    "f": "La_Tasca,_Greek_Street,_Leeds.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 3.0",
+    "art": "Mtaylor848",
+    "desc": "La Tasca Tapas Bar on Greek Street, Leeds. Taken in November 2009."
+   },
+   {
+    "f": "Tapas_Bar_&_Restaurant,_Palo_Santo_Cafe,_Mahou_(beer),_brewed_by_the_Spanish_brewing_company.jpg",
+    "w": 3456,
+    "h": 4608,
+    "lic": "CC BY-SA 4.0",
+    "art": "David Adam Kess",
+    "desc": "Palo Santo Cafe, Aranda de Duero Tapas Bar"
+   }
+  ]
+ },
+ "tortilla-3": {
+  "q": "Potato field Spain",
+  "c": [
+   {
+    "f": "Peones_in_potato_field.jpg",
+    "w": 1024,
+    "h": 653,
+    "lic": "CC BY-SA 2.0",
+    "art": "Goldmund100",
+    "desc": "Labores agrícolas en la provincia de Córdoba, España."
+   },
+   {
+    "f": "Haría_-_LZ-204-Lugar_Diseminado_Ye_-_Casas_la_Breña_-_Potato_02_ies.jpg",
+    "w": 3888,
+    "h": 2592,
+    "lic": "CC BY-SA 3.0",
+    "art": "Frank Vincentz",
+    "desc": "Potato field, Lugar Diseminado Ye (LZ-204), close to \"Casas la Breña\" in Haría"
+   },
+   {
+    "f": "Haría_-_LZ-204-Lugar_Diseminado_Ye_-_Casas_la_Breña_-_Potato_01_ies.jpg",
+    "w": 3888,
+    "h": 2592,
+    "lic": "CC BY-SA 3.0",
+    "art": "Frank Vincentz",
+    "desc": "Potato field, Lugar Diseminado Ye (LZ-204), close to \"Casas la Breña\" in Haría"
+   },
+   {
+    "f": "Acueductos_subterráneos_de_Cantalloc,_Nazca,_Perú,_2015-07-29,_DD_09.JPG",
+    "w": 8427,
+    "h": 5694,
+    "lic": "CC BY-SA 4.0",
+    "art": "Diego Delso",
+    "desc": "View of some of the Cantalloc aqueducts located near the city of Nasca, Peru. There are more than 40 and they were built by the Nasca culture, a pre-Inca civili"
+   },
+   {
+    "f": "Navarra_(1982)_03.jpg",
+    "w": 1065,
+    "h": 694,
+    "lic": "CC BY-SA 4.0",
+    "art": "LBM1948",
+    "desc": "Grain and potato fields. Cabredo, Navarre, Spain"
+   },
+   {
+    "f": "Aberásturi_-_Planta_de_patata_01.jpg",
+    "w": 4536,
+    "h": 3406,
+    "lic": "CC BY-SA 4.0",
+    "art": "Basotxerri",
+    "desc": "Potato plants near Aberasturi on the Alavese Plains. Basque Country, Spain"
+   },
+   {
+    "f": "Aberásturi_-_Planta_de_patata_02.jpg",
+    "w": 4427,
+    "h": 3283,
+    "lic": "CC BY-SA 4.0",
+    "art": "Basotxerri",
+    "desc": "Potato plants near Aberasturi on the Alavese Plains. Basque Country, Spain"
+   },
+   {
+    "f": "Patacas_Olveda.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Estevoaei",
+    "desc": "Plantación de patacas en Olveda, Antas de Ulla"
+   },
+   {
+    "f": "Huertahernando_huerta_patatas_ni.JPG",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nicolás Pérez",
+    "desc": "Huertahernando in the province of Guadalajara, Spain Potatoes orchid near the village."
+   },
+   {
+    "f": "Comarca_histórica_de_la_Huerta_de_Valencia,_campo_plantado_de_patatas_en_Benifaraig.jpg",
+    "w": 5184,
+    "h": 3888,
+    "lic": "CC BY 4.0",
+    "art": "Juan Emilio Prades Bel",
+    "desc": "Comarca histórica de la Huerta de Valencia, campo plantado de patatas en Benifaraig."
+   },
+   {
+    "f": "Lubina_a_la_Espalda-2009.jpg",
+    "w": 3888,
+    "h": 2592,
+    "lic": "CC BY 3.0",
+    "art": "Tamorlan",
+    "desc": "Lubina a la espalda"
+   },
+   {
+    "f": "Siembra_de_papa.jpg",
+    "w": 3088,
+    "h": 2056,
+    "lic": "CC BY-SA 4.0",
+    "art": "NAntequera",
+    "desc": "Un grupo de personas sembrando papa con la ayuda de una yunta de bueyes, los varones manejan la yunta, otros hombres van echando el abono y las mujeres ponen la"
+   }
+  ]
+ },
+ "msemen-0": {
+  "q": "Msemen",
+  "c": [
+   {
+    "f": "Msemmem.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC0",
+    "art": "Popo le Chien",
+    "desc": "Msemmems en train de cuire."
+   },
+   {
+    "f": "Smen_msemmen.jpg",
+    "w": 2256,
+    "h": 1496,
+    "lic": "CC BY-SA 3.0",
+    "art": "Lucyin",
+    "desc": "مسمّن (sôte di galete å boure), avou do سمن (seur boure) so l'assîte"
+   },
+   {
+    "f": "Msemmen.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC0",
+    "art": "Popo le Chien",
+    "desc": "Une msemmen marocaine"
+   },
+   {
+    "f": "Messemen_kabyle.jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "Amemzrane",
+    "desc": ""
+   },
+   {
+    "f": "Msemmen-Ghrayef.jpg",
+    "w": 2816,
+    "h": 2112,
+    "lic": "CC BY-SA 3.0",
+    "art": "Indif",
+    "desc": "Assortiment de msemmen (ou ghrayef)"
+   },
+   {
+    "f": "Rghaif_(detalle).jpg",
+    "w": 3888,
+    "h": 2592,
+    "lic": "CC BY-SA 3.0",
+    "art": "Tamorlan",
+    "desc": "Detalle de un Rghaif"
+   },
+   {
+    "f": "Msemmen.JPG",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY-SA 4.0",
+    "art": "Juan Emilio Prades Bel",
+    "desc": "El msemmem es un pan plano muy fino, elaborado con harina de trigo y elaborado con muy poca levadura. Originario de Marruecos. También se toma en forma de pasta"
+   },
+   {
+    "f": "Msemmen_(_réalisées_par_Hadni_S_).jpg",
+    "w": 2592,
+    "h": 2592,
+    "lic": "CC BY-SA 4.0",
+    "art": "Tililen84",
+    "desc": "Msemmen de forme carrée ( réalisées par Hadni S )"
+   },
+   {
+    "f": "طبق_المسمن.jpg",
+    "w": 2048,
+    "h": 2048,
+    "lic": "CC BY-SA 4.0",
+    "art": "Muhammed amine benloulou",
+    "desc": "المْسمْن أو الملوي، أو الرغايف حسب كل منطقة، هو أحد أشهر فطائر المطبخ المغاربي"
+   },
+   {
+    "f": "A_woman_from_Morocco_prepares_Msemen.jpg",
+    "w": 1728,
+    "h": 1728,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mounir Neddi",
+    "desc": "سيدة من المغرب اثناء اعدادها لوجبة لمسمن أو الملوي"
+   },
+   {
+    "f": "Msammen.jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 3.0",
+    "art": "50musta",
+    "desc": "msammen e un tipo di pane a piadina molto popolare in marocco"
+   },
+   {
+    "f": "Msemen.jpg",
+    "w": 720,
+    "h": 960,
+    "lic": "CC BY-SA 4.0",
+    "art": "Madapineapple",
+    "desc": "It is like a Moroccan pancake"
+   }
+  ]
+ },
+ "msemen-1": {
+  "q": "Fes medina",
+  "c": [
+   {
+    "f": "Medina_of_Fes,_Marocco.jpg",
+    "w": 4592,
+    "h": 2694,
+    "lic": "CC BY-SA 4.0",
+    "art": "Petar Milošević",
+    "desc": "Medina of Fes, Marocco"
+   },
+   {
+    "f": "Looking_Upon_The_Medina_in_Fes,_Morocco.jpg",
     "w": 3264,
     "h": 2448,
     "lic": "CC BY-SA 2.0",
-    "art": "Clay Gilliland from Chandler, U.S.A.",
-    "desc": "Street Market Hargeisa, Somaliland"
+    "art": "Sim Br",
+    "desc": "Fez, Morocco shared with pixbuf.com"
    },
    {
-    "f": "Hargeisa,_2024.jpg",
-    "w": 7952,
-    "h": 5304,
-    "lic": "CC BY 4.0",
-    "art": "Mheidegger",
-    "desc": "Hargeisa, 2024"
-   },
-   {
-    "f": "Hargeisa_Cattle_Market.jpg",
-    "w": 7952,
-    "h": 5304,
-    "lic": "CC BY 4.0",
-    "art": "Mheidegger",
-    "desc": "Hargeisa Cattle Market"
-   },
-   {
-    "f": "Hargeisa_capital_of_Somaliland.jpg",
-    "w": 1920,
-    "h": 1080,
-    "lic": "Public domain",
-    "art": "Anoop Santhakumar",
-    "desc": "Aerial view of Hargeisa capital of Somaliland"
-   },
-   {
-    "f": "Hargeisa_map.jpg",
-    "w": 962,
-    "h": 684,
-    "lic": "Public domain",
-    "art": "OpenStreetMap",
-    "desc": "Hargeisa map"
-   },
-   {
-    "f": "Sheikh_Madar_of_Hargeisa.png",
-    "w": 544,
-    "h": 859,
+    "f": "Old_medina_fes_city.jpg",
+    "w": 3456,
+    "h": 4608,
     "lic": "CC BY-SA 4.0",
-    "art": "Vittorio Bottego",
-    "desc": "Sheikh Madar of Hargeisa with a bodyguard in 1895 drawn by Vittorio Bottego"
+    "art": "Mohammed.salhi",
+    "desc": "Pont old medina fes"
    },
    {
-    "f": "Aerial_view_of_Hargeisa_DJI_0236.jpg",
-    "w": 4000,
-    "h": 2250,
+    "f": "Fes_medina_street_DSCF3721.jpg",
+    "w": 2700,
+    "h": 3572,
     "lic": "CC BY-SA 4.0",
-    "art": "Ridwan Bukhari",
-    "desc": "Aerial view of Hargeisa."
+    "art": "R Prazeres",
+    "desc": "House in a small public square in Fes el-Bali, across from the Funduq Sagha"
    },
    {
-    "f": "Hargeisa_War_Memorial.jpg",
-    "w": 1810,
-    "h": 1160,
-    "lic": "CC0",
-    "art": "Buufin",
-    "desc": "A newly rebuilt Hargeisa War Memorial"
-   }
-  ]
- },
- "sopaparaguaya-0": {
-  "q": "Sopa paraguaya",
-  "c": [
+    "f": "Fes_el_Bali(js).jpg",
+    "w": 5610,
+    "h": 3681,
+    "lic": "CC BY 3.0",
+    "art": "Jerzystrzelecki",
+    "desc": "Fez. Widok na Starą Medinę(Fes el Bali) z czwartego piętra karawanseraju"
+   },
    {
-    "f": "Sopa_paraguaya_(porción_de_bandeja).jpg",
+    "f": "Medina_of_Fez_062023_309.jpg",
     "w": 4032,
-    "h": 2268,
+    "h": 3024,
     "lic": "CC BY-SA 4.0",
-    "art": "Tubby3",
-    "desc": "Sopa paraguaya"
+    "art": "Yamen",
+    "desc": "Medina of Fe"
    },
    {
-    "f": "Sopa_paraguaya_(servida_en_tabla_de_madera).jpg",
+    "f": "Medina_of_Fez_062023_250.jpg",
     "w": 4032,
-    "h": 2268,
+    "h": 3024,
     "lic": "CC BY-SA 4.0",
-    "art": "Horacio Cambeiro",
-    "desc": "Sopa paraguaya servida en tabla de madera."
+    "art": "Yamen",
+    "desc": "Medina of Fe"
    },
    {
-    "f": "Sopa_Ryguasu.png",
-    "w": 1640,
-    "h": 1029,
-    "lic": "CC BY-SA 4.0",
-    "art": "Overkill53",
-    "desc": "Sopa paraguaya with chicken"
-   },
-   {
-    "f": "Sopa_paraguaya_(horneada).jpg",
-    "w": 16320,
-    "h": 12240,
-    "lic": "CC BY 4.0",
-    "art": "Horacio Cambeiro",
-    "desc": "Sopa paraguaya (horneada)."
-   },
-   {
-    "f": "Sopa_paraguaya_cortada_en_porciones.jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 3.0",
-    "art": "Horacio Cambeiro",
-    "desc": "A plate of traditional sopa paraguaya cut into square portions, served on a white dish in a buffet setting. The image shows the spongy texture and the character"
-   },
-   {
-    "f": "Preparation_of_Paraguayan_sopa_paraguaya_with_ground_corn_and_cheese_in_Capioví,_Misiones,_Argentina.jpg",
-    "w": 3904,
-    "h": 2328,
-    "lic": "CC BY-SA 3.0",
-    "art": "Horacio Cambeiro",
-    "desc": "Preparation of sopa paraguaya, a traditional Paraguayan savory corn dish also popular in northeastern Argentina. The photograph shows a stage of preparation in "
-   },
-   {
-    "f": "Sopa_paraguaya_(al_horno).jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY 4.0",
-    "art": "Horacio Cambeiro",
-    "desc": "Sopa paraguaya (horneada)."
-   },
-   {
-    "f": "Sopa_paraguaya_(estilo_Nordeste_argentino).jpg",
-    "w": 960,
-    "h": 1280,
-    "lic": "CC BY 3.0",
-    "art": "Horacio Cambeiro",
-    "desc": "La sopa paraguaya es un plato típico de la gastronomía de Paraguay y de la gastronomía del Nordeste argentino, producto del sincretismo guaraní y español. Los g"
-   },
-   {
-    "f": "Sopa_paraguaya_(porciones).jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY 4.0",
-    "art": "Horacio Cambeiro",
-    "desc": "Sopa paraguaya (porciones)."
-   },
-   {
-    "f": "Sopa_paraguaya_(ración).jpg",
-    "w": 4032,
-    "h": 2268,
-    "lic": "CC BY-SA 4.0",
-    "art": "Horacio Cambeiro",
-    "desc": "Sopa paraguaya (ración) hecha en la Provincia de Misiones, Argentina."
-   },
-   {
-    "f": "Sopa_paraguaya_en_porción_individual_(20537).jpg",
-    "w": 3700,
-    "h": 3000,
-    "lic": "CC BY-SA 3.0",
-    "art": "Horacio Cambeiro",
-    "desc": "Sopa paraguaya en porción individual"
-   },
-   {
-    "f": "Sopa_paraguaya_(porción_tradicional).jpg",
-    "w": 4000,
-    "h": 2716,
-    "lic": "CC BY 3.0",
-    "art": "Horacio Cambeiro",
-    "desc": "Sopa paraguaya (porción tradicional) hecha en (Autoservicio \"Super-Mix\" Anexo: Panadería) ciudad de Capioví, Provincia de Misiones, Argentina."
-   }
-  ]
- },
- "sopaparaguaya-1": {
-  "q": "Asunción",
-  "c": [
-   {
-    "f": "Asunción_residencial.png",
-    "w": 1186,
-    "h": 887,
-    "lic": "CC BY-SA 4.0",
-    "art": "Overkill53",
-    "desc": "Buildings in Asunción"
-   },
-   {
-    "f": "Puente_Asunción_y_Nueva_Asunción.png",
-    "w": 1272,
-    "h": 872,
-    "lic": "CC BY-SA 4.0",
-    "art": "Overkill53",
-    "desc": "Bridge in Asunción"
-   },
-   {
-    "f": "Asunción_Paraguay.jpg",
-    "w": 975,
-    "h": 551,
-    "lic": "CC BY-SA 4.0",
-    "art": "AnonymousUnknown author",
-    "desc": "Asunción Paraguay"
-   },
-   {
-    "f": "Zona_residencial_de_Asunción.png",
-    "w": 1920,
-    "h": 858,
-    "lic": "CC BY-SA 4.0",
-    "art": "Overkill53",
-    "desc": "Buildings in Asunción"
-   },
-   {
-    "f": "Guardias_del_Congreso_Nacional,_Asunción_PAR.jpg",
-    "w": 1944,
-    "h": 2592,
-    "lic": "CC BY-SA 4.0",
-    "art": "Stefano Vigorelli",
-    "desc": "Guardie del Congreso Nacional, Asunción"
-   },
-   {
-    "f": "U.S._Embassy_in_Asunción,_PY.jpg",
-    "w": 2560,
-    "h": 1707,
-    "lic": "Public domain",
-    "art": "U.S. Department of State",
-    "desc": "Embassy of the United States in Asunción, Paraguay"
-   },
-   {
-    "f": "Panorama_nuevo_centro_de_Asunción.png",
-    "w": 1497,
-    "h": 582,
-    "lic": "CC BY-SA 4.0",
-    "art": "Overkill53",
-    "desc": "Skyline of the new center of Asunción"
-   },
-   {
-    "f": "Asunción_desde_el_barrio_Herrera.png",
-    "w": 1920,
-    "h": 906,
-    "lic": "CC0",
-    "art": "Overkill53",
-    "desc": "View of Asunción, looking northwest from the northern corner of the neighborhood of Herrera, Edificio Civis Alpha in the foreground"
-   },
-   {
-    "f": "Costanera_Sur_Cerro_Lambaré_2.png",
-    "w": 1356,
-    "h": 1015,
-    "lic": "CC0",
-    "art": "Overkill53",
-    "desc": "Costanera Sur, Asunción"
-   },
-   {
-    "f": "Puente_Héroes_del_Chaco_2.png",
-    "w": 1355,
-    "h": 1015,
-    "lic": "CC0",
-    "art": "Overkill53",
-    "desc": "Bridge in Asunción"
-   },
-   {
-    "f": "Avenida_Aviadores_del_Chaco.png",
-    "w": 1270,
-    "h": 892,
-    "lic": "CC BY-SA 4.0",
-    "art": "Overkill53",
-    "desc": "Buildings and avenue in Asunción"
-   },
-   {
-    "f": "Costanera_Asunción.png",
-    "w": 1516,
-    "h": 882,
-    "lic": "CC BY-SA 4.0",
-    "art": "Overkill53",
-    "desc": "Costanera Asunción"
-   }
-  ]
- },
- "sopaparaguaya-2": {
-  "q": "Paraguay chipa",
-  "c": [
-   {
-    "f": "Chipa_Paraguay.jpg",
-    "w": 3072,
-    "h": 2304,
-    "lic": "CC BY-SA 3.0",
-    "art": "Ekem at English Wikipedia",
-    "desc": "Typical Paraguayan chipas"
-   },
-   {
-    "f": "Chipa_manduví.png",
-    "w": 997,
-    "h": 767,
-    "lic": "CC BY-SA 4.0",
-    "art": "Overkill53",
-    "desc": "Chipa Manduví, a traditional paraguayan food."
-   },
-   {
-    "f": "Paraguayan_chipa_guazú.jpg",
-    "w": 4253,
-    "h": 3190,
-    "lic": "CC BY-SA 4.0",
-    "art": "Amambay T",
-    "desc": "Chipa guazu served with salad"
-   },
-   {
-    "f": "Chipa_so'o.jpg",
-    "w": 827,
-    "h": 765,
-    "lic": "CC BY-SA 4.0",
-    "art": "Overkill53",
-    "desc": "Chipa so'o is a paraguayan food made of corn flour, meat, eggs, lemon and pork fat"
-   },
-   {
-    "f": "Chipa_Chutita.png",
-    "w": 1065,
-    "h": 762,
-    "lic": "CC BY-SA 4.0",
-    "art": "Overkill53",
-    "desc": "Chipa Chutita, a traditional paraguayan food"
-   },
-   {
-    "f": "Chipa_rápida_paraguay.png",
-    "w": 898,
-    "h": 656,
-    "lic": "CC BY-SA 4.0",
-    "art": "Overkill53",
-    "desc": "Fast chipa, a light version of traditional paraguayan chipa"
-   },
-   {
-    "f": "Chipa_131450.jpg",
-    "w": 1600,
-    "h": 900,
-    "lic": "CC BY-SA 4.0",
-    "art": "Cmasi",
-    "desc": "Chipa is the most typical food from Paraguay"
-   },
-   {
-    "f": "Chipa_131443.jpg",
-    "w": 1600,
-    "h": 900,
-    "lic": "CC BY-SA 4.0",
-    "art": "Cmasi",
-    "desc": "Chipa is the most typical food from Paraguay"
-   },
-   {
-    "f": "Chipa_so'o_(closeup).jpg",
-    "w": 1388,
-    "h": 1010,
-    "lic": "CC BY 3.0",
-    "art": "pukupukuch paraguay",
-    "desc": "【Vamos a merendar en Paraguay】Probando chipa so'o y cocido en Hijas de Feliciana de Fariña 2020.2 Fuimos a merendar a uno de los locales de Hijas de Feliciana d"
-   },
-   {
-    "f": "Vendedor_de_chipa_en_motocicleta_en_el_Circuito_Comercial_de_Encarnación_(Paraguay).jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 3.0",
-    "art": "Horacio Cambeiro",
-    "desc": "Vendedor ambulante de chipa desplazándose en motocicleta por el Circuito Comercial de Encarnación, departamento de Itapúa, Paraguay. La venta ambulante de chipa"
-   },
-   {
-    "f": "Chipa_Guazú_(plato).jpg",
-    "w": 1280,
-    "h": 768,
-    "lic": "CC BY 3.0",
-    "art": "Horacio Cambeiro",
-    "desc": "Chipa guazú es una torta de maíz o pastel de choclo cocida al horno o tatacuá, y constituye una de las 70 variedades identificadas de chipa, comida originaria d"
-   },
-   {
-    "f": "Chipa_Guazú_(estilo_argentino).jpg",
-    "w": 1032,
-    "h": 774,
-    "lic": "CC BY 3.0",
-    "art": "Horacio Cambeiro",
-    "desc": "Chipa guazú es una torta de maíz o pastel de choclo cocida al horno o tatacuá, y constituye una de las 70 variedades identificadas de chipa, comida originaria d"
-   }
-  ]
- },
- "sopaparaguaya-3": {
-  "q": "Tatakua oven",
-  "c": [
-   {
-    "f": "Palacio_de_la_Reunificación,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_28.JPG",
-    "w": 3302,
-    "h": 4561,
-    "lic": "CC BY-SA 3.0",
-    "art": "Diego Delso",
-    "desc": "Oven, Reunification Palace, Ho Chi Minh City, Vietnam"
-   },
-   {
-    "f": "Felsenkammer_oven_20200207.jpg",
-    "w": 2548,
-    "h": 4342,
-    "lic": "CC BY-SA 3.0",
-    "art": "Daniel Kraft",
-    "desc": "Outdoor BBQ oven on the terrace of the Felsenkammer hut in Fallätsche."
-   },
-   {
-    "f": "Clay_oven_near_Kouty,_Třebíč_District.jpg",
-    "w": 3888,
-    "h": 2592,
-    "lic": "CC BY-SA 3.0",
-    "art": "Jiří Sedláček",
-    "desc": "Clay oven in Třebíč district, Czech Republic."
-   },
-   {
-    "f": "DYI_clay_oven_at_scout_camp_near_Kouty,_Třebíč_District.jpg",
-    "w": 3888,
-    "h": 2592,
-    "lic": "CC BY-SA 3.0",
-    "art": "Jiří Sedláček",
-    "desc": "DYI clay oven at scout camp, Czech Republic."
-   },
-   {
-    "f": "Earth_ovens_in_Bangladesh_-_DSC00427.jpg",
-    "w": 5761,
-    "h": 4321,
-    "lic": "CC BY-SA 4.0",
-    "art": "Moheen Reeyad",
-    "desc": "Earth ovens in Bangladesh. This stove is usually used to boil rice."
-   },
-   {
-    "f": "Site_of_first_oven_at_Near_Rockaway.jpg",
-    "w": 4000,
-    "h": 2252,
-    "lic": "CC BY-SA 4.0",
-    "art": "XanderAi",
-    "desc": "historic marker 20240918 145056 site of first oven in Near Rockaway (East Rockaway), Nassau county, NY."
-   },
-   {
-    "f": "2023-06-24_Turkish_metal_oven_Bayraktar.jpg",
+    "f": "Medina_of_Fez_062023_146.jpg",
     "w": 3024,
     "h": 4032,
     "lic": "CC BY-SA 4.0",
-    "art": "Maksym Kozlenko",
-    "desc": "Turkish metal oven \"Bayraktar\""
+    "art": "Yamen",
+    "desc": "Medina of Fe"
    },
    {
-    "f": "Brick-oven-thumbnail.jpg",
-    "w": 2200,
-    "h": 1467,
-    "lic": "CC0",
-    "art": "Beboplu",
-    "desc": "Wood burned with flame inside brick oven."
-   },
-   {
-    "f": "Ingersoll_Museum_Oven.jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Elgaard",
-    "desc": "Ingersoll Museum baking oven"
-   },
-   {
-    "f": "Grilled_chicken_in_electric_oven,_Rostov-on-Don,_Russia.jpg",
-    "w": 4912,
-    "h": 3264,
-    "lic": "CC BY 4.0",
-    "art": "Vyacheslav Argenberg",
-    "desc": "Grilled chicken in electric oven, cooked to perfection. It's fully cooked and juicy. Rostov-on-Don, Russia."
-   },
-   {
-    "f": "Tandoor_(Oven)_and_Maktu_(Siddu_Maker)_in_Himachal_Pradesh.jpg",
-    "w": 960,
-    "h": 1280,
-    "lic": "CC BY-SA 4.0",
-    "art": "Rajani Gairshail",
-    "desc": "This photograph shows a traditional Himachali kitchen setup with a tandoor. Kullu district, Himachal Pradesh."
-   },
-   {
-    "f": "Panasonic_ELECTRIC_OVEN_NB-H3800.jpg",
-    "w": 6012,
-    "h": 4458,
-    "lic": "CC BY-SA 4.0",
-    "art": "Dinkun Chen",
-    "desc": "Panasonic ELECTRIC OVEN NB-H3800"
-   }
-  ]
- },
- "pelmeni-0": {
-  "q": "Pelmeni",
-  "c": [
-   {
-    "f": "Pelmeni_Russian.jpg",
-    "w": 2592,
-    "h": 1760,
-    "lic": "CC BY 2.0",
-    "art": "Eugene Kim @ Flickr",
-    "desc": "Пельмени"
-   },
-   {
-    "f": "Russian_Pelmeni_(Dumplings),_Rostov-on-Don,_Russia.jpg",
-    "w": 4912,
-    "h": 3264,
-    "lic": "CC BY 4.0",
-    "art": "Vyacheslav Argenberg",
-    "desc": "Russian-American-Israeli mix in one composition. Pelmeni belong to the family of dumplings. The Russian Ural region seems to be the origin place of the pelmeni."
-   },
-   {
-    "f": "Moscow,_Vkusvill_chicken_pelmeni_Feb.2025.jpg",
-    "w": 3032,
-    "h": 4042,
-    "lic": "Public domain",
-    "art": "Retired electrician",
-    "desc": "Chicken pelmeni, Vkusvill private label (420R or 4.5EUR per 800g - somewhat above the market average)"
-   },
-   {
-    "f": "Pelmeni_at_White_Nights,_Beijing_(20201023131607).jpg",
+    "f": "Medina_of_Fez_062023_290.jpg",
     "w": 4032,
-    "h": 2688,
+    "h": 3024,
     "lic": "CC BY-SA 4.0",
-    "art": "N509FZ",
-    "desc": "Russian-style dumplings for CNY25, dipped in cream (but not sour at all)."
+    "art": "Yamen",
+    "desc": "Medina of Fe"
    },
    {
-    "f": "Pelmeni.jpg",
-    "w": 1722,
-    "h": 1497,
-    "lic": "CC BY-SA 3.0",
-    "art": "Bernd Hutschenreuther",
-    "desc": "Pelmeni"
-   },
-   {
-    "f": "Пельмени_жареные.jpg",
-    "w": 4114,
-    "h": 2904,
+    "f": "Medina_of_Fez_062023_210.jpg",
+    "w": 3024,
+    "h": 4032,
     "lic": "CC BY-SA 4.0",
-    "art": "Pannet",
-    "desc": "Пельмени жареные"
+    "art": "Yamen",
+    "desc": "Medina of Fe"
    },
    {
-    "f": "Pelmeni,_Novosibirsk_05.jpg",
-    "w": 4023,
-    "h": 3017,
+    "f": "Medina_of_Fez_062023_155.jpg",
+    "w": 4032,
+    "h": 3024,
     "lic": "CC BY-SA 4.0",
-    "art": "К.Артём.1",
-    "desc": "Pelmeni in Novosibirsk."
+    "art": "Yamen",
+    "desc": "Medina of Fe"
    },
    {
-    "f": "Siberian_Pelmeni.png",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC0",
-    "art": "Funknendai",
-    "desc": "Siberian Pelmeni served at Moscow on the Hill in Minnesota, USA."
-   },
-   {
-    "f": "Pelmeni,_Novosibirsk_02.jpg",
-    "w": 4040,
-    "h": 3030,
+    "f": "Medina_of_Fez_062023_183.jpg",
+    "w": 4032,
+    "h": 3024,
     "lic": "CC BY-SA 4.0",
-    "art": "К.Артём.1",
-    "desc": "Pelmeni in Novosibirsk."
-   },
-   {
-    "f": "Pelmeni,_Novosibirsk_04.jpg",
-    "w": 4096,
-    "h": 3021,
-    "lic": "CC BY-SA 4.0",
-    "art": "К.Артём.1",
-    "desc": "Pelmeni in Novosibirsk."
-   },
-   {
-    "f": "Pelmeni,_Novosibirsk_06.jpg",
-    "w": 4096,
-    "h": 3008,
-    "lic": "CC BY-SA 4.0",
-    "art": "К.Артём.1",
-    "desc": "Pelmeni in Novosibirsk."
-   },
-   {
-    "f": "Pelmeni,_Novosibirsk_03.jpg",
-    "w": 3537,
-    "h": 2604,
-    "lic": "CC BY-SA 4.0",
-    "art": "К.Артём.1",
-    "desc": "Pelmeni in Novosibirsk."
+    "art": "Yamen",
+    "desc": "Medina of Fe"
    }
   ]
  },
- "pelmeni-1": {
-  "q": "Siberia winter village",
+ "msemen-2": {
+  "q": "Marrakech Jemaa el-Fnaa",
   "c": [
    {
-    "f": "Eskimo_village_in_summer,_Whalen,_Siberia,_November_1907_(NOWELL_197).jpeg",
-    "w": 741,
-    "h": 600,
-    "lic": "Public domain",
-    "art": "Frank H. Nowell",
-    "desc": "Shows Eskimo winter huts constructed of whale bones, sod and walrus and seal skins . Caption on image: Whalen, Siberia. F.H. Nowell, Nov[illeg]1907, 5505 Subjec"
+    "f": "Drawing_a_henna,_Jemaa_el-Fnaa,_Marrakesh_(وشم_الحناء،_جامع_الفنا،_مراكش).jpg",
+    "w": 5028,
+    "h": 3888,
+    "lic": "CC BY-SA 4.0",
+    "art": "Petar Milošević",
+    "desc": "Drawing a henna, Jemaa el-Fnaa, Marrakesh, Morocco"
    },
    {
-    "f": "23_января_2023_года_температура_в_деревне_Худякова_достигала_почти_–50℃.jpg",
-    "w": 960,
-    "h": 1280,
-    "lic": "CC0",
-    "art": "Yarche wl",
-    "desc": "23 января 2023 года температура в деревне Худякова достигала почти –50℃"
+    "f": "Jamaa_El_Fna,_Marrakesh,_Morocco,_20250124_1804_7017.jpg",
+    "w": 5649,
+    "h": 3074,
+    "lic": "CC BY 4.0",
+    "art": "Jakub Hałun",
+    "desc": "Jemaa el-Fnaa square in Marrakesh, Morocco"
    },
    {
-    "f": "From_Frosty_to_Fire_in_Northwestern_Siberia_(MODIS_2021-04-26).jpg",
-    "w": 8118,
-    "h": 6775,
-    "lic": "Public domain",
-    "art": "MODIS Land Rapid Response Team, NASA GSFC",
-    "desc": "In less than three weeks, a swath of western Siberia swapped a thick blanket of snow for a cloud of smoke as many dozens of fires ignited near ice-covered lakes"
+    "f": "Jemaa_el-Fnaa_Marrakech_at_sunset.jpg",
+    "w": 4096,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Herokk",
+    "desc": "Busy Jemaa el-Fnaa square Marrakech at sunset"
    },
    {
-    "f": "Southern_Sweden_-_November_17,_2013.jpg",
-    "w": 3000,
-    "h": 3800,
-    "lic": "Public domain",
-    "art": "Jeff Schmaltz MODIS Land Rapid Response Team, NASA GSFC",
-    "desc": "Despite deep snows in neighboring Norway, the lands of southern Sweden remained green and snow-free in late autumn, 2013. The Moderate Resolution Imaging Spectr"
+    "f": "Jemaa_el-Fnaa_at_night.jpg",
+    "w": 3872,
+    "h": 2592,
+    "lic": "CC BY 2.0",
+    "art": "procsilas",
+    "desc": "The Jemaa el-Fnaa market square in Marrakech at night."
    },
    {
-    "f": "По_первому_льду._On_first_ice._Озеро_п.Минино._-_panoramio.jpg",
-    "w": 6203,
-    "h": 1050,
+    "f": "Jemaa_El_Fnaa_-_panoramio.jpg",
+    "w": 3890,
+    "h": 2870,
     "lic": "CC BY 3.0",
-    "art": "Станислав Соломахин",
-    "desc": "First ice. Ice fishing. Minino village. Minino pond on Pyatkova River (Bugach tributary)."
+    "art": "Angela Stefanoni",
+    "desc": "Jemaa El Fnaa"
    },
    {
-    "f": "Southcentral_Russia_(MODIS_2015-06-15).jpg",
-    "w": 3400,
-    "h": 4400,
-    "lic": "Public domain",
-    "art": "Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC",
-    "desc": "The might Ob River, which runs through the heart of central Russia, was overflowing its banks in early June, 2015. The Moderate Resolution Imaging Spectroradiom"
-   },
-   {
-    "f": "Snow_in_the_Ural_Mountains_(MODIS_2016-05-03).jpg",
-    "w": 5000,
-    "h": 6400,
-    "lic": "Public domain",
-    "art": "Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC",
-    "desc": "A storm system dropped snow across northcentral Russia and the Ural Mountains in the opening days of May 2016. The Moderate Resolution Imaging Spectroradiometer"
-   }
-  ]
- },
- "pelmeni-2": {
-  "q": "Moscow Red Square winter",
-  "c": [
-   {
-    "f": "Red_Square,_winter,_Moscow,_Russia.jpg",
-    "w": 3072,
-    "h": 2048,
-    "lic": "CC BY 4.0",
-    "art": "Vyacheslav Argenberg",
-    "desc": "Red Square in Moscow, Russia."
-   },
-   {
-    "f": "Red_Square_in_cold_winter,_Moscow,_Russia.jpg",
-    "w": 3072,
-    "h": 2048,
-    "lic": "CC BY 4.0",
-    "art": "Vyacheslav Argenberg",
-    "desc": "Red Square in Moscow, Russia."
-   },
-   {
-    "f": "Winter_Moscow_cityscape_Red_square.jpg",
-    "w": 3488,
-    "h": 2616,
-    "lic": "CC BY 2.0",
-    "art": "Valerii Tkachenko",
-    "desc": "Winter Moscow cityscape Red square"
-   },
-   {
-    "f": "Saint_Basil's_Cathedral,_Red_Square,_Moscow,_Russia.jpg",
-    "w": 3072,
-    "h": 2048,
-    "lic": "CC BY 4.0",
-    "art": "Vyacheslav Argenberg",
-    "desc": "Saint Basil's Cathedral. Red Square in Moscow, Russia."
-   },
-   {
-    "f": "Kremlin_wall_in_winter,_Moscow,_Russia.jpg",
-    "w": 3072,
-    "h": 2048,
-    "lic": "CC BY 4.0",
-    "art": "Vyacheslav Argenberg",
-    "desc": "Red Square in Moscow, Russia."
-   },
-   {
-    "f": "Saint_Basil_Cathedral_with_Minin-Pozharsky_monument_in_the_Red_Square_of_Moscow.jpg",
-    "w": 1200,
-    "h": 1600,
-    "lic": "CC BY-SA 4.0",
-    "art": "ALBERTO LORIOLI",
-    "desc": "Accidentally the flash was on and this helped create a special result. Picture taken on December 31st, 2004 at 3:46 PM when the winter night had already begun."
-   },
-   {
-    "f": "Sam-in-red-square-in-winter_(15911436565).jpg",
-    "w": 1008,
-    "h": 1463,
-    "lic": "CC BY 2.0",
-    "art": "samhsloan@gmail.com",
-    "desc": "Sam Sloan in Red Square in Moscow in 1976."
-   },
-   {
-    "f": "Saint_Basil's_Cathedral_in_winter,_Moscow,_Russia.jpg",
-    "w": 3072,
-    "h": 2048,
-    "lic": "CC BY 4.0",
-    "art": "Vyacheslav Argenberg",
-    "desc": "Saint Basil's Cathedral. Red Square in Moscow, Russia."
-   },
-   {
-    "f": "People_on_Red_Square's_snow_2012_01.jpg",
-    "w": 1000,
-    "h": 663,
-    "lic": "CC BY 4.0",
-    "art": "Евгений Биятов",
-    "desc": "Красная площадь во время снегопада"
-   },
-   {
-    "f": "Christmas_Decorations_at_the_Red_Square.jpg",
-    "w": 2835,
-    "h": 1890,
-    "lic": "CC BY-SA 4.0",
-    "art": "BohunkaNika",
-    "desc": "Red Square in Moscow during the New Year's festivities"
-   },
-   {
-    "f": "People_on_Red_Square's_snow_2012_02.jpg",
-    "w": 1000,
-    "h": 704,
-    "lic": "CC BY 4.0",
-    "art": "Илья Питалёв",
-    "desc": "Красная площадь во время снегопада"
-   },
-   {
-    "f": "History_of_snow_in_Moscow_01.jpg",
-    "w": 1600,
-    "h": 1062,
-    "lic": "CC BY 4.0",
-    "art": "Главархив Москвы",
-    "desc": "На фотографии москвичи спешат по заснеженной брусчатке Красной площади 1 декабря 1973 года. Главархив Москвы"
-   }
-  ]
- },
- "pelmeni-3": {
-  "q": "Pelmeni making",
-  "c": [
-   {
-    "f": "Modeling_pelmeni._Buryatia,_Russia.jpg",
-    "w": 864,
-    "h": 575,
-    "lic": "Public domain",
-    "art": "Newspaper \"Number One\" (photographer Виктория Лачугина)",
-    "desc": "Modeling pelmeni. Buryatia, Russia"
-   },
-   {
-    "f": "Pelmeni_self-made_(04).JPG",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Dr. Bernd Gross",
-    "desc": "Selbstgemachte Pelmeni"
-   },
-   {
-    "f": "Pelmeni_self-made_(02).JPG",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Dr. Bernd Gross",
-    "desc": "Selbstgemachte Pelmeni"
-   },
-   {
-    "f": "Pelmeni_self-made_(03).JPG",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Dr. Bernd Gross",
-    "desc": "Selbstgemachte Pelmeni"
-   },
-   {
-    "f": "Pelmeni_self-made_(01).JPG",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Dr. Bernd Gross",
-    "desc": "Selbstgemachte Pelmeni"
-   },
-   {
-    "f": "Pelmeni-tisto.jpg",
+    "f": "Storytellers_in_Jemaa_el-Fnaa_(Marrakech,_Morocco)_(15722800436).jpg",
     "w": 1600,
     "h": 1200,
-    "lic": "CC BY-SA 3.0",
-    "art": "Kagor",
-    "desc": "Яєчне тісто для виготовлення пельменів"
+    "lic": "CC0",
+    "art": "Carlos ZGZ from Paris, France",
+    "desc": "This is a FREE photo! Yes, all the photos in my gallery are free! :) You can download it at full resolution (check the “all sizes” option) and do whatever you w"
    },
    {
-    "f": "Pelmeni_Herstellung_Teil3.jpg",
+    "f": "Jemaa_el-Fnaa_-_panoramio.jpg",
+    "w": 4308,
+    "h": 2879,
+    "lic": "CC BY 3.0",
+    "art": "Alexey Komarov",
+    "desc": "Jemaa el-Fnaa"
+   },
+   {
+    "f": "Near_Jemaa_el-Fnaa,_Marrakech.jpg",
+    "w": 4000,
+    "h": 2252,
+    "lic": "CC BY 4.0",
+    "art": "RACHID BAYA",
+    "desc": "Near Jemaa el-Fnaa, Marrakech"
+   },
+   {
+    "f": "Jemaa_el-Fnaa_-_panoramio_(1).jpg",
+    "w": 4817,
+    "h": 3105,
+    "lic": "CC BY 3.0",
+    "art": "Alexey Komarov",
+    "desc": "Jemaa el-Fnaa"
+   },
+   {
+    "f": "Tourism_-_this_way_to_Jemaa_el-Fnaa,_Marrakech,_Morocco_(5546528906).jpg",
+    "w": 1024,
+    "h": 683,
+    "lic": "CC BY 2.0",
+    "art": "Richard Allaway",
+    "desc": "Tourism - this way to Jemaa el-Fnaa, Marrakech, Morocco"
+   },
+   {
+    "f": "Jemaa_El_Fnaa_-_panoramio_-_Angela_Stefanoni.jpg",
+    "w": 3570,
+    "h": 2630,
+    "lic": "CC BY 3.0",
+    "art": "Angela Stefanoni",
+    "desc": "Jemaa El Fnaa"
+   },
+   {
+    "f": "Juliana_telling_stories_in_Marrakesh_at_the_Jemaa_el-Fnaa..jpg",
+    "w": 1440,
+    "h": 1086,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ospina8",
+    "desc": "Juliana telling stories in Marrakesh at the Jemaa el-Fnaa."
+   }
+  ]
+ },
+ "msemen-3": {
+  "q": "Moroccan mint tea",
+  "c": [
+   {
+    "f": "Moroccan_Mint_Tea_-_1.jpg",
+    "w": 6048,
+    "h": 4024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sarkar Sayantan",
+    "desc": "Moroccan Mint Tea."
+   },
+   {
+    "f": "Moroccan_Mint_Tea_-_2.jpg",
+    "w": 3965,
+    "h": 4956,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sarkar Sayantan",
+    "desc": "Moroccan Mint Tea"
+   },
+   {
+    "f": "Mint_tea,_Marrakesh.jpg",
+    "w": 5907,
+    "h": 3938,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adam Harangozó",
+    "desc": "Mint tea served in Marrakesh"
+   },
+   {
+    "f": "The_menthe.jpg",
+    "w": 800,
+    "h": 776,
+    "lic": "CC BY-SA 3.0",
+    "art": "",
+    "desc": ""
+   },
+   {
+    "f": "Moroccan_mint_tea_on_a_traditional_tray.jpg",
+    "w": 1840,
+    "h": 2669,
+    "lic": "CC BY-SA 4.0",
+    "art": "Munfarid1",
+    "desc": "Moroccan mint tea on a traditional round tray, with tea pot and bowl of sugar"
+   },
+   {
+    "f": "Moroccan_mint_tea-01.jpg",
+    "w": 1944,
+    "h": 2592,
+    "lic": "CC BY 2.0",
+    "art": "Dan4th Nicholas",
+    "desc": "moroccan mint tea at Sabur in Teele Square"
+   },
+   {
+    "f": "Moroccan_mint_tea_with_sweets.jpg",
+    "w": 4080,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "مصطفى ملو",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Moroccan_Mint_tea_Atay_Taoyuan_2022-12-28.jpg",
+    "w": 4160,
+    "h": 3120,
+    "lic": "CC BY-SA 4.0",
+    "art": "Foxy1219",
+    "desc": "​摩洛哥薄荷茶。攝於臺灣桃園市八德區某摩洛哥餐館。"
+   },
+   {
+    "f": "Moroccan_Mint_Tea.jpg",
+    "w": 2340,
+    "h": 4160,
+    "lic": "CC BY-SA 4.0",
+    "art": "Tola Akindipe",
+    "desc": "Moroccan Mint Tea"
+   },
+   {
+    "f": "Moroccan_tea_1.jpg",
+    "w": 3456,
+    "h": 4608,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ekaterina Kvelidze",
+    "desc": "This photo has been taken in the country: Morocco"
+   },
+   {
+    "f": "Moroccan_mint_tea_and_Lablabi.jpg",
+    "w": 3504,
+    "h": 2336,
+    "lic": "CC BY 2.0",
+    "art": "Foodista",
+    "desc": "Moroccan mint tea and lablabi"
+   },
+   {
+    "f": "Moroccan_mint_tea.jpg",
+    "w": 960,
+    "h": 960,
+    "lic": "CC BY-SA 4.0",
+    "art": "Martadellalibera",
+    "desc": "This is an image of food from"
+   }
+  ]
+ },
+ "buffalowings-0": {
+  "q": "Buffalo wings",
+  "c": [
+   {
+    "f": "Homemade_buffalo_wings.jpg",
+    "w": 800,
+    "h": 600,
+    "lic": "CC BY 2.0",
+    "art": "stef yau",
+    "desc": "A plate of home-made buffalo wings."
+   },
+   {
+    "f": "Buffalo_Burgers_Buffalo_Chicken_Wings_(36082467922).jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 2.0",
+    "art": "Willis Lam",
+    "desc": "July 29th is National Chicken Wing Day"
+   },
+   {
+    "f": "Coast_Guard_buffalo_chicken_wings.jpg",
+    "w": 2848,
+    "h": 4288,
+    "lic": "Public domain",
+    "art": "Coast Guard photo/ Petty Officer 2nd Class Jetta H. Disco",
+    "desc": "Chief Warrant Officer Antonio Pariga, U.S. Coast Guard Cutter Bertholf’s temporarily assigned Supply Officer, prepares spicy Buffalo wings during morale night S"
+   },
+   {
+    "f": "Buffalo_wings-01.jpg",
+    "w": 961,
+    "h": 646,
+    "lic": "CC BY 2.0",
+    "art": "Clotee Pridgen Allochuku",
+    "desc": "Buffalo Wings mit Dip-Sauce und Staudensellerie."
+   },
+   {
+    "f": "Buffalo_Wings_at_Concert_-_Sarah_Stierch.jpg",
+    "w": 2816,
+    "h": 2112,
+    "lic": "CC BY 4.0",
+    "art": "Sarah Stierch",
+    "desc": "Buffalo wings at a buffet."
+   },
+   {
+    "f": "Buffalo_-_Wings_at_Airport_Anchor_Bar.jpg",
+    "w": 1939,
+    "h": 1660,
+    "lic": "CC BY-SA 2.0",
+    "art": "Flickr user: Andrew Nash Vienna https://www.flickr.com/people/andynash/",
+    "desc": "Buffalo Wings - Hot!, Chicken wings at Anchor Bar in Buffalo-Niagara Airport. Location: Buffalo Cuisine: the United States"
+   },
+   {
+    "f": "Buffalo_Wild_Wings_–_New_Caney,_Texas.jpg",
+    "w": 8688,
+    "h": 5792,
+    "lic": "CC BY-SA 4.0",
+    "art": "InspireBrands",
+    "desc": "Inspire Brands"
+   },
+   {
+    "f": "Buffalo_Wings_(8779045398).jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY 2.0",
+    "art": "Eugene Kim from San Francisco, USA",
+    "desc": "Buffalo Wings"
+   },
+   {
+    "f": "Buffalo_Wild_Wings,_Mansfield,_Ohio.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "JBTHEMILKER",
+    "desc": "Chicken"
+   },
+   {
+    "f": "Buffalo_Wings_(6676460575).jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY 2.0",
+    "art": "Charli Lopez from Rochester, USA",
+    "desc": "Effortlessly uploaded by &lt;a href=\"http://www.eye.fi\" rel=\"noreferrer nofollow\"&gt;Eye-Fi&lt;/a&gt;"
+   },
+   {
+    "f": "Anchor_Bar_Buffalo_Wings_3of7_(8735165997).jpg",
+    "w": 1024,
+    "h": 692,
+    "lic": "CC BY 2.0",
+    "art": "Breville USA",
+    "desc": "Anchor Bar Buffalo Wings 3of7"
+   },
+   {
+    "f": "Seitan_Buffalo_Wings_(8442539976).jpg",
+    "w": 3992,
+    "h": 2776,
+    "lic": "CC BY 2.0",
+    "art": "Scott Veg",
+    "desc": "Seitan Buffalo Wings recipe available at &lt;a href=\"http://thrivingvegetarian.com/blog/cooking/seitan-buffalo-wings/\" rel=\"noreferrer nofollow\"&gt;thrivingvege"
+   }
+  ]
+ },
+ "buffalowings-1": {
+  "q": "Buffalo New York skyline",
+  "c": [
+   {
+    "f": "Downtown_skyline_from_Ohio_Street,_Buffalo,_New_York_-_20200404.jpg",
+    "w": 2408,
+    "h": 1806,
+    "lic": "CC BY-SA 4.0",
+    "art": "Andre Carrotflower",
+    "desc": "Looking north along Ohio Street from just past the Buffalo Scholatic Rowing Association boathouse toward downtown Buffalo, New York, April 2020."
+   },
+   {
+    "f": "Part_of_skyline_of_Buffalo,_New_York_as_seen_from_Fort_Erie,_Ontario_(29985436335).jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 2.0",
+    "art": "Ken Lund from Reno, Nevada, USA",
+    "desc": "Buffalo City Hall is the seat for municipal government in the City of Buffalo, New York. Located at 65 Niagara Square, the 32-story Art Deco building was comple"
+   },
+   {
+    "f": "Skyway_Skyline,_Buffalo,_New_York_-_20210908.jpg",
+    "w": 2669,
+    "h": 1601,
+    "lic": "CC BY-SA 4.0",
+    "art": "Andre Carrotflower",
+    "desc": "Seen on a sunny afternoon in September 2021 is the view of the downtown Buffalo skyline that's enjoyed by drivers arriving in the city from the southern suburbs"
+   },
+   {
+    "f": "Downtown_skyline_as_seen_from_Dobson_Field,_Buffalo,_New_York,_September_2014.jpg",
+    "w": 2400,
+    "h": 1525,
+    "lic": "CC BY-SA 4.0",
+    "art": "D'Youville College owns the copyright of this image and they give full permissio",
+    "desc": "Student athletes of D'Youville College in Buffalo, New York play soccer at Dobson Field in September 2014, with the downtown skyline looming in the background."
+   },
+   {
+    "f": "Downtown_skyline_from_Louisiana_Street_overpass_bridge,_Buffalo,_New_York_-_20200815.jpg",
+    "w": 3993,
+    "h": 2395,
+    "lic": "CC BY-SA 4.0",
+    "art": "Andre Carrotflower",
+    "desc": "The downtown Buffalo skyline as seen in the late afternoon from atop the Louisiana Street overpass bridge over Interstate 190, August 2020."
+   },
+   {
+    "f": "Downtown_skyline_and_grain_elevators_as_seen_from_Buffalo_Harbor_State_Park,_Buffalo,_New_York_-_20190724.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Andre Carrotflower",
+    "desc": "View across the entrance to the marina at Buffalo Harbor State Park toward the downtown skyline (left) and the grain elevator district (center and right)."
+   },
+   {
+    "f": "Downtown_skyline_from_atop_parking_ramp_at_corner_of_Michigan_Avenue_and_Virginia_Street,_Buffalo,_New_York_-_20200506.jpg",
+    "w": 2167,
+    "h": 1624,
+    "lic": "CC BY-SA 4.0",
+    "art": "Andre Carrotflower",
+    "desc": "The downtown Buffalo skyline as seen from the upper deck of the parking ramp at the corner of Michigan Avenue and Virginia Street, Buffalo, New York, May 2020. "
+   },
+   {
+    "f": "Medical_Corridor_skyline,_Buffalo,_New_York_-_20191109.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Andre Carrotflower",
+    "desc": "The skyline of the Buffalo Niagara Medical Campus as seen from \"Fosdick Field\" across from City Honors High School, November 2019. From left to right: HighPoint"
+   },
+   {
+    "f": "Autumnal_skyline_view_from_Erie_Basin_Marina,_Buffalo,_New_York,_October_2012.jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY 2.0",
+    "art": "Reading Tom from Reading, UK",
+    "desc": "Buffalo Waterfront"
+   },
+   {
+    "f": "Larkinville_skyline_from_south_end_of_Emslie_Street,_Buffalo,_New_York_-_20220804.jpg",
+    "w": 3460,
+    "h": 1946,
+    "lic": "CC BY-SA 4.0",
+    "art": "Andre Carrotflower",
+    "desc": "The skyline of the Larkinville business district of Buffalo, New York, as seen looking south from the corner of Emslie and Seymour Streets on an August 2022 aft"
+   },
+   {
+    "f": "Skyline_view_from_Delaware_Ave_@_West_Huron_St,_Buffalo,_New_York_-_20201208.jpg",
+    "w": 2208,
+    "h": 1326,
+    "lic": "CC BY-SA 4.0",
+    "art": "Andre Carrotflower",
+    "desc": "Partial view of the downtown Buffalo skyline looking southeastward from the corner of Delaware Avenue and West Huron Street in December 2020. Prominent building"
+   },
+   {
+    "f": "Downtown_skyline_from_South_Park_Avenue_lift_bridge,_Buffalo,_New_York_-_20210927.jpg",
+    "w": 1600,
+    "h": 960,
+    "lic": "CC BY-SA 4.0",
+    "art": "Andre Carrotflower",
+    "desc": "A view of the downtown Buffalo skyline as seen from atop the South Park Avenue bridge in Buffalo, New York on a September 2021 afternoon."
+   }
+  ]
+ },
+ "buffalowings-2": {
+  "q": "Niagara Falls",
+  "c": [
+   {
+    "f": "Niagara_watervallen_canada.jpg",
+    "w": 892,
+    "h": 575,
+    "lic": "CC BY-SA 3.0",
+    "art": "Quistnix",
+    "desc": "Niagara Falls - Horseshoe Falls, Canada."
+   },
+   {
+    "f": "Niagara_Falls_001.JPG",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY-SA 3.0",
+    "art": "Nandaro",
+    "desc": "The Niagara River seen from Skylon Tower in Niagara Falls, Ontario, Canada. From left to right: the Rainbow Bridge, Niagara Falls City (New York State), the Ame"
+   },
+   {
+    "f": "Maid_of_the_Mist_-_pot-o-gold.jpg",
+    "w": 1968,
+    "h": 2460,
+    "lic": "CC BY-SA 3.0",
+    "art": "Saffron Blaze",
+    "desc": "One of the Maid of the Mist tour boats approaching the Horseshoe Falls on the Canadian side of Niagara Falls."
+   },
+   {
+    "f": "3Falls_Niagara.jpg",
+    "w": 3008,
+    "h": 2000,
+    "lic": "CC BY-SA 3.0",
+    "art": "Saffron Blaze",
+    "desc": "A view of the American, Bridal Veil and Horseshoe Falls from the Presidential Suite of the Sheraton Fallsview Hotel, Niagara Falls, Ontario, Canada."
+   },
+   {
+    "f": "Niagara-Falls-Horseshoe-Falls-view.jpg",
+    "w": 2971,
+    "h": 2346,
+    "lic": "CC BY 2.0",
+    "art": "Photo (c)2007 Helen Filatova",
+    "desc": "Niagara Falls: Horseshoe Falls view. More pictures..."
+   },
+   {
+    "f": "Niagara_falls_-_Winter_-_Prospect_point_view_at_night.jpg",
+    "w": 3835,
+    "h": 4824,
+    "lic": "CC BY-SA 3.0",
+    "art": "Pakaka Coster Bald",
+    "desc": "Prospect point night view of the Niagara Falls, in winter with burning backround."
+   },
+   {
+    "f": "Benches_at_Oakes_Garden_Theatre,_Niagara_Falls,_Canada.jpg",
+    "w": 5509,
+    "h": 3797,
+    "lic": "CC BY-SA 4.0",
+    "art": "Maksim Sokolov (maxergon.com)",
+    "desc": "Benches at Oakes Garden Theatre, Niagara Falls, Canada"
+   },
+   {
+    "f": "Niagara_Falls_USA_Canada_from_Skylon_Tower_on_2002-05-28.png",
+    "w": 12288,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Robert F. Tobler",
+    "desc": "The Niagara Falls in the USA and Canada from Skylon Tower on May 28, 2002."
+   },
+   {
+    "f": "Horseshoe_Falls_(Niagara_Falls).jpg",
+    "w": 5908,
+    "h": 3939,
+    "lic": "CC BY-SA 4.0",
+    "art": "Maksimsokolov",
+    "desc": "Horseshoe Falls (Niagara Falls)"
+   },
+   {
+    "f": "Horseshoe_Falls,_viewed_from_Table_Rock_Centre_in_Niagara_Falls,_Ontario.jpg",
+    "w": 4928,
+    "h": 3264,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ethan Sahagun",
+    "desc": "Horseshoe Falls, viewed from Table Rock Centre in Niagara Falls, Ontario."
+   },
+   {
+    "f": "Canadian_Niagara_Wonder_at_Horseshoe_Falls_,_Ontario_in_2017.jpg",
+    "w": 3664,
+    "h": 2203,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pierre André",
+    "desc": "Canadian Niagara Wonder à Niagara Falls, Ontario"
+   },
+   {
+    "f": "American_Falls_Niagara_Falls_USA_from_Skylon_Tower_on_2002-05-28.png",
+    "w": 5120,
+    "h": 2880,
+    "lic": "CC BY-SA 4.0",
+    "art": "Robert F. Tobler",
+    "desc": "The American Falls and the Bridal Veil Falls of the Niagara Falls in the USA from Skylon Tower on May 28, 2002."
+   }
+  ]
+ },
+ "buffalowings-3": {
+  "q": "Frank's RedHot",
+  "c": [
+   {
+    "f": "1965_Frank's_Red_Hot_label.png",
+    "w": 1284,
+    "h": 1392,
+    "lic": "CC BY-SA 4.0",
+    "art": "Remote People",
+    "desc": "A 1965 Frank's Red Hot sauce label."
+   },
+   {
+    "f": "Hot_sauce_shelves_in_Rouses_Market,_New_Orleans_January_2025.jpg",
+    "w": 5268,
+    "h": 3512,
+    "lic": "CC BY-SA 2.0",
+    "art": "pelican",
+    "desc": "Hot sauce shelves in Rouses Market, New Orleans January 2025"
+   },
+   {
+    "f": "Marie_Sharp_receiving_HOF_award_w_Frank's_Red_Hot,_Blair_Lazar,_Steve_Seabury_@_2016_NYC_Hot_Sauce_Expo_06.JPG",
+    "w": 4288,
+    "h": 2848,
+    "lic": "CC BY-SA 4.0",
+    "art": "Michael Touby",
+    "desc": "Marie Sharp receiving Hall of Fame award at 2016 NYC Hot Sauce Expo with representative from Franks Red Hot (#1 Selling hot sauce in the United States), Blair L"
+   },
+   {
+    "f": "Marie_Sharp_receiving_HOF_award_w_Frank's_Red_Hot,_Blair_Lazar_&_Steve_Seabury_@_2016_NYC_Hot_Sauce_Expo_06.JPG",
+    "w": 4288,
+    "h": 2848,
+    "lic": "CC BY-SA 4.0",
+    "art": "Michael Touby",
+    "desc": "Marie Sharp receiving Hall of Fame award at 2016 NYC Hot Sauce Expo with representative from Franks Red Hot (#1 Selling hot sauce in the United States), Blair L"
+   },
+   {
+    "f": "Moonset_over_Mammoth_Hot_Spring_Terraces_-_Flickr_-_YellowstoneNPS.jpg",
+    "w": 8192,
+    "h": 5464,
+    "lic": "Public domain",
+    "art": "Yellowstone National Park",
+    "desc": "NPS / Jacob W. Frank"
+   },
+   {
+    "f": "Exploring_the_boardwalks_near_Red_Spouter_in_winter_(49265969733).jpg",
+    "w": 8688,
+    "h": 5792,
+    "lic": "Public domain",
+    "art": "Yellowstone National Park",
+    "desc": "NPS / Jacob W. Frank"
+   },
+   {
+    "f": "Colors_of_Artists_Paintpots_(42290289994).jpg",
+    "w": 8091,
+    "h": 5394,
+    "lic": "Public domain",
+    "art": "Yellowstone National Park",
+    "desc": "NPS / Jacob W. Frank"
+   },
+   {
+    "f": "150_Years_of_Yellowstone,_Gardiner_Earth_Day_Celebration_(8)_-_Flickr_-_YellowstoneNPS.jpg",
+    "w": 8192,
+    "h": 5464,
+    "lic": "Public domain",
+    "art": "Yellowstone National Park",
+    "desc": "NPS / Jacob W. Frank"
+   },
+   {
+    "f": "South_Boundary_Trail,_Snake_Hot_Springs_steaming_on_a_cold,_rainy_afternoon_-_Flickr_-_YellowstoneNPS.jpg",
+    "w": 7990,
+    "h": 5329,
+    "lic": "Public domain",
+    "art": "Yellowstone National Park",
+    "desc": "NPS / Jacob W. Frank"
+   },
+   {
+    "f": "Northern_Lights_April_23,_2023,_Hot_spring_reflection_(portrait)_-_Flickr_-_YellowstoneNPS.jpg",
+    "w": 5172,
+    "h": 7754,
+    "lic": "Public domain",
+    "art": "Yellowstone National Park",
+    "desc": "NPS / Jacob W. Frank"
+   },
+   {
+    "f": "Zamboni_Ice_Resurfacer_After_First_Period,_Detroit_Red_Wings_vs._Pittsburgh_Penguins,_Joe_Louis_Arena,_Detroit,_Michigan_(21082362483).jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 2.0",
+    "art": "Ken Lund from Reno, Nevada, USA",
+    "desc": "An ice resurfacer is a vehicle or hand-pushed device used to clean and smooth the surface of an ice sheet, usually in an ice rink. The first ice resurfacer was "
+   },
+   {
+    "f": "Zamboni_Ice_Resurfacer_After_First_Period,_Detroit_Red_Wings_vs._Pittsburgh_Penguins,_Joe_Louis_Arena,_Detroit,_Michigan_(21691884122).jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 2.0",
+    "art": "Ken Lund from Reno, Nevada, USA",
+    "desc": "An ice resurfacer is a vehicle or hand-pushed device used to clean and smooth the surface of an ice sheet, usually in an ice rink. The first ice resurfacer was "
+   }
+  ]
+ },
+ "chilesennogada-0": {
+  "q": "Chiles en nogada",
+  "c": [
+   {
+    "f": "Chiles_en_nogada_La_Ópera_CDMX_01.jpg",
+    "w": 4160,
+    "h": 2336,
+    "lic": "CC BY-SA 4.0",
+    "art": "Correogsk",
+    "desc": "Chiles en nogada (September 2019), at restaurant La Ópera, 5 de Mayo avenue, Historic Center of Mexico City."
+   },
+   {
+    "f": "Chiles_en_Nogada_estilo_Orizaba_01.jpg",
+    "w": 4096,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Isaacvp",
+    "desc": "Chiles en Nogada estilo Orizaba"
+   },
+   {
+    "f": "Chile_en_nogada_de_Calpan.jpg",
+    "w": 960,
+    "h": 720,
+    "lic": "CC BY-SA 4.0",
+    "art": "Fraguando",
+    "desc": "Chile en nogada de la Feria de Calpan, 2013."
+   },
+   {
+    "f": "Chile_en_nogada_in_Mexico_City.jpg",
+    "w": 2956,
+    "h": 2956,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jj saezdeo",
+    "desc": "This photo has been taken in the country: Mexico"
+   },
+   {
+    "f": "2017_Chiles_en_Nogada_Mexican_food.jpg",
+    "w": 3600,
+    "h": 2400,
+    "lic": "CC BY-SA 4.0",
+    "art": "Julián Monge-Nájera",
+    "desc": "Chiles en Nogada Mexican food"
+   },
+   {
+    "f": "Chiles_en_nogada,_caseros,_México_6.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Petrvs III",
+    "desc": "This dish is called \"chiles en nogada\", it is a traditional Mexican dish of the season, it is offered between August-September, the present is homemade and prep"
+   },
+   {
+    "f": "Chiles_en_nogada,_caseros,_México,_1B.jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "Petrvs III",
+    "desc": "This dish is called \"chiles en nogada\", it is a traditional Mexican dish of the season, it is offered between August-September, the present is homemade and prep"
+   },
+   {
+    "f": "Chile_en_nogada.jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC BY 2.0",
+    "art": "Arturo Sánchez",
+    "desc": "Chiles en nogada is a dish from Mexican cuisine. The name comes from the Spanish word for the walnut tree, nogal. It consists of poblano chiles filled with \"pic"
+   },
+   {
+    "f": "Chiles_en_nogada,_caseros,_México_2D.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Petrvs III",
+    "desc": "This dish is called \"chiles en nogada\", it is a traditional Mexican dish of the season, it is offered between August-September, the present is homemade and prep"
+   },
+   {
+    "f": "Chiles_en_nogada,_caseros,_México_2B.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Petrvs III",
+    "desc": "This dish is called \"chiles en nogada\", it is a traditional Mexican dish of the season, it is offered between August-September, the present is homemade and prep"
+   },
+   {
+    "f": "Chiles_en_nogada,_caseros,_México_3B.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Petrvs III",
+    "desc": "This dish is called \"chiles en nogada\", it is a traditional Mexican dish of the season, it is offered between August-September, the present is homemade and prep"
+   },
+   {
+    "f": "Chiles_en_nogada_caseros,_México_02.jpg",
+    "w": 2478,
+    "h": 2478,
+    "lic": "CC BY-SA 4.0",
+    "art": "Petrvs III",
+    "desc": "This dish is called \"chiles en nogada\", it is a traditional Mexican dish of the season, it is offered between August-September, the present is homemade and prep"
+   }
+  ]
+ },
+ "chilesennogada-1": {
+  "q": "Puebla cathedral",
+  "c": [
+   {
+    "f": "Catedral_de_Puebla,_México,_2013-10-11,_DD_06.JPG",
+    "w": 2955,
+    "h": 3896,
+    "lic": "CC BY-SA 3.0",
+    "art": "Diego Delso",
+    "desc": "Puebla Cathedral, Mexico"
+   },
+   {
+    "f": "Catedral_de_Puebla,_México,_2013-10-11,_DD_05.JPG",
+    "w": 2734,
+    "h": 2523,
+    "lic": "CC BY-SA 3.0",
+    "art": "Diego Delso",
+    "desc": "Puebla Cathedral, Mexico"
+   },
+   {
+    "f": "Catedral_de_Puebla,_México,_2013-10-11,_DD_17.JPG",
+    "w": 2589,
+    "h": 2929,
+    "lic": "CC BY-SA 3.0",
+    "art": "Diego Delso",
+    "desc": "In the foreground the baroque style St Michael fountain, located in the Main Square of Puebla, dates from 1777. In the background the spectacular Cathedral, bui"
+   },
+   {
+    "f": "Catedral_de_Puebla_-_amaneciendo.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Juan Carlos Fonseca Mata",
+    "desc": "Cathedral of Puebla located at the historic center of Puebla de los Ángeles, Mexico."
+   },
+   {
+    "f": "Catedral_de_Puebla_(fachada),_nov22.jpg",
+    "w": 7643,
+    "h": 5817,
+    "lic": "CC BY-SA 4.0",
+    "art": "Juan Carlos Fonseca Mata",
+    "desc": "Catedral Basílica de Puebla. Puebla, México."
+   },
+   {
+    "f": "Catedral_Basílica_de_Puebla_(México).jpg",
+    "w": 3195,
+    "h": 2416,
+    "lic": "CC BY-SA 4.0",
+    "art": "Juan Carlos Fonseca Mata",
+    "desc": "Catedral Basílica de Puebla. Puebla, México."
+   },
+   {
+    "f": "Catedral_puebla_(10).jpg",
+    "w": 6144,
+    "h": 8160,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ferfive",
+    "desc": "Photographs of the Cathedral of Our Lady of the Immaculate Conception of Puebla, located on the main square (Zócalo) of Puebla de Zaragoza, Puebla, Mexico."
+   },
+   {
+    "f": "Catedral_puebla_(1).jpg",
+    "w": 6144,
+    "h": 8160,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ferfive",
+    "desc": "Photographs of the Cathedral of Our Lady of the Immaculate Conception of Puebla, located on the main square (Zócalo) of Puebla de Zaragoza, Puebla, Mexico."
+   },
+   {
+    "f": "Catedral_puebla_(3).jpg",
+    "w": 6144,
+    "h": 8160,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ferfive",
+    "desc": "Photographs of the Cathedral of Our Lady of the Immaculate Conception of Puebla, located on the main square (Zócalo) of Puebla de Zaragoza, Puebla, Mexico."
+   },
+   {
+    "f": "Catedral_de_Puebla_de_costado.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY 4.0",
+    "art": "Reeeegina26",
+    "desc": "Una fotografía del costado de la catedral de la ciudad de Puebla."
+   },
+   {
+    "f": "Catedral_puebla_(2).jpg",
+    "w": 6144,
+    "h": 8160,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ferfive",
+    "desc": "Photographs of the Cathedral of Our Lady of the Immaculate Conception of Puebla, located on the main square (Zócalo) of Puebla de Zaragoza, Puebla, Mexico."
+   },
+   {
+    "f": "Catedral_puebla_(7).jpg",
+    "w": 6144,
+    "h": 8160,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ferfive",
+    "desc": "Photographs of the Cathedral of Our Lady of the Immaculate Conception of Puebla, located on the main square (Zócalo) of Puebla de Zaragoza, Puebla, Mexico."
+   }
+  ]
+ },
+ "chilesennogada-2": {
+  "q": "Puebla Talavera",
+  "c": [
+   {
+    "f": "Talavera_in_Puebla.jpg",
+    "w": 4517,
+    "h": 2181,
+    "lic": "CC BY-SA 4.0",
+    "art": "ROberto Carlos Román Don",
+    "desc": "Talavera from Puebla, Mexico"
+   },
+   {
+    "f": "Talavera_con_Dulces_típicos_de_Puebla.jpg",
+    "w": 1280,
+    "h": 993,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ana Karen2626",
+    "desc": "Talavera de Puebla"
+   },
+   {
+    "f": "Talavera_Frog.jpg",
+    "w": 2374,
+    "h": 2767,
+    "lic": "CC BY-SA 4.0",
+    "art": "PLBechly",
+    "desc": "Large 32\" Talavera Frog"
+   },
+   {
+    "f": "Artesanías_de_Puebla,_México.JPG",
+    "w": 5158,
+    "h": 3343,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adrián Cerón",
+    "desc": "Artesanías de Puebla, México"
+   },
+   {
+    "f": "Fundación_de_Puebla,_talavera_poblana.JPG",
+    "w": 555,
+    "h": 777,
+    "lic": "CC BY-SA 4.0",
+    "art": "Gustavo Velarde",
+    "desc": "Mosaico de talavera que representa la fundación de Puebla, en la iglesia de la Santísima Trinidad"
+   },
+   {
+    "f": "Talavera_poblana.jpg",
+    "w": 3072,
+    "h": 2048,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rick-Al-Fo",
+    "desc": "Tradicional talavera poblana."
+   },
+   {
+    "f": "Fachada_del_Santuario_de_Guadalupe_de_Puebla_02.jpg",
+    "w": 4592,
+    "h": 3064,
+    "lic": "CC BY-SA 4.0",
+    "art": "Luis Alvaz",
+    "desc": "Fachada del Santuario de Guadalupe de Puebla"
+   },
+   {
+    "f": "Detalle_de_la_fachada_del_Santuario_de_Guadalupe_en_Puebla_12.jpg",
+    "w": 4592,
+    "h": 3064,
+    "lic": "CC BY-SA 4.0",
+    "art": "Luis Alvaz",
+    "desc": "Detalle de la fachada del Santuario de Guadalupe en Puebla"
+   },
+   {
+    "f": "Detalle_de_la_fachada_del_Santuario_de_Guadalupe_en_Puebla_01.jpg",
+    "w": 4592,
+    "h": 3064,
+    "lic": "CC BY-SA 4.0",
+    "art": "Luis Alvaz",
+    "desc": "Detalle de la fachada del Santuario de Guadalupe en Puebla"
+   },
+   {
+    "f": "Detalle_de_la_fachada_del_Santuario_de_Guadalupe_en_Puebla_06.jpg",
+    "w": 3064,
+    "h": 4592,
+    "lic": "CC BY-SA 4.0",
+    "art": "Luis Alvaz",
+    "desc": "Detalle de la fachada del Santuario de Guadalupe en Puebla"
+   },
+   {
+    "f": "Detalle_de_la_fachada_del_Santuario_de_Guadalupe_en_Puebla_16.jpg",
+    "w": 4592,
+    "h": 3064,
+    "lic": "CC BY-SA 4.0",
+    "art": "Luis Alvaz",
+    "desc": "Detalle de la fachada del Santuario de Guadalupe en Puebla"
+   },
+   {
+    "f": "Detalle_de_la_fachada_del_Santuario_de_Guadalupe_en_Puebla_17.jpg",
+    "w": 4592,
+    "h": 3064,
+    "lic": "CC BY-SA 4.0",
+    "art": "Luis Alvaz",
+    "desc": "Detalle de la fachada del Santuario de Guadalupe en Puebla"
+   }
+  ]
+ },
+ "chilesennogada-3": {
+  "q": "Pomegranate",
+  "c": [
+   {
+    "f": "Pomegranate_fruit_-_whole_and_piece_with_arils.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ivar Leidus",
+    "desc": "Pomegranate fruit – whole and piece with arils"
+   },
+   {
+    "f": "Pomegranate_(opened).jpg",
+    "w": 5000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ivar Leidus",
+    "desc": "Opened pomegranate in a close-up view"
+   },
+   {
+    "f": "Pomegranate_arils.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ivar Leidus",
+    "desc": "Pomegranate arils"
+   },
+   {
+    "f": "Pomegranate_Juice_(2019).jpg",
+    "w": 3020,
+    "h": 2000,
+    "lic": "CC BY-SA 3.0",
+    "art": "Augustus Binu : flickr",
+    "desc": "Pomegranate Juice (2019)"
+   },
+   {
+    "f": "Pomegranate_(fruit).jpg",
+    "w": 3000,
+    "h": 2000,
+    "lic": "CC BY-SA 3.0",
+    "art": "Augustus Binu : flickr",
+    "desc": "Pomegranate (fruit)"
+   },
+   {
+    "f": "Pomegranate_on_white.jpg",
+    "w": 3882,
+    "h": 3035,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rhododendrites",
+    "desc": "Pomegranate."
+   },
+   {
+    "f": "Illustration_Punica_granatum2.jpg",
+    "w": 1421,
+    "h": 2270,
+    "lic": "Public domain",
+    "art": "",
+    "desc": ""
+   },
+   {
+    "f": "മാതളങ്ങൾ.JPG",
+    "w": 1702,
+    "h": 1260,
+    "lic": "CC BY 2.5",
+    "art": "Ashasathees at Malayalam Wikipedia",
+    "desc": "മാതളങ്ങൾ"
+   },
+   {
+    "f": "Punica_granatum_004.JPG",
+    "w": 1722,
+    "h": 1292,
+    "lic": "CC BY-SA 3.0",
+    "art": "H. Zell",
+    "desc": "Punica granatum, Lythraceae, Pomegranate, developing fruits. Botanical Garden Karlsruhe, Germany."
+   },
+   {
+    "f": "Pomegranate_flower_7.jpg",
+    "w": 3000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Gannu03",
+    "desc": "Pomegranate flower from Himachal, India."
+   },
+   {
+    "f": "Pomegranate_plant_1.jpg",
+    "w": 3072,
+    "h": 4096,
+    "lic": "CC BY-SA 4.0",
+    "art": "Prahlad balaji",
+    "desc": "Pomegranate plant (Punica granatum)"
+   },
+   {
+    "f": "Pomegranate_LACMA_M.81.61.5.jpg",
+    "w": 2084,
+    "h": 2100,
+    "lic": "Public domain",
+    "art": "anonymous",
+    "desc": "China, Late Southern Song dynasty, or early Yuan dynasty, about 1200-1340 Paintings Album leaf, ink and color on silk Gift of Caroline and Jarred Morse (M.81.61"
+   }
+  ]
+ },
+ "moqueca-0": {
+  "q": "Moqueca",
+  "c": [
+   {
+    "f": "Moqueca.jpg",
+    "w": 3000,
+    "h": 2000,
+    "lic": "CC BY-SA 4.0",
+    "art": "BR",
+    "desc": "Moqueca de peixe"
+   },
+   {
+    "f": "Moqueca_vegana.jpg",
+    "w": 3579,
+    "h": 2264,
+    "lic": "CC BY-SA 4.0",
+    "art": "Melsj",
+    "desc": "Moqueca vegana (vegan moqueca)"
+   },
+   {
+    "f": "Moqueca_vegana,_farofa_de_cebola,_e_arroz.jpg",
+    "w": 3670,
+    "h": 2064,
+    "lic": "CC BY-SA 4.0",
+    "art": "Melsj",
+    "desc": "Moqueca vegana (vegan moqueca), farofa de cebola (onion farofa), and rice"
+   },
+   {
+    "f": "Moqueca_de_Banana_de_Vitória_4.jpg",
+    "w": 3468,
+    "h": 4624,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sintegrity",
+    "desc": "Moqueca Capixaba."
+   },
+   {
+    "f": "Moqueca_de_Banana_de_Vitória_5.jpg",
+    "w": 4624,
+    "h": 3468,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sintegrity",
+    "desc": "Moqueca Capixaba."
+   },
+   {
+    "f": "Moqueca_de_Banana_de_Vitória_2.jpg",
+    "w": 3468,
+    "h": 4624,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sintegrity",
+    "desc": "Moqueca Capixaba."
+   },
+   {
+    "f": "Moqueca_de_Banana_de_Vitória_3.jpg",
+    "w": 3468,
+    "h": 4624,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sintegrity",
+    "desc": "Moqueca Capixaba."
+   },
+   {
+    "f": "Moqueca_de_Banana_de_Vitória.jpg",
+    "w": 3468,
+    "h": 4624,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sintegrity",
+    "desc": "Moqueca Capixaba."
+   },
+   {
+    "f": "Moqueca_de_Cação.jpg",
+    "w": 3574,
+    "h": 2322,
+    "lic": "CC BY-SA 4.0",
+    "art": "Thiago MTB",
+    "desc": "Moqueca baiana de cação feita em Wok"
+   },
+   {
+    "f": "Moqueca_Capixaba_09.jpg",
+    "w": 3468,
+    "h": 4624,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sintegrity",
+    "desc": "Moqueca Capixaba."
+   },
+   {
+    "f": "Moqueca_Capixaba_02.jpg",
+    "w": 3468,
+    "h": 4624,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sintegrity",
+    "desc": "Moqueca Capixaba."
+   },
+   {
+    "f": "Moqueca_Capixaba_01.jpg",
+    "w": 3468,
+    "h": 4624,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sintegrity",
+    "desc": "Moqueca Capixaba."
+   }
+  ]
+ },
+ "moqueca-1": {
+  "q": "Salvador Bahia Pelourinho",
+  "c": [
+   {
+    "f": "Largo_do_Pelourinho_Salvador_2019-9754_(cropped).jpg",
+    "w": 5963,
+    "h": 3525,
+    "lic": "CC BY-SA 4.0",
+    "art": "Paul R. Burley",
+    "desc": "Largo do Pelourinho, Salvador, Bahia, Brazil."
+   },
+   {
+    "f": "Largo_do_Pelourinho,_Salvador_20150719-DSC05452.JPG",
+    "w": 3612,
+    "h": 2418,
+    "lic": "CC BY-SA 4.0",
+    "art": "Matti Blume",
+    "desc": "Largo do Pelourinho, Salvador, Brazil"
+   },
+   {
+    "f": "Pelourinho_Salvador_Bahia_2018-0601.jpg",
+    "w": 5923,
+    "h": 3949,
+    "lic": "CC BY-SA 4.0",
+    "art": "Paul R. Burley",
+    "desc": "View of the Pelourinho, Salvador, Bahia, Brazil."
+   },
+   {
+    "f": "Pelourinho_Salvador_Bahia_2018-0608.jpg",
+    "w": 4160,
+    "h": 5200,
+    "lic": "CC BY-SA 4.0",
+    "art": "Paul R. Burley",
+    "desc": "View of the Pelourinho, Salvador, Bahia, Brazil."
+   },
+   {
+    "f": "Pelourinho_1920.jpg",
+    "w": 625,
+    "h": 800,
+    "lic": "Public domain",
+    "art": "Fred Lowe Soper",
+    "desc": "Bairro do Pelourinho (Salvador, Bahia) em 1920"
+   },
+   {
+    "f": "Historic_Centre_of_Salvador_de_Bahia-110101.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 3.0 igo",
+    "art": "Francesco Bandarin",
+    "desc": "Historic Centre of Salvador de Bahia (Brazil)"
+   },
+   {
+    "f": "Historic_Centre_of_Salvador_de_Bahia-110103.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 3.0 igo",
+    "art": "Francesco Bandarin",
+    "desc": "Historic Centre of Salvador de Bahia (Brazil)"
+   },
+   {
+    "f": "Largo_do_Pelourinho_Salvador_2018-0910.jpg",
+    "w": 5283,
+    "h": 3522,
+    "lic": "CC BY-SA 4.0",
+    "art": "Paul R. Burley",
+    "desc": "Largo do Pelourinho, Salvador, Bahia, Brazil."
+   },
+   {
+    "f": "Pelourinho,_Salvador,_Bahia_-_20250720_004709.jpg",
+    "w": 4080,
+    "h": 3060,
+    "lic": "CC BY-SA 4.0",
+    "art": "Paulo SP/ Wikimedia",
+    "desc": "Pelourinho, Salvador, Bahia"
+   },
+   {
+    "f": "Pelourinho,_Salvador,_Bahia_-_20250720_005149.jpg",
+    "w": 4080,
+    "h": 3060,
+    "lic": "CC BY-SA 4.0",
+    "art": "Paulo SP/ Wikimedia",
+    "desc": "Pelourinho, Salvador, Bahia"
+   },
+   {
+    "f": "Pelourinho,_Salvador,_Bahia_-_20250720_004715.jpg",
+    "w": 4080,
+    "h": 3060,
+    "lic": "CC BY-SA 4.0",
+    "art": "Paulo SP/ Wikimedia",
+    "desc": "Pelourinho, Salvador, Bahia"
+   },
+   {
+    "f": "Pelourinho,_Salvador,_Bahia_-_20250720_005908.jpg",
+    "w": 4080,
+    "h": 3060,
+    "lic": "CC BY-SA 4.0",
+    "art": "Paulo SP/ Wikimedia",
+    "desc": "Pelourinho, Salvador, Bahia"
+   }
+  ]
+ },
+ "moqueca-2": {
+  "q": "Bahia beach coconut palms",
+  "c": [
+   {
+    "f": "Orla_de_Itapuã_ao_Pôr_do_Sol.jpg",
+    "w": 552,
+    "h": 565,
+    "lic": "CC BY-SA 4.0",
+    "art": "Luciana Morais S. Sanches",
+    "desc": "\"E nos espaços serenos,s em ontem nem amanhã. Dormir nos braços morenos, da lua de Itapuã. É bom!\" Toquinho"
+   },
+   {
+    "f": "Semente_de_palmeira_recollida_na_praia_-_Hotel_Bahía_Príncipe_-_Quintana_Roo_-_México-1.jpg",
+    "w": 1200,
+    "h": 904,
+    "lic": "CC BY-SA 3.0",
+    "art": "Luis Miguel Bugallo Sánchez (Lmbuga)",
+    "desc": "Seed of palm. Collection in the beach of the hotel Bay Prince, Quintana Roo, Mexico"
+   },
+   {
+    "f": "Semente_de_palmeira_recollida_na_praia_-_Hotel_Bahía_Príncipe_-_Quintana_Roo_-_México-2.jpg",
+    "w": 1632,
+    "h": 1225,
+    "lic": "CC BY-SA 3.0",
+    "art": "Luis Miguel Bugallo Sánchez (Lmbuga)",
+    "desc": "Seed of palm. Collection in the beach of the hotel Bay Prince, Quintana Roo, Mexico"
+   },
+   {
+    "f": "Praia_do_Flamengo,_Salvador_-_Rafael_Defavari.jpg",
+    "w": 1800,
+    "h": 1350,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rafael Defavari",
+    "desc": "Por do sol na praia do Flamengo, Salvador - BA"
+   },
+   {
+    "f": "Arvorealcobaca.JPG",
+    "w": 1944,
+    "h": 2592,
+    "lic": "CC BY 3.0",
+    "art": "Andrevruas",
+    "desc": "Palm tree in Farol Beach, in Alcobaça, Bahia, Brazil."
+   },
+   {
+    "f": "Fishing_boats_and_old_pier_in_La_Guardia_Bay,_Margarita_Island,_Venezuela.jpg",
+    "w": 12248,
+    "h": 2366,
+    "lic": "CC0",
+    "art": "Wilfredor",
+    "desc": "Colorful fishing boats, fishermen, and an old pier along La Guardia Bay, with coconut palms and coastal homes behind them, Margarita Island, Venezuela."
+   }
+  ]
+ },
+ "moqueca-3": {
+  "q": "Dendê oil palm",
+  "c": [
+   {
+    "f": "Palm_oil_in_a_white_bowl.jpg",
+    "w": 3120,
+    "h": 4160,
+    "lic": "CC BY 4.0",
+    "art": "Zmu'az4Z",
+    "desc": "Red palm oil in a white bowl looking ready for use"
+   },
+   {
+    "f": "Palm_oil_in_a_bowl.jpg",
+    "w": 5472,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kulttuurinavigaattori",
+    "desc": "palm oil in a container and a scoop"
+   },
+   {
+    "f": "Palm_Oils_-_outer_pulp_vs_kernel_from_African_Oil_Palm_-_Elaeis_guineenisis.jpg",
+    "w": 898,
+    "h": 709,
+    "lic": "CC BY-SA 4.0",
+    "art": "T.K. Naliaka",
+    "desc": "Shown two very different oils from the one fruit of the African Oil Palm (Elaeis guineenisis). The outer reddish-yellow fruit pulp is edible, rich in easily dig"
+   },
+   {
+    "f": "Dendê_oil.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY 4.0",
+    "art": "Jberkel",
+    "desc": "Dendê oil for sale in a street stall in Bahia, Brazil"
+   },
+   {
+    "f": "Palm_oil_extractor.jpg",
+    "w": 3120,
+    "h": 4160,
+    "lic": "CC BY-SA 4.0",
+    "art": "Andikan Efiok Eduok",
+    "desc": "Palm oil extractor,.it squeezes out the palm oil, from the charf."
+   },
+   {
+    "f": "Selling_red_palm_oil_in_a_market.jpg",
+    "w": 4608,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Minette Lontsie",
+    "desc": "This is an image of \"African people at work\" from"
+   },
+   {
+    "f": "Palm_oil,_Guinea_Photo_1.jpg",
+    "w": 4896,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "Uzabiaga",
+    "desc": "This is an image of \"African people at work\" from"
+   },
+   {
+    "f": "Palm_oil,_Guinea_Photo_3.jpg",
+    "w": 3264,
+    "h": 4896,
+    "lic": "CC BY-SA 4.0",
+    "art": "Uzabiaga",
+    "desc": "This is an image of \"African people at work\" from"
+   },
+   {
+    "f": "Palm_oil,_Guinea_Photo_5.jpg",
+    "w": 4896,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "Uzabiaga",
+    "desc": "This is an image of \"African people at work\" from"
+   },
+   {
+    "f": "Palm_oil,_Guinea_Photo_6.jpg",
+    "w": 4896,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "Uzabiaga",
+    "desc": "This is an image of \"African people at work\" from"
+   },
+   {
+    "f": "Palm_oil,_Guinea_Photo_2.jpg",
+    "w": 4896,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "Uzabiaga",
+    "desc": "This is an image of \"African people at work\" from"
+   },
+   {
+    "f": "Palm_oil,_Guinea_Photo_4.jpg",
+    "w": 4896,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "Uzabiaga",
+    "desc": "This is an image of \"African people at work\" from"
+   }
+  ]
+ },
+ "whitebait-0": {
+  "q": "Whitebait fritter",
+  "c": [
+   {
+    "f": "Whitebait_fritter_sandwich_Nosh_Cafe_Waimate.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "DrThneed",
+    "desc": "Whitebait fritter sandwich"
+   },
+   {
+    "f": "Whitebait_Fritter.JPG",
+    "w": 2048,
+    "h": 1536,
+    "lic": "Public domain",
+    "art": "Inanga at English Wikipedia",
+    "desc": "A plate of Whitebait Fritters, C. Botica 2007"
+   },
+   {
+    "f": "Gianchetti_and_poutine.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 2.0",
+    "art": "Elisa Prato from Firenze, Italy",
+    "desc": "Alevins de sardines et d'anchois pêchés sur la côte d'azur. I \"novellame\" del pesce azzurro del Mar Mediterraneo (sardine e acciughe)."
+   },
+   {
+    "f": "Whitebait_Box_-_Brighton_Smokehouse_2025-07-16.jpg",
+    "w": 8160,
+    "h": 6144,
+    "lic": "CC0",
+    "art": "Andy Li",
+    "desc": "Whitebait Box"
+   },
+   {
+    "f": "Whitebait_(29336061878).jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 2.0",
+    "art": "Tim Binns from Tomahawk, Australia",
+    "desc": "Whitebait"
+   },
+   {
+    "f": "Whitebait_Group_LACMA_AC1998.249.55.jpg",
+    "w": 2100,
+    "h": 1455,
+    "lic": "Public domain",
+    "art": "Ryūkōsai Jugyoku II (Japan, circa 1815-1877)",
+    "desc": "Japan, mid-19th century Costumes; Accessories Ivory with sumi, double inlays 1 7/8 x 1 1/4 x 9/16 in. (4.7 x 3.1 x 1.5 cm) Raymond and Frances Bushell Collectio"
+   },
+   {
+    "f": "Whitebait.JPG",
+    "w": 2816,
+    "h": 2112,
+    "lic": "Public domain",
+    "art": "Tom Betts",
+    "desc": "a bowl of raw Bulgarian whitebait"
+   },
+   {
+    "f": "Bianchetti_fritti_-_Fiordilatte_2026-06-15.jpg",
+    "w": 8160,
+    "h": 6144,
+    "lic": "CC0",
+    "art": "Andy Li",
+    "desc": "Bianchetti fritti"
+   },
+   {
+    "f": "Pescaditos_Fritos_-_Casa_Don_Carlos_2025-10-01.jpg",
+    "w": 8160,
+    "h": 6144,
+    "lic": "CC0",
+    "art": "Andy Li",
+    "desc": "Description on menu: \"Deep Fried Whitebait\""
+   },
+   {
+    "f": "HK_SYP_西環_Sai_Ying_Pun_乾貨海味街_food_shop_德輔道西_Des_Voeux_Road_West_威利麻街_Wilmer_Street_January_2021_SS2_12.jpg",
+    "w": 4128,
+    "h": 3096,
+    "lic": "CC BY-SA 4.0",
+    "art": "Galgehu mvYafiko",
+    "desc": "HK SYP 西環 Sai Ying Pun 乾海味街 food shop 德輔道西 Des Voeux Road West Wilmer Street in January 2021"
+   },
+   {
+    "f": "South_Coast_whitebait_dish.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC0",
+    "art": "Siobhan Leachman",
+    "desc": "South Coast whitebait, asparagus, wilted rauriki, lemon and chive beurre blanc from Union Square, Martinborough Wellington On A Plate dinner"
+   },
+   {
+    "f": "Battered_whitebait_at_the_White_Hart_Inn,_Moreton,_Essex,_England.jpg",
+    "w": 4945,
+    "h": 2781,
+    "lic": "CC BY-SA 4.0",
+    "art": "Acabashi",
+    "desc": "Battered whitebait starter at the White Hart Inn, in Moreton Essex, England.Mobile device view: Wikimedia (at this time) makes it difficult to immediately view "
+   }
+  ]
+ },
+ "whitebait-1": {
+  "q": "West Coast New Zealand river",
+  "c": [
+   {
+    "f": "Hokitika_River_in_Hokitika,_West_Coast,_New_Zealand.jpg",
+    "w": 5472,
+    "h": 3119,
+    "lic": "CC BY-SA 4.0",
+    "art": "Michal Klajban",
+    "desc": "Hokitika River in Hokitika, West Coast, New Zealand"
+   },
+   {
+    "f": "Grey_River_in_Greymouth,_West_Coast,_New_Zealand_02.jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY-SA 4.0",
+    "art": "Michal Klajban",
+    "desc": "Grey River in Greymouth, West Coast, New Zealand"
+   },
+   {
+    "f": "Toaroha_River,_West_Coast_Region,_New_Zealand_02.jpg",
+    "w": 5341,
+    "h": 3561,
+    "lic": "CC BY-SA 4.0",
+    "art": "Michal Klajban",
+    "desc": "Toaroha River, West Coast Region, New Zealand"
+   },
+   {
+    "f": "Toaroha_River,_West_Coast_Region,_New_Zealand_05.jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY-SA 4.0",
+    "art": "Michal Klajban",
+    "desc": "Toaroha River, West Coast Region, New Zealand"
+   },
+   {
+    "f": "Toaroha_River,_West_Coast_Region,_New_Zealand_14.jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY-SA 4.0",
+    "art": "Michal Klajban",
+    "desc": "Toaroha River, West Coast Region, New Zealand"
+   },
+   {
+    "f": "Toaroha_River,_West_Coast_Region,_New_Zealand_11.jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY-SA 4.0",
+    "art": "Michal Klajban",
+    "desc": "Toaroha River, West Coast Region, New Zealand"
+   },
+   {
+    "f": "Toaroha_River,_West_Coast_Region,_New_Zealand_12.jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY-SA 4.0",
+    "art": "Michal Klajban",
+    "desc": "Toaroha River, West Coast Region, New Zealand"
+   },
+   {
+    "f": "Toaroha_River,_West_Coast_Region,_New_Zealand_15.jpg",
+    "w": 5472,
+    "h": 3411,
+    "lic": "CC BY-SA 4.0",
+    "art": "Michal Klajban",
+    "desc": "Toaroha River, West Coast Region, New Zealand"
+   },
+   {
+    "f": "Kokatahi_River,_West_Coast_Region,_New_Zealand_16.jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY-SA 4.0",
+    "art": "Michal Klajban",
+    "desc": "Kokatahi River, West Coast Region, New Zealand"
+   },
+   {
+    "f": "Historic_Cedar_Flat_Hut,_West_Coast,_New_Zealand_04.jpg",
+    "w": 4761,
+    "h": 3422,
+    "lic": "CC BY-SA 4.0",
+    "art": "Michal Klajban",
+    "desc": "Historic Cedar Flat Hut, West Coast, New Zealand"
+   },
+   {
+    "f": "Grey_River_in_Greymouth,_West_Coast,_New_Zealand.jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY-SA 4.0",
+    "art": "Michal Klajban",
+    "desc": "Grey River in Greymouth, West Coast, New Zealand"
+   },
+   {
+    "f": "Pretty_Creek,_West_Coast_Region,_New_Zealand_01.jpg",
+    "w": 5147,
+    "h": 2895,
+    "lic": "CC BY-SA 4.0",
+    "art": "Michal Klajban",
+    "desc": "Pretty Creek, West Coast Region, New Zealand"
+   }
+  ]
+ },
+ "whitebait-2": {
+  "q": "Whitebaiting New Zealand",
+  "c": [
+   {
+    "f": "South_Coast_whitebait_dish.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC0",
+    "art": "Siobhan Leachman",
+    "desc": "South Coast whitebait, asparagus, wilted rauriki, lemon and chive beurre blanc from Union Square, Martinborough Wellington On A Plate dinner"
+   },
+   {
+    "f": "Ōkārito_+_Whitebaiting_•_Nimmo_•_MRD_21.jpg",
+    "w": 3600,
+    "h": 2401,
+    "lic": "CC BY-SA 4.0",
+    "art": "Stewart Nimmo",
+    "desc": "Whitebaiting on the Grey River, West Coast, New Zealand"
+   },
+   {
+    "f": "Ōkārito_+_Whitebaiting_•_Nimmo_•_MRD_13.jpg",
+    "w": 3600,
+    "h": 2401,
+    "lic": "CC BY-SA 4.0",
+    "art": "Stewart Nimmo",
+    "desc": "Whitebaiting at Ōkārito, West Coast, New Zealand"
+   },
+   {
+    "f": "Ōkārito_+_Whitebaiting_•_Nimmo_•_MRD_17.jpg",
+    "w": 3600,
+    "h": 2401,
+    "lic": "CC BY-SA 4.0",
+    "art": "Stewart Nimmo",
+    "desc": "Whitebait in a net, Ōkārito, New Zealand"
+   },
+   {
+    "f": "Ōkārito_+_Whitebaiting_•_Nimmo_•_MRD_18.jpg",
+    "w": 3600,
+    "h": 2401,
+    "lic": "CC BY-SA 4.0",
+    "art": "Stewart Nimmo",
+    "desc": "Whitebaiting on the Grey River, West Coast, New Zealand"
+   },
+   {
+    "f": "Ōkārito_+_Whitebaiting_•_Nimmo_•_MRD_20.jpg",
+    "w": 3600,
+    "h": 2401,
+    "lic": "CC BY-SA 4.0",
+    "art": "Stewart Nimmo",
+    "desc": "Whitebaiting on the Grey River, West Coast, New Zealand"
+   },
+   {
+    "f": "Ōkārito_+_Whitebaiting_•_Nimmo_•_MRD_19.jpg",
+    "w": 3600,
+    "h": 2401,
+    "lic": "CC BY-SA 4.0",
+    "art": "Stewart Nimmo",
+    "desc": "Whitebaiting on the Grey River, West Coast, New Zealand"
+   },
+   {
+    "f": "Whitebait_fritter_sandwich_Nosh_Cafe_Waimate.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "DrThneed",
+    "desc": "Whitebait fritter sandwich"
+   },
+   {
+    "f": "Henry_Gurr_and_his_son_whitebaiting_on_the_Taieri_River._ATLIB_294710.png",
+    "w": 5118,
+    "h": 3727,
+    "lic": "Public domain",
+    "art": "Godber, Albert Percy, 1875-1949",
+    "desc": "View of a man and a boy whitebaiting on the Taieri River. They are identified as H Gurr and his son in the Godber File in Photographic Archives. Photograph take"
+   },
+   {
+    "f": "Whitebait_Fritter.JPG",
+    "w": 2048,
+    "h": 1536,
+    "lic": "Public domain",
+    "art": "Inanga at English Wikipedia",
+    "desc": "A plate of Whitebait Fritters, C. Botica 2007"
+   },
+   {
+    "f": "Whitebaiter_on_the_Hutt_River.JPG",
+    "w": 1668,
+    "h": 1668,
+    "lic": "CC BY-SA 4.0",
+    "art": "Stuartyeates",
+    "desc": "A man in a hoodie waits on a flood-control bank watching his whitebair net in the lower reaches of the Hutt River in New Zealand"
+   },
+   {
+    "f": "Group_having_a_picnic_in_bush_beside_the_Taieri_River,_with_a_whitebait_net_nearby._ATLIB_294708.png",
+    "w": 5136,
+    "h": 3732,
+    "lic": "Public domain",
+    "art": "Godber, Albert Percy, 1875-1949",
+    "desc": "View of a picnic group at the Taieri River, with a whitebait net nearby. The group are identified in the Godber File in Photographic Archives, as the photograph"
+   }
+  ]
+ },
+ "whitebait-3": {
+  "q": "Hokitika",
+  "c": [
+   {
+    "f": "Hokitika_Panorama_State_Library_NSW_DL_PX_150.jpg",
+    "w": 7715,
+    "h": 1200,
+    "lic": "Public domain",
+    "art": "unknown",
+    "desc": "Hokitika, New Zealand, ca. 1875, panorama by unknown, from vintage print, New Zealand Views album, State Library of New South Wales, DL PX 150"
+   },
+   {
+    "f": "Hokitika_Bridge.jpg",
+    "w": 2048,
+    "h": 1365,
+    "lic": "CC BY-SA 4.0",
+    "art": "Aaron Rees",
+    "desc": "Hokitika Bridge, Westland, West Coast, New Zealand"
+   },
+   {
+    "f": "DSCN5603_Hokitika_Custom_House.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 3.0",
+    "art": "AlasdairW",
+    "desc": "Hokitika Customhouse"
+   },
+   {
+    "f": "DSCN5599_Hokitika_clock_tower.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 3.0",
+    "art": "AlasdairW",
+    "desc": "Hokitika Clock Tower"
+   },
+   {
+    "f": "Hokitika_Sign.jpg",
+    "w": 3854,
+    "h": 1922,
+    "lic": "CC BY-SA 4.0",
+    "art": "Aaron Rees",
+    "desc": "Driftwood sign in Hokitika, New Zealand"
+   },
+   {
+    "f": "DSCN5605_Hokitika_weigh_station.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 3.0",
+    "art": "AlasdairW",
+    "desc": "Hokitika former weigh station"
+   },
+   {
+    "f": "DSCN5602_Hokitika_Government_Buildings.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 3.0",
+    "art": "AlasdairW",
+    "desc": "Hokitika Government Buildings"
+   },
+   {
+    "f": "Hokitika_township,_ca_1870s.jpg",
+    "w": 3549,
+    "h": 2312,
+    "lic": "Public domain",
+    "art": "National Library NZ on The Commons",
+    "desc": "Photographer: James Ring (1856-1939)[1] Hokitika township, ca 1870s Original print Reference No. PA7-51-05-1 Photographic Archive, Alexander Turnbull Library, N"
+   },
+   {
+    "f": "DSCN5601_Hokitika_Government_Buildings.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 3.0",
+    "art": "AlasdairW",
+    "desc": "Hokitika Government Buildings"
+   },
+   {
+    "f": "Hokitika_Beach_MRD.jpg",
+    "w": 3971,
+    "h": 2940,
+    "lic": "CC BY 4.0",
+    "art": "Mike Dickison",
+    "desc": "Hokitika Beach, West Coast, New Zealand"
+   },
+   {
+    "f": "Hokitika_River_mouth_and_bridge_·_Eli_Duke_·_2011.jpg",
+    "w": 4752,
+    "h": 3168,
+    "lic": "CC BY-SA 2.0",
+    "art": "Eli Duke",
+    "desc": "Mouth of the Hokitika River and the SH6 bridge, viewed from a helicopter ride around Hokitika and the festival grounds."
+   },
+   {
+    "f": "Hokitika_beach_fev_2010_(1).jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pierre André Leclercq",
+    "desc": "A Schooner called Tambo.- Beach in Hokitika, West Coast, New Zealand"
+   }
+  ]
+ },
+ "pasteldenata-0": {
+  "q": "Pastel de nata",
+  "c": [
+   {
+    "f": "Funchal_(Madeira,_Portugal),_Rua_Dr._Fernão_de_Ornelas,_Nata_7_-_Fernão_Ornelas_--_2025_--_1205.jpg",
+    "w": 6720,
+    "h": 4480,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dietmar Rabich",
+    "desc": "Display case with “Pastel de Nata” in a shop, Funchal, Madeira, Portugal"
+   },
+   {
+    "f": "Pastel_de_nata_septembre_2015.jpg",
+    "w": 3200,
+    "h": 2133,
+    "lic": "CC BY-SA 3.0",
+    "art": "Photo Claude TRUONG-NGOC",
+    "desc": "Pastel de nata"
+   },
+   {
+    "f": "Pastel_de_nata_(18616473070).jpg",
+    "w": 3200,
+    "h": 2133,
+    "lic": "CC BY 2.0",
+    "art": "fw42 from Germany",
+    "desc": "Portuguese egg tart pastry"
+   },
+   {
+    "f": "Pastel_de_Belém_-_Portugal_(50530260537).jpg",
+    "w": 1207,
+    "h": 904,
+    "lic": "CC BY 2.0",
+    "art": "Amanda Coutinho from São Paulo, Brasil",
+    "desc": "Pastel de Belém - Portugal"
+   },
+   {
+    "f": "Pastel_de_nata_-_Nazare_2021.jpg",
+    "w": 4640,
+    "h": 3472,
+    "lic": "CC BY-SA 3.0",
+    "art": "Addshore",
+    "desc": "Pastel de nata - Nazare 2021"
+   },
+   {
+    "f": "Portogallo_-_pastel_de_nata_2_-_Artigiano_in_Fiera_2023.jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY 4.0",
+    "art": "Saggittarius A",
+    "desc": "Pastel de nata tra i padiglioni portoghesi all'Artigiano in Fiera del 2023."
+   },
+   {
+    "f": "Portogallo_-_pastel_de_nata_1_-_Artigiano_in_Fiera_2023.jpg",
+    "w": 2736,
+    "h": 3648,
+    "lic": "CC BY 4.0",
+    "art": "Saggittarius A",
+    "desc": "Pastel de nata tra i padiglioni portoghesi all'Artigiano in Fiera del 2023."
+   },
+   {
+    "f": "Pastel_de_Nata_-_Cornish_Bakery,_Lewes_2026-07-03.jpg",
+    "w": 8160,
+    "h": 6144,
+    "lic": "CC0",
+    "art": "Andy Li",
+    "desc": "Pastel de Nata"
+   },
+   {
+    "f": "Pastel_de_Nata_\"custard_tart\"_-_Latina_2023-12-18.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC0",
+    "art": "Andy Li",
+    "desc": "Pastel de Nata \"custard tart\" - Latina"
+   },
+   {
+    "f": "Pastel_de_Nata_-_Casa_Ferreira_2024-11-28.jpg",
+    "w": 6144,
+    "h": 8160,
+    "lic": "CC0",
+    "art": "Andy Li",
+    "desc": "Pastel de Nata - Egg custard tart"
+   },
+   {
+    "f": "Pastel_de_Nata_and_Latte_macchiato_-_Bussing_2024-12-03.jpg",
+    "w": 8160,
+    "h": 6144,
+    "lic": "CC0",
+    "art": "Andy Li",
+    "desc": "Pastel de Nata and Latte macchiato"
+   },
+   {
+    "f": "Pastel_de_nata,_Vila_do_conde,_2022.jpg",
+    "w": 4640,
+    "h": 3472,
+    "lic": "CC BY-SA 3.0",
+    "art": "Addshore",
+    "desc": "Pastel de nata, Vila do conde, 2022"
+   }
+  ]
+ },
+ "pasteldenata-1": {
+  "q": "Belém Lisbon",
+  "c": [
+   {
+    "f": "Torre_Belém_April_2009-4a.jpg",
+    "w": 5035,
+    "h": 4805,
+    "lic": "CC BY-SA 3.0",
+    "art": "Alvesgaspar",
+    "desc": "The Tower of Belém, Lisbon, Portugal. View from Northeast."
+   },
+   {
+    "f": "Jerónimos_Monastery_in_Belém,_Lisbon,_20250604_1342_9260.jpg",
+    "w": 3772,
+    "h": 2506,
+    "lic": "CC BY 4.0",
+    "art": "Jakub Hałun",
+    "desc": "Jerónimos Monastery in Belém, Lisbon"
+   },
+   {
+    "f": "Jerónimos_Monastery_in_Belém,_Lisbon,_20250604_1343_9263.jpg",
+    "w": 4932,
+    "h": 3293,
+    "lic": "CC BY 4.0",
+    "art": "Jakub Hałun",
+    "desc": "Jerónimos Monastery in Belém, Lisbon"
+   },
+   {
+    "f": "Landward_facade_of_Torre_de_Belém_-_Lisbon_-_2026-05-14.jpg",
+    "w": 5664,
+    "h": 3788,
+    "lic": "CC BY-SA 4.0",
+    "art": "Norbert Nagel",
+    "desc": "Landward facade of Torre de Belém with its access bridge, Lisbon, Portugal. Battlements with cross-bearing shields and small domed turrets decorate the stone st"
+   },
+   {
+    "f": "Jerónimos_Monastery_in_Belém_-_Lisbon_-_Portugal_-_03.jpg",
+    "w": 4128,
+    "h": 6192,
+    "lic": "CC BY-SA 4.0",
+    "art": "NorbertNagel",
+    "desc": "Jerónimos Monastery in Belém - Lisbon - Portugal"
+   },
+   {
+    "f": "Jerónimos_Monastery_in_Belém_-_Lisbon_-_Portugal_-_05.jpg",
+    "w": 4128,
+    "h": 6192,
+    "lic": "CC BY-SA 4.0",
+    "art": "NorbertNagel",
+    "desc": "Jerónimos Monastery in Belém - Lisbon - Portugal"
+   },
+   {
+    "f": "Jerónimos_Monastery_in_Belém_-_Lisbon_-_Portugal_-_04.jpg",
+    "w": 4082,
+    "h": 6192,
+    "lic": "CC BY-SA 4.0",
+    "art": "NorbertNagel",
+    "desc": "Jerónimos Monastery in Belém - Lisbon - Portugal"
+   },
+   {
+    "f": "Jerónimos_Monastery_in_Belém_-_Lisbon_-_Portugal_-_02.jpg",
+    "w": 5899,
+    "h": 4013,
+    "lic": "CC BY-SA 4.0",
+    "art": "NorbertNagel",
+    "desc": "Jerónimos Monastery in Belém - Lisbon - Portugal"
+   },
+   {
+    "f": "Jerónimos_Monastery_in_Belém_-_Lisbon_-_Portugal_-_01.jpg",
+    "w": 6057,
+    "h": 4010,
+    "lic": "CC BY-SA 4.0",
+    "art": "NorbertNagel",
+    "desc": "Church of Saint Mary of Bethlehem, Jerónimos Monastery in Belém, Lisbon, Portugal."
+   },
+   {
+    "f": "Torre_de_Belém_and_wooden_bridge_-_landscape_view_-_Lisbon_-_2026-05-14.jpg",
+    "w": 5787,
+    "h": 3870,
+    "lic": "CC BY-SA 4.0",
+    "art": "Norbert Nagel",
+    "desc": "Torre de Belém and its wooden bridge on the Tagus, Lisbon, Portugal. The landscape view shows the wooden bridge approaching from the right and the tree-lined ri"
+   },
+   {
+    "f": "Mural_of_a_soldier_with_a_carnation_-_Belém_-_Lisbon_-_2026-05-14.jpg",
+    "w": 4652,
+    "h": 3710,
+    "lic": "CC BY-SA 4.0",
+    "art": "Norbert Nagel",
+    "desc": "Mural of a soldier with a green cap and a red carnation in his mouth, Belém, Lisbon, Portugal. A stylized face fills a red wall beside the pavement. The carnati"
+   },
+   {
+    "f": "Eborense_ferry_at_sunset,_Estação_Fluvial_de_Belém,_Lisbon,_Portugal_julesvernex2.jpg",
+    "w": 4104,
+    "h": 2736,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jules Verne Times Two",
+    "desc": "Eborense ferry at sunset, Estação Fluvial de Belém, Lisbon, Portugal"
+   }
+  ]
+ },
+ "pasteldenata-2": {
+  "q": "Jerónimos Monastery",
+  "c": [
+   {
+    "f": "Cloister_of_the_Jerónimos_Monastery_in_Belém,_Lisbon,_20250604_1313_9204.jpg",
+    "w": 3848,
+    "h": 5763,
+    "lic": "CC BY 4.0",
+    "art": "Jakub Hałun",
+    "desc": "Cloister of the Jerónimos Monastery in Belém, Lisbon"
+   },
+   {
+    "f": "Cloister_of_the_Jerónimos_Monastery_in_Belém,_Lisbon,_20250604_1316_9216.jpg",
+    "w": 3262,
+    "h": 4911,
+    "lic": "CC BY 4.0",
+    "art": "Jakub Hałun",
+    "desc": "Cloister of the Jerónimos Monastery in Belém, Lisbon"
+   },
+   {
+    "f": "Jerónimos_Monastery_in_Belém_-_Lisbon_-_Portugal_-_05.jpg",
+    "w": 4128,
+    "h": 6192,
+    "lic": "CC BY-SA 4.0",
+    "art": "NorbertNagel",
+    "desc": "Jerónimos Monastery in Belém - Lisbon - Portugal"
+   },
+   {
+    "f": "Jerónimos_Monastery_in_Belém_-_Lisbon_-_Portugal_-_04.jpg",
+    "w": 4082,
+    "h": 6192,
+    "lic": "CC BY-SA 4.0",
+    "art": "NorbertNagel",
+    "desc": "Jerónimos Monastery in Belém - Lisbon - Portugal"
+   },
+   {
+    "f": "Jerónimos_Monastery_in_Belém_-_Lisbon_-_Portugal_-_03.jpg",
+    "w": 4128,
+    "h": 6192,
+    "lic": "CC BY-SA 4.0",
+    "art": "NorbertNagel",
+    "desc": "Jerónimos Monastery in Belém - Lisbon - Portugal"
+   },
+   {
+    "f": "Jerónimos_Monastery_in_Belém_-_Lisbon_-_Portugal_-_01.jpg",
+    "w": 6057,
+    "h": 4010,
+    "lic": "CC BY-SA 4.0",
+    "art": "NorbertNagel",
+    "desc": "Church of Saint Mary of Bethlehem, Jerónimos Monastery in Belém, Lisbon, Portugal."
+   },
+   {
+    "f": "Jerónimos_Monastery_in_Belém_-_Lisbon_-_Portugal_-_02.jpg",
+    "w": 5899,
+    "h": 4013,
+    "lic": "CC BY-SA 4.0",
+    "art": "NorbertNagel",
+    "desc": "Jerónimos Monastery in Belém - Lisbon - Portugal"
+   },
+   {
+    "f": "Jerónimos_Monastery_in_Belém,_Lisbon,_20250604_1342_9260.jpg",
+    "w": 3772,
+    "h": 2506,
+    "lic": "CC BY 4.0",
+    "art": "Jakub Hałun",
+    "desc": "Jerónimos Monastery in Belém, Lisbon"
+   },
+   {
+    "f": "Jerónimos_Monastery_in_Belém,_Lisbon,_20250604_1343_9263.jpg",
+    "w": 4932,
+    "h": 3293,
+    "lic": "CC BY 4.0",
+    "art": "Jakub Hałun",
+    "desc": "Jerónimos Monastery in Belém, Lisbon"
+   },
+   {
+    "f": "Jerónimos_Monastery_in_Belém,_Lisbon,_20250604_1340_9252.jpg",
+    "w": 5536,
+    "h": 2936,
+    "lic": "CC BY 4.0",
+    "art": "Jakub Hałun",
+    "desc": "Jerónimos Monastery in Belém, Lisbon"
+   },
+   {
+    "f": "Jerónimos_Monastery_in_Belém,_Lisbon,_20250604_1227_9148.jpg",
+    "w": 3849,
+    "h": 3366,
+    "lic": "CC BY 4.0",
+    "art": "Jakub Hałun",
+    "desc": "Jerónimos Monastery in Belém, Lisbon"
+   },
+   {
+    "f": "Cloister_of_the_Jerónimos_Monastery_in_Belém,_Lisbon,_20250604_1320_9230.jpg",
+    "w": 5616,
+    "h": 3122,
+    "lic": "CC BY 4.0",
+    "art": "Jakub Hałun",
+    "desc": "Cloister (inner courtyard) of the Jerónimos Monastery in Belém (Lisbon), built in the Manueline style"
+   }
+  ]
+ },
+ "pasteldenata-3": {
+  "q": "Lisbon tram",
+  "c": [
+   {
+    "f": "Tram_28_Lisbon_Portuguese.jpg",
+    "w": 2796,
+    "h": 1752,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ввласенко",
+    "desc": "Tram 28 in Lisbon, Portuguese"
+   },
+   {
+    "f": "Tram_of_line_28E_on_Rua_Augusto_Rosa_in_Lisbon,_20250603_2011_9033.jpg",
+    "w": 2696,
+    "h": 4037,
+    "lic": "CC BY 4.0",
+    "art": "Jakub Hałun",
+    "desc": "Tram of line 28E on Rua Augusto Rosa in Lisbon"
+   },
+   {
+    "f": "Lisbon_BW_2018-10-03_13-25-22.jpg",
+    "w": 5860,
+    "h": 3896,
+    "lic": "CC BY-SA 4.0",
+    "art": "Berthold Werner",
+    "desc": "Portugal, Tram No 578 in Lisbon, Rua da Conceição"
+   },
+   {
+    "f": "Lisbon_BW_2018-10-03_13-25-21.jpg",
+    "w": 5583,
+    "h": 3387,
+    "lic": "CC BY-SA 4.0",
+    "art": "Berthold Werner",
+    "desc": "Portugal, Tram No 578 in Lisbon, Rua da Conceição"
+   },
+   {
+    "f": "Lisbon_BW_2018-10-03_13-34-55.jpg",
+    "w": 5099,
+    "h": 3056,
+    "lic": "CC BY-SA 4.0",
+    "art": "Berthold Werner",
+    "desc": "Portugal, Tram No 722, Praça do Comércio"
+   },
+   {
+    "f": "Tram_28_at_Largo_de_Santa_Luzia_in_Lisbon,_20250606_1958_0419.jpg",
+    "w": 2391,
+    "h": 3583,
+    "lic": "CC BY 4.0",
+    "art": "Jakub Hałun",
+    "desc": "Tram 28 at Largo de Santa Luzia in Lisbon"
+   },
+   {
+    "f": "Number_28_tram,_Calçada_de_São_Francisco,_Lisbon,_Portugal_julesvernex2.jpg",
+    "w": 3264,
+    "h": 4441,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jules Verne Times Two http://julesvernex2.com",
+    "desc": "Number 28 tram route, Calçada de São Francisco, Lisbon, Portugal"
+   },
+   {
+    "f": "Lisbon_Tram_BW_2018-10-03_11-50-51.jpg",
+    "w": 3506,
+    "h": 4995,
+    "lic": "CC BY-SA 4.0",
+    "art": "Berthold Werner",
+    "desc": "Portugal, Tram in Lisbon, Largo de Santa Luzia"
+   },
+   {
+    "f": "The_Iconic_Tram_28_Lisbon,_Portugal.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "TheDumpy",
+    "desc": "An evening shot of the iconic Tram #28 in Lisbon, Portugal (October, 2022)"
+   },
+   {
+    "f": "Trams_in_Lisbon_(front&back).jpg",
+    "w": 2880,
+    "h": 2160,
+    "lic": "CC BY 2.0",
+    "art": "Heather Cowper from Bristol, UK",
+    "desc": ""
+   },
+   {
+    "f": "Tram_28,_Lisbon,_20051011.jpg",
     "w": 2560,
     "h": 1920,
     "lic": "CC BY-SA 3.0",
-    "art": "JonnyBrazil",
-    "desc": "Herstellung von Pelmeni mit einer Form"
+    "art": "Dr.G.Schmitz",
+    "desc": "Two tramcars tramway No. 28, Lisbon"
    },
    {
-    "f": "Домашние_пельмени.jpg",
-    "w": 4613,
-    "h": 3075,
-    "lic": "CC BY-SA 4.0",
-    "art": "Shsdesu",
-    "desc": "making of Pelmeni"
+    "f": "Lisbon_Tram_(5960554967).jpg",
+    "w": 982,
+    "h": 705,
+    "lic": "CC BY-SA 2.0",
+    "art": "Michael Coghlan from Adelaide, Australia",
+    "desc": "Lisbon Tram"
+   }
+  ]
+ },
+ "kitfo-0": {
+  "q": "Kitfo",
+  "c": [
+   {
+    "f": "Kitfo_(Ethiopian_Tartar).jpg",
+    "w": 2800,
+    "h": 1861,
+    "lic": "CC BY-SA 2.0",
+    "art": "Michael T.",
+    "desc": "Beef Tartare (Kitfo) with Spiced Clarified Butter (Niter Kebe), Feta Cheese (Ayib), Teff Flatbread (Injera), Spicy Sauce (Awaze) and Bird Eye Chili Spice (Mitmi"
    },
    {
-    "f": "File_by_Alexander_Baranov_-_Пельмени_(14789105936).jpg",
-    "w": 2312,
-    "h": 2312,
-    "lic": "CC BY 2.0",
-    "art": "Alexander Baranov from Montpellier, France",
-    "desc": "Processed with VSCOcam with c3 preset"
-   },
-   {
-    "f": "PELMENY.jpg",
-    "w": 4844,
-    "h": 1062,
-    "lic": "CC BY-SA 3.0",
-    "art": "Rubashkyn",
-    "desc": "Preparation of pelmeni"
-   },
-   {
-    "f": "Пельмени_с_мясом_(неварёные).jpg",
-    "w": 2062,
-    "h": 1875,
-    "lic": "CC BY-SA 3.0",
-    "art": "ru:User:Lemon Tree",
-    "desc": "Nyers pelmenyi"
-   },
-   {
-    "f": "Vuokkiniemi_20170227_IMG_2376.jpg",
-    "w": 3456,
+    "f": "Kitfo,_Ayib_and_Injera.jpg",
+    "w": 5184,
     "h": 3456,
     "lic": "CC BY-SA 4.0",
-    "art": "Елена Александровна Плюйко",
-    "desc": "Pelmeni with meat. Master-class on the Udmurt cuisinein in the «Cultural Capital of the Finno-Ugric World in 2017». Vuokkiniemi (Voknavolok). 27 February 2017. "
+    "art": "Lelaw Wondimu",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Kitfo,_gomen_and_aybe.jpg",
+    "w": 750,
+    "h": 1334,
+    "lic": "CC BY-SA 4.0",
+    "art": "Arsupeee",
+    "desc": "Cultural gurage"
+   },
+   {
+    "f": "Kitfo.jpg",
+    "w": 3008,
+    "h": 2000,
+    "lic": "CC BY-SA 2.0",
+    "art": "",
+    "desc": "cooked in this case. I'd like to try the raw version even though this was good as is."
+   },
+   {
+    "f": "Kitfo_(ክትፎ).jpg",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC0",
+    "art": "Vipon8",
+    "desc": "Kitfo (ክትፎ)"
+   },
+   {
+    "f": "Ethiopia_traditional_food.JPG",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Yjohny",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Ethiopia_most_popular_food.JPG",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Yjohny",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Kitfoo.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 4.0",
+    "art": "Minarate",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "I_was_not_brave_enough_for_Kitfo..._-_Flickr_-_Dave_Proffer.jpg",
+    "w": 1869,
+    "h": 1338,
+    "lic": "CC BY 2.0",
+    "art": "Dave Proffer",
+    "desc": "I was not brave enough for Kitfo..."
+   },
+   {
+    "f": "Ethiopian_food_in_saba_resto_paris.jpg",
+    "w": 2560,
+    "h": 1536,
+    "lic": "CC BY-SA 4.0",
+    "art": "Abel999",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Tabat_(ጣባት)_02.jpg",
+    "w": 3000,
+    "h": 2555,
+    "lic": "CC BY-SA 4.0",
+    "art": "Melat30",
+    "desc": "Tabat is an Ethiopian pottery product used to serve different traditional foods like Kitfo. It comes in different sizes."
+   },
+   {
+    "f": "Tabat_(ጣባት)_01.jpg",
+    "w": 3959,
+    "h": 2718,
+    "lic": "CC BY-SA 4.0",
+    "art": "Melat30",
+    "desc": "Tabat is an Ethiopian pottery product used to serve different traditional foods like Kitfo. It comes in different sizes."
+   }
+  ]
+ },
+ "kitfo-1": {
+  "q": "Addis Ababa",
+  "c": [
+   {
+    "f": "Taxi_Stand_in_Addis_Ababa.jpg",
+    "w": 4000,
+    "h": 2328,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ginevrajocosa88",
+    "desc": "Taxi Stand in Addis Ababa"
+   },
+   {
+    "f": "Addis_Ababa_6_Oct_1973_-_03.jpg",
+    "w": 4952,
+    "h": 3646,
+    "lic": "CC BY-SA 4.0",
+    "art": "Please credit \"family photos of Infrogmation\"",
+    "desc": "Addis Ababa 6 Oct 1973"
+   },
+   {
+    "f": "Addis_Ababa_6_Oct_1973_-_02.jpg",
+    "w": 4907,
+    "h": 3724,
+    "lic": "CC BY-SA 4.0",
+    "art": "Please credit \"family photos of Infrogmation\"",
+    "desc": "Addis Ababa 6 Oct 1973"
+   },
+   {
+    "f": "Addis_Ababa_6_Oct_1973_-_01.jpg",
+    "w": 4916,
+    "h": 3709,
+    "lic": "CC BY-SA 4.0",
+    "art": "Please credit \"family photos of Infrogmation\"",
+    "desc": "Addis Ababa 6 Oct 1973"
+   },
+   {
+    "f": "Addis_Ababa_from_the_air.jpg",
+    "w": 3000,
+    "h": 4000,
+    "lic": "CC BY 4.0",
+    "art": "Sneedicture",
+    "desc": "Addis Ababa from the air"
+   },
+   {
+    "f": "Addis_Ababa_1909_map_closeup.png",
+    "w": 1721,
+    "h": 917,
+    "lic": "Public domain",
+    "art": "Bollettino della Società Geografica Italiana",
+    "desc": "Italian map of Addis Ababa in 1909 closeup"
+   },
+   {
+    "f": "Addis_Ababa_September_2022.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY 4.0",
+    "art": "Mjr74",
+    "desc": "Addis Ababa during the rainy season"
+   },
+   {
+    "f": "Churchill_Avenue,_Addis_Ababa,_September_2022.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY 4.0",
+    "art": "Mjr74",
+    "desc": "Churchill Avenue in Addis Ababa, looking south towards the old railway station"
+   },
+   {
+    "f": "Cabbage_farm_in_Addis_Ababa.jpg",
+    "w": 4032,
+    "h": 2268,
+    "lic": "CC BY-SA 4.0",
+    "art": "Khajitdadddy",
+    "desc": "Cabbage farm in Addis Ababa"
+   },
+   {
+    "f": "Addis_Ababa_LRT_by_Ben_Welle_05.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY 2.0",
+    "art": "Ben Welle",
+    "desc": "Addis Ababa LRT"
+   },
+   {
+    "f": "Local_government_building,_Yeka_Subcity,_Addis_Ababa.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY 4.0",
+    "art": "Mjr74",
+    "desc": "Local government building, Yeka Subcity, Addis Ababa"
+   },
+   {
+    "f": "Addis_Ababa_at_the_night_time.jpg",
+    "w": 1509,
+    "h": 640,
+    "lic": "Public domain",
+    "art": "PMO Ethiopia",
+    "desc": "Addis Ababa at the night time"
+   }
+  ]
+ },
+ "kitfo-2": {
+  "q": "Ethiopian coffee ceremony",
+  "c": [
+   {
+    "f": "Ethiopian_Coffee_Ceremony_Set.jpg",
+    "w": 1280,
+    "h": 687,
+    "lic": "CC BY-SA 4.0",
+    "art": "Khajitdadddy",
+    "desc": "Ethiopian Coffee Ceremony Set"
+   },
+   {
+    "f": "Coffee_ceremony_of_Ethiopia_and_Eritrea_1.jpg",
+    "w": 5694,
+    "h": 3796,
+    "lic": "CC BY-SA 4.0",
+    "art": "ProtoplasmaKid",
+    "desc": "Cup of coffee with rue leaves. Images of coffee ceremony of Ethiopia and Eritrea, Addis Ababa, Ethiopia."
+   },
+   {
+    "f": "Coffee_ceremony_of_Ethiopia_and_Eritrea_4.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "ProtoplasmaKid",
+    "desc": "Traditional carafe (jebena) with cups for Ethiopian coffee. Images of coffee ceremony of Ethiopia and Eritrea, Addis Ababa, Ethiopia."
+   },
+   {
+    "f": "Coffee_ceremony_of_Ethiopia_and_Eritrea_5.jpg",
+    "w": 4000,
+    "h": 6000,
+    "lic": "CC BY-SA 4.0",
+    "art": "ProtoplasmaKid",
+    "desc": "Brazier with incense for the Ethiopian and Eritrean coffee ceremony, behind a jar (jebena) with coffee inside. Addis Ababa, Ethiopia."
+   },
+   {
+    "f": "Ethiopian_Coffee_Ceremony_003.jpg",
+    "w": 1664,
+    "h": 2496,
+    "lic": "CC BY 2.0",
+    "art": "Steve Evans",
+    "desc": "Crushing the roasted coffee beans before brewing ..."
+   },
+   {
+    "f": "Ethiopian_Coffee_Ceremony_011.jpg",
+    "w": 2496,
+    "h": 1664,
+    "lic": "CC BY 2.0",
+    "art": "Steve Evans",
+    "desc": "Roasting green/raw coffee beans ..."
+   },
+   {
+    "f": "Ethiopian_Coffee_Ceremony_(3388009176).jpg",
+    "w": 1800,
+    "h": 1800,
+    "lic": "CC BY 2.0",
+    "art": "Steve Evans from Citizen of the World",
+    "desc": "Ethiopian Coffee Ceremony"
+   },
+   {
+    "f": "Ethiopian_Coffee_Ceremony_007.jpg",
+    "w": 2496,
+    "h": 1664,
+    "lic": "CC BY 2.0",
+    "art": "Steve Evans",
+    "desc": "Ethiopian Coffee Ceremony"
+   },
+   {
+    "f": "Ethiopian_Coffee_Ceremony_008.jpg",
+    "w": 1664,
+    "h": 2496,
+    "lic": "CC BY 2.0",
+    "art": "Steve Evans",
+    "desc": "Ethiopian Coffee Ceremony"
+   },
+   {
+    "f": "Ethiopian_Coffee_Ceremony_(1).jpg",
+    "w": 2998,
+    "h": 2398,
+    "lic": "CC BY 3.0 pl",
+    "art": "Radosław Botev",
+    "desc": "Roasted coffee prepared for the Ethiopian coffee ceremony in Bahir Dar, Ethiopia"
+   },
+   {
+    "f": "Ethiopian_Coffee_Ceremony_(2).jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY 3.0 pl",
+    "art": "Radosław Botev",
+    "desc": "Ethiopian Coffee Ceremony, Bahir Dar, Ethiopia"
+   },
+   {
+    "f": "Ethiopian_Coffee_Ceremony_(9562849212).jpg",
+    "w": 4000,
+    "h": 2667,
+    "lic": "CC BY 2.0",
+    "art": "USAID Ethiopia from Addis Ababa, Ethiopia",
+    "desc": "(l-r) Aleta Land Coffee General Manager Habtamu Silla, U.S. Trade Representative Michael Froman, ECX CEO Anteneh Assefa, U.S. Ambassador to Ethiopia Donald Boot"
+   }
+  ]
+ },
+ "kitfo-3": {
+  "q": "Gurage",
+  "c": [
+   {
+    "f": "Aymellel_3.jpg",
+    "w": 1169,
+    "h": 1245,
+    "lic": "CC BY-SA 4.0",
+    "art": "An illustration of a map from 1683",
+    "desc": "A map of the geographic distribution of the different subgroups of the Gurage"
+   },
+   {
+    "f": "Gurage_women_with_Gurage_attire.jpg",
+    "w": 801,
+    "h": 1009,
+    "lic": "CC0",
+    "art": "Unknown authorUnknown author",
+    "desc": "Gurage women with Gurage attire."
+   },
+   {
+    "f": "Gurage_region_,_Ethiopia.tif",
+    "w": 5281,
+    "h": 3353,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dimbak7",
+    "desc": "This is an image with the theme \"Home + Habitat in Africa\" from:"
+   },
+   {
+    "f": "Bouclier,_Gurage,_Musée_du_quai_Branly.jpg",
+    "w": 4000,
+    "h": 6016,
+    "lic": "Public domain",
+    "art": "Unknown authorUnknown author",
+    "desc": "Shield. Gurage. Ethiopia."
+   },
+   {
+    "f": "Ancient_and_Modern_way_of_architecture_of_Gurage,_Ethiopia.webp",
+    "w": 1498,
+    "h": 904,
+    "lic": "CC BY-SA 4.0",
+    "art": "Vipon8",
+    "desc": "Ancient and Modern way of building the house. Architecture of Gurage, Ethiopia."
+   },
+   {
+    "f": "JkTarxUaB8uxfawFyj_xy6jPmlSg4xop7RIAXOPh_w0.jpg",
+    "w": 672,
+    "h": 608,
+    "lic": "CC BY-SA 4.0",
+    "art": "Girma Deneke",
+    "desc": "A visual diagram of the distributions of Ethio-Semitic languages"
+   },
+   {
+    "f": "Aymellel_4.jpg",
+    "w": 728,
+    "h": 719,
+    "lic": "CC BY-SA 4.0",
+    "art": "An illustration of a map from 1683",
+    "desc": "Medre Kebd Abo, 12th century Orthodox Monastery in Sodo woreda, Gurage Zone"
+   },
+   {
+    "f": "Aymellel.jpg",
+    "w": 1145,
+    "h": 941,
+    "lic": "CC BY-SA 4.0",
+    "art": "An illustration of a map from 1683",
+    "desc": "A historical map of Ethiopia in 1684"
+   },
+   {
+    "f": "Gurage-lg.png",
+    "w": 807,
+    "h": 853,
+    "lic": "CC BY-SA 2.5",
+    "art": "Koryakov Yuri",
+    "desc": "Map of Gurage language area (Ethiopia). Карта языков гураге (Эфиопия)."
+   },
+   {
+    "f": "Tukul_near_Butajira,_September_2022.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY 4.0",
+    "art": "Mjr74",
+    "desc": "A tukul (traditional house) near Butajira, Gurage Zone, Ethiopia"
+   },
+   {
+    "f": "Potato_picking.jpg",
+    "w": 2113,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Leilena Tekle",
+    "desc": "This is an image of \"African people at work\" from"
+   },
+   {
+    "f": "Gurage_dance.jpg",
+    "w": 2362,
+    "h": 1476,
+    "lic": "CC0",
+    "art": "ወዝወዝ ከ AMBAW ጋር",
+    "desc": "Gurage dance"
    }
   ]
  }
