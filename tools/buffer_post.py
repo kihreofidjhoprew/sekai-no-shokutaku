@@ -125,6 +125,11 @@ def main():
                 if want is None or n["id"] in want:
                     print(st, n["id"], n["text"].split("\n")[0][:40])
         return
+    if mode == "delete":  # delete postid,postid,...  予約を取り消す
+        for pid in sys.argv[2].split(","):
+            r = gql("mutation($i:DeletePostInput!){ deletePost(input:$i){ __typename ... on MutationError { message } } }", {"i": {"id": pid}})
+            print("削除:", pid, r["deletePost"])
+        return
     if mode == "replace":  # replace 旧postid:料理id:HH:MM,...  旧予約を消して同じ時刻に作り直す
         for item in sys.argv[2].split(","):
             pid, i, hm = item.split(":", 2)
@@ -181,7 +186,12 @@ def main():
     if slots[0] < earliest:
         shift = earliest - slots[0]
         slots = [s + shift for s in slots]
-    for d, s in zip(cand, slots):
+    # 夜23時以降や翌日に回る予約は作らない(深夜の連投を防ぐ)
+    limit = now.replace(hour=23, minute=0, second=0, microsecond=0)
+    keep = [(d, s) for d, s in zip(cand, slots) if s <= limit]
+    if len(keep) < len(cand):
+        print("23時までに入らない", len(cand) - len(keep), "件は予約しません")
+    for d, s in keep:
         due = s.astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
         p = create(ch, text_for(d, flags), f"{SITE}/{d['id']}.jpg", due=due)
         log[d["id"]] = today
