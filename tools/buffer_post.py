@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """その日に追加した料理を Buffer 経由で X(@sekaishokutaku)に予約投稿する。
   python3 tools/buffer_post.py test   -> 1皿分を Buffer の「下書き」に入れて動作確認(投稿はしない)
-  python3 tools/buffer_post.py daily  -> 今日(日本時間)追加した未投稿の料理を、最大10件、7:00から90分おきに予約
+  python3 tools/buffer_post.py daily  -> 今日(日本時間)追加した未投稿の料理を、最大10件、7時前後から約90分(72〜108分のばらつき)おきに予約
 環境変数: BUFFER_API_KEY
 投稿済みの記録: x_posted.json {"料理id": "予約した日"}
 """
@@ -159,8 +159,12 @@ def main():
     if not cand:
         print("今日予約する料理はありません(済み", done_today, "件)")
         return
-    start = now.replace(hour=7, minute=0, second=0, microsecond=0)
-    slots = [start + datetime.timedelta(minutes=90 * (i + done_today)) for i in range(len(cand))]
+    rnd = random.Random(today)
+    start = now.replace(hour=7, minute=0, second=0, microsecond=0) + datetime.timedelta(minutes=rnd.randint(-12, 18), seconds=rnd.randint(0, 59))
+    slots, t = [], start + datetime.timedelta(minutes=90 * done_today)
+    for i in range(len(cand)):
+        slots.append(t)
+        t = t + datetime.timedelta(minutes=rnd.randint(72, 108), seconds=rnd.randint(0, 59))
     earliest = now + datetime.timedelta(minutes=10)
     if slots[0] < earliest:
         shift = earliest - slots[0]
