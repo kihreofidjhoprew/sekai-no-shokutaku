@@ -1,496 +1,1029 @@
 {
  "sarmale-0": {
-  "q": "Lipscani Bucharest old town",
+  "q": "Sarmale",
   "c": [
    {
-    "f": "Bucharest_-_Sunset_on_Lipscani_Street_(28592940111).jpg",
-    "w": 4608,
-    "h": 3072,
-    "lic": "CC BY 2.0",
-    "art": "Ștefan Jurcă from Munich, Germany",
-    "desc": "Lipscani Street in the Old Town of Bucharest, Romania."
-   },
-   {
-    "f": "Bucharest_-_looking_west_on_Strada_Lipscani_from_roughly_in_front_of_no._70.jpg",
-    "w": 6000,
-    "h": 4000,
+    "f": "Postna_sarma_(vegetarian_sarma,_Cuisine_of_Serbia).jpg",
+    "w": 5232,
+    "h": 3790,
     "lic": "CC BY-SA 4.0",
-    "art": "Joe Mabel",
-    "desc": "Looking west on Strada Lipscani in \"Old Town\" Bucharest, Romania from roughly in front of Strada Lipscani, 70. The gelateria at right is at number 72. Many of t"
+    "art": "Petar Milošević",
+    "desc": "vegetarian sarma, Cuisine of Serbia; filling made of walnut and rice, flavours onions, garlic (among others - see Serbian description)"
    },
    {
-    "f": "Street_in_Bucharest_old_town.jpg",
-    "w": 2268,
+    "f": "Sarmale_with_polenta_and_sour_cream.jpg",
+    "w": 565,
+    "h": 640,
+    "lic": "CC BY-SA 4.0",
+    "art": "Alucard 7.33",
+    "desc": "Traditional Romanian sarmale made with minced pork, minced beef, rice, and thyme rolled in cabbage leaf. The sarmale are next to polenta and sour cream."
+   },
+   {
+    "f": "Stuffed_grape_leaves.jpg",
+    "w": 1000,
+    "h": 750,
+    "lic": "Public domain",
+    "art": "Jon Sullivan",
+    "desc": "Image title: Stuffed grapes leaves Image from Public domain images website, http://www.public-domain-image.com/full-image/food-and-drink-public-domain-images-pi"
+   },
+   {
+    "f": "Romanian_sarmale_with_polenta.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Lauren Stephan",
+    "desc": "Romanian sarmale with polenta"
+   },
+   {
+    "f": "Sarmalute_mamaliguta.JPG",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 2.5",
+    "art": "User:Themightyquill",
+    "desc": "A plate of Romanian food: Sarma and Mamaliga."
+   },
+   {
+    "f": "Vişneli_Yaprak_Sarma.jpg",
+    "w": 3888,
+    "h": 2592,
+    "lic": "CC BY-SA 4.0",
+    "art": "Garrett Ziegler",
+    "desc": "Zeytinyağlı yaprak sarması (stuffed leaves with olive oil) is the sarma made with vine leaves stuffed with a rice-spice mixture and cooked with olive oil."
+   },
+   {
+    "f": "Stuffed_grape_leaves_(Dolma)_and_vegetables_in_a_pot.jpg",
+    "w": 4032,
+    "h": 1960,
+    "lic": "CC BY-SA 4.0",
+    "art": "Armineaghayan",
+    "desc": "Stuffed grape leaves (Dolma) and vegetables in a pot"
+   },
+   {
+    "f": "Liat_Portal_for_Foodie_Disorder_-_Stuffed_grape_leaves_(dolma)_from_San_Francisco_farmers_market.jpg",
+    "w": 3024,
     "h": 4032,
     "lic": "CC BY-SA 4.0",
-    "art": "07",
-    "desc": "A street in the old town (Lipscani) of Bucharest, Romania, with the dome of the CEC Palace visible at the end of the street."
+    "art": "HaJunkiyada",
+    "desc": "High-quality photograph by Liat Portal showing stuffed grape leaves purchased at a San Francisco farmers' market and plated for serving. The image documents a t"
    },
    {
-    "f": "Old_center_Bucharest_Bucuresti_Romania.jpg",
-    "w": 1200,
-    "h": 900,
+    "f": "Sarmale_Romania.jpg",
+    "w": 3785,
+    "h": 2819,
+    "lic": "CC0",
+    "art": "Andrei",
+    "desc": "Romanian food, sarmale."
+   },
+   {
+    "f": "Sarmale_în_dovleac.jpg",
+    "w": 1800,
+    "h": 1200,
+    "lic": "CC BY-SA 3.0",
+    "art": "Nicubunu",
+    "desc": "Sarmale gătite în doveac."
+   },
+   {
+    "f": "Sarmale_1.png",
+    "w": 913,
+    "h": 775,
     "lic": "CC BY-SA 4.0",
-    "art": "Crislia",
-    "desc": "Old City Center - Bucharest Romania"
+    "art": "Sacha47",
+    "desc": "Rumänische Sarmale"
    },
    {
-    "f": "Old_Town,_Bucharest,_Romania_-_panoramio_(31).jpg",
-    "w": 2000,
-    "h": 3008,
-    "lic": "CC BY 3.0",
-    "art": "h_laca",
-    "desc": "Old Town, Bucharest, Romania"
-   },
-   {
-    "f": "Bucharest_-_Old_Town.jpg",
-    "w": 5456,
-    "h": 3632,
-    "lic": "CC BY-SA 4.0",
-    "art": "Tiia Monto",
-    "desc": "View on the Strada Lipscani at the Old Town, Bucharest."
-   },
-   {
-    "f": "Bucharest_-_Strada_Lipscani,_looking_east_from_near_Strada_Smârdan_01.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Joe Mabel",
-    "desc": "Strada Lipscani in \"Old Town\" Bucharest, Romania, looking east from near Strada Smârdan."
-   },
-   {
-    "f": "Bucharest_-_Strada_Lipscani,_looking_east_from_near_Strada_Smârdan_02.jpg",
-    "w": 4000,
-    "h": 6000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Joe Mabel",
-    "desc": "Strada Lipscani in \"Old Town\" Bucharest, Romania, looking east from near Strada Smârdan."
-   },
-   {
-    "f": "Old_Town,_Bucharest,_Romania_-_panoramio_(18).jpg",
-    "w": 2000,
-    "h": 3008,
-    "lic": "CC BY 3.0",
-    "art": "h_laca",
-    "desc": "Old Town, Bucharest, Romania"
-   },
-   {
-    "f": "Bucharest_-_72_Strada_Lipscani.jpg",
-    "w": 4000,
-    "h": 6000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Joe Mabel",
-    "desc": "Gelateria la Romana in the recently restored Strada Lipscani, 72 in \"Old Town\" Bucharest, Romania.."
-   },
-   {
-    "f": "Bucharest_Strada_Lipscani.jpg",
-    "w": 5086,
-    "h": 3431,
-    "lic": "CC BY-SA 4.0",
-    "art": "Tiia Monto",
-    "desc": "The street Strada Lipscani in Old Town of Bucharest."
-   },
-   {
-    "f": "Bucharest_-_young_people_hanging_out_on_Strada_Lipscani.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Joe Mabel",
-    "desc": "Young people hanging out on Strada Lipscani, Bucharest, Romania. This district was historically known as \"Lipscani\" but is increasingly referred to by the Engli"
+    "f": "Turkish_stuffed_grape_leaves.jpg",
+    "w": 2745,
+    "h": 3821,
+    "lic": "CC BY 4.0",
+    "art": "Wiki leylek",
+    "desc": "Turkish stuffed grape leaves with olive oil."
    }
   ]
  },
  "sarmale-1": {
-  "q": "Sibiu Christmas market",
+  "q": "Transylvania village",
   "c": [
    {
-    "f": "Sibiu_Christmas_Market_opening_2008.JPG",
-    "w": 3872,
-    "h": 2592,
-    "lic": "Public domain",
-    "art": "Andreidragan",
-    "desc": "Opening evening of the Sibiu Christmas Market 2008, in Romania"
+    "f": "Typical_village_house_in_Transylvania.jpg",
+    "w": 4928,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rokaso",
+    "desc": "Typical village house in Transylvania in displayed in Ethnographic park in Cluj-Napoca"
    },
    {
-    "f": "SibiuChristmasMarket2024_2.jpg",
+    "f": "Kirchenburg_Birthälm.jpg",
+    "w": 2332,
+    "h": 1772,
+    "lic": "Public domain",
+    "art": "Otto Schemmel",
+    "desc": "The fortified church of Biertan, Transylvania"
+   },
+   {
+    "f": "Transylvania_Village2014.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 4.0",
+    "art": "BenBowser",
+    "desc": "Photo of the village section of the Transylvania area after a major two year refurbishment. Chessington World of Adventures, Surrey."
+   },
+   {
+    "f": "Romania,_Transylvania,_Sic_Fortepan_31833.jpg",
+    "w": 2933,
+    "h": 1992,
+    "lic": "CC BY-SA 3.0",
+    "art": "FOTO:Fortepan — ID 31833: Adományozó/Donor: Urbán Tamás.",
+    "desc": "Location: Romania, Transylvania, Sic Tags: colorful, folk costume, women, men, newborn, village, wedding"
+   },
+   {
+    "f": "Prellpfosten_Kirchenburg.jpg",
+    "w": 1956,
+    "h": 1398,
+    "lic": "CC BY-SA 4.0",
+    "art": "Meinhard Missbach",
+    "desc": "Wooden bouncing support built into a crenel in a Transsylvanian church fortification to absorb the rebound of an archebus when fired."
+   },
+   {
+    "f": "1720_Homann_Map_of_Transylvania_(_Romania_)_-_Geographicus_-_PrincipatusTransilvaniae-homann-1716.jpg",
+    "w": 5000,
+    "h": 4198,
+    "lic": "Public domain",
+    "art": "Johann Homann",
+    "desc": "A striking example of J. B. Homann’s c. 1716 map of Transylvania. Covers what is today the northern part of Romania from the Bereton River eastward as far as Ca"
+   },
+   {
+    "f": "Nagy_Village_Scene_in_Transylvania.jpg",
+    "w": 944,
+    "h": 660,
+    "lic": "Public domain",
+    "art": "István Nagy",
+    "desc": ""
+   },
+   {
+    "f": "Cantor,_or_a_village_schoolmaster.jpg",
+    "w": 702,
+    "h": 1000,
+    "lic": "Public domain",
+    "art": "Unknown authorUnknown author",
+    "desc": ""
+   },
+   {
+    "f": "Transylvania_Landscape_(256013393).jpeg",
     "w": 2048,
     "h": 1365,
-    "lic": "CC BY-SA 4.0",
-    "art": "Andreidragan",
-    "desc": "The Sibiu Christmas Market in Piața Mare, Sibiu, illuminated at night."
-   },
-   {
-    "f": "SibiuChristmasMarket2024_3.jpg",
-    "w": 1152,
-    "h": 2048,
-    "lic": "CC BY-SA 4.0",
-    "art": "Andreidragan",
-    "desc": "The Sibiu Christmas Market in Piața Mare, Sibiu, illuminated at night."
-   },
-   {
-    "f": "SibiuChristmasMarket2024_1.jpg",
-    "w": 1440,
-    "h": 961,
-    "lic": "CC BY-SA 4.0",
-    "art": "Andreidragan",
-    "desc": "The Sibiu Christmas Market in Piața Mare, Sibiu, illuminated at night."
-   },
-   {
-    "f": "TargCraciunSibiu.jpg",
-    "w": 950,
-    "h": 633,
     "lic": "CC BY 3.0",
-    "art": "Andreidragan",
-    "desc": "Târgul de Crăciun din Sibiu 2010. Fotografie din Turnul Sfatului din Sibiu."
+    "art": "Dave Haas",
+    "desc": "500px provided description: Full moon painting the sky above the Transylvanian village [#landscape ,#nature ,#village ,#countryside ,#mountain ,#valley ,#hill ,"
    },
    {
-    "f": "Piața_Mare_Sibiu_-_vedere_către_biserica_romano-catolică.jpg",
-    "w": 4000,
-    "h": 2651,
-    "lic": "CC BY-SA 4.0",
-    "art": "Neighbor's goat",
-    "desc": "Ansamblul fortificațiilor orașului medieval"
+    "f": "Costume_of_a_Saxon_village_priest.jpg",
+    "w": 646,
+    "h": 1000,
+    "lic": "Public domain",
+    "art": "Unknown authorUnknown author",
+    "desc": ""
    },
    {
-    "f": "SibiuChristmasMarket2012Opening.jpg",
-    "w": 4256,
-    "h": 2832,
-    "lic": "CC BY-SA 3.0",
-    "art": "Andreidragan",
-    "desc": "Sibiu Christmas Market opening 2012 - 24.11.2012"
+    "f": "Costume_of_a_Roumanian_village_pope.jpg",
+    "w": 659,
+    "h": 1000,
+    "lic": "Public domain",
+    "art": "Unknown authorUnknown author",
+    "desc": ""
+   },
+   {
+    "f": "Full_Moon_In_Transylvania_(256013395).jpeg",
+    "w": 2048,
+    "h": 1365,
+    "lic": "CC BY 3.0",
+    "art": "Dave Haas",
+    "desc": "500px provided description: Full moon painting the sky above the Transylvanian village [#landscape ,#nature ,#village ,#countryside ,#mountain ,#valley ,#hill ,"
    }
   ]
  },
  "sarmale-2": {
-  "q": "Romanian sauerkraut barrel",
-  "c": []
- },
- "sarmale-3": {
-  "q": "Sarmale in clay pot",
-  "c": []
- },
- "bariis-0": {
-  "q": "Mogadishu Lido beach",
+  "q": "Bucharest",
   "c": [
    {
-    "f": "Mogadishu_Liido_beach.JPG",
-    "w": 4320,
-    "h": 3240,
+    "f": "Grave_of_the_Păunescu_and_Rotaru_Families_in_the_Bellu_Cemetery_in_Bucharest,_Romania_(05).jpg",
+    "w": 3520,
+    "h": 2953,
     "lic": "CC BY-SA 4.0",
-    "art": "Khadija Isse",
-    "desc": "This photo is of the beautiful Liido beach in Mogadishu."
+    "art": "Neoclassicism Enthusiast",
+    "desc": "Grave of the Păunescu and Rotaru Families in the Bellu Cemetery in Bucharest, Romania"
    },
    {
-    "f": "Liido_beach_Mogadishu_Somalia.jpg",
-    "w": 600,
-    "h": 600,
+    "f": "Grave_of_the_D._Bungetzianu_Family_in_the_Bellu_Cemetery_in_Bucharest,_Romania_(12).jpg",
+    "w": 3988,
+    "h": 2683,
     "lic": "CC BY-SA 4.0",
-    "art": "Axmadyare",
-    "desc": "Beach Mogadishu Somalia"
+    "art": "Neoclassicism Enthusiast",
+    "desc": "Grave of the D. Bungetzianu Family in the Bellu Cemetery in Bucharest, Romania"
    },
    {
-    "f": "Liido_Beach_Muqdisho_2020_(2).jpg",
-    "w": 1242,
-    "h": 806,
-    "lic": "CC BY 3.0",
-    "art": "Visit Mogadishu",
-    "desc": "Xeebta Liido 2020"
+    "f": "Grave_of_the_Manicatide_Family_in_the_Bellu_Cemetery_in_Bucharest,_Romania_(01).jpg",
+    "w": 2866,
+    "h": 3352,
+    "lic": "CC BY-SA 4.0",
+    "art": "Neoclassicism Enthusiast",
+    "desc": "Grave of the Manicatide Family in the Bellu Cemetery in Bucharest, Romania"
    },
    {
-    "f": "Liido_Beach.jpg",
-    "w": 7024,
-    "h": 8780,
-    "lic": "CC0",
-    "art": "Uncannystranger",
-    "desc": "Lido Beach is a beach with a view of the Somali Sea located in Mogadishu, the capital of Somalia. The Italian term for \"beach\" is where the name originates. The"
+    "f": "Grave_of_Toma_Stelian_in_the_Bellu_Cemetery_in_Bucharest,_Romania_(02).jpg",
+    "w": 2764,
+    "h": 3978,
+    "lic": "CC BY-SA 4.0",
+    "art": "Neoclassicism Enthusiast",
+    "desc": "Grave of Toma Stelian in the Bellu Cemetery in Bucharest, Romania"
    },
    {
-    "f": "People_stand_in_the_ocean_on_Lido_beach_in_Mogadishu,_Somalia,_during_Eid_al-Fitr_on_July_28._AMISOM_Photo_-_Tobin_Jones_(14767882785).jpg",
-    "w": 4185,
-    "h": 2785,
-    "lic": "CC0",
-    "art": "AMISOM Public Information",
-    "desc": "People stand in the ocean on Lido beach in Mogadishu, Somalia, during Eid al-Fitr on July 28. AMISOM Photo / Tobin Jones"
+    "f": "Grave_of_the_Visarion_Alexa_Family_in_the_Bellu_Cemetery_in_Bucharest,_Romania_(01).jpg",
+    "w": 2922,
+    "h": 3519,
+    "lic": "CC BY-SA 4.0",
+    "art": "Neoclassicism Enthusiast",
+    "desc": "Grave of the Visarion Alexa Family in the Bellu Cemetery in Bucharest, Romania"
    },
    {
-    "f": "Lido_Beach_2023B.jpg",
-    "w": 9000,
-    "h": 6000,
-    "lic": "CC BY-SA 2.0",
-    "art": "Dan Sloan",
-    "desc": "Lido Beach, Mogadishu, Somalia in 2023"
+    "f": "Grave_of_the_Visarion_Alexa_Family_in_the_Bellu_Cemetery_in_Bucharest,_Romania_(02).jpg",
+    "w": 3670,
+    "h": 3046,
+    "lic": "CC BY-SA 4.0",
+    "art": "Neoclassicism Enthusiast",
+    "desc": "Grave of the Visarion Alexa Family in the Bellu Cemetery in Bucharest, Romania"
    },
    {
-    "f": "Lido_Beach_2023.jpg",
-    "w": 9000,
-    "h": 6000,
-    "lic": "CC BY-SA 2.0",
-    "art": "Dan Sloan",
-    "desc": "Lido Beach, Mogadishu, Somalia in 2023"
+    "f": "Grave_of_the_G._Ghinea_Dumitrescu_Family_in_the_Bellu_Cemetery_in_Bucharest,_Romania_(01).jpg",
+    "w": 2683,
+    "h": 3723,
+    "lic": "CC BY-SA 4.0",
+    "art": "Neoclassicism Enthusiast",
+    "desc": "Grave of the G. Ghinea Dumitrescu Family in the Bellu Cemetery in Bucharest, Romania"
    },
    {
-    "f": "Lido_Beach_2023C.jpg",
-    "w": 8064,
-    "h": 4536,
-    "lic": "CC BY-SA 2.0",
-    "art": "Dan Sloan",
-    "desc": "Lido Beach, Mogadishu, Somalia in 2023"
+    "f": "Grave_of_the_Costin_Petrescu_Family_in_the_Bellu_Cemetery_in_Bucharest,_Romania_(02).jpg",
+    "w": 2863,
+    "h": 3891,
+    "lic": "CC BY-SA 4.0",
+    "art": "Neoclassicism Enthusiast",
+    "desc": "Grave of the Costin Petrescu Family in the Bellu Cemetery in Bucharest, Romania"
    },
    {
-    "f": "Mogadishu_banner_Lido_Beach.jpg",
-    "w": 5206,
-    "h": 744,
-    "lic": "CC0",
-    "art": "AMISOM",
-    "desc": "A view of Lido beach from the sea in Mogadishu, Somalia on 15 November 2019."
+    "f": "Grave_of_the_Hornoff-Tomoroga_Family_in_the_Bellu_Cemetery_in_Bucharest,_Romania_(01).jpg",
+    "w": 2587,
+    "h": 3999,
+    "lic": "CC BY-SA 4.0",
+    "art": "Neoclassicism Enthusiast",
+    "desc": "Grave of the Hornoff-Tomoroga Family in the Bellu Cemetery in Bucharest, Romania"
    },
    {
-    "f": "2012_10_24_AMISOM_Lido_Beach_A_(8134663143).jpg",
-    "w": 1800,
-    "h": 1198,
-    "lic": "CC0",
-    "art": "AMISOM Public Information",
-    "desc": "Children play soccer on Lido beach in Mogadishu. After more than two decades of civil war, life in Somalia's capital is finally returning to some semblance of n"
+    "f": "Grave_of_Ella_Gr._Cara-Costea_in_the_Bellu_Cemetery_in_Bucharest,_Romania_(01).jpg",
+    "w": 2727,
+    "h": 3562,
+    "lic": "CC BY-SA 4.0",
+    "art": "Neoclassicism Enthusiast",
+    "desc": "Grave of Ella Gr. Cara-Costea in the Bellu Cemetery in Bucharest, Romania"
    },
    {
-    "f": "2012_10_24_AMISOM_Lido_Beach_C_(8134699094).jpg",
-    "w": 1800,
-    "h": 1198,
-    "lic": "CC0",
-    "art": "AMISOM Public Information",
-    "desc": "Children play soccer on Lido beach in Mogadishu. After more than two decades of civil war, life in Somalia's capital is finally returning to some semblance of n"
+    "f": "Grave_of_Ella_Gr._Cara-Costea_in_the_Bellu_Cemetery_in_Bucharest,_Romania_(03).jpg",
+    "w": 3458,
+    "h": 2732,
+    "lic": "CC BY-SA 4.0",
+    "art": "Neoclassicism Enthusiast",
+    "desc": "Grave of Ella Gr. Cara-Costea in the Bellu Cemetery in Bucharest, Romania"
    },
    {
-    "f": "2012_10_24_AMISOM_Lido_Beach_B_(8134693722).jpg",
-    "w": 1800,
-    "h": 1198,
-    "lic": "CC0",
-    "art": "AMISOM Public Information",
-    "desc": "Children play soccer on Lido beach in Mogadishu. After more than two decades of civil war, life in Somalia's capital is finally returning to some semblance of n"
+    "f": "Grave_of_the_Ciobanu_Family_in_the_Bellu_Cemetery_in_Bucharest,_Romania_(01).jpg",
+    "w": 2909,
+    "h": 2959,
+    "lic": "CC BY-SA 4.0",
+    "art": "Neoclassicism Enthusiast",
+    "desc": "Grave of the Ciobanu Family in the Bellu Cemetery in Bucharest, Romania"
+   }
+  ]
+ },
+ "sarmale-3": {
+  "q": "Sauerkraut cabbage leaves",
+  "c": [
+   {
+    "f": "Workers_cleaning_cabbage,_ca_1925_(MOHAI_5543).jpg",
+    "w": 563,
+    "h": 700,
+    "lic": "Public domain",
+    "art": "Webster &amp; Stevens",
+    "desc": "In the 1920s, some of the produce from the fertile farmland around Kent, Washington went directly to Seattle markets, and some was processed locally. The Libby,"
+   },
+   {
+    "f": "Chemistry_of_red_cabbage.jpg",
+    "w": 1208,
+    "h": 906,
+    "lic": "CC BY-SA 3.0",
+    "art": "Yves.brenner",
+    "desc": "Red Cabbage's juice with: water, chlorhydric acid, acetic acid, ammoniac, sodium hydroxyde"
+   },
+   {
+    "f": "Расолница,јува.jpg",
+    "w": 2046,
+    "h": 2448,
+    "lic": "CC BY 4.0",
+    "art": "Emilija Pandovski",
+    "desc": "cabbage juice"
+   },
+   {
+    "f": "Lëng_Rasoji.jpg",
+    "w": 4990,
+    "h": 3918,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rrahmani.v",
+    "desc": "Cabbage juice, or as it is known by its Albanian name Rasoj is a drink that has been present on our tables for a long time. It continues to be present even toda"
+   },
+   {
+    "f": "Rasoj.jpg",
+    "w": 4906,
+    "h": 4463,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rrahmani.v",
+    "desc": "Cabbage juice, or as it is known by its Albanian name Rasoj is a drink that has been present on our tables for a long time. It continues to be present even toda"
+   },
+   {
+    "f": "Rode_kool_pH-indicator.jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "Public domain",
+    "art": "Laundry",
+    "desc": "red cabbage juice as pH indicator (red=acid -&gt; blue -&gt; geen -&gt; yellow=basic)"
+   },
+   {
+    "f": "Zitrone_Anthotypie_Chemigramm.jpg",
+    "w": 1168,
+    "h": 1748,
+    "lic": "CC BY-SA 4.0",
+    "art": "Hutschi",
+    "desc": "The photogram is a method in which the object is placed directly on the photographic paper. Its shadow prevents or reduces the exposure. In the chemigram, chemi"
+   },
+   {
+    "f": "Folio_of_a_composition_documenting_the_recipe_for_a_mercury_potion_from_the_Kartarpur_Bir_(1).jpg",
+    "w": 838,
+    "h": 1440,
+    "lic": "Public domain",
+    "art": "Guru Arjan Dev and Bhai Gurdas Bhalla (this particular composition may have been",
+    "desc": "Folio of a composition documenting the recipe for a mercury potion from the Kartarpur Bir. It is written in an archaic form of Gurmukhi, where interpuncts are u"
+   },
+   {
+    "f": "Folio_of_a_composition_documenting_the_recipe_for_a_mercury_potion_from_the_Kartarpur_Bir_(2).jpg",
+    "w": 898,
+    "h": 1440,
+    "lic": "Public domain",
+    "art": "Guru Arjan Dev and Bhai Gurdas Bhalla (this particular composition may have been",
+    "desc": "Folio of a composition documenting the recipe for a mercury potion from the Kartarpur Bir. It is written in an archaic form of Gurmukhi, where interpuncts are u"
+   }
+  ]
+ },
+ "bariis-0": {
+  "q": "Bariis iskukaris",
+  "c": [
+   {
+    "f": "Somalicamelmeat.jpg",
+    "w": 2592,
+    "h": 1936,
+    "lic": "CC BY 2.0",
+    "art": "Richard Faulder",
+    "desc": "A Somali camel meat dish."
+   },
+   {
+    "f": "SOMALI_FAVORITE_MAIN_FOOD.jpg",
+    "w": 2528,
+    "h": 1422,
+    "lic": "CC BY-SA 4.0",
+    "art": "Naimaisse",
+    "desc": "SOMALI FAVORITE MAIN FOOD"
+   },
+   {
+    "f": "Photo_Portal_of_the_Lions_in_the_Basilica_of_San_Nicola_in_Bari_1936_-_Touring_Club_Italiano_s05978-01.jpg",
+    "w": 833,
+    "h": 1125,
+    "lic": "CC BY-SA 4.0",
+    "art": "Unknown authorUnknown author",
+    "desc": "Portal of the Lions in the Basilica of San Nicola in Bari."
+   },
+   {
+    "f": "La_petite_these_-_Inc._-_Iubilatio_triumphi_Virginis_Deiparae_sub_Urbano_VIII_P.P._Max_1625_(19095366).jpg",
+    "w": 9219,
+    "h": 13554,
+    "lic": "Public domain",
+    "art": "Jacques Callot",
+    "desc": "Tytuł: La petite thèse : Inc.: Iubilatio triumphi Virginis Deiparæ sub Urbano VIII P.P. Max ...Adres wydawniczy: Nanceij : Jac. Callot [...] excudit [...], 1625"
    }
   ]
  },
  "bariis-1": {
-  "q": "Somali basmati rice",
-  "c": []
- },
- "bariis-2": {
-  "q": "Bosaso port",
+  "q": "Mogadishu",
   "c": [
    {
-    "f": "Bosaso_Port.jpg",
-    "w": 8064,
-    "h": 4536,
+    "f": "A_man_carries_a_huge_hammerhead_through_the_streets_of_Mogadishu.jpg",
+    "w": 5000,
+    "h": 3333,
     "lic": "CC BY-SA 4.0",
-    "art": "Omar Gadood",
-    "desc": "default"
+    "art": "Marco Gualazzini",
+    "desc": "This is an image of \"African people at work\" from"
    },
    {
-    "f": "Aerial_Panorama_of_Bosaso_City_and_Its_Coastal_Port_2_(cropped).jpg",
-    "w": 5730,
-    "h": 2386,
-    "lic": "CC BY-SA 2.0",
-    "art": "Omar Abdulkadir",
-    "desc": "This stunning aerial panorama captures the vibrant city of Bosaso, stretching along the northern Somali coast on the Gulf of Aden. The image prominently feature"
+    "f": "Mogadishu_Somalia_1938.webp",
+    "w": 1140,
+    "h": 744,
+    "lic": "Public domain",
+    "art": "Italian Tourist Association",
+    "desc": "Old map of Mogadishu Somalia from 1938"
    },
    {
-    "f": "Aerial_Panorama_of_Bosaso_City_and_Its_Coastal_Port_1.jpg",
-    "w": 5730,
-    "h": 3515,
-    "lic": "CC BY-SA 2.0",
-    "art": "Omar Abdulkadir",
-    "desc": "This stunning aerial panorama captures the vibrant city of Bosaso, stretching along the northern Somali coast on the Gulf of Aden. The image prominently feature"
-   },
-   {
-    "f": "Aerial_Panorama_of_Bosaso_City_and_Its_Coastal_Port_2.jpg",
-    "w": 5730,
-    "h": 3515,
-    "lic": "CC BY-SA 2.0",
-    "art": "Omar Abdulkadir",
-    "desc": "This stunning aerial panorama captures the vibrant city of Bosaso, stretching along the northern Somali coast on the Gulf of Aden. The image prominently feature"
-   },
-   {
-    "f": "Aerial_Panorama_of_Bosaso_City_and_Its_Coastal_Port.jpg",
-    "w": 5730,
-    "h": 3515,
-    "lic": "CC BY-SA 2.0",
-    "art": "Omar Abdulkadir",
-    "desc": "This stunning aerial panorama captures the vibrant city of Bosaso, stretching along the northern Somali coast on the Gulf of Aden. The image prominently feature"
-   },
-   {
-    "f": "Bosaso_Sea_Port_-_panoramio.jpg",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY-SA 3.0",
-    "art": "Ahmed Abdullahi",
-    "desc": "Bosaso Sea Port"
-   },
-   {
-    "f": "Port_of_bosaso.jpg",
-    "w": 720,
-    "h": 720,
+    "f": "Mogadishu.png",
+    "w": 1024,
+    "h": 1024,
     "lic": "CC BY 4.0",
-    "art": "Malik sayn",
-    "desc": "The port of Bosaso city"
+    "art": "AMISOM, Welimo28, AU-UN IST / STUART PRICE.",
+    "desc": "Collage of Mogadishu"
    },
    {
-    "f": "Bosaso_Seaport.jpg",
-    "w": 2207,
-    "h": 743,
+    "f": "Mogadishu,_Somalia_water.jpg",
+    "w": 3840,
+    "h": 2311,
+    "lic": "CC BY 2.0",
+    "art": "SentinelHub",
+    "desc": "Mogadishu, Somalia Date: 2020-01-20 Sentinel-2 L2A + Enhanced True Color Composite Author: Monja Šebela Contains modified Copernicus Sentinel data [2019], proce"
+   },
+   {
+    "f": "UNPOS_CONFERENCE_SEPT_5th_and_6th,_Mogadishu_Somalia_(6129443215).jpg",
+    "w": 3000,
+    "h": 2000,
+    "lic": "CC0",
+    "art": "AMISOM Public Information",
+    "desc": "Press handout - au/Un ist/Anthony hunt PRESS HANDOUT - AU/UN IST/ANTHONY HUNT THE AU/UN IST IS A UN-CONTRACTED CAPABILITY THAT PROVIDES STRATEGIC COMMUNICATIONS"
+   },
+   {
+    "f": "UNPOS_CONFERENCE_SEPT_5th_and_6th,_Mogadishu_Somalia_(6129799608).jpg",
+    "w": 3000,
+    "h": 2000,
+    "lic": "CC0",
+    "art": "AMISOM Public Information",
+    "desc": "Press handout - au/Un ist/Anthony hunt the au/Un ist is a un-contracted capability that provides strategic communications support to the african union. Mission "
+   },
+   {
+    "f": "Former_parliament_building_of_Mogadishu,_Somalia_on_5_August_2013.jpg",
+    "w": 3766,
+    "h": 2511,
+    "lic": "CC0",
+    "art": "AMISOM Public Information",
+    "desc": "Two women walk past bombed-out and destroyed buildings in the Boondheere district of the Somali capital Mogadishu, 05 August, 2013. 06 August marks 2 years sinc"
+   },
+   {
+    "f": "UNPOS_CONFERENCE_SEPT_5th_and_6th,_Mogadishu_Somalia_(6129433337).jpg",
+    "w": 3000,
+    "h": 2000,
+    "lic": "CC0",
+    "art": "AMISOM Public Information",
+    "desc": "Signing of the agreement PRESS HANDOUT - AU/UN IST/ANTHONY HUNT THE AU/UN IST IS A UN-CONTRACTED CAPABILITY THAT PROVIDES STRATEGIC COMMUNICATIONS SUPPORT TO TH"
+   },
+   {
+    "f": "UNPOS_CONFERENCE_SEPT_5th_and_6th,_Mogadishu_Somalia_(6129987010).jpg",
+    "w": 3000,
+    "h": 2000,
+    "lic": "CC0",
+    "art": "AMISOM Public Information",
+    "desc": "Press handout - au/Un ist/Anthony hunt the au/Un ist is a un-contracted capability that provides strategic communications support to the african union. Mission "
+   },
+   {
+    "f": "UNPOS_CONFERENCE_SEPT_5th_and_6th,_Mogadishu_Somalia_(6129983492).jpg",
+    "w": 3000,
+    "h": 2000,
+    "lic": "CC0",
+    "art": "AMISOM Public Information",
+    "desc": "Signing of the agreement by Arab League representative PRESS HANDOUT - AU/UN IST/ANTHONY HUNT THE AU/UN IST IS A UN-CONTRACTED CAPABILITY THAT PROVIDES STRATEGI"
+   },
+   {
+    "f": "UNPOS_CONFERENCE_SEPT_5th_and_6th,_Mogadishu_Somalia_(6129810434).jpg",
+    "w": 3000,
+    "h": 2000,
+    "lic": "CC0",
+    "art": "AMISOM Public Information",
+    "desc": "Press handout - au/Un ist/Anthony hunt the au/Un ist is a un-contracted capability that provides strategic communications support to the african union. Mission "
+   },
+   {
+    "f": "UNPOS_CONFERENCE_SEPT_5th_and_6th,_Mogadishu_Somalia_(6129798916).jpg",
+    "w": 3000,
+    "h": 2000,
+    "lic": "CC0",
+    "art": "AMISOM Public Information",
+    "desc": "Press handout - au/Un ist/Anthony hunt the au/Un ist is a un-contracted capability that provides strategic communications support to the african union. Mission "
+   }
+  ]
+ },
+ "bariis-2": {
+  "q": "Somali food",
+  "c": [
+   {
+    "f": "Somalian_food.jpg",
+    "w": 1280,
+    "h": 720,
     "lic": "CC BY-SA 4.0",
-    "art": "Omar Dr Abdulkadir",
-    "desc": "Bosaso Seaport"
+    "art": "Rigan123",
+    "desc": "This is an image with the theme \"Health and Wellness in Africa\" from:"
    },
    {
-    "f": "Bosasop1.jpg",
-    "w": 1032,
-    "h": 581,
+    "f": "1936_Somali_Mogadishu_Food_Preparation.jpg",
+    "w": 882,
+    "h": 1196,
     "lic": "Public domain",
-    "art": "VOA",
-    "desc": "The Port of Bosaso in Bosaso, Puntland, Somalia."
+    "art": "Unknown authorUnknown author",
+    "desc": "1936 ITALY COLONY ITALIAN SOMALIA MOGADISHU FOOD PREPARATION"
    },
    {
-    "f": "Bosaso_Airport-2015_01_08.jpg",
-    "w": 5184,
-    "h": 3456,
-    "lic": "Public domain",
-    "art": "UNSOM",
-    "desc": "Airport passenger shuttles operating at the newly opened Bossaso International Airport in Puntland, Somalia on 8 January, 2016. UN Photo"
+    "f": "1936_Somali_Mogadishu_Food_Preparation_B.jpg",
+    "w": 766,
+    "h": 1052,
+    "lic": "CC0",
+    "art": "Own work",
+    "desc": "1936 ITALY COLONY ITALIAN SOMALIA MOGADISHU FOOD PREPARATION"
    },
    {
-    "f": "Bosasport1.jpg",
-    "w": 800,
-    "h": 600,
+    "f": "Yemeni_Food_-_Muto_wot(sauce)_and_bread.jpg",
+    "w": 2774,
+    "h": 3397,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jforauer",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Somali_girls_with_food_aid.jpg",
+    "w": 960,
+    "h": 1280,
     "lic": "CC BY-SA 2.0",
-    "art": "warsame90",
-    "desc": "Ships docked at the Bosaso Port in Bosaso, Puntland, Somalia."
+    "art": "New Ways Merka",
+    "desc": "Two Somali girls in Merca with food aid"
    },
    {
-    "f": "Bosasport2.jpg",
-    "w": 800,
-    "h": 600,
-    "lic": "CC BY-SA 2.0",
-    "art": "warsame90",
-    "desc": "Ships docked at the Bosaso Port in Bosaso, Puntland, Somalia."
+    "f": "A_Somali_woman_shows_traditional_food_during_an_event_to_showcase_traditional_Somali_culture_week.jpg",
+    "w": 3984,
+    "h": 2656,
+    "lic": "CC BY-SA 4.0",
+    "art": "Faaris Adam",
+    "desc": "This is an image with the theme \"Play\" from: Somalia"
+   },
+   {
+    "f": "Mashmash.jpg",
+    "w": 2287,
+    "h": 1515,
+    "lic": "CC BY-SA 4.0",
+    "art": "Hussein el akaber",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Hilib_Geel.jpg",
+    "w": 2988,
+    "h": 5312,
+    "lic": "CC BY-SA 4.0",
+    "art": "Abdifatah7",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Soorcornmeal3.jpg",
+    "w": 1080,
+    "h": 1920,
+    "lic": "CC BY-SA 3.0",
+    "art": "Middayexpress",
+    "desc": "Bag of traditional Somali soor (cornmeal) manufactured by Somali Foods Inc."
+   },
+   {
+    "f": "Soorcornmeal1.jpg",
+    "w": 1080,
+    "h": 1920,
+    "lic": "CC BY-SA 3.0",
+    "art": "Middayexpress",
+    "desc": "Bag of traditional Somali soor (cornmeal) manufactured by Somali Foods Inc."
+   },
+   {
+    "f": "Soorcornmeal2.jpg",
+    "w": 1080,
+    "h": 1920,
+    "lic": "CC BY-SA 3.0",
+    "art": "Middayexpress",
+    "desc": "Bag of traditional Somali soor (cornmeal) manufactured by Somali Foods Inc."
+   },
+   {
+    "f": "SOMALI_FAVORITE_MAIN_FOOD.jpg",
+    "w": 2528,
+    "h": 1422,
+    "lic": "CC BY-SA 4.0",
+    "art": "Naimaisse",
+    "desc": "SOMALI FAVORITE MAIN FOOD"
    }
   ]
  },
  "bariis-3": {
-  "q": "Somali tea shaah",
+  "q": "Hargeisa",
   "c": [
    {
-    "f": "MOGADISHU_RECOVERY.jpg",
-    "w": 2048,
-    "h": 1152,
+    "f": "Hargeisa_Capital_of_Somaliland.jpg",
+    "w": 1000,
+    "h": 666,
+    "lic": "Public domain",
+    "art": "Yusuf Dahir",
+    "desc": "Hargeisa Capital of Somaliland"
+   },
+   {
+    "f": "Sheikh_Madar_of_Hargeisa_(right).jpg",
+    "w": 551,
+    "h": 810,
+    "lic": "Public domain",
+    "art": "Ralph E Drake Brockman",
+    "desc": "Sheikh Madar of Hargeisa (right) with Sultan Deria Hassan photographed in 1912 by Ralph E Brockman"
+   },
+   {
+    "f": "Hargeisa_Somaliland_Map.jpg",
+    "w": 4096,
+    "h": 3256,
+    "lic": "Public domain",
+    "art": "UK Ministry of Defence",
+    "desc": "old map of Hargeisa Somaliland from 1959"
+   },
+   {
+    "f": "Hargeisa_War_Memorial_2007.jpg",
+    "w": 2592,
+    "h": 1944,
     "lic": "CC BY-SA 4.0",
-    "art": "Naimaisse",
-    "desc": "Koobkan waa shaah rinji ah waana shaaha ay u badan yihiin Soomaalida. Sawirkan waxaa laga qaaday degmada Boondheera"
+    "art": "Didzis Šēnbergs",
+    "desc": "The Hargeisa War Memorial, located in the center of Somaliland's capital Hargeisa, commemorates the Somaliland War of Independence."
+   },
+   {
+    "f": "Street_Market_Hargeisa,_Somaliland_(29322262370).jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 2.0",
+    "art": "Clay Gilliland from Chandler, U.S.A.",
+    "desc": "Street Market Hargeisa, Somaliland"
+   },
+   {
+    "f": "Hargeisa,_2024.jpg",
+    "w": 7952,
+    "h": 5304,
+    "lic": "CC BY 4.0",
+    "art": "Mheidegger",
+    "desc": "Hargeisa, 2024"
+   },
+   {
+    "f": "Hargeisa_Cattle_Market.jpg",
+    "w": 7952,
+    "h": 5304,
+    "lic": "CC BY 4.0",
+    "art": "Mheidegger",
+    "desc": "Hargeisa Cattle Market"
+   },
+   {
+    "f": "Hargeisa_capital_of_Somaliland.jpg",
+    "w": 1920,
+    "h": 1080,
+    "lic": "Public domain",
+    "art": "Anoop Santhakumar",
+    "desc": "Aerial view of Hargeisa capital of Somaliland"
+   },
+   {
+    "f": "Hargeisa_map.jpg",
+    "w": 962,
+    "h": 684,
+    "lic": "Public domain",
+    "art": "OpenStreetMap",
+    "desc": "Hargeisa map"
+   },
+   {
+    "f": "Sheikh_Madar_of_Hargeisa.png",
+    "w": 544,
+    "h": 859,
+    "lic": "CC BY-SA 4.0",
+    "art": "Vittorio Bottego",
+    "desc": "Sheikh Madar of Hargeisa with a bodyguard in 1895 drawn by Vittorio Bottego"
+   },
+   {
+    "f": "Aerial_view_of_Hargeisa_DJI_0236.jpg",
+    "w": 4000,
+    "h": 2250,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ridwan Bukhari",
+    "desc": "Aerial view of Hargeisa."
+   },
+   {
+    "f": "Hargeisa_War_Memorial.jpg",
+    "w": 1810,
+    "h": 1160,
+    "lic": "CC0",
+    "art": "Buufin",
+    "desc": "A newly rebuilt Hargeisa War Memorial"
    }
   ]
  },
  "sopaparaguaya-0": {
-  "q": "Panteón Nacional de los Héroes",
+  "q": "Sopa paraguaya",
   "c": [
    {
-    "f": "ASUNCION_PANTEON_NACIONAL_DE_LOS_HÉROES.jpg",
-    "w": 2448,
-    "h": 3264,
-    "lic": "CC BY-SA 3.0",
-    "art": "Felipe Antonio",
-    "desc": "Panteón Nacional de los Héroes"
-   },
-   {
-    "f": "Panteón_nacional_de_los_Héroes_-_Paraguay.jpg",
-    "w": 5120,
-    "h": 3840,
+    "f": "Sopa_paraguaya_(porción_de_bandeja).jpg",
+    "w": 4032,
+    "h": 2268,
     "lic": "CC BY-SA 4.0",
-    "art": "Garcia.dennis",
-    "desc": "Panteón de los Héroes en centro histórico de Asunción."
+    "art": "Tubby3",
+    "desc": "Sopa paraguaya"
    },
    {
-    "f": "Panteón_Nacional_de_los_Héroes_(8039932606).jpg",
-    "w": 2896,
-    "h": 1944,
-    "lic": "CC BY 2.0",
-    "art": "Leandro Neumann Ciuffo",
-    "desc": "The National Pantheon of the Heroes, in Asunción (Paraguay), with a film screening outside."
+    "f": "Sopa_paraguaya_(servida_en_tabla_de_madera).jpg",
+    "w": 4032,
+    "h": 2268,
+    "lic": "CC BY-SA 4.0",
+    "art": "Horacio Cambeiro",
+    "desc": "Sopa paraguaya servida en tabla de madera."
    },
    {
-    "f": "Panteón_Nacional_de_los_Héroes.jpg",
-    "w": 2112,
-    "h": 2816,
-    "lic": "CC BY 2.0",
-    "art": "alex-s",
-    "desc": "Panteón Nacional de los Héroes, ubicado en el Microcentro de la ciudad de Asunción - Paraguay"
+    "f": "Sopa_Ryguasu.png",
+    "w": 1640,
+    "h": 1029,
+    "lic": "CC BY-SA 4.0",
+    "art": "Overkill53",
+    "desc": "Sopa paraguaya with chicken"
    },
    {
-    "f": "Panteón_de_los_Héroes.jpg",
-    "w": 2940,
-    "h": 3920,
-    "lic": "CC BY-SA 3.0",
-    "art": "Fabrigallim",
-    "desc": ""
-   },
-   {
-    "f": "Asuncion_-_Retablo_de_la_Virgen_de_la_Asuncion,_National_Pantheon_of_Heroes.jpg",
-    "w": 4024,
-    "h": 6048,
+    "f": "Sopa_paraguaya_(horneada).jpg",
+    "w": 16320,
+    "h": 12240,
     "lic": "CC BY 4.0",
-    "art": "P. Hughes",
-    "desc": "Retablo de la Virgen de la Asuncion, National Pantheon of Heroes, Asuncion, Paraguay"
+    "art": "Horacio Cambeiro",
+    "desc": "Sopa paraguaya (horneada)."
    },
    {
-    "f": "Asuncion_-_Crypt,_National_Pantheon_of_Heroes.jpg",
-    "w": 6048,
-    "h": 4024,
+    "f": "Sopa_paraguaya_cortada_en_porciones.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 3.0",
+    "art": "Horacio Cambeiro",
+    "desc": "A plate of traditional sopa paraguaya cut into square portions, served on a white dish in a buffet setting. The image shows the spongy texture and the character"
+   },
+   {
+    "f": "Preparation_of_Paraguayan_sopa_paraguaya_with_ground_corn_and_cheese_in_Capioví,_Misiones,_Argentina.jpg",
+    "w": 3904,
+    "h": 2328,
+    "lic": "CC BY-SA 3.0",
+    "art": "Horacio Cambeiro",
+    "desc": "Preparation of sopa paraguaya, a traditional Paraguayan savory corn dish also popular in northeastern Argentina. The photograph shows a stage of preparation in "
+   },
+   {
+    "f": "Sopa_paraguaya_(al_horno).jpg",
+    "w": 4000,
+    "h": 3000,
     "lic": "CC BY 4.0",
-    "art": "P. Hughes",
-    "desc": "Crypt, National Pantheon of Heroes, Asuncion, Paraguay"
+    "art": "Horacio Cambeiro",
+    "desc": "Sopa paraguaya (horneada)."
    },
    {
-    "f": "Panteón_iluminado_con_los_colores_de_la_bandera_del_Paraguay..jpg",
-    "w": 768,
-    "h": 960,
-    "lic": "CC BY-SA 4.0",
-    "art": "IvanKrauss",
-    "desc": "Panteón iluminado con los colores de la bandera del Paraguay."
-   },
-   {
-    "f": "Panteón_Nacional_at_Night_by_Felipe_Méndez.jpg",
-    "w": 739,
-    "h": 1024,
+    "f": "Sopa_paraguaya_(estilo_Nordeste_argentino).jpg",
+    "w": 960,
+    "h": 1280,
     "lic": "CC BY 3.0",
-    "art": "FF MM",
-    "desc": "Aspecto Nocturno del Panteón Nacional con las luces LED"
+    "art": "Horacio Cambeiro",
+    "desc": "La sopa paraguaya es un plato típico de la gastronomía de Paraguay y de la gastronomía del Nordeste argentino, producto del sincretismo guaraní y español. Los g"
    },
    {
-    "f": "Gran_Panteón_de_Asunción_by_Felipe_Méndez.jpg",
-    "w": 693,
-    "h": 982,
+    "f": "Sopa_paraguaya_(porciones).jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY 4.0",
+    "art": "Horacio Cambeiro",
+    "desc": "Sopa paraguaya (porciones)."
+   },
+   {
+    "f": "Sopa_paraguaya_(ración).jpg",
+    "w": 4032,
+    "h": 2268,
+    "lic": "CC BY-SA 4.0",
+    "art": "Horacio Cambeiro",
+    "desc": "Sopa paraguaya (ración) hecha en la Provincia de Misiones, Argentina."
+   },
+   {
+    "f": "Sopa_paraguaya_en_porción_individual_(20537).jpg",
+    "w": 3700,
+    "h": 3000,
+    "lic": "CC BY-SA 3.0",
+    "art": "Horacio Cambeiro",
+    "desc": "Sopa paraguaya en porción individual"
+   },
+   {
+    "f": "Sopa_paraguaya_(porción_tradicional).jpg",
+    "w": 4000,
+    "h": 2716,
     "lic": "CC BY 3.0",
-    "art": "FF MM",
-    "desc": "Vista diurna del Panteón Nacional desde el Palacio Alegre"
-   },
-   {
-    "f": "National_Pantheon_of_the_Heroes,_Asunción,_Paraguay.jpg",
-    "w": 2560,
-    "h": 1920,
-    "lic": "CC BY-SA 4.0",
-    "art": "CivArmy",
-    "desc": "National Pantheon of the Heroes, Asunción, Paraguay"
-   },
-   {
-    "f": "El_Gran_Panteón_de_Asunción.jpg",
-    "w": 1206,
-    "h": 1731,
-    "lic": "CC BY-SA 4.0",
-    "art": "FF MM",
-    "desc": "Gran Panteón Nacional de los Héroes en Asunción del Paraguay"
+    "art": "Horacio Cambeiro",
+    "desc": "Sopa paraguaya (porción tradicional) hecha en (Autoservicio \"Super-Mix\" Anexo: Panadería) ciudad de Capioví, Provincia de Misiones, Argentina."
    }
   ]
  },
  "sopaparaguaya-1": {
-  "q": "Tatakua",
+  "q": "Asunción",
+  "c": [
+   {
+    "f": "Asunción_residencial.png",
+    "w": 1186,
+    "h": 887,
+    "lic": "CC BY-SA 4.0",
+    "art": "Overkill53",
+    "desc": "Buildings in Asunción"
+   },
+   {
+    "f": "Puente_Asunción_y_Nueva_Asunción.png",
+    "w": 1272,
+    "h": 872,
+    "lic": "CC BY-SA 4.0",
+    "art": "Overkill53",
+    "desc": "Bridge in Asunción"
+   },
+   {
+    "f": "Asunción_Paraguay.jpg",
+    "w": 975,
+    "h": 551,
+    "lic": "CC BY-SA 4.0",
+    "art": "AnonymousUnknown author",
+    "desc": "Asunción Paraguay"
+   },
+   {
+    "f": "Zona_residencial_de_Asunción.png",
+    "w": 1920,
+    "h": 858,
+    "lic": "CC BY-SA 4.0",
+    "art": "Overkill53",
+    "desc": "Buildings in Asunción"
+   },
+   {
+    "f": "Guardias_del_Congreso_Nacional,_Asunción_PAR.jpg",
+    "w": 1944,
+    "h": 2592,
+    "lic": "CC BY-SA 4.0",
+    "art": "Stefano Vigorelli",
+    "desc": "Guardie del Congreso Nacional, Asunción"
+   },
+   {
+    "f": "U.S._Embassy_in_Asunción,_PY.jpg",
+    "w": 2560,
+    "h": 1707,
+    "lic": "Public domain",
+    "art": "U.S. Department of State",
+    "desc": "Embassy of the United States in Asunción, Paraguay"
+   },
+   {
+    "f": "Panorama_nuevo_centro_de_Asunción.png",
+    "w": 1497,
+    "h": 582,
+    "lic": "CC BY-SA 4.0",
+    "art": "Overkill53",
+    "desc": "Skyline of the new center of Asunción"
+   },
+   {
+    "f": "Asunción_desde_el_barrio_Herrera.png",
+    "w": 1920,
+    "h": 906,
+    "lic": "CC0",
+    "art": "Overkill53",
+    "desc": "View of Asunción, looking northwest from the northern corner of the neighborhood of Herrera, Edificio Civis Alpha in the foreground"
+   },
+   {
+    "f": "Costanera_Sur_Cerro_Lambaré_2.png",
+    "w": 1356,
+    "h": 1015,
+    "lic": "CC0",
+    "art": "Overkill53",
+    "desc": "Costanera Sur, Asunción"
+   },
+   {
+    "f": "Puente_Héroes_del_Chaco_2.png",
+    "w": 1355,
+    "h": 1015,
+    "lic": "CC0",
+    "art": "Overkill53",
+    "desc": "Bridge in Asunción"
+   },
+   {
+    "f": "Avenida_Aviadores_del_Chaco.png",
+    "w": 1270,
+    "h": 892,
+    "lic": "CC BY-SA 4.0",
+    "art": "Overkill53",
+    "desc": "Buildings and avenue in Asunción"
+   },
+   {
+    "f": "Costanera_Asunción.png",
+    "w": 1516,
+    "h": 882,
+    "lic": "CC BY-SA 4.0",
+    "art": "Overkill53",
+    "desc": "Costanera Asunción"
+   }
+  ]
+ },
+ "sopaparaguaya-2": {
+  "q": "Paraguay chipa",
+  "c": [
+   {
+    "f": "Chipa_Paraguay.jpg",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ekem at English Wikipedia",
+    "desc": "Typical Paraguayan chipas"
+   },
+   {
+    "f": "Chipa_manduví.png",
+    "w": 997,
+    "h": 767,
+    "lic": "CC BY-SA 4.0",
+    "art": "Overkill53",
+    "desc": "Chipa Manduví, a traditional paraguayan food."
+   },
+   {
+    "f": "Paraguayan_chipa_guazú.jpg",
+    "w": 4253,
+    "h": 3190,
+    "lic": "CC BY-SA 4.0",
+    "art": "Amambay T",
+    "desc": "Chipa guazu served with salad"
+   },
+   {
+    "f": "Chipa_so'o.jpg",
+    "w": 827,
+    "h": 765,
+    "lic": "CC BY-SA 4.0",
+    "art": "Overkill53",
+    "desc": "Chipa so'o is a paraguayan food made of corn flour, meat, eggs, lemon and pork fat"
+   },
+   {
+    "f": "Chipa_Chutita.png",
+    "w": 1065,
+    "h": 762,
+    "lic": "CC BY-SA 4.0",
+    "art": "Overkill53",
+    "desc": "Chipa Chutita, a traditional paraguayan food"
+   },
+   {
+    "f": "Chipa_rápida_paraguay.png",
+    "w": 898,
+    "h": 656,
+    "lic": "CC BY-SA 4.0",
+    "art": "Overkill53",
+    "desc": "Fast chipa, a light version of traditional paraguayan chipa"
+   },
+   {
+    "f": "Chipa_131450.jpg",
+    "w": 1600,
+    "h": 900,
+    "lic": "CC BY-SA 4.0",
+    "art": "Cmasi",
+    "desc": "Chipa is the most typical food from Paraguay"
+   },
+   {
+    "f": "Chipa_131443.jpg",
+    "w": 1600,
+    "h": 900,
+    "lic": "CC BY-SA 4.0",
+    "art": "Cmasi",
+    "desc": "Chipa is the most typical food from Paraguay"
+   },
+   {
+    "f": "Chipa_so'o_(closeup).jpg",
+    "w": 1388,
+    "h": 1010,
+    "lic": "CC BY 3.0",
+    "art": "pukupukuch paraguay",
+    "desc": "【Vamos a merendar en Paraguay】Probando chipa so'o y cocido en Hijas de Feliciana de Fariña 2020.2 Fuimos a merendar a uno de los locales de Hijas de Feliciana d"
+   },
+   {
+    "f": "Vendedor_de_chipa_en_motocicleta_en_el_Circuito_Comercial_de_Encarnación_(Paraguay).jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 3.0",
+    "art": "Horacio Cambeiro",
+    "desc": "Vendedor ambulante de chipa desplazándose en motocicleta por el Circuito Comercial de Encarnación, departamento de Itapúa, Paraguay. La venta ambulante de chipa"
+   },
+   {
+    "f": "Chipa_Guazú_(plato).jpg",
+    "w": 1280,
+    "h": 768,
+    "lic": "CC BY 3.0",
+    "art": "Horacio Cambeiro",
+    "desc": "Chipa guazú es una torta de maíz o pastel de choclo cocida al horno o tatacuá, y constituye una de las 70 variedades identificadas de chipa, comida originaria d"
+   },
+   {
+    "f": "Chipa_Guazú_(estilo_argentino).jpg",
+    "w": 1032,
+    "h": 774,
+    "lic": "CC BY 3.0",
+    "art": "Horacio Cambeiro",
+    "desc": "Chipa guazú es una torta de maíz o pastel de choclo cocida al horno o tatacuá, y constituye una de las 70 variedades identificadas de chipa, comida originaria d"
+   }
+  ]
+ },
+ "sopaparaguaya-3": {
+  "q": "Tatakua oven",
   "c": [
    {
     "f": "Palacio_de_la_Reunificación,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_28.JPG",
@@ -501,14 +1034,6 @@
     "desc": "Oven, Reunification Palace, Ho Chi Minh City, Vietnam"
    },
    {
-    "f": "Clay_oven_near_Kouty,_Třebíč_District.jpg",
-    "w": 3888,
-    "h": 2592,
-    "lic": "CC BY-SA 3.0",
-    "art": "Jiří Sedláček",
-    "desc": "Clay oven in Třebíč district, Czech Republic."
-   },
-   {
     "f": "Felsenkammer_oven_20200207.jpg",
     "w": 2548,
     "h": 4342,
@@ -517,12 +1042,28 @@
     "desc": "Outdoor BBQ oven on the terrace of the Felsenkammer hut in Fallätsche."
    },
    {
+    "f": "Clay_oven_near_Kouty,_Třebíč_District.jpg",
+    "w": 3888,
+    "h": 2592,
+    "lic": "CC BY-SA 3.0",
+    "art": "Jiří Sedláček",
+    "desc": "Clay oven in Třebíč district, Czech Republic."
+   },
+   {
     "f": "DYI_clay_oven_at_scout_camp_near_Kouty,_Třebíč_District.jpg",
     "w": 3888,
     "h": 2592,
     "lic": "CC BY-SA 3.0",
     "art": "Jiří Sedláček",
     "desc": "DYI clay oven at scout camp, Czech Republic."
+   },
+   {
+    "f": "Earth_ovens_in_Bangladesh_-_DSC00427.jpg",
+    "w": 5761,
+    "h": 4321,
+    "lic": "CC BY-SA 4.0",
+    "art": "Moheen Reeyad",
+    "desc": "Earth ovens in Bangladesh. This stove is usually used to boil rice."
    },
    {
     "f": "Site_of_first_oven_at_Near_Rockaway.jpg",
@@ -547,14 +1088,6 @@
     "lic": "CC0",
     "art": "Beboplu",
     "desc": "Wood burned with flame inside brick oven."
-   },
-   {
-    "f": "Earth_ovens_in_Bangladesh_-_DSC00427.jpg",
-    "w": 5761,
-    "h": 4321,
-    "lic": "CC BY-SA 4.0",
-    "art": "Moheen Reeyad",
-    "desc": "Earth ovens in Bangladesh. This stove is usually used to boil rice."
    },
    {
     "f": "Ingersoll_Museum_Oven.jpg",
@@ -590,448 +1123,157 @@
    }
   ]
  },
- "sopaparaguaya-2": {
-  "q": "Asunción Paraguay river",
-  "c": [
-   {
-    "f": "Rio_Paraguay_2012.jpg",
-    "w": 2592,
-    "h": 1944,
-    "lic": "CC BY-SA 2.0",
-    "art": "Victor Sounds",
-    "desc": "Boat on the Paraguay River"
-   },
-   {
-    "f": "Boats_in_river_Paraguay_1446.jpg",
-    "w": 3888,
-    "h": 2592,
-    "lic": "CC BY-SA 4.0",
-    "art": "Cmasi",
-    "desc": "Boats in river Paraguay"
-   },
-   {
-    "f": "Boat_docked_in_river_Paraguay_1553.jpg",
-    "w": 3888,
-    "h": 2592,
-    "lic": "CC BY-SA 4.0",
-    "art": "Cmasi",
-    "desc": "Boats docked in river Paraguay"
-   },
-   {
-    "f": "Boat_in_river_Paraguay_1390.jpg",
-    "w": 3888,
-    "h": 2592,
-    "lic": "CC BY-SA 4.0",
-    "art": "Cmasi",
-    "desc": "Boat in Bahia de Asuncion"
-   },
-   {
-    "f": "Asunción_in_1854.png",
-    "w": 1366,
-    "h": 768,
-    "lic": "Public domain",
-    "art": "Thomas Jefferson Page",
-    "desc": "Asunción, Paraguay, sketched by Lieutenant Page USN in 1854"
-   },
-   {
-    "f": "Boat_in_river_Paraguay_1449.jpg",
-    "w": 3888,
-    "h": 2592,
-    "lic": "CC BY-SA 4.0",
-    "art": "Cmasi",
-    "desc": "Boat in Bahia de Asuncion"
-   },
-   {
-    "f": "Asunción_skyline_from_Chaco'i.jpg",
-    "w": 3840,
-    "h": 2160,
-    "lic": "CC BY-SA 4.0",
-    "art": "P. S. F. Freitas",
-    "desc": "Asunción skyline seen from Chaco'i city."
-   },
-   {
-    "f": "Río_Paraguay_desde_el_puente_Remanso.jpg",
-    "w": 1280,
-    "h": 720,
-    "lic": "CC BY-SA 4.0",
-    "art": "Pertile",
-    "desc": "Río Paraguay visto desde el río Remanso hacia la desembocadura, se aprecian edificios de la ciudad de Asunción en la parte izquierda."
-   },
-   {
-    "f": "Vista_del_río_Paraguay_en_el_barrio_Ita_pyta_punta.jpg",
-    "w": 4096,
-    "h": 2304,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ybyja",
-    "desc": "Vista del río Paraguay en el barrio Ita pyta punta"
-   },
-   {
-    "f": "Rio_Paraguay_(52520268705).jpg",
-    "w": 9215,
-    "h": 6228,
-    "lic": "Public domain",
-    "art": "Abel Maestro Garcia from Asunción, España",
-    "desc": "Déjate llevar por la corriente del Río Paraguay"
-   },
-   {
-    "f": "PARAGUAY._—_La_ville_de_l'Assomption_occupée_par_l'armée_alliée.jpeg",
-    "w": 1755,
-    "h": 862,
-    "lic": "Public domain",
-    "art": "Unknown authorUnknown author",
-    "desc": "Guerre du Paraguay: La ville de l'Assumption occupée par l'armée alliée."
-   },
-   {
-    "f": "Sopa_de_pescado_a_orillas_del_río_en_San_Antonio_(Paraguay).jpg",
-    "w": 1024,
-    "h": 684,
-    "lic": "CC BY-SA 4.0",
-    "art": "Yoyiriquelme",
-    "desc": "Sopa de pescado a orillas del Río Paraguay en San Antonio. Comida tradicional de los pescadores del Río Paraguay en San Antonio, ciudad paraguaya ubicada en el "
-   }
-  ]
- },
- "sopaparaguaya-3": {
-  "q": "Chipa guasu",
-  "c": [
-   {
-    "f": "Paraguayan_chipa_guazú.jpg",
-    "w": 4253,
-    "h": 3190,
-    "lic": "CC BY-SA 4.0",
-    "art": "Amambay T",
-    "desc": "Chipa guazu served with salad"
-   },
-   {
-    "f": "Chipa_Guazú_(plato).jpg",
-    "w": 1280,
-    "h": 768,
-    "lic": "CC BY 3.0",
-    "art": "Horacio Cambeiro",
-    "desc": "Chipa guazú es una torta de maíz o pastel de choclo cocida al horno o tatacuá, y constituye una de las 70 variedades identificadas de chipa, comida originaria d"
-   },
-   {
-    "f": "Chipa_Guazú_(presentación).jpg",
-    "w": 1032,
-    "h": 774,
-    "lic": "CC BY 3.0",
-    "art": "Horacio Cambeiro",
-    "desc": "Chipa guazú es una torta de maíz o pastel de choclo cocida al horno o tatacuá, y constituye una de las 70 variedades identificadas de chipa, comida originaria d"
-   },
-   {
-    "f": "Baked_chipa_guazú.jpg",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "Amambay T",
-    "desc": "Ove baked chipa guasu"
-   },
-   {
-    "f": "Chipa_Guazú_(estilo_argentino).jpg",
-    "w": 1032,
-    "h": 774,
-    "lic": "CC BY 3.0",
-    "art": "Horacio Cambeiro",
-    "desc": "Chipa guazú es una torta de maíz o pastel de choclo cocida al horno o tatacuá, y constituye una de las 70 variedades identificadas de chipa, comida originaria d"
-   },
-   {
-    "f": "Chipa_guazú_cake_made_in_Tijuana.jpg",
-    "w": 4160,
-    "h": 3120,
-    "lic": "CC BY-SA 4.0",
-    "art": "Rubenvasquez",
-    "desc": "A Chipa guasu cake garnished with a parsley leaf made at a culinary arts school in Tijuana."
-   },
-   {
-    "f": "Chipa_guazú_desmoldada_y_presentada_lista_para_servir.jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 3.0",
-    "art": "Horacio Cambeiro",
-    "desc": "Fotografía de una chipa guazú ya cocida y desmoldada, dispuesta en una presentación tipo gourmet para su servicio. El plato, elaborado a base de maíz, queso, hu"
-   },
-   {
-    "f": "Chipa_guazú_(bandeja).jpg",
-    "w": 4000,
-    "h": 2560,
-    "lic": "CC BY 3.0",
-    "art": "Horacio Cambeiro",
-    "desc": "Chipa guazú (bandeja horneada lista)."
-   },
-   {
-    "f": "Chipa_guazú_(bandeja_familiar).jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Horacio Cambeiro",
-    "desc": "La chipa guazú, también escrito chipaguazú,​ constituye una de las setenta variedades identificadas de comidas llamadas «chipa». Es herencia de la cocina mestiz"
-   },
-   {
-    "f": "Chipa_guazú_de_la_provincia_argentina_de_Misiones.jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY 3.0",
-    "art": "Horacio Cambeiro",
-    "desc": "Chipa guazú de la Provincia de Misiones, Argentina."
-   },
-   {
-    "f": "Chipa_guazú_en_proceso_de_cocción_dentro_del_horno.jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 3.0",
-    "art": "Horacio Cambeiro",
-    "desc": "Fotografía de una preparación de chipa guazú durante su cocción en el horno. La mezcla, elaborada principalmente con maíz, queso, huevos y leche, se dispone en "
-   },
-   {
-    "f": "Chipa_guazú_es_una_tradición_del_Litoral_Argentino_elaborada_en_la_provincia_de_Misiones,_con_maíz,_queso_y_ese_sabor_casero_que_remite_a_la_mesa_familiar.jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY 3.0",
-    "art": "Horacio Cambeiro",
-    "desc": "Tradición del Litoral en cada bocado. Chipa guazú en porciones, elaborada en la provincia de Misiones, con maíz, queso y ese sabor casero que remite a la mesa f"
-   }
-  ]
- },
  "pelmeni-0": {
-  "q": "Siberian taiga winter",
+  "q": "Pelmeni",
   "c": [
    {
-    "f": "Siberian_Rubythroat_Facts_04.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY 4.0",
-    "art": "Shiv's fotografia",
-    "desc": "The Siberian rubythroat, initially documented by Peter Simon Pallas in 1776, is a diminutive passerine bird. Formerly categorized within the thrush family, Turd"
-   },
-   {
-    "f": "Siberian_Rubythroat_Facts_03.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY 4.0",
-    "art": "Shiv's fotografia",
-    "desc": "The Siberian rubythroat, initially documented by Peter Simon Pallas in 1776, is a diminutive passerine bird. Formerly categorized within the thrush family, Turd"
-   },
-   {
-    "f": "Siberian_Rubythroat_Facts_05.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY 4.0",
-    "art": "Shiv's fotografia",
-    "desc": "The Siberian rubythroat, initially documented by Peter Simon Pallas in 1776, is a diminutive passerine bird. Formerly categorized within the thrush family, Turd"
-   },
-   {
-    "f": "Siberian_Rubythroat_Facts_01.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY 4.0",
-    "art": "Shiv's fotografia",
-    "desc": "The Siberian rubythroat, initially documented by Peter Simon Pallas in 1776, is a diminutive passerine bird. Formerly categorized within the thrush family, Turd"
-   },
-   {
-    "f": "Siberian_Rubythroat_Facts_06.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY 4.0",
-    "art": "Shiv's fotografia",
-    "desc": "The Siberian rubythroat, initially documented by Peter Simon Pallas in 1776, is a diminutive passerine bird. Formerly categorized within the thrush family, Turd"
-   },
-   {
-    "f": "Siberian_Rubythroat_Facts_07.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY 4.0",
-    "art": "Shiv's fotografia",
-    "desc": "The Siberian rubythroat, initially documented by Peter Simon Pallas in 1776, is a diminutive passerine bird. Formerly categorized within the thrush family, Turd"
-   },
-   {
-    "f": "Siberian_Rubythroat_Facts_02.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY 4.0",
-    "art": "Shiv's fotografia",
-    "desc": "The Siberian rubythroat, initially documented by Peter Simon Pallas in 1776, is a diminutive passerine bird. Formerly categorized within the thrush family, Turd"
-   },
-   {
-    "f": "Smoke_from_Siberian_Wildfires_(MODIS_2021-08-07).jpg",
-    "w": 7169,
-    "h": 5419,
-    "lic": "Public domain",
-    "art": "MODIS Land Rapid Response Team, NASA GSFC",
-    "desc": "A vast, thick, and acrid blanket of smoke emitted from hundreds of forest fires covered most of Russia on August 6, 2021. This true-color image, which was acqui"
-   },
-   {
-    "f": "Fire_and_Ice_in_Russia_(MODIS_2020-06-22).jpg",
-    "w": 4068,
-    "h": 3525,
-    "lic": "Public domain",
-    "art": "MODIS Land Rapid Response Team, NASA GSFC",
-    "desc": "The 2020 Siberian fire season roared to life early following an exceptionally warm, dry winter. On June 19 the Moderate Resolution Imaging Spectroradiometer (MO"
-   },
-   {
-    "f": "The_river_Entl'Punygl_(16102093722).jpg",
-    "w": 3648,
-    "h": 5472,
-    "lic": "CC BY-SA 2.0",
-    "art": "Tatiana Bulyonkova",
-    "desc": "Giant Siberian pines (Pinus sibirica) over the river Entl'Punygl, a typical small taiga river. This terrain is nearly inaccessible in summer but in winter the r"
-   },
-   {
-    "f": "Khövsgöl_(4848130333).jpg",
-    "w": 900,
-    "h": 600,
+    "f": "Pelmeni_Russian.jpg",
+    "w": 2592,
+    "h": 1760,
     "lic": "CC BY 2.0",
-    "art": "Enkhtuvshin from Budapest, Mongolia",
-    "desc": "Khövsgöl nuur is located in the northwest of Mongolia near the border to Russia, at the foot of the eastern Sayan Mountains. It is 1,645 m above sea level, 136 "
+    "art": "Eugene Kim @ Flickr",
+    "desc": "Пельмени"
    },
    {
-    "f": "My_Close_Encounter_(8525190396).jpg",
-    "w": 4889,
-    "h": 3259,
-    "lic": "CC BY 2.0",
-    "art": "Karen Roe",
-    "desc": "There was only a piece of glass separating me and this beautiful tiger. It was cold outside and his warm breath misted the window. Tiger Taiga - Colchester Zoo "
+    "f": "Russian_Pelmeni_(Dumplings),_Rostov-on-Don,_Russia.jpg",
+    "w": 4912,
+    "h": 3264,
+    "lic": "CC BY 4.0",
+    "art": "Vyacheslav Argenberg",
+    "desc": "Russian-American-Israeli mix in one composition. Pelmeni belong to the family of dumplings. The Russian Ural region seems to be the origin place of the pelmeni."
+   },
+   {
+    "f": "Moscow,_Vkusvill_chicken_pelmeni_Feb.2025.jpg",
+    "w": 3032,
+    "h": 4042,
+    "lic": "Public domain",
+    "art": "Retired electrician",
+    "desc": "Chicken pelmeni, Vkusvill private label (420R or 4.5EUR per 800g - somewhat above the market average)"
+   },
+   {
+    "f": "Pelmeni_at_White_Nights,_Beijing_(20201023131607).jpg",
+    "w": 4032,
+    "h": 2688,
+    "lic": "CC BY-SA 4.0",
+    "art": "N509FZ",
+    "desc": "Russian-style dumplings for CNY25, dipped in cream (but not sour at all)."
+   },
+   {
+    "f": "Pelmeni.jpg",
+    "w": 1722,
+    "h": 1497,
+    "lic": "CC BY-SA 3.0",
+    "art": "Bernd Hutschenreuther",
+    "desc": "Pelmeni"
+   },
+   {
+    "f": "Пельмени_жареные.jpg",
+    "w": 4114,
+    "h": 2904,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pannet",
+    "desc": "Пельмени жареные"
+   },
+   {
+    "f": "Pelmeni,_Novosibirsk_05.jpg",
+    "w": 4023,
+    "h": 3017,
+    "lic": "CC BY-SA 4.0",
+    "art": "К.Артём.1",
+    "desc": "Pelmeni in Novosibirsk."
+   },
+   {
+    "f": "Siberian_Pelmeni.png",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC0",
+    "art": "Funknendai",
+    "desc": "Siberian Pelmeni served at Moscow on the Hill in Minnesota, USA."
+   },
+   {
+    "f": "Pelmeni,_Novosibirsk_02.jpg",
+    "w": 4040,
+    "h": 3030,
+    "lic": "CC BY-SA 4.0",
+    "art": "К.Артём.1",
+    "desc": "Pelmeni in Novosibirsk."
+   },
+   {
+    "f": "Pelmeni,_Novosibirsk_04.jpg",
+    "w": 4096,
+    "h": 3021,
+    "lic": "CC BY-SA 4.0",
+    "art": "К.Артём.1",
+    "desc": "Pelmeni in Novosibirsk."
+   },
+   {
+    "f": "Pelmeni,_Novosibirsk_06.jpg",
+    "w": 4096,
+    "h": 3008,
+    "lic": "CC BY-SA 4.0",
+    "art": "К.Артём.1",
+    "desc": "Pelmeni in Novosibirsk."
+   },
+   {
+    "f": "Pelmeni,_Novosibirsk_03.jpg",
+    "w": 3537,
+    "h": 2604,
+    "lic": "CC BY-SA 4.0",
+    "art": "К.Артём.1",
+    "desc": "Pelmeni in Novosibirsk."
    }
   ]
  },
  "pelmeni-1": {
-  "q": "Yekaterinburg winter",
+  "q": "Siberia winter village",
   "c": [
    {
-    "f": "Winter_in_Yekaterinburg_(February_2024).jpg",
-    "w": 6000,
-    "h": 3376,
-    "lic": "CC BY-SA 4.0",
-    "art": "Vyacheslav Bukharov",
-    "desc": "Екатеринбург, ЛЭП между озером Шувакиш и парком Победы"
-   },
-   {
-    "f": "Ordzhonikidzevskiy_District,_Yekaterinburg_(December_2023)_-_3.jpg",
-    "w": 6000,
-    "h": 3376,
-    "lic": "CC BY-SA 4.0",
-    "art": "Vyacheslav Bukharov",
-    "desc": "Орджоникидзевский район Екатеринбурга: вид на Кировградскую улицу от улицы Машиностроителей"
-   },
-   {
-    "f": "Ordzhonikidzevskiy_District,_Yekaterinburg_(December_2023)_-_7.jpg",
-    "w": 6000,
-    "h": 2930,
-    "lic": "CC BY-SA 4.0",
-    "art": "Vyacheslav Bukharov",
-    "desc": "Орджоникидзевский район Екатеринбурга: вид на улицу Машиностроителей в сторону проспекта Космонавтов от улицы Кузнецова"
-   },
-   {
-    "f": "Ordzhonikidzevskiy_District,_Yekaterinburg_(December_2023)_-_5.jpg",
-    "w": 5283,
-    "h": 3376,
-    "lic": "CC BY-SA 4.0",
-    "art": "Vyacheslav Bukharov",
-    "desc": "Орджоникидзевский район Екатеринбурга: граффити на здании в углу улиц Кузнецова-Кировградской"
-   },
-   {
-    "f": "Yekaterinburg_2008.jpg",
-    "w": 800,
+    "f": "Eskimo_village_in_summer,_Whalen,_Siberia,_November_1907_(NOWELL_197).jpeg",
+    "w": 741,
     "h": 600,
-    "lic": "CC BY-SA 2.0",
-    "art": "Alexander Yampolsky from Ekaterinburg, Russia",
-    "desc": "Yekaterinburg"
+    "lic": "Public domain",
+    "art": "Frank H. Nowell",
+    "desc": "Shows Eskimo winter huts constructed of whale bones, sod and walrus and seal skins . Caption on image: Whalen, Siberia. F.H. Nowell, Nov[illeg]1907, 5505 Subjec"
    },
    {
-    "f": "Ordzhonikidzevskiy_District,_Yekaterinburg_(December_2023)_-_6.jpg",
-    "w": 6000,
-    "h": 3376,
-    "lic": "CC BY-SA 4.0",
-    "art": "Vyacheslav Bukharov",
-    "desc": "Орджоникидзевский район Екатеринбурга: вид на улицу Машиностроителей в сторону проспекта Космонавтов от улицы Кузнецова"
+    "f": "23_января_2023_года_температура_в_деревне_Худякова_достигала_почти_–50℃.jpg",
+    "w": 960,
+    "h": 1280,
+    "lic": "CC0",
+    "art": "Yarche wl",
+    "desc": "23 января 2023 года температура в деревне Худякова достигала почти –50℃"
    },
    {
-    "f": "Ordzhonikidzevskiy_District,_Yekaterinburg_(December_2023)_-_8.jpg",
-    "w": 6000,
-    "h": 3376,
-    "lic": "CC BY-SA 4.0",
-    "art": "Vyacheslav Bukharov",
-    "desc": "Орджоникидзевский район Екатеринбурга: парковка в углу улицы Машиностроителей и проспекта Космонавтов"
+    "f": "From_Frosty_to_Fire_in_Northwestern_Siberia_(MODIS_2021-04-26).jpg",
+    "w": 8118,
+    "h": 6775,
+    "lic": "Public domain",
+    "art": "MODIS Land Rapid Response Team, NASA GSFC",
+    "desc": "In less than three weeks, a swath of western Siberia swapped a thick blanket of snow for a cloud of smoke as many dozens of fires ignited near ice-covered lakes"
    },
    {
-    "f": "Ordzhonikidzevskiy_District,_Yekaterinburg_(December_2023)_-_4.jpg",
-    "w": 6000,
-    "h": 3376,
-    "lic": "CC BY-SA 4.0",
-    "art": "Vyacheslav Bukharov",
-    "desc": "Орджоникидзевский район Екатеринбурга: вид на улицу Кузнецова от улицы Машиностроителей"
+    "f": "Southern_Sweden_-_November_17,_2013.jpg",
+    "w": 3000,
+    "h": 3800,
+    "lic": "Public domain",
+    "art": "Jeff Schmaltz MODIS Land Rapid Response Team, NASA GSFC",
+    "desc": "Despite deep snows in neighboring Norway, the lands of southern Sweden remained green and snow-free in late autumn, 2013. The Moderate Resolution Imaging Spectr"
    },
    {
-    "f": "Ordzhonikidzevskiy_District,_Yekaterinburg_(December_2023)_-_1.jpg",
-    "w": 6000,
-    "h": 3376,
-    "lic": "CC BY-SA 4.0",
-    "art": "Vyacheslav Bukharov",
-    "desc": "Орджоникидзевский район Екатеринбурга: аллея в парке Уралмаш"
+    "f": "По_первому_льду._On_first_ice._Озеро_п.Минино._-_panoramio.jpg",
+    "w": 6203,
+    "h": 1050,
+    "lic": "CC BY 3.0",
+    "art": "Станислав Соломахин",
+    "desc": "First ice. Ice fishing. Minino village. Minino pond on Pyatkova River (Bugach tributary)."
    },
    {
-    "f": "Ordzhonikidzevskiy_District,_Yekaterinburg_(December_2023)_-_2.jpg",
-    "w": 6000,
-    "h": 3376,
-    "lic": "CC BY-SA 4.0",
-    "art": "Vyacheslav Bukharov",
-    "desc": "Орджоникидзевский район Екатеринбурга: вид на улицу Машиностроителей в сторону площади Первой пятителки от улицы Кировградской"
-   },
-   {
-    "f": "Victory_Park_in_Yekaterinburg_(February_2024)_-_3.jpg",
-    "w": 6000,
-    "h": 3376,
-    "lic": "CC BY-SA 4.0",
-    "art": "Vyacheslav Bukharov",
-    "desc": "Екатеринбург, парк Победы"
-   },
-   {
-    "f": "Views_of_Yekaterinburg_(February_2024)_-_9.jpg",
-    "w": 4032,
-    "h": 1686,
-    "lic": "CC BY-SA 4.0",
-    "art": "Vyacheslav Bukharov",
-    "desc": "Екатеринбург, дендропарк на улице Первомайской"
-   }
-  ]
- },
- "pelmeni-2": {
-  "q": "Frozen pelmeni balcony",
-  "c": []
- },
- "pelmeni-3": {
-  "q": "Ural village",
-  "c": [
-   {
-    "f": "Ural_owl_(Strix_uralensis)_in_the_forest_in_Bačkovská_dolina_valley,_above_the_village_of_Dargov_(early_October_2021)_02.jpg",
-    "w": 838,
-    "h": 638,
-    "lic": "CC BY-SA 4.0",
-    "art": "ZemplinTemplar",
-    "desc": "Ural owl (Strix uralensis) in the forest in Bačkovská dolina valley, above the village of Dargov (early October 2021) - most likely a male Ural owl, given the w"
-   },
-   {
-    "f": "Ural_owl_(Strix_uralensis)_in_the_forest_in_Bačkovská_dolina_valley,_above_the_village_of_Dargov_(early_October_2021)_01.jpg",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY-SA 4.0",
-    "art": "ZemplinTemplar",
-    "desc": "Ural owl (Strix uralensis) in the forest in Bačkovská dolina valley, above the village of Dargov (early October 2021) - most likely a male Ural owl, given the w"
-   },
-   {
-    "f": "Uvarovite_(Saranovskoye_Mine,_Sarany,_Permskaya_Oblast',_Ural_Mountains_-_Russia).jpg",
-    "w": 4288,
-    "h": 2848,
-    "lic": "CC BY-SA 3.0",
-    "art": "Parent Géry",
-    "desc": "crystals of garnet var. uvarovite : Saranovskii Mine (Saranovskoe), Saranovskaya (Sarany) Village, Gornoazavodskii area, Permskaya Oblast’, Middle Urals, Urals "
-   },
-   {
-    "f": "Ural-4320_truck_carrying_a_cargo_of_grass_in_Tajikistan.jpg",
-    "w": 2360,
-    "h": 1568,
-    "lic": "CC BY-SA 2.0",
-    "art": "Brian Harrington Spier from Shanghai, China",
-    "desc": "As dusk draws in, grass cutters in their Ural-4320 truck return down the mountain to the village after a successful day harvesting grasses for their goats, shee"
+    "f": "Southcentral_Russia_(MODIS_2015-06-15).jpg",
+    "w": 3400,
+    "h": 4400,
+    "lic": "Public domain",
+    "art": "Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC",
+    "desc": "The might Ob River, which runs through the heart of central Russia, was overflowing its banks in early June, 2015. The Moderate Resolution Imaging Spectroradiom"
    },
    {
     "f": "Snow_in_the_Ural_Mountains_(MODIS_2016-05-03).jpg",
@@ -1040,62 +1282,208 @@
     "lic": "Public domain",
     "art": "Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC",
     "desc": "A storm system dropped snow across northcentral Russia and the Ural Mountains in the opening days of May 2016. The Moderate Resolution Imaging Spectroradiometer"
+   }
+  ]
+ },
+ "pelmeni-2": {
+  "q": "Moscow Red Square winter",
+  "c": [
+   {
+    "f": "Red_Square,_winter,_Moscow,_Russia.jpg",
+    "w": 3072,
+    "h": 2048,
+    "lic": "CC BY 4.0",
+    "art": "Vyacheslav Argenberg",
+    "desc": "Red Square in Moscow, Russia."
    },
    {
-    "f": "Sergey_Prokudin-Gorsky,_Chains_of_Mikhail_Nikitich_Romanov,_Nyrob_Village,_Ural_(1910).jpg",
-    "w": 887,
-    "h": 750,
-    "lic": "Public domain",
-    "art": "Sergei Prokudin-Gorskii",
-    "desc": "Chains of Mikhail Nikitich Romanov, Nyrob Village, Ural."
+    "f": "Red_Square_in_cold_winter,_Moscow,_Russia.jpg",
+    "w": 3072,
+    "h": 2048,
+    "lic": "CC BY 4.0",
+    "art": "Vyacheslav Argenberg",
+    "desc": "Red Square in Moscow, Russia."
    },
    {
-    "f": "Village_of_Kis_-_Near_Sheki_-_Azerbaijan_-_03_(18080664438).jpg",
-    "w": 3648,
-    "h": 2736,
-    "lic": "CC BY-SA 2.0",
-    "art": "Adam Jones from Kelowna, BC, Canada",
-    "desc": "Village of Kis - Near Sheki - Azerbaijan - 03"
-   },
-   {
-    "f": "Chainmail_-_18-19c_-_State_Historical_Museum_of_the_Southern_Urals.jpg",
-    "w": 3359,
-    "h": 5074,
-    "lic": "CC0",
-    "art": "Лапоть",
-    "desc": "Chain mail. Defense armor. Late 18th - early 19th centuries. Forged iron, riveting, welding. Russia.Misiurka. 18th - early 19th centuries. Forged metal, rivetin"
-   },
-   {
-    "f": "Урал_в_селе_Дружба.jpg",
-    "w": 720,
-    "h": 1013,
-    "lic": "CC BY-SA 4.0",
-    "art": "Luizakhlebnikova123",
-    "desc": "Druzhba village"
-   },
-   {
-    "f": "Mountain_lakes_and_clouds_over_snowy_peaks_in_Urals.jpg",
-    "w": 2108,
-    "h": 1483,
+    "f": "Winter_Moscow_cityscape_Red_square.jpg",
+    "w": 3488,
+    "h": 2616,
     "lic": "CC BY 2.0",
-    "art": "ugraland [1] from Moscow, Russia",
-    "desc": "Mountain lakes and clouds over snowy peaks near the village Saranpaul, Khanty-Mansi Autonomous Okrug (Russia)."
+    "art": "Valerii Tkachenko",
+    "desc": "Winter Moscow cityscape Red square"
    },
    {
-    "f": "Nagaybak_female,_Kazakh_male_clothes_-_State_Historical_Museum_of_the_Southern_Urals.jpg",
-    "w": 3742,
-    "h": 4165,
-    "lic": "CC0",
-    "art": "Лапоть",
-    "desc": "1. \"Kulmek\" tunic-dress. Underclothes of Nagaibak women. 1911-1912. Fabric, thread, lace. Hand made. Nagaibak district, Chelyabinsk Region.2. Apron. 1901. Homes"
+    "f": "Saint_Basil's_Cathedral,_Red_Square,_Moscow,_Russia.jpg",
+    "w": 3072,
+    "h": 2048,
+    "lic": "CC BY 4.0",
+    "art": "Vyacheslav Argenberg",
+    "desc": "Saint Basil's Cathedral. Red Square in Moscow, Russia."
    },
    {
-    "f": "Mari,_Mordva_female_clothes_-_State_Historical_Museum_of_the_Southern_Urals.jpg",
-    "w": 3347,
-    "h": 3995,
-    "lic": "CC0",
-    "art": "Лапоть",
-    "desc": "1. Tunic. Mari women's overclothes. Middle 20th century. Sateen, threads. Hand made. Ashinka village, Asha district, Chelyabinsk Region.2. Mari apron. 20th cent"
+    "f": "Kremlin_wall_in_winter,_Moscow,_Russia.jpg",
+    "w": 3072,
+    "h": 2048,
+    "lic": "CC BY 4.0",
+    "art": "Vyacheslav Argenberg",
+    "desc": "Red Square in Moscow, Russia."
+   },
+   {
+    "f": "Saint_Basil_Cathedral_with_Minin-Pozharsky_monument_in_the_Red_Square_of_Moscow.jpg",
+    "w": 1200,
+    "h": 1600,
+    "lic": "CC BY-SA 4.0",
+    "art": "ALBERTO LORIOLI",
+    "desc": "Accidentally the flash was on and this helped create a special result. Picture taken on December 31st, 2004 at 3:46 PM when the winter night had already begun."
+   },
+   {
+    "f": "Sam-in-red-square-in-winter_(15911436565).jpg",
+    "w": 1008,
+    "h": 1463,
+    "lic": "CC BY 2.0",
+    "art": "samhsloan@gmail.com",
+    "desc": "Sam Sloan in Red Square in Moscow in 1976."
+   },
+   {
+    "f": "Saint_Basil's_Cathedral_in_winter,_Moscow,_Russia.jpg",
+    "w": 3072,
+    "h": 2048,
+    "lic": "CC BY 4.0",
+    "art": "Vyacheslav Argenberg",
+    "desc": "Saint Basil's Cathedral. Red Square in Moscow, Russia."
+   },
+   {
+    "f": "People_on_Red_Square's_snow_2012_01.jpg",
+    "w": 1000,
+    "h": 663,
+    "lic": "CC BY 4.0",
+    "art": "Евгений Биятов",
+    "desc": "Красная площадь во время снегопада"
+   },
+   {
+    "f": "Christmas_Decorations_at_the_Red_Square.jpg",
+    "w": 2835,
+    "h": 1890,
+    "lic": "CC BY-SA 4.0",
+    "art": "BohunkaNika",
+    "desc": "Red Square in Moscow during the New Year's festivities"
+   },
+   {
+    "f": "People_on_Red_Square's_snow_2012_02.jpg",
+    "w": 1000,
+    "h": 704,
+    "lic": "CC BY 4.0",
+    "art": "Илья Питалёв",
+    "desc": "Красная площадь во время снегопада"
+   },
+   {
+    "f": "History_of_snow_in_Moscow_01.jpg",
+    "w": 1600,
+    "h": 1062,
+    "lic": "CC BY 4.0",
+    "art": "Главархив Москвы",
+    "desc": "На фотографии москвичи спешат по заснеженной брусчатке Красной площади 1 декабря 1973 года. Главархив Москвы"
+   }
+  ]
+ },
+ "pelmeni-3": {
+  "q": "Pelmeni making",
+  "c": [
+   {
+    "f": "Modeling_pelmeni._Buryatia,_Russia.jpg",
+    "w": 864,
+    "h": 575,
+    "lic": "Public domain",
+    "art": "Newspaper \"Number One\" (photographer Виктория Лачугина)",
+    "desc": "Modeling pelmeni. Buryatia, Russia"
+   },
+   {
+    "f": "Pelmeni_self-made_(04).JPG",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dr. Bernd Gross",
+    "desc": "Selbstgemachte Pelmeni"
+   },
+   {
+    "f": "Pelmeni_self-made_(02).JPG",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dr. Bernd Gross",
+    "desc": "Selbstgemachte Pelmeni"
+   },
+   {
+    "f": "Pelmeni_self-made_(03).JPG",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dr. Bernd Gross",
+    "desc": "Selbstgemachte Pelmeni"
+   },
+   {
+    "f": "Pelmeni_self-made_(01).JPG",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dr. Bernd Gross",
+    "desc": "Selbstgemachte Pelmeni"
+   },
+   {
+    "f": "Pelmeni-tisto.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 3.0",
+    "art": "Kagor",
+    "desc": "Яєчне тісто для виготовлення пельменів"
+   },
+   {
+    "f": "Pelmeni_Herstellung_Teil3.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 3.0",
+    "art": "JonnyBrazil",
+    "desc": "Herstellung von Pelmeni mit einer Form"
+   },
+   {
+    "f": "Домашние_пельмени.jpg",
+    "w": 4613,
+    "h": 3075,
+    "lic": "CC BY-SA 4.0",
+    "art": "Shsdesu",
+    "desc": "making of Pelmeni"
+   },
+   {
+    "f": "File_by_Alexander_Baranov_-_Пельмени_(14789105936).jpg",
+    "w": 2312,
+    "h": 2312,
+    "lic": "CC BY 2.0",
+    "art": "Alexander Baranov from Montpellier, France",
+    "desc": "Processed with VSCOcam with c3 preset"
+   },
+   {
+    "f": "PELMENY.jpg",
+    "w": 4844,
+    "h": 1062,
+    "lic": "CC BY-SA 3.0",
+    "art": "Rubashkyn",
+    "desc": "Preparation of pelmeni"
+   },
+   {
+    "f": "Пельмени_с_мясом_(неварёные).jpg",
+    "w": 2062,
+    "h": 1875,
+    "lic": "CC BY-SA 3.0",
+    "art": "ru:User:Lemon Tree",
+    "desc": "Nyers pelmenyi"
+   },
+   {
+    "f": "Vuokkiniemi_20170227_IMG_2376.jpg",
+    "w": 3456,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Елена Александровна Плюйко",
+    "desc": "Pelmeni with meat. Master-class on the Udmurt cuisinein in the «Cultural Capital of the Finno-Ugric World in 2017». Vuokkiniemi (Voknavolok). 27 February 2017. "
    }
   ]
  }
