@@ -8,7 +8,13 @@ jobs:
         env:
           LFTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
         run: |
-          sudo apt-get install -y -qq lftp >/dev/null
-          lftp --env-password -u ${{ secrets.FTP_USERNAME }} ${{ secrets.FTP_SERVER }} -e "set ftp:ssl-force true; set ftp:ssl-protect-data true; cls -la --sort=date www | head -n 15; echo ----; cls -la www | grep -iE 'index|htaccess|dishes|img$| dish' ; echo ----; cls -la . ; bye"
+          sudo apt-get install -y -qq lftp >/dev/null 2>&1
+          lftp --env-password -u ${{ secrets.FTP_USERNAME }} ${{ secrets.FTP_SERVER }} -e "set ftp:ssl-force true; set ftp:ssl-protect-data true; cls -la www > /tmp/ls.txt; bye"
+          echo "files: $(wc -l < /tmp/ls.txt)"
+          grep -iE 'index|htaccess|^d|dish\.css' /tmp/ls.txt || true
+          echo ---- HEAD
           curl -sI https://sekainoshokutaku.sakura.ne.jp/ | head -20
+          echo ---- root title
           curl -s https://sekainoshokutaku.sakura.ne.jp/ | grep -o '～[^<]*皿～' | head -2
+          echo ---- index.html title
+          curl -s https://sekainoshokutaku.sakura.ne.jp/index.html | grep -o '～[^<]*皿～' | head -2
