@@ -125,6 +125,18 @@ def main():
                 if want is None or n["id"] in want:
                     print(st, n["id"], n["text"].split("\n")[0][:40])
         return
+    if mode == "replace":  # replace 旧postid:料理id:HH:MM,...  旧予約を消して同じ時刻に作り直す
+        for item in sys.argv[2].split(","):
+            pid, i, hm = item.split(":", 2)
+            hh, mm = map(int, hm.split(":"))
+            r = gql("mutation($i:DeletePostInput!){ deletePost(input:$i){ __typename ... on MutationError { message } } }", {"i": {"id": pid}})
+            print("削除:", i, r["deletePost"])
+            d = next(x for x in D if x["id"] == i)
+            s = now.replace(hour=hh, minute=mm, second=0, microsecond=0)
+            due = s.astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+            p = create(ch, text_for(d, flags), f"{SITE}/{d['id']}.jpg", due=due)
+            print("予約:", d["n"], s.strftime("%H:%M"), p["id"])
+        return
     if mode == "custom":  # custom id1,id2,... HH:MM 間隔(分)
         ids = sys.argv[2].split(",")
         hh, mm = map(int, sys.argv[3].split(":")); step = int(sys.argv[4])
