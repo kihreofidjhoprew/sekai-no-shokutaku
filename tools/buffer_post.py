@@ -61,6 +61,7 @@ def text_for(d, flags):
     country = d["c"].split("(")[0].split("・")[0]
     marks = ("🌶️" * d.get("s", 0)) + ("☠️" if d.get("p") else "")
     hook = d.get("x") or random.Random(d["id"]).choice(HOOKS).format(c=country)
+    hook = hook.replace("\n", "")  # 書き出しは改行せず一続きにする
     if not d.get("x"):
         if d.get("p"): hook = "⚠️下ごしらえを間違えると毒になる!? " + hook
         elif d.get("s", 0) >= 3: hook = "🔥汗が噴き出す激辛注意。" + hook
