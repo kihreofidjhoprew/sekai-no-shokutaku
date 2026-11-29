@@ -1,0 +1,25 @@
+name: 毎朝の料理追加の確認
+on:
+  schedule:
+    - cron: "7 23 * * *"   # 日本時間 8:07
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 今日追加された料理を数える
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TODAY=$(TZ=Asia/Tokyo date +%F)
+          N=$(python3 -c "import json;print(sum(1 for d in json.load(open('data.json'))['D'] if d.get('ad')=='$TODAY'))")
+          echo "今日($TODAY)の追加: $N 皿"
+          if [ "$N" -lt 10 ]; then
+            gh issue create -R "$GITHUB_REPOSITORY" \
+              --title "【要確認】$TODAY の料理の自動追加が行われていません(${N}皿)" \
+              --body "毎朝4:44の予定タスク「世界の食卓図鑑 毎日10皿追加」で、今日追加された料理が ${N} 皿でした(10皿の予定)。Claude に「今日の10皿を追加して」と頼んでください。"
+          fi
