@@ -126,7 +126,7 @@ ${jsonld(crumbs)}
 <div class="where"><span class="flags">${flagH(d.id,"../")}</span>${esc(d.c)}・${esc(REG[d.r][0])}</div>
 <h1>${esc(d.n)}の作り方</h1>
 <p>${esc(d.d)}</p>
-<ul class="facts"><li>${esc(d.sv)}</li><li>調理 ${esc(d.tm)}</li>${d.s||d.p?`<li class="chili">${spice(d.s)}${tox(d)}</li>`:''}</ul>
+<ul class="facts"><li>${esc(d.sv)}</li><li>調理 ${esc(d.tm)}</li>${d.s||d.p?`<li class="chili">${spice(d.s)}${tox(d)}</li>`:''}<li class="pv" id="pv" data-id="${d.id}" hidden></li></ul>
 </div>
 </div>
 <section class="hist"><h2>${esc(d.n)}の歴史と背景</h2><div class="story">${H[d.id]&&HAS('hist',d.id+'.jpg')?`<figure><img src="${DU('hist/'+d.id+'.jpg')}" alt="${esc(H[d.id].cap)}" width="960" height="540" loading="lazy"><figcaption>${esc(H[d.id].cap)}</figcaption></figure>`:''}<div class="tale">${d.bg.split(/\n\n/).map((t,k)=>`<p>${esc(t)}</p>`+(k<2?inlFig(d.id,k+1,'../'):'')).join('')}</div></div></section>
@@ -149,6 +149,10 @@ ${BASE?`<a class="sh sh-line" href="https://social-plugins.line.me/lineit/share?
 <footer><div class="wrap"><a href="../index.html">${SITE}</a> | <a href="../glossary.html">食材・スパイス辞典</a> | <a href="../credits.html">画像の著作権表示</a> | 世界各地の料理${D.length}皿を、本格レシピと歴史で紹介しています。</div></footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script>
+(async()=>{const el=document.getElementById('pv');if(!el)return;const id=el.dataset.id;
+  let inc='1';try{const k='pv:'+id+':'+new Date().toISOString().slice(0,10);if(localStorage.getItem(k))inc='0';else localStorage.setItem(k,'1')}catch(e){}
+  try{const r=await fetch('/count.php?id='+encodeURIComponent(id)+'&inc='+inc,{cache:'no-store'});if(!r.ok)return;const j=await r.json();
+    if(typeof j.n==='number'&&j.n>0){el.textContent='👀 '+j.n.toLocaleString('ja-JP')+'回 読まれました';el.hidden=false}}catch(e){}})();
 document.querySelectorAll('.sh-ig').forEach(b=>b.addEventListener('click',async ev=>{ev.preventDefault();
   const url=b.dataset.url,t=document.getElementById('toast');
   const say=m=>{t.textContent=m;t.classList.add('on');clearTimeout(say.k);say.k=setTimeout(()=>t.classList.remove('on'),3500)};
