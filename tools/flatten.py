@@ -22,6 +22,7 @@ RULES = [
     (re.compile(PRE + r"(\.\./)?img/"), ""),
     (re.compile(PRE + r"(\.\./)?dishes/"), ""),
     (re.compile(r"\.\./(index|glossary|credits)\.html"), r"\1.html"),
+    (re.compile(r"%2Fdishes%2F"), "%2F"),
 ]
 if BASE:
     B = re.escape(BASE) + "/"

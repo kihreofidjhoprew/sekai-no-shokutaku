@@ -10,6 +10,8 @@ const spice=s=>s?`<span class="pep" role="img" aria-label="辛さ${s}">${'🌶�
 const tox=d=>d.p?`<span class="tox" role="img" aria-label="毒あり" title="毒あり・下ごしらえに注意">☠️</span>`:'';
 const MAN=new Set(fs.existsSync(path.join(__dirname,'imgs.json'))?JSON.parse(fs.readFileSync(path.join(__dirname,'imgs.json'),'utf8')):[]);
 const SLK=JSON.parse(fs.readFileSync(path.join(__dirname,'slides.json'),'utf8'));
+const ICONS=JSON.parse(fs.readFileSync(path.join(__dirname,'icons.json'),'utf8'));
+const ICO=k=>`<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="${ICONS[k]}"/></svg>`;
 const GTAG='<script async src="https://www.googletagmanager.com/gtag/js?id=G-5ZT4GEY1HC"></script>\n<script>\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag(\'js\', new Date());\n  gtag(\'config\', \'G-5ZT4GEY1HC\');\n</script>';
 {const _w0=fs.writeFileSync;fs.writeFileSync=(f,c,...a)=>_w0(f,(typeof c==='string'&&String(f).endsWith('.html')&&!c.includes('G-5ZT4GEY1HC'))?c.replace(/<head>/i,m=>m+'\n'+GTAG):c,...a)}
 const IMGREF=process.argv[3]?true:false;
@@ -58,7 +60,7 @@ h2{font-size:clamp(24px,3vw,30px);margin:0 0 12px}section{margin:0 0 36px}
 .steps{margin:0;padding:0;list-style:none;counter-reset:st}.steps li{counter-increment:st;position:relative;padding:0 0 14px 44px}.steps li::before{content:counter(st);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-size:14px;font-weight:700}
 .story{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,3vw,32px);max-width:820px}.story figure{margin:0 0 22px}.story img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px;display:block}.story figcaption{font-size:14px;margin-top:6px}.story small{color:var(--mute);font-size:12px}.tale{max-width:none}.inl{margin:6px 0 26px}.inl img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px;display:block}.inl figcaption{font-size:14px;margin-top:6px}.inl small{display:block;color:var(--mute);font-size:12px}.tale p{margin:0 0 1.1em;font-size:17px;line-height:1.95}.tale>p:first-child{font-size:20px;line-height:1.8;font-weight:700}.tale p:last-child{margin-bottom:0}
 
-.share{display:flex;flex-wrap:wrap;gap:8px}.share a{min-height:44px;display:inline-flex;align-items:center;padding:0 18px;border-radius:999px;border:2px solid var(--line);text-decoration:none}
+.share{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}.sh{min-height:52px;display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:0 18px;border-radius:14px;border:0;color:#fff!important;font:inherit;font-weight:700;font-size:15px;text-decoration:none;cursor:pointer;transition:transform .12s,filter .12s}.sh:hover{transform:translateY(-2px);filter:brightness(1.08)}.sh:focus-visible{outline:3px solid var(--red);outline-offset:2px}.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:#1c1410;color:#fff;padding:12px 18px;border-radius:12px;font-size:14px;opacity:0;pointer-events:none;transition:.25s;max-width:90vw;z-index:50}.toast.on{opacity:1;transform:translate(-50%,0)}.sh-x{background:#000}.sh-line{background:#06C755}.sh-fb{background:#0866FF}.sh-ig{background:linear-gradient(45deg,#F58529,#DD2A7B 50%,#8134AF 75%,#515BD4)}
 .rel{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(160px,100%),1fr));gap:14px}.rel a{text-decoration:none;display:block}.rel a>img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:12px;display:block}.rel span{display:block;margin-top:6px;font-weight:700}
 .pn{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:18px}
 .note{font-size:13px;color:var(--mute)}.pcred{font-size:11px;line-height:1.6;color:var(--mute);opacity:.7;border-top:1px solid var(--line);padding-top:14px;margin-top:28px}.pcred h2{font-size:11px;font-family:inherit;font-weight:700;color:inherit;margin:0 0 4px}.pcred ul{margin:0 0 6px;padding:0;list-style:none}.pcred li{margin-bottom:2px}.pcred li b{font-weight:400}.pcred p{margin:0}.pcred a{color:inherit;text-decoration-color:color-mix(in srgb,currentColor 40%,transparent)}
@@ -133,9 +135,10 @@ ${d.p&&d.pw?`<aside class="toxw" role="note"><b>☠️ 毒に注意</b><p>${esc(
 <section><h2>作り方</h2><ol class="steps">${d.h.map(t=>`<li>${esc(t)}</li>`).join('')}</ol></section>
 </div>
 <section><h2>この料理をシェアする</h2><div class="share">
-<a href="https://twitter.com/intent/tweet?text=${shareText}${BASE?`&url=${shareUrl}`:''}">Xでポスト</a>
-${BASE?`<a href="https://social-plugins.line.me/lineit/share?url=${shareUrl}">LINEで送る</a>
-<a href="https://www.facebook.com/sharer/sharer.php?u=${shareUrl}">Facebookでシェア</a>`:''}
+<a class="sh sh-x" href="https://twitter.com/intent/tweet?text=${shareText}${BASE?`&url=${shareUrl}`:''}" target="_blank" rel="noopener">${ICO('x')}<span>Xでポスト</span></a>
+${BASE?`<a class="sh sh-line" href="https://social-plugins.line.me/lineit/share?url=${shareUrl}" target="_blank" rel="noopener">${ICO('line')}<span>LINEで送る</span></a>
+<a class="sh sh-fb" href="https://www.facebook.com/sharer/sharer.php?u=${shareUrl}" target="_blank" rel="noopener">${ICO('fb')}<span>Facebookでシェア</span></a>
+<button type="button" class="sh sh-ig" data-url="${esc(url)}" data-title="${esc(d.n)}">${ICO('ig')}<span>インスタに貼る</span></button>`:''}
 </div></section>
 </article>
 <section><h2>${esc(REG[d.r][0])}のほかの料理</h2><div class="rel">${rel.map(x=>`<a href="${x.id}.html"><img src="../img/${x.id}.jpg" alt="${esc(x.n)}の写真" loading="lazy" width="600" height="600"><span>${esc(x.n)}</span><small>${flagH(x.id,'../')}${esc(x.c)}</small></a>`).join('')}</div></section>
@@ -143,6 +146,16 @@ ${BASE?`<a href="https://social-plugins.line.me/lineit/share?url=${shareUrl}">LI
 <section class="pcred"><h2>写真のクレジット</h2><ul>${[[ '料理の写真',c,'正方形に切り抜き'],H[d.id]&&HAS('hist',d.id+'.jpg')?[H[d.id].cap,H[d.id],'切り抜き']:null,...[1,2].map(k=>INL[d.id+'-'+k]&&HAS('inl',d.id+'-'+k+'.jpg')?[INL[d.id+'-'+k].cap,INL[d.id+'-'+k],'切り抜き']:null)].filter(Boolean).map(([t,x,m])=>`<li><b>${esc(t)}</b>:${esc(x.art||'作者不明')} / ${licH(x.lic)} / <a href="${fileUrl(x.f)}">Wikimedia Commons</a>(${m})</li>`).join('')}</ul><p>レシピは現地の伝統的な作り方をもとに独自にまとめたものです。分量や時間は目安です。<a href="../credits.html">サイト内の画像の著作権表示一覧</a></p></section>
 </main>
 <footer><div class="wrap"><a href="../index.html">${SITE}</a> | <a href="../glossary.html">食材・スパイス辞典</a> | <a href="../credits.html">画像の著作権表示</a> | 世界各地の料理${D.length}皿を、本格レシピと歴史で紹介しています。</div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+document.querySelectorAll('.sh-ig').forEach(b=>b.addEventListener('click',async()=>{
+  const url=b.dataset.url,t=document.getElementById('toast');
+  const say=m=>{t.textContent=m;t.classList.add('on');clearTimeout(say.k);say.k=setTimeout(()=>t.classList.remove('on'),3500)};
+  if(navigator.share){try{await navigator.share({title:b.dataset.title,url});return}catch(e){if(e.name==='AbortError')return}}
+  try{await navigator.clipboard.writeText(url);say('リンクをコピーしました。インスタのストーリーズやプロフィールに貼り付けてください')}
+  catch(e){prompt('このリンクをコピーして、インスタに貼り付けてください',url)}
+}));
+</script>
 </body>
 </html>`;
   fs.writeFileSync(path.join(OUT,'dishes',`${d.id}.html`),html);
