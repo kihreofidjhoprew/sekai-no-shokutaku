@@ -57,6 +57,7 @@ for fp in files:
         m=img_ok(p,s)
         if m:E.append(m)
     used=[x[k]['f'] for k in ('photo','hist','inl1','inl2')]
+    if x.get('p') and not (isinstance(x.get('pw'),str) and len(x['pw'])>=30):E.append('毒のある料理(p)には注意書き pw(30字以上)が必要')
     if len(set(used))<4:E.append('同じ写真を2回使っている')
     if E:errs+=[f'{fp}: '+e for e in E];continue
     ids.add(i);names.add(x['n']);new.append(x)
@@ -67,6 +68,7 @@ if dry:sys.exit()
 for x in new:
     i=x['id']
     d={k:x[k] for k in ('id','n','c','r','sb','g','s','d','i','tm','sv','h','ing','bg')}
+    if x.get('p'):d['p']=1;d['pw']=x['pw']
     d.update(b='#e9c98d',t=[],v='bowl',vc='#f3efe6',ad=x.get('ad',today),no=max(e.get('no',0) for e in data['D'])+1)
     data['D'].append(d)
     data['CR'].append({'id':i,**{k:x['photo'][k] for k in ('f','lic','art')}})

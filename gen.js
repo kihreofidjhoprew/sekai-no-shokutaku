@@ -7,6 +7,7 @@ const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const jsonld=o=>`<script type="application/ld+json">${JSON.stringify(o).replace(/</g,'\\u003c')}</script>`;
 const abs=p=>BASE?BASE+'/'+p:'';
 const spice=s=>s?`<span class="pep" role="img" aria-label="辛さ${s}">${'🌶️'.repeat(s)}</span>`:'';
+const tox=d=>d.p?`<span class="tox" role="img" aria-label="毒あり" title="毒あり・下ごしらえに注意">☠️</span>`:'';
 const MAN=new Set(fs.existsSync(path.join(__dirname,'imgs.json'))?JSON.parse(fs.readFileSync(path.join(__dirname,'imgs.json'),'utf8')):[]);
 const SLK=JSON.parse(fs.readFileSync(path.join(__dirname,'slides.json'),'utf8'));
 const IMGREF=process.argv[3]?true:false;
@@ -36,7 +37,8 @@ for(const sub of ['inl','gl'])if(HAS(sub)){fs.mkdirSync(path.join(OUT,'img',sub)
 if(HAS('hist')){fs.mkdirSync(path.join(OUT,'img','hist'),{recursive:true});for(const f of fs.readdirSync(path.join(__dirname,'img','hist')))fs.copyFileSync(path.join(__dirname,'img','hist',f),path.join(OUT,'img','hist',f))}
 
 /* ---------- 料理ページ ---------- */
-const css=`:root{color-scheme:light dark;--bg:light-dark(#fff,#17110e);--ink:light-dark(#1c1410,#f4ece4);--mute:light-dark(#6b5d55,#b5a69b);--red:light-dark(#c8321f,#8f2216);--sun:light-dark(#f2b632,#d39a1c);--card:light-dark(#fbf7f2,#221a16);--line:light-dark(#ece3da,#3a2e27)}
+const css=`.tox{margin-left:4px}.toxw{margin:28px 0;padding:16px 20px;border:2px solid #b3261e;border-radius:16px;background:light-dark(#fdecea,#3a1513)}.toxw b{color:light-dark(#b3261e,#ff8a80);font-size:18px}.toxw p{margin:8px 0 0;line-height:1.9}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17110e);--ink:light-dark(#1c1410,#f4ece4);--mute:light-dark(#6b5d55,#b5a69b);--red:light-dark(#c8321f,#8f2216);--sun:light-dark(#f2b632,#d39a1c);--card:light-dark(#fbf7f2,#221a16);--line:light-dark(#ece3da,#3a2e27)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Zen Kaku Gothic New",system-ui,sans-serif;overflow-x:clip}
 a{color:inherit}h1,h2,.logo{font-family:"Dela Gothic One",sans-serif;font-weight:400;line-height:1.15;text-wrap:balance;margin:0}
@@ -119,10 +121,11 @@ ${jsonld(crumbs)}
 <div class="where"><span class="flags">${flagH(d.id,"../")}</span>${esc(d.c)}・${esc(REG[d.r][0])}</div>
 <h1>${esc(d.n)}の作り方</h1>
 <p>${esc(d.d)}</p>
-<ul class="facts"><li>${esc(d.sv)}</li><li>調理 ${esc(d.tm)}</li>${d.s?`<li class="chili">${spice(d.s)}</li>`:''}</ul>
+<ul class="facts"><li>${esc(d.sv)}</li><li>調理 ${esc(d.tm)}</li>${d.s||d.p?`<li class="chili">${spice(d.s)}${tox(d)}</li>`:''}</ul>
 </div>
 </div>
 <section class="hist"><h2>${esc(d.n)}の歴史と背景</h2><div class="story">${H[d.id]&&HAS('hist',d.id+'.jpg')?`<figure><img src="${DU('hist/'+d.id+'.jpg')}" alt="${esc(H[d.id].cap)}" width="960" height="540" loading="lazy"><figcaption>${esc(H[d.id].cap)}</figcaption></figure>`:''}<div class="tale">${d.bg.split(/\n\n/).map((t,k)=>`<p>${esc(t)}</p>`+(k<2?inlFig(d.id,k+1,'../'):'')).join('')}</div></div></section>
+${d.p&&d.pw?`<aside class="toxw" role="note"><b>☠️ 毒に注意</b><p>${esc(d.pw)}</p></aside>`:''}
 <div class="cols">
 <section><h2>材料(${esc(d.sv)})</h2><table class="ing">${ingRows}</table></section>
 <section><h2>作り方</h2><ol class="steps">${d.h.map(t=>`<li>${esc(t)}</li>`).join('')}</ol></section>
@@ -147,7 +150,7 @@ ${BASE?`<a href="https://social-plugins.line.me/lineit/share?url=${shareUrl}">LI
 let s=fs.readFileSync(path.join(__dirname,'index.src.html'),'utf8');
 const R=(a,b)=>{if(!s.includes(a))throw new Error('missing: '+a.slice(0,60));s=s.replace(a,b)};
 {const J=o=>JSON.stringify(o).replace(/</g,'\\u003c');
- const keys=['id','n','c','r','s','d','i','b','t','v','vc','sb','g','ad','no'];
+ const keys=['id','n','c','r','s','d','i','b','t','v','vc','sb','g','ad','no','p'];
  const rc=Object.fromEntries(D.map(d=>[d.id,{sv:d.sv,tm:d.tm,ing:d.ing,h:d.h}]));
  const n0=s.length;
  s=s.replace(/const RC=\{[\s\S]*?\};\n/,()=>'const RC='+J(rc)+';\n');
@@ -173,7 +176,7 @@ ${BASE?`<meta property="og:url" content="${abs('')}">
 <meta name="twitter:card" content="summary_large_image">
 ${jsonld(site)}
 ${jsonld(itemList)}`);
-const cardTpl=d=>`<a class="card" href="dishes/${d.id}.html" data-id="${d.id}"><div class="pic"><img src="img/${d.id}.jpg" alt="${esc(d.n)}の写真" loading="lazy" width="600" height="600"></div><h3>${esc(d.n)}</h3><div class="meta"><span>${flagH(d.id,"")}${esc(d.c)}</span><span class="chili">${spice(d.s)}</span></div><div class="meta"><span>調理 ${esc(d.tm)}</span></div><p>${esc(d.d)}</p></a>`;
+const cardTpl=d=>`<a class="card" href="dishes/${d.id}.html" data-id="${d.id}"><div class="pic"><img src="img/${d.id}.jpg" alt="${esc(d.n)}の写真" loading="lazy" width="600" height="600"></div><h3>${esc(d.n)}</h3><div class="meta"><span>${flagH(d.id,"")}${esc(d.c)}</span><span class="chili">${spice(d.s)}${tox(d)}</span></div><div class="meta"><span>調理 ${esc(d.tm)}</span></div><p>${esc(d.d)}</p></a>`;
 R('<div class="grid" id="grid"></div>',`<div class="grid" id="grid">${D.map(cardTpl).join('')}</div>`);
 R('`<button class="card" type="button" data-id="${d.id}">','`<a class="card" href="dishes/${d.id}.html" data-id="${d.id}">');
 R('<p>${d.d}</p></button>`','<p>${d.d}</p></a>`');

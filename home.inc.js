@@ -14,7 +14,7 @@ document.getElementById('gn').innerHTML=GEN.map(([k,l,p])=>`<button type="button
 document.getElementById('ar6').innerHTML=Object.entries(REG).map(([k,v])=>{const ds=D.filter(d=>d.r===k),cs=[...new Set(ds.flatMap(d=>(FLG[d.id]||[]).map(x=>x[1])))];return`<button type="button" class="rc" data-r="${k}"><div class="rp"><img src="img/${RIMG[k]}.jpg" alt="" loading="lazy" width="500" height="500"><b>${v[0]}</b></div><div class="rt"><span>${cs.length}か国・${ds.length}皿</span><small>${cs.slice(0,5).join('、')}${cs.length>5?' ほか':''}</small></div></button>`}).join('');
 const row=(d,i,x)=>`<li><a href="dishes/${d.id}.html" data-id="${d.id}"><span class="no">${i+1}</span><img src="img/${d.id}.jpg" alt="" loading="lazy" width="120" height="120"><span class="rn"><b>${d.n}</b><small>${fl(d)}${d.c}</small></span><span class="rx">${x(d)}</span></a></li>`;
 const hot=[...D].sort((a,b)=>b.s-a.s||D.indexOf(a)-D.indexOf(b)).slice(0,5);
-document.getElementById('rkHot').innerHTML=hot.map((d,i)=>row(d,i,d=>`<span class="chili">${spice(d.s)}</span>`)).join('');
+document.getElementById('rkHot').innerHTML=hot.map((d,i)=>row(d,i,d=>`<span class="chili">${spice(d.s)}${tox(d)}</span>`)).join('');
 const q=D.filter(d=>d.tm==='約30分').slice(0,5);
 document.getElementById('rkQuick').innerHTML=q.map((d,i)=>row(d,i,d=>d.tm)).join('');
 document.getElementById('nw').innerHTML=[...D].sort((x,y)=>(y.no||0)-(x.no||0)).slice(0,6).map(d=>`<a class="nc" href="dishes/${d.id}.html" data-id="${d.id}">${img(d,240)}<span><span class="rg2">${REG[d.r][0]}・${d.c}</span><b>${d.n}</b><small>${d.d}</small></span></a>`).join('');

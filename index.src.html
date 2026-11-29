@@ -52,7 +52,7 @@ h2{font-size:clamp(28px,3.6vw,38px)}
 .card img,.dlg .pic img,.today .photo{width:100%;height:100%;object-fit:cover;display:block}
 .card h3{font-size:20px;margin-top:6px}
 .meta{display:flex;justify-content:space-between;gap:8px;color:var(--mute);font-size:14px}
-.chili{color:var(--red);letter-spacing:1px;white-space:nowrap}.pep{letter-spacing:0;font-family:'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',sans-serif}
+.chili{color:var(--red);letter-spacing:1px;white-space:nowrap}.tox{margin-left:4px;font-family:'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',sans-serif}.pep{letter-spacing:0;font-family:'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',sans-serif}
 :root[data-theme=dark] .chili{color:#ff7a5c}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) .chili{color:#ff7a5c}}
 .card p{margin:0;font-size:14px;color:var(--mute);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
@@ -294,6 +294,7 @@ const CR=[{"id": "pho", "f": "Bowl_of_Meatball_pho.jpg", "lic": "CC BY 4.0", "ar
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 document.getElementById('credList').innerHTML=CR.map(c=>{const d=D.find(x=>x.id===c.id);return`<li>${d?d.n:''}:<a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(c.f)}">${esc(c.f.replace(/_/g,' '))}</a> / ${esc(c.art||'作者不明')} / ${esc(c.lic)}(正方形に切り抜き)</li>`}).join('');
 const spice=s=>s?`<span class="pep" role="img" aria-label="辛さ${s}">${'🌶️'.repeat(s)}</span>`:'';
+const tox=d=>d.p?`<span class="tox" role="img" aria-label="毒あり" title="毒あり・下ごしらえに注意">☠️</span>`:'';
 const where=d=>`${d.c}・${REG[d.r][0]}`;
 
 /* hero table */
@@ -316,7 +317,7 @@ function list(){
 function render(){
   const L=list();
   count.textContent=query?`「${query}」で ${L.length}皿`:`${L.length}皿`;
-  grid.innerHTML=L.length?L.map(d=>`<button class="card" type="button" data-id="${d.id}"><div class="pic">${svg(d)}</div><h3>${d.n}</h3><div class="meta"><span>${d.c}</span><span class="chili">${spice(d.s)}</span></div><div class="meta"><span>調理 ${d.tm}</span></div><p>${d.d}</p></button>`).join(''):`<div class="empty">該当する料理が見つかりませんでした。別の言葉で探してみてください。</div>`;
+  grid.innerHTML=L.length?L.map(d=>`<button class="card" type="button" data-id="${d.id}"><div class="pic">${svg(d)}</div><h3>${d.n}</h3><div class="meta"><span>${d.c}</span><span class="chili">${spice(d.s)}${tox(d)}</span></div><div class="meta"><span>調理 ${d.tm}</span></div><p>${d.d}</p></button>`).join(''):`<div class="empty">該当する料理が見つかりませんでした。別の言葉で探してみてください。</div>`;
 }
 tabs.addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;region=b.dataset.r;renderTabs();render()});
 grid.addEventListener('click',e=>{const b=e.target.closest('.card');if(b)open(b.dataset.id)});
@@ -330,7 +331,7 @@ const $=id=>document.getElementById(id);
 function open(id){
   const d=D.find(x=>x.id===id);if(!d)return;cur=d;
   $('dPic').innerHTML=svg(d);
-  $('dWhere').textContent=where(d);$('dName').textContent=d.n;$('dSpice').innerHTML=spice(d.s);$('dDesc').textContent=d.d;
+  $('dWhere').textContent=where(d);$('dName').textContent=d.n;$('dSpice').innerHTML=spice(d.s)+tox(d);$('dDesc').textContent=d.d;
   $('dSv').textContent=d.sv;$('dIng').innerHTML=d.ing.map(x=>Array.isArray(x)?`<tr><td>${x[0]}</td><td>${x[1]}</td></tr>`:`<tr class="grp"><th colspan="2">${x}</th></tr>`).join('');
   $('dTime').textContent='目安 '+d.tm;$('dSteps').innerHTML=d.h.map(x=>`<li>${x}</li>`).join('');$('dBg').textContent=d.bg;$('dlg').scrollTop=0;
   if(!dlg.open){try{dlg.showModal()}catch(err){dlg.setAttribute('open','')}}
@@ -347,7 +348,7 @@ dlg.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='A
 /* today */
 let td=D[(new Date().getDate()*7)%D.length];
 function renderToday(){
-  $('tdPic').innerHTML=svg(td);$('tdName').textContent=td.n;$('tdWhere').textContent=[where(td),td.s?'🌶️'.repeat(td.s):'','調理 '+td.tm].filter(Boolean).join(' / ');
+  $('tdPic').innerHTML=svg(td);$('tdName').textContent=td.n;$('tdWhere').textContent=[where(td),(td.s?'🌶️'.repeat(td.s):'')+(td.p?'☠️':''),'調理 '+td.tm].filter(Boolean).join(' / ');
   $('tdDesc').textContent=td.d;$('tdBg').textContent=td.bg;$('tdIng').innerHTML=td.i.map(x=>`<li>${x}</li>`).join('');
 }
 $('tdNext').onclick=()=>{let n;do{n=D[Math.floor(Math.random()*D.length)]}while(n===td);td=n;renderToday()};
