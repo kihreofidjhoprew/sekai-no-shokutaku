@@ -1,12 +1,12 @@
 {
- "brisket": ["Texas brisket", "Lockhart Texas barbecue", "Barbecue smoker pit Texas", "Brisket sliced smoke ring"],
- "buttertart": ["Butter tarts", "Kawartha Lakes Ontario", "Butter tart Ontario", "Maple syrup Canada"],
- "samsa": ["Samsa Uzbekistan", "Tandoor samsa", "Chorsu Bazaar", "Registan Samarkand"],
- "mofongo": ["Mofongo", "Pilón mortar plantain", "Old San Juan", "Green plantains"],
- "saltena": ["Salteña Bolivia", "La Paz Bolivia", "Salteñas", "Mercado Bolivia"],
- "masgouf": ["Masgouf", "Abu Nuwas Street Baghdad", "Tigris Baghdad", "Carp grilled fire Iraq"],
- "rolex": ["Rolex Uganda", "Chapati Uganda", "Kampala street", "Rolex chapati egg"],
- "larb": ["Larb", "Luang Prabang", "Laap Laos", "Sticky rice basket Laos"],
- "svickova": ["Svíčková", "Svíčková na smetaně", "Prague Old Town", "Knedlíky"],
- "buuz": ["Buuz", "Tsagaan Sar", "Ulaanbaatar", "Mongolian steppe ger"]
+ "mapotofu": ["Mapo tofu", "Chengdu Sichuan old street", "Sichuan pepper", "Doubanjiang"],
+ "nakjibokkeum": ["Nakji-bokkeum", "Mugyo-dong Seoul", "Gochugaru", "Long arm octopus market Korea"],
+ "somtam": ["Som tam", "Isan Thailand rice fields", "Papaya salad mortar", "Bird's eye chili"],
+ "vindaloo": ["Vindaloo", "Old Goa church", "Kashmiri chili dried", "Goan pork vindaloo"],
+ "emadatshi": ["Ema datshi", "Thimphu Bhutan", "Chillies drying Bhutan roof", "Bhutanese food rice"],
+ "hotchicken": ["Nashville hot chicken", "Broadway Nashville", "Hot chicken Nashville white bread pickles", "Cayenne pepper"],
+ "aguachile": ["Aguachile", "Mazatlán Sinaloa", "Chile serrano", "Aguachile camarón"],
+ "rocoto": ["Rocoto relleno", "Arequipa Plaza de Armas", "Rocoto pepper", "Picantería Arequipa"],
+ "peppersoup": ["Pepper soup Nigeria", "Lagos market", "Scotch bonnet peppers", "Goat meat pepper soup"],
+ "lablabi": ["Lablabi", "Tunis medina", "Harissa", "Chickpeas"]
 }
