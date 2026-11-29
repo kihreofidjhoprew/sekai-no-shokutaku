@@ -220,7 +220,8 @@ R("const setH=","const FD="+JSON.stringify(FD())+";\nconst FLG="+JSON.stringify(
 R('.steps{','.flag{height:16px;width:auto;border-radius:2px;margin-right:6px;vertical-align:-3px;box-shadow:0 0 0 1px rgba(0,0,0,.12)}#dWhere .flag,#tdWhere .flag{height:22px;vertical-align:-5px}\n.steps{');
 R('.card img,.dlg .pic img','.card .pic img,.dlg .pic img');
 R('<a href="#top">ページの先頭へ</a>','<a href="credits.html">画像の著作権表示</a> <a href="#top">ページの先頭へ</a>');
-R('<details class="credits" id="credits"><summary>写真のクレジットとライセンス</summary>','<p class="note"><a href="credits.html">サイト内のすべての画像の著作権表示・ライセンス一覧はこちら</a></p>\n    <details class="credits" id="credits"><summary>料理写真のクレジットとライセンス</summary>');
+R('<details class="credits" id="credits"><summary>写真のクレジットとライセンス</summary><ol id="credList"></ol></details>','<p class="note" id="credits">このサイトの写真は Wikimedia Commons などのクリエイティブ・コモンズ・ライセンスの画像を使用しています。<a href="credits.html">サイト内のすべての画像の著作権表示・ライセンス一覧はこちら</a></p>');
+R("document.getElementById('credList').innerHTML=","if(document.getElementById('credList'))document.getElementById('credList').innerHTML=");
 R('<div id="tdPic"></div>','<div><div id="tdPic"></div><p class="cr" id="tdCr"></p></div>');
 R("$('dPic').innerHTML=svg(d);","$('dPic').innerHTML=svg(d)+crH(d);");
 R("$('tdPic').innerHTML=svg(td);","$('tdPic').innerHTML=svg(td);$('tdCr').innerHTML=crH(td);");
