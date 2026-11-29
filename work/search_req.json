@@ -1,4 +1,22 @@
 {
- "pondu": ["Pondu", "Saka-saka", "Cassava leaves", "Kinshasa market"],
- "rhubarb2": ["Rhubarb plant", "Forced rhubarb shed candlelight", "Rheum rhabarbarum leaves", "Wakefield cathedral"]
+ "bastilla": ["Pastilla Moroccan", "Fes medina", "Warqa pastry"],
+ "brik": ["Brik tunisien", "Sidi Bou Said", "Malsouka feuille de brick"],
+ "fulmedames": ["Ful medames", "Khan el-Khalili Cairo", "Fava beans cart Egypt"],
+ "bazeen": ["Bazeen Libya", "Tripoli Libya old city", "Libyan food"],
+ "thieboudienne": ["Thieboudienne", "Saint-Louis Senegal", "Pirogues Senegal fishing"],
+ "mafe": ["Maafe", "Bamako market", "Peanuts groundnuts Mali"],
+ "suya": ["Suya Nigeria", "Kano Nigeria", "Yaji spice"],
+ "kelewele": ["Kelewele", "Accra Makola market", "Ripe plantains"],
+ "waakye": ["Waakye", "Accra street food", "Sorghum leaves waakye"],
+ "attieke": ["Attiéké", "Abidjan Plateau", "Cassava grated Ivory Coast"],
+ "alloco": ["Alloco", "Grand-Bassam", "Fried plantain street Ivory Coast"],
+ "cachupa": ["Cachupa", "Mindelo Cape Verde", "Cape Verde corn beans"],
+ "to": ["Tô Burkina Faso", "Ouagadougou", "Millet field Burkina"],
+ "pouletdg": ["Poulet DG", "Douala Cameroon", "Plantain Cameroon market"],
+ "chikwangue": ["Chikwangue", "Kwanga cassava", "Brazzaville"],
+ "nyamachoma": ["Nyama choma", "Nairobi skyline", "Kachumbari"],
+ "pilau": ["Pilau Zanzibar", "Stone Town Zanzibar", "Zanzibar spices"],
+ "mandazi": ["Mandazi", "Mombasa Old Town", "Chai Kenya"],
+ "urojo": ["Urojo Zanzibar mix", "Forodhani Gardens", "Zanzibar food market night"],
+ "matoke": ["Matoke", "Matooke bananas bicycle", "Uganda banana plantation"]
 }
