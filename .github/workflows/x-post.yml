@@ -12,6 +12,10 @@ on:
         description: test(下書きで確認)または daily
         required: true
         default: test
+      dish:
+        description: testで使う料理のid(空なら最新)
+        required: false
+        default: ""
 
 concurrency:
   group: x-post
@@ -31,7 +35,7 @@ jobs:
       - name: 予約する
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
-        run: python3 tools/buffer_post.py ${{ github.event.inputs.mode || 'daily' }}
+        run: python3 tools/buffer_post.py ${{ github.event.inputs.mode || 'daily' }} ${{ github.event.inputs.dish }}
       - name: 記録を保存
         run: |
           git config user.name "github-actions"

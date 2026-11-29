@@ -46,18 +46,37 @@ def flag(code):
 def wlen(s):  # X の文字数(全角は2、URLは23として数える)
     return sum(1 if ord(ch) < 0x1100 else 2 for ch in s)
 
+import random
+HOOKS = [
+    "今日の世界の一皿は、{c}から。",
+    "{c}の食卓をのぞいてみると、こんな一皿が。",
+    "{c}の人にとっての「ふるさとの味」がこちら。",
+]
+def first_sentence(t):
+    s = t.split("。")[0]
+    return s + "。" if s else t
+
 def text_for(d, flags):
     fl = flag(flags.get(d["id"], [["", ""]])[0][0])
+    country = d["c"].split("(")[0].split("・")[0]
+    marks = ("🌶️" * d.get("s", 0)) + ("☠️" if d.get("p") else "")
+    hook = d.get("x") or random.Random(d["id"]).choice(HOOKS).format(c=country)
+    if not d.get("x"):
+        if d.get("p"): hook = "⚠️下ごしらえを間違えると毒になる!? " + hook
+        elif d.get("s", 0) >= 3: hook = "🔥汗が噴き出す激辛注意。" + hook
     url = f"{SITE}/{d['id']}.html"
-    head = f"{fl} {d['n']}({d['c']})\n\n"
-    tail = f"\n\n#世界の料理 #世界の食卓図鑑\n"
-    body = d["d"]
-    budget = 280 - 23 - wlen(head) - wlen(tail) - 4
-    while wlen(body) > budget:
-        body = body[:-2]
-    if body != d["d"]:
-        body = body.rstrip("、。 ") + "…"
-    return head + body + tail + url
+    tag = "#" + country.replace(" ", "") + "料理"
+    def build(h, extra):
+        return (f"{h}\n\n{fl} {d['n']} ― {d['c']}{(' ' + marks) if marks else ''}\n"
+                f"{extra}"
+                f"▶ 本格レシピと料理の歴史はこちら\n{url}\n\n#世界の料理 {tag}")
+    desc = "" if d.get("x") else first_sentence(d["d"]) + "\n"
+    t = build(hook, desc)
+    if wlen(t) - len(url) + 23 > 280:
+        t = build(hook, "")
+    while wlen(t) - len(url) + 23 > 280 and len(hook) > 10:
+        hook = hook[:-2]; t = build(hook.rstrip("、。") + "…", "")
+    return t
 
 def create(channel, text, image, due=None, draft=False):
     inp = {"text": text, "channelId": channel, "schedulingType": "automatic",
@@ -84,7 +103,8 @@ def main():
     ch = x_channel()
     now = datetime.datetime.now(JST)
     if mode == "test":
-        d = sorted(D, key=lambda x: -x.get("no", 0))[0]
+        tid = sys.argv[2] if len(sys.argv) > 2 else None
+        d = next(x for x in D if x["id"] == tid) if tid else sorted(D, key=lambda x: -x.get("no", 0))[0]
         t = text_for(d, flags)
         print(t, "\n文字数(X換算):", wlen(t) - len(f"{SITE}/{d['id']}.html") + 23)
         p = create(ch, t, f"{SITE}/{d['id']}.jpg", draft=True)
