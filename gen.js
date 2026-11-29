@@ -306,7 +306,6 @@ ${jsonld(glLd)}
 ${CATS.map(c=>{const gs=GL.filter(g=>g.c===c);return gs.length?`<section class="gsec" data-c="${c}"><h2 style="font-size:clamp(24px,3vw,30px);margin:8px 0 14px">${c}</h2><div class="ggrid">${gs.map(card).join('')}</div></section>`:''}).join('')}
 <p class="none" id="none" hidden>該当する食材が見つかりませんでした。</p>
 <dialog id="zoom" aria-label="写真の拡大表示"><button type="button" class="zx" aria-label="閉じる">×</button><img id="zimg" alt=""><p id="zcap"></p></dialog>
-<nav class="idx" aria-label="五十音順の索引"><h2 style="font-size:20px;margin:0 0 10px;width:100%">五十音順の索引</h2>${[...GL].sort((a,b)=>a.n.localeCompare(b.n,'ja')).map(g=>`<a href="#g-${g.id}">${esc(g.n)}</a>`).join('')}</nav>
 <p class="note">解説は、各料理のレシピに合わせて独自にまとめたものです。入手先は時期や地域によって変わります。</p>
 </main>
 <footer><div class="wrap"><a href="index.html">${SITE}</a> | <a href="credits.html">画像の著作権表示</a></div></footer>
