@@ -1,1 +1,287 @@
-[{"f": "Student_meal_in_belgium.jpg", "out": "img/inl/moulesfrites-2.jpg", "mode": "wide", "fx": 0.5, "fy": 0.5}]
+[
+ {
+  "f": "Chilli_crab-01.jpg",
+  "out": "img/chilicrab.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Singapore_Marina-Bay-at-night-01.jpg",
+  "out": "img/hist/chilicrab.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Singapore-Hawker_Centre-1973-74-WUS08221.jpg",
+  "out": "img/inl/chilicrab-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Mud_crab_2.jpg",
+  "out": "img/inl/chilicrab-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Bánh_xèo_(15826153307).jpg",
+  "out": "img/banhxeo.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Can_Tho,_Vietnam,_Floating_Market,_Boats.jpg",
+  "out": "img/hist/banhxeo.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Ho_Chi_Minh_City,_Nguyen_Hue_Street,_2020-01_CN-02.jpg",
+  "out": "img/inl/banhxeo-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "ဖက်ဖယ်ပင်.jpg",
+  "out": "img/inl/banhxeo-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Lahmacun.jpg",
+  "out": "img/lahmacun.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Şanlıurfa_skyline.jpg",
+  "out": "img/hist/lahmacun.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Şanlıurfa_Fırat_Nehri_Üstünde.jpg",
+  "out": "img/inl/lahmacun-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Detail_of_Door_in_Old_City_-_Gaziantep_(Antep)_-_Turkey_(5768978976)_(2).jpg",
+  "out": "img/inl/lahmacun-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Tajik_qurutob_with_meat.png",
+  "out": "img/qurutob.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Pamir_Mountains,_Lake_Yashikul_viewed_from_the_south_(August_2017).jpg",
+  "out": "img/hist/qurutob.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Qurut_(WLF).jpg",
+  "out": "img/inl/qurutob-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Avenues_in_Dushanbe_12.jpg",
+  "out": "img/inl/qurutob-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Flag_of_Tajikistan.svg",
+  "out": "img/flags/tj.png",
+  "mode": "flag"
+ },
+ {
+  "f": "Tortilla_Española.jpg",
+  "out": "img/tortilla.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Plaza_Mayor_de_Madrid_-_01.jpg",
+  "out": "img/hist/tortilla.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Aberásturi_-_Planta_de_patata_01.jpg",
+  "out": "img/inl/tortilla-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "(_Tapas_in_Spain,_Madrid_).jpg",
+  "out": "img/inl/tortilla-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Rghaif_(detalle).jpg",
+  "out": "img/msemen.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Medina_of_Fes,_Marocco.jpg",
+  "out": "img/hist/msemen.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Jemaa_el-Fnaa_Marrakech_at_sunset.jpg",
+  "out": "img/inl/msemen-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Mint_tea,_Marrakesh.jpg",
+  "out": "img/inl/msemen-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Buffalo_Wings_(6676460575).jpg",
+  "out": "img/buffalowings.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Autumnal_skyline_view_from_Erie_Basin_Marina,_Buffalo,_New_York,_October_2012.jpg",
+  "out": "img/hist/buffalowings.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "3Falls_Niagara.jpg",
+  "out": "img/inl/buffalowings-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Hot_sauce_shelves_in_Rouses_Market,_New_Orleans_January_2025.jpg",
+  "out": "img/inl/buffalowings-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Chiles_en_Nogada_estilo_Orizaba_01.jpg",
+  "out": "img/chilesennogada.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Catedral_de_Puebla_-_amaneciendo.jpg",
+  "out": "img/hist/chilesennogada.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Talavera_in_Puebla.jpg",
+  "out": "img/inl/chilesennogada-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Pomegranate_(opened).jpg",
+  "out": "img/inl/chilesennogada-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Moqueca.jpg",
+  "out": "img/moqueca.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Largo_do_Pelourinho_Salvador_2019-9754_(cropped).jpg",
+  "out": "img/hist/moqueca.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Dendê_oil.jpg",
+  "out": "img/inl/moqueca-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Praia_do_Flamengo,_Salvador_-_Rafael_Defavari.jpg",
+  "out": "img/inl/moqueca-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Whitebait_Fritter.JPG",
+  "out": "img/whitebait.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Hokitika_River_in_Hokitika,_West_Coast,_New_Zealand.jpg",
+  "out": "img/hist/whitebait.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Ōkārito_+_Whitebaiting_•_Nimmo_•_MRD_13.jpg",
+  "out": "img/inl/whitebait-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Ōkārito_+_Whitebaiting_•_Nimmo_•_MRD_17.jpg",
+  "out": "img/inl/whitebait-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ }
+]
