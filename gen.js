@@ -283,7 +283,7 @@ ${BASE?`<link rel="canonical" href="${abs('glossary.html')}">`:''}
 ${jsonld(glLd)}
 <style>
 .ghero{padding:28px 0 8px}.ghero h1{font-size:clamp(32px,5vw,48px);margin:0 0 10px}
-.tools{position:sticky;top:0;z-index:2;background:var(--bg);padding:12px 0;border-bottom:1px solid var(--line);margin-bottom:20px}
+.tools{padding:12px 0;border-bottom:1px solid var(--line);margin-bottom:20px}
 .tools input{width:100%;max-width:520px;height:48px;border-radius:999px;border:2px solid var(--line);padding:0 20px;font:inherit;font-size:16px;background:var(--card);color:var(--ink)}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.chips button{min-height:40px;padding:0 14px;border-radius:999px;border:2px solid var(--line);background:transparent;color:inherit;font:inherit;font-size:14px;cursor:pointer}.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .idx{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:14px;margin:0 0 24px}.idx a{color:var(--mute)}
@@ -303,10 +303,10 @@ ${jsonld(glLd)}
 <main class="wrap">
 <div class="ghero"><h1>食材・スパイス辞典</h1><p>レシピに出てくる、日本ではなじみの薄い食材やスパイス${GL.length}種を解説しています。どんな味や香りか、日本ではどこで手に入るか、手に入らないときに何で代用するか、そしてどの料理に使うかがわかります。</p></div>
 <div class="tools"><input id="q" type="search" placeholder="食材名・料理名・国名で探す(例:唐辛子、モロッコ)" aria-label="食材を検索"><div class="chips" id="chips"><button type="button" data-c="" aria-pressed="true">すべて</button>${CATS.map(c=>`<button type="button" data-c="${c}" aria-pressed="false">${c}</button>`).join('')}</div></div>
-<nav class="idx" aria-label="五十音順の索引">${[...GL].sort((a,b)=>a.n.localeCompare(b.n,'ja')).map(g=>`<a href="#g-${g.id}">${esc(g.n)}</a>`).join('')}</nav>
 ${CATS.map(c=>{const gs=GL.filter(g=>g.c===c);return gs.length?`<section class="gsec" data-c="${c}"><h2 style="font-size:clamp(24px,3vw,30px);margin:8px 0 14px">${c}</h2><div class="ggrid">${gs.map(card).join('')}</div></section>`:''}).join('')}
 <p class="none" id="none" hidden>該当する食材が見つかりませんでした。</p>
 <dialog id="zoom" aria-label="写真の拡大表示"><button type="button" class="zx" aria-label="閉じる">×</button><img id="zimg" alt=""><p id="zcap"></p></dialog>
+<nav class="idx" aria-label="五十音順の索引"><h2 style="font-size:20px;margin:0 0 10px;width:100%">五十音順の索引</h2>${[...GL].sort((a,b)=>a.n.localeCompare(b.n,'ja')).map(g=>`<a href="#g-${g.id}">${esc(g.n)}</a>`).join('')}</nav>
 <p class="note">解説は、各料理のレシピに合わせて独自にまとめたものです。入手先は時期や地域によって変わります。</p>
 </main>
 <footer><div class="wrap"><a href="index.html">${SITE}</a> | <a href="credits.html">画像の著作権表示</a></div></footer>
