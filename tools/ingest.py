@@ -57,7 +57,7 @@ for fp in files:
         m=img_ok(p,s)
         if m:E.append(m)
     used=[x[k]['f'] for k in ('photo','hist','inl1','inl2')]
-    if x.get('x') and len(x['x'])>95:E.append('Xの投稿文 x は95字以内')
+    if x.get('x') and len(x['x'])>100:E.append('Xの投稿文 x は100字以内')
     if x.get('p') and not (isinstance(x.get('pw'),str) and len(x['pw'])>=30):E.append('毒のある料理(p)には注意書き pw(30字以上)が必要')
     if len(set(used))<4:E.append('同じ写真を2回使っている')
     if E:errs+=[f'{fp}: '+e for e in E];continue

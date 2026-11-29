@@ -69,7 +69,7 @@ def text_for(d, flags):
     def build(h, extra):
         return (f"{h}\n\n{d['n']} ― {d['c']}{(' ' + marks) if marks else ''}\n"
                 f"{extra}"
-                f"\n#世界の料理 {tag}")
+                f"\n{tag}")
     desc = "" if d.get("x") else first_sentence(d["d"]) + "\n"
     t = build(hook, desc)
     if wlen(t) > 280:
