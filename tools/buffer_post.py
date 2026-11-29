@@ -67,7 +67,7 @@ def text_for(d, flags):
     url = f"{SITE}/{d['id']}.html"
     tag = "#" + country.replace(" ", "") + "料理"
     def build(h, extra):
-        return (f"{h}\n\n{fl} {d['n']} ― {d['c']}{(' ' + marks) if marks else ''}\n"
+        return (f"{h}\n\n{d['n']} ― {d['c']}{(' ' + marks) if marks else ''}\n"
                 f"{extra}"
                 f"▶ 本格レシピと料理の歴史はこちら\n{url}\n\n#世界の料理 {tag}")
     desc = "" if d.get("x") else first_sentence(d["d"]) + "\n"
