@@ -1,102 +1,3415 @@
 {
- "t-0": {
-  "q": "Moussaka",
+ "brisket-0": {
+  "q": "Texas brisket",
   "c": [
    {
-    "f": "Мусака_од_компири.jpg",
-    "w": 4370,
-    "h": 6367,
-    "lic": "CC BY-SA 4.0",
-    "art": "Original: Cuklev",
-    "desc": "A traditional Macedonian potato-based moussaka"
-   },
-   {
-    "f": "Mousakas.jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY-SA 3.0",
-    "art": "Fotograf: Dieter Mueller (dino1948) Kamera: de:Nikon 885",
-    "desc": "Moussaka with aubergine"
-   },
-   {
-    "f": "Moussaka_ingredients.png",
-    "w": 1485,
-    "h": 1856,
-    "lic": "CC BY-SA 4.0",
-    "art": "GeoO",
-    "desc": "Moussaka ingredients. The visual was created on the basis of free images."
-   },
-   {
-    "f": "Meat_Moussaka_-_Kouzina,_Brighton_2023-11-24.jpg",
+    "f": "Smoked_Brisket_with_smoke_ring.jpg",
     "w": 4032,
     "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Johnsparks75",
+    "desc": "This image shows a perfectly smoked brisket with smoke ring."
+   },
+   {
+    "f": "Texas-style_Brisket_-smokering_(15720631008).jpg",
+    "w": 640,
+    "h": 640,
+    "lic": "CC BY 2.0",
+    "art": "Arnold Gatilao from Oakland, CA, USA",
+    "desc": "Texas-style Brisket #smokering"
+   },
+   {
+    "f": "Brisket_at_Stubb's_(4426216624).jpg",
+    "w": 800,
+    "h": 600,
+    "lic": "CC BY 2.0",
+    "art": "Ryan Snyder",
+    "desc": "Brisket at Stubb's"
+   },
+   {
+    "f": "Smitty's_Brisket_and_RC_Cola.jpg",
+    "w": 909,
+    "h": 1280,
+    "lic": "CC BY-SA 2.0",
+    "art": "Biskuit",
+    "desc": "Beef and sausage in Texas, RC Cola in background."
+   },
+   {
+    "f": "Smoked_brisket_in_Sydney.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Joditran",
+    "desc": "Smoked brisket from restaurant in Sydney"
+   },
+   {
+    "f": "Smoked_Brisket_Benedict_Special._This_brisket_is_my_-2_behind_Franklin_BBQ...and_the_biscuits._Did_I_mention_the_biscuits?_-OMFG_(16814395191).jpg",
+    "w": 640,
+    "h": 640,
+    "lic": "CC BY 2.0",
+    "art": "Arnold Gatilao from Oakland, CA, USA",
+    "desc": "Smoked Brisket Benedict Special. This brisket is my #2 behind Franklin BBQ...and the biscuits. Did I mention the biscuits? #OMFG"
+   },
+   {
+    "f": "Sausage,_brisket_and_sides_from_Black's_Barbecue.jpg",
+    "w": 2592,
+    "h": 1936,
+    "lic": "CC BY 2.0",
+    "art": "Heather Cowper",
+    "desc": "Plate of sausage, briskets and sides from Black's Barbecue in Lockhart, Texas."
+   },
+   {
+    "f": "Briskets_and_ribs_at_Black's_Barbecue.jpg",
+    "w": 3248,
+    "h": 2160,
+    "lic": "CC BY 2.0",
+    "art": "Heather Cowper",
+    "desc": "Briskets and ribs being prepared at Black's Barbecue in Lockhart, Texas in 2012."
+   },
+   {
+    "f": "Brisket_and_hot_guts_from_Southside_Market.jpg",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 2.0",
+    "art": "Kent Wang",
+    "desc": "Brisket and hot guts sausage from Southside Market in Elgin, Texas."
+   },
+   {
+    "f": "Vegan_Nom_Smoked_Brisket_Taco_(9729977741).jpg",
+    "w": 2287,
+    "h": 2286,
+    "lic": "CC BY 2.0",
+    "art": "Stephanie from Austin TX",
+    "desc": "Vegan Nom Smoked Brisket Taco"
+   },
+   {
+    "f": "Smoked_brisket,_white_bread,_horseradish,_slaw,_(15452301364).jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY 2.0",
+    "art": "T.Tseng",
+    "desc": "Rose's Luxury, Washington DC"
+   },
+   {
+    "f": "Smoked_brisket,_white_bread,_horseradish,_slaw,_(15888843867).jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY 2.0",
+    "art": "T.Tseng",
+    "desc": "Rose's Luxury, Washington DC"
+   }
+  ]
+ },
+ "brisket-1": {
+  "q": "Lockhart Texas barbecue",
+  "c": [
+   {
+    "f": "Black's_Barbecue,_Lockhart,_Texas.jpg",
+    "w": 3248,
+    "h": 2160,
+    "lic": "CC BY 2.0",
+    "art": "Heather Cowper",
+    "desc": "Exterior of Black's Barbecue in Lockhart, Texas."
+   },
+   {
+    "f": "Lockhart,_Texas_BBQ_and_Big_Red_at_Kreuz.jpg",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC BY-SA 2.0",
+    "art": "Biskuit",
+    "desc": ""
+   },
+   {
+    "f": "Kreuz_market,_lockhart_texas_www.kreuzmarket.com_-_panoramio.jpg",
+    "w": 3968,
+    "h": 1504,
+    "lic": "CC BY 3.0",
+    "art": "Dameon Hudson",
+    "desc": "kreuz market, lockhart texas www.kreuzmarket.com"
+   },
+   {
+    "f": "Black's_Barbecue_sauces.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY 2.0",
+    "art": "T.Tseng",
+    "desc": "Bottled sauces from Black's Barbecue in Lockhart, Texas."
+   },
+   {
+    "f": "Barbecue_plate_at_Black's_Barbecue.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY 2.0",
+    "art": "T.Tseng",
+    "desc": "Plate of brisket, beef rib, pork ribs, pickles, onions and coleslaw. At Black's Barbecue in Lockhart, Texas."
+   },
+   {
+    "f": "Barbs_B_Q_Storefront_Lockhart_Texas_2025.jpg",
+    "w": 2000,
+    "h": 3000,
+    "lic": "CC BY 4.0",
+    "art": "Larry D. Moore",
+    "desc": "Barbs B Q restaurant storefront in Lockhart, Texas, United States is in the former First National Bank of Lockhart building. Built in 1888, the building was lis"
+   },
+   {
+    "f": "Adams_Gym_Exterior_Lockhart_Texas_2018.jpg",
+    "w": 4196,
+    "h": 2360,
+    "lic": "CC BY 4.0",
+    "art": "Larry D. Moore",
+    "desc": "Adams Gym in Lockhart, Texas, United States. The Works Progress Administration built the gym in 1940."
+   },
+   {
+    "f": "Sausages_from_Black's_Barbecue.jpg",
+    "w": 3248,
+    "h": 2160,
+    "lic": "CC BY 2.0",
+    "art": "Heather Cowper",
+    "desc": "Sausage links at Black's Barbecue in Lockhart, Texas."
+   },
+   {
+    "f": "Black's_Barbecue.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY 2.0",
+    "art": "T.Tseng",
+    "desc": "Black's Barbecue in Lockhart, Texas."
+   },
+   {
+    "f": "Caldwell_County_Courthouse_Lockhart.JPG",
+    "w": 1770,
+    "h": 2362,
+    "lic": "CC BY-SA 3.0",
+    "art": "Liveon001 ©Travis Witt",
+    "desc": "Caldwell County Courthouse at Lockhart"
+   },
+   {
+    "f": "Lockhart_House_house.jpg",
+    "w": 4870,
+    "h": 3217,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jim Evans",
+    "desc": "The first portion of this Queen Anne house was built before 1889 as a one-story cottage. About 1894, during the ownership of William B. Lockhart (1860-1923), it"
+   },
+   {
+    "f": "Briskets_and_ribs_at_Black's_Barbecue.jpg",
+    "w": 3248,
+    "h": 2160,
+    "lic": "CC BY 2.0",
+    "art": "Heather Cowper",
+    "desc": "Briskets and ribs being prepared at Black's Barbecue in Lockhart, Texas in 2012."
+   }
+  ]
+ },
+ "brisket-2": {
+  "q": "Barbecue smoker pit Texas",
+  "c": []
+ },
+ "brisket-3": {
+  "q": "Brisket sliced smoke ring",
+  "c": []
+ },
+ "buttertart-0": {
+  "q": "Butter tarts",
+  "c": [
+   {
+    "f": "Pecan_butter_tart,_May_2011.jpg",
+    "w": 612,
+    "h": 612,
+    "lic": "CC BY-SA 2.0",
+    "art": "Hisakazu Watanabe",
+    "desc": "Pecan butter tart."
+   },
+   {
+    "f": "Square_butter_tarts?_(13656235745).jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY 2.0",
+    "art": "Laurel L. Russwurm from Canada",
+    "desc": "Newfangled inventions"
+   },
+   {
+    "f": "Small_butter_tarts_(6231477570).jpg",
+    "w": 1000,
+    "h": 667,
+    "lic": "CC BY 2.0",
+    "art": "Didriks from Cambridge, MA, USA",
+    "desc": "Butter Tarts"
+   },
+   {
+    "f": "Butter_tarts_on_cutting_board(8293490785).jpg",
+    "w": 4592,
+    "h": 3448,
+    "lic": "CC BY 2.0",
+    "art": "Rob Campbell from Toronto, ON, Canada",
+    "desc": "butter tarts"
+   },
+   {
+    "f": "Butter_tarts_it's_a_Canadian_thing._(47104703864).jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 2.0",
+    "art": "Kaarina Dillabough",
+    "desc": "Butter tarts: it's a Canadian thing."
+   },
+   {
+    "f": "Butter_tart.JPG",
+    "w": 1562,
+    "h": 1360,
+    "lic": "CC BY-SA 3.0",
+    "art": "Stephanie Spencer",
+    "desc": ""
+   },
+   {
+    "f": "Cape_Breton_Bakers_Butter_Tarts.jpg",
+    "w": 1952,
+    "h": 3264,
+    "lic": "CC BY-SA 3.0",
+    "art": "Glen.wilkinson",
+    "desc": "Butter tarts baked by www.CapeBretonBakers.com"
+   },
+   {
+    "f": "Maple_whiskey_butter_tart_(6737833361).jpg",
+    "w": 1024,
+    "h": 765,
+    "lic": "CC BY-SA 2.0",
+    "art": "Jen Arrr",
+    "desc": "Hudson jones baking"
+   },
+   {
+    "f": "Saskatoon_Pie_and_Saskatoon_Butter_Tart_(9060879381).jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY 2.0",
+    "art": "Elsie Hui",
+    "desc": "Saskatoon berry treats from Saskatoon Farm www.elsiehui.com"
+   },
+   {
+    "f": "ButtertartS1360020.jpg",
+    "w": 2816,
+    "h": 1584,
+    "lic": "CC BY-SA 4.0",
+    "art": "Alex Lozupone",
+    "desc": "This picture was taken during the WMNA conference."
+   },
+   {
+    "f": "Maple_butter_sticky_toffee_pudding_(13949923067).jpg",
+    "w": 1024,
+    "h": 683,
+    "lic": "CC BY-SA 2.0",
+    "art": "Navjot Singh from London, Shanghai, United Kingdom",
+    "desc": "Maple butter sticky toffee pudding"
+   },
+   {
+    "f": "Maple_Butter_Tart.png",
+    "w": 3585,
+    "h": 2512,
+    "lic": "CC BY-SA 4.0",
+    "art": "Cnrowley",
+    "desc": "A maple butter tart topped with walnuts served on a plate."
+   }
+  ]
+ },
+ "buttertart-1": {
+  "q": "Kawartha Lakes Ontario",
+  "c": [
+   {
+    "f": "Kawartha_Lakes_city_hall.JPG",
+    "w": 2522,
+    "h": 1727,
+    "lic": "CC BY-SA 3.0",
+    "art": "P199",
+    "desc": "City Hall of Kawartha Lakes, Ontario, Canada"
+   },
+   {
+    "f": "Kawartha_Lakes_Road_6_in_Kirkfield.jpg",
+    "w": 5000,
+    "h": 3571,
+    "lic": "CC BY-SA 2.5 ca",
+    "art": "The Cosmonaut",
+    "desc": "Kawartha Lakes Road 6 under the Trent-Severn Waterway."
+   },
+   {
+    "f": "Kawartha_Lakes_Post_Card.jpg",
+    "w": 1930,
+    "h": 1213,
+    "lic": "CC BY-SA 4.0",
+    "art": "Drums600",
+    "desc": "Kawartha Lakes Post Card from 1910."
+   },
+   {
+    "f": "Kawartha_Lakes_w_legend.png",
+    "w": 1280,
+    "h": 986,
+    "lic": "Public domain",
+    "art": "NASA World Wind with markups by User:P199",
+    "desc": "Kawartha Lakes, central Ontario, Canada. Legend: A - Canal Lake B - Mitchell Lake C - Balsam Lake D - Four Mile Lake* E - Cameron Lake F - Sturgeon Lake G - Pig"
+   },
+   {
+    "f": "The-Kawartha-Lakes-and-the-Trent-Severn-Waterway.png",
+    "w": 1651,
+    "h": 1235,
     "lic": "CC0",
-    "art": "Andy Li",
-    "desc": "Description on menu: \"Layered vegetable bake with bechamel + mince lamb with all salads\""
+    "art": "Wiggy!",
+    "desc": "The Kawartha Lakes and the Trent Severn Waterway, Ontario Canada"
    },
    {
-    "f": "Moussaka_8.jpg",
-    "w": 3757,
-    "h": 2423,
+    "f": "Kawartha_Lakes,_ON,_Canada_-_panoramio_(5).jpg",
+    "w": 3008,
+    "h": 2000,
+    "lic": "CC BY 3.0",
+    "art": "Eric Marshall",
+    "desc": "Kawartha Lakes, ON, Canada"
+   },
+   {
+    "f": "Kawartha_Lakes,_ON,_Canada_-_panoramio_(8).jpg",
+    "w": 3008,
+    "h": 2000,
+    "lic": "CC BY 3.0",
+    "art": "Eric Marshall",
+    "desc": "Kawartha Lakes, ON, Canada"
+   },
+   {
+    "f": "Kawartha_(9775685663).jpg",
+    "w": 3717,
+    "h": 2478,
     "lic": "CC BY 2.0",
-    "art": "Key West Wedding Photography",
-    "desc": "Preparing moussaka"
+    "art": "maar345",
+    "desc": "&lt;a href=\"http://www.karelmarsalek.com\" rel=\"nofollow\"&gt;www.karelmarsalek.com&lt;/a&gt;"
    },
    {
-    "f": "Moussaka_7.jpg",
-    "w": 3612,
-    "h": 2312,
+    "f": "Kawartha_(9775601843).jpg",
+    "w": 3679,
+    "h": 2453,
     "lic": "CC BY 2.0",
-    "art": "Key West Wedding Photography",
-    "desc": "Preparing moussaka"
+    "art": "maar345",
+    "desc": "&lt;a href=\"https://www.karelmarsalek.com\" rel=\"nofollow\"&gt;www.karelmarsalek.com&lt;/a&gt;"
    },
    {
-    "f": "Moussaka_11.jpg",
-    "w": 3908,
-    "h": 2631,
+    "f": "Kawartha_(9775488365).jpg",
+    "w": 3888,
+    "h": 2592,
     "lic": "CC BY 2.0",
-    "art": "Key West Wedding Photography",
-    "desc": "Preparing moussaka"
+    "art": "maar345",
+    "desc": "&lt;a href=\"http://www.karelmarsalek.com\" rel=\"nofollow\"&gt;www.karelmarsalek.com&lt;/a&gt;"
    },
    {
-    "f": "Moussaka_9.jpg",
-    "w": 3437,
-    "h": 2403,
+    "f": "Kawartha-Lakes-Trent-Severn-Waterway.png",
+    "w": 1651,
+    "h": 1235,
+    "lic": "CC0",
+    "art": "Wiggy!",
+    "desc": "The Kawartha Lakes and locks of the Trent-Severn Waterway"
+   },
+   {
+    "f": "Kawartha_(9775572323).jpg",
+    "w": 3888,
+    "h": 2592,
     "lic": "CC BY 2.0",
-    "art": "Key West Wedding Photography",
-    "desc": "Preparing moussaka"
+    "art": "maar345",
+    "desc": "&lt;a href=\"http://www.karelmarsalek.com\" rel=\"nofollow\"&gt;www.karelmarsalek.com&lt;/a&gt;"
+   }
+  ]
+ },
+ "buttertart-2": {
+  "q": "Butter tart Ontario",
+  "c": [
+   {
+    "f": "Royal_Canadian_Legion_Branch_80_truck,_Midland_Butter_Tart_Festival_2023.jpg",
+    "w": 5621,
+    "h": 3747,
+    "lic": "CC BY-SA 4.0",
+    "art": "Chicken4War",
+    "desc": "The Royal Canadian Legion Branch 80 vehicle at the Midland Butter Tart Festival in 2023."
    },
    {
-    "f": "Moussaka_12.jpg",
-    "w": 4228,
-    "h": 2662,
+    "f": "Butter_tarts_it's_a_Canadian_thing._(47104703864).jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 2.0",
+    "art": "Kaarina Dillabough",
+    "desc": "Butter tarts: it's a Canadian thing."
+   },
+   {
+    "f": "CanadianCuisineSubset.png",
+    "w": 2000,
+    "h": 2828,
+    "lic": "CC BY-SA 3.0",
+    "art": "Schwartz_smoked_meat_montreal.JPG: chensiyuan Maple_syrup.jpg: Miguel Andrade Or",
+    "desc": "Montreal-style smoked meat, Maple syrup, Canadian back bacon, Butter tart, Nanaimo Bar, Poutine"
+   },
+   {
+    "f": "OPP_vehicles_on_display,_Midland_2024.jpg",
+    "w": 5670,
+    "h": 3193,
+    "lic": "CC BY-SA 4.0",
+    "art": "Chicken4War",
+    "desc": "Two Ontario Provincial Police vehicles on display on Hugel Avenue in Midland, ON during the Butter Tart Festival, 2024. Originally edited for 500px; this is why"
+   },
+   {
+    "f": "Shortail_and_Rosie_visit_Longlane_Farm_and_tour_Bruce_Grey_Simcoe_(15374053398).jpg",
+    "w": 3264,
+    "h": 2448,
     "lic": "CC BY 2.0",
-    "art": "Key West Wedding Photography",
-    "desc": "Preparing moussaka"
-   },
+    "art": "Helena Jacoba",
+    "desc": "And they also pick up a butter tart to share in the car."
+   }
+  ]
+ },
+ "buttertart-3": {
+  "q": "Maple syrup Canada",
+  "c": [
    {
-    "f": "Moussaka_10.jpg",
-    "w": 3497,
-    "h": 2521,
+    "f": "Maple_syrup_from_Canada_(4173693000).jpg",
+    "w": 1913,
+    "h": 2202,
     "lic": "CC BY 2.0",
-    "art": "Key West Wedding Photography",
-    "desc": "Preparing moussaka"
+    "art": "Jan Smith from Brisbane, Australia",
+    "desc": "Maple syrup from Canada"
    },
    {
-    "f": "Lamb_Moussaka_(20610440690).jpg",
+    "f": "Maple_Syrup_Festival_Fajitas_(13656553444).jpg",
+    "w": 3102,
+    "h": 2080,
+    "lic": "CC BY 2.0",
+    "art": "Laurel L. Russwurm from Canada",
+    "desc": "Lately the traditional Mennonite fare of sausages, cheese curds and sweets have been joined by foods from around the world."
+   },
+   {
+    "f": "Another_Maple_Syrup_Festival_doggy_(13656198733).jpg",
+    "w": 2175,
+    "h": 1631,
+    "lic": "CC BY 2.0",
+    "art": "Laurel L. Russwurm from Canada",
+    "desc": "I love the damp paw prints on the road."
+   },
+   {
+    "f": "Elmira_Maple_Syrup_Festival_(13643377123).jpg",
+    "w": 2828,
+    "h": 2275,
+    "lic": "CC BY 2.0",
+    "art": "Laurel L. Russwurm from Canada",
+    "desc": "They start setting things up on the Friday: this us what I believe is the world's largest sap bucket (2014)"
+   },
+   {
+    "f": "The_Elmira_Maple_Syrup_Festival_crowd_(13653249284).jpg",
+    "w": 1438,
+    "h": 726,
+    "lic": "CC BY 2.0",
+    "art": "Laurel L. Russwurm from Canada",
+    "desc": "I have a zillion of these shots from over the years... People familiar with Elmira are always amazed that this many people can fit inside the town."
+   },
+   {
+    "f": "Maple_Syrup_Fest_Banjo_Busker_(13656191833).jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY 2.0",
+    "art": "Laurel L. Russwurm from Canada",
+    "desc": "Maple Syrup Fest Banjo Busker"
+   },
+   {
+    "f": "Maple_Syrup_Drenched_Apple_Fritters_(13656611574).jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY 2.0",
+    "art": "Laurel L. Russwurm from Canada",
+    "desc": "This is my annual indulgence!The right amount of batter, doused in the right amount of fresh maple syrup. What could be sweeter than this?"
+   },
+   {
+    "f": "Dressed_for_the_Maple_Syrup_Festival_(13656902894).jpg",
+    "w": 2386,
+    "h": 1839,
+    "lic": "CC BY 2.0",
+    "art": "Laurel L. Russwurm from Canada",
+    "desc": "A winter coat and shoes!"
+   },
+   {
+    "f": "Live_music_at_Elmira_Maple_Syrup_Festival_(13655009723).jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY 2.0",
+    "art": "Laurel L. Russwurm from Canada",
+    "desc": "Nick Gush &amp; Tricia Brubacher at the Gore Park Bandstand"
+   },
+   {
+    "f": "Maple_syrup.jpg",
+    "w": 564,
+    "h": 1121,
+    "lic": "Public domain",
+    "art": "User:Miguel Andrade",
+    "desc": "Bottle of maple syrup from Quebec, Canada."
+   },
+   {
+    "f": "Boiling_Maple_Syrup,_Eastern_Townships.jpg",
+    "w": 734,
+    "h": 561,
+    "lic": "Public domain",
+    "art": "Edson, Norman",
+    "desc": "Boiling Maple Syrup, Eastern Townships, Quebec, Canada."
+   },
+   {
+    "f": "Elmira_Maple_Syrup_Festival_(13643367933).jpg",
+    "w": 2380,
+    "h": 2050,
+    "lic": "CC BY 2.0",
+    "art": "Laurel L. Russwurm from Canada",
+    "desc": "2014 is the 50th anniversary of the annual Elmira Maple Syrup Festival, This is the festival name on the giant sap bucket. For festival info check the official "
+   }
+  ]
+ },
+ "samsa-0": {
+  "q": "Samsa Uzbekistan",
+  "c": [
+   {
+    "f": "'Parmuda'-uzbek_samsa-02.jpg",
+    "w": 3296,
+    "h": 2472,
+    "lic": "CC BY-SA 3.0",
+    "art": "Shuhrataxmedov",
+    "desc": "Пармуда - узбекская самса."
+   },
+   {
+    "f": "Samsa_in_Oltiarik,_Fergana,_Uzbekistan.jpg",
+    "w": 5312,
+    "h": 2988,
+    "lic": "CC BY-SA 3.0",
+    "art": "Shuhrataxmedov",
+    "desc": "Самсапаз готовит самсу в Олтиарикском районе Ферганской области Узбекистана"
+   },
+   {
+    "f": "Uzbek_samsa_and_sauce.jpg",
+    "w": 3113,
+    "h": 2076,
+    "lic": "CC BY-SA 4.0",
+    "art": "赤猫法師",
+    "desc": "Uzbek samsa. (Safia Cafe Bar / Adachi City, Tokyo Metropolis, Japan)"
+   },
+   {
+    "f": "Samsa_or_Somsa_in_Uzbekistan.jpg",
+    "w": 5312,
+    "h": 2988,
+    "lic": "CC BY-SA 3.0",
+    "art": "Shuhrataxmedov",
+    "desc": "Самсапаз готовит самсу (пирожки с мясом) в Олтиарикском районе Ферганской области Узбекистана"
+   },
+   {
+    "f": "Uzbek_samsa_in_Vienna,_Austria.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nurken",
+    "desc": "Uzbek vegetarian samsa in Vienna, Austria, March 2026"
+   },
+   {
+    "f": "Samsa_or_Somsa_in_Oltiarik,_Fergana,_Uzbekistan.jpg",
+    "w": 5312,
+    "h": 2988,
+    "lic": "CC BY-SA 3.0",
+    "art": "Shuhrataxmedov",
+    "desc": "Самсапаз готовит самсу (пирожки с мясом) в Олтиарикском районе Ферганской области Узбекистана"
+   },
+   {
+    "f": "Samsa_of_Khiva.jpg",
+    "w": 4272,
+    "h": 2848,
+    "lic": "CC BY-SA 4.0",
+    "art": "Davide Mauro",
+    "desc": "Samsa of Khiva"
+   },
+   {
+    "f": "Tandoori_samsa,_Uzbek_style_-_San_Francisco,_CA.jpg",
+    "w": 1977,
+    "h": 1977,
+    "lic": "CC0",
+    "art": "Daderot",
+    "desc": "Tandoori samsa, Uzbek style - San Francisco, California, USA."
+   },
+   {
+    "f": "570935_testo_somsa_samsa_eda_uzbekistan_myaso_10086x7097_www.GdeFon.ru_.jpg",
+    "w": 1600,
+    "h": 1126,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ралина Фаваризова",
+    "desc": "Итле сумса"
+   },
+   {
+    "f": "'Parmuda'-uzbek_samsa-01.jpg",
+    "w": 3296,
+    "h": 2472,
+    "lic": "CC BY-SA 3.0",
+    "art": "Shuhrataxmedov",
+    "desc": "Самса Пармуда - старинный рецепт приготовления узбекской самсы."
+   },
+   {
+    "f": "Samarkand_Samsa_(Sambusa).jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "Akhemen",
+    "desc": "Samarkand Samsa (Sambusa)"
+   },
+   {
+    "f": "Ouzbékistan-Samsas.jpg",
+    "w": 3240,
+    "h": 4320,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ji-Elle",
+    "desc": "Ouzbékistan : samsas"
+   }
+  ]
+ },
+ "samsa-1": {
+  "q": "Tandoor samsa",
+  "c": [
+   {
+    "f": "Samsa_of_Khiva.jpg",
+    "w": 4272,
+    "h": 2848,
+    "lic": "CC BY-SA 4.0",
+    "art": "Davide Mauro",
+    "desc": "Samsa of Khiva"
+   },
+   {
+    "f": "Wikiwyprawa_2015_IGP2395.jpg",
+    "w": 2848,
+    "h": 4288,
+    "lic": "CC BY-SA 3.0",
+    "art": "JacDys",
+    "desc": "The making of this document was supported by Wikimedia Polska."
+   },
+   {
+    "f": "Тандыр_на_базаре.jpg",
+    "w": 4569,
+    "h": 3046,
+    "lic": "CC BY-SA 4.0",
+    "art": "Игорь Улитин",
+    "desc": "A man stands near a lit tandoor at a samsa kiosk at a bazaar in Tashkent"
+   }
+  ]
+ },
+ "samsa-2": {
+  "q": "Chorsu Bazaar",
+  "c": [
+   {
+    "f": "Sopol_haykalcha._Chorsu_bozor.jpg",
+    "w": 4284,
+    "h": 5406,
+    "lic": "CC BY-SA 4.0",
+    "art": "Panpanchik",
+    "desc": "A male figurine made of clay. Chorsu bazaar."
+   },
+   {
+    "f": "Panama._Chorsu_bazaar001.jpg",
+    "w": 4284,
+    "h": 4896,
+    "lic": "CC BY 4.0",
+    "art": "Panpanchik",
+    "desc": "Panama with national ornaments. Chorsu bazaar"
+   },
+   {
+    "f": "Chorsu_Bazaar_in_Tashkent_4.jpg",
+    "w": 5968,
+    "h": 3979,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adam Harangozó",
+    "desc": "Chorsu Bazaar in Tashkent"
+   },
+   {
+    "f": "Chorsu_Bazaar_in_Tashkent_3.jpg",
+    "w": 5968,
+    "h": 3979,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adam Harangozó",
+    "desc": "Chorsu Bazaar in Tashkent"
+   },
+   {
+    "f": "Chorsu_Bazaar_in_Tashkent_5.jpg",
+    "w": 5985,
+    "h": 3990,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adam Harangozó",
+    "desc": "Chorsu Bazaar in Tashkent"
+   },
+   {
+    "f": "Chorsu_Market_general_view.jpg",
+    "w": 3824,
+    "h": 2536,
+    "lic": "CC BY-SA 4.0",
+    "art": "Theklan",
+    "desc": "Chorsu azokaren ikuspegi orokorra, Taxkent, Uzbekistan"
+   },
+   {
+    "f": "Chorsu_Bazaar_in_Tashkent_2.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adam Harangozó",
+    "desc": "Chorsu Bazaar in Tashkent"
+   },
+   {
+    "f": "Chorsu_Bazaar_in_Tashkent.jpg",
+    "w": 5985,
+    "h": 3990,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adam Harangozó",
+    "desc": "Chorsu Bazaar in Tashkent"
+   },
+   {
+    "f": "Vegetable_section_of_Chorsu_Bazaar..JPG",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC0",
+    "art": "Rudolph.A.furtado",
+    "desc": "The large vegetable section of Chorsu Bazaar"
+   },
+   {
+    "f": "Chorsu_bazaar_05.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ayqironlik",
+    "desc": "Chorsu bazaar atmosphere"
+   },
+   {
+    "f": "Tashkent_Chorsu_bazaar_IGP3146.jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "CC BY-SA 3.0",
+    "art": "w0zny",
+    "desc": "The making of this document was supported by Wikimedia Polska."
+   },
+   {
+    "f": "Tashkent_Chorsu_bazaar_IGP3119.jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "CC BY-SA 3.0",
+    "art": "w0zny",
+    "desc": "The making of this document was supported by Wikimedia Polska."
+   }
+  ]
+ },
+ "samsa-3": {
+  "q": "Registan Samarkand",
+  "c": [
+   {
+    "f": "Registan_Samarkand_Uzbekistan.JPG",
+    "w": 2326,
+    "h": 1017,
+    "lic": "CC BY-SA 2.0 fr",
+    "art": "Stomac",
+    "desc": "Registan square, in Samarkand, Uzbekistan"
+   },
+   {
+    "f": "Registan_-_Gusjer.jpg",
     "w": 1600,
     "h": 1200,
-    "lic": "CC BY-SA 2.0",
-    "art": "Willis Lam",
-    "desc": "From Bryan's Grocery; Laurel Village; San Francisco"
+    "lic": "CC BY 2.0",
+    "art": "Gustavo Jeronimo from Aranjuez, Spain",
+    "desc": "whc.unesco.org/en/list/603"
    },
    {
-    "f": "Eggplant_Potato_Moussaka_(43128264982).jpg",
+    "f": "Registan_01.jpg",
+    "w": 4812,
+    "h": 2144,
+    "lic": "CC0",
+    "art": "Bernard Gagnon",
+    "desc": "Registan in Samarkand, Uzbekistan"
+   },
+   {
+    "f": "RegistanSquare_Samarkand.jpg",
+    "w": 1462,
+    "h": 1097,
+    "lic": "CC BY 2.0",
+    "art": "Registan_-_Gusjer.jpg: Gustavo Jeronimo from Aranjuez, Spain derivative work: Mr",
+    "desc": "The Registan Square in Samarkand, Uzbekistan."
+   },
+   {
+    "f": "Самарканд._Площадь-Регистан.jpg",
+    "w": 4814,
+    "h": 2856,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kraftabbas",
+    "desc": "Registan square in Samarkand, Uzbekistan, at night."
+   },
+   {
+    "f": "Registan_square_2014.JPG",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bobyrr",
+    "desc": "Registan Square after reconstruction carried out in march 2014"
+   },
+   {
+    "f": "Memorial_complex_\"Registan\"_in_Samarkand_(0).jpg",
+    "w": 3251,
+    "h": 2072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ziegler175",
+    "desc": "Memorial complex \"Registan\" in Samarkand"
+   },
+   {
+    "f": "Memorial_complex_\"Registan\"_in_Samarkand_(12).jpg",
+    "w": 4752,
+    "h": 3168,
+    "lic": "CC BY-SA 3.0",
+    "art": "http://veton.picq.fr",
+    "desc": "Memorial complex \"Registan\" in Samarkand. Uzbekistan"
+   },
+   {
+    "f": "Registan,_Samarkand_(8590116140).jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "CC BY-SA 2.0",
+    "art": "Aleksandr Zykov from Russia",
+    "desc": "Registan, Samarkand"
+   },
+   {
+    "f": "Registan,_Samarkand_(8590119820).jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "CC BY-SA 2.0",
+    "art": "Aleksandr Zykov from Russia",
+    "desc": "Registan, Samarkand"
+   },
+   {
+    "f": "Registan,_Samarkand_(8590120300).jpg",
+    "w": 2848,
+    "h": 4288,
+    "lic": "CC BY-SA 2.0",
+    "art": "Aleksandr Zykov from Russia",
+    "desc": "Registan, Samarkand"
+   },
+   {
+    "f": "Registan-Samarkand.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 4.0",
+    "art": "Farsizabon",
+    "desc": "Registan ansamble in Samarkand (Uzbekistan)"
+   }
+  ]
+ },
+ "mofongo-0": {
+  "q": "Mofongo",
+  "c": [
+   {
+    "f": "Mofongo.jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC BY 2.0",
+    "art": "Diane",
+    "desc": "Mofongo is a popular Puerto Rican dish, made from fried green plantains or fried yuca, seasoned with garlic, olive oil and pork cracklings, then mashed. Mofongo"
+   },
+   {
+    "f": "Shrimp_mofongo_from_Rompeolas_restaurant_in_Aguadilla,_Puerto_Rico.jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 4.0",
+    "art": "The Eloquent Peasant",
+    "desc": "Shrimp mofongo from Rompeolas restaurant in Aguadilla, Puerto Rico"
+   },
+   {
+    "f": "Mofongo_puertoriqueño.jpg",
+    "w": 1936,
+    "h": 2592,
+    "lic": "CC BY-SA 4.0",
+    "art": "Alexgerena",
+    "desc": "Monfongo con pastel, platillos de la gastronomía boricua / puertoriqueña. San Juan, Puerto Rico."
+   },
+   {
+    "f": "Mofongo_with_octopus_.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Emnamizouni",
+    "desc": "Mofongo with octopus"
+   },
+   {
+    "f": "Pilon_para_mofongo_2011.jpg",
+    "w": 2094,
+    "h": 2736,
+    "lic": "CC0",
+    "art": "Ll1324",
+    "desc": "A mortar and pestle (pilón) used for making Mofongo"
+   },
+   {
+    "f": "Mofongo_de_chicharrón_de_cerdo.jpg",
+    "w": 3325,
+    "h": 1870,
+    "lic": "CC BY 2.0",
+    "art": "Arnold Gatilao",
+    "desc": "Mofongo de chicharrón de cerdo"
+   },
+   {
+    "f": "Food_Mofongo_Camarones.JPG",
+    "w": 3008,
+    "h": 2000,
+    "lic": "CC BY-SA 4.0",
+    "art": "User: (WT-shared) Jpatokal at wts wikivoyage",
+    "desc": "Mofongo con camarones."
+   },
+   {
+    "f": "Proceso_de_preparación_de_los_balones_de_verde.png",
+    "w": 1548,
+    "h": 1006,
+    "lic": "CC BY-SA 4.0",
+    "art": "Carolina Brigitte Macías Caza",
+    "desc": "Photograph depicting the bolón de verde cooking process into four steps: 1) Selection, referring to the choosing of the plantains; 2) Cooking, when they are pee"
+   },
+   {
+    "f": "Tacacho_con_cecina_y_chorizo_(Lima).JPG",
+    "w": 3072,
+    "h": 2304,
+    "lic": "Public domain",
+    "art": "Dtarazona",
+    "desc": "Tacacho con cecina y chorizo."
+   },
+   {
+    "f": "Mofongo_from_a_bar_and_restaurant_in_San_Juan,_Puerto_Rico.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC0",
+    "art": "The Eloquent Peasant",
+    "desc": "Mofongo from a bar and restaurant in San Juan, Puerto Rico"
+   },
+   {
+    "f": "Albert's_Mofongo_on_Broadway_01.jpg",
+    "w": 4048,
+    "h": 3036,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bohemian Baltimore",
+    "desc": "Albert's Mofongo, a Puerto Rican style restaurant on Broadway in Inwood, Manhattan."
+   },
+   {
+    "f": "Albert's_Mofongo_on_Broadway_03.jpg",
+    "w": 4048,
+    "h": 3036,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bohemian Baltimore",
+    "desc": "Albert's Mofongo, a Puerto Rican style restaurant on Broadway in Inwood, Manhattan."
+   }
+  ]
+ },
+ "mofongo-1": {
+  "q": "Pilón mortar plantain",
+  "c": [
+   {
+    "f": "\"Pilon\"_mortar_seller_at_Malam_Atta_Market_in_Accra.jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "Angela L. Rak",
+    "desc": "This is an image of \"African people at work\" from"
+   }
+  ]
+ },
+ "mofongo-2": {
+  "q": "Old San Juan",
+  "c": [
+   {
+    "f": "San_Juan_-_Cobblestones.jpg",
+    "w": 3832,
+    "h": 2727,
+    "lic": "CC BY-SA 4.0",
+    "art": "P. Hughes",
+    "desc": "Cobblestones, after a rainshower, Old San Juan, Puerto Rico"
+   },
+   {
+    "f": "Escuela_Abraham_Lincoln_Viejo_San_Juan_Puerto_Rico_2021-08-10_11-24-14_1.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY 4.0",
+    "art": "G. Edward Johnson",
+    "desc": "A blue school, Escuela Graduada Abraham Lincoln. Elementary school in Old San Juan. Calle del Sol 351, San Juan, Puerto Rico"
+   },
+   {
+    "f": "Decoraciones_de_Navidad_en_El_Viejo_San_Juan,_Puerto_Rico.jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "CC BY 2.0",
+    "art": "vxla",
+    "desc": "Feliz Navidad decor in Old San Juan, Puerto Rico"
+   },
+   {
+    "f": "Noticentro_en_El_Viejo_San_Juan,_Puerto_Rico.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "The Eloquent Peasant",
+    "desc": "Noticentro en Calle del Cristo, El Viejo San Juan, Puerto Rico"
+   },
+   {
+    "f": "Fuente_en_la_Plaza_de_Armas_en_El_Viejo_San_Juan,_Puerto_Rico.jpg",
     "w": 4752,
     "h": 3168,
     "lic": "CC BY 2.0",
-    "art": "Joey Doll",
-    "desc": "Eggplant Potato Moussaka"
+    "art": "Thank You (21 Millions+) views",
+    "desc": "Old Town San Juan, Puerto Rico"
+   },
+   {
+    "f": "Old_San_Juan_-_Calle_San_Justo.jpg",
+    "w": 3683,
+    "h": 3030,
+    "lic": "CC BY-SA 4.0",
+    "art": "P. Hughes",
+    "desc": "View of San Justo Street, looking south, San Juan, Puerto Rico"
+   },
+   {
+    "f": "Old_San_Juan_-_Calle_ODonnell.jpg",
+    "w": 3345,
+    "h": 2994,
+    "lic": "CC BY-SA 4.0",
+    "art": "P. Hughes",
+    "desc": "Looking north from Calle Luna"
+   },
+   {
+    "f": "Interior_de_un_edificio_en_el_Viejo_San_Juan,_Puerto_Rico.jpg",
+    "w": 4752,
+    "h": 3168,
+    "lic": "CC BY 2.0",
+    "art": "Eric Lanning",
+    "desc": "Interior de un edificio en el Viejo San Juan, Puerto Rico"
+   },
+   {
+    "f": "Old_house_typical_of_the_island_of_Margarita.jpg",
+    "w": 6467,
+    "h": 5796,
+    "lic": "CC0",
+    "art": "Wilfredor",
+    "desc": "Old house typical of the San Juan Bautista, island of Margarita, Venezuela. Built in the 1880s"
+   },
+   {
+    "f": "Real_Monasterio_de_San_Juan_de_la_Peña,_Huesca,_España,_2023-01-05,_DD_48-50_HDR.jpg",
+    "w": 7491,
+    "h": 3947,
+    "lic": "CC BY-SA 4.0",
+    "art": "Diego Delso",
+    "desc": "Apse of the higher church in the Royal Monastery of San Juan de la Peña, Huesca, Aragon, Spain. It was one of the most important monasteries in Aragon in the Mi"
+   },
+   {
+    "f": "Black_and_white_puerto_rican_flag_door_building_viejo_san_juan_puerto_rico_2021-08-09_07-14-36_1.jpg",
+    "w": 4912,
+    "h": 7360,
+    "lic": "CC BY 4.0",
+    "art": "G. Edward Johnson",
+    "desc": "This building is just a shell with no roof and some large trees growing in it. The front of the building has black and white depictions of people on it and the "
+   },
+   {
+    "f": "Flag_gate_calle_de_la_virtud_viejo_san_juan_puerto_rico_2021-08-08_17-18-27_1.jpg",
+    "w": 7360,
+    "h": 4912,
+    "lic": "CC BY 4.0",
+    "art": "G. Edward Johnson",
+    "desc": "This large door has the Puerto Rican flag painted on it. The rest of the building is bright orange. Calle de la Virtud, Viejo San Juan, Puerto Rico."
+   }
+  ]
+ },
+ "mofongo-3": {
+  "q": "Green plantains",
+  "c": [
+   {
+    "f": "An_entire_cluster_of_plantains.jpg",
+    "w": 1200,
+    "h": 1600,
+    "lic": "CC BY-SA 3.0",
+    "art": "Thamizhpparithi Maari",
+    "desc": "This media file was uploaded as a part of the TamilWiki Media Contest."
+   },
+   {
+    "f": "Green_Plantains_(Unsplash).jpg",
+    "w": 4647,
+    "h": 3264,
+    "lic": "CC0",
+    "art": "Henry Doe henrydoe",
+    "desc": "Henry Doe 2014"
+   },
+   {
+    "f": "Plantains_(5194455568).jpg",
+    "w": 1000,
+    "h": 667,
+    "lic": "CC BY 2.0",
+    "art": "Leslie Seaton from Seattle, WA, USA",
+    "desc": "Karuna says: \"Raw plantains - can be used as a vegetable - stir fry, curries, chutneys, or fried into crispy chips.\""
+   },
+   {
+    "f": "Plantain_-_raw_banana.jpg",
+    "w": 960,
+    "h": 1280,
+    "lic": "CC BY-SA 4.0",
+    "art": "Barkave Balusamy",
+    "desc": "Plantain (வாழைக்காய்)"
+   },
+   {
+    "f": "Rácimo_sin_cortar_de_plátanos_verdes_en_Aguas_Zarcas,_Costa_Rica.jpg",
+    "w": 3468,
+    "h": 4624,
+    "lic": "CC0",
+    "art": "Rubýñ",
+    "desc": "Green plantains in Aguas Zarcas, Costa Rica, still attached to their tree."
+   },
+   {
+    "f": "Harvested_plantain.jpg",
+    "w": 756,
+    "h": 1008,
+    "lic": "CC BY-SA 4.0",
+    "art": "daSupremo",
+    "desc": "Plantain"
+   },
+   {
+    "f": "Plantains_and_coconut_(4467627650).jpg",
+    "w": 1544,
+    "h": 1024,
+    "lic": "CC BY 2.0",
+    "art": "Jonny Hughes",
+    "desc": "plantains and coconut"
+   },
+   {
+    "f": "Ripe_Plantain_and_green_Plantain.jpg",
+    "w": 1696,
+    "h": 954,
+    "lic": "CC BY-SA 4.0",
+    "art": "Menyea",
+    "desc": "This is an image from"
+   },
+   {
+    "f": "Fresh_Green_Plantain.jpg",
+    "w": 1696,
+    "h": 954,
+    "lic": "CC BY-SA 4.0",
+    "art": "Menyea",
+    "desc": "This is an image from"
+   },
+   {
+    "f": "Plantain_leaf.jpg",
+    "w": 2492,
+    "h": 3837,
+    "lic": "CC BY-SA 4.0",
+    "art": "Path slopu",
+    "desc": "Leaf of plantain tree."
+   },
+   {
+    "f": "Rice,_plantains,_carrots_and_green_beans.jpg",
+    "w": 3072,
+    "h": 5120,
+    "lic": "CC BY-SA 4.0",
+    "art": "Suleiman213",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Plantain_and_banana.jpg",
+    "w": 4477,
+    "h": 2542,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rhododendrites",
+    "desc": "A plantain and [cavendish] banana."
+   }
+  ]
+ },
+ "saltena-0": {
+  "q": "Salteña Bolivia",
+  "c": [
+   {
+    "f": "Salteñas_(Plaza_Mayor)-2011-01.JPG",
+    "w": 3888,
+    "h": 2592,
+    "lic": "CC BY 3.0",
+    "art": "Tamorlan",
+    "desc": "Salteña (con marca de contenido picante)"
+   },
+   {
+    "f": "Salteña_interior.jpg",
+    "w": 2592,
+    "h": 3042,
+    "lic": "CC BY-SA 4.0",
+    "art": "Futbolcochabambarojo",
+    "desc": "El interior con caldo o jugo que caracteriza a la Salteña boliviana"
+   },
+   {
+    "f": "Salteña_puneña.jpg",
+    "w": 4080,
+    "h": 1884,
+    "lic": "CC BY-SA 4.0",
+    "art": "QM Keen",
+    "desc": "La salteña es una empanada andina, se come con ají y limón al gusto."
+   },
+   {
+    "f": "Salteñas_in_Urbarí_-_Santa_Cruz_de_la_Sierra,_Bolivia.jpg",
+    "w": 2886,
+    "h": 2228,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ruditaly",
+    "desc": "Salteñas in the Urbarí neighborhood of Santa Cruz de la Sierra, Bolivia."
+   },
+   {
+    "f": "Salteñas_en_Urbarí_-_Santa_Cruz_de_la_Sierra,_Bolivia.jpg",
+    "w": 2852,
+    "h": 3054,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ruditaly",
+    "desc": "Salteñas in Los Castores, in the Urbarí neighborhood of Santa Cruz de la Sierra, Bolivia."
+   },
+   {
+    "f": "Salteñas_de_pollo.jpg",
+    "w": 3128,
+    "h": 2346,
+    "lic": "CC BY-SA 4.0",
+    "art": "Swhite3",
+    "desc": "Una salteña de pollo en un café en Sucre"
+   },
+   {
+    "f": "Salteñas_Wheaton_MD_01.jpg",
+    "w": 4048,
+    "h": 3036,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bohemian Baltimore",
+    "desc": "Precooked, frozen Bolivian-American Salteñas."
+   },
+   {
+    "f": "Salteñas_(Plaza_Mayor)-2011.JPG",
+    "w": 3888,
+    "h": 2592,
+    "lic": "CC BY 3.0",
+    "art": "Tamorlan",
+    "desc": "Salteñas| Empanadas (Bolivia)"
+   },
+   {
+    "f": "Salteñas_Wheaton_MD_05.jpg",
+    "w": 4048,
+    "h": 3036,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bohemian Baltimore",
+    "desc": "Freshly baked Bolivian-American Salteñas."
+   },
+   {
+    "f": "Salteñas_Wheaton_MD_02.jpg",
+    "w": 4048,
+    "h": 3036,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bohemian Baltimore",
+    "desc": "Precooked, frozen Bolivian-American Salteñas."
+   },
+   {
+    "f": "Salteñas_Wheaton_MD_04.jpg",
+    "w": 4048,
+    "h": 2699,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bohemian Baltimore",
+    "desc": "Freshly baked Bolivian-American Salteñas."
+   },
+   {
+    "f": "Salteñería_La_Heredera_en_Equipetrol_-_Santa_Cruz_de_la_Sierra,_Bolivia.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ruditaly",
+    "desc": "The Heredera salteña shop in the Equipetrol neighborhood, Santa Cruz de la Sierra, Bolivia."
+   }
+  ]
+ },
+ "saltena-1": {
+  "q": "La Paz Bolivia",
+  "c": [
+   {
+    "f": "Manduca_sexta_MHNT_CUT_2010_0_104_Caranavi,_La_Paz_Bolivia_male_dorsal.jpg",
+    "w": 5919,
+    "h": 3357,
+    "lic": "CC BY-SA 4.0",
+    "art": "Didier Descouens",
+    "desc": "Manduca sexta - Dorsal side Collection of the Mathematician Laurent Schwartz"
+   },
+   {
+    "f": "Manduca_sexta_MHNT_CUT_2010_0_104_Caranavi,_La_Paz_Bolivia_male_ventral.jpg",
+    "w": 5919,
+    "h": 3347,
+    "lic": "CC BY-SA 4.0",
+    "art": "Didier Descouens",
+    "desc": "Manduca sexta - △ Ventral side Collection of the Mathematician Laurent Schwartz"
+   },
+   {
+    "f": "La_Paz,_Bolivia_en_la_mañana.jpg",
+    "w": 4080,
+    "h": 1836,
+    "lic": "CC0",
+    "art": "Henryisknow",
+    "desc": "City of La Paz in Bolivia."
+   },
+   {
+    "f": "00_1679_La_Paz,_Bolivia_(South_America).jpg",
+    "w": 3000,
+    "h": 2000,
+    "lic": "CC BY-SA 4.0",
+    "art": "W. Bulach",
+    "desc": "La Paz, der Regierungssitz von Bolivien liegt in der Höhenlage zwischen 3.200 bis 4.100 Meter. Straßenszene."
+   },
+   {
+    "f": "Carretera_de_camino_a_Pongo_(La_Paz,_Bolivia).jpg",
+    "w": 1152,
+    "h": 864,
+    "lic": "CC BY-SA 4.0",
+    "art": "PawCuev4s",
+    "desc": "The silhouette of a skull formated by clouds, picture took the day of 'Todo Santos', a popular and mythical bolivian festivity celebrated the first days of nove"
+   },
+   {
+    "f": "La_Paz_Photomontage.png",
+    "w": 1620,
+    "h": 2860,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jorge ga",
+    "desc": "A photomontage of La Paz, Bolivia"
+   },
+   {
+    "f": "La_Paz_city_with_Illimani,_Bolivia.jpg",
+    "w": 2820,
+    "h": 3760,
+    "lic": "CC BY 4.0",
+    "art": "Antonee Lens",
+    "desc": "View of the city of La Paz with Mount Illimani in the background, Bolivia."
+   },
+   {
+    "f": "Plaza_Bolivia,_La_Paz-Bolivia.jpg",
+    "w": 1280,
+    "h": 963,
+    "lic": "CC0",
+    "art": "Yurizzama",
+    "desc": "Plaza Bolivia, La Paz-Bolivia"
+   },
+   {
+    "f": "La_Paz,_Bolivia_(lapaz).jpg",
+    "w": 2200,
+    "h": 1800,
+    "lic": "Public domain",
+    "art": "NASA/USGS (Landsat)",
+    "desc": "La Paz, Bolivia is the highest capital in the world, located on the Andes’ Altiplano plateau at more than 3500 meters above sea level. It is situated in a bowl-"
+   },
+   {
+    "f": "La_Paz-center.jpg",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC BY-SA 3.0",
+    "art": "",
+    "desc": ""
+   },
+   {
+    "f": "Bolivia_-_La_Paz_02.jpg",
+    "w": 5223,
+    "h": 3739,
+    "lic": "CC BY 4.0",
+    "art": "P. Hughes",
+    "desc": "Catedral, Plaza Murillo, La Paz, Bolivia"
+   },
+   {
+    "f": "La_paz_1951.jpg",
+    "w": 9495,
+    "h": 6786,
+    "lic": "Public domain",
+    "art": "José Rodríguez M.",
+    "desc": "Old map of La Paz Bolivia from 1951"
+   }
+  ]
+ },
+ "saltena-2": {
+  "q": "Salteñas",
+  "c": [
+   {
+    "f": "Salteñas_(Plaza_Mayor)-2011-01.JPG",
+    "w": 3888,
+    "h": 2592,
+    "lic": "CC BY 3.0",
+    "art": "Tamorlan",
+    "desc": "Salteña (con marca de contenido picante)"
+   },
+   {
+    "f": "Salteñas_in_Urbarí_-_Santa_Cruz_de_la_Sierra,_Bolivia.jpg",
+    "w": 2886,
+    "h": 2228,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ruditaly",
+    "desc": "Salteñas in the Urbarí neighborhood of Santa Cruz de la Sierra, Bolivia."
+   },
+   {
+    "f": "Salteñas_en_Urbarí_-_Santa_Cruz_de_la_Sierra,_Bolivia.jpg",
+    "w": 2852,
+    "h": 3054,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ruditaly",
+    "desc": "Salteñas in Los Castores, in the Urbarí neighborhood of Santa Cruz de la Sierra, Bolivia."
+   },
+   {
+    "f": "Salteñas_de_pollo.jpg",
+    "w": 3128,
+    "h": 2346,
+    "lic": "CC BY-SA 4.0",
+    "art": "Swhite3",
+    "desc": "Una salteña de pollo en un café en Sucre"
+   },
+   {
+    "f": "Salteñas_Wheaton_MD_01.jpg",
+    "w": 4048,
+    "h": 3036,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bohemian Baltimore",
+    "desc": "Precooked, frozen Bolivian-American Salteñas."
+   },
+   {
+    "f": "Salteñas_(Plaza_Mayor)-2011.JPG",
+    "w": 3888,
+    "h": 2592,
+    "lic": "CC BY 3.0",
+    "art": "Tamorlan",
+    "desc": "Salteñas| Empanadas (Bolivia)"
+   },
+   {
+    "f": "Salteñas_Wheaton_MD_05.jpg",
+    "w": 4048,
+    "h": 3036,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bohemian Baltimore",
+    "desc": "Freshly baked Bolivian-American Salteñas."
+   },
+   {
+    "f": "Salteñas_Wheaton_MD_04.jpg",
+    "w": 4048,
+    "h": 2699,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bohemian Baltimore",
+    "desc": "Freshly baked Bolivian-American Salteñas."
+   },
+   {
+    "f": "Salteñas_Wheaton_MD_02.jpg",
+    "w": 4048,
+    "h": 3036,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bohemian Baltimore",
+    "desc": "Precooked, frozen Bolivian-American Salteñas."
+   },
+   {
+    "f": "Empanadas_salteñas_(al_paso).jpg",
+    "w": 6016,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Leonardovillada",
+    "desc": "jugosa y rellena con carne, pollo u otras carnes o queso, huevo duro, especias, y otros ingredientes, cocida al horno de barro."
+   },
+   {
+    "f": "Salteñas_Wheaton_MD_03.jpg",
+    "w": 3937,
+    "h": 2837,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bohemian Baltimore",
+    "desc": "Precooked, frozen Bolivian-American Salteñas."
+   },
+   {
+    "f": "Empanadas_salteñas_1.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 4.0",
+    "art": "Gonzalo Rivero",
+    "desc": "A dozen of empanadas"
+   }
+  ]
+ },
+ "saltena-3": {
+  "q": "Mercado Bolivia",
+  "c": [
+   {
+    "f": "Mercado_tejar_La_Paz_Bolivia_cementerio.jpg",
+    "w": 2422,
+    "h": 3160,
+    "lic": "CC BY-SA 4.0",
+    "art": "Talimendoza",
+    "desc": "Mercado"
+   },
+   {
+    "f": "Mercado_de_las_Brujas_Bolivia_20.jpg",
+    "w": 1691,
+    "h": 2536,
+    "lic": "CC BY 4.0",
+    "art": "Arabsalam",
+    "desc": "At the Witches Market in La Paz"
+   },
+   {
+    "f": "Mercado_de_las_Brujas_Bolivia_24.jpg",
+    "w": 3264,
+    "h": 1836,
+    "lic": "CC BY 4.0",
+    "art": "Arabsalam",
+    "desc": "Mural at the witches market in La Paz"
+   },
+   {
+    "f": "Mercado_de_las_Brujas_Bolivia_23.jpg",
+    "w": 1836,
+    "h": 2754,
+    "lic": "CC BY 4.0",
+    "art": "Arabsalam",
+    "desc": "Mural at the witches market in La Paz"
+   },
+   {
+    "f": "Mercado_Punata_-_Cochabamba_Bolivia_-_Mercado_Central_de_Punata_13.jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mauri777AE",
+    "desc": "Nuestros mercados y sus productos"
+   },
+   {
+    "f": "Mercado_Punata_-_Cochabamba_Bolivia_-_Mercado_Central_de_Punata_23_-_Chichería.jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mauri777AE",
+    "desc": "Nuestros mercados y sus productos"
+   },
+   {
+    "f": "Mercado_de_las_Brujas_Bolivia_37.jpg",
+    "w": 1836,
+    "h": 2805,
+    "lic": "CC BY 4.0",
+    "art": "Arabsalam",
+    "desc": "At the witches market in La Paz"
+   },
+   {
+    "f": "Mercado_de_las_Brujas_Bolivia_25.jpg",
+    "w": 2727,
+    "h": 1818,
+    "lic": "CC BY 4.0",
+    "art": "Arabsalam",
+    "desc": "At the witches market in La Paz"
+   },
+   {
+    "f": "Mercado_de_las_Brujas_Bolivia_34.jpg",
+    "w": 1836,
+    "h": 3264,
+    "lic": "CC BY 4.0",
+    "art": "Arabsalam",
+    "desc": "At the witches market in La Paz"
+   },
+   {
+    "f": "Mercado_de_las_Brujas_Bolivia_27.jpg",
+    "w": 1836,
+    "h": 3264,
+    "lic": "CC BY 4.0",
+    "art": "Arabsalam",
+    "desc": "At the witches market in La Paz"
+   },
+   {
+    "f": "Mercado_de_las_Brujas_Bolivia_28.jpg",
+    "w": 1735,
+    "h": 3084,
+    "lic": "CC BY 4.0",
+    "art": "Arabsalam",
+    "desc": "At the witches market in La Paz"
+   },
+   {
+    "f": "Mercado_de_las_Brujas_Bolivia_35.jpg",
+    "w": 1836,
+    "h": 3335,
+    "lic": "CC BY 4.0",
+    "art": "Arabsalam",
+    "desc": "At the witches market in La Paz"
+   }
+  ]
+ },
+ "masgouf-0": {
+  "q": "Masgouf",
+  "c": [
+   {
+    "f": "Masgouf.jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC BY-SA 4.0",
+    "art": "Hill93",
+    "desc": "Masgouf is considered the national dish of Iraq."
+   },
+   {
+    "f": "Iraqi_Masgouf_Restaurant-Mosul_01.jpg",
+    "w": 4000,
+    "h": 2252,
+    "lic": "CC BY-SA 4.0",
+    "art": "Abdulsalam Al Dabbagh",
+    "desc": "Photos from Iraq"
+   },
+   {
+    "f": "Iraqi_Masgouf_Restaurant-Mosul_02.jpg",
+    "w": 4000,
+    "h": 2252,
+    "lic": "CC BY-SA 4.0",
+    "art": "Abdulsalam Al Dabbagh",
+    "desc": "Photos from Iraq"
+   },
+   {
+    "f": "The_famed_masgouf_-_Flickr_-_Al_Jazeera_English.jpg",
+    "w": 3888,
+    "h": 2592,
+    "lic": "CC BY-SA 2.0",
+    "art": "Al Jazeera English",
+    "desc": "A river carp caught from the Tigris. Photo by Omar Chatriwala"
+   },
+   {
+    "f": "Iraqi_Masgouf_Fish.jpg",
+    "w": 640,
+    "h": 640,
+    "lic": "CC BY-SA 4.0",
+    "art": "Raffrommars",
+    "desc": ""
+   },
+   {
+    "f": "Masgouf,_an_Iraqi_tradition_-_Flickr_-_Al_Jazeera_English.jpg",
+    "w": 3888,
+    "h": 2592,
+    "lic": "CC BY-SA 2.0",
+    "art": "Al Jazeera English",
+    "desc": "Masgouf: an Iraqi tradition"
+   },
+   {
+    "f": "Grilling_masgouf_-_Flickr_-_Al_Jazeera_English.jpg",
+    "w": 3888,
+    "h": 2592,
+    "lic": "CC BY-SA 2.0",
+    "art": "Al Jazeera English",
+    "desc": "Grilling masgouf"
+   },
+   {
+    "f": "Mazgouf_in_Alton_Kopri_in_2017_26.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Levi Clancy",
+    "desc": "Alton Kopri in 2017, before the Kurdistan referendum while it was under control of the Kurdistan Regional Government in the disputed territories with federal Ir"
+   },
+   {
+    "f": "Views_around_Teyrawa_Bazaar_in_Erbil_11.jpg",
+    "w": 6016,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Levi Clancy",
+    "desc": "Views around Teyrawa Bazaar in Erbil"
+   },
+   {
+    "f": "Views_around_Teyrawa_Bazaar_in_Erbil_12.jpg",
+    "w": 6016,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Levi Clancy",
+    "desc": "Views around Teyrawa Bazaar in Erbil"
+   },
+   {
+    "f": "Fish_cookedon_an_open_flame_-_Flickr_-_Al_Jazeera_English.jpg",
+    "w": 3888,
+    "h": 2592,
+    "lic": "CC BY-SA 2.0",
+    "art": "Al Jazeera English",
+    "desc": "Fish cookedon an open flame"
+   },
+   {
+    "f": "Masgouf_(30364994954).jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC BY 2.0",
+    "art": "David Stanley from Nanaimo, Canada",
+    "desc": "Iraq's national dish is masgouf, carp split down the middle and slowly grilled on a fire altar. Baghdad is famous for its masgouf restaurants along the Tigris R"
+   }
+  ]
+ },
+ "masgouf-1": {
+  "q": "Abu Nuwas Street Baghdad",
+  "c": [
+   {
+    "f": "شارع_ابو_نؤاس.jpg",
+    "w": 2500,
+    "h": 2500,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mustafa Nader",
+    "desc": "Abu Nawas Street in Eastern Karrada in Baghdad at night"
+   },
+   {
+    "f": "Baghdad_Red_zone.jpg",
+    "w": 3000,
+    "h": 2250,
+    "lic": "Public domain",
+    "art": "Robert Smith",
+    "desc": "Baghdad, the two large buildings in the middle of the photo are (Ishtar Sheraton hotel) and (Palestine Meridian hotel), the trees in the middle of the photo are"
+   },
+   {
+    "f": "Abu_Nuwas_Street_2010_-_panoramio.jpg",
+    "w": 3840,
+    "h": 2160,
+    "lic": "CC BY 3.0",
+    "art": "zin_live",
+    "desc": "Abu Nuwas Street 2010"
+   },
+   {
+    "f": "من_حدائق_كورنيش_ابو_نواس_....jpg",
+    "w": 3696,
+    "h": 2448,
+    "lic": "CC BY-SA 3.0",
+    "art": "Nawar GJ",
+    "desc": "حدائق كورنيش شارع أبو نواس المطلة على نهر دجلة ويظهر في الصورة مبنى فندق عشتار شيراتون وفندق فلسطين"
+   },
+   {
+    "f": "صورة_لتمثال_شهرزاد.jpg",
+    "w": 3751,
+    "h": 2814,
+    "lic": "CC BY-SA 4.0",
+    "art": "Abdulrzaq1",
+    "desc": "It is a historical monument located in Baghdad on the banks of the Tigris River on Abu Nuwas Street"
+   },
+   {
+    "f": "شارع_البو_نؤاس_.jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mohammmed jaleel Al-khazraji",
+    "desc": "شارع أبو نؤاس في الكرادة الشرقية ببغداد ليلا"
+   },
+   {
+    "f": "تمثال_أبو_نؤاس.JPG",
+    "w": 1944,
+    "h": 2592,
+    "lic": "CC BY 2.5",
+    "art": "",
+    "desc": ""
+   },
+   {
+    "f": "تمثال_شهريار.jpg",
+    "w": 3983,
+    "h": 2987,
+    "lic": "CC BY-SA 4.0",
+    "art": "Abdulrzaq1",
+    "desc": "It is a historical monument located in Baghdad on the banks of the Tigris River on Abu Nuwas Street"
+   },
+   {
+    "f": "Walls_come_tumbling_down_DVIDS176465.jpg",
+    "w": 1944,
+    "h": 2896,
+    "lic": "Public domain",
+    "art": "Sgt. Rebekah Malone",
+    "desc": "Hesco barrier removal along Abu Nuwas Street was further proof of the implementation of the Security Agreement as Combat Outpost 102 in the Rusafa district of B"
+   }
+  ]
+ },
+ "masgouf-2": {
+  "q": "Tigris Baghdad",
+  "c": [
+   {
+    "f": "Fall_Of_Baghdad_(Diez_Albums).jpg",
+    "w": 9472,
+    "h": 5963,
+    "lic": "Public domain",
+    "art": "14th century artist",
+    "desc": "Fall Of Baghdad (Diez Albums). Detail: a leading official's failed attempt to escape by boat from the city (center right): \"The davāt-dār (chief secretary) who "
+   },
+   {
+    "f": "Tigris_in_Baghdad_1958_01.jpg",
+    "w": 2856,
+    "h": 1897,
+    "lic": "CC BY-SA 4.0",
+    "art": "Don Christie",
+    "desc": "View of the Tigris in Baghdad in 1958"
+   },
+   {
+    "f": "Tigris_in_Baghdad_1958_04.jpg",
+    "w": 4917,
+    "h": 3253,
+    "lic": "CC BY-SA 4.0",
+    "art": "Don Christie",
+    "desc": "View of the Tigris in Baghdad in 1958"
+   },
+   {
+    "f": "Tigris_in_Baghdad_1958_02.jpg",
+    "w": 2820,
+    "h": 1845,
+    "lic": "CC BY-SA 4.0",
+    "art": "Don Christie",
+    "desc": "View of the Tigris in Baghdad in 1958"
+   },
+   {
+    "f": "Tigris_in_Baghdad_1958_03.jpg",
+    "w": 2840,
+    "h": 2043,
+    "lic": "CC BY-SA 4.0",
+    "art": "Don Christie",
+    "desc": "View of the Tigris in Baghdad in 1958"
+   },
+   {
+    "f": "Guffa_on_the_Tigris,_Baghdad,_1932.jpg",
+    "w": 3874,
+    "h": 2977,
+    "lic": "Public domain",
+    "art": "American Colony (Jerusalem). Photo Department",
+    "desc": "Guffa (traditional round boat) on the Tigris, Baghdad, 1932"
+   },
+   {
+    "f": "Tigris,_Baghdad.jpg",
+    "w": 4032,
+    "h": 2268,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kushared (Mohammed Sardar)",
+    "desc": "An evening in Tigris in Baghdad, last few days of 2021."
+   },
+   {
+    "f": "Tigris_River_in_Baghdad_(2016).jpg",
+    "w": 2710,
+    "h": 542,
+    "lic": "CC BY 2.0",
+    "art": "Chairman of the Joint Chiefs of Staff from Washington D.C, United States",
+    "desc": "An aerial view of the Tigris River as it flows through Baghdad, July 31st, 2016. (DoD Photo by Navy Petty Officer 2nd Class Dominique A. Pineiro)"
+   },
+   {
+    "f": "160731-D-PB383-021_Tigris_River_flows_through_Baghdad,_July_2016.JPG",
+    "w": 3000,
+    "h": 2000,
+    "lic": "Public domain",
+    "art": "DoD photo by Navy Petty Officer 2nd Class Dominique A. Pineiro",
+    "desc": "The Tigris River flows through Baghdad, July 31, 2016. Iraqi combat engineers built an improved river bridge over the Tigris near Qayyarah to aid in the offensi"
+   },
+   {
+    "f": "Baghdad_island_and_Tigris_river.jpg",
+    "w": 4608,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Hassny Adel",
+    "desc": ""
+   },
+   {
+    "f": "Tigris_river_in_Baghdad.png",
+    "w": 3258,
+    "h": 1076,
+    "lic": "CC BY-SA 4.0",
+    "art": "MohammadHuzam",
+    "desc": "صورة لنهر دجلة ملتقطة من جسر الشهداء، بغداد، العراق."
+   },
+   {
+    "f": "Guffas_at_the_shore_of_the_Tigris,_Baghdad,_1920s.jpg",
+    "w": 1280,
+    "h": 784,
+    "lic": "Public domain",
+    "art": "Unknown authorUnknown author",
+    "desc": "Guffas (round boats) at the shore of the Tigris, Baghdad, 1920s"
+   }
+  ]
+ },
+ "masgouf-3": {
+  "q": "Carp grilled fire Iraq",
+  "c": [
+   {
+    "f": "Masgouf_(30364994954).jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC BY 2.0",
+    "art": "David Stanley from Nanaimo, Canada",
+    "desc": "Iraq's national dish is masgouf, carp split down the middle and slowly grilled on a fire altar. Baghdad is famous for its masgouf restaurants along the Tigris R"
+   }
+  ]
+ },
+ "rolex-0": {
+  "q": "Rolex Uganda",
+  "c": [
+   {
+    "f": "Rolex_in_Mbarara.jpg",
+    "w": 1944,
+    "h": 2592,
+    "lic": "CC BY-SA 4.0",
+    "art": "Fralian",
+    "desc": "Rolex is food in Uganda made of eggs and chapati"
+   },
+   {
+    "f": "Rolex_Chapati_Shop.jpg",
+    "w": 1970,
+    "h": 1537,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jozef020",
+    "desc": "What is Rolex Chapati? Despite the name, it has nothing to do with the luxury watch brand we are familiar with! Instead, “Rolex” is a combination of two words: "
+   },
+   {
+    "f": "Well_prepared_rolex_red_to_eat.jpg",
+    "w": 1372,
+    "h": 3048,
+    "lic": "CC BY-SA 4.0",
+    "art": "Zahara5555",
+    "desc": "Rolex"
+   },
+   {
+    "f": "Changing_the_rolex_egg_1.jpg",
+    "w": 3368,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ssemmanda will",
+    "desc": "Preparing a rolex-Changing the rolex egg"
+   },
+   {
+    "f": "A_bitten_off_Ugandan_rolex.jpg",
+    "w": 2160,
+    "h": 3840,
+    "lic": "CC BY-SA 4.0",
+    "art": "B722N",
+    "desc": "A bitten off rolex (eggs and vegetables rolled together with a chapatti(s) in Uganda"
+   },
+   {
+    "f": "Fried_eggs_for_making_a_rolex.jpg",
+    "w": 3984,
+    "h": 2880,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ssemmanda will",
+    "desc": "Fried eggs with tomatoes while making a rolex"
+   },
+   {
+    "f": "Rolex_wrap.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC0",
+    "art": "Roxanne.heston",
+    "desc": "Rolex breakfast wrap from Mbale, Uganda"
+   },
+   {
+    "f": "ROLEX2.jpg",
+    "w": 1140,
+    "h": 760,
+    "lic": "CC BY-SA 4.0",
+    "art": "Teefe Timothy Mulindwa",
+    "desc": "This is an image of \"African people at work\" from"
+   },
+   {
+    "f": "Changing_the_rolex_egg.jpg",
+    "w": 3384,
+    "h": 2513,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ssemmanda will",
+    "desc": "Preparing a rolex-Changing the rolex egg"
+   },
+   {
+    "f": "Drying_the_rolex_egg.jpg",
+    "w": 3560,
+    "h": 2417,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ssemmanda will",
+    "desc": "Preparing a rolex-Drying the rolex egg"
+   },
+   {
+    "f": "Rolex_yafe_ba_nauganda.jpg",
+    "w": 1764,
+    "h": 2028,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ssozi karim",
+    "desc": "This is an image of \"African people at work\" from"
+   },
+   {
+    "f": "Rolex_(food)_02.jpg",
+    "w": 7572,
+    "h": 5504,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ssemmanda will",
+    "desc": "A rolex stall (food)"
+   }
+  ]
+ },
+ "rolex-1": {
+  "q": "Chapati Uganda",
+  "c": [
+   {
+    "f": "Chapati_in_uganda.JPG",
+    "w": 4288,
+    "h": 3216,
+    "lic": "CC BY-SA 4.0",
+    "art": "MBABALI DENIS JORUM",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Rolex_Chapati_Shop.jpg",
+    "w": 1970,
+    "h": 1537,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jozef020",
+    "desc": "What is Rolex Chapati? Despite the name, it has nothing to do with the luxury watch brand we are familiar with! Instead, “Rolex” is a combination of two words: "
+   },
+   {
+    "f": "Ekikomando_05.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY 4.0",
+    "art": "Denis kasozi",
+    "desc": "Ekikomando is one of the most common and cheapest street fast foods in Uganda. It is consists of chapatis cut into pieces and beans added as sauce. Some people "
+   },
+   {
+    "f": "A_cup_of_milk,_a_chapati_and_an_egg_-_typical_Ugandan_breakfast.jpg",
+    "w": 2448,
+    "h": 1963,
+    "lic": "CC BY 4.0",
+    "art": "Owobusingye",
+    "desc": "A cup of milk, a chapati and an egg - typical Ugandan breakfast"
+   },
+   {
+    "f": "Chapati_2025.jpg",
+    "w": 3648,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ssemmanda will",
+    "desc": "Chapatis made in Uganda that are blended with fried to make a rolex."
+   },
+   {
+    "f": "Chapati_kahawa.jpg",
+    "w": 3803,
+    "h": 2279,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jozef020",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Chapati_Dough_04.jpg",
+    "w": 8112,
+    "h": 5252,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ssemmanda will",
+    "desc": "Chapati Dough"
+   },
+   {
+    "f": "Chapati_Dough.jpg",
+    "w": 5376,
+    "h": 3705,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ssemmanda will",
+    "desc": "Chapati Dough"
+   },
+   {
+    "f": "Chapati_6.jpg",
+    "w": 7128,
+    "h": 5036,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ssemmanda will",
+    "desc": "Further flattening of the Chapati Dough beefore frying chapati"
+   },
+   {
+    "f": "Chapati_Dough_03.jpg",
+    "w": 8256,
+    "h": 4976,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ssemmanda will",
+    "desc": "Chapati Dough"
+   },
+   {
+    "f": "Frying_Chapati_01.jpg",
+    "w": 8256,
+    "h": 4473,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ssemmanda will",
+    "desc": "Frying chapati"
+   },
+   {
+    "f": "Chapati_Dough_02.jpg",
+    "w": 8124,
+    "h": 4713,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ssemmanda will",
+    "desc": "Chapati Dough"
+   }
+  ]
+ },
+ "rolex-2": {
+  "q": "Kampala street",
+  "c": [
+   {
+    "f": "Kampala_Kasubi_Tombs.jpg",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 2.0",
+    "art": "not not phil from SF, CA, US",
+    "desc": "The Kasubi Tombs in Kampala, Uganda."
+   },
+   {
+    "f": "Uganda_-_Kampala_street_scene.jpg",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC BY 2.0",
+    "art": "futureatlas.com",
+    "desc": "Rapid urbanization is transforming Africa . Usable with attribution and link to: FutureAtlas.com"
+   },
+   {
+    "f": "Kampala_street_scene.jpg",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC BY-SA 2.0",
+    "art": "Paul Scott from South Africa",
+    "desc": "Kampala street scene"
+   },
+   {
+    "f": "Kampala_capital_of_Uganda_busy_streets.jpg",
+    "w": 4032,
+    "h": 2268,
+    "lic": "CC BY-SA 4.0",
+    "art": "Thelifeofdaniel1994",
+    "desc": "This image was taken during the nssf Kampala hills run in Kampala the capital of Uganda by @thelifeofdaniel1994"
+   },
+   {
+    "f": "Kampala_Evening_fall.jpg",
+    "w": 712,
+    "h": 712,
+    "lic": "CC BY-SA 4.0",
+    "art": "Afri Ug",
+    "desc": "Signposts and views as travel along entebbe road...Rainy skies"
+   },
+   {
+    "f": "Old_Kampala_hospital_entrance_01.jpg",
+    "w": 4032,
+    "h": 2268,
+    "lic": "CC BY-SA 4.0",
+    "art": "BalukuBrian",
+    "desc": "Old Kampala hospital entrace"
+   },
+   {
+    "f": "Old_Kampala_hospital_entrance_02.jpg",
+    "w": 4032,
+    "h": 2268,
+    "lic": "CC BY-SA 4.0",
+    "art": "BalukuBrian",
+    "desc": "Old Kampala hospital entrace"
+   },
+   {
+    "f": "Bwaise_street,Kampala_Uganda.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Raphyraphix ug",
+    "desc": "Area of youths"
+   },
+   {
+    "f": "Empty_road_in_Kampala_during_a_covid19_lockdown_in_Uganda.jpg",
+    "w": 4160,
+    "h": 3120,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ndahiro derrick",
+    "desc": "Empty road in Kampala during a covid19 lockdown in Uganda"
+   },
+   {
+    "f": "Nakivubo,_Kampala-Uganda.jpg",
+    "w": 3264,
+    "h": 1840,
+    "lic": "CC BY-SA 4.0",
+    "art": "Angella Birungi",
+    "desc": "This photo was taken at Nakivubo which is a city centre in Kampala Uganda at 7:00pm. This is the peak hour for people returning home from work so there is alot "
+   },
+   {
+    "f": "Downtown_Street_Scene_-_Kampala_-_Uganda_-_01.jpg",
+    "w": 2736,
+    "h": 3648,
+    "lic": "CC BY-SA 3.0",
+    "art": "Adam Jones, Ph.D.",
+    "desc": "Downtown Street Scene - Kampala - Uganda - 01"
+   },
+   {
+    "f": "Street_scene_in_Kamokya,_Kampala_(4332277848).jpg",
+    "w": 2272,
+    "h": 1704,
+    "lic": "CC BY 2.0",
+    "art": "SuSanA Secretariat",
+    "desc": "This picture was taken in a low lying poor area of Kamokya. Again the problem of inundation becomes visible. The poor conditions of the paths and the narrowness"
+   }
+  ]
+ },
+ "rolex-3": {
+  "q": "Rolex chapati egg",
+  "c": [
+   {
+    "f": "Rolex_Chapati_Shop.jpg",
+    "w": 1970,
+    "h": 1537,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jozef020",
+    "desc": "What is Rolex Chapati? Despite the name, it has nothing to do with the luxury watch brand we are familiar with! Instead, “Rolex” is a combination of two words: "
+   },
+   {
+    "f": "Changing_the_rolex_egg_1.jpg",
+    "w": 3368,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ssemmanda will",
+    "desc": "Preparing a rolex-Changing the rolex egg"
+   },
+   {
+    "f": "Fried_eggs_for_making_a_rolex.jpg",
+    "w": 3984,
+    "h": 2880,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ssemmanda will",
+    "desc": "Fried eggs with tomatoes while making a rolex"
+   },
+   {
+    "f": "Rolex_in_Mbarara.jpg",
+    "w": 1944,
+    "h": 2592,
+    "lic": "CC BY-SA 4.0",
+    "art": "Fralian",
+    "desc": "Rolex is food in Uganda made of eggs and chapati"
+   },
+   {
+    "f": "Pouring_the_rolex_egg_on_the_frying_pan.jpg",
+    "w": 3736,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ssemmanda will",
+    "desc": "Preparing a rolex-Pouring the rolex egg on the frying pan"
+   },
+   {
+    "f": "Drying_the_rolex_egg_1.jpg",
+    "w": 4080,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ssemmanda will",
+    "desc": "Preparing a rolex-Drying the rolex egg"
+   },
+   {
+    "f": "Pouring_the_rolex_egg_on_the_frying_pan_3.jpg",
+    "w": 3176,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ssemmanda will",
+    "desc": "Preparing a rolex-Pouring the rolex egg on the frying pan"
+   },
+   {
+    "f": "Pouring_the_rolex_egg_on_the_frying_pan_4.jpg",
+    "w": 3144,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ssemmanda will",
+    "desc": "Preparing a rolex-Pouring the rolex egg on the frying pan"
+   },
+   {
+    "f": "Pouring_the_rolex_egg_on_the_frying_pan_1.jpg",
+    "w": 3456,
+    "h": 2968,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ssemmanda will",
+    "desc": "Preparing a rolex-Pouring the rolex egg on the frying pan"
+   },
+   {
+    "f": "Pouring_the_rolex_egg_on_the_frying_pan_2.jpg",
+    "w": 3264,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ssemmanda will",
+    "desc": "Preparing a rolex-Pouring the rolex egg on the frying pan"
+   },
+   {
+    "f": "Changing_the_rolex_egg.jpg",
+    "w": 3384,
+    "h": 2513,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ssemmanda will",
+    "desc": "Preparing a rolex-Changing the rolex egg"
+   },
+   {
+    "f": "Drying_the_rolex_egg.jpg",
+    "w": 3560,
+    "h": 2417,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ssemmanda will",
+    "desc": "Preparing a rolex-Drying the rolex egg"
+   }
+  ]
+ },
+ "larb-0": {
+  "q": "Larb",
+  "c": [
+   {
+    "f": "Day_224-_Chicken_Larb_(7947748382).jpg",
+    "w": 5616,
+    "h": 3744,
+    "lic": "CC BY 2.0",
+    "art": "Sodanie Chea from Norwalk, Ca, United States",
+    "desc": "Larb or \"Laab\" is a semi salty and spicy dish. It's minced meat mixed with lots of different spices, and vegetables. One of my favorite dishes."
+   },
+   {
+    "f": "Laab_im_Walde_-_Bärenberg_-_Gelbwürfeliger_Dickkopffalter_(Carterocephalus_palaemon).jpg",
+    "w": 3000,
+    "h": 2249,
+    "lic": "CC BY-SA 3.0",
+    "art": "Haeferl",
+    "desc": "Gelbwürfeliger Dickkopffalter (Carterocephalus palaemon) am Bärenberg in Laab im Walde"
+   },
+   {
+    "f": "LaoFood_LarbNeua.JPG",
+    "w": 3008,
+    "h": 2000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jpatokal",
+    "desc": "Larb neua (Lao-style beef salad). Taken at Dok Champa Restaurant, Vientiane, Laos."
+   },
+   {
+    "f": "LARB_Issue1.jpg",
+    "w": 735,
+    "h": 1010,
+    "lic": "CC BY-SA 4.0",
+    "art": "Peacocktails",
+    "desc": "Los Angeles Review of Books, Issue 1"
+   },
+   {
+    "f": "Golden_Cuisine_cooked_beef_laab.jpg",
+    "w": 3618,
+    "h": 2713,
+    "lic": "CC BY 4.0",
+    "art": "Sbrooks36",
+    "desc": "Cooked beef laab from Golden Cuisine at Hmongtown Market"
+   },
+   {
+    "f": "Larb_Nua_(5329148295).jpg",
+    "w": 4320,
+    "h": 3240,
+    "lic": "CC BY 2.0",
+    "art": "Ryan Snyder",
+    "desc": "Larb Nua"
+   },
+   {
+    "f": "20250525_Laab_im_Walde_NZ92085.jpg",
+    "w": 8256,
+    "h": 5504,
+    "lic": "CC BY-SA 4.0",
+    "art": "Granada",
+    "desc": "Laab im Walde, Blick von Südwesten"
+   },
+   {
+    "f": "2015_10_10_Klosterkapelle_Laab_im_Walde.jpg",
+    "w": 3540,
+    "h": 5310,
+    "lic": "CC BY-SA 4.0",
+    "art": "user:Hannes_24",
+    "desc": "Kapelle im Kloster Laab im Walde; Klosteranlage der Barmherzigen Schwestern vom hl. Vinzenz von Paul"
+   },
+   {
+    "f": "Laab_im_Walde_Bierbrunnaquädukt.jpg",
+    "w": 768,
+    "h": 1024,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ailura",
+    "desc": "Laab im Walde:Bierbrunnaquädukt"
+   },
+   {
+    "f": "Laab_im_Walde_HQL_Einstiegsturm_115.jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ailura",
+    "desc": "Laab im Walde: Kanalbrücke Fammersgraben, Einstiegsturm 115 der 2. Wiener Hochquellwasserleitung"
+   },
+   {
+    "f": "Lao_meat_Larb.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bounthy",
+    "desc": "This dish is popular among Lao people who prefer Larb with a slightly bitter taste. It is also usually eaten with cucumber, and vegetables with a slight bitter "
+   },
+   {
+    "f": "Monastery_Laab_2.JPG",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY-SA 4.0",
+    "art": "Tiefkuehlfan",
+    "desc": "Kloster in Laab im Walde."
+   }
+  ]
+ },
+ "larb-1": {
+  "q": "Luang Prabang",
+  "c": [
+   {
+    "f": "Carved_wooden_bench_furniture_and_crafts_at_Heuan_Chan_heritage_house_in_Luang_Prabang_Laos.jpg",
+    "w": 4691,
+    "h": 4691,
+    "lic": "CC BY-SA 4.0",
+    "art": "Basile Morin",
+    "desc": "Carved wooden bench, furniture, textile crafts, lanterns and suspended mobile sculptures, at the wooden Heuan Chan heritage house, stilt building with wooden ce"
+   },
+   {
+    "f": "Canopy_bed_of_Amantaka_Suite_in_Amantaka_luxury_Resort_&_Hotel_in_Luang_Prabang_Laos.jpg",
+    "w": 5795,
+    "h": 4346,
+    "lic": "CC BY-SA 4.0",
+    "art": "Basile Morin",
+    "desc": "Canopy bed of Amantaka Suite in Amantaka luxury resort and hotel in Luang Prabang, Laos. Amantaka is one of the 34 properties operated by Aman Resorts, hospital"
+   },
+   {
+    "f": "Reception_lounge_at_Amantaka_luxury_Resort_&_Hotel_at_blue_hour_in_Luang_Prabang_Laos.jpg",
+    "w": 6247,
+    "h": 4165,
+    "lic": "CC BY-SA 4.0",
+    "art": "Basile Morin",
+    "desc": "Reception lounge at Amantaka luxury resort and hotel at blue hour in Luang Prabang, Laos, with couch and a candle lantern on the low table. Amantaka is one of t"
+   },
+   {
+    "f": "Pirogue_and_boat_on_the_Mekong_with_colorful_sky_at_sunset_in_Luang_Prabang_Laos.jpg",
+    "w": 5376,
+    "h": 3360,
+    "lic": "CC BY-SA 4.0",
+    "art": "Basile Morin",
+    "desc": "Pirogue and boat on the Mekong with colorful sky at sunset in Luang Prabang, Laos."
+   },
+   {
+    "f": "Pirogue_running_from_the_Nam_Khan_river_to_the_Mekong_a_sunny_day_in_Luang_Prabang_Laos.jpg",
+    "w": 5937,
+    "h": 3711,
+    "lic": "CC BY-SA 4.0",
+    "art": "Basile Morin",
+    "desc": "Pirogue running from the Nam Khan river to the Mekong a sunny day in Luang Prabang, Laos."
+   },
+   {
+    "f": "Boats_on_the_Mekong_with_dark_clouds_and_blue_sky_in_the_late_afternoon_in_Luang_Prabang_Laos.jpg",
+    "w": 6262,
+    "h": 3914,
+    "lic": "CC BY-SA 4.0",
+    "art": "Basile Morin",
+    "desc": "Boats on the Mekong with dark clouds and blue sky in the late afternoon Luang Prabang, Laos."
+   },
+   {
+    "f": "Landscape_with_rainbow_and_the_Old_Bridge_over_the_Nam_Khan_river_in_Luang_Prabang_Laos.jpg",
+    "w": 6666,
+    "h": 4166,
+    "lic": "CC BY-SA 4.0",
+    "art": "Basile Morin",
+    "desc": "Landscape with rainbow and the Old Bridge over the Nam Khan river, Phetsarat road, in Luang Prabang, Laos."
+   },
+   {
+    "f": "View_of_Mount_Phou_Si_and_Mekong_bank_at_sunset_seen_from_Wat_Chomphet_in_Luang_Prabang_Laos.jpg",
+    "w": 6720,
+    "h": 4200,
+    "lic": "CC BY-SA 4.0",
+    "art": "Basile Morin",
+    "desc": "View of Mount Phou Si and water reflection of lights on the Mekong bank, at sunset with boats, seen from Wat Chomphet, at the top of a hill on the opposite bank"
+   },
+   {
+    "f": "Mountains_Mekong_river_and_dwellings_seen_from_Mount_Phou_Si_at_dusk_in_Luang_Prabang_Laos.jpg",
+    "w": 6264,
+    "h": 4176,
+    "lic": "CC BY-SA 4.0",
+    "art": "Basile Morin",
+    "desc": "Mountains, Mekong river and dwellings, seen from Mount Phou Si at evening dusk, in Luang Prabang, Laos."
+   },
+   {
+    "f": "Panoramic_view_of_Wat_Pa_Phon_Phao_and_Nam_Khan_river_seen_from_Old_French_Bridge_Luang_Prabang_Laos.jpg",
+    "w": 6598,
+    "h": 4399,
+    "lic": "CC BY-SA 4.0",
+    "art": "Basile Morin",
+    "desc": "Panoramic view of the Buddhist temple Wat Pa Phon Phao, across the muddy Nam Khan river, with green forest and clouds over the hills, during the monsoon in Luan"
+   },
+   {
+    "f": "Mountains_clouds_Mekong_and_dwellings_from_Mount_Phou_Si_at_sunrise_in_Luang_Prabang_Laos.jpg",
+    "w": 6484,
+    "h": 3647,
+    "lic": "CC BY-SA 4.0",
+    "art": "Basile Morin",
+    "desc": "Mountains with fog and low clouds, muddy water of the Mekong river and dwellings among trees, during the monsoon, view from Mount Phou Si, at sunrise (6:00 am),"
+   },
+   {
+    "f": "Rainbow_over_stupa_at_Wat_Phone_Sa_Ath_Phatiya_Moungkoun_bouddhist_temple_in_Luang_Prabang_Laos.jpg",
+    "w": 5514,
+    "h": 3446,
+    "lic": "CC BY-SA 4.0",
+    "art": "Basile Morin",
+    "desc": "Rainbow over a stupa at Wat Phone Sa Ath Phatiya Moungkoun, Buddhist temple in Luang Prabang, Laos."
+   }
+  ]
+ },
+ "larb-2": {
+  "q": "Laap Laos",
+  "c": [
+   {
+    "f": "Day_224-_Chicken_Larb_(7947748382).jpg",
+    "w": 5616,
+    "h": 3744,
+    "lic": "CC BY 2.0",
+    "art": "Sodanie Chea from Norwalk, Ca, United States",
+    "desc": "Larb or \"Laab\" is a semi salty and spicy dish. It's minced meat mixed with lots of different spices, and vegetables. One of my favorite dishes."
+   },
+   {
+    "f": "LaoFood_LarbNeua.JPG",
+    "w": 3008,
+    "h": 2000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jpatokal",
+    "desc": "Larb neua (Lao-style beef salad). Taken at Dok Champa Restaurant, Vientiane, Laos."
+   },
+   {
+    "f": "Laab_im_Walde_-_Bärenberg_-_Gelbwürfeliger_Dickkopffalter_(Carterocephalus_palaemon).jpg",
+    "w": 3000,
+    "h": 2249,
+    "lic": "CC BY-SA 3.0",
+    "art": "Haeferl",
+    "desc": "Gelbwürfeliger Dickkopffalter (Carterocephalus palaemon) am Bärenberg in Laab im Walde"
+   },
+   {
+    "f": "Golden_Cuisine_cooked_beef_laab.jpg",
+    "w": 3618,
+    "h": 2713,
+    "lic": "CC BY 4.0",
+    "art": "Sbrooks36",
+    "desc": "Cooked beef laab from Golden Cuisine at Hmongtown Market"
+   },
+   {
+    "f": "20250525_Laab_im_Walde_NZ92085.jpg",
+    "w": 8256,
+    "h": 5504,
+    "lic": "CC BY-SA 4.0",
+    "art": "Granada",
+    "desc": "Laab im Walde, Blick von Südwesten"
+   },
+   {
+    "f": "Larb_Nua_(5329148295).jpg",
+    "w": 4320,
+    "h": 3240,
+    "lic": "CC BY 2.0",
+    "art": "Ryan Snyder",
+    "desc": "Larb Nua"
+   },
+   {
+    "f": "2015_10_10_Klosterkapelle_Laab_im_Walde.jpg",
+    "w": 3540,
+    "h": 5310,
+    "lic": "CC BY-SA 4.0",
+    "art": "user:Hannes_24",
+    "desc": "Kapelle im Kloster Laab im Walde; Klosteranlage der Barmherzigen Schwestern vom hl. Vinzenz von Paul"
+   },
+   {
+    "f": "Laab_im_Walde_Bierbrunnaquädukt.jpg",
+    "w": 768,
+    "h": 1024,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ailura",
+    "desc": "Laab im Walde:Bierbrunnaquädukt"
+   },
+   {
+    "f": "Laab_im_Walde_HQL_Einstiegsturm_115.jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ailura",
+    "desc": "Laab im Walde: Kanalbrücke Fammersgraben, Einstiegsturm 115 der 2. Wiener Hochquellwasserleitung"
+   },
+   {
+    "f": "Monastery_Laab_2.JPG",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY-SA 4.0",
+    "art": "Tiefkuehlfan",
+    "desc": "Kloster in Laab im Walde."
+   },
+   {
+    "f": "Larb_Thai_food_.JPG",
+    "w": 2000,
+    "h": 948,
+    "lic": "CC BY-SA 4.0",
+    "art": "Tris_T7",
+    "desc": ""
+   },
+   {
+    "f": "Laab_im_Walde.jpg",
+    "w": 2000,
+    "h": 667,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ailura",
+    "desc": "Laab im Walde: Blick von Süden"
+   }
+  ]
+ },
+ "larb-3": {
+  "q": "Sticky rice basket Laos",
+  "c": [
+   {
+    "f": "Lao_sticky_rice.jpg",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC BY-SA 2.0",
+    "art": "Thomas Wanhoff",
+    "desc": "Lao sticky rice, served in a traditional basket."
+   },
+   {
+    "f": "Tray_with_food_in_Laos.jpg",
+    "w": 5249,
+    "h": 3937,
+    "lic": "CC BY-SA 4.0",
+    "art": "Basile Morin",
+    "desc": "Wicker tray with bowls of food cooked for the Buddhist monks of the temple of Don Det, Laos. Among the dishes, there are pieces of watermelon, boiled green leav"
+   },
+   {
+    "f": "Steaming_rice.jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY 2.0",
+    "art": "Feral Arts",
+    "desc": "Lao sticky rice being steamed in traditional baskets, Luang Prabang."
+   },
+   {
+    "f": "Lao_Katang_girl_steams_rice.JPG",
+    "w": 2048,
+    "h": 1360,
+    "lic": "CC BY-SA 3.0",
+    "art": "BigBrotherMouse",
+    "desc": "A Katang girl in Savannakhet province of Laos adjusts the basket of sticky rice, to steam it over a pot of water. The Katang are one of the 49 ethnic groups rec"
+   },
+   {
+    "f": "This_family_has_dressed_up_for_the_occasion_(14602576261).jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "CC BY 2.0",
+    "art": "shankar s. from Dubai, united arab emirates",
+    "desc": "This family has well and truly dressed up for the occasion as they prepare to greet the monks. Note that almost all of them have those wicker baskets full of st"
+   },
+   {
+    "f": "Lao_Mangkong_family_eats_together_(square).JPG",
+    "w": 1359,
+    "h": 1360,
+    "lic": "CC BY-SA 3.0",
+    "art": "BigBrotherMouse",
+    "desc": "A family in Savannakhet province of Laos takes advantage of good weather to eat outdoors, perhaps taking a lunch break during a workday. Two baskets of sticky r"
+   },
+   {
+    "f": "Lao_Mangkong_family_eats_together.JPG",
+    "w": 2048,
+    "h": 1360,
+    "lic": "CC BY-SA 3.0",
+    "art": "BigBrotherMouse",
+    "desc": "A family in Savannakhet province of Laos takes advantage of good weather to eat outdoors, perhaps taking a lunch break during a workday. Two baskets of sticky r"
+   }
+  ]
+ },
+ "svickova-0": {
+  "q": "Svíčková",
+  "c": [
+   {
+    "f": "Praha_2005-09-25_svíčková_na_smetaně-00.jpg",
+    "w": 1524,
+    "h": 1444,
+    "lic": "CC BY-SA 2.0 de",
+    "art": "Patrick-Emil Zörner (Paddy)",
+    "desc": "svíčková na smetaně"
+   },
+   {
+    "f": "Beef_Tenderloin_at_Miam_Miam_(20191126172019).jpg",
+    "w": 4032,
+    "h": 2688,
+    "lic": "CC BY-SA 4.0",
+    "art": "N509FZ",
+    "desc": "Medium well, served with waffle fries, deep fried egg and butter veggies."
+   },
+   {
+    "f": "Svíčková_na_smetaně.JPG",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 3.0",
+    "art": "Matyáš Havel",
+    "desc": "Traditional Czech dish \"svičková na smetaně\", (venison) sirloin with sauce made of cream and root vegetables. Meat is served with Czech dumplings, whipped cream"
+   },
+   {
+    "f": "Svíčková_2026.jpg",
+    "w": 4096,
+    "h": 2304,
+    "lic": "CC BY 4.0",
+    "art": "V0lkanic",
+    "desc": "Svíčková"
+   },
+   {
+    "f": "Profile_of_medium_well_beef_tenderloin_at_Miam_Miam_(20191126172134).jpg",
+    "w": 3657,
+    "h": 2438,
+    "lic": "CC BY-SA 4.0",
+    "art": "N509FZ",
+    "desc": "Inside of the medium well steak..."
+   },
+   {
+    "f": "Svíčková_a_Perner_🍺_v_Pardubickém_Momentu.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC0",
+    "art": "Ladabohac",
+    "desc": "Svíčková a Perner 🍺 v Pardubickém Momentu. Pernera mají z Choceňského pivovaru Splávek."
+   },
+   {
+    "f": "Svíčková_omáčka_20240810_120242.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC0",
+    "art": "IMG 4512",
+    "desc": "Svíčková omáčka"
+   },
+   {
+    "f": "Svíčková_omáčka_20240818_130114.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC0",
+    "art": "IMG 4512",
+    "desc": "Svíčková omáčka"
+   },
+   {
+    "f": "Svíčková_omáčka_-_mixování_zeleniny_tyčákem_18.jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pohled 111",
+    "desc": "Autor fotografie Jiří Zelenka. Svíčková omáčka může být použita i s jiným druhem masa. V našem případě králík domácí a vepřová kotleta. Základ krok za krokem. C"
+   },
+   {
+    "f": "Svíčková_omáčka_bez_mouky.jpg",
+    "w": 3120,
+    "h": 4160,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pohled 111",
+    "desc": "Autor fotografie Jiří Zelenka. Svíčková omáčka bez mouky. Bezlepková dieta. Czech Republic."
+   },
+   {
+    "f": "Svíčková_s_knedlíky.jpg",
+    "w": 2816,
+    "h": 2112,
+    "lic": "CC BY 3.0",
+    "art": "Dezidor",
+    "desc": "Sirloin with dumplings"
+   },
+   {
+    "f": "Svíčková_omáčka_-_koření_09.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pohled 111",
+    "desc": "Autor fotografie Jiří Zelenka. Svíčková omáčka může být použita i s jiným druhem masa. V našem případě králík domácí a vepřová kotleta. Základ krok za krokem. C"
+   }
+  ]
+ },
+ "svickova-1": {
+  "q": "Svíčková na smetaně",
+  "c": [
+   {
+    "f": "Praha_2005-09-25_svíčková_na_smetaně-00.jpg",
+    "w": 1524,
+    "h": 1444,
+    "lic": "CC BY-SA 2.0 de",
+    "art": "Patrick-Emil Zörner (Paddy)",
+    "desc": "svíčková na smetaně"
+   },
+   {
+    "f": "Svíčková_na_smetaně.JPG",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 3.0",
+    "art": "Matyáš Havel",
+    "desc": "Traditional Czech dish \"svičková na smetaně\", (venison) sirloin with sauce made of cream and root vegetables. Meat is served with Czech dumplings, whipped cream"
+   },
+   {
+    "f": "Svíčková_na_smetaně_s_brusinkovým_terčem.jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY 3.0",
+    "art": "JOtruba",
+    "desc": "(en)marinated beef tende with cranberry target Pictured at restaurant Jarmark"
+   },
+   {
+    "f": "Hovězí_maso_(Svíčková_na_smetaně)_-_zahradní_raut_06.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pohled 111",
+    "desc": "Autor fotografie Jiří Zelenka. Raut letní (svatba) - zahradní raut trvající cca 8 hodin. Součást rautu - teplá a studená kuchyně, zákusky a nápoje. Havlíčkův Br"
+   },
+   {
+    "f": "SC_Pendolino,_JLV,_Svíčková_na_smetaně,_20240606_125901.jpg",
+    "w": 4077,
+    "h": 2718,
+    "lic": "CC BY-SA 4.0",
+    "art": "Draceane",
+    "desc": "Svíčková na smetaně aboard of SC Pendolino"
+   },
+   {
+    "f": "Restaurace_Pod_kaštanem,_Hory,_Czech_Republic_June_2022_-_Svíčková_na_smetaně.jpg",
+    "w": 3720,
+    "h": 2564,
+    "lic": "CC BY 2.0",
+    "art": "Sharon Hahn Darlin",
+    "desc": "Svíčková na smetaně - popular Czech dish, beef sirloin with vegetable cream sauce"
+   },
+   {
+    "f": "Svícková_na_smetane,_houskový_knedlík,_citron,_brusinky.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY 3.0",
+    "art": "Nillerdk",
+    "desc": "Svíčková na smetaně, houskový knedlík, citron, brusinky"
+   },
+   {
+    "f": "Svíčková_omáčka_-_udušené_maso_20.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pohled 111",
+    "desc": "Autor fotografie Jiří Zelenka. Svíčková omáčka může být použita i s jiným druhem masa. V našem případě králík domácí a vepřová kotleta. Základ krok za krokem. C"
+   },
+   {
+    "f": "Svíčková_a_Perner_🍺_v_Pardubickém_Momentu.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC0",
+    "art": "Ladabohac",
+    "desc": "Svíčková a Perner 🍺 v Pardubickém Momentu. Pernera mají z Choceňského pivovaru Splávek."
+   },
+   {
+    "f": "Svíčková_omáčka_z_králíka_domácího_25.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pohled 111",
+    "desc": "Autor fotografie Jiří Zelenka. Svíčková omáčka může být použita i s jiným druhem masa. V našem případě králík domácí a vepřová kotleta. Základ krok za krokem. C"
+   },
+   {
+    "f": "Svíčková_omáčka_20240810_120242.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC0",
+    "art": "IMG 4512",
+    "desc": "Svíčková omáčka"
+   },
+   {
+    "f": "Svíčková_omáčka_20240818_130114.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC0",
+    "art": "IMG 4512",
+    "desc": "Svíčková omáčka"
+   }
+  ]
+ },
+ "svickova-2": {
+  "q": "Prague Old Town",
+  "c": [
+   {
+    "f": "Praha_Panorama_from_Petřín_20170430.jpg",
+    "w": 8791,
+    "h": 3303,
+    "lic": "CC BY-SA 4.0",
+    "art": "Uoaei1",
+    "desc": "View from Petřín to Hradčany and the Old Town of Prague, Czech Republic"
+   },
+   {
+    "f": "Prague_Old_Town_Square,_Czech_Republic_-_Oct_2010.jpg",
+    "w": 4000,
+    "h": 3864,
+    "lic": "CC BY-SA 3.0",
+    "art": "Diliff",
+    "desc": "A wide view of the Old Town Square in Prague, Czech Republic. This is a 4 segment panorama."
+   },
+   {
+    "f": "Prague_Old_Town_2021_42.jpg",
+    "w": 2807,
+    "h": 4022,
+    "lic": "CC BY-SA 4.0",
+    "art": "Scotch Mist",
+    "desc": "Prague is on the Vltava river and is the capital and largest city of the Czech Republic as well as the historical capital of Bohemia. It contains one of the wor"
+   },
+   {
+    "f": "Prague_Old_Town_2021_13.jpg",
+    "w": 4200,
+    "h": 2785,
+    "lic": "CC BY-SA 4.0",
+    "art": "Scotch Mist",
+    "desc": "Prague is on the Vltava river and is the capital and largest city of the Czech Republic as well as the historical capital of Bohemia. It contains one of the wor"
+   },
+   {
+    "f": "Prague_Old_Town_2021_43.jpg",
+    "w": 4408,
+    "h": 2776,
+    "lic": "CC BY-SA 4.0",
+    "art": "Scotch Mist",
+    "desc": "Prague is on the Vltava river and is the capital and largest city of the Czech Republic as well as the historical capital of Bohemia. It contains one of the wor"
+   },
+   {
+    "f": "The_Prague_Astronomical_Clock_in_Old_Town_-_8559.jpg",
+    "w": 4368,
+    "h": 2912,
+    "lic": "CC BY-SA 3.0",
+    "art": "Jorge Royan",
+    "desc": "The Prague Astronomical Clock in Old Town"
+   },
+   {
+    "f": "Prague_Old_Town_2021_46.jpg",
+    "w": 2848,
+    "h": 4095,
+    "lic": "CC BY-SA 4.0",
+    "art": "Scotch Mist",
+    "desc": "Prague is on the Vltava river and is the capital and largest city of the Czech Republic as well as the historical capital of Bohemia. It contains one of the wor"
+   },
+   {
+    "f": "Prague_Old_Town_2021_35.jpg",
+    "w": 1672,
+    "h": 2515,
+    "lic": "CC BY-SA 4.0",
+    "art": "Scotch Mist",
+    "desc": "Prague is on the Vltava river and is the capital and largest city of the Czech Republic as well as the historical capital of Bohemia. It contains one of the wor"
+   },
+   {
+    "f": "Prague_Old_Town_2021_17.jpg",
+    "w": 3000,
+    "h": 4512,
+    "lic": "CC BY-SA 4.0",
+    "art": "Scotch Mist",
+    "desc": "Prague is on the Vltava river and is the capital and largest city of the Czech Republic as well as the historical capital of Bohemia. It contains one of the wor"
+   },
+   {
+    "f": "Prague_Old_Town_2021_28.jpg",
+    "w": 2309,
+    "h": 3473,
+    "lic": "CC BY-SA 4.0",
+    "art": "Scotch Mist",
+    "desc": "Prague is on the Vltava river and is the capital and largest city of the Czech Republic as well as the historical capital of Bohemia. It contains one of the wor"
+   },
+   {
+    "f": "Prague_Old_Town_2021_19.jpg",
+    "w": 4512,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Scotch Mist",
+    "desc": "Prague is on the Vltava river and is the capital and largest city of the Czech Republic as well as the historical capital of Bohemia. It contains one of the wor"
+   },
+   {
+    "f": "Prague_Old_Town_2021_16.jpg",
+    "w": 2744,
+    "h": 4128,
+    "lic": "CC BY-SA 4.0",
+    "art": "Scotch Mist",
+    "desc": "Prague is on the Vltava river and is the capital and largest city of the Czech Republic as well as the historical capital of Bohemia. It contains one of the wor"
+   }
+  ]
+ },
+ "svickova-3": {
+  "q": "Knedlíky",
+  "c": [
+   {
+    "f": "Jahodové_a_broskvové_knedlíky_z_bramborovo_tvarohového_těsta.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pohled 111",
+    "desc": "Autor fotografie Jiří Zelenka. Broskvové a jahodové knedlíky z bramborovo tvarohového těsta . Další z řady plněných knedlíků s ovocem. Obohacené těsto o sladký "
+   },
+   {
+    "f": "Klüten.JPG",
+    "w": 1024,
+    "h": 768,
+    "lic": "Public domain",
+    "art": "No machine-readable author provided. Geoz assumed (based on copyright claims).",
+    "desc": "Klüten, norddeutsche Mehlklöße selbst fotografiert von Benutzer:Geoz own work by User:Geoz Oktober 2006"
+   },
+   {
+    "f": "Jahodové_a_broskvové_knedlíky_z_bramborovo_tvarohového_těsta_-_ochutnávka.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pohled 111",
+    "desc": "Autor fotografie Jiří Zelenka. Broskvové a jahodové knedlíky z bramborovo tvarohového těsta s mákem. Další z řady plněných knedlíků s ovocem. Obohacené těsto o "
+   },
+   {
+    "f": "Traditional_Potato_Dumpling_with_Pork.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY 2.0",
+    "art": "Jun Seita",
+    "desc": "Potato dumpling filled with pork"
+   },
+   {
+    "f": "Satisfied_Smile.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY 2.0",
+    "art": "Erich Ferdinand",
+    "desc": "Dumplings"
+   },
+   {
+    "f": "BÉTA_1400_gombócok.jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 2.0",
+    "art": "tutu",
+    "desc": "birka - marha - disznó"
+   },
+   {
+    "f": "Gromperekichelcher_&_Kniddelen.jpg",
+    "w": 3562,
+    "h": 2601,
+    "lic": "CC BY-SA 4.0",
+    "art": "BiiJii",
+    "desc": "Luxembourgish food at a fun fair"
+   },
+   {
+    "f": "Chlupaté_knedlíky_(Klouzáky)_04.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pohled 111",
+    "desc": "Autor fotografie Jiří Zelenka. Chlupaté knedlíky (v českém slangu KLOUZÁKY). Při domácí přípravě se nedbá na zachování tvaru jako ve veřejném stravování. Kraj V"
+   },
+   {
+    "f": "Chlupaté_knedlíky_(Klouzáky)_01.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pohled 111",
+    "desc": "Autor fotografie Jiří Zelenka. Chlupaté knedlíky (v českém slangu KLOUZÁKY). Při domácí přípravě se nedbá na zachování tvaru jako ve veřejném stravován. Kraj Vy"
+   },
+   {
+    "f": "Jahodové_knedlíky_z_bramborovo_tvarohového_těsta_-_detail_I.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pohled 111",
+    "desc": "Autor fotografie Jiří Zelenka. Jahodové knedlíky z bramborovo tvarohového těsta . Další z řady plněných knedlíků s ovocem. Obohacené těsto o sladký měkký tvaroh"
+   },
+   {
+    "f": "Bammental_Oktoberfest_-_Knödel_und_Bier.JPG",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 3.0",
+    "art": "Radosław Drożdżewski (Zwiadowca21)",
+    "desc": "Tradycyjny Oktoberfest w Bammental (Niemcy): piwo i knedle"
+   },
+   {
+    "f": "Jahodové_knedlíky_z_bramborovo_tvarohového_těsta_-_chladnutí.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pohled 111",
+    "desc": "Autor fotografie Jiří Zelenka. Jahodové knedlíky z bramborovo tvarohového těsta . Další z řady plněných knedlíků s ovocem. Obohacené těsto o sladký měkký tvaroh"
+   }
+  ]
+ },
+ "buuz-0": {
+  "q": "Buuz",
+  "c": [
+   {
+    "f": "MongolianBuuz.JPG",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY-SA 3.0",
+    "art": "Vidor",
+    "desc": "Cooked and uncooked Buuz, a type of steamed dumpling that is a popular example of the cuisine of Mongolia."
+   },
+   {
+    "f": "Banshtai_tsai_Khaan_Buuz_01.jpg",
+    "w": 6017,
+    "h": 4011,
+    "lic": "CC BY-SA 4.0",
+    "art": "KQuhen",
+    "desc": "Banshtai tsai (left) and buuz (right) at Khaan Buuz in Ulaanbaatar."
+   },
+   {
+    "f": "Buuza_01.jpg",
+    "w": 1784,
+    "h": 1280,
+    "lic": "CC BY-SA 3.0",
+    "art": "Аркадий Зарубин",
+    "desc": "Buryat national dish buuza. Buryatia, Dzhidinsky district, village Petropavlovka, cafe \"Uryaal.\""
+   },
+   {
+    "f": "小皿のボーズ.jpg",
+    "w": 2763,
+    "h": 2072,
+    "lic": "CC BY-SA 4.0",
+    "art": "ノボホショコロトソ",
+    "desc": "ウランバートルにて、小皿に乗ったボーズ"
+   },
+   {
+    "f": "ボーズ.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "ノボホショコロトソ",
+    "desc": "モンゴル料理のボーズ"
+   },
+   {
+    "f": "ボーズとおかず.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "ノボホショコロトソ",
+    "desc": "モンゴル料理のボーズ。添え物として茹で卵とキュウリ"
+   },
+   {
+    "f": "Хан_Буз_001.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "К.Артём.1",
+    "desc": "Buuz in Khan Buz Cafe. Nikitin Street 41, Oktyabrsky District, Novosibirsk."
+   },
+   {
+    "f": "ボーズとおかず2.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "ノボホショコロトソ",
+    "desc": "モンゴル料理のボーズ。添え物として茹で卵とキュウリ"
+   },
+   {
+    "f": "Double_buuz._Buryatia,_Russia.jpg",
+    "w": 868,
+    "h": 608,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bgelo777",
+    "desc": "Double buuz. Buryatia, Russia"
+   },
+   {
+    "f": "Bansh_Buuz_Khuushuur_2.JPG",
+    "w": 1124,
+    "h": 1508,
+    "lic": "Public domain",
+    "art": "Brücke-Osteuropa",
+    "desc": "Bansh,Buuz and Chuuschuur)"
+   },
+   {
+    "f": "Buuz_Khuushuur_1.JPG",
+    "w": 2048,
+    "h": 1360,
+    "lic": "Public domain",
+    "art": "Brücke-Osteuropa",
+    "desc": "Buuz and Chuuschuur)"
+   },
+   {
+    "f": "Bansh_Buuz_Khuushuur_1.JPG",
+    "w": 2048,
+    "h": 1360,
+    "lic": "Public domain",
+    "art": "Brücke-Osteuropa",
+    "desc": "Bansh,Buuz and Chuuschuur)"
+   }
+  ]
+ },
+ "buuz-1": {
+  "q": "Tsagaan Sar",
+  "c": [
+   {
+    "f": "Tsagaan_sar.jpg",
+    "w": 1534,
+    "h": 1250,
+    "lic": "CC BY-SA 3.0",
+    "art": "User:Chinneeb",
+    "desc": "Tsagaan Sar meal"
+   },
+   {
+    "f": "Mongolian_lunar_new_year_festival,_in_Tsukuba.jpg",
+    "w": 4080,
+    "h": 3072,
+    "lic": "CC0",
+    "art": "Syced",
+    "desc": "Mongolian lunar new year festival, in Tsukuba"
+   },
+   {
+    "f": "Mongolian_lunar_new_year_festival,_in_Tsukuba_15.jpg",
+    "w": 4080,
+    "h": 3072,
+    "lic": "CC0",
+    "art": "Syced",
+    "desc": "Mongolian lunar new year festival, in Tsukuba"
+   },
+   {
+    "f": "Mongolian_lunar_new_year_festival,_in_Tsukuba_11.jpg",
+    "w": 4080,
+    "h": 3072,
+    "lic": "CC0",
+    "art": "Syced",
+    "desc": "Mongolian lunar new year festival, in Tsukuba"
+   },
+   {
+    "f": "Mongolian_lunar_new_year_festival,_in_Tsukuba_4.jpg",
+    "w": 4080,
+    "h": 3072,
+    "lic": "CC0",
+    "art": "Syced",
+    "desc": "Mongolian lunar new year festival, in Tsukuba"
+   },
+   {
+    "f": "Mongolian_lunar_new_year_festival,_in_Tsukuba_13.jpg",
+    "w": 4080,
+    "h": 3072,
+    "lic": "CC0",
+    "art": "Syced",
+    "desc": "Mongolian lunar new year festival, in Tsukuba"
+   },
+   {
+    "f": "Mongolian_lunar_new_year_festival,_in_Tsukuba_8.jpg",
+    "w": 4080,
+    "h": 3072,
+    "lic": "CC0",
+    "art": "Syced",
+    "desc": "Mongolian lunar new year festival, in Tsukuba"
+   },
+   {
+    "f": "Mongolian_lunar_new_year_festival,_in_Tsukuba_9.jpg",
+    "w": 3072,
+    "h": 4080,
+    "lic": "CC0",
+    "art": "Syced",
+    "desc": "Mongolian lunar new year festival, in Tsukuba"
+   },
+   {
+    "f": "Mongolian_lunar_new_year_festival,_in_Tsukuba_12.jpg",
+    "w": 4080,
+    "h": 3072,
+    "lic": "CC0",
+    "art": "Syced",
+    "desc": "Mongolian lunar new year festival, in Tsukuba"
+   },
+   {
+    "f": "Mongolian_lunar_new_year_festival,_in_Tsukuba_3.jpg",
+    "w": 4080,
+    "h": 3072,
+    "lic": "CC0",
+    "art": "Syced",
+    "desc": "Mongolian lunar new year festival, in Tsukuba"
+   },
+   {
+    "f": "Mongolian_lunar_new_year_festival,_in_Tsukuba_5.jpg",
+    "w": 3072,
+    "h": 4080,
+    "lic": "CC0",
+    "art": "Syced",
+    "desc": "Mongolian lunar new year festival, in Tsukuba"
+   },
+   {
+    "f": "Mongolian_lunar_new_year_festival,_in_Tsukuba_7.jpg",
+    "w": 4080,
+    "h": 3072,
+    "lic": "CC0",
+    "art": "Syced",
+    "desc": "Mongolian lunar new year festival, in Tsukuba"
+   }
+  ]
+ },
+ "buuz-2": {
+  "q": "Ulaanbaatar",
+  "c": [
+   {
+    "f": "2024-10-18_Ulaanbaatar_1.jpg",
+    "w": 4856,
+    "h": 3237,
+    "lic": "CC BY 4.0",
+    "art": "Alexkom000",
+    "desc": "Ulaanbaatar"
+   },
+   {
+    "f": "2024-10-18_Ulaanbaatar_2.jpg",
+    "w": 5397,
+    "h": 3598,
+    "lic": "CC BY 4.0",
+    "art": "Alexkom000",
+    "desc": "Ulaanbaatar"
+   },
+   {
+    "f": "Ulaanbaatar_Pollution.jpg",
+    "w": 7981,
+    "h": 5700,
+    "lic": "CC0",
+    "art": "Quintin Soloviev",
+    "desc": "The No. 3 Combined Heat and Power Plant in Ulaanbaatar, Mongolia. It is one of the leading pollutants in the city"
+   },
+   {
+    "f": "Ger_District_near_power_plant,_Ulaanbaatar_-_Nathalie_Daoust.jpg",
+    "w": 1500,
+    "h": 1000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nathalie Daoust",
+    "desc": "Ger District near power plant, Ulaanbaatar."
+   },
+   {
+    "f": "NW_View_from_Bayangol_Hotel,_Ulaanbaatar_(1988).jpg",
+    "w": 1908,
+    "h": 1272,
+    "lic": "CC BY-SA 4.0",
+    "art": "Vicky van Dal",
+    "desc": "Looking northwest from Bayangol Hotel, Ulaanbaatar, Monogolia"
+   },
+   {
+    "f": "Ulaanbaatar_aerial_view_(Khan-Uul_District).jpg",
+    "w": 8064,
+    "h": 5760,
+    "lic": "CC BY 4.0",
+    "art": "Quintin Soloviev",
+    "desc": "Aerial view of the Zaisan area in Khan-Uul District, Ulaanbaatar, Mongolia."
+   },
+   {
+    "f": "UB_downtown.jpg",
+    "w": 1800,
+    "h": 1200,
+    "lic": "CC BY-SA 4.0",
+    "art": "Zazaa Mongolia",
+    "desc": "View of Ulaanbaatar in Mongolia, with the Blue Sky Tower."
+   },
+   {
+    "f": "Ulaanbaatar_377_(26274377965).jpg",
+    "w": 3456,
+    "h": 2304,
+    "lic": "CC BY 2.0",
+    "art": "Juris Paiders",
+    "desc": "Ulaanbaatar 377"
+   },
+   {
+    "f": "Street_on_the_outskirts_(Ulaanbaatar).jpg",
+    "w": 900,
+    "h": 599,
+    "lic": "CC BY-SA 4.0",
+    "art": "Виктор Пинчук",
+    "desc": "Photo from the book \"Pinchuk V.V.\" \"Mongolian conspirator\", p. 5, ISBN 978-5-9909912-1-7, © Viktor Pinchuk, 2017."
+   },
+   {
+    "f": "2024-10-18_View_of_Ulaanbaatar.jpg",
+    "w": 5850,
+    "h": 3900,
+    "lic": "CC BY 4.0",
+    "art": "Alexkom000",
+    "desc": "View of Ulaanbaatar"
+   },
+   {
+    "f": "View_of_Ulaanbaatar_02.jpg",
+    "w": 3894,
+    "h": 2235,
+    "lic": "CC0",
+    "art": "Bernard Gagnon",
+    "desc": "View of Ulaanbaatar, Mongolia"
+   },
+   {
+    "f": "View_of_Ulaanbaatar_03.jpg",
+    "w": 3664,
+    "h": 2228,
+    "lic": "CC0",
+    "art": "Bernard Gagnon",
+    "desc": "View of Ulaanbaatar from Zaisan Memorial, Mongolia"
+   }
+  ]
+ },
+ "buuz-3": {
+  "q": "Mongolian steppe ger",
+  "c": [
+   {
+    "f": "Käfer_an_Ger,_Steppe_Eco_Camp_Mongolei.jpg",
+    "w": 5184,
+    "h": 3888,
+    "lic": "CC BY-SA 4.0",
+    "art": "GerritR",
+    "desc": "Käfer auf einem Ger (Jurte) im Steppe Eco Camp, einem Touristencamp in der Provinz Khentii, Kreis Binder, Mongolei"
+   },
+   {
+    "f": "Heuschrecke_an_Ger,_Steppe_eco_Camp,_Mongolei.jpg",
+    "w": 5184,
+    "h": 3888,
+    "lic": "CC BY-SA 4.0",
+    "art": "GerritR",
+    "desc": "Heuschrecke auf einem Ger (Jurte) im Steppe Eco Camp, einem Touristencamp in der Provinz Khentii, Kreis Binder, Mongolei"
+   },
+   {
+    "f": "Mongolian_Ger.jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "CC BY-SA 2.0",
+    "art": "Mark Fischer",
+    "desc": "A ger, sometimes called a yurt, sits on the Steppes near Mandalgovi, Mongolia."
+   },
+   {
+    "f": "Tal_des_Kherlen_südlich_des_Steppe_Nomads_Camp,_Mongolei_II.jpg",
+    "w": 3888,
+    "h": 2592,
+    "lic": "CC BY-SA 4.0",
+    "art": "GerritR",
+    "desc": "Tal des Kherlen südlich des Steppe Nomads Camp, Mongolei; gesehen beim Aufstieg auf einen angrenzenden Berg Camera location47° 33′ N, 108° 25′ E View this and o"
    }
   ]
  }
