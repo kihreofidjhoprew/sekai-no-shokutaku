@@ -69,12 +69,12 @@ def text_for(d, flags):
     def build(h, extra):
         return (f"{h}\n\n{d['n']} ― {d['c']}{(' ' + marks) if marks else ''}\n"
                 f"{extra}"
-                f"▶ 本格レシピと料理の歴史はこちら\n{url}\n\n#世界の料理 {tag}")
+                f"\n#世界の料理 {tag}")
     desc = "" if d.get("x") else first_sentence(d["d"]) + "\n"
     t = build(hook, desc)
-    if wlen(t) - len(url) + 23 > 280:
+    if wlen(t) > 280:
         t = build(hook, "")
-    while wlen(t) - len(url) + 23 > 280 and len(hook) > 10:
+    while wlen(t) > 280 and len(hook) > 10:
         hook = hook[:-2]; t = build(hook.rstrip("、。") + "…", "")
     return t
 
@@ -106,7 +106,7 @@ def main():
         tid = sys.argv[2] if len(sys.argv) > 2 else None
         d = next(x for x in D if x["id"] == tid) if tid else sorted(D, key=lambda x: -x.get("no", 0))[0]
         t = text_for(d, flags)
-        print(t, "\n文字数(X換算):", wlen(t) - len(f"{SITE}/{d['id']}.html") + 23)
+        print(t, "\n文字数(X換算):", wlen(t))
         p = create(ch, t, f"{SITE}/{d['id']}.jpg", draft=True)
         print("下書きを作成しました:", p["id"])
         return
