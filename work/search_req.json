@@ -1,1 +1,12 @@
-{"t":["Moussaka"]}
+{
+ "brisket": ["Texas brisket", "Lockhart Texas barbecue", "Barbecue smoker pit Texas", "Brisket sliced smoke ring"],
+ "buttertart": ["Butter tarts", "Kawartha Lakes Ontario", "Butter tart Ontario", "Maple syrup Canada"],
+ "samsa": ["Samsa Uzbekistan", "Tandoor samsa", "Chorsu Bazaar", "Registan Samarkand"],
+ "mofongo": ["Mofongo", "Pilón mortar plantain", "Old San Juan", "Green plantains"],
+ "saltena": ["Salteña Bolivia", "La Paz Bolivia", "Salteñas", "Mercado Bolivia"],
+ "masgouf": ["Masgouf", "Abu Nuwas Street Baghdad", "Tigris Baghdad", "Carp grilled fire Iraq"],
+ "rolex": ["Rolex Uganda", "Chapati Uganda", "Kampala street", "Rolex chapati egg"],
+ "larb": ["Larb", "Luang Prabang", "Laap Laos", "Sticky rice basket Laos"],
+ "svickova": ["Svíčková", "Svíčková na smetaně", "Prague Old Town", "Knedlíky"],
+ "buuz": ["Buuz", "Tsagaan Sar", "Ulaanbaatar", "Mongolian steppe ger"]
+}
