@@ -25,6 +25,11 @@ jobs:
           python3 tools/flatten.py out site https://sekainoshokutaku.sakura.ne.jp
           cp -a static/. site/
 
+      - name: 画像を WebP に変換して遅延読み込みを付ける
+        run: |
+          pip install -q pillow
+          python3 tools/webp.py site
+
       - name: さくらのサーバーへアップロード
         env:
           FTP_SERVER: ${{ secrets.FTP_SERVER }}
