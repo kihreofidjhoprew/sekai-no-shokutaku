@@ -110,6 +110,21 @@ def main():
         p = create(ch, t, f"{SITE}/{d['id']}.jpg", draft=True)
         print("下書きを作成しました:", p["id"])
         return
+    if mode == "status":
+        orgs = gql("query { account { organizations { id } } }")["account"]["organizations"]
+        want = set(sys.argv[2].split(",")) if len(sys.argv) > 2 and sys.argv[2] else None
+        for st in ("sent", "error", "scheduled"):
+            q = ('query($o:OrganizationId!){ posts(first:20, input:{organizationId:$o, filter:{status:[%s], channelIds:["%s"]}})'
+                 '{ edges { node { id text createdAt } } } }') % (st, ch)
+            try:
+                r = gql(q, {"o": orgs[0]["id"]})
+            except SystemExit as e:
+                print(st, "取得失敗", e); continue
+            for e in r["posts"]["edges"]:
+                n = e["node"]
+                if want is None or n["id"] in want:
+                    print(st, n["id"], n["text"].split("\n")[0][:40])
+        return
     if mode == "trial":
         ids = sys.argv[2].split(",")
         for k, i in enumerate(ids):
