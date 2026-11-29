@@ -1,3222 +1,3079 @@
 {
- "mapotofu-0": {
-  "q": "Mapo tofu",
+ "tessa-0": {
+  "q": "Fugu sashimi",
   "c": [
    {
-    "f": "Billyfoodmabodofu3.jpg",
-    "w": 2304,
-    "h": 3456,
-    "lic": "CC BY-SA 3.0",
-    "art": "Archon6812",
-    "desc": "Chinese Mapo Tofu"
-   },
-   {
-    "f": "Authentic_Mapo_Tofu.jpg",
-    "w": 1685,
-    "h": 1124,
+    "f": "Thin_sliced_fugu_sashimi_plate.jpg",
+    "w": 2432,
+    "h": 4320,
     "lic": "CC BY-SA 4.0",
-    "art": "Sichuanfoodlover",
-    "desc": "Mapo Tofu - Authentic Sichuan Style"
+    "art": "Maria-Yamaguchi",
+    "desc": "Fugu (pufferfish) is a winter delicacy in Yamaguchi. Fugu sashimi is one of the representative dishes of Yamaguchi Prefecture's winter cuisine."
    },
    {
-    "f": "Mapo_Tofu_with_rice.jpg",
-    "w": 2396,
-    "h": 1186,
-    "lic": "CC BY-SA 4.0",
-    "art": "NeoBatfreak",
-    "desc": "A plate of Mapo Tofu over rise, prepared in Clovis, California."
-   },
-   {
-    "f": "Chen_Mapo_Tofu.jpg",
-    "w": 3825,
-    "h": 2868,
-    "lic": "CC BY-SA 4.0",
-    "art": "ZhengZhou",
-    "desc": "Mapo Tofu"
-   },
-   {
-    "f": "Mapo_tofu_in_big_bowl.jpg",
-    "w": 4160,
-    "h": 3120,
-    "lic": "CC BY-SA 4.0",
-    "art": "Richard923888",
-    "desc": "Mapo tofu in a big bowl"
-   },
-   {
-    "f": "Vendels_förlags_planeringshelg_2–4_maj_2025_14.jpg",
-    "w": 5568,
-    "h": 3712,
-    "lic": "CC BY-SA 4.0",
-    "art": "Johan Jönsson (Julle)",
-    "desc": "Vegan mapo tofu (mapo doufu)"
-   },
-   {
-    "f": "Mapo_Tofu_(8840681150).jpg",
-    "w": 5472,
-    "h": 3648,
-    "lic": "CC BY-SA 2.0",
-    "art": "pelican from Tokyo, Japan",
-    "desc": "Mapo Tofu"
-   },
-   {
-    "f": "Mapo_Tofu_(麻婆豆腐).jpg",
-    "w": 1989,
-    "h": 967,
-    "lic": "CC BY-SA 4.0",
-    "art": "NeoBatfreak",
-    "desc": "A plate of (麻婆豆腐), prepared in Fresno, California. The recipe is from the cookbook “Chinese Rice &amp; Noodles, with Appeitizers, Soups, &amp; Sweets” by Su-Hue"
-   },
-   {
-    "f": "Mapo_Tofu_（麻婆豆腐）_(6581572429).jpg",
-    "w": 3648,
-    "h": 2736,
-    "lic": "CC BY-SA 2.0",
-    "art": "pelican from Tokyo, Japan",
-    "desc": "Mapo Tofu （麻婆豆腐）"
-   },
-   {
-    "f": "Mapo_tofu_(麻婆豆腐)_(4281565846).jpg",
-    "w": 2816,
-    "h": 2112,
-    "lic": "CC BY-SA 2.0",
-    "art": "pelican from Tokyo, Japan",
-    "desc": "Mapo tofu (麻婆豆腐)"
-   },
-   {
-    "f": "Gluten-Free_Mapo_Tofu_(30436085180).jpg",
-    "w": 800,
-    "h": 1200,
+    "f": "Fugu_sashimi_(32738795990).jpg",
+    "w": 5739,
+    "h": 3826,
     "lic": "CC BY 2.0",
-    "art": "Sharon Chen from Austin, United States",
-    "desc": "Image by Sharon Chen | www.delishplan.com This photo is licensed under a Creative Commons license. If you use this photo, please list the photo credit as \"Sharo"
+    "art": "Raita Futo from Tokyo, Japan",
+    "desc": "フグの刺身"
    },
    {
-    "f": "It's_mapo_tofu_weather!_(15812385856).jpg",
+    "f": "Fugu-no-Sashimi(Totafugu).JPG",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 3.0",
+    "art": "Qwert1234",
+    "desc": "Sashimi of Torafugu"
+   },
+   {
+    "f": "Fugu_Sashi_Feb_07_2020_07-08PM.jpeg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY 4.0",
+    "art": "Nesnad",
+    "desc": "ふぐ刺し (blowfish sashimi)"
+   },
+   {
+    "f": "Shigeru_Ishiba_with_Yoshimasa_Hayashi_February_2025.jpg",
+    "w": 1967,
+    "h": 1312,
+    "lic": "CC BY 4.0",
+    "art": "Prime Minister's Office of Japan 日本国内閣総理大臣",
+    "desc": "Shigeru Ishiba enjoying fugu sashimi from Shimonoseki with Yoshimasa Hayashi in February 2025."
+   },
+   {
+    "f": "Yoshimasa_Hayashi_in_2025.jpg",
+    "w": 738,
+    "h": 720,
+    "lic": "CC BY 4.0",
+    "art": "Prime Minister's Office of Japan 日本国内閣総理大臣",
+    "desc": "Shigeru Ishiba enjoying fugu sashimi from Shimonoseki with Yoshimasa Hayashi in February 2025."
+   }
+  ]
+ },
+ "tessa-1": {
+  "q": "Shimonoseki",
+  "c": [
+   {
+    "f": "Route9_Ends_Shimonoseki_stn.JPG",
+    "w": 1920,
+    "h": 1080,
+    "lic": "CC BY-SA 3.0",
+    "art": "ja:User:Sanjo",
+    "desc": "National Route 9 - Shimonoseki City, Yamaguchi Prefecture, Japan."
+   },
+   {
+    "f": "Shimonoseki_City_map_(1961).webp",
+    "w": 4242,
+    "h": 3038,
+    "lic": "Public domain",
+    "art": "人文社編集部",
+    "desc": "1961年の下関市地図"
+   },
+   {
+    "f": "Shimonoseki_20190101_152113.jpg",
+    "w": 4608,
+    "h": 2592,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ka23 13",
+    "desc": "An abandoned wooden house in Japan"
+   },
+   {
+    "f": "Shimonoseki_20241220_151707.jpg",
+    "w": 4608,
+    "h": 2592,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ka23 13",
+    "desc": "Manju island, Shimonoseki, Yamaguchi prefecture, Japan"
+   },
+   {
+    "f": "Daimaru_Shimonoseki_202309.jpg",
+    "w": 2222,
+    "h": 1304,
+    "lic": "CC BY-SA 4.0",
+    "art": "なしはな",
+    "desc": "「七五三ひげの大丸」を掲げる大丸下関店（2023年9月）"
+   },
+   {
+    "f": "Shimonoseki_-_KONB11-ZAC-487-NIPPON-II-TAB-XIV-SIMONOSEKI.jpg",
+    "w": 750,
+    "h": 587,
+    "lic": "Public domain",
+    "art": "",
+    "desc": "The city of Shimonoseki lies on a strait that forms an important passage for ships navigating the Japanese inland sea. When the Dutch made their journey to the "
+   },
+   {
+    "f": "Bombardment_of_Shimonoseki_-_KONB11-P1651.jpg",
+    "w": 734,
+    "h": 607,
+    "lic": "Public domain",
+    "art": "Unknown authorUnknown author",
+    "desc": "In 1864, members of an anti-foreigners faction blocked the Strait of Shimonoseki in West Japan. Their guns opened fire on passing Western ships. The Netherlands"
+   },
+   {
+    "f": "Shimonoseki_20260312_062326.jpg",
+    "w": 4608,
+    "h": 2592,
+    "lic": "CC BY 4.0",
+    "art": "Ka23 13",
+    "desc": "リゾナーレ下関（山口県）"
+   },
+   {
+    "f": "Treaty_of_Shimonoseki_(Sun_Yat-sen_Memorial_Hall_Taipei).jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC0",
+    "art": "Battlesnake1",
+    "desc": "A page of the Treaty of Shimonoseki in the Sun Yat-sen Memorial Hall in Taipei, Taiwan"
+   },
+   {
+    "f": "唐戸市場202309.jpg",
+    "w": 3380,
+    "h": 1436,
+    "lic": "CC BY-SA 4.0",
+    "art": "なしはな",
+    "desc": "唐戸市場（2023年9月）"
+   },
+   {
+    "f": "Shimonoseki_20080503_114546.jpg",
+    "w": 3072,
+    "h": 1728,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ka23 13",
+    "desc": "Boat parade in the Kanmon Straits, Japan. (May 2008)"
+   },
+   {
+    "f": "Shimonoseki_20140813_193301.jpg",
+    "w": 3568,
+    "h": 2000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ka23 13",
+    "desc": "Port of Shimonoseki, Japan."
+   }
+  ]
+ },
+ "tessa-2": {
+  "q": "Takifugu rubripes",
+  "c": [
+   {
+    "f": "Takifugu_rubripes_Kamo_aquarium2.jpg",
+    "w": 3837,
+    "h": 1454,
+    "lic": "CC BY-SA 4.0",
+    "art": "Totti",
+    "desc": "Takifugu at Kamo aquarium"
+   },
+   {
+    "f": "Takifugu_rubripes_AQUAS.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Totti",
+    "desc": "ja:トラフグ。ja:島根県立しまね海洋館飼育展示個体。"
+   },
+   {
+    "f": "Takifugu_rubripes_Kaikyokan1.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Totti",
+    "desc": "ja:トラフグ。ja:下関市立しものせき水族館飼育展示個体。"
+   },
+   {
+    "f": "Takifugu_rubripes_Kaikyokan2.jpg",
+    "w": 4032,
+    "h": 1623,
+    "lic": "CC BY-SA 4.0",
+    "art": "Totti",
+    "desc": "ja:トラフグ。ja:下関市立しものせき水族館飼育展示個体。"
+   },
+   {
+    "f": "Takifugu_rubripes_Kaikyokan.jpg",
+    "w": 3851,
+    "h": 2166,
+    "lic": "CC BY-SA 4.0",
+    "art": "Totti",
+    "desc": "トラフグ。下関市立しものせき水族館 飼育展示個体。"
+   },
+   {
+    "f": "Takifugu_rubripes_juvenile_1.jpg",
+    "w": 1767,
+    "h": 1325,
+    "lic": "CC BY-SA 4.0",
+    "art": "Totti",
+    "desc": "トラフグの幼魚。葛西臨海水族園飼育展示個体。"
+   },
+   {
+    "f": "Takifugu_rubripes_juvenile_2.jpg",
+    "w": 1917,
+    "h": 1438,
+    "lic": "CC BY-SA 4.0",
+    "art": "Totti",
+    "desc": "トラフグの幼魚。葛西臨海水族園飼育展示個体。"
+   },
+   {
+    "f": "Takifugu_rubripes_Kamo_aquarium1.jpg",
+    "w": 3860,
+    "h": 1447,
+    "lic": "CC BY-SA 4.0",
+    "art": "Totti",
+    "desc": "ja:トラフグ。ja:鶴岡市立加茂水族館飼育個体。"
+   },
+   {
+    "f": "Takifugu_rubripes_by_OpenCage.jpg",
+    "w": 2737,
+    "h": 2736,
+    "lic": "CC BY-SA 2.5",
+    "art": "",
+    "desc": ""
+   },
+   {
+    "f": "Naturalis_Biodiversity_Center_-_RMNH.ART.320-Rhinobatos_schlegelii-Lagocephalus_inermis-Sphyrna_zygaena-Takifugu_xanthopterus-Takifugu_rubripes-indet.-Yūshi_Ishizaki-_Cock_Blomhoff_Collection_-pencil_drawing-water_colour.jpg",
+    "w": 1365,
+    "h": 1920,
+    "lic": "Public domain",
+    "art": "Ishizaki Yūshi",
+    "desc": "Rhinobatos schlegelii - Lagocephalus inermis - Sphyma zygaena - Takifugu xanthopterus - Takifugu rubripes - indet."
+   },
+   {
+    "f": "Naturalis_Biodiversity_Center_-_RMNH.ART.530_-_Takifugu_rubripes_-_Yūshi_Ishizaki_-_Cock_Blomhoff_Collection_-_pencil_drawing_-_water_colour.jpg",
+    "w": 1920,
+    "h": 1440,
+    "lic": "Public domain",
+    "art": "Ishizaki Yūshi",
+    "desc": "Takifugu rubripes"
+   },
+   {
+    "f": "Japanese_pufferfish_diving_into_the_sand.jpg",
+    "w": 4608,
+    "h": 2592,
+    "lic": "CC BY-SA 4.0",
+    "art": "要塞騎士",
+    "desc": "砂に潜るトラフグ。山口県下関市の「海響館」（下関市立しものせき水族館）にて撮影。"
+   }
+  ]
+ },
+ "tessa-3": {
+  "q": "Fugu restaurant Osaka",
+  "c": [
+   {
+    "f": "Blowfish_restaurant_by_hkxforce_in_Osaka.jpg",
+    "w": 1280,
+    "h": 851,
+    "lic": "CC BY-SA 2.0",
+    "art": "hkxforce from Naniwa, Osaka",
+    "desc": "Pallokalaravintola Osakassa."
+   },
+   {
+    "f": "Good_bye_Zuboraya.jpg",
+    "w": 4320,
+    "h": 3240,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mr.ちゅらさん",
+    "desc": "Good bye Zuboraya"
+   },
+   {
+    "f": "Sesame_sauce_for_fugu_nabe_by_june29_in_Osaka.jpg",
+    "w": 2048,
+    "h": 1365,
+    "lic": "CC BY 2.0",
+    "art": "june29 from Blowfish restaurant Zuboraya in Sonezaki, Kita, Osaka",
+    "desc": "てっちり・ふぐちりのごまだれ（大阪市北区曽根崎2-5-23、東梅田駅最寄り、ふぐ料理の「づぼらや」[1]梅田店）"
+   },
+   {
+    "f": "Lantern_of_Zuboraya_Restaurant_in_Shinsekai_Area.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "そらみみ",
+    "desc": "新世界・づぼらやの提灯と通天閣"
+   },
+   {
+    "f": "The_iconic_view_of_Tsutenkaku,_with_a_Zuboraya_restaurant_(specializing_in_blowfish)_in_front_(5260164954).jpg",
+    "w": 3456,
+    "h": 5184,
+    "lic": "CC BY-SA 2.0",
+    "art": "KimonBerlin",
+    "desc": "The iconic view of Tsutenkaku, with a Zuboraya restaurant (specializing in blowfish) in front"
+   },
+   {
+    "f": "Zuboraya_en_Osaka.jpg",
+    "w": 3264,
+    "h": 1836,
+    "lic": "CC BY-SA 4.0",
+    "art": "PerasNevadas",
+    "desc": "Popular restaurant de Fugu"
+   },
+   {
+    "f": "Blowfish_and_Tsutenkaku_by_king_nikochan_in_Shinsekai,_Osaka.jpg",
+    "w": 853,
+    "h": 1280,
+    "lic": "CC BY 2.0",
+    "art": "king nikochan from Shinsekai, Naniwa, Osaka",
+    "desc": "El barri de shinsekai d'Osaka ple de baretos i restaurants amb olor de fritanga i ambientilloCIMG2404 - Osaka"
+   },
+   {
+    "f": "Zuboraya_Dōtonbori_store.jpg",
+    "w": 1920,
+    "h": 2560,
+    "lic": "CC BY-SA 4.0",
+    "art": "Tokumeigakarinoaoshima",
+    "desc": "づぼらや道頓堀店を撮影。"
+   },
+   {
+    "f": "Zuboraya_Dotonbori_store.jpg",
+    "w": 1920,
+    "h": 2560,
+    "lic": "CC BY-SA 4.0",
+    "art": "Tokumeigakarinoaoshima",
+    "desc": "づぼらや道頓堀店を撮影。"
+   },
+   {
+    "f": "Takifugu_on.the_plate.JPG",
+    "w": 3584,
+    "h": 2016,
+    "lic": "CC BY-SA 3.0",
+    "art": "Paweł Drozd, on Wiki Drozdp",
+    "desc": "Takifugu - dish, one restaurant in Osaka, Japan"
+   },
+   {
+    "f": "Dōtonbori_in_2018_3.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Christophe95",
+    "desc": "Dōtonbori at night in 2018."
+   },
+   {
+    "f": "Shinsekai_District_at_night.jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 3.0",
+    "art": "そらみみ",
+    "desc": "夜の新世界界隈"
+   }
+  ]
+ },
+ "ackee-0": {
+  "q": "Ackee and saltfish",
+  "c": [
+   {
+    "f": "Ackee_and_Saltfish.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY 2.0",
+    "art": "gailf548 from New York State, USA",
+    "desc": "The Jamaican national dish of ackee and saltfish. Side dish-fabulous cole slaw! Ackee is a fruit, but tastes like scrambled eggs."
+   },
+   {
+    "f": "Jamaican_Ackee_and_Saltfish.jpg",
+    "w": 7088,
+    "h": 4736,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sumit Surai",
+    "desc": "Jamaican Ackee and Saltfish"
+   },
+   {
+    "f": "Jamaican_breakfast_ackee_saltfish_callaloo.jpg",
+    "w": 2304,
+    "h": 1728,
+    "lic": "CC BY 3.0",
+    "art": "Karolyn",
+    "desc": "Jamaican breakfast ordered at Just Natural in Negril, Jamaica, 2007. Includes ackee and saltfish, the national dish of Jamaica, as well as callaloo (greens), fr"
+   },
+   {
+    "f": "Ackee-saltfish.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY 2.0",
+    "art": "Dug Song from Ann Arbor, MI, USA",
+    "desc": "Ackee and Saltfish in a takeaway container"
+   },
+   {
+    "f": "Salt_Fish_and_Ackee_(14429960683).jpg",
     "w": 640,
     "h": 640,
     "lic": "CC BY 2.0",
     "art": "Arnold Gatilao from Oakland, CA, USA",
-    "desc": "It's mapo tofu weather!"
+    "desc": "Salt Fish and Ackee"
+   },
+   {
+    "f": "Jamaican_breakfast_foods.jpg",
+    "w": 1440,
+    "h": 1072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Xaymacan",
+    "desc": "Jamaican ackee and saltfish, callaloo, fried dumplings and yam."
+   },
+   {
+    "f": "Pescado_con_aki.png",
+    "w": 1080,
+    "h": 1089,
+    "lic": "CC BY-SA 4.0",
+    "art": "Aleat88",
+    "desc": "El pescado con aki o ackee &amp; saltfish es un platillo tradicional en la cocina de Limón, Costa Rica."
+   },
+   {
+    "f": "Jamaican_callaloo.jpg",
+    "w": 1342,
+    "h": 1006,
+    "lic": "CC BY 3.0",
+    "art": "Karolyn",
+    "desc": "Jamaican breakfast ordered at Just Natural in Negril, Jamaica, 2007. Includes ackee and saltfish, the national dish of Jamaica, as well as callaloo (greens), fr"
    }
   ]
  },
- "mapotofu-1": {
-  "q": "Chengdu Sichuan old street",
+ "ackee-1": {
+  "q": "Ackee fruit tree",
   "c": [
    {
-    "f": "Leshan_Sights_(BUDDHA-BUDDHISM-CHENGDU-SICHUAN-CHINA)_(2165330441).jpg",
-    "w": 4272,
-    "h": 2912,
-    "lic": "CC BY 2.0",
-    "art": "Chi King",
-    "desc": "An old buddhist temple in the Leshan Giant Buddha area Needs additional description"
-   },
-   {
-    "f": "Broad-axe,_China,_unearthed_at_Zhuwajie_Street,_Pengzhou_City,_Western_Zhou_dynasty,_11th_century_to_771_BC,_bronze_-_Sichuan_Provincial_Museum_-_Chengdu,_China_-_DSC04270.jpg",
-    "w": 3511,
-    "h": 4444,
-    "lic": "Public domain",
-    "art": "Daderot",
-    "desc": "Exhibit in the Sichuan Provincial Museum (四川省博物院), also known as the Sichuan Museum, 251 Huanhua S Road, Chengdu, Sichuan, China. Photography was permitted in t"
-   },
-   {
-    "f": "Lei_(wine_vessel)_with_beast_patterns,_China,_unearthed_at_Zhuwajie_Street,_Pengzhou_City,_Western_Zhou_dynasty,_11th_century_to_771_BC,_bronze_-_Sichuan_Provincial_Museum_-_Chengdu,_China_-_DSC04276.jpg",
-    "w": 3648,
-    "h": 5472,
-    "lic": "Public domain",
-    "art": "Daderot",
-    "desc": "Exhibit in the Sichuan Provincial Museum (四川省博物院), also known as the Sichuan Museum, 251 Huanhua S Road, Chengdu, Sichuan, China. Photography was permitted in t"
-   },
-   {
-    "f": "Lei_(wine_vessel)_with_coiling-dragon_lid,_China,_unearthed_at_Zhuwajie_Street,_Pengzhou_City,_Western_Zhou_dynasty,_11th_century_to_771_BC,_bronze_-_Sichuan_Provincial_Museum_-_Chengdu,_China_-_DSC04279.jpg",
-    "w": 3648,
-    "h": 5472,
-    "lic": "Public domain",
-    "art": "Daderot",
-    "desc": "Exhibit in the Sichuan Provincial Museum (四川省博物院), also known as the Sichuan Museum, 251 Huanhua S Road, Chengdu, Sichuan, China. Photography was permitted in t"
-   },
-   {
-    "f": "Sichuan_Airlines_A330-200_B-6517_CTU_2011-10-29.png",
-    "w": 1070,
-    "h": 713,
-    "lic": "CC BY-SA 3.0",
-    "art": "Mjordan 6",
-    "desc": "A Sichuan Airlines Airbus A330-243 at Chengdu Airport (CTU / ZUUU)"
-   },
-   {
-    "f": "宣统三年成都街市图.jpg",
-    "w": 8738,
-    "h": 10017,
-    "lic": "Public domain",
-    "art": "傅崇渠",
-    "desc": "1911 Chengdu street scene map"
-   },
-   {
-    "f": "Sichuan_Opera_(45898193155).jpg",
-    "w": 1024,
-    "h": 768,
-    "lic": "CC BY 2.0",
-    "art": "David Stanley from Nanaimo, Canada",
-    "desc": "Sichuan opera is a 300-year-old tradition portraying local legends. Percussion and wind instruments accompany the high pitched singing. Performances are staged "
-   },
-   {
-    "f": "Sichuan_Airlines_Airbus_A330-200_B-8962_landing_at_Taipei_Songshan_April_2026.jpg",
-    "w": 8087,
-    "h": 5392,
-    "lic": "CC BY 4.0",
-    "art": "4300streetcar",
-    "desc": "Sichuan Airlines Airbus A330-200 B-8962, operating flight 3981 from Chengdu, lands on runway 10 at Taipei Songshan Airport."
-   },
-   {
-    "f": "Sichuan_Airlines_Airbus_A330-200_B-8962_on_final_approach_to_Taipei_Songshan_April_2026_2.jpg",
-    "w": 8171,
-    "h": 5447,
-    "lic": "CC BY 4.0",
-    "art": "4300streetcar",
-    "desc": "Sichuan Airlines Airbus A330-200 B-8962, operating flight 3981 from Chengdu, makes its final approach to runway 10 at Taipei Songshan Airport."
-   },
-   {
-    "f": "Sichuan_Airlines_Airbus_A330-200_B-8962_on_final_approach_to_Taipei_Songshan_April_2026_1.jpg",
-    "w": 8171,
-    "h": 5447,
-    "lic": "CC BY 4.0",
-    "art": "4300streetcar",
-    "desc": "Sichuan Airlines Airbus A330-200 B-8962, operating flight 3981 from Chengdu, makes its final approach to runway 10 at Taipei Songshan Airport."
-   },
-   {
-    "f": "Pianist_hands_in_black_and_white_(Unsplash).jpg",
-    "w": 4896,
+    "f": "Black_ackee_seed_fruit_tree.jpg",
+    "w": 2448,
     "h": 3264,
-    "lic": "CC0",
-    "art": "Guang Yang seamus",
-    "desc": "U37 Culture Creativity Storehouse Parking Lot, Chengdu Shi, China"
-   },
-   {
-    "f": "Southern_Gate_of_Southwest_Jiaotong_University_(the_Main_Xipu_Campus)_THE_BACK_SIDE.jpg",
-    "w": 3548,
-    "h": 2016,
     "lic": "CC BY-SA 4.0",
-    "art": "Kcx36",
-    "desc": "​西南交通大学犀浦校区南门（背面）。仿唐山交大校门。正面书有“交通大学”四字，背面则为“唐山路矿学堂”。"
-   }
-  ]
- },
- "mapotofu-2": {
-  "q": "Sichuan pepper",
-  "c": [
-   {
-    "f": "Poivre_fond_blanc.jpg",
-    "w": 5947,
-    "h": 3617,
-    "lic": "CC BY-SA 4.0",
-    "art": "Didier Descouens",
-    "desc": "Sichuan pepper (Zanthoxylum piperitum) fruits"
-   },
-   {
-    "f": "Sichuan_pepper_oil.jpg",
-    "w": 2921,
-    "h": 3653,
-    "lic": "CC BY-SA 4.0",
-    "art": "Anieyo",
-    "desc": "Máyóu (Sichuan pepper oil)"
-   },
-   {
-    "f": "Japanese_pepper_at_supermarket.jpg",
-    "w": 1365,
-    "h": 1536,
-    "lic": "CC BY-SA 3.0",
-    "art": "Laitr Keiows",
-    "desc": "Japanese pepper (Zanthoxylum piperitum) harvested in Okayama Prefecture and sold at supermarket in Osaka, Japan."
-   },
-   {
-    "f": "Sichuan_pepper,_including_husks,_seeds_and_stems.jpg",
-    "w": 2956,
-    "h": 2359,
-    "lic": "CC BY-SA 3.0",
-    "art": "Ragesoss",
-    "desc": "Sichuan pepper (Zanthoxylum), including the spicy husks as well as stems and seeds."
-   },
-   {
-    "f": "Sichuan_pepper.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Matt K",
-    "desc": "Sichuan pepper from Qingxi, Hanyuan, Sichuan, also known as Tribute Pepper"
-   },
-   {
-    "f": "Pollastre_amb_Guindilles.jpg",
-    "w": 3550,
-    "h": 2080,
-    "lic": "CC BY-SA 4.0",
-    "art": "Francesc Fort",
-    "desc": "Pollastre Chongqing"
-   },
-   {
-    "f": "5813-Linxia-City-north-plateau-Sichuan-pepper-shrub.jpg",
-    "w": 1536,
-    "h": 2048,
-    "lic": "CC BY-SA 3.0",
-    "art": "User:Vmenkov",
-    "desc": "Sichuan pepper shrubs grown near eroding edges of the loess plateau north of Linxia city. It is probably planted there either in order to slow down erosion, or "
-   },
-   {
-    "f": "5814-Linxia-City-north-plateau-Sichuan-pepper-along-the-gulch-edge.jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY-SA 3.0",
-    "art": "User:Vmenkov",
-    "desc": "Sichuan pepper shrubs grown near eroding edges of the loess plateau north of Linxia city. It is probably planted there either in order to slow down erosion, or "
-   },
-   {
-    "f": "2017_0102_Sichuan_pepper.jpg",
-    "w": 2560,
-    "h": 2560,
-    "lic": "CC BY-SA 4.0",
-    "art": "Takeaway",
-    "desc": "Sichuan pepper that were store-bought in the Netherlands, next to a metric ruler."
-   },
-   {
-    "f": "Timbur.jpg",
-    "w": 3072,
-    "h": 4080,
-    "lic": "CC BY 4.0",
-    "art": "Laluttam",
-    "desc": "Sichuan / Nepali pepper from Kalimpong. Himalayan spice growing in wild."
-   },
-   {
-    "f": "Zanthoxylum_piperitum_Fruits_et_graines.jpg",
-    "w": 6056,
-    "h": 4036,
-    "lic": "CC BY-SA 4.0",
-    "art": "Didier Descouens",
-    "desc": "Japanese pepper , fruits and seeds"
-   },
-   {
-    "f": "Japanese_sansho_pepper_(powder).jpg",
-    "w": 2102,
-    "h": 1942,
-    "lic": "CC BY-SA 4.0",
-    "art": "Susan Slater",
-    "desc": "Japanese sansho pepper (powder)"
-   }
-  ]
- },
- "mapotofu-3": {
-  "q": "Doubanjiang",
-  "c": [
-   {
-    "f": "Doubanjiang.jpg",
-    "w": 2560,
-    "h": 1920,
-    "lic": "CC BY 3.0",
-    "art": "Badagnani",
-    "desc": "A bowl of Pixian doubanjiang (郫县豆瓣酱; pinyin: dòubànjiàng; literally \"beans mixed into sauce\"), a spicy paste made from fermented broad beans, soybeans, red chil"
-   },
-   {
-    "f": "Hot_doubanjiang_made_by_myself.jpg",
-    "w": 3072,
-    "h": 4096,
-    "lic": "Public domain",
-    "art": "LNDDYL",
-    "desc": "Hot doubanjiang made by myself"
-   },
-   {
-    "f": "Juan-cheng_Doubanjiang.jpg",
-    "w": 2440,
-    "h": 3253,
-    "lic": "CC BY-SA 4.0",
-    "art": "Zzzzzjessica",
-    "desc": "This is a bottle of unsealed Juan-cheng Doubanjiang stored at room temperature for two months."
-   },
-   {
-    "f": "Chinese_Version_Juan-cheng_Doubanjiang.jpg",
-    "w": 1282,
-    "h": 1817,
-    "lic": "CC BY-SA 4.0",
-    "art": "Zzzzzjessica",
-    "desc": "This is a Chinese Version Juan-cheng Doubanjiang"
-   },
-   {
-    "f": "Pixian_Doubanjiang.png",
-    "w": 1164,
-    "h": 1118,
-    "lic": "CC0",
-    "art": "Wikipedian-in-Waiting",
-    "desc": "Pixian Doubanjiang as exported to the United States, in packaging and decanted into a jar"
-   },
-   {
-    "f": "劉宇邦訪談錄-p3.20-DSC_3566.jpg",
-    "w": 6016,
-    "h": 4016,
-    "lic": "CC BY 3.0 tw",
-    "art": "創作者：顧超光、楊双福。貢獻者：顧超光、楊双福",
-    "desc": "​劉宇邦為來臺移民的第三代，民國60年1月23日出生，祖籍為河南省開封縣人，岡山出生。其祖父為空軍的土官，於民國37年隨國民黨軍隊來臺，當時落腳於岡山一帶，但後來祖父因宗教的關係，遭到部隊開除，後為了養家的關係，開始改良來自四川家鄉的豆瓣醬，因當時剛好遇到了謝東閔的「家庭即工廠」，即開始利用家庭辦理豆瓣醬工廠，並沿著眷"
-   },
-   {
-    "f": "HK_KTD_觀塘_Kwun_Tong_鱷魚恤中心_Crocodile_Center_shop_稻香茶居_Tao_Heung_Tea_House_Restaurant_醬料_sauce_October_2023_R12S_09.jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 4.0",
-    "art": "EMABA 22 WOOPINGA SADEI Lanparm",
-    "desc": "HK KTD 觀塘 Kwun Tong zh:鱷魚恤中心 Crocodile Center 稻香茶居 Tao Heung Tea House Restaurant in October 2023"
-   },
-   {
-    "f": "劉炳榮訪談錄-p3.16-DSC_3596.jpg",
-    "w": 6016,
-    "h": 4016,
-    "lic": "CC BY 3.0 tw",
-    "art": "創作者：顧超光、楊双福。貢獻者：顧超光、楊双福",
-    "desc": "​劉炳榮為民國29年11月30日出生，四川省樂山縣人。 其父為劉明德，民前1年11月13日出生，工人階級出生，民國36年3月，加入空軍通信電子學校，後於民國37年中秋節前後隨部隊來臺，部隊由基隆港上岸，再轉進岡山，沿途看到當時臺灣的情形，訪談中也有部份形容遷移的過程，頗具參考價值。 然而，民國39年5月，劉炳榮父親因匪"
-   },
-   {
-    "f": "横浜家系ラーメン_山崎家_2023年12月9日の横浜_202312092234_IMG_5202.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "ウィ貴公子",
-    "desc": "豆板醤とにんにく 横浜家系ラーメン 山崎家にて （2023年12月09日22時34分）"
-   },
-   {
-    "f": "劉宇邦訪談錄-p3.20-DSC_3569.jpg",
-    "w": 6016,
-    "h": 4016,
-    "lic": "CC BY 3.0 tw",
-    "art": "創作者：顧超光、楊双福。貢獻者：顧超光、楊双福",
-    "desc": "​劉宇邦為來臺移民的第三代，民國60年1月23日出生，祖籍為河南省開封縣人，岡山出生。其祖父為空軍的土官，於民國37年隨國民黨軍隊來臺，當時落腳於岡山一帶，但後來祖父因宗教的關係，遭到部隊開除，後為了養家的關係，開始改良來自四川家鄉的豆瓣醬，因當時剛好遇到了謝東閔的「家庭即工廠」，即開始利用家庭辦理豆瓣醬工廠，並沿著眷"
-   },
-   {
-    "f": "劉炳榮訪談錄-p3.16-DSC_3604.jpg",
-    "w": 6016,
-    "h": 4016,
-    "lic": "CC BY 3.0 tw",
-    "art": "創作者：顧超光、楊双福。貢獻者：顧超光、楊双福",
-    "desc": "​劉炳榮為民國29年11月30日出生，四川省樂山縣人。 其父為劉明德，民前1年11月13日出生，工人階級出生，民國36年3月，加入空軍通信電子學校，後於民國37年中秋節前後隨部隊來臺，部隊由基隆港上岸，再轉進岡山，沿途看到當時臺灣的情形，訪談中也有部份形容遷移的過程，頗具參考價值。 然而，民國39年5月，劉炳榮父親因匪"
-   },
-   {
-    "f": "Food_豆瓣三鮮,_駱師父醬味川客菜,_台北_(22462991781).jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 2.0",
-    "art": "bryan... from Taipei, Taiwan",
-    "desc": "豆瓣三鮮, 駱師父醬味川客菜, 台北"
-   }
-  ]
- },
- "nakjibokkeum-0": {
-  "q": "Nakji-bokkeum",
-  "c": [
-   {
-    "f": "Nakji-bokkeum,_Stir-Fried_Octopus.jpg",
-    "w": 1000,
-    "h": 821,
-    "lic": "CC BY-SA 2.0",
-    "art": "Korea.net / Korean Culture and Information Service",
-    "desc": "Octopus, onion and carrot, stir-fried in a red chili sauce"
-   },
-   {
-    "f": "Nakji-bokkeum.jpg",
-    "w": 1200,
-    "h": 795,
-    "lic": "CC BY 4.0",
-    "art": "박家상민",
-    "desc": "nakji-bokkeum (stir-fried octopus)"
-   },
-   {
-    "f": "Nakji-bokkeum_2.jpg",
-    "w": 6720,
-    "h": 4480,
-    "lic": "CC BY-SA 2.0",
-    "art": "bryan...",
-    "desc": "Nakji-bokkeum (stir-fried octopus)"
-   },
-   {
-    "f": "Nakji-bokkeum_1.jpg",
-    "w": 612,
-    "h": 612,
-    "lic": "CC BY 2.0",
-    "art": "Jude Lee",
-    "desc": "Nakji-bokkeum (stir-fried long arm octopus)"
-   },
-   {
-    "f": "Korean_cuisine-Nakji_bokkeum-01.jpg",
-    "w": 2042,
-    "h": 1487,
-    "lic": "CC BY-SA 2.0",
-    "art": "Beng Han Ho",
-    "desc": "Nakji bokkeum (낙지볶음), pan-fried small octopus marinated in Gochujang (chili pepper based sauce) in Korean cuisine"
-   },
-   {
-    "f": "Korean.cuisine-Nakji_bokkeum-01.jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY 2.0",
-    "art": "by LWY",
-    "desc": "Maeun nakji bokkeum, a hot and spicy Korean dish made with small octopus"
-   },
-   {
-    "f": "Korean_cuisine-Nakji_bokkeum-02.jpg",
-    "w": 1280,
-    "h": 960,
-    "lic": "CC BY-SA 2.0",
-    "art": "by shizu k (shezzz) at Flickr",
-    "desc": "Nakji_bokkeum, stir-fried small octopus marinated in gochujang-based sauce in Korean cuisine"
-   },
-   {
-    "f": "Nakji-jeongol-bokkeum-bap_2.jpg",
-    "w": 945,
-    "h": 629,
-    "lic": "CC BY-SA 4.0",
-    "art": "대경라이프",
-    "desc": "Nakji-jeongol-bokkeum-bap (octopus hot pot fried rice)"
-   },
-   {
-    "f": "Nakji-jeongol-bokkeum-bap_1.jpg",
-    "w": 945,
-    "h": 629,
-    "lic": "CC BY-SA 4.0",
-    "art": "대경라이프",
-    "desc": "Nakji-jeongol-bokkeum-bap (octopus hot pot fried rice)"
-   },
-   {
-    "f": "Nakji-jeongol-bokkeum-bap_3.jpg",
-    "w": 945,
-    "h": 629,
-    "lic": "CC BY-SA 4.0",
-    "art": "대경라이프",
-    "desc": "Nakji-jeongol-bokkeum-bap (octopus hot pot fried rice)"
-   },
-   {
-    "f": "Korean_cuisine-Bulgogi-Nakji_bokkeum.jpg",
-    "w": 3261,
-    "h": 2148,
-    "lic": "CC BY 2.0",
-    "art": "L. W. Yang",
-    "desc": "Bulgogi, soju (alcoholic drink) and Nakji bokkeum"
-   },
-   {
-    "f": "Korean.cuisine-Nakji.bokkeum-01.jpg",
-    "w": 853,
-    "h": 1280,
-    "lic": "CC BY 2.0",
-    "art": "by denver935",
-    "desc": "Nakji bokkeum, strfriend octopus in gochujang sauce(spicy red pepper sauce) in Korean cuisine"
-   }
-  ]
- },
- "nakjibokkeum-1": {
-  "q": "Mugyo-dong Seoul",
-  "c": []
- },
- "nakjibokkeum-2": {
-  "q": "Gochugaru",
-  "c": [
-   {
-    "f": "Korean_chili_pepper_drying.jpg",
-    "w": 1280,
-    "h": 960,
-    "lic": "CC BY 3.0",
-    "art": "Perplexing",
-    "desc": "Drying Korean chili pepper."
-   },
-   {
-    "f": "Korean_Chili_Pepper.jpg",
-    "w": 3008,
-    "h": 2000,
-    "lic": "CC BY-SA 2.0",
-    "art": "Nagarazoku",
-    "desc": "고추 - Korean Chili Pepper 韓国唐辛子"
-   },
-   {
-    "f": "Korean_chilli.jpg",
-    "w": 4368,
-    "h": 2912,
-    "lic": "CC BY 2.0 kr",
-    "art": "Park Jong-jin",
-    "desc": "Korean chilli"
-   },
-   {
-    "f": "Korean_chili_market.jpg",
-    "w": 734,
-    "h": 883,
-    "lic": "CC BY-SA 4.0",
-    "art": "Cloud Consciousness",
-    "desc": "Market selling Korean chili peppers at Okubo, Tokyo. The district is known for Korean stores and goods. In cold days, chili pepper is consumed to stay warm, or "
-   },
-   {
-    "f": "Gochugaru.jpg",
-    "w": 1500,
-    "h": 1000,
-    "lic": "CC BY 2.0",
-    "art": "Stacy Spensley",
-    "desc": "gochugaru (Korean chili powder/flakes)"
-   },
-   {
-    "f": "Yeongyang-gochu-garu.jpg",
-    "w": 744,
-    "h": 558,
-    "lic": "CC BY 4.0",
-    "art": "경빈마마",
-    "desc": "Yeongyang-gochu-garu (Yeongyang chili powder)"
-   },
-   {
-    "f": "Yeongyang-gochu-garu_2.jpg",
-    "w": 555,
-    "h": 740,
-    "lic": "CC BY 4.0",
-    "art": "경빈마마",
-    "desc": "Yeongyang-gochu-garu (Yeongyang chili powder)"
-   },
-   {
-    "f": "Korean_chilli_powder.jpg",
-    "w": 4368,
-    "h": 2912,
-    "lic": "CC BY 2.0 kr",
-    "art": "ASADAL, Inc.",
-    "desc": "Korean chilli powder"
-   },
-   {
-    "f": "Korean_chilli_2.jpg",
-    "w": 4368,
-    "h": 2912,
-    "lic": "CC BY 2.0 kr",
-    "art": "Park Jong-jin",
-    "desc": "Korean chilli"
-   },
-   {
-    "f": "Yeongyang-gochu_(dried).jpg",
-    "w": 2816,
-    "h": 2112,
-    "lic": "CC BY 2.5",
-    "art": "Eugene Kim",
-    "desc": "dried Yeongyang chili peppers"
-   },
-   {
-    "f": "Green_and_red_Korean_chillies_1.jpg",
-    "w": 3648,
-    "h": 2736,
-    "lic": "CC BY-SA 2.0",
-    "art": "Sungmin Yun",
-    "desc": "Green and red Korean chillies"
-   },
-   {
-    "f": "Napa_cabbage_and_chili_peppers.jpg",
-    "w": 4032,
-    "h": 1960,
-    "lic": "CC0",
-    "art": "이동원",
-    "desc": "Napa cabbage and chili peppers"
-   }
-  ]
- },
- "nakjibokkeum-3": {
-  "q": "Long arm octopus market Korea",
-  "c": [
-   {
-    "f": "Long_arm_octopus_(Octopus_minor).jpg",
-    "w": 6544,
-    "h": 3680,
-    "lic": "CC0",
-    "art": "Ulrich Walder",
-    "desc": "long arm octopus (Octopus minor) in a traditional market in South Korea"
-   },
-   {
-    "f": "Ojingochaejeot_and_nakjijeot.jpg",
-    "w": 3968,
-    "h": 2976,
-    "lic": "CC BY-SA 4.0",
-    "art": "Teemeah",
-    "desc": "Ojingochaejeot and nakjijeot at a Busan market"
-   }
-  ]
- },
- "somtam-0": {
-  "q": "Som tam",
-  "c": [
-   {
-    "f": "Som_Tam_green_papaya_salad,_Bangkok,_Thailand.jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY 4.0",
-    "art": "Vyacheslav Argenberg",
-    "desc": "Som Tam green papaya salad is a spicy salad made from shredded unripe papaya. Very popular in Thailand and across entire Asia. Bangkok, Thailand."
-   },
-   {
-    "f": "Lao_green_papaya_salad.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Jpatokal",
-    "desc": "Lao-style green papaya salad (tam mak hung), with peanuts, pork cracklings and various herbs. Served at Silk Road Cafe, Ock Pop Tok, Luang Prabang, Laos."
-   },
-   {
-    "f": "Pork_Shank,_Crispy_Chicken_Fried_Rice,_Papaya_Salad_-_iSpicy_(4922303200).jpg",
-    "w": 2048,
-    "h": 1226,
-    "lic": "CC BY-SA 2.0",
-    "art": "Alpha from Melbourne, Australia",
-    "desc": "Pork Shank, Crispy Chicken Fried Rice, Papaya Salad at iSpicy $41.50 including iced milk tea i Spicy (Next to Safeway) (03) 9818 4828 Shop 19/674-680 Glenferrie"
-   },
-   {
-    "f": "Som_Tam_or_Thai_Green_Papaya_Salad.jpg",
-    "w": 5432,
-    "h": 3544,
-    "lic": "CC BY-SA 4.0",
-    "art": "Sumit Surai",
-    "desc": "Made from shredded green papaya, this is a spicy thai salad. This photo was taken at SOI - The Asian Street Kitchen, Kolkata."
-   },
-   {
-    "f": "Som_Tom_(Papaya_Salad)_-_Little_Thai_2024-06-14.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC0",
-    "art": "Andy Li",
-    "desc": "Description on menu: \"Sliced fresh papaya, carrots, tomato, mixed with fresh chillies in three flavour sauce, lemon with fish sauce and peanuts.\""
-   },
-   {
-    "f": "Khmer-style_green_papaya_salad.jpg",
-    "w": 994,
-    "h": 863,
-    "lic": "CC BY 2.0",
-    "art": "ssour",
-    "desc": "Khmer-style green papaya salad."
-   },
-   {
-    "f": "SomTam_Larb_StickyRice.JPG",
-    "w": 3008,
-    "h": 2000,
-    "lic": "CC BY-SA 4.0",
-    "art": "User: (WT-shared) Jpatokal at wts wikivoyage",
-    "desc": "Som tam Thai (papaya salad with dried shrimp), larb muu (minced pork salad) and khao niaw (sticky rice) at Som Tam Bangkok, Ari."
+    "art": "Abdurrazaq A.F.O",
+    "desc": "Igi isin"
    },
-   {
-    "f": "ตำไทยไข่เค็ม_ส้มตำ_ตำถาด_Tumtaad_กระบี่_01.jpg",
-    "w": 3470,
-    "h": 2340,
-    "lic": "CC BY-SA 4.0",
-    "art": "Togsvfx",
-    "desc": "ส้มตำ ตำถาด"
-   },
-   {
-    "f": "2013_Tam_Lao.jpg",
-    "w": 2880,
-    "h": 2138,
-    "lic": "CC BY-SA 3.0",
-    "art": "Takeaway",
-    "desc": "A plate of som tam Lao (Thai script: ส้มตําลาว). The name is sometimes shortened to just tam Lao. This version of green papaya salad will contain fermented fish"
-   },
-   {
-    "f": "Salad_in_Hanoi.jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC0",
-    "art": "Amenoc",
-    "desc": "Walking around"
-   },
-   {
-    "f": "Shredded_papaya_(4707475314).jpg",
-    "w": 2592,
-    "h": 1944,
-    "lic": "CC BY-SA 2.0",
-    "art": "Dewita Soeharjono from Arlington, VA, USA",
-    "desc": "On the right is shredded papaya for salad."
-   },
-   {
-    "f": "Som_Tum_ส้มตำไทย-_mortar_pounded_green_papaya_salad_with_palm_sugar,_lime_juice,_bird_eye_chile,_peanuts.jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY 2.0",
-    "art": "T.Tseng",
-    "desc": "Night + Market Song, Silverlake CA"
-   }
-  ]
- },
- "somtam-1": {
-  "q": "Isan Thailand rice fields",
-  "c": [
-   {
-    "f": "Growing_rice_in_Kaset_Wisai,_Isan_-_panoramio.jpg",
-    "w": 3872,
-    "h": 2592,
-    "lic": "CC BY-SA 3.0",
-    "art": "All Fronts Quiet",
-    "desc": "Growing rice in Kaset Wisai, Isan"
-   }
-  ]
- },
- "somtam-2": {
-  "q": "Papaya salad mortar",
-  "c": [
-   {
-    "f": "Som_Tum_ส้มตำไทย-_mortar_pounded_green_papaya_salad_with_palm_sugar,_lime_juice,_bird_eye_chile,_peanuts.jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY 2.0",
-    "art": "T.Tseng",
-    "desc": "Night + Market Song, Silverlake CA"
-   },
-   {
-    "f": "Huay_Kaew_waterfall_som_tam.jpg",
-    "w": 1600,
-    "h": 2390,
-    "lic": "CC BY-SA 3.0",
-    "art": "Takeaway",
-    "desc": "Dishing up som tam Thai (Thai papaya salad) from the earthenware mortar. At a small restaurant at the entrance of the Huay Kaew waterfall of Chiang Mai, Thailan"
-   }
-  ]
- },
- "somtam-3": {
-  "q": "Bird's eye chili",
-  "c": [
-   {
-    "f": "കാന്താരിപ്പൂവ്.jpg",
-    "w": 1864,
-    "h": 1779,
-    "lic": "CC BY 3.0",
-    "art": "Sugeesh at Malayalam Wikipedia",
-    "desc": "കാന്താരിമുളക് ചെടിയുടെ പൂവ്"
-   },
-   {
-    "f": "Bird's_eye_chili.jpg",
-    "w": 4160,
-    "h": 3120,
-    "lic": "CC0",
-    "art": "Jiafei Slay Queen",
-    "desc": "Multicolored, at a supermarket"
-   },
-   {
-    "f": "Thai_chilis.jpg",
-    "w": 2978,
-    "h": 2057,
-    "lic": "CC BY-SA 4.0",
-    "art": "Eric Polk",
-    "desc": "Thai chilis (aka Bird's eye chilis) that were entered into a produce contest at a county fair."
-   },
-   {
-    "f": "Thai_peppers.jpg",
-    "w": 3072,
-    "h": 2048,
-    "lic": "CC BY-SA 3.0",
-    "art": "Daniel Risacher",
-    "desc": "Thai peppers (note: Variety native to Thailand, but grown in Virginia, USA)"
-   },
-   {
-    "f": "Bird's_eye_Chilli.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Gaurav Dhwaj Khadka",
-    "desc": "Bird's eye Chilli."
-   },
-   {
-    "f": "Bird's_eye_chili_pepper.jpg",
-    "w": 3468,
-    "h": 4624,
-    "lic": "CC BY-SA 4.0",
-    "art": "Daizy John",
-    "desc": "Freshly harvested chili. It is widely used in Asian cuisines . Highly pungent, ranges 50,000 to 100, 000 SHU."
-   },
-   {
-    "f": "Red_Thai_Chillies.jpg",
-    "w": 2304,
-    "h": 4096,
-    "lic": "CC BY-SA 4.0",
-    "art": "Zeus Angelo Salvo",
-    "desc": "These red Thai chilies, probably Prik Chee Fah cultivar, are to be processed into chili powder. Red Thai chillies are sometimes mistakenly marketed as \"siling l"
-   },
-   {
-    "f": "Bird's_eye_chilli_paste.jpg",
-    "w": 861,
-    "h": 768,
-    "lic": "CC BY 4.0",
-    "art": "Rosemary Potter, aka JuliaBalbilla",
-    "desc": "Made out of 100g dried bird's eye chillies and 5 ml tap water; you could also use tomato paste"
-   },
-   {
-    "f": "Siling_puti_sa_Karnataka,_India.jpg",
-    "w": 800,
-    "h": 600,
-    "lic": "CC BY-SA 3.0",
-    "art": "Rayabhari",
-    "desc": "Siling puti"
-   },
-   {
-    "f": "Madame_Jeanette_and_other_chillies.jpg",
-    "w": 2560,
-    "h": 2048,
-    "lic": "CC BY-SA 4.0",
-    "art": "Takeaway",
-    "desc": "Image showing relative sizes of chillies: green bird's eye, yellow Madame Jeanette, red cayenne. All three chillies were bought at a regular supermarket in the "
-   },
-   {
-    "f": "Thai_hot_peppers.jpg",
-    "w": 2000,
-    "h": 3008,
-    "lic": "Public domain",
-    "art": "Pdmiller at English Wikipedia",
-    "desc": "Thai hot peppers. Author: P. Miller"
-   },
-   {
-    "f": "Cabe_Rawit.JPG",
-    "w": 1024,
-    "h": 768,
-    "lic": "CC BY 3.0",
-    "art": "Taman Renyah",
-    "desc": "Cabai rawit"
-   }
-  ]
- },
- "vindaloo-0": {
-  "q": "Vindaloo",
-  "c": [
-   {
-    "f": "Vindaloo_or_Bindaloo_Dawe_1888.jpg",
-    "w": 625,
-    "h": 541,
-    "lic": "Public domain",
-    "art": "W. H. Dawe",
-    "desc": "\"Vindaloo or Bindaloo—A Portuguese Kárhí\", in The wife's help to Indian cookery, W. H. Dawe, 1888"
-   },
-   {
-    "f": "Vindaloo_ingredients.png",
-    "w": 1485,
-    "h": 1788,
-    "lic": "CC BY-SA 4.0",
-    "art": "GeoO",
-    "desc": "Vindaloo ingredients. The visual was created on the basis of free images."
-   },
-   {
-    "f": "Vegetable_vindaloo_on_a_bed_of_green_peas_-_Massachusetts.jpg",
-    "w": 2802,
-    "h": 2805,
-    "lic": "CC0",
-    "art": "Daderot",
-    "desc": "Vegetable vindaloo on a bed of green peas - Massachusetts, USA."
-   },
-   {
-    "f": "Kuřecí_vindalú.jpg",
-    "w": 2160,
-    "h": 1440,
-    "lic": "CC BY-SA 3.0",
-    "art": "I would appreciate being notified if you use my work outside Wikimedia. More of ",
-    "desc": "Chicken vindaloo in Indian restaurant in Písek"
-   },
-   {
-    "f": "Vindaloo_goa.jpg",
-    "w": 1024,
-    "h": 768,
-    "lic": "CC BY 2.0",
-    "art": "The original uploader was Elitre at Italian Wikipedia.",
-    "desc": ";Autore= namit_in_us [1] Fonte=https://www.flickr.com/photo_zoom.gne?id=413556760&amp;size=l Descrizione= Piatto di Vindaloo cucinato a Goa Licenza=CC BY-2.0 No"
-   },
-   {
-    "f": "Vegetable_vindaloo_on_penne,_with_Sichuan_chili_paste_and_peanuts_-_Massachusetts.jpg",
-    "w": 2149,
-    "h": 2149,
-    "lic": "CC0",
-    "art": "Daderot",
-    "desc": "Vegetable vindaloo on penne, with Sichuan chili paste and peanuts - Massachusetts, USA."
-   },
-   {
-    "f": "Vindaloo_(50965083556).jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY 2.0",
-    "art": "Mike Prince from Bangalore, India",
-    "desc": "Vindaloo"
-   },
-   {
-    "f": "Vindaloo_(50965188727).jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY 2.0",
-    "art": "Mike Prince from Bangalore, India",
-    "desc": "Vindaloo"
-   },
-   {
-    "f": "Vindaloo_glass.jpg",
-    "w": 1536,
-    "h": 2560,
-    "lic": "CC0",
-    "art": "Chalim Kenabru",
-    "desc": "Vindaloo"
-   },
-   {
-    "f": "Vindaloo_on_buttered_naan,_with_fried_chicken-_mushroom_sausage_and_red_onion_-_Massachusetts.jpg",
-    "w": 2775,
-    "h": 2775,
-    "lic": "CC0",
-    "art": "Daderot",
-    "desc": "Vindaloo on buttered naan, with fried chicken-mushroom sausage and red onion - Massachusetts, USA."
-   },
-   {
-    "f": "Lamb_vindaloo_in_Helsinki.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 3.0",
-    "art": "JIP",
-    "desc": "Lamb vindaloo and rice served at a restaurant in Katajanokka, Helsinki, Finland."
-   },
-   {
-    "f": "Vindaloo_(vegetable)_on_rice_-_Massachusetts.jpg",
-    "w": 2921,
-    "h": 2958,
-    "lic": "CC0",
-    "art": "Daderot",
-    "desc": "Vindaloo (vegetable) on rice - Massachusetts, USA."
-   }
-  ]
- },
- "vindaloo-1": {
-  "q": "Old Goa church",
-  "c": [
-   {
-    "f": "Igreja_de_Nossa_Senhora_do_Rosário_(Vila_Velha).jpg",
-    "w": 3843,
-    "h": 5375,
-    "lic": "CC0",
-    "art": "ArionStar",
-    "desc": "Interior of the Church of Our Lady of the Rosary (Vila Velha)."
-   },
-   {
-    "f": "Igreja_de_Nossa_Senhora_do_Rosário_dos_Homens_Pretos,_São_Paulo.jpg",
-    "w": 6360,
-    "h": 4733,
-    "lic": "CC BY-SA 4.0",
-    "art": "Wilfredor",
-    "desc": "The Igreja de Nossa Senhora do Rosário dos Homens Pretos at the Largo do Paissandu, the church of the brotherhood of black men, rebuilt on this site in 1904. Sã"
-   },
-   {
-    "f": "Old_Goa,Church_of_Lady_of_Rosary.jpg",
-    "w": 4310,
-    "h": 2868,
-    "lic": "CC BY-SA 3.0",
-    "art": "Hemant192",
-    "desc": "This is a photo of ASI monument number"
-   },
-   {
-    "f": "Igreja_Nossa_Senhora_do_Rosário_de_Mambucaba.jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY 2.0",
-    "art": "Rodrigo Soldon",
-    "desc": "Igreja de Nossa Senhora do Rosário"
-   },
-   {
-    "f": "The_church_of_lady_of_Rosary_in_Old_Goa.jpg",
-    "w": 4608,
-    "h": 3072,
-    "lic": "CC BY-SA 3.0",
-    "art": "Aakash.gautam",
-    "desc": "This is a photo of ASI monument number"
-   },
-   {
-    "f": "View_of_entrance_from_the_altar,_Igreja_de_Nossa_Senhora_do_Rosário_(Goa),_India_(2009).jpg",
-    "w": 1536,
-    "h": 2048,
-    "lic": "CC BY-SA 4.0",
-    "art": "Vikas Singh",
-    "desc": "This is a photo of ASI monument number"
-   },
-   {
-    "f": "Lady_of_Rosary_Church.jpg",
-    "w": 4093,
-    "h": 6082,
-    "lic": "CC BY-SA 4.0",
-    "art": "Utpal Chakravarty",
-    "desc": "This is a photo of ASI monument number"
-   },
-   {
-    "f": "Igreja_de_Nossa_Senhora_do_Rosário_dos_Pretos.jpg",
-    "w": 1697,
-    "h": 1236,
-    "lic": "Public domain",
-    "art": "Google",
-    "desc": "Fotografia da Igreja de Nossa Senhora do Rosário dos Pretos, de Pirenópolis. Construída em 1743 e demolida na década de 1940."
-   },
-   {
-    "f": "Igreja_de_Nossa_Senhora_do_Rosário_(Goa).jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC0",
-    "art": "Dudva",
-    "desc": "Igreja de Nossa Senhora do Rosário"
-   },
-   {
-    "f": "Igreja_de_Nossa_Senhora_do_Rosário_Barreiro_03.jpg",
-    "w": 2148,
-    "h": 1611,
-    "lic": "CC BY-SA 4.0",
-    "art": "GualdimG",
-    "desc": "Igreja de Nossa Senhora do Rosário, no Barreiro"
-   },
-   {
-    "f": "Igreja_de_Nossa_Senhora_do_Rosário_Barreiro_04.jpg",
-    "w": 1922,
-    "h": 1441,
-    "lic": "CC BY-SA 4.0",
-    "art": "GualdimG",
-    "desc": "Igreja de Nossa Senhora do Rosário, no Barreiro"
-   },
-   {
-    "f": "Igreja_de_Nossa_Senhora_do_Rosário_Barreiro_02.jpg",
-    "w": 2394,
-    "h": 1796,
-    "lic": "CC BY-SA 4.0",
-    "art": "GualdimG",
-    "desc": "Igreja de Nossa Senhora do Rosário, no Barreiro"
-   }
-  ]
- },
- "vindaloo-2": {
-  "q": "Kashmiri chili dried",
-  "c": [
-   {
-    "f": "Drying_Guntur_Chilli.jpg",
-    "w": 4096,
-    "h": 3072,
-    "lic": "CC BY 4.0",
-    "art": "Dr. Chinchu C.",
-    "desc": "Kashmiri Chilli being dried in the sun"
-   },
-   {
-    "f": "Chicken_do_payaza,chicken_recipe,.webp",
-    "w": 1280,
-    "h": 720,
-    "lic": "CC BY-SA 4.0",
-    "art": "Wikijayanta98",
-    "desc": "Chicken Do Pyaza (also spelled Murgh Do Pyaza or Dopiaza) is a popular North Indian chicken curry famous for its rich, thick gravy and prominent use of onions.•"
-   }
-  ]
- },
- "vindaloo-3": {
-  "q": "Goan pork vindaloo",
-  "c": []
- },
- "emadatshi-0": {
-  "q": "Ema datshi",
-  "c": [
-   {
-    "f": "Bhutanese_hemadatsi.jpg",
-    "w": 3888,
-    "h": 2592,
-    "lic": "CC BY 2.0",
-    "art": "Bhutanese_hemadatsi_and_rice.JPG: ShashiBellamkonda derivative work: Thejinan (t",
-    "desc": "The national Bhutanese dish - hemadatsi (chili peppers with yak cheese sauce) and rice (mix of Bhutanese red rice and white rice)."
-   },
-   {
-    "f": "Buff_Ema_datshi_with_Thingmo.jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Satdeep Gill",
-    "desc": "Bhutanese dish Buff Ema datshi with Thingmo"
-   },
-   {
-    "f": "Red_chili_ema_datshi.jpg",
-    "w": 1536,
-    "h": 2048,
-    "lic": "CC BY 4.0",
-    "art": "shankar s.",
-    "desc": "Ema datshi with red chili peppers"
-   },
-   {
-    "f": "Buff_Ema_datshi.jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Satdeep Gill",
-    "desc": "Bhutanese dish Buff Ema datshi"
-   },
-   {
-    "f": "Nettles_and_herbs_ema_datshi.jpg",
-    "w": 1536,
-    "h": 2048,
-    "lic": "CC BY 4.0",
-    "art": "shankar s.",
-    "desc": "Ema datshi made with nettles and herbs"
-   },
-   {
-    "f": "Ema_datshi(Dry_red_chilli_version).jpg",
-    "w": 894,
-    "h": 1193,
-    "lic": "CC BY-SA 4.0",
-    "art": "Rigzen Dema",
-    "desc": "Ema datshi (dry red chilli version)"
-   },
-   {
-    "f": "Sikam_datshi(Pork_version).jpg",
-    "w": 878,
-    "h": 875,
-    "lic": "CC BY-SA 4.0",
-    "art": "Rigzen Dema",
-    "desc": "Sikam datshi (pork version)"
-   },
-   {
-    "f": "Semchung_Datshi_(_Beans_version).jpg",
-    "w": 960,
-    "h": 1280,
-    "lic": "CC BY-SA 4.0",
-    "art": "Rigzen Dema",
-    "desc": "Semchung Datshi ( Beans version)"
-   },
-   {
-    "f": "Kopi_Datshi.jpg",
-    "w": 1536,
-    "h": 2048,
-    "lic": "CC BY 4.0",
-    "art": "shankar s.",
-    "desc": "Ema datshi made with cabbage"
-   },
-   {
-    "f": "Rice_with_Emma_datsi.jpg",
-    "w": 2592,
-    "h": 1944,
-    "lic": "CC BY-SA 4.0",
-    "art": "Arun Sekhar",
-    "desc": "Emma datsi is a Bhutanese dish made from green chilli and mushroom. It takes courage to taste it with rice as it is very very spicy"
-   },
-   {
-    "f": "Paro_day_1-66_(8203402808).jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 2.0",
-    "art": "Doug Knuth from Woodstock, IL",
-    "desc": "Paro day 1-66"
-   },
-   {
-    "f": "Bhutanese_hemadatsi_and_rice.JPG",
-    "w": 3888,
-    "h": 2592,
-    "lic": "CC BY 2.0",
-    "art": "ShashiBellamkonda",
-    "desc": "The national Bhutanese dish - hemadatsi (chili peppers with yak chees sauce) and rice (mix of bhutanese red rice and white rice)."
-   }
-  ]
- },
- "emadatshi-1": {
-  "q": "Thimphu Bhutan",
-  "c": [
    {
-    "f": "National_Library-Thimphu-Bhutan-2008_01_23.jpg",
+    "f": "Ackee_001.jpg",
     "w": 2848,
     "h": 2136,
     "lic": "CC BY-SA 3.0",
-    "art": "Christopher J. Fynn",
-    "desc": "National Library of Bhutan, Thimphu. Main building in a snowfall."
-   },
-   {
-    "f": "Hotel_Druk,_Thimphu_01.jpg",
-    "w": 4987,
-    "h": 3325,
-    "lic": "CC BY-SA 4.0",
-    "art": "Bernard Gagnon",
-    "desc": "Hotel Druk, Clock Tower Square, Thimphu, Bhutan"
-   },
-   {
-    "f": "National_Memorial_Chorten,_Thimphu_05.jpg",
-    "w": 4962,
-    "h": 3308,
-    "lic": "CC BY-SA 4.0",
-    "art": "Bernard Gagnon",
-    "desc": "Prayer wheels at the National Memorial Chorten, Thimphu, Bhutan"
-   },
-   {
-    "f": "National_Memorial_Chorten,_Thimphu_01.jpg",
-    "w": 4153,
-    "h": 2769,
-    "lic": "CC BY-SA 4.0",
-    "art": "Bernard Gagnon",
-    "desc": "National Memorial Chorten, Thimphu, Bhutan"
-   },
-   {
-    "f": "Thimphu_and_Watsa_milestone.jpg",
-    "w": 2720,
-    "h": 3808,
-    "lic": "CC BY-SA 4.0",
-    "art": "Bernard Gagnon",
-    "desc": "Thimphu and Watsa milestone on Phuentsholing-Thimphu highway (AH-48), Bhutan"
-   },
-   {
-    "f": "Gyelwang_Lam,_Thimphu,_Bhutan.jpg",
-    "w": 3873,
-    "h": 2582,
-    "lic": "CC BY-SA 4.0",
-    "art": "Bernard Gagnon",
-    "desc": "Gyelwang Lam sign, Thimphu, Bhutan"
-   },
-   {
-    "f": "Hotel_Thimphu_Tower,_Thimphu.jpg",
-    "w": 4279,
-    "h": 2853,
-    "lic": "CC BY-SA 4.0",
-    "art": "Bernard Gagnon",
-    "desc": "Hotel Thimphu Tower, Thimphu, Bhutan"
-   },
-   {
-    "f": "Thimphu,_Bhutan,.jpg",
-    "w": 4913,
-    "h": 3275,
-    "lic": "CC BY-SA 4.0",
-    "art": "Dr Vikramjit Kakati",
-    "desc": "Thimphu is the capital and largest city of Bhutan"
-   },
-   {
-    "f": "National_Memorial_Chorten,_Thimphu_02.jpg",
-    "w": 2792,
-    "h": 4187,
-    "lic": "CC BY-SA 4.0",
-    "art": "Bernard Gagnon",
-    "desc": "Monks at the National Memorial Chorten, Thimphu, Bhutan"
-   },
-   {
-    "f": "View_of_central_Thimphu_2019-07-21.jpg",
-    "w": 8256,
-    "h": 5504,
-    "lic": "CC BY-SA 4.0",
-    "art": "Christopher J. Fynn",
-    "desc": "A view of central Thimphu from the South. (Taken from Kuensel Phodrang)"
-   },
-   {
-    "f": "A_view_of_Thimphu_from_Talakha_Gonpa.jpg",
-    "w": 8256,
-    "h": 5504,
-    "lic": "CC BY-SA 4.0",
-    "art": "Christopher J. Fynn",
-    "desc": "A view of Thimphu city from Talakha Gonpa"
-   },
-   {
-    "f": "Thimphu_handicraft_market_-_Bhutan.jpg",
-    "w": 4288,
-    "h": 2848,
-    "lic": "CC BY-SA 4.0",
-    "art": "Prof Ranga Sai",
-    "desc": "Week end Market at Thimphu : Every week-end (Friday to Sunday) a market is held where artisans from all over come and sell their ware. On one side of the road f"
+    "art": "Jerome Walker",
+    "desc": "Photo of closed Ackee (Blighia sapida) fruit on tree"
    }
   ]
  },
- "emadatshi-2": {
-  "q": "Chillies drying Bhutan roof",
-  "c": []
- },
- "emadatshi-3": {
-  "q": "Bhutanese food rice",
+ "ackee-2": {
+  "q": "Blighia sapida open fruit",
   "c": [
    {
-    "f": "Bhutanese_red_rice_with_chicken_and_spinach.jpg",
-    "w": 1024,
-    "h": 798,
-    "lic": "CC BY-SA 2.0",
-    "art": "Steve",
-    "desc": "Lemon glazed chicken, sauteed spinach and steamed Bhutanese Red Rice."
+    "f": "Fruit_de_Blighia_sapida_à_Taneka,_Copargo,_département_de_la_Donga_au_Bénin.jpg",
+    "w": 9216,
+    "h": 6912,
+    "lic": "CC BY-SA 4.0",
+    "art": "Saliousoft",
+    "desc": "Fruit de Blighia sapida à Taneka, Commune de Copargo, département de la Donga au Bénin"
    },
    {
-    "f": "Bhutanese-red-rice.jpg",
-    "w": 1536,
-    "h": 2048,
-    "lic": "CC BY 4.0",
-    "art": "shankar s.",
-    "desc": "Original: \"Done with the morning tours for the day. it was time for lunch now and my guide brought me to a restaurant in Thimphu which specializes in traditiona"
+    "f": "Fruit_de_Blighia_sapida_à_Taneka-Béri,_Commune_de_Copargo,_département_de_la_Donga.jpg",
+    "w": 9216,
+    "h": 6912,
+    "lic": "CC BY-SA 4.0",
+    "art": "Saliousoft",
+    "desc": "aki à Taneka, Commune de Copargo, département de la Donga au Bénin"
    },
    {
-    "f": "Bhutanese_food.jpg",
+    "f": "Fruit_de_Blighia_sapida_à_Taneka-Béri,_Commune_de_Copargo,_département_de_la_Donga_au_Bénin.jpg",
+    "w": 9216,
+    "h": 6912,
+    "lic": "CC BY-SA 4.0",
+    "art": "Saliousoft",
+    "desc": "Fruit de Blighia sapida à Taneka, Commune de Copargo, département de la Donga au Bénin"
+   },
+   {
+    "f": "Fruit_de_Blighia_sapida_à_Taneka-Béri,_Copargo,_département_de_la_Donga_au_Bénin_05.jpg",
+    "w": 9216,
+    "h": 6912,
+    "lic": "CC BY-SA 4.0",
+    "art": "Saliousoft",
+    "desc": "Fruit de Blighia sapida à Taneka, Commune de Copargo, département de la Donga au Bénin"
+   },
+   {
+    "f": "Fruit_de_Blighia_sapida_à_Taneka,_Commune_de_Copargo,_département_de_la_Donga_au_Bénin.jpg",
+    "w": 9216,
+    "h": 6912,
+    "lic": "CC BY-SA 4.0",
+    "art": "Saliousoft",
+    "desc": "Pommier d’aki à Taneka, Commune de Copargo, département de la Donga au Bénin"
+   },
+   {
+    "f": "Fruit_de_Blighia_sapida_à_Taneka,_Commune_de_Copargo,_département_de_la_Donga_au_Bénin_02.jpg",
+    "w": 9216,
+    "h": 6912,
+    "lic": "CC BY-SA 4.0",
+    "art": "Saliousoft",
+    "desc": "Fruit de Blighia sapida à Taneka, Commune de Copargo, département de la Donga au Bénin"
+   },
+   {
+    "f": "Blighia_sapida23.jpg",
+    "w": 1814,
+    "h": 2710,
+    "lic": "CC BY-SA 4.0",
+    "art": "DouglasGoldman",
+    "desc": "Infructescence rachis and fruit peduncles."
+   },
+   {
+    "f": "Blighia_sapida21.jpg",
+    "w": 2710,
+    "h": 1814,
+    "lic": "CC BY-SA 4.0",
+    "art": "DouglasGoldman",
+    "desc": "Fruit bottom-view"
+   },
+   {
+    "f": "Blighia_sapida22.jpg",
+    "w": 2710,
+    "h": 1814,
+    "lic": "CC BY-SA 4.0",
+    "art": "DouglasGoldman",
+    "desc": "Fruit top-view"
+   },
+   {
+    "f": "Blighia_sapida_à_Taneka-Béri,_commune_de_Copargo,_département_de_la_Donga_au_Bénin.jpg",
+    "w": 9216,
+    "h": 6912,
+    "lic": "CC BY-SA 4.0",
+    "art": "Saliousoft",
+    "desc": "Pommier d’aki à Taneka, Commune de Copargo, département de la Donga au Bénin"
+   },
+   {
+    "f": "2013.11-411-155_Akee,fruit(e-s),seed&aril_Bobo-Dioulasso,BF_sun10nov2013-1740h.jpg",
+    "w": 902,
+    "h": 840,
+    "lic": "CC BY-SA 3.0",
+    "art": "Rik Schuiling / TropCrop - Tropical Crops Services",
+    "desc": "Showing ripe akee fruit and seeds, two of the three seeds with their arils still in place (Bobo-Dioulasso, Burkina Faso nov2013)."
+   },
+   {
+    "f": "Pommier_d’aki_à_Taneka,_Commune_de_Copargo,_département_de_la_Donga_au_Bénin_01.jpg",
+    "w": 9216,
+    "h": 6912,
+    "lic": "CC BY-SA 4.0",
+    "art": "Saliousoft",
+    "desc": "Pommier d’aki à Taneka, Commune de Copargo, département de la Donga au Bénin"
+   }
+  ]
+ },
+ "ackee-3": {
+  "q": "Jamaica Kingston market",
+  "c": [
+   {
+    "f": "Jamaica_-_Returning_home_from_Kingston_market_01.jpg",
+    "w": 1585,
+    "h": 1011,
+    "lic": "Public domain",
+    "art": "H. S. Duperly",
+    "desc": "Photomechanical print (postcard) : collotype, hand colored Divided back Printed in Germany"
+   },
+   {
+    "f": "Downtown_market_Kingston_1990_(3).jpg",
+    "w": 2356,
+    "h": 1567,
+    "lic": "CC BY-SA 4.0",
+    "art": "Gzzz",
+    "desc": "Downtown market, in Kingston (Jamaica) in December 1990. It is situated beside the rural bus terminus."
+   },
+   {
+    "f": "Victoria_markt_in_Kingston,_Jamaica_Jamaica._Victoria_Market._Kingston_(titel_op_object),_RP-F-F13087.jpg",
+    "w": 6994,
+    "h": 3544,
+    "lic": "CC0",
+    "art": "Rijksmuseum",
+    "desc": "IdentificatieTitel(s): Victoria markt in Kingston, Jamaica. Jamaica. Victoria Market. Kingston (titel op object)Objecttype: stereofoto Objectnummer: RP-F-F13087"
+   },
+   {
+    "f": "Downtown_market_Kingston_1990_(1).jpg",
+    "w": 2361,
+    "h": 1576,
+    "lic": "CC BY-SA 4.0",
+    "art": "Gzzz",
+    "desc": "Downtown market, in Kingston (Jamaica) in December 1990. It is situated beside the rural bus terminus."
+   },
+   {
+    "f": "Downtown_market_Kingston_1990_(2).jpg",
+    "w": 2360,
+    "h": 1571,
+    "lic": "CC BY-SA 4.0",
+    "art": "Gzzz",
+    "desc": "Downtown market, in Kingston (Jamaica) in December 1990. It is situated beside the rural bus terminus."
+   },
+   {
+    "f": "Jamaica_-_Returning_home_from_Kingston_market_02.jpg",
     "w": 1600,
-    "h": 1200,
+    "h": 1023,
+    "lic": "Public domain",
+    "art": "H. S. Duperly",
+    "desc": "Photomechanical print (postcard) : collotype, hand colored Divided back Printed in Germany"
+   },
+   {
+    "f": "A._Duperly_&_Sons_-_Jubilee_Market,_Kingston,_Jamaica_4820735697.jpg",
+    "w": 4049,
+    "h": 2608,
+    "lic": "Public domain",
+    "art": "Adolphe Duperly &amp; Sons",
+    "desc": "The business appears to have closed by 1922. The last possible author John Baptiste Duperly died in 1933."
+   },
+   {
+    "f": "Market,_Kingston,_Jamaica_3025303208.jpg",
+    "w": 4095,
+    "h": 2123,
+    "lic": "Public domain",
+    "art": "Carleton H. Graves (d. 1943)",
+    "desc": "Graves, C. H. (Carleton H.), d. 1943"
+   },
+   {
+    "f": "A._Duperly_&_Sons_-_Jubilee_Market,_Orange_Street,_Kingston,_Jamaica_8433582139.jpg",
+    "w": 1885,
+    "h": 1234,
+    "lic": "Public domain",
+    "art": "Adolphe Duperly &amp; Sons",
+    "desc": "The business appears to have closed by 1922. The last possible author John Baptiste Duperly died in 1933."
+   },
+   {
+    "f": "A._Duperly_&_Sons_-_Victory_Market,_Kingston,_Jamaica,_ca_1890_7690596224.jpg",
+    "w": 3072,
+    "h": 2273,
+    "lic": "Public domain",
+    "art": "Adolphe Duperly &amp; Sons",
+    "desc": "The business appears to have closed by 1922. The last possible author John Baptiste Duperly died in 1933."
+   },
+   {
+    "f": "A._Duperly_&_Son_-_Jubilee_Market,_Orange_St,_Kingston,_Jamaica_8346893592.jpg",
+    "w": 3600,
+    "h": 2260,
+    "lic": "Public domain",
+    "art": "Adolphe Duperly &amp; Sons",
+    "desc": "The business appears to have closed by 1922. The last possible author John Baptiste Duperly died in 1933."
+   },
+   {
+    "f": "A._Duperly_&_Sons_-_Going_To_Market,_Rockfort_Road,_Kingston,_Jamaica_3188846275.jpg",
+    "w": 2825,
+    "h": 2260,
+    "lic": "Public domain",
+    "art": "Adolphe Duperly &amp; Sons",
+    "desc": "The business appears to have closed by 1922. The last possible author John Baptiste Duperly died in 1933."
+   }
+  ]
+ },
+ "tucupi-0": {
+  "q": "Pato no tucupi",
+  "c": [
+   {
+    "f": "BrunaBrandao_Pato_no_Tucupi_Belem_PA_(26185651117).jpg",
+    "w": 3894,
+    "h": 2596,
+    "lic": "Public domain",
+    "art": "MTur Destinos",
+    "desc": "Crédito obrigatório: Bruna Brandão - MTUR"
+   },
+   {
+    "f": "Pato_no_Tucupi_(2113297642).jpg",
+    "w": 3564,
+    "h": 2526,
     "lic": "CC BY 2.0",
-    "art": "rapidtravelchai",
-    "desc": "Mix of Bhutanese food: potatoes, bhutanese red rice, greens and mushrooms."
+    "art": "marcusrg - Hello, nice to meet you!",
+    "desc": "Duck in Tucupi (A strong brazilian sausage). Tipical dish in brazilian food, in Belém do Pará."
    },
    {
-    "f": "Thats_the_Staple_Bhutan_food_-_Ema_datse_with_red_rice_(24754177062).jpg",
-    "w": 1000,
-    "h": 750,
-    "lic": "CC BY 2.0",
-    "art": "Sreeram Narayan",
-    "desc": "Best of the photos from the land of thunder dragon and Gross National Happiness (GNH) - Taken during my sojourn to the Kingdom land during January 2016"
-   },
-   {
-    "f": "Bhutanese_hemadatsi_and_rice.JPG",
-    "w": 3888,
-    "h": 2592,
-    "lic": "CC BY 2.0",
-    "art": "ShashiBellamkonda",
-    "desc": "The national Bhutanese dish - hemadatsi (chili peppers with yak chees sauce) and rice (mix of bhutanese red rice and white rice)."
-   },
-   {
-    "f": "Bhutanese_hemadatsi.jpg",
-    "w": 3888,
-    "h": 2592,
-    "lic": "CC BY 2.0",
-    "art": "Bhutanese_hemadatsi_and_rice.JPG: ShashiBellamkonda derivative work: Thejinan (t",
-    "desc": "The national Bhutanese dish - hemadatsi (chili peppers with yak cheese sauce) and rice (mix of Bhutanese red rice and white rice)."
-   },
-   {
-    "f": "Rice_with_Emma_datsi.jpg",
-    "w": 2592,
-    "h": 1944,
-    "lic": "CC BY-SA 4.0",
-    "art": "Arun Sekhar",
-    "desc": "Emma datsi is a Bhutanese dish made from green chilli and mushroom. It takes courage to taste it with rice as it is very very spicy"
-   },
-   {
-    "f": "Bhutan-peach-wine.jpg",
+    "f": "Coxinha_de_pato_com_tucupi_(16883649756).jpg",
     "w": 1536,
     "h": 2048,
-    "lic": "CC BY 4.0",
-    "art": "shankar s.",
-    "desc": "Original: Done with the morning tours for the day. it was time for lunch now and my guide brought me to a restaurant in Thimphu which specializes in traditional"
-   }
-  ]
- },
- "hotchicken-0": {
-  "q": "Nashville hot chicken",
-  "c": [
-   {
-    "f": "Princes_hot_chicken.jpg",
-    "w": 2048,
-    "h": 1536,
     "lic": "CC BY-SA 2.0",
-    "art": "Sean Russell from Knoxville, TN, USA",
-    "desc": "Nashville-style hot chicken with traditional accompaniments"
+    "art": "Wagner Tamanaha from Sao Paulo, Brazil",
+    "desc": "Mercadinho dalva &amp; dito, jardins, São Paulo/SP."
    },
    {
-    "f": "Nashville_Hot_Chicken_Drumsticks.jpg",
-    "w": 4729,
-    "h": 3180,
-    "lic": "CC BY-SA 4.0",
-    "art": "Myspiritanimalisamanatee",
-    "desc": "Nashville-style hot chicken with a double serving of Ma's Mac and cheese. Hot Chicken Takeover drumsticks served in the infamous Hot heat-level spice."
-   },
-   {
-    "f": "Hot_chicken_out_of_the_fryer_(2547763369).jpg",
-    "w": 3008,
-    "h": 2000,
-    "lic": "CC BY 2.0",
-    "art": "Southern Foodways Alliance/Amy C. Evans",
-    "desc": "A piece of hot chicken on a stick is removed from the fryer at Bolton's Spicy Chicken &amp; Fish in Nashville, Tennessee."
-   },
-   {
-    "f": "Hot_Chicken_Takeover.JPG",
-    "w": 4896,
-    "h": 3264,
-    "lic": "CC BY-SA 4.0",
-    "art": "North Market",
-    "desc": "Hot Chicken takeover has become a local sensation. What started out as a pop-up in the East Columbus neighborhood of Old Towne East is now a full service restau"
-   },
-   {
-    "f": "Boltons_Spicy_Chicken_and_Fish_truck.jpg",
-    "w": 3008,
-    "h": 2000,
-    "lic": "CC BY 2.0",
-    "art": "Photo by Amy C Evans, Southern Foodways Alliance oral historian",
-    "desc": "Bolton's Spicy Chicken &amp; Fish - Nashville, TN @ the Franklin Food &amp; Spirits Festival - Franklin, TN"
-   },
-   {
-    "f": "Half-chicken_(dark_meat)_at_Hattie_B's_with_side_of_baked_beans_and_mac_&_cheese.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Gatorfan252525",
-    "desc": "Half-chicken (dark meat) at Hattie B's with side of baked beans and mac &amp; cheese"
-   },
-   {
-    "f": "Hot_Chicken_Flavor_Ramen_after_boiling.jpg",
-    "w": 1080,
-    "h": 1440,
-    "lic": "CC BY-SA 4.0",
-    "art": "金色黎明",
-    "desc": "​煮过的火鸡面"
-   },
-   {
-    "f": "Dave's_Hot_Chicken_Anaheim,_CA.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Gzagona",
-    "desc": "Dave's Hot Chicken location on Katella Avenue in Anaheim, California."
-   },
-   {
-    "f": "Daves_Hot_Chicken_LA_Koreatown.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Gzagona",
-    "desc": "Dave's Hot Chicken location at Wilshire Boulevard &amp; Irolo Street in Koreatown, Los Angeles, CA at night. October 2022."
-   },
-   {
-    "f": "Nashville_starbird_hot.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "ProtoWiki10013",
-    "desc": "Chicken Sandwich at Starbird"
-   },
-   {
-    "f": "Chicken_slider_combo_from_Dave's_Hot_Chicken.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Gzagona",
-    "desc": "2 slider combo from a Dave's Hot Chicken location in Koreatown, Los Angeles, CA."
-   },
-   {
-    "f": "Hangry_Joe's_Hot_Chicken_&_Wnigs,_Landsdowne_Center.jpg",
-    "w": 8160,
-    "h": 6120,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ser Amantio di Nicolao",
-    "desc": "Kingstowne, Virginia"
-   }
-  ]
- },
- "hotchicken-1": {
-  "q": "Broadway Nashville",
-  "c": [
-   {
-    "f": "Broadway,_Nashville,_TN.jpg",
-    "w": 2816,
-    "h": 3755,
-    "lic": "CC BY-SA 2.0",
-    "art": "w_lemay",
-    "desc": "Built in the late 19th Century, 20th Century, and early 21st Century, these buildings are characteristic of Downtown Nashville. The older buildings are contribu"
-   },
-   {
-    "f": "Broadway,_Nashville,_TN_-_54384295436.jpg",
-    "w": 3863,
-    "h": 2897,
-    "lic": "CC BY-SA 2.0",
-    "art": "w_lemay",
-    "desc": "Built in the late 19th Century, 20th Century, and early 21st Century, these buildings are characteristic of Downtown Nashville. The older buildings are contribu"
-   },
-   {
-    "f": "Broadway_Nashville_2024.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Antony-22",
-    "desc": "Broadway in Nashville, Tennessee in 2024"
-   },
-   {
-    "f": "Broadway_District_-_Nashville,_TN.jpg",
-    "w": 3816,
-    "h": 2527,
-    "lic": "CC BY-SA 3.0",
-    "art": "Isaac777",
-    "desc": "Broadway Historic District"
-   },
-   {
-    "f": "Broadway_(Nashville)_lights.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY-SA 2.0",
-    "art": "dconvertini",
-    "desc": "Nashville, Tennessee, USA"
-   },
-   {
-    "f": "Broadway_in_Nashville,_TN.jpg",
-    "w": 1376,
-    "h": 971,
-    "lic": "CC BY-SA 4.0",
-    "art": "CharismaticDespot",
-    "desc": "Photo of Broadway near the Cumberland River taken during Coronoavirus lockdown April 2020."
-   },
-   {
-    "f": "Broadway,_Nashville,_TN_(54384661295).jpg",
-    "w": 5521,
-    "h": 4141,
-    "lic": "CC BY-SA 2.0",
-    "art": "Warren LeMay from Chicago, IL, United States",
-    "desc": "Built in the late 19th Century and early 20th Century, these buildings are characteristic of the older buildings in Downtown Nashville. The buildings are contri"
-   },
-   {
-    "f": "Broadway,_Nashville,_TN_(54383403402).jpg",
-    "w": 4965,
-    "h": 3723,
-    "lic": "CC BY-SA 2.0",
-    "art": "Warren LeMay from Chicago, IL, United States",
-    "desc": "Built in the late 19th Century and early 20th Century, these buildings are characteristic of the older buildings in Downtown Nashville. The buildings are contri"
-   },
-   {
-    "f": "Broadway,_Nashville,_TN_(54383403292).jpg",
-    "w": 2932,
-    "h": 3910,
-    "lic": "CC BY-SA 2.0",
-    "art": "Warren LeMay from Chicago, IL, United States",
-    "desc": "Built in the late 19th Century and early 20th Century, these buildings are characteristic of the older buildings in Downtown Nashville. The buildings are contri"
-   },
-   {
-    "f": "Broadway,_Nashville,_TN_(54384475279).jpg",
-    "w": 5525,
-    "h": 4144,
-    "lic": "CC BY-SA 2.0",
-    "art": "Warren LeMay from Chicago, IL, United States",
-    "desc": "Built in the late 19th Century, these Italianate-style buildings are characteristic of the older buildings in Downtown Nashville. The buildings are contributing"
-   },
-   {
-    "f": "Broadway,_Nashville,_TN_(54384674150).jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 2.0",
-    "art": "Warren LeMay from Chicago, IL, United States",
-    "desc": "Built in the late 19th Century, 20th Century, and early 21st Century, these buildings are characteristic of Downtown Nashville. The older buildings are contribu"
-   },
-   {
-    "f": "Broadway,_Nashville,_TN_(54384513198).jpg",
-    "w": 4284,
-    "h": 5712,
-    "lic": "CC BY-SA 2.0",
-    "art": "Warren LeMay from Chicago, IL, United States",
-    "desc": "Built in the late 19th Century, this Italianate-style building is characteristic of the older buildings in Downtown Nashville. The building is a contributing st"
-   }
-  ]
- },
- "hotchicken-2": {
-  "q": "Hot chicken Nashville white bread pickles",
-  "c": [
-   {
-    "f": "Princes_hot_chicken.jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY-SA 2.0",
-    "art": "Sean Russell from Knoxville, TN, USA",
-    "desc": "Nashville-style hot chicken with traditional accompaniments"
-   },
-   {
-    "f": "Nashville_Hot_Chicken_Drumsticks.jpg",
-    "w": 4729,
-    "h": 3180,
-    "lic": "CC BY-SA 4.0",
-    "art": "Myspiritanimalisamanatee",
-    "desc": "Nashville-style hot chicken with a double serving of Ma's Mac and cheese. Hot Chicken Takeover drumsticks served in the infamous Hot heat-level spice."
-   },
-   {
-    "f": "Hot_Chicken_Takeover.JPG",
-    "w": 4896,
-    "h": 3264,
-    "lic": "CC BY-SA 4.0",
-    "art": "North Market",
-    "desc": "Hot Chicken takeover has become a local sensation. What started out as a pop-up in the East Columbus neighborhood of Old Towne East is now a full service restau"
-   },
-   {
-    "f": "Hot_chicken_out_of_the_fryer_(2547763369).jpg",
-    "w": 3008,
-    "h": 2000,
-    "lic": "CC BY 2.0",
-    "art": "Southern Foodways Alliance/Amy C. Evans",
-    "desc": "A piece of hot chicken on a stick is removed from the fryer at Bolton's Spicy Chicken &amp; Fish in Nashville, Tennessee."
-   },
-   {
-    "f": "Boltons_Spicy_Chicken_and_Fish_truck.jpg",
-    "w": 3008,
-    "h": 2000,
-    "lic": "CC BY 2.0",
-    "art": "Photo by Amy C Evans, Southern Foodways Alliance oral historian",
-    "desc": "Bolton's Spicy Chicken &amp; Fish - Nashville, TN @ the Franklin Food &amp; Spirits Festival - Franklin, TN"
-   },
-   {
-    "f": "Half-chicken_(dark_meat)_at_Hattie_B's_with_side_of_baked_beans_and_mac_&_cheese.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Gatorfan252525",
-    "desc": "Half-chicken (dark meat) at Hattie B's with side of baked beans and mac &amp; cheese"
-   },
-   {
-    "f": "Hot_Chicken_Flavor_Ramen_after_boiling.jpg",
-    "w": 1080,
-    "h": 1440,
-    "lic": "CC BY-SA 4.0",
-    "art": "金色黎明",
-    "desc": "​煮过的火鸡面"
-   },
-   {
-    "f": "Dave's_Hot_Chicken_Anaheim,_CA.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Gzagona",
-    "desc": "Dave's Hot Chicken location on Katella Avenue in Anaheim, California."
-   },
-   {
-    "f": "Daves_Hot_Chicken_LA_Koreatown.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Gzagona",
-    "desc": "Dave's Hot Chicken location at Wilshire Boulevard &amp; Irolo Street in Koreatown, Los Angeles, CA at night. October 2022."
-   },
-   {
-    "f": "Chicken_slider_combo_from_Dave's_Hot_Chicken.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Gzagona",
-    "desc": "2 slider combo from a Dave's Hot Chicken location in Koreatown, Los Angeles, CA."
-   },
-   {
-    "f": "Hangry_Joe's_Hot_Chicken_&_Wnigs,_Landsdowne_Center.jpg",
-    "w": 8160,
-    "h": 6120,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ser Amantio di Nicolao",
-    "desc": "Kingstowne, Virginia"
-   },
-   {
-    "f": "Hot_chicken_pizza.jpg",
-    "w": 1080,
-    "h": 1920,
-    "lic": "CC0",
-    "art": "Gayathrijagan",
-    "desc": "Chicken pizza"
-   }
-  ]
- },
- "hotchicken-3": {
-  "q": "Cayenne pepper",
-  "c": [
-   {
-    "f": "Souk_Al_Milh,_Sana,_Yemen_(4324865585).jpg",
-    "w": 3888,
-    "h": 2592,
-    "lic": "CC BY 2.0",
-    "art": "yeowatzup",
-    "desc": "Cayenne pepper in Souk Al Milh, Sana'a, Yemen"
-   },
-   {
-    "f": "Large_Cayenne.jpg",
-    "w": 2856,
-    "h": 1364,
-    "lic": "CC BY-SA 2.5",
-    "art": "André Karwath aka Aka",
-    "desc": "This image shows a Large Cayenne."
-   },
-   {
-    "f": "Cayenne_pepper_condiment.jpg",
-    "w": 2589,
-    "h": 3893,
-    "lic": "CC BY-SA 3.0",
-    "art": "Photo by openfoodfacts-contributors per Open Food Facts",
-    "desc": "Glass jar containing cayenne pepper condiment"
-   },
-   {
-    "f": "Cayenne_pepper_1.JPG",
-    "w": 722,
-    "h": 943,
-    "lic": "CC0",
-    "art": "User:Andrew Dalby",
-    "desc": "Piment de cayenne acheté en France"
-   },
-   {
-    "f": "A_Fat_Red_Cayenne_Pepper.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ashoka Jegroo",
-    "desc": "A fat red cayenne pepper on a plant with other green cayenne peppers visible."
-   },
-   {
-    "f": "Mold_on_cayenne_pepper_plant_detrius_1.jpg",
-    "w": 774,
-    "h": 671,
-    "lic": "CC BY-SA 4.0",
-    "art": "Rhododendrites",
-    "desc": "Close-up of unidentified mold spores found growing on cayenne pepper plant detrius."
-   },
-   {
-    "f": "Mold_on_cayenne_pepper_plant_detrius_3.jpg",
-    "w": 1695,
-    "h": 1766,
-    "lic": "CC BY-SA 4.0",
-    "art": "Rhododendrites",
-    "desc": "Close-up of unidentified mold spores found growing on cayenne pepper plant detrius."
-   },
-   {
-    "f": "Mold_on_cayenne_pepper_plant_detrius_2.jpg",
-    "w": 1457,
-    "h": 715,
-    "lic": "CC BY-SA 4.0",
-    "art": "Rhododendrites",
-    "desc": "Close-up of unidentified mold spores found growing on cayenne pepper plant detrius."
-   },
-   {
-    "f": "Thrip_on_cayenne_pepper_leaf.jpg",
-    "w": 4348,
-    "h": 2882,
-    "lic": "CC BY-SA 4.0",
-    "art": "Rhododendrites",
-    "desc": "Close-up of an unidentified thrip (Thysanoptera) on a cayenne pepper plant leaf."
-   },
-   {
-    "f": "-2019-09-15_Cayenne_pepper_(Capsicum_annuum),_Trimingham_(1).JPG",
-    "w": 5152,
-    "h": 3864,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you",
-    "desc": "Cayenne pepper (Capsicum annuum) plant grown in a greenhouse located in the village of Trimingham, Norfolk, England."
-   },
-   {
-    "f": "-2019-09-15_Cayenne_pepper_(Capsicum_annuum),_Trimingham_(3).JPG",
-    "w": 3864,
-    "h": 5152,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you",
-    "desc": "Cayenne pepper (Capsicum annuum) plant grown in a greenhouse located in the village of Trimingham, Norfolk, England."
-   },
-   {
-    "f": "-2019-09-15_Cayenne_pepper_(Capsicum_annuum),_Trimingham_(2).JPG",
-    "w": 3864,
-    "h": 5152,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you",
-    "desc": "Cayenne pepper (Capsicum annuum) plant grown in a greenhouse located in the village of Trimingham, Norfolk, England."
-   }
-  ]
- },
- "aguachile-0": {
-  "q": "Aguachile",
-  "c": [
-   {
-    "f": "Aguachile_verde.jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Pequeño mar",
-    "desc": "Aguachile verde servido en restaurante de Janitzio, Michoacán, junio, 2023."
-   },
-   {
-    "f": "Aguachile_contemporáneo,_Mazatlán,_3_de_julio_de_2023_04.jpg",
-    "w": 4128,
-    "h": 2322,
-    "lic": "CC0",
-    "art": "El Nuevo Doge",
-    "desc": "Dish: Contemporary Aguachile. Location: Mazatlán. Date: July 3, 2023."
-   },
-   {
-    "f": "Aguachile_contemporáneo,_Mazatlán,_3_de_julio_de_2023_06.jpg",
-    "w": 4128,
-    "h": 2322,
-    "lic": "CC0",
-    "art": "El Nuevo Doge",
-    "desc": "Dish: Contemporary Aguachile. Location: Mazatlán. Date: July 3, 2023."
-   },
-   {
-    "f": "Aguachile_contemporáneo,_Mazatlán,_3_de_julio_de_2023_03.jpg",
-    "w": 4128,
-    "h": 2322,
-    "lic": "CC0",
-    "art": "El Nuevo Doge",
-    "desc": "Dish: Contemporary Aguachile. Location: Mazatlán. Date: July 3, 2023."
-   },
-   {
-    "f": "Aguachile_contemporáneo,_Mazatlán,_3_de_julio_de_2023_02.jpg",
-    "w": 4128,
-    "h": 2322,
-    "lic": "CC0",
-    "art": "El Nuevo Doge",
-    "desc": "Dish: Contemporary Aguachile. Location: Mazatlán. Date: July 3, 2023."
-   },
-   {
-    "f": "Aguachile_Verde.jpg",
-    "w": 1080,
-    "h": 810,
-    "lic": "CC BY-SA 4.0",
-    "art": "Photo.MarioVG",
-    "desc": "Aguachile Verde"
-   },
-   {
-    "f": "Aguachile_y_chicharron_con_rib_eye.jpg",
-    "w": 4624,
-    "h": 3472,
-    "lic": "CC BY-SA 4.0",
-    "art": "Photo.MarioVG",
-    "desc": "Aguachile y chicharron con rib eye"
-   },
-   {
-    "f": "Aguachile-_local_yellowtail,_watermelon,_avocado,_serrano,_macadamia_(15624470148).jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY 2.0",
-    "art": "T.Tseng",
-    "desc": "Taco Maria, Costa Mesa CA"
-   },
-   {
-    "f": "Aguachile_-_Tulum_QR.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY 2.0",
-    "art": "Erik Cleves Kristensen",
-    "desc": "Food in Tulum, Quintana Roo, Mexico"
-   },
-   {
-    "f": "Aguachile-_local_yellowtail,_watermelon,_avocado,_serrano,_macadamia_(15807979791).jpg",
-    "w": 3122,
-    "h": 2340,
-    "lic": "CC BY 2.0",
-    "art": "T.Tseng",
-    "desc": "Taco Maria, Costa Mesa CA"
-   },
-   {
-    "f": "Aguachile,_Sinaloa_super_spicy_shrimp_and_fish.jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY 2.0",
-    "art": "T.Tseng",
-    "desc": "Bizarra Capital, Whittier CA"
-   },
-   {
-    "f": "Aguachile-_scallop_crudo,_serrano,_guava,_Ensenada_olive_oil_(12127037266).jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY 2.0",
-    "art": "T.Tseng",
-    "desc": "Taco Maria, Costa Mesa CA"
-   }
-  ]
- },
- "aguachile-1": {
-  "q": "Mazatlán Sinaloa",
-  "c": [
-   {
-    "f": "Mazatlán_Sinaloa_March_2021_-_Beautiful_Balconies.jpg",
-    "w": 4259,
-    "h": 2481,
-    "lic": "Public domain",
-    "art": "Dennis Sylvester Hurd",
-    "desc": "Mazatlan"
-   },
-   {
-    "f": "Nice_Streets_-_Mazatlan_Sinaloa_March_2021.jpg",
-    "w": 4488,
-    "h": 2525,
-    "lic": "CC0",
-    "art": "Dennis Sylvester Hurd",
-    "desc": "Mazatlan"
-   },
-   {
-    "f": "Beautiful_26°C_-_Mazatlan_Sinaloa_March_2021.jpg",
-    "w": 2592,
-    "h": 3921,
-    "lic": "CC0",
-    "art": "Dennis Sylvester Hurd",
-    "desc": "Mazatlan"
-   },
-   {
-    "f": "Mermaid_sculpture,_South_Mazatlán,_Sinaloa,_México.jpg",
-    "w": 2804,
-    "h": 1864,
-    "lic": "CC BY 2.0",
-    "art": "Wonderlane",
-    "desc": "The dolphin woman, Mazatlán, Sinaloa."
-   },
-   {
-    "f": "Monumento_al_Escudo_de_Mazatlán_y_Sinaloa,_26_de_octubre_de_2022_17.jpg",
-    "w": 4128,
-    "h": 2322,
-    "lic": "CC0",
-    "art": "El Nuevo Doge",
-    "desc": "Monument to the Shield of Mazatlán and Sinaloa. Date: October 26, 2022."
-   },
-   {
-    "f": "Avenida_Ignacio_Zaragoza,_Mazatlán,_9_de_Noviembre_de_2021.jpg",
-    "w": 4160,
-    "h": 3120,
-    "lic": "CC0",
-    "art": "DogeGamer2015MZT",
-    "desc": "Foto de la Avenida Ignacio Zaragoza, Centro de Mazatlán, Sinaloa, México. Foto tomada el 9 de Noviembre de 2021."
-   },
-   {
-    "f": "Playa_en_Mazatlán,_Sinaloa,_México.jpg",
-    "w": 3200,
-    "h": 1920,
-    "lic": "CC BY-SA 4.0",
-    "art": "Christopher Javier Cuenca García",
-    "desc": "In the photograph you can see the Pacific Ocean during sunset from the shores of Mazatlán."
-   },
-   {
-    "f": "Estacionamiento_de_un_asilo_de_ancianos,_Mazatlán,_2018.jpg",
-    "w": 4128,
-    "h": 3096,
-    "lic": "CC0",
-    "art": "DogeGamer2015MZT",
-    "desc": "Zona del estacionamiento en el asilo de ancianos La Inmaculada, Mazatlán, 2018."
-   },
-   {
-    "f": "Monumento_al_Escudo_de_Mazatlán_y_Sinaloa,_26_de_octubre_de_2022_05.jpg",
-    "w": 4128,
-    "h": 2322,
-    "lic": "CC0",
-    "art": "El Nuevo Doge",
-    "desc": "Monument to the Shield of Mazatlán and Sinaloa. Date: October 26, 2022."
-   },
-   {
-    "f": "Monumento_al_Escudo_de_Mazatlán_y_Sinaloa,_26_de_octubre_de_2022_19.jpg",
-    "w": 4128,
-    "h": 2322,
-    "lic": "CC0",
-    "art": "El Nuevo Doge",
-    "desc": "Monument to the Shield of Mazatlán and Sinaloa. Date: October 26, 2022."
-   },
-   {
-    "f": "Avenida_Ignacio_Zaragoza,_Mazatlán,_9_de_Noviembre_de_2021,_Parte_2.jpg",
-    "w": 4160,
-    "h": 3120,
-    "lic": "CC0",
-    "art": "DogeGamer2015MZT",
-    "desc": "Foto de la Avenida Ignacio Zaragoza, Centro de Mazatlán, Sinaloa, México. Foto tomada el 9 de Noviembre de 2021. Parte 2."
-   },
-   {
-    "f": "Monumento_al_Escudo_de_Mazatlán_y_Sinaloa,_26_de_octubre_de_2022_14.jpg",
-    "w": 4128,
-    "h": 2322,
-    "lic": "CC0",
-    "art": "El Nuevo Doge",
-    "desc": "Monument to the Shield of Mazatlán and Sinaloa. Date: October 26, 2022."
-   }
-  ]
- },
- "aguachile-2": {
-  "q": "Chile serrano",
-  "c": [
-   {
-    "f": "Serranochilis.jpg",
-    "w": 1712,
-    "h": 2288,
-    "lic": "CC BY-SA 2.0",
-    "art": "Cindy from Wisconsin, USA",
-    "desc": "An explosion of colors on the Serrano pepper plant."
-   },
-   {
-    "f": "SerranosP1090858.jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Don Manfredo",
-    "desc": "Serrano-Chillies, grün, aufgeschnitten, rot; alle von derselben Pflanze"
-   },
-   {
-    "f": "Chiles_serranos.jpg",
-    "w": 2592,
-    "h": 1936,
-    "lic": "CC BY-SA 4.0",
-    "art": "CUTI1",
-    "desc": "Chiles serranos."
-   },
-   {
-    "f": "Serrano_peppers.jpg",
-    "w": 2448,
-    "h": 3264,
-    "lic": "CC BY-SA 3.0",
-    "art": "NellieBly",
-    "desc": "Colander containing Serrano peppers"
-   },
-   {
-    "f": "The_Cordillera_del_Paine_and_Serrano_River_at_Sunset.jpg",
-    "w": 3888,
-    "h": 2592,
-    "lic": "CC BY 2.0",
-    "art": "Evelyn Proimos",
-    "desc": "At Pueblo Serrano, there is more reasonably accommodation that is just outside the southern entrance to the national park."
-   },
-   {
-    "f": "Serrano_pepper.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Gaurav Dhwaj Khadka",
-    "desc": "Serrano pepper."
-   },
-   {
-    "f": "Serrano_peppers_at_county_fair.jpg",
-    "w": 3200,
-    "h": 1955,
-    "lic": "CC BY-SA 4.0",
-    "art": "Eric Polk",
-    "desc": "Serrano peppers that weer entered into a produce contest at a county fair"
-   },
-   {
-    "f": "Serrano_Rot_(4)_getrocknet_(31397191890).jpg",
-    "w": 4429,
-    "h": 2953,
-    "lic": "CC BY 2.0",
-    "art": "Maja Dumat from Deutschland (Germany)",
-    "desc": "Dezember 2016 Canon EOS 60D EF 24-105mm f/4L IS USM Creative Commons Licence BY 2.0 &lt;a href=\"https://creativecommons.org/licenses/by/2.0/\" rel=\"noreferrer no"
-   },
-   {
-    "f": "Starr_070730-7845_Capsicum_annuum.jpg",
-    "w": 2816,
-    "h": 2112,
-    "lic": "CC BY 3.0",
-    "art": "Forest &amp; Kim Starr",
-    "desc": "Capsicum annuum (Serrano variety). Location: Maui, Foodland Pukalani"
-   },
-   {
-    "f": "Starr_070730-7846_Capsicum_annuum.jpg",
-    "w": 2112,
-    "h": 2816,
-    "lic": "CC BY 4.0",
-    "art": "Forest &amp; Kim Starr",
-    "desc": "Capsicum annuum (Serrano variety). Location: Maui, Foodland Pukalani"
-   },
-   {
-    "f": "Serrano_falls_in_the_Serrano_river_in_Chile.jpg",
-    "w": 1184,
-    "h": 888,
-    "lic": "CC BY-SA 4.0",
-    "art": "אביהו",
-    "desc": "מבט על האשדות מהשביל שעוקף אותם"
-   },
-   {
-    "f": "River_Serrano._Torres_del_Paine_National_Park,_Chile._(2).jpg",
-    "w": 2816,
-    "h": 2112,
-    "lic": "CC BY-SA 4.0",
-    "art": "Nelson Álvarez",
-    "desc": "Serrano river. Torres del Paine National Park, Chile."
-   }
-  ]
- },
- "aguachile-3": {
-  "q": "Aguachile camarón",
-  "c": [
-   {
-    "f": "Aguachile.jpg",
-    "w": 899,
-    "h": 1599,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ferfive",
-    "desc": "Delicioso aguachile de camaron de baja california sur"
-   },
-   {
-    "f": "Taco_de_Aguachile.jpg",
-    "w": 4672,
-    "h": 7008,
-    "lic": "CC0",
-    "art": "TulioLavin",
-    "desc": "Este taco es un contraste perfecto: una base dorada de maíz rellena de frijoles refritos calientes, coronada con camarones curtidos en salsa de aguachile verde "
-   }
-  ]
- },
- "rocoto-0": {
-  "q": "Rocoto relleno",
-  "c": [
-   {
-    "f": "Rocoto_relleno.jpg",
-    "w": 7881,
-    "h": 5257,
-    "lic": "CC BY-SA 4.0",
-    "art": "Idan Robbins",
-    "desc": "Rocoto relleno in Arequipa, Peru (2022)"
-   },
-   {
-    "f": "Rocoto_relleno_(Lima).JPG",
-    "w": 1739,
-    "h": 2075,
-    "lic": "Public domain",
-    "art": "Dtarazona",
-    "desc": "Rocoto relleno."
-   },
-   {
-    "f": "Lechón,_tamal,_moraya_y_rocoto_relleno_en_el_Cusco.jpg",
-    "w": 1984,
-    "h": 3968,
-    "lic": "CC BY-SA 4.0",
-    "art": "Chalisimo5",
-    "desc": "Plato cusqueño de lechón, tamal, moraya y rocoto relleno."
-   },
-   {
-    "f": "Rocoto_relleno_arequipeño.jpg",
-    "w": 2592,
-    "h": 1944,
-    "lic": "CC BY 2.0",
-    "art": "Angel Olin from Peru",
-    "desc": "Lugar: Tradición Arequipeña"
-   },
-   {
-    "f": "Rocoto_relleno_La_Mar,_Lima.jpg",
-    "w": 1024,
-    "h": 683,
-    "lic": "CC BY 2.0",
-    "art": "Cathrine Lindblom Gunasekara from Oakland, USA",
-    "desc": "La Mar, Lima"
-   },
-   {
-    "f": "\"rocoto\"_relleno.jpg",
-    "w": 2440,
-    "h": 1627,
-    "lic": "CC BY 2.0",
-    "art": "franzconde",
-    "desc": "\"rocoto\" relleno"
-   },
-   {
-    "f": "Chicharron_con_rocoto_relleno_cusqueño.jpg",
-    "w": 3968,
-    "h": 1984,
-    "lic": "CC BY-SA 4.0",
-    "art": "Chalisimo5",
-    "desc": "Plato de Chicharrón de cerdo, rocoto relleno, choclo y sarza en el Cusco, Perú"
-   },
-   {
-    "f": "Arequipa..jpg",
-    "w": 1280,
-    "h": 960,
-    "lic": "CC BY-SA 2.0",
-    "art": "_e.t",
-    "desc": "Lunch in Arequipa - Rocoto Relleno and Chupe de Camarones."
-   },
-   {
-    "f": "Lima_(Perú)_-_Restaurante_El_Embrujo_-_Menú.jpg",
-    "w": 1936,
-    "h": 2592,
-    "lic": "CC BY 2.0",
-    "art": "Mover el Bigote",
-    "desc": "www.moverelbigote.com/restaurante-el-embrujo-lima-peru"
-   },
-   {
-    "f": "Pérou_légumes_et_tuberciles_de_Chinchero.jpg",
-    "w": 2712,
-    "h": 2351,
-    "lic": "CC BY-SA 4.0",
-    "art": "Pierre André Leclercq",
-    "desc": "Peru vegetables and tubers of Chinchero."
-   },
-   {
-    "f": "Lima_Platos_con_bonito,_anchoveta_y_caballa_triunfan_en_Concurso_“Come_Pescado_con_Todo”_(44583046085).jpg",
-    "w": 4464,
-    "h": 2976,
-    "lic": "Public domain",
-    "art": "Ministerio de la Producción",
-    "desc": "Exquisitas y nutritivas recetas económicas elaboradas a base de pescados como bonito, anchoveta y caballa, triunfaron hoy en el V Concurso Gastronómico “Come Pe"
-   },
-   {
-    "f": "Chachani,_Peru_ESA413331.png",
-    "w": 4335,
-    "h": 3120,
-    "lic": "CC BY-SA 3.0 igo",
-    "art": "European Space Agency",
-    "desc": "The Copernicus Sentinel-2 mission takes us over the Chachani mountain in Peru (shown in the centre of the image). Standing at over 6,057 m, Chachani is the tall"
-   }
-  ]
- },
- "rocoto-1": {
-  "q": "Arequipa Plaza de Armas",
-  "c": [
-   {
-    "f": "Plaza_de_armas_de_Arequipa._Jpg.jpg",
-    "w": 720,
-    "h": 540,
-    "lic": "CC BY-SA 4.0",
-    "art": "Daniela Rendon Zuñiga",
-    "desc": "Imagen de la plaza de armas de Arequipa desde un balcón en frente a la catedral"
-   },
-   {
-    "f": "Arequipa_-_Plaza_de_Armas_-_panoramio_(1).jpg",
-    "w": 3872,
-    "h": 2592,
-    "lic": "CC BY 3.0",
-    "art": "Pavel Špindler",
-    "desc": "Arequipa - Plaza de Armas"
-   },
-   {
-    "f": "Plaza_de_Armas_de_Arequipa,_Perú.jpg",
-    "w": 2448,
-    "h": 3264,
-    "lic": "CC BY-SA 4.0",
-    "art": "Apugaia",
-    "desc": "Plaza de Armas in Arequipa, Peru wirh the Chachani volcano in the back"
-   },
-   {
-    "f": "Plaza_de_Armas-nX-9.jpg",
-    "w": 5320,
-    "h": 3547,
-    "lic": "CC BY-SA 4.0",
-    "art": "PsamatheM",
-    "desc": "Plaza de Armas, Arequipa"
-   },
-   {
-    "f": "Plaza_de_armas_de_Arequipa.jpg",
-    "w": 3840,
-    "h": 2160,
-    "lic": "CC BY-SA 4.0",
-    "art": "Manuel Reyes Mantilla",
-    "desc": "Fotografiada desde la catedral principal - Arequipa"
-   },
-   {
-    "f": "Arequipa_-_Plaza_de_Armas_-_panoramio.jpg",
-    "w": 3872,
-    "h": 2592,
-    "lic": "CC BY 3.0",
-    "art": "Pavel Špindler",
-    "desc": "Arequipa - Plaza de Armas"
-   },
-   {
-    "f": "Arequipa-plaza-armas-c01.jpg",
-    "w": 3557,
-    "h": 1194,
-    "lic": "CC BY-SA 2.5 es",
-    "art": "",
-    "desc": ""
-   },
-   {
-    "f": "Plaza_armas_arequipa_banderas.jpg",
-    "w": 1059,
-    "h": 1649,
-    "lic": "CC BY 2.0",
-    "art": "Martin Garcia from Lima, Peru",
-    "desc": "Plaza de Armas de Arequipa, Perú"
-   },
-   {
-    "f": "Arequipa-plaza-armas-c02.jpg",
-    "w": 3647,
-    "h": 2372,
-    "lic": "CC BY-SA 2.5 es",
-    "art": "",
-    "desc": ""
-   },
-   {
-    "f": "Arequipa-plaza-armas-c03.jpg",
-    "w": 3441,
-    "h": 2384,
-    "lic": "CC BY-SA 2.5 es",
-    "art": "",
-    "desc": ""
-   },
-   {
-    "f": "Plaza_de_Armas_Arequipa.JPG",
-    "w": 1200,
-    "h": 1600,
-    "lic": "CC BY 4.0",
-    "art": "Yoli Marcela Hernandez",
-    "desc": "Plaza de Armas Arequipa (Perú)"
-   },
-   {
-    "f": "Plaza_de_Armas_de_Arequipa,_2016.jpg",
-    "w": 3840,
-    "h": 2160,
-    "lic": "CC BY-SA 4.0",
-    "art": "Diego Sanguinetti",
-    "desc": "This is a photo of a monument in Peru, identified by ID"
-   }
-  ]
- },
- "rocoto-2": {
-  "q": "Rocoto pepper",
-  "c": [
-   {
-    "f": "Rocoto_Pepper_Plant.jpg",
-    "w": 720,
-    "h": 1280,
-    "lic": "CC BY-SA 4.0",
-    "art": "Horticulturalist RJ",
-    "desc": "Rocoto Pepper Plant prior to flowering"
-   },
-   {
-    "f": "Rocoto_relleno.jpg",
-    "w": 7881,
-    "h": 5257,
-    "lic": "CC BY-SA 4.0",
-    "art": "Idan Robbins",
-    "desc": "Rocoto relleno in Arequipa, Peru (2022)"
-   },
-   {
-    "f": "\"rocoto\"_relleno.jpg",
-    "w": 2440,
-    "h": 1627,
-    "lic": "CC BY 2.0",
-    "art": "franzconde",
-    "desc": "\"rocoto\" relleno"
-   },
-   {
-    "f": "Peru_-_Cusco_098_-_Peruvian_rocoto_peppers_(7360325120).jpg",
-    "w": 2376,
-    "h": 1584,
-    "lic": "CC BY 2.0",
-    "art": "McKay Savage from London, UK",
-    "desc": "Peru - Cusco 098 - Peruvian rocoto peppers"
-   },
-   {
-    "f": "Rocoto_relleno_arequipeño.jpg",
-    "w": 2592,
-    "h": 1944,
-    "lic": "CC BY 2.0",
-    "art": "Angel Olin from Peru",
-    "desc": "Lugar: Tradición Arequipeña"
-   },
-   {
-    "f": "Capsicum_pubescens_(Rocoto).JPG",
-    "w": 2109,
-    "h": 1854,
-    "lic": "CC BY-SA 4.0",
-    "art": "Falcodigiada",
-    "desc": "Capsicum pubescens (Rocoto pepper). Fruits and seeds."
-   },
-   {
-    "f": "Rocoto_relleno_La_Mar,_Lima.jpg",
-    "w": 1024,
-    "h": 683,
-    "lic": "CC BY 2.0",
-    "art": "Cathrine Lindblom Gunasekara from Oakland, USA",
-    "desc": "La Mar, Lima"
-   },
-   {
-    "f": "Rocoto_relleno_(Lima).JPG",
-    "w": 1739,
-    "h": 2075,
-    "lic": "Public domain",
-    "art": "Dtarazona",
-    "desc": "Rocoto relleno."
-   },
-   {
-    "f": "Crema_de_rocoto_(Ingenio,_Junin).JPG",
-    "w": 3072,
-    "h": 2304,
-    "lic": "Public domain",
-    "art": "Dtarazona",
-    "desc": "Crema de rocoto. Junín, Perú."
-   },
-   {
-    "f": "Sta_Maria_del_Manzano_church_in_Hondarribia_(24).jpg",
-    "w": 2870,
-    "h": 5589,
-    "lic": "CC BY-SA 4.0",
-    "art": "Krzysztof Golik",
-    "desc": "Santa Maria del Manzano church in Hondarribia, Basque Country, Spain"
-   },
-   {
-    "f": "Manzano_(UD)_-_stazione_ferroviaria_-_fabbricato_viaggiatori.jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY 3.0",
-    "art": "vuere",
-    "desc": "Manzano: la stazione"
-   },
-   {
-    "f": "Chicharron_con_rocoto_relleno_cusqueño.jpg",
-    "w": 3968,
-    "h": 1984,
-    "lic": "CC BY-SA 4.0",
-    "art": "Chalisimo5",
-    "desc": "Plato de Chicharrón de cerdo, rocoto relleno, choclo y sarza en el Cusco, Perú"
-   }
-  ]
- },
- "rocoto-3": {
-  "q": "Picantería Arequipa",
-  "c": [
-   {
-    "f": "Pumpkin_curry_and_beef_stew_at_Picanteria_Nueva_Palomino,_Arequipa.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY 2.0",
-    "art": "Bex Walton",
-    "desc": "Locro con adobo arequipeño"
-   }
-  ]
- },
- "peppersoup-0": {
-  "q": "Pepper soup Nigeria",
-  "c": [
-   {
-    "f": "Native_yam_pepper_soup_(ji_mmiri_oku).jpg",
-    "w": 4160,
-    "h": 3120,
-    "lic": "CC BY-SA 4.0",
-    "art": "NiferO",
-    "desc": "This is an image with the theme \"Farm to Plate\" from:"
-   },
-   {
-    "f": "Catfish_pepper_soup_with_vegetables.jpg",
-    "w": 752,
-    "h": 1008,
-    "lic": "CC BY-SA 4.0",
-    "art": "Halima Waziri",
-    "desc": "Catfish pepper soup with vegetables"
-   },
-   {
-    "f": "Fish_pepper_soup.jpg",
-    "w": 1920,
-    "h": 2560,
-    "lic": "CC BY-SA 4.0",
-    "art": "Salma kyari",
-    "desc": "A picture of fish pepper soup"
-   },
-   {
-    "f": "Spicy_Goat_meat_pepper_soup.jpg",
-    "w": 3468,
-    "h": 4624,
-    "lic": "CC BY-SA 4.0",
-    "art": "Halima Waziri",
-    "desc": "Spicy Goat meat pepper soup"
-   },
-   {
-    "f": "Yam_pepper_soup.jpg",
-    "w": 1008,
-    "h": 1792,
-    "lic": "CC BY-SA 4.0",
-    "art": "Anita ginika",
-    "desc": "This is an image with the theme \"Rites and Rituals\" from:"
-   },
-   {
-    "f": "Nigerian_egusi_soup,_okra_soup,_catfish_stew,_and_cooked_pepper_mix.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Joan Onanyo",
-    "desc": "This image was uploaded as part of Wiki Loves Africa 2025 photographic contest."
-   },
-   {
-    "f": "Boiled_Yam_with_Spicy_Pepper_Soup.jpg",
-    "w": 4160,
-    "h": 2633,
-    "lic": "CC BY-SA 4.0",
-    "art": "NiferO",
-    "desc": "Native yam pepper soup ready for eating."
-   },
-   {
-    "f": "Dry_fish_pepper_soup_2.jpg",
-    "w": 1080,
-    "h": 1920,
-    "lic": "CC BY-SA 4.0",
-    "art": "Halima Waziri",
-    "desc": "Dry fish pepper soup 2"
-   },
-   {
-    "f": "Dry_fish_pepper_soup_1.jpg",
-    "w": 1080,
-    "h": 1920,
-    "lic": "CC BY-SA 4.0",
-    "art": "Halima Waziri",
-    "desc": "Dry fish pepper soup 1"
-   },
-   {
-    "f": "Uda_(for_pepper_soup).jpg",
-    "w": 4080,
-    "h": 2296,
-    "lic": "CC BY-SA 4.0",
-    "art": "Chiziqa",
-    "desc": "For pepper soup"
-   },
-   {
-    "f": "Cat_fish_pepper_soup_with_5Alive_drink.jpg",
-    "w": 3060,
-    "h": 4080,
-    "lic": "CC BY-SA 4.0",
-    "art": "Royalesignature",
-    "desc": "This is an image with the theme \"Farm to Plate\" from:"
-   },
-   {
-    "f": "Pepper_soup_noodles.jpg",
-    "w": 736,
-    "h": 736,
-    "lic": "CC0",
-    "art": "Fatimah Bello",
-    "desc": "Pepper soup noodles"
-   }
-  ]
- },
- "peppersoup-1": {
-  "q": "Lagos market",
-  "c": [
-   {
-    "f": "Aerial_view_of_a_busy_tomato_market_in_Lagos_Nigeria.jpg",
-    "w": 3248,
-    "h": 2205,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ayorinde Ogundele",
-    "desc": "This is an image with the theme \"Farm to Plate\" from:"
-   },
-   {
-    "f": "2005_market_Lagos_Nigeria_12129001.jpg",
+    "f": "Jambú.jpg",
     "w": 1024,
     "h": 768,
-    "lic": "CC BY 2.0",
-    "art": "Zouzou Wizman from Rennes, France",
-    "desc": "market, Lagos"
+    "lic": "CC BY-SA 2.5",
+    "art": "Ulf Mehlig",
+    "desc": "Flowering shoot of Jambú (Acmella ciliata, Asteraceae). From a local market in Bragança, Pará, North Brazil"
    },
    {
-    "f": "2005_market_Lagos_Nigeria_12128076.jpg",
-    "w": 1024,
-    "h": 573,
-    "lic": "CC BY 2.0",
-    "art": "Zouzou Wizman from Rennes, France",
-    "desc": "Market in Lagos"
-   },
-   {
-    "f": "2005_market_Lagos_Nigeria_12129005.jpg",
-    "w": 1024,
-    "h": 668,
-    "lic": "CC BY 2.0",
-    "art": "Zouzou Wizman from Rennes, France",
-    "desc": "Lagos, Nigeria"
-   },
-   {
-    "f": "2005_cloth_market_Lagos_Nigeria_12129002.jpg",
-    "w": 681,
-    "h": 1024,
-    "lic": "CC BY 2.0",
-    "art": "Zouzou Wizman from Rennes, France",
-    "desc": "market, Lagos"
-   },
-   {
-    "f": "Mushin_Market_in_Lagos_Nigeria.jpg",
-    "w": 3600,
-    "h": 1800,
+    "f": "Feijoada_à_brasileira_-02.jpg",
+    "w": 1080,
+    "h": 923,
     "lic": "CC BY-SA 4.0",
-    "art": "Omoeko Media",
-    "desc": "Buying and selling in Mushin Oloosa market, Lagos-Nigeria"
-   },
-   {
-    "f": "Balogun_Market,_Lagos_Island.jpg",
-    "w": 3840,
-    "h": 2160,
-    "lic": "CC BY-SA 4.0",
-    "art": "Yellowcrunchy",
-    "desc": "This is an image of \"African people at work\" from"
-   },
-   {
-    "f": "Ajelogo_market_Lagos_main_land.jpg",
-    "w": 5184,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "Davidben zignature",
-    "desc": "Ajelogo market Lagos main land"
-   },
-   {
-    "f": "Market_-_Ikija,_Lagos,_Nigeria.jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "Public domain",
-    "art": "",
-    "desc": ""
-   },
-   {
-    "f": "2010_market_Lagos_Nigeria_4577295552.jpg",
-    "w": 3597,
-    "h": 1494,
-    "lic": "CC BY 2.0",
-    "art": "satanoid from Austin, TX, USA",
-    "desc": "Lagos, Nigeria"
-   },
-   {
-    "f": "2007_Balogun_Market_Lagos_Nigeria_9395578408.jpg",
-    "w": 963,
-    "h": 640,
-    "lic": "CC BY-SA 2.0",
-    "art": "Seattle Globalist",
-    "desc": "Ankara alley of Balogun Market, Lagos, Nigeria"
-   },
-   {
-    "f": "Mile_12_market_Lagos_Nigeria.jpg",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "Jalol Pempeh",
-    "desc": "This is an image with the theme \"Home + Habitat in Africa\" from:"
+    "art": "Bradleyzm",
+    "desc": "Feijoada à brasileira"
    }
   ]
  },
- "peppersoup-2": {
-  "q": "Scotch bonnet peppers",
+ "tucupi-1": {
+  "q": "Ver-o-Peso Belém",
   "c": [
    {
-    "f": "Scotch_bonnet_chili_pepper.jpg",
-    "w": 2253,
-    "h": 2262,
-    "lic": "CC BY-SA 4.0",
-    "art": "Temaciejewski",
-    "desc": "yellow Scotch bonnet pepper on plant"
+    "f": "Belém_Fishing_port_and_Ver-o-peso_01.jpg",
+    "w": 3726,
+    "h": 2699,
+    "lic": "CC BY-SA 3.0",
+    "art": "Cayambe",
+    "desc": "Fishing port and market-hall Ver-o-Peso seem from Forte do Castelo at Belém, Brazil"
    },
    {
-    "f": "Capsicum_chinense_Scotch_Bonnet_3zz.jpg",
-    "w": 3504,
-    "h": 2336,
-    "lic": "CC BY-SA 4.0",
-    "art": "Photo by David J. Stang",
-    "desc": "Location taken: The United States National Arboretum, Washington DC. Names: Capsicum chinense 'Scotch Bonnet' , Scotch Bonnet Hot Peppe Classification: Plantae "
+    "f": "Belém_Ver-o-Peso_01.jpg",
+    "w": 3944,
+    "h": 2551,
+    "lic": "CC BY-SA 3.0",
+    "art": "Cayambe",
+    "desc": "Belém, Brazil: fishing-port and market hall Ver-o-peso"
    },
    {
-    "f": "Capsicum_chinense_Scotch_Bonnet_2zz.jpg",
-    "w": 2336,
-    "h": 3504,
-    "lic": "CC BY-SA 4.0",
-    "art": "Photo by David J. Stang",
-    "desc": "Location taken: The United States National Arboretum, Washington DC. Names: Capsicum chinense 'Scotch Bonnet' , Scotch Bonnet Hot Peppe Classification: Plantae "
+    "f": "Porto_do_Ver-o-Peso,_Belém,_Brazil._Belem_08.jpg",
+    "w": 2560,
+    "h": 1440,
+    "lic": "CC0",
+    "art": "Ridiculopathy",
+    "desc": "Port of the Ver-o-Peso market, Belém, Brazil. Belem"
    },
    {
-    "f": "Capsicum_chinense_Scotch_Bonnet_1zz.jpg",
-    "w": 3504,
-    "h": 2336,
-    "lic": "CC BY-SA 4.0",
-    "art": "Photo by David J. Stang",
-    "desc": "Location taken: The United States National Arboretum, Washington DC. Names: Capsicum chinense 'Scotch Bonnet' , Scotch Bonnet Hot Peppe Classification: Plantae "
+    "f": "Porto_do_Ver-o-Peso,_Belém,_Brazil._Belem_05.jpg",
+    "w": 4608,
+    "h": 2592,
+    "lic": "CC0",
+    "art": "Ridiculopathy",
+    "desc": "Port of the Ver-o-Peso market, Belém, Brazil. Belem"
    },
    {
-    "f": "Nigerian_Scotch_Bonnet_Pepper.jpg",
-    "w": 3000,
+    "f": "Porto_do_Ver-o-Peso,_Belém,_Brazil._Belem_02.jpg",
+    "w": 4608,
+    "h": 2592,
+    "lic": "CC0",
+    "art": "Ridiculopathy",
+    "desc": "Port of the Ver-o-Peso market, Belém, Brazil. Belem"
+   },
+   {
+    "f": "Porto_do_Ver-o-Peso,_Belém,_Brazil._Belem_10.jpg",
+    "w": 2560,
+    "h": 1440,
+    "lic": "CC0",
+    "art": "Ridiculopathy",
+    "desc": "Port of the Ver-o-Peso market, Belém, Brazil. Belem"
+   },
+   {
+    "f": "Porto_do_Ver-o-Peso,_Belém,_Brazil._Belem_07.jpg",
+    "w": 4608,
+    "h": 2592,
+    "lic": "CC0",
+    "art": "Ridiculopathy",
+    "desc": "Port of the Ver-o-Peso market, Belém, Brazil. Belem"
+   },
+   {
+    "f": "Porto_do_Ver-o-Peso,_Belém,_Brazil._Belem_01.jpg",
+    "w": 4608,
+    "h": 2592,
+    "lic": "CC0",
+    "art": "Ridiculopathy",
+    "desc": "Port of the Ver-o-Peso market, Belém, Brazil. Belem"
+   },
+   {
+    "f": "Porto_do_Ver-o-Peso,_Belém,_Brazil._Belem_11.jpg",
+    "w": 4608,
+    "h": 2592,
+    "lic": "CC0",
+    "art": "Ridiculopathy",
+    "desc": "Port of the Ver-o-Peso market, Belém, Brazil. Belem"
+   },
+   {
+    "f": "Porto_do_Ver-o-Peso,_Belém,_Brazil._Belem_03.jpg",
+    "w": 4608,
+    "h": 2592,
+    "lic": "CC0",
+    "art": "Ridiculopathy",
+    "desc": "Port of the Ver-o-Peso market, Belém, Brazil. Belem"
+   },
+   {
+    "f": "Porto_do_Ver-o-Peso,_Belém,_Brazil._Belem_09.jpg",
+    "w": 2560,
+    "h": 1440,
+    "lic": "CC0",
+    "art": "Ridiculopathy",
+    "desc": "Port of the Ver-o-Peso market, Belém, Brazil. Belem"
+   },
+   {
+    "f": "Porto_do_Ver-o-Peso,_Belém,_Brazil._Belem_04.jpg",
+    "w": 4608,
+    "h": 2592,
+    "lic": "CC0",
+    "art": "Ridiculopathy",
+    "desc": "Port of the Ver-o-Peso market, Belém, Brazil. Belem"
+   }
+  ]
+ },
+ "tucupi-2": {
+  "q": "Tucupi",
+  "c": [
+   {
+    "f": "TUCUPI_-_panoramio.jpg",
+    "w": 4320,
+    "h": 3240,
+    "lic": "CC BY-SA 3.0",
+    "art": "Roberto de vasconcel…",
+    "desc": "TUCUPI"
+   },
+   {
+    "f": "Tacacá_servido_na_loja_Tacacá_do_Norte_em_2016-12-15.jpg",
+    "w": 3724,
+    "h": 2096,
+    "lic": "CC BY-SA 4.0",
+    "art": "Carlos-alberto-teixeira",
+    "desc": "Tacacá is a soup common to North Brazil, particularly in the states of Acre, Amazonas, Rondônia and Pará, and is well loved and widely consumed. It is made with"
+   },
+   {
+    "f": "Tucupi_com_tacacá.jpg",
+    "w": 1020,
+    "h": 1024,
+    "lic": "CC BY 4.0",
+    "art": "Alexandre Mérida",
+    "desc": "Tucupi com tacacá"
+   },
+   {
+    "f": "Coxinha_de_pato_com_tucupi_(16883649756).jpg",
+    "w": 1536,
+    "h": 2048,
+    "lic": "CC BY-SA 2.0",
+    "art": "Wagner Tamanaha from Sao Paulo, Brazil",
+    "desc": "Mercadinho dalva &amp; dito, jardins, São Paulo/SP."
+   },
+   {
+    "f": "Pará_capital_açaí_tucupi_and_tacacá_(3616966869).jpg",
+    "w": 1200,
+    "h": 911,
+    "lic": "CC BY 2.0",
+    "art": "Sheila Tostes from Rio de Janeiro, Brazil",
+    "desc": "Pará capital açaí tucupi and tacacá"
+   },
+   {
+    "f": "Pará_capital_açaí_tucupi_and_tacacá_(3617810574).jpg",
+    "w": 1200,
+    "h": 900,
+    "lic": "CC BY 2.0",
+    "art": "Sheila Tostes from Rio de Janeiro, Brazil",
+    "desc": "Pará capital açaí tucupi and tacacá"
+   },
+   {
+    "f": "Pará_capital_açaí_tucupi_and_tacacá_(3617781004).jpg",
+    "w": 1200,
+    "h": 900,
+    "lic": "CC BY 2.0",
+    "art": "Sheila Tostes from Rio de Janeiro, Brazil",
+    "desc": "Pará capital açaí tucupi and tacacá"
+   },
+   {
+    "f": "Pará_capital_açaí_tucupi_and_tacacá_(3616987009).jpg",
+    "w": 1200,
+    "h": 900,
+    "lic": "CC BY 2.0",
+    "art": "Sheila Tostes from Rio de Janeiro, Brazil",
+    "desc": "Pará capital açaí tucupi and tacacá"
+   },
+   {
+    "f": "Pará_capital_açaí_tucupi_and_tacacá_(3617805232).jpg",
+    "w": 1200,
+    "h": 1600,
+    "lic": "CC BY 2.0",
+    "art": "Sheila Tostes from Rio de Janeiro, Brazil",
+    "desc": "Pará capital açaí tucupi and tacacá"
+   },
+   {
+    "f": "Pará_capital_açaí_tucupi_and_tacacá_(3509120590).jpg",
+    "w": 1800,
+    "h": 1205,
+    "lic": "CC BY 2.0",
+    "art": "Sheila Tostes from Rio de Janeiro, Brazil",
+    "desc": "Belém - PA"
+   },
+   {
+    "f": "Pará_capital_açaí_tucupi_and_tacacá_(3617808908).jpg",
+    "w": 1200,
+    "h": 900,
+    "lic": "CC BY 2.0",
+    "art": "Sheila Tostes from Rio de Janeiro, Brazil",
+    "desc": "Pará capital açaí tucupi and tacacá"
+   },
+   {
+    "f": "Pará_capital_açaí_tucupi_and_tacacá_(3617812246).jpg",
+    "w": 1200,
+    "h": 900,
+    "lic": "CC BY 2.0",
+    "art": "Sheila Tostes from Rio de Janeiro, Brazil",
+    "desc": "Pará capital açaí tucupi and tacacá"
+   }
+  ]
+ },
+ "tucupi-3": {
+  "q": "Jambu Acmella",
+  "c": [
+   {
+    "f": "Acmella_oleracea_Grugapark.jpg",
+    "w": 1742,
+    "h": 2187,
+    "lic": "CC BY-SA 3.0",
+    "art": "Tuxyso",
+    "desc": "Jambú (Acmella oleracea)"
+   },
+   {
+    "f": "Innis_Woods_-_Acmella_oleracea_Flower_1.jpg",
+    "w": 2628,
+    "h": 3718,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sixflashphoto",
+    "desc": "The flower of (Acmella oleracea) commonly called the toothache plant."
+   },
+   {
+    "f": "പല്ലുവേദനചെടി.jpg",
+    "w": 1906,
+    "h": 1410,
+    "lic": "CC BY-SA 3.0",
+    "art": "Sugeesh at Malayalam Wikipedia",
+    "desc": "പല്ലുവേദനചെടിയുടെ പൂവ്"
+   },
+   {
+    "f": "Acmella_oleracea_kz08.jpg",
+    "w": 4000,
+    "h": 2667,
+    "lic": "CC BY-SA 4.0",
+    "art": "Krzysztof Ziarnek, Kenraiz",
+    "desc": "Acmella oleracea in the Botanischer Garten, Berlin-Dahlem"
+   },
+   {
+    "f": "Acmella_oleracea_kz05.jpg",
+    "w": 5457,
+    "h": 3897,
+    "lic": "CC BY-SA 4.0",
+    "art": "Krzysztof Ziarnek, Kenraiz",
+    "desc": "Acmella oleracea in the Botanischer Garten, Berlin-Dahlem"
+   },
+   {
+    "f": "Starr-130504-4315-Acmella_oleracea-Spilanthes_flower_head-Hawea_Pl_Olinda-Maui_(25092233562).jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY 3.0 us",
+    "art": "Forest and Kim Starr",
+    "desc": "Acmella oleracea (Spilanthes, toothache plant, jambu) Spilanthes flower head at Hawea Pl Olinda, Maui, Hawaii. May 04, 2013 #130504-4315 Image Use Policy Also k"
+   },
+   {
+    "f": "Starr-130504-4400-Acmella_oleracea-Spilanthes_flower_head-Hawea_Pl_Olinda-Maui_(24842949699).jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY 3.0 us",
+    "art": "Forest and Kim Starr",
+    "desc": "Acmella oleracea (Spilanthes, toothache plant, jambu) Spilanthes flower head at Hawea Pl Olinda, Maui, Hawaii. May 04, 2013 #130504-4400 Image Use Policy Also k"
+   },
+   {
+    "f": "Starr-130504-4402-Acmella_oleracea-Spilanthes_flower_head-Hawea_Pl_Olinda-Maui_(25092359032).jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY 3.0 us",
+    "art": "Forest and Kim Starr",
+    "desc": "Acmella oleracea (Spilanthes, toothache plant, jambu) Spilanthes flower head at Hawea Pl Olinda, Maui, Hawaii. May 04, 2013 #130504-4402 Image Use Policy Also k"
+   },
+   {
+    "f": "Starr-130504-4399-Acmella_oleracea-Spilanthes_flower_head-Hawea_Pl_Olinda-Maui_(25117401641).jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY 3.0 us",
+    "art": "Forest and Kim Starr",
+    "desc": "Acmella oleracea (Spilanthes, toothache plant, jambu) Spilanthes flower head at Hawea Pl Olinda, Maui, Hawaii. May 04, 2013 #130504-4399 Image Use Policy Also k"
+   },
+   {
+    "f": "Starr-130504-4318-Acmella_oleracea-Spilanthes_flower_head-Hawea_Pl_Olinda-Maui_(25092237072).jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY 3.0 us",
+    "art": "Forest and Kim Starr",
+    "desc": "Acmella oleracea (Spilanthes, toothache plant, jambu) Spilanthes flower head at Hawea Pl Olinda, Maui, Hawaii. May 04, 2013 #130504-4318 Image Use Policy Also k"
+   },
+   {
+    "f": "Starr-130504-4401-Acmella_oleracea-Spilanthes_flower_head-Hawea_Pl_Olinda-Maui_(24915002960).jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY 3.0 us",
+    "art": "Forest and Kim Starr",
+    "desc": "Acmella oleracea (Spilanthes, toothache plant, jambu) Spilanthes flower head at Hawea Pl Olinda, Maui, Hawaii. May 04, 2013 #130504-4401 Image Use Policy Also k"
+   },
+   {
+    "f": "Starr-130504-4403-Acmella_oleracea-Spilanthes_flower_heads-Hawea_Pl_Olinda-Maui_(24842953379).jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY 3.0 us",
+    "art": "Forest and Kim Starr",
+    "desc": "Acmella oleracea (Spilanthes, toothache plant, jambu) Spilanthes flower heads at Hawea Pl Olinda, Maui, Hawaii. May 04, 2013 #130504-4403 Image Use Policy Also "
+   }
+  ]
+ },
+ "rajma-0": {
+  "q": "Rajma chawal",
+  "c": [
+   {
+    "f": "Rajma_Chawal_Thali.jpg",
+    "w": 2592,
+    "h": 4608,
+    "lic": "CC BY-SA 4.0",
+    "art": "Medhi jyoti",
+    "desc": "Rajma Chawal with raita, banana fritters and mint chatni is an Indian Thali which is widely popular in Northern part of India."
+   },
+   {
+    "f": "Rajma_Chawal_by_Rama_Bhave.jpg",
+    "w": 3348,
+    "h": 3807,
+    "lic": "CC BY-SA 4.0",
+    "art": "Shreya151994",
+    "desc": "Rajma Chawal"
+   },
+   {
+    "f": "Rajma_Chawal_Rajma_Rice.jpg",
+    "w": 3552,
     "h": 2000,
     "lic": "CC BY-SA 4.0",
-    "art": "Blossom Ozurumba",
-    "desc": "Nigerian Scotch Bonnet Pepper as seen in Garki Market, Abuja."
+    "art": "Sayanilive",
+    "desc": "Pan India favourite, Rajma Chawal. This one is from the hilly areas of Jammu."
    },
    {
-    "f": "Scotch_Bonnet_Pepper_Poppers.jpg",
-    "w": 4608,
-    "h": 3072,
-    "lic": "CC BY-SA 3.0",
-    "art": "Visitor7",
-    "desc": "Scotch Bonnet Pepper Poppers"
-   },
-   {
-    "f": "Basket_of_scotch_bonnet_pepper.jpg",
-    "w": 3120,
-    "h": 4160,
+    "f": "Rajma_Chawal_from_India(1).jpg",
+    "w": 4160,
+    "h": 3120,
     "lic": "CC BY-SA 4.0",
-    "art": "Chinenye N.",
-    "desc": "Overturned basket of scotch bonnet pepper in Garki Market, Abuja, Nigeria"
+    "art": "Barthateslisa",
+    "desc": "Rajma Chawal(Red beans and rice) from India."
    },
    {
-    "f": "A_Scotch_Bonnet.jpg",
-    "w": 2061,
-    "h": 2949,
-    "lic": "CC BY-SA 4.0",
-    "art": "Thegeeb",
-    "desc": "A single ripe scotch bonnet pepper"
-   },
-   {
-    "f": "Red_scotch_bonnet_(transparent_background).png",
+    "f": "Rajma_Chawal_from_India.jpg",
     "w": 3264,
     "h": 2448,
-    "lic": "CC BY-SA 3.0",
-    "art": "The Lord of the Allosaurs",
-    "desc": "The scotch bonnet, a more reasonably hot pepper than the 7-pot. Still, it rates at around 180,000 SHU,"
-   },
-   {
-    "f": "Peppers_and_thyme.jpg",
-    "w": 2560,
-    "h": 1920,
-    "lic": "Public domain",
-    "art": "Microdac at English Wikipedia",
-    "desc": "Scotch Bonnet peppers and thyme, a combination typical of Jamaican cooking."
-   },
-   {
-    "f": "HotPeppersinMarket.jpg",
-    "w": 800,
-    "h": 568,
-    "lic": "CC BY-SA 3.0",
-    "art": "Secretlondon",
-    "desc": "Hot peppers (Scotch bonnet peppers) taken in Brixton market by C Ford, March 04."
-   },
-   {
-    "f": "Scotch_bonnet_peppers,_Tabatinga_(9290132230).jpg",
-    "w": 2848,
-    "h": 4272,
-    "lic": "CC BY 2.0",
-    "art": "Jonny Green",
-    "desc": "Scotch bonnet peppers hanging in a net in a market in the Brazillian town of Tabatinga on the Amazon river."
-   }
-  ]
- },
- "peppersoup-3": {
-  "q": "Goat meat pepper soup",
-  "c": [
-   {
-    "f": "Goat_meat_pepper_soup_served_with_bread.jpg",
-    "w": 2448,
-    "h": 2448,
     "lic": "CC BY-SA 4.0",
-    "art": "Nancy Nwachukwu",
-    "desc": "goat meat sauce spiced to be eaten with bread or palmwine"
+    "art": "Barthateslisa",
+    "desc": "Rajma Chawal(Red beans and rice) from India."
    },
    {
-    "f": "Spicy_Goat_meat_pepper_soup.jpg",
-    "w": 3468,
-    "h": 4624,
+    "f": "Rajma_Chawal,_from_India.jpg",
+    "w": 2326,
+    "h": 2422,
     "lic": "CC BY-SA 4.0",
-    "art": "Halima Waziri",
-    "desc": "Spicy Goat meat pepper soup"
+    "art": "Barthateslisa",
+    "desc": "Rajma Chawal, Rajma served with boiled rice from India."
    },
    {
-    "f": "Boiled_yam_sprinkled_with_palm_oil_and_Goat_meat_pepper_soup.jpg",
+    "f": "Rajma,_kidney_beans,_served_with_chawal,_rice.jpg",
     "w": 3072,
-    "h": 4080,
-    "lic": "CC BY 4.0",
-    "art": "QueenSaysay",
-    "desc": "Boiled yam and Goat meat pepper soup"
-   },
-   {
-    "f": "Goat_meat_pepper_soup.jpg",
-    "w": 3120,
-    "h": 4160,
-    "lic": "CC BY-SA 4.0",
-    "art": "Iwuala Lucy",
-    "desc": "Photos of food eaten during the #TTTNG South East Editions at Awka. These food are associated with the Igbo people of Nigeria"
-   },
-   {
-    "f": "Goat_meat_pepper_soup_served_with_rice.jpg",
-    "w": 720,
-    "h": 1280,
-    "lic": "CC BY-SA 4.0",
-    "art": "Aderiqueza",
-    "desc": "Goat meat peppersoup and white rice served , ready to be eaten."
-   },
-   {
-    "f": "Red_pepper_soup,_Fuencaliente,_La_Palma.jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC0",
-    "art": "Gerda Arendt",
-    "desc": "Red pepper soup, served with sardines at restaurant El Jardin de la Sal at Faro de Fuencaliente, La Palma"
-   },
-   {
-    "f": "Chevon_pepper_soup.jpg",
-    "w": 720,
-    "h": 960,
-    "lic": "CC BY-SA 4.0",
-    "art": "Bukky658",
-    "desc": "This is an image with the theme \"Health and Wellness in Africa\" from:"
-   },
-   {
-    "f": "Tomato_and_red_pepper_soup,_with_corn_and_tuna_fish,_all_chilled_-_Massachusetts.jpg",
-    "w": 2148,
-    "h": 2148,
-    "lic": "CC0",
-    "art": "Daderot",
-    "desc": "Tomato and red pepper soup, with corn and tuna fish, all chilled - Massachusetts, USA."
-   },
-   {
-    "f": "Shrimp_and_flat_noodles_in_tomato_red_and_pepper_soup_-_Massachusetts.jpg",
-    "w": 2000,
-    "h": 1997,
-    "lic": "CC0",
-    "art": "Daderot",
-    "desc": "Shrimp and flat noodles in tomato and red pepper soup - Massachusetts, USA."
-   },
-   {
-    "f": "Breakfast-_Pepper_Soup_(3162538196).jpg",
-    "w": 2048,
-    "h": 1536,
+    "h": 2304,
     "lic": "CC BY 2.0",
-    "art": "bfishadow from Beijing, China",
-    "desc": "胡辣汤"
+    "art": "rovingI",
+    "desc": "Beans Recipe here Salad: sliced onion, tomato &amp; chopped green chili &amp; corriander leaves with salt, lime juice and chaat masala (dry mango powder)"
    },
    {
-    "f": "Nsala_Soup_(Pepper_soup).jpg",
+    "f": "Caption_Simple,_Soulful_Kashmiri_Rajma_Chawal.jpg",
+    "w": 1200,
+    "h": 1600,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jrsvb",
+    "desc": "Kashmiri Rajma chawal is a traditional comfort food proving that every delicious curry doesn't require onion and garlic. Rajma is soaked overnight and slowly co"
+   },
+   {
+    "f": "Rajma_Chawal.JPG",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY-SA 4.0",
+    "art": "Hartej.hundal",
+    "desc": "A dal made of kidney beans served jeera rice(preferably Baasmati variety). Its prominent in North India and the hilly tribal areas of Eastern India as well."
+   },
+   {
+    "f": "Rajma_Chawal_North_India.jpg",
     "w": 3024,
     "h": 4032,
     "lic": "CC BY-SA 4.0",
-    "art": "Edriiic",
-    "desc": "White soup, Nsala soup"
+    "art": "Vaishalichandola04",
+    "desc": "Rajma (kidney beans) and Chawal (cooked rice) with a tingling dip/chutney made out of onion and tomato is a mouth watering dish of India specifically northern I"
    },
    {
-    "f": "Catfish_pepper_soup_with_vegetables.jpg",
-    "w": 752,
-    "h": 1008,
-    "lic": "CC BY-SA 4.0",
-    "art": "Halima Waziri",
-    "desc": "Catfish pepper soup with vegetables"
-   }
-  ]
- },
- "lablabi-0": {
-  "q": "Lablabi",
-  "c": [
-   {
-    "f": "Bol_de_Leblabi_de_Tunisie,_21_mars_2017.jpg",
-    "w": 3096,
-    "h": 3419,
-    "lic": "CC BY-SA 4.0",
-    "art": "Habib M'henni",
-    "desc": "Leblabi, plat populaire tunisien servi dans un bol."
-   },
-   {
-    "f": "Harira_oranaise.png",
-    "w": 695,
-    "h": 599,
-    "lic": "CC BY-SA 3.0",
-    "art": "وهراني",
-    "desc": "Harira à l'oranaise"
-   },
-   {
-    "f": "Lablebi_Tunisian_dish.jpg",
-    "w": 1053,
-    "h": 1591,
-    "lic": "CC BY-SA 4.0",
-    "art": "Yamen",
-    "desc": "Lablabi or Lablebi (لبلابي) is a Tunisian dish based on chick peas in a thin garlic and cumin-flavoured soup, served over small pieces of stale crusty bread."
-   },
-   {
-    "f": "Lablabi_لبلابي.jpg",
-    "w": 1067,
-    "h": 800,
-    "lic": "CC BY-SA 4.0",
-    "art": "Sami Mlouhi",
-    "desc": "Tunisia تونس"
-   },
-   {
-    "f": "Lablabi_à_Paris,_2019.jpg",
-    "w": 3024,
+    "f": "Rajma_Chawal.jpg",
+    "w": 1960,
     "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Mohatatou",
-    "desc": "Lablabi à Paris, 2019."
-   },
-   {
-    "f": "Lablabi_3.JPG",
-    "w": 4320,
-    "h": 3240,
-    "lic": "CC BY-SA 4.0",
-    "art": "Touzrimounir",
-    "desc": "This is an image of food from"
-   },
-   {
-    "f": "Lablabi_photo_8_لبلابي.jpg",
-    "w": 916,
-    "h": 1632,
-    "lic": "CC BY-SA 4.0",
-    "art": "Sami Mlouhi",
-    "desc": "Tunisia تونس"
-   },
-   {
-    "f": "Harira..JPG",
-    "w": 2816,
-    "h": 2112,
-    "lic": "CC0",
-    "art": "Miansari66",
-    "desc": "Soupe marocaine traditionnelle"
-   },
-   {
-    "f": "Lablabi_1.JPG",
-    "w": 4320,
-    "h": 3240,
-    "lic": "CC BY-SA 4.0",
-    "art": "Touzrimounir",
-    "desc": "This is an image of food from"
-   },
-   {
-    "f": "Lablabi_photo_10_لبلابي.jpg",
-    "w": 1632,
-    "h": 916,
-    "lic": "CC BY-SA 4.0",
-    "art": "Sami Mlouhi",
-    "desc": "Tunisia تونس"
-   },
-   {
-    "f": "Lablabi_photo_2_لبلابي.jpg",
-    "w": 1632,
-    "h": 916,
-    "lic": "CC BY-SA 4.0",
-    "art": "Sami Mlouhi",
-    "desc": "Tunisia تونس"
-   },
-   {
-    "f": "Lablabi_photo_5_لبلابي.jpg",
-    "w": 1632,
-    "h": 916,
-    "lic": "CC BY-SA 4.0",
-    "art": "Sami Mlouhi",
-    "desc": "Tunisia تونس"
-   }
-  ]
- },
- "lablabi-1": {
-  "q": "Tunis medina",
-  "c": [
-   {
-    "f": "Door_in_the_medina_of_Tunis_03.jpg",
-    "w": 3648,
-    "h": 5472,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kritzolina",
-    "desc": "Door in the medina of Tunis"
-   },
-   {
-    "f": "Door_in_the_medina_of_Tunis_02.jpg",
-    "w": 3648,
-    "h": 5472,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kritzolina",
-    "desc": "Door in the medina of Tunis"
-   },
-   {
-    "f": "Street_in_the_medina_of_Tunis_02.jpg",
-    "w": 3648,
-    "h": 5472,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kritzolina",
-    "desc": "Street in the medina of Tunis"
-   },
-   {
-    "f": "Street_in_the_medina_of_Tunis_01.jpg",
-    "w": 3648,
-    "h": 5472,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kritzolina",
-    "desc": "Street in the medina of Tunis"
-   },
-   {
-    "f": "Street_in_the_medina_of_Tunis_03.jpg",
-    "w": 3648,
-    "h": 5472,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kritzolina",
-    "desc": "Street in the medina of Tunis"
-   },
-   {
-    "f": "Souq_in_the_Medina_of_Tunis_01.jpg",
-    "w": 5472,
-    "h": 3648,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kritzolina",
-    "desc": "Souq in the Medina of Tunis - perfume shop"
-   },
-   {
-    "f": "View_over_the_Medina_of_Tunis_01.jpg",
-    "w": 5472,
-    "h": 3648,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kritzolina",
-    "desc": "View over the Medina of Tunis from Panorama Cafe"
-   },
-   {
-    "f": "View_over_the_Medina_of_Tunis_02.jpg",
-    "w": 5472,
-    "h": 3648,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kritzolina",
-    "desc": "View over the Medina of Tunis from Panorama Cafe"
-   },
-   {
-    "f": "Souq_in_the_Medina_of_Tunis_04.jpg",
-    "w": 3648,
-    "h": 5472,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kritzolina",
-    "desc": "Souq in the Medina of Tunis"
-   },
-   {
-    "f": "Souq_in_the_Medina_of_Tunis_03.jpg",
-    "w": 3648,
-    "h": 5472,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kritzolina",
-    "desc": "Souq in the Medina of Tunis"
-   },
-   {
-    "f": "Souq_in_the_Medina_of_Tunis_06.jpg",
-    "w": 3648,
-    "h": 5472,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kritzolina",
-    "desc": "Souq in the Medina of Tunis"
-   },
-   {
-    "f": "Souq_in_the_Medina_of_Tunis_05.jpg",
-    "w": 3648,
-    "h": 5472,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kritzolina",
-    "desc": "Souq in the Medina of Tunis"
-   }
-  ]
- },
- "lablabi-2": {
-  "q": "Harissa",
-  "c": [
-   {
-    "f": "Harissa,_Lebanon_2010.jpg",
-    "w": 3472,
-    "h": 2604,
-    "lic": "CC BY-SA 3.0",
-    "art": "Elmondo21st",
-    "desc": "Harissa, Lebanon as seen from the statue of \"Our Lady of Lebanon\" (20 km distance from the capital city of Beirut)."
-   },
-   {
-    "f": "Church_in_Harissa,_Lebanon_9.jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 3.0",
-    "art": "Mahmoudalrawi",
-    "desc": "Church in Harissa, Lebanon"
-   },
-   {
-    "f": "Harissa,_Lebanon_11.jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 3.0",
-    "art": "Mahmoudalrawi",
-    "desc": "Harissa, Lebanon"
-   },
-   {
-    "f": "Harissa_in_a_jar_(vertical).jpg",
-    "w": 2832,
-    "h": 2124,
     "lic": "CC BY 3.0",
-    "art": "Jules (jules:stonesoup)",
-    "desc": "Harissa w słoiku"
+    "art": "Ash7786",
+    "desc": "Indian food"
    },
    {
-    "f": "Harissa_Sauce.JPG",
+    "f": "Rajma..JPG",
     "w": 2816,
     "h": 2112,
     "lic": "CC0",
     "art": "Miansari66",
-    "desc": "harissa"
-   },
-   {
-    "f": "Harissa_5.jpg",
-    "w": 3264,
-    "h": 1832,
-    "lic": "CC BY-SA 3.0",
-    "art": "Freedom's Falcon",
-    "desc": "Harissa, Lebanon."
-   },
-   {
-    "f": "Harissa_3.jpg",
-    "w": 3264,
-    "h": 1832,
-    "lic": "CC BY-SA 3.0",
-    "art": "Freedom's Falcon",
-    "desc": "Harissa, Lebanon."
-   },
-   {
-    "f": "Harissa_4.jpg",
-    "w": 3264,
-    "h": 1832,
-    "lic": "CC BY-SA 3.0",
-    "art": "Freedom's Falcon",
-    "desc": "Harissa, Lebanon."
-   },
-   {
-    "f": "Harissa_2.jpg",
-    "w": 3264,
-    "h": 1832,
-    "lic": "CC BY-SA 3.0",
-    "art": "Freedom's Falcon",
-    "desc": "Harissa, Lebanon."
-   },
-   {
-    "f": "Harissa_6.jpg",
-    "w": 1832,
-    "h": 3264,
-    "lic": "CC BY-SA 3.0",
-    "art": "Freedom's Falcon",
-    "desc": "Harissa, Lebanon."
-   },
-   {
-    "f": "Our_Lady_of_Lebanon_-_Harissa_(2).JPG",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 4.0",
-    "art": "Swmehanna",
-    "desc": "Our Lady of Lebanon - Harissa, Lebanon (SMhanna.com)"
-   },
-   {
-    "f": "Our_Lady_of_Lebanon_church,_Harissa,_Jounieh,_Lebanon.jpg",
-    "w": 3276,
-    "h": 4096,
-    "lic": "CC BY-SA 4.0",
-    "art": "MikhaelBitar",
-    "desc": "Our Lady of Lebanon church/basilica (centre) and chapel (top) in Harissa, Lebanon. The church along with the cross and the statue captured with a drone directly"
+    "desc": "Rajma , Red Kidney Beans Curry of Narth India, Punjab,"
    }
   ]
  },
- "lablabi-3": {
-  "q": "Chickpeas",
+ "rajma-1": {
+  "q": "Red kidney beans",
   "c": [
    {
-    "f": "India_-_Varanasi_green_peas_-_2714.jpg",
-    "w": 3504,
-    "h": 2336,
-    "lic": "CC BY-SA 3.0",
-    "art": "Jorge Royan",
-    "desc": "An Indian merchant holds a pile of green chickpeas which stand out brightly against her skin."
-   },
-   {
-    "f": "Ordinary_chickpeas_in_a_ceramic_bowl.jpg",
-    "w": 2100,
-    "h": 1400,
+    "f": "Red_Speckled_Kidney_Beans.jpg",
+    "w": 5440,
+    "h": 3627,
     "lic": "CC BY-SA 4.0",
-    "art": "AlixSaz",
-    "desc": "Ordinary chickpeas in a Turkish ceramic bowl"
-   },
-   {
-    "f": "Sa-whitegreen-chickpea.jpg",
-    "w": 3504,
-    "h": 2336,
-    "lic": "CC BY-SA 3.0",
     "art": "Sanjay Acharya",
-    "desc": "White and green chickpeas (Cicer arietinum)"
+    "desc": "Picture of Speckled Kidney Beans. This is also known as Chitra Rajma (Picturesque Kidney Beans) and is grown on the foothills of the Himalayas."
    },
    {
-    "f": "Chickpeas_Sprout.jpg",
-    "w": 3024,
-    "h": 4032,
+    "f": "Chitra_Rajma.jpg",
+    "w": 6000,
+    "h": 4000,
     "lic": "CC BY-SA 4.0",
-    "art": "Gaurav Dhwaj Khadka",
-    "desc": "Chickpeas Sprout."
+    "art": "Sanjay Acharya",
+    "desc": "Picture of Speckled Kidney Beans. This is also known as Chitra Rajma (Picturesque Kidney Beans) and is grown on the foothills of the Himalayas."
    },
    {
-    "f": "Chickpeas🫘.jpg",
+    "f": "Red_kidney_beans_2024-11-27.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC0",
+    "art": "Bean appreciator",
+    "desc": "Red kidney beans, uncooked, extending past the edges of the image, with every bean in sharp focus. The image area is 64.4mm by 42.9mm, a 10mm scale bar would be"
+   },
+   {
+    "f": "Red_kidney_beans_(1).jpg",
     "w": 3000,
     "h": 3000,
     "lic": "CC0",
     "art": "Fumikas Sagisavas",
-    "desc": "Chickpeas🫘"
+    "desc": "Red kidney beans"
    },
    {
-    "f": "Chana_Ko_Dal.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Gaurav Dhwaj Khadka",
-    "desc": "Chana Ko Dal, split chickpeas."
-   },
-   {
-    "f": "Chickpeas_-_The_Coconut_Island_2025-10-05.jpg",
-    "w": 8160,
-    "h": 6144,
+    "f": "Red_kidney_beans_(2).jpg",
+    "w": 3000,
+    "h": 3000,
     "lic": "CC0",
-    "art": "Andy Li",
-    "desc": "Description on menu: \"Best street food snack on the go, cooked with fresh coconut chunks, onion, garlic and mustard seeds\""
+    "art": "Fumikas Sagisavas",
+    "desc": "Red kidney beans"
    },
    {
-    "f": "Split_Chickpeas.jpg",
-    "w": 3024,
-    "h": 4032,
+    "f": "Red_Kidney_Beans_(49684142646).jpg",
+    "w": 5184,
+    "h": 2916,
+    "lic": "CC BY 2.0",
+    "art": "Ajay Suresh from New York, NY, USA",
+    "desc": "Red Kidney Beans"
+   },
+   {
+    "f": "Red_kidney_beans.jpg",
+    "w": 3000,
+    "h": 3000,
+    "lic": "CC0",
+    "art": "Fumikas Sagisavas",
+    "desc": "Red kidney beans"
+   },
+   {
+    "f": "Speckled_Red_Kidney_Bean_Seeds.jpg",
+    "w": 5438,
+    "h": 3625,
     "lic": "CC BY-SA 4.0",
-    "art": "Gaurav Dhwaj Khadka",
-    "desc": "Chana Ko Dal, split chickpeas."
+    "art": "Sanjay Acharya",
+    "desc": "Picture of Speckled Red Kidney Bean seeds."
    },
    {
-    "f": "Chana_Fry_1.jpg",
-    "w": 3024,
-    "h": 4032,
+    "f": "1965_-_Trexler_Park_Red_Kidney_Beans_Can_-_Allentown_PA.jpg",
+    "w": 791,
+    "h": 1400,
+    "lic": "Public domain",
+    "art": "Self Scanned",
+    "desc": "Trexler Park Red Kidney Beans Can - Allentown PA"
+   },
+   {
+    "f": "Kidney_beans.jpg",
+    "w": 4704,
+    "h": 3108,
+    "lic": "CC BY-SA 3.0",
+    "art": "Sanjay Acharya",
+    "desc": "Picture of red kidney beans"
+   },
+   {
+    "f": "Camellia_Red_Beans.jpg",
+    "w": 1538,
+    "h": 2891,
     "lic": "CC BY-SA 4.0",
-    "art": "Gaurav Dhwaj Khadka",
-    "desc": "Chana Fry."
+    "art": "Nolabob",
+    "desc": "These are a product of the L.H. Hayward &amp; Co of Harahan, Louisiana, USA. They are commonly used to make red beans and rice, a popular dish in south Louisian"
    },
    {
-    "f": "Sprouted_chickpeas_(1).jpg",
+    "f": "Kidney_beans_2.jpg",
+    "w": 1522,
+    "h": 1366,
+    "lic": "CC BY-SA 4.0",
+    "art": "Tiia Monto",
+    "desc": "Kidney beans."
+   }
+  ]
+ },
+ "rajma-2": {
+  "q": "Rajma",
+  "c": [
+   {
+    "f": "Red_Speckled_Kidney_Beans.jpg",
+    "w": 5440,
+    "h": 3627,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sanjay Acharya",
+    "desc": "Picture of Speckled Kidney Beans. This is also known as Chitra Rajma (Picturesque Kidney Beans) and is grown on the foothills of the Himalayas."
+   },
+   {
+    "f": "Chitra_Rajma.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sanjay Acharya",
+    "desc": "Picture of Speckled Kidney Beans. This is also known as Chitra Rajma (Picturesque Kidney Beans) and is grown on the foothills of the Himalayas."
+   },
+   {
+    "f": "Rajma_Chawal_Thali.jpg",
+    "w": 2592,
+    "h": 4608,
+    "lic": "CC BY-SA 4.0",
+    "art": "Medhi jyoti",
+    "desc": "Rajma Chawal with raita, banana fritters and mint chatni is an Indian Thali which is widely popular in Northern part of India."
+   },
+   {
+    "f": "Rajma_for_sale_at_Kargil_Market,_Ladakh,1.jpg",
+    "w": 3060,
+    "h": 4080,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rajani Gairshail",
+    "desc": "This photograph shows a local variety of rajma for sale at Kargil Market in the Kargil district of Ladakh, India. This traditional variety is closely associated"
+   },
+   {
+    "f": "Rajma_for_sale_at_Kargil_Market,_Ladakh,2.jpg",
+    "w": 3060,
+    "h": 4080,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rajani Gairshail",
+    "desc": "This photograph shows a local variety of rajma for sale at Kargil Market in the Kargil district of Ladakh, India. This traditional variety is closely associated"
+   },
+   {
+    "f": "Rajma_Chawal_by_Rama_Bhave.jpg",
+    "w": 3348,
+    "h": 3807,
+    "lic": "CC BY-SA 4.0",
+    "art": "Shreya151994",
+    "desc": "Rajma Chawal"
+   },
+   {
+    "f": "Rajmamasala.jpg",
+    "w": 1451,
+    "h": 1451,
+    "lic": "CC BY-SA 4.0",
+    "art": "Monali.mishra",
+    "desc": "Indian curry"
+   },
+   {
+    "f": "Kidney_beans_2.jpg",
+    "w": 1522,
+    "h": 1366,
+    "lic": "CC BY-SA 4.0",
+    "art": "Tiia Monto",
+    "desc": "Kidney beans."
+   },
+   {
+    "f": "Rajma_Red_Kidney_Bean_dish_India.jpg",
+    "w": 3618,
+    "h": 2607,
+    "lic": "CC BY 2.0",
+    "art": "Scott Veg",
+    "desc": "Beans and pulses are ingredients to a large number of staple dishes in India. They are vegetarian source of protein. All sorts of beans are soaked for 6-24 hour"
+   },
+   {
+    "f": "Rajma_Masala_(32081557778).jpg",
+    "w": 1395,
+    "h": 933,
+    "lic": "CC BY-SA 2.0",
+    "art": "Gaurav Nemade",
+    "desc": "Kidney beans cooked in a spicy onion tomato masala in a thick gravy with aromatic Indian spices"
+   },
+   {
+    "f": "Kinnauri_Rajma.jpg",
+    "w": 2136,
+    "h": 4624,
+    "lic": "CC BY-SA 4.0",
+    "art": "Aniketalam",
+    "desc": "There are various varities of kidney beans (rajma) grown in Kinnaur district of HP. This is the Chhitra variety. The harvested crop is spread out to dry in the "
+   },
+   {
+    "f": "Kidney_bean_Fajitas.jpg",
+    "w": 3200,
+    "h": 2368,
+    "lic": "CC BY-SA 4.0",
+    "art": "Shreya13jain",
+    "desc": "popular vegetarian mexican dish"
+   }
+  ]
+ },
+ "rajma-3": {
+  "q": "Jammu market",
+  "c": [
+   {
+    "f": "Clock_Tower_in_Main_Market_Shopian,_Jammu_and_Kashmir.jpg",
+    "w": 3000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "TheAutumnal",
+    "desc": "Clock tower at the main market of Shopian, Jammu and Kashmir"
+   },
+   {
+    "f": "Cloth_Market_Jammu.jpg",
+    "w": 5184,
+    "h": 3888,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sanu N",
+    "desc": "Cloth Market Jammu"
+   },
+   {
+    "f": "Street_Market_in_Jammu.jpg",
+    "w": 5184,
+    "h": 3888,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sanu N",
+    "desc": "Street Market in Jammu"
+   },
+   {
+    "f": "Jammu_Bus_stand1.jpg",
+    "w": 5184,
+    "h": 3888,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sanu N",
+    "desc": "Jammu Bus stand"
+   },
+   {
+    "f": "Jammu_Bahufort_Market.JPG",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 3.0",
+    "art": "Vinayaraj",
+    "desc": "Views from Jammu city"
+   },
+   {
+    "f": "Six_way_market_Nowpora_kalan.jpg",
+    "w": 4160,
+    "h": 1871,
+    "lic": "CC BY 4.0",
+    "art": "PoshFulay",
+    "desc": "Six way market in Nowpora Kalan, Sopore tehsil, J&amp;K"
+   },
+   {
+    "f": "Hari_Market_Jammu.JPG",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 3.0",
+    "art": "Vinayaraj",
+    "desc": "Views from Jammu city"
+   },
+   {
+    "f": "Jamuu_Street_Market.jpg",
+    "w": 5184,
+    "h": 3888,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sanu N",
+    "desc": "Jamuu Street Market"
+   },
+   {
+    "f": "Srinagar_604.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bright-210",
+    "desc": "Polo View Market, Srinagar, Jammu and Kashmir, India"
+   },
+   {
+    "f": "Fruit_Market,_Jammu,_ca.1875-ca.1940_(imp-cswc-GB-237-CSWC47-LS10-021).jpg",
+    "w": 4855,
+    "h": 4847,
+    "lic": "Public domain",
+    "art": "Unknown authorUnknown author",
+    "desc": "Fruit Market, Jammu, ca.1875-ca.1940 Photograph of a fruit market in the city of Jammu. Baskets of produce can be seen and there are small huts in the backgroun"
+   },
+   {
+    "f": "The_Market_Place.jpg",
+    "w": 720,
+    "h": 540,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pethmakhama",
+    "desc": "The market Place"
+   },
+   {
+    "f": "Butcher's_Bazaar,_Jammu,_ca.1875-ca.1940_(imp-cswc-GB-237-CSWC47-LS10-028).jpg",
+    "w": 4855,
+    "h": 4847,
+    "lic": "Public domain",
+    "art": "Unknown authorUnknown author",
+    "desc": "Butcher's Bazaar, Jammu, ca.1875-ca.1940 Photograph of a butcher's bazaar in the city of Jammu. A bazaar is a street of shops where good and services are exchan"
+   }
+  ]
+ },
+ "gosari-0": {
+  "q": "Gosari namul",
+  "c": [
+   {
+    "f": "Gosari-namul_and_sigeumchi-namul.jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY-SA 4.0",
+    "art": "최광모",
+    "desc": "2015년 2월 14일과 2015년 2월 19일 사이 최광모가 촬영한 사진"
+   },
+   {
+    "f": "Gosari.jpg",
+    "w": 1920,
+    "h": 1280,
+    "lic": "CC BY 2.0",
+    "art": "Hyeon-Jeong Suk",
+    "desc": "namul made of Eastern brakenfern(Pteridium aquilinum)"
+   },
+   {
+    "f": "Pteridium_aquilinum_subsp._decompositum_(4943209796).jpg",
+    "w": 1980,
+    "h": 2640,
+    "lic": "CC BY 2.0",
+    "art": "David Eickhoff from Pearl City, Hawaii, USA",
+    "desc": "Kīlau, kīlau pueo, paiʻā, bracken, or Hawaiian bracken fern Subspecies is endemic to the Hawaiian Islands ʻAiea Loop Trail, Oʻahu Bracken has been used througho"
+   },
+   {
+    "f": "Pteridium_aquilinum_subsp._decompositum_(4763345720).jpg",
+    "w": 1733,
+    "h": 1605,
+    "lic": "CC BY 2.0",
+    "art": "David Eickhoff from Pearl City, Hawaii, USA",
+    "desc": "Kīlau, Kīlau pueo, Paiʻā, or Bracken fern Subspecies is endemic to the Hawaiian Islands ʻAiea Loop Trail, Oʻahu Bracken has been used throughout in many culture"
+   },
+   {
+    "f": "Pteridium_aquilinum_subsp._decompositum_(4943209526).jpg",
+    "w": 2640,
+    "h": 1980,
+    "lic": "CC BY 2.0",
+    "art": "David Eickhoff from Pearl City, Hawaii, USA",
+    "desc": "Kīlau, kīlau pueo, paiʻā, bracken, or Hawaiian bracken fern Subspecies is endemic to the Hawaiian Islands ʻAiea Loop Trail, Oʻahu Bracken has been used througho"
+   }
+  ]
+ },
+ "gosari-1": {
+  "q": "Bracken fern fiddlehead",
+  "c": [
+   {
+    "f": "Fiddlehead_Fern_(curled-up_young_bracken_fern)_-_geograph.org.uk_-_6504729.jpg",
     "w": 3648,
-    "h": 2354,
-    "lic": "CC BY 3.0",
-    "art": "Huhulenik",
-    "desc": "Sprouted chickpeas"
+    "h": 2736,
+    "lic": "CC BY-SA 2.0",
+    "art": "Sloop John B",
+    "desc": "Fiddlehead Fern (curled-up young bracken fern)"
    },
    {
-    "f": "Cicer_arietinum_HabitusFruits_BotGardBln0906a.jpg",
-    "w": 1514,
-    "h": 1767,
+    "f": "Mild_bracken.jpg",
+    "w": 3000,
+    "h": 3000,
+    "lic": "CC0",
+    "art": "Fumikas Sagisavas",
+    "desc": "Mild bracken"
+   },
+   {
+    "f": "Cold_sesame_oil_bracken.jpg",
+    "w": 3000,
+    "h": 3000,
+    "lic": "CC0",
+    "art": "Fumikas Sagisavas",
+    "desc": "Cold sesame oil bracken"
+   },
+   {
+    "f": "Spicy_bracken.jpg",
+    "w": 3000,
+    "h": 3000,
+    "lic": "CC0",
+    "art": "Fumikas Sagisavas",
+    "desc": "Spicy bracken"
+   },
+   {
+    "f": "Têtes_de_violon_d'Osmonde_canelle_(5680416851).jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY 2.0",
+    "art": "Charles de Mille-Isles from Mille-Isles, Canada",
+    "desc": "Wikipedia Fiddleheads have antioxidant activity, are a source of Omega 3 and Omega 6, and are high in iron and fibre.[2] The fiddlehead resembles the curled orn"
+   },
+   {
+    "f": "3_types_of_fiddleheads_(5813837883).jpg",
+    "w": 1000,
+    "h": 667,
+    "lic": "CC BY 2.0",
+    "art": "Leslie Seaton from Seattle, WA, USA",
+    "desc": "Langdon compares a variety of fiddleheads. On the left is the rubbed clean lady fern fiddlehead. On right is the bracken fern fiddlehead. I don't have my notes "
+   },
+   {
+    "f": "Têtes_de_violon_semi-comestibles_(5688289041).jpg",
+    "w": 1200,
+    "h": 1600,
+    "lic": "CC BY 2.0",
+    "art": "Charles de Mille-Isles from Mille-Isles, Canada",
+    "desc": "Fougère Osmonde cannelle / Cinnamon fern Côté alimentaire deux facteurs m'ont fait abandonner cette fougère soi-disant comestible : goûte mauvais et plein de po"
+   },
+   {
+    "f": "Pteridium_aquilinum_subsp._decompositum_(4943209526).jpg",
+    "w": 2640,
+    "h": 1980,
+    "lic": "CC BY 2.0",
+    "art": "David Eickhoff from Pearl City, Hawaii, USA",
+    "desc": "Kīlau, kīlau pueo, paiʻā, bracken, or Hawaiian bracken fern Subspecies is endemic to the Hawaiian Islands ʻAiea Loop Trail, Oʻahu Bracken has been used througho"
+   },
+   {
+    "f": "Pteridium_aquilinum_subsp._decompositum_(4763345720).jpg",
+    "w": 1733,
+    "h": 1605,
+    "lic": "CC BY 2.0",
+    "art": "David Eickhoff from Pearl City, Hawaii, USA",
+    "desc": "Kīlau, Kīlau pueo, Paiʻā, or Bracken fern Subspecies is endemic to the Hawaiian Islands ʻAiea Loop Trail, Oʻahu Bracken has been used throughout in many culture"
+   },
+   {
+    "f": "Pteridium_aquilinum_subsp._decompositum_(4943209796).jpg",
+    "w": 1980,
+    "h": 2640,
+    "lic": "CC BY 2.0",
+    "art": "David Eickhoff from Pearl City, Hawaii, USA",
+    "desc": "Kīlau, kīlau pueo, paiʻā, bracken, or Hawaiian bracken fern Subspecies is endemic to the Hawaiian Islands ʻAiea Loop Trail, Oʻahu Bracken has been used througho"
+   }
+  ]
+ },
+ "gosari-2": {
+  "q": "Dried bracken Korea",
+  "c": [
+   {
+    "f": "Pteridium_aquilinum_subsp._decompositum_(4943209526).jpg",
+    "w": 2640,
+    "h": 1980,
+    "lic": "CC BY 2.0",
+    "art": "David Eickhoff from Pearl City, Hawaii, USA",
+    "desc": "Kīlau, kīlau pueo, paiʻā, bracken, or Hawaiian bracken fern Subspecies is endemic to the Hawaiian Islands ʻAiea Loop Trail, Oʻahu Bracken has been used througho"
+   },
+   {
+    "f": "Pteridium_aquilinum_subsp._decompositum_(4943209796).jpg",
+    "w": 1980,
+    "h": 2640,
+    "lic": "CC BY 2.0",
+    "art": "David Eickhoff from Pearl City, Hawaii, USA",
+    "desc": "Kīlau, kīlau pueo, paiʻā, bracken, or Hawaiian bracken fern Subspecies is endemic to the Hawaiian Islands ʻAiea Loop Trail, Oʻahu Bracken has been used througho"
+   },
+   {
+    "f": "Pteridium_aquilinum_subsp._decompositum_(4763345720).jpg",
+    "w": 1733,
+    "h": 1605,
+    "lic": "CC BY 2.0",
+    "art": "David Eickhoff from Pearl City, Hawaii, USA",
+    "desc": "Kīlau, Kīlau pueo, Paiʻā, or Bracken fern Subspecies is endemic to the Hawaiian Islands ʻAiea Loop Trail, Oʻahu Bracken has been used throughout in many culture"
+   }
+  ]
+ },
+ "gosari-3": {
+  "q": "Bibimbap namul",
+  "c": [
+   {
+    "f": "Korean.food-Bibimbap-01.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 2.0",
+    "art": "abex (a flickr user)",
+    "desc": "콩나물 비빔밥"
+   },
+   {
+    "f": "Korean.cuisine-Bibimbap-08.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 2.0",
+    "art": "by stu_spivack",
+    "desc": "Bibimbap, a Korean dish made with various namul(seasoned vegetable) and ground beef."
+   },
+   {
+    "f": "Korean.cuisine-Bibimbap-09.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 2.0",
+    "art": "by Sarah and Jason",
+    "desc": "Bibimbap, a Korean dish made with various namul(seasoned vegetable) and ground beef."
+   },
+   {
+    "f": "Korean.cuisine-Bibimbap-06.jpg",
+    "w": 4096,
+    "h": 2304,
+    "lic": "CC BY 2.0",
+    "art": "by superturtle",
+    "desc": "Bibimbap, a Korean dish made with various namul(seasoned vegetable) and ground beef."
+   },
+   {
+    "f": "Korean.cuisine-Bibimbap-01.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 2.0",
+    "art": "by avlxyz",
+    "desc": "Bibimbap, a Korean dish made with various namul(seasoned vegetable) and ground beef."
+   },
+   {
+    "f": "Korean.cuisine-Bibimbap-03.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 2.0",
+    "art": "by avlxyz",
+    "desc": "Bibimbap, a Korean dish made with various namul(seasoned vegetable) and ground beef."
+   },
+   {
+    "f": "Korean.cuisine-Bibimbap-04.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 2.0",
+    "art": "by avlxyz",
+    "desc": "Bibimbap, a Korean dish made with various namul(seasoned vegetable) and ground beef."
+   },
+   {
+    "f": "Sanchae-bibim-bap.jpg",
+    "w": 1824,
+    "h": 1368,
+    "lic": "CC BY 2.0",
+    "art": "Eugene Kim",
+    "desc": "Sanchae-bibim-bap (mountain greens mixed rice)"
+   },
+   {
+    "f": "Korean.food-Bibimbap-02.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 2.0",
+    "art": "abex (a flickr user)",
+    "desc": "Dolsot bibimbap, a Korean traditional dish comprising various namul and rice"
+   },
+   {
+    "f": "Korean.cuisine-Bibimbap-02.jpg",
+    "w": 800,
+    "h": 600,
+    "lic": "CC BY-SA 2.0",
+    "art": "by avlxyz",
+    "desc": "Bibimbap, a Korean dish made with various namul(seasoned vegetable) and ground beef."
+   },
+   {
+    "f": "Korean.cuisine-Bibimbap-07.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 2.0",
+    "art": "by Zesmerelda",
+    "desc": "Bibimbap, a Korean dish made with various namul(seasoned vegetable) and ground beef."
+   },
+   {
+    "f": "Korean_food-Bibim_ssambap_ingredient-01.jpg",
+    "w": 1600,
+    "h": 1067,
+    "lic": "CC BY-SA 3.0",
+    "art": "by Jinho Jung from South Korea",
+    "desc": "An plate of namul (sauteed vegetables) for bibim ssambap (a variant of bibimbap and ssambap) at a restaurant in [Gyeongju], North Gyeongsang province, South Kor"
+   }
+  ]
+ },
+ "kaengnomai-0": {
+  "q": "Bamboo shoot soup Laos",
+  "c": [
+   {
+    "f": "TribalFood_BambooSoup.JPG",
+    "w": 3039,
+    "h": 2014,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jpatokal",
+    "desc": "Bamboo shoot, pork and bitter herb soup at Minority Restaurant, Luang Namtha."
+   }
+  ]
+ },
+ "kaengnomai-1": {
+  "q": "Bamboo shoots market Laos",
+  "c": []
+ },
+ "kaengnomai-2": {
+  "q": "Fresh bamboo shoots",
+  "c": [
+   {
+    "f": "Bamboo_shoots_chopped_into_fine_pieces_to_make_Ushoi_(ꯎꯁꯣꯏ)_-_a_traditional_Meitei_ethnic_food_derived_from_bamboo_shoots.jpg",
+    "w": 1080,
+    "h": 810,
+    "lic": "CC BY 3.0",
+    "art": "P. Nongdam and Leimapokpam Tikendra",
+    "desc": "The picture shows bamboo shoots chopped into fine pieces to make Ushoi (ꯎꯁꯣꯏ) - a traditional Meitei ethnic food derived from bamboo shoots. Fresh bamboo shoots"
+   },
+   {
+    "f": "The_newly_harvested_bamboo_shoots_after_removing_the_outer_sheaths_for_the_making_of_Ushoi_(ꯎꯁꯣꯏ)_-_a_traditional_Meitei_ethnic_food_derived_from_bamboo_shoots.jpg",
+    "w": 1080,
+    "h": 810,
+    "lic": "CC BY 3.0",
+    "art": "P. Nongdam and Leimapokpam Tikendra",
+    "desc": "Fresh bamboo shoots are consumed in Manipur as ushoi (Meitei language term for bamboo shoots) which is produced by chopping the inner soft portion of shoot into"
+   },
+   {
+    "f": "Fermented_bamboo_shoots_sold_in_market_as_Ushoi_(ꯎꯁꯣꯏ)_-_a_traditional_Meitei_ethnic_food_derived_from_bamboo_shoots.jpg",
+    "w": 1080,
+    "h": 810,
+    "lic": "CC BY 3.0",
+    "art": "P. Nongdam and Leimapokpam Tikendra",
+    "desc": "The picture shows fermented bamboo shoots sold in market as Ushoi (ꯎꯁꯣꯏ) - a traditional Meitei ethnic food derived from bamboo shoots. Fresh bamboo shoots are "
+   },
+   {
+    "f": "Bamboo_shoots_for_sale_-_Tokyo_area_-_April_16_2019.jpeg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nesnad",
+    "desc": "生たけのこ (fresh bamboo shoots)"
+   },
+   {
+    "f": "DSCF0333_Fresh_bamboo_shoots_stacked_beside_bags_of_chilies_limes_and_other_produce_at_a_bustling_market_stall.jpg",
+    "w": 6240,
+    "h": 4160,
+    "lic": "CC BY-SA 4.0",
+    "art": "PattayaPatrol",
+    "desc": "This photo shows a market or food stall display featuring fresh Asian ingredients. There's a bundle of lemongrass stalks with their characteristic pale yellow-w"
+   },
+   {
+    "f": "Bamboo_shoot_pieces_being_treated_in_water_before_being_utilised_as_Ushoi_(ꯎꯁꯣꯏ)_-_a_traditional_Meitei_ethnic_food_derived_from_bamboo_shoots.jpg",
+    "w": 1080,
+    "h": 810,
+    "lic": "CC BY 3.0",
+    "art": "P. Nongdam and Leimapokpam Tikendra",
+    "desc": "The picture shows bamboo shoot pieces being treated in water before being utilised as Ushoi (ꯎꯁꯣꯏ) - a traditional Meitei ethnic food derived from bamboo shoots"
+   },
+   {
+    "f": "Giant_Panda_(Ailuropoda_melanoleuca)_Feeding_on_Bamboo_in_an_Arboreal_Perch.jpg",
+    "w": 3000,
+    "h": 2000,
+    "lic": "CC0",
+    "art": "Skip Brown",
+    "desc": "Male giant panda Bei Bei in the Asia Trail exhibit of the Smithsonian's National Zoo."
+   },
+   {
+    "f": "DFC_6120_A_steaming_bowl_of_spicy_Thai_red_curry_with_tender_chicken_basil_bell_peppers_and_bamboo_shoots.jpg",
+    "w": 5568,
+    "h": 3712,
+    "lic": "CC BY-SA 4.0",
+    "art": "PattayaPatrol",
+    "desc": "This close-up photograph captures a vibrant, steaming bowl of Thai red curry, likely a traditional dish from the Chon Buri region. The curry features tender sli"
+   },
+   {
+    "f": "Tharoi_thongba-fresh_water_snail_curry-Hojai-Assam.jpg",
+    "w": 3120,
+    "h": 4160,
+    "lic": "CC BY-SA 4.0",
+    "art": "অজয় দাস",
+    "desc": "Manipuri cuisine includes a variety of fresh water snails Snails are usually cooked withloklei (galangal) and heavily seasoned with fermented fish and various s"
+   },
+   {
+    "f": "DSC_9451_A_colorful_market_display_of_fresh_produce_including_apples_lemons_cherries_grapes_and_ears_of_corn.jpg",
+    "w": 5568,
+    "h": 3712,
+    "lic": "CC BY-SA 4.0",
+    "art": "PattayaPatrol",
+    "desc": "This vibrant close-up photograph captures an abundant display of fresh produce, likely at a market in Thailand. The arrangement features a colorful variety of f"
+   },
+   {
+    "f": "Ginat-an_nga_Tambo.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Soy20",
+    "desc": "Bamboo shoot slices with Crab and Okda and Tugabang in Coconut Milk."
+   },
+   {
+    "f": "Healthy_and_Tasty_Gwdwk.jpg",
+    "w": 3024,
+    "h": 3560,
+    "lic": "CC BY-SA 4.0",
+    "art": "Tuhi2001",
+    "desc": "Gwdwk or Gudok, is a traditional Tripuri style stew which is not only healthy but also enhances your taste buds. A slow steaming of vegetables- mainly potatoes "
+   }
+  ]
+ },
+ "kaengnomai-3": {
+  "q": "Vientiane morning market",
+  "c": [
+   {
+    "f": "Morning_Market_(talat_sao)_Vientiane,_Laos.jpg",
+    "w": 2048,
+    "h": 1536,
     "lic": "CC BY-SA 3.0",
     "art": "",
     "desc": ""
    },
    {
-    "f": "Didymella_rabiei_(Chickpea_ascochyta_blight_fungus).jpg",
-    "w": 3072,
-    "h": 2304,
+    "f": "Expansion_and_garage_at_morning_market_(talat_sao),_Vientiane,_Laos.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 3.0",
+    "art": "",
+    "desc": ""
+   }
+  ]
+ },
+ "rhubarbcrumble-0": {
+  "q": "Rhubarb crumble",
+  "c": [
+   {
+    "f": "Rhubarb_and_Apple_Crumble_Pizzette.jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC BY-SA 2.0",
+    "art": "Alpha",
+    "desc": "Rhubarb and Apple Crumble Pizzette with Vanilla Ice Cream"
+   },
+   {
+    "f": "Crumble_mit_Vanillesauce.jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "GerritR",
+    "desc": "Crumble mit Vanillesauce, serviert in einem Hotel in Castlebay, Barra, Äußere Hebriden"
+   },
+   {
+    "f": "Crumble.jpg",
+    "w": 1000,
+    "h": 667,
     "lic": "Public domain",
-    "art": "Dr. Weidong Chen Research Plant Pathologist",
-    "desc": "Ascochyta blight caused by the fungal pathogen Didymella rabiei/Ascochyta rabiei/Mycosphaerella rabiei is a devastating disease of chickpea. Our research has be"
+    "art": "",
+    "desc": ""
+   },
+   {
+    "f": "Mixed_berry_&_apple_crumble,_vanilla_ice_cream_-_One_Kitchen.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC0",
+    "art": "Andy Li",
+    "desc": "mixed berry &amp; apple crumble, vanilla ice cream - One Kitchen"
+   },
+   {
+    "f": "Rhubarb_crumble.jpg",
+    "w": 3872,
+    "h": 2592,
+    "lic": "CC BY 2.0",
+    "art": "Jasja Dekker",
+    "desc": "Rhubarb crumble"
+   },
+   {
+    "f": "Crumble_à_la_rhubarbe.jpg",
+    "w": 3872,
+    "h": 2592,
+    "lic": "CC BY-SA 3.0",
+    "art": "Myriam",
+    "desc": "Crumble rhubarb"
+   },
+   {
+    "f": "Dinner_at_the_Greenbank_Hotel,_Falmouth,_Cornwall_-_Rhubarb_and_Apple_Crumble_with_custard_(42643631792).jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY 2.0",
+    "art": "CharmaineZoe's Marvelous Melange from England",
+    "desc": "Dinner at the Greenbank Hotel, Falmouth, Cornwall - Rhubarb and Apple Crumble with custard"
+   },
+   {
+    "f": "Rhubarb_&_Strawberry_Crumble.jpg",
+    "w": 694,
+    "h": 553,
+    "lic": "CC BY 2.0",
+    "art": "Foodmoods",
+    "desc": "A serving of a rhubarb and strawberry crumble."
+   },
+   {
+    "f": "Blackberry_and_apple_crumble_at_Black_Horse_Inn,_Nuthurst_West_Sussex_England_1.jpg",
+    "w": 4697,
+    "h": 2642,
+    "lic": "CC BY-SA 4.0",
+    "art": "Acabashi",
+    "desc": "A blackberry and apple crumble and vanilla ice cream with physalis garnish at the 17th-century Black Horse Inn on Nuthurst Street in Nuthurst, West Sussex, Engl"
+   },
+   {
+    "f": "Rhubarb_&_Cardamom_Crumble_Pastry_-_The_Flour_Pot_Bakery_2026-03-08.jpg",
+    "w": 8160,
+    "h": 6144,
+    "lic": "CC0",
+    "art": "Andy Li",
+    "desc": "Rhubarb &amp; Cardamom Crumble Pastry"
+   },
+   {
+    "f": "Pieplant_Strawbeery_Crumble_(164927619).jpeg",
+    "w": 1400,
+    "h": 933,
+    "lic": "CC BY 3.0",
+    "art": "Markus Spiske Freeforcommercialuse Net",
+    "desc": "500px provided description: SPECIAL SET 20x Food, Fruits &amp; Vegetables Vol. II High-Resolution stockphotos. FREE for commercial use. Use it freely in persona"
+   },
+   {
+    "f": "Strawberry_crumble_dessert_partially_eaten_Easter_Sunday_2025.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC0",
+    "art": "Eastmain",
+    "desc": "Strawberry–rhubarb crumble, Canadian dessert, Easter Sunday 2025 according to the Gregorian calendar"
+   }
+  ]
+ },
+ "rhubarbcrumble-1": {
+  "q": "Rhubarb triangle Yorkshire forced rhubarb",
+  "c": [
+   {
+    "f": "Yorkshire_Forced_Rhubarb_triangle.png",
+    "w": 1889,
+    "h": 1619,
+    "lic": "CC BY-SA 3.0 de",
+    "art": "NordNordWest. Contains Ordnance Survey data © Crown copyright and database right",
+    "desc": "Karte des Rhubarb Triangle des Yorkshire Forced Rhubarb"
+   }
+  ]
+ },
+ "rhubarbcrumble-2": {
+  "q": "Rhubarb stalks leaves",
+  "c": [
+   {
+    "f": "Barrington4.JPG",
+    "w": 1362,
+    "h": 1814,
+    "lic": "CC BY-SA 3.0",
+    "art": "P Charpiat",
+    "desc": "Cloches de forçage pour la rhubarbe, Barrington Court, Angleterre Not rhubarb, but sea kale (Crambe maritima). Note bluish colour of leaves and fairly thin whit"
+   },
+   {
+    "f": "Jatropha_podagrica_14zz.jpg",
+    "w": 3504,
+    "h": 2336,
+    "lic": "CC BY-SA 4.0",
+    "art": "Photo by David J. Stang",
+    "desc": "Location taken: Else Kientzler Botanical Garden, Sarchi Norte, Costa Rica. Names: Jatropha podagrica Hook., Australian Bottle Plant, Bottleplant Shrub, Buddha B"
+   },
+   {
+    "f": "Jatropha_podagrica_23zz.jpg",
+    "w": 3504,
+    "h": 2336,
+    "lic": "CC BY-SA 4.0",
+    "art": "Photo by David J. Stang",
+    "desc": "Location taken: Else Kientzler Botanical Garden, Sarchi Norte, Costa Rica. Names: Jatropha podagrica Hook., Australian Bottle Plant, Bottleplant Shrub, Buddha B"
+   },
+   {
+    "f": "N20140915-0014—Darmera_peltata_—RPBG_(15077547447).jpg",
+    "w": 5851,
+    "h": 3291,
+    "lic": "CC BY 2.0",
+    "art": "John Rusk from Berkeley, CA, United States of America",
+    "desc": "Darmera peltata—umbrella plant. In these PC times \"umbrella plant\" is the preferred name, although many references still call it \"Indian rhubarb.\" The rhubarb c"
+   },
+   {
+    "f": "Bolgiano's_1902_catalogue_(16162708920).jpg",
+    "w": 1674,
+    "h": 2302,
+    "lic": "Public domain",
+    "art": "F.W. Bolgiano &amp; Co.; Henry G. Gilbert Nursery and Seed Trade Catalog Collect",
+    "desc": "26 F. \\V. BOLGIAXO cS: CO., ? OUNCE TO ONE THOUSAND PLANTS. Peppers are indispensable as a seasoning for soups and meats. The large varieties are mainly used fo"
+   }
+  ]
+ },
+ "rhubarbcrumble-3": {
+  "q": "Custard jug",
+  "c": []
+ },
+ "morilles-0": {
+  "q": "Morilles à la crème",
+  "c": [
+   {
+    "f": "Entrecôte_à_la_crème_et_aux_morilles_(Le_Café_Français)_février_2023.jpg",
+    "w": 3605,
+    "h": 3024,
+    "lic": "CC0",
+    "art": "Benoît Prieur",
+    "desc": "Entrecôte à la crème et aux morilles (Le Café Français) février 2023."
+   },
+   {
+    "f": "Filet_de_veau_à_la_crème_et_aux_morilles_(Le_Café_Français)_février_2023.jpg",
+    "w": 2714,
+    "h": 3380,
+    "lic": "CC0",
+    "art": "Benoît Prieur",
+    "desc": "Filet de veau à la crème et aux morilles (Le Café Français) février 2023."
+   },
+   {
+    "f": "La_Valla-en-Gier_-_La_Jasserie_du_Pilat_-_Restaurant_La_Jasserie_-_Morilles_et_champignons_à_la_crème_avec_une_quenelle.jpg",
+    "w": 4128,
+    "h": 2322,
+    "lic": "CC0",
+    "art": "Romainbehar",
+    "desc": "Morilles et champignons à la crème avec une quenelle \"La Quenelle qui débaroule en forêt\"."
+   },
+   {
+    "f": "6_huîtres_chaudes_à_la_crème_de_morilles_-_Le_Turbot,_Dieppe_2026-05-09.jpg",
+    "w": 8160,
+    "h": 6144,
+    "lic": "CC0",
+    "art": "Andy Li",
+    "desc": "6 huîtres chaudes à la crème de morilles"
+   },
+   {
+    "f": "Poularde_aux_morilles_002.JPG",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 3.0",
+    "art": "Arnaud 25",
+    "desc": "Poularde de Bresse à la crème, comté, vin jaune et morilles et verre de Savagnin"
+   },
+   {
+    "f": "Poularde_aux_morilles_001.JPG",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 3.0",
+    "art": "Arnaud 25",
+    "desc": "Poularde de Bresse à la crème, comté, vin jaune et morilles et verre de Savagnin"
+   },
+   {
+    "f": "Lyon_1er_-_Rue_du_Major_Martin_-_Café_des_Fédérations_-_Ris_de_veau_à_la_crème_et_morilles.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC0",
+    "art": "Romainbehar",
+    "desc": "Ris de veau à la crème et morilles."
+   },
+   {
+    "f": "Paul_Bocuse_043.JPG",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 3.0",
+    "art": "Arnaud 25",
+    "desc": "Plat de poulet à la crème et aux morilles de L'Auberge du Pont de Collonges de Paul Bocuse"
+   },
+   {
+    "f": "Paul_Bocuse_044.JPG",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 3.0",
+    "art": "Arnaud 25",
+    "desc": "Plat de poulet à la crème et aux morilles de L'Auberge du Pont de Collonges de Paul Bocuse"
+   },
+   {
+    "f": "Paul_Bocuse_044A.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 4.0",
+    "art": "Arnaud 25",
+    "desc": "Poularde à la crème et aux morilles de L'Auberge du Pont de Collonges de Paul Bocuse"
+   }
+  ]
+ },
+ "morilles-1": {
+  "q": "Morchella esculenta",
+  "c": [
+   {
+    "f": "Speise_Morchel_Morchella_esculenta.jpg",
+    "w": 3000,
+    "h": 2210,
+    "lic": "CC BY 3.0",
+    "art": "Holger Krisp",
+    "desc": "Young Common Morel, Morel, Yellow Morel, True Morel, Morel Mushroom or Sponge Morel, Morchella esculenta, Family: Morchellaceae, Location: Germany, Ulm, Senden"
+   },
+   {
+    "f": "Morchella_sp._alveoli_Bytom.jpg",
+    "w": 4942,
+    "h": 3276,
+    "lic": "CC BY 4.0",
+    "art": "Adrian Tync",
+    "desc": "alveoli on the surface of morel head (Morchella sp.), Poland, Bytom-Rozbark, Mickiewicz Park, photograph of a live specimen"
+   },
+   {
+    "f": "2026-04-04_Z5-3750E_Achim-Lammerts_Morchella-esculenta.jpg",
+    "w": 6014,
+    "h": 4014,
+    "lic": "CC BY-SA 4.0",
+    "art": "Achim Lammerts (Syntaxys)",
+    "desc": "A Common morel (Morchella esculenta) amidst wild garlic, photographed in the riparian forest of the ‘Hördter Rheinaue’ FFH site near Kuhardt in the Southern Pal"
+   },
+   {
+    "f": "2026-04-05_Z5-3990E_Achim-Lammerts_Morchella-esculenta.jpg",
+    "w": 5300,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Achim Lammerts (Syntaxys)",
+    "desc": "A Common morel (Morchella esculenta) amidst wild garlic, photographed in the riparian forest of the ‘Hördter Rheinaue’ FFH site near Kuhardt in the Southern Pal"
+   },
+   {
+    "f": "2026-04-05_Z5-4020E_Achim-Lammerts_Morchella-esculenta.jpg",
+    "w": 6014,
+    "h": 4014,
+    "lic": "CC BY-SA 4.0",
+    "art": "Achim Lammerts (Syntaxys)",
+    "desc": "A Common morel (Morchella esculenta) amidst wild garlic, photographed in the riparian forest of the ‘Hördter Rheinaue’ FFH site near Kuhardt in the Southern Pal"
+   },
+   {
+    "f": "Morchella_conica_1_beentree.jpg",
+    "w": 1712,
+    "h": 2288,
+    "lic": "CC BY-SA 4.0",
+    "art": "Beentree",
+    "desc": "A morel. Białowieża Forest, Poland."
+   },
+   {
+    "f": "Speise-Morchel_Morchella_esculenta.jpg",
+    "w": 3000,
+    "h": 2084,
+    "lic": "CC BY 3.0",
+    "art": "Holger Krisp",
+    "desc": "Common Morel, Morel, Yellow Morel, True Morel, Morel Mushroom or Sponge Morel, Morchella esculenta, Family: Morchellaceae, Location: Germany, Erbach, Ersingen"
+   },
+   {
+    "f": "Morchella_esculenta_300405.jpg",
+    "w": 1200,
+    "h": 1600,
+    "lic": "CC BY-SA 2.5",
+    "art": "Bernd Haynold",
+    "desc": "Morchella esculenta, Tauberland, Germany"
+   },
+   {
+    "f": "Morchella_esculenta_kz02.jpg",
+    "w": 4391,
+    "h": 2927,
+    "lic": "CC BY-SA 4.0",
+    "art": "Krzysztof Ziarnek, Kenraiz",
+    "desc": "Morchella esculenta in private garden in Szczecin, NW Poland"
+   },
+   {
+    "f": "Morchella_esculenta_kz01.jpg",
+    "w": 1133,
+    "h": 755,
+    "lic": "CC BY-SA 4.0",
+    "art": "Krzysztof Ziarnek, Kenraiz",
+    "desc": "Morchella esculenta in Barlinek, NW Poland"
+   },
+   {
+    "f": "Morchella_esculenta_36771789.jpg",
+    "w": 1536,
+    "h": 2048,
+    "lic": "CC BY 4.0",
+    "art": "Tom Zucker-Scharff",
+    "desc": "Yellow Morel (Morchella esculenta)"
+   },
+   {
+    "f": "Morchella_esculenta_69015040.jpg",
+    "w": 1536,
+    "h": 2048,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jacob Malcom",
+    "desc": "Yellow Morel (Morchella esculenta)"
+   }
+  ]
+ },
+ "morilles-2": {
+  "q": "Jura France village",
+  "c": [
+   {
+    "f": "Barrage_Vouglans_Lect_3.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Chabe01",
+    "desc": "Barrage de Vouglans, Lect."
+   },
+   {
+    "f": "Barrage_Vouglans_Lect_8.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Chabe01",
+    "desc": "Barrage de Vouglans, Lect."
+   },
+   {
+    "f": "Barrage_Vouglans_Lect_9.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Chabe01",
+    "desc": "Barrage de Vouglans, Lect."
+   },
+   {
+    "f": "Barrage_Vouglans_Lect_2.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Chabe01",
+    "desc": "Barrage de Vouglans, Lect."
+   },
+   {
+    "f": "Barrage_Vouglans_Lect_6.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Chabe01",
+    "desc": "Barrage de Vouglans, Lect."
+   },
+   {
+    "f": "Barrage_Vouglans_Lect_1.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Chabe01",
+    "desc": "Barrage de Vouglans, Lect."
+   },
+   {
+    "f": "Barrage_Vouglans_Lect_7.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Chabe01",
+    "desc": "Barrage de Vouglans, Lect."
+   },
+   {
+    "f": "Barrage_Vouglans_Lect_5.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Chabe01",
+    "desc": "Barrage de Vouglans, Lect."
+   },
+   {
+    "f": "Barrage_Vouglans_Lect_4.jpg",
+    "w": 6166,
+    "h": 2944,
+    "lic": "CC BY-SA 4.0",
+    "art": "Chabe01",
+    "desc": "Barrage de Vouglans, Lect."
+   },
+   {
+    "f": "France_-_Village_du_Jura_(27669397052).jpg",
+    "w": 6192,
+    "h": 3801,
+    "lic": "CC BY 2.0",
+    "art": "Ylliab Photo from Grenoble, France",
+    "desc": "France - Village du Jura"
+   },
+   {
+    "f": "Pont_de_Vouglans.tif",
+    "w": 1371,
+    "h": 1028,
+    "lic": "CC BY-SA 4.0",
+    "art": "Annick Monnier",
+    "desc": "Pont de Vouglans, sur l'Ain, recouvert de brume, à l'entrée du Parc naturel régional du Haut-Jura"
+   },
+   {
+    "f": "Vue_du_centre-village_de_Malange_(Jura,_France)_en_janvier_2018,_avec_l'église.jpg",
+    "w": 3757,
+    "h": 2783,
+    "lic": "CC0",
+    "art": "Benoît Prieur",
+    "desc": "Vue du centre-village de Malange (Jura, France) en janvier 2018, avec l'église."
+   }
+  ]
+ },
+ "morilles-3": {
+  "q": "Dried morels",
+  "c": [
+   {
+    "f": "Dried_morels_(1).jpg",
+    "w": 3000,
+    "h": 3000,
+    "lic": "CC0",
+    "art": "Fumikas Sagisavas",
+    "desc": "Dried morels"
+   },
+   {
+    "f": "Dried_morels_(2).jpg",
+    "w": 3000,
+    "h": 3000,
+    "lic": "CC0",
+    "art": "Fumikas Sagisavas",
+    "desc": "Dried morels"
+   },
+   {
+    "f": "Dijksgracht_Morel_three_dry_docks_small_version.png",
+    "w": 3200,
+    "h": 3200,
+    "lic": "CC0",
+    "art": "Jan Evert Morel II (1835-1905) in about 1857",
+    "desc": "Title: Het Oosterdok Signed: J.E. Morel 1857 Author: Jan Evert Morel II (1835-1905) Description: The painting shows three wooden dry docks in the Dijksgracht. T"
+   },
+   {
+    "f": "Dried_morels.jpg",
+    "w": 3000,
+    "h": 3000,
+    "lic": "CC0",
+    "art": "Fumikas Sagisavas",
+    "desc": "Dried morels"
+   },
+   {
+    "f": "Morel_Mushroom.jpg",
+    "w": 1440,
+    "h": 2560,
+    "lic": "CC BY-SA 4.0",
+    "art": "Owlatlas",
+    "desc": "A morel mushroom growing in dry grass in Montana, United States."
+   },
+   {
+    "f": "Dry_Land_Fish.jpg",
+    "w": 2753,
+    "h": 2080,
+    "lic": "CC BY 2.0",
+    "art": "Michael Hodge (mhodge)",
+    "desc": "Yellow Morel (Morchella esculenta)"
+   },
+   {
+    "f": "Carrera_automóvilistica_en_el_circuito_de_Lasarte_(426_de_493)_-_Fondo_Marín-Kutxa_Fototeka.jpg",
+    "w": 1024,
+    "h": 638,
+    "lic": "CC BY-SA 3.0",
+    "art": "Pascual Marín",
+    "desc": "Race #22 at GP Europa at Circuito de Lasarte on 18 July 1926 is a Delate Type 15 S 8 driven by André Morel and some other Delage drivers[1]"
+   },
+   {
+    "f": "Salon_de_l'agriculture_2011_-_Morilles_séchées_-_02.jpg",
+    "w": 4752,
+    "h": 3168,
+    "lic": "CC BY-SA 3.0",
+    "art": "Thesupermat",
+    "desc": "Dried morels"
+   },
+   {
+    "f": "Salon_de_l'agriculture_2011_-_Morilles_séchées_-_03.jpg",
+    "w": 4752,
+    "h": 3168,
+    "lic": "CC BY-SA 3.0",
+    "art": "Thesupermat",
+    "desc": "Dried morels"
+   },
+   {
+    "f": "Carrera_automóvilistica_en_el_circuito_de_Lasarte_(432_de_493)_-_Fondo_Marín-Kutxa_Fototeka.jpg",
+    "w": 1024,
+    "h": 673,
+    "lic": "CC BY-SA 3.0",
+    "art": "Pascual Marín",
+    "desc": "Delage 15 S 8 #7 and #22 at GP de Europa in San Sebastian on 18 July 1926, where these were driven by Robert Benoist (#7) and André Morel (#22). The three men i"
+   },
+   {
+    "f": "Mushroom_(7235146982).jpg",
+    "w": 1067,
+    "h": 1600,
+    "lic": "CC BY 2.0",
+    "art": "Leslie Seaton from Seattle, WA, USA",
+    "desc": "None of us were sure what this is. We saw a variety of other fungi, but most were dried up. We are hypothesizing this dryness might explain the lack of morels."
+   },
+   {
+    "f": "Eight_fungi,_including_the_fly_agaric,_chanterelle,_Boletus_Wellcome_V0043092.jpg",
+    "w": 2903,
+    "h": 2308,
+    "lic": "CC BY 4.0",
+    "art": "",
+    "desc": "Eight fungi, including the fly agaric, chanterelle, Boletus edulis, field mushroom, puff ball, morel, dry-rot and ergot. Chromolithograph. See identification be"
+   }
+  ]
+ },
+ "laing-0": {
+  "q": "Laing Bicol",
+  "c": [
+   {
+    "f": "Laing_dish_in_Bicol.jpg",
+    "w": 3472,
+    "h": 4640,
+    "lic": "CC BY-SA 4.0",
+    "art": "Lady01v",
+    "desc": "Laing is a Bicol dish that is made up of dried taro leaves cooked in coconut cream with either pork bits, dried fish and laced with chili"
+   },
+   {
+    "f": "Laing,_Bicolano_dish.jpg",
+    "w": 4914,
+    "h": 3050,
+    "lic": "CC BY-SA 4.0",
+    "art": "Lokalpedia",
+    "desc": "Laing is a Filipino dish originated from Bicol region. It is made from dries taro leaves, coconut milk, chilies, ginger, garlic, and onion. It is often mixed wi"
+   },
+   {
+    "f": "Natong_(Laing).jpg",
+    "w": 2340,
+    "h": 4160,
+    "lic": "CC BY-SA 4.0",
+    "art": "MarvinBikolano",
+    "desc": "Laing or Natong is taro leaves (sometimes dried) cooked with coconut milk. It is also called Laing or natong in Bicol"
+   },
+   {
+    "f": "Packaged_Laing_from_Bicol.jpg",
+    "w": 2981,
+    "h": 2372,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ralff Nestor Nacor",
+    "desc": "Packaged Laing from Bicol"
+   },
+   {
+    "f": "Laing_with_Coconut_Milk.jpg",
+    "w": 4160,
+    "h": 2340,
+    "lic": "CC BY-SA 4.0",
+    "art": "MarvinBikolano",
+    "desc": "Laing or Natong is taro leaves (sometimes dried) cooked with coconut milk. It is also called Laing or natong in Bicol"
+   },
+   {
+    "f": "Vegan_Pinangat_NagaD.jpg",
+    "w": 4096,
+    "h": 2135,
+    "lic": "CC BY-SA 4.0",
+    "art": "Valenzuela400",
+    "desc": "Vegan Pinangat Taro leaves, gluten, coconut milk, coconut meat, lemongrass, garlic, chili, salt, spices from Naga, Camarines Sur photos in October 8, 2024."
+   },
+   {
+    "f": "Vegan_PinangatA.jpg",
+    "w": 4096,
+    "h": 2412,
+    "lic": "CC BY-SA 4.0",
+    "art": "Valenzuela400",
+    "desc": "Vegan Pinangat Taro leaves, gluten, coconut milk, coconut meat, lemongrass, garlic, chili, salt, spices from Naga, Camarines Sur photos in October 8, 2024."
+   },
+   {
+    "f": "Gulay_na_Natong.jpg",
+    "w": 5760,
+    "h": 3240,
+    "lic": "CC BY-SA 4.0",
+    "art": "MarvinBikolano",
+    "desc": "Gulay na Natong is taro leaves (fresh or dried) cooked in coconut milk. Different versions of this dish can be seen and tasted in the Bicol region, Philippines."
+   },
+   {
+    "f": "0001jfPhilippine_cuisine_dishes_Baliuag_Bulacafvf_27.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC0",
+    "art": "Judgefloro",
+    "desc": "Philippine cuisine List of Philippine dishes Banana ketchup Lechon sauce Otap (food) Turon (food) Bicol express Laing Kaldereta Dinuguan Bopis Lechon kawali Lon"
+   },
+   {
+    "f": "0001jfPhilippine_cuisine_dishes_Baliuag_Bulacafvf_26.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC0",
+    "art": "Judgefloro",
+    "desc": "Philippine cuisine List of Philippine dishes Banana ketchup Lechon sauce Otap (food) Turon (food) Bicol express Laing Kaldereta Dinuguan Bopis Lechon kawali Lon"
+   },
+   {
+    "f": "05223jfPhilippine_cuisine_dishes_Bulacafvf_01.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC0",
+    "art": "Judgefloro",
+    "desc": "Philippine cuisine List of Philippine dishes Banana ketchup Lechon sauce Otap (food) Turon (food) Bicol express Laing Kaldereta Dinuguan Bopis Lechon kawali Lon"
+   },
+   {
+    "f": "0001jfPhilippine_cuisine_dishes_Baliuag_Bulacafvf_46.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC0",
+    "art": "Judgefloro",
+    "desc": "Philippine cuisine List of Philippine dishes Banana ketchup Lechon sauce Otap (food) Turon (food) Bicol express Laing Kaldereta Dinuguan Bopis Lechon kawali Lon"
+   }
+  ]
+ },
+ "laing-1": {
+  "q": "Taro leaves",
+  "c": [
+   {
+    "f": "Taro_leaf_underside,_backlit_by_sun_-_edit.jpg",
+    "w": 3072,
+    "h": 2238,
+    "lic": "CC BY-SA 3.0",
+    "art": "Taro_leaf_underside,_backlit_by_sun.jpg: Avenue Derivative work: Avenue (talk)",
+    "desc": "Underside of taro leaf (Colocasia esculenta), backlit by direct sunlight. Growing in a backyard in Auckland, New Zealand."
+   },
+   {
+    "f": "Stems_of_taro_leaves_ready_for_sale.jpg",
+    "w": 1872,
+    "h": 4160,
+    "lic": "CC BY-SA 4.0",
+    "art": "Chiring chandan",
+    "desc": "Stems of taro leaves ready for sale in Barpeta"
+   },
+   {
+    "f": "Water_in_taro_leaves_04.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nafiz6167",
+    "desc": "Water in taro leaves"
+   },
+   {
+    "f": "Water_in_taro_leaves_05.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nafiz6167",
+    "desc": "Water in taro leaves"
+   },
+   {
+    "f": "Water_in_taro_leaves_01.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nafiz6167",
+    "desc": "Water in taro leaves"
+   },
+   {
+    "f": "Water_in_taro_leaves_02.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nafiz6167",
+    "desc": "Water in taro leaves"
+   },
+   {
+    "f": "Water_in_taro_leaves_03.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nafiz6167",
+    "desc": "Water in taro leaves"
+   },
+   {
+    "f": "Tanaman_Daun_Talas_(Taro_Leaves).jpg",
+    "w": 2296,
+    "h": 2945,
+    "lic": "CC0",
+    "art": "Maknun Kafa",
+    "desc": "Taro leaves are rich in vitamins and minerals, a source of antioxidants for your health."
+   },
+   {
+    "f": "Taro_leaves.jpg",
+    "w": 2183,
+    "h": 4096,
+    "lic": "CC BY-SA 4.0",
+    "art": "Prathvi Acharya",
+    "desc": "Aids Digestive Health: Due to their high dietary fiber content, cooked taro leaves support a healthy gut microbiome, assist in maintaining regular bowel movemen"
+   },
+   {
+    "f": "Pathrado_(Steamed_Taro_leaves).jpg",
+    "w": 681,
+    "h": 1024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Radhikamprabhu82",
+    "desc": "Patrado is a Konkani &amp; Malvani dish from the konkan region. It’s made with Taro leaves stuffed with a coarse paste made of rice, lentils and spices. Patrado"
+   },
+   {
+    "f": "Giant_taro_(Alocasia_macrorhizos)_Philippines.jpg",
+    "w": 6936,
+    "h": 9248,
+    "lic": "CC BY-SA 4.0",
+    "art": "Daramlagon",
+    "desc": "Giant taro plant found in the Philippines."
+   },
+   {
+    "f": "Ghanaian_pepper_and_taro_leaves_(masterclass_dish).jpg",
+    "w": 1200,
+    "h": 1600,
+    "lic": "CC BY 2.0",
+    "art": "Annie Mole",
+    "desc": "Ghanaian pepper and taro leaves (Ghanaian masterclass dish)."
+   }
+  ]
+ },
+ "laing-2": {
+  "q": "Mayon Volcano",
+  "c": [
+   {
+    "f": "Mayon_Volcano_eruption_at_Daraga_Church.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jaycee Esmeria",
+    "desc": "The perfect-coned Mayon volcano erupts as seen from the Our Lady of the Gate Parish Church, Daraga, Albay."
+   },
+   {
+    "f": "Mayon_Volcano_and_the_Sleeping_Lion.jpg",
+    "w": 3888,
+    "h": 2592,
+    "lic": "CC BY-SA 4.0",
+    "art": "Chrizluminario",
+    "desc": "Mayon Volcano, known in the world for its perfect cone, rises 2,462 meters above the Albay Gulf. In its foreground, you can see the Sleeping Lion — a hill that "
+   },
+   {
+    "f": "Mayon_Volcano_as_of_March_2020.jpg",
+    "w": 1600,
+    "h": 900,
+    "lic": "CC BY-SA 4.0",
+    "art": "Marisa Mercado",
+    "desc": "Mayon Volcano as of March 2020."
+   },
+   {
+    "f": "Mayon_Volcano_and_the_rice_paddies.jpg",
+    "w": 1080,
+    "h": 723,
+    "lic": "CC BY 4.0",
+    "art": "Zaldy Fabia",
+    "desc": "Mayon Volcano at Albay, Philippines"
+   },
+   {
+    "f": "Mayon_Volcano_view.jpg",
+    "w": 3472,
+    "h": 4640,
+    "lic": "CC BY-SA 4.0",
+    "art": "Lady01v",
+    "desc": "Mayon Volcano in Legazpi City Albay."
+   },
+   {
+    "f": "Mayon_Volcano_-_Camalig.jpg",
+    "w": 4080,
+    "h": 1836,
+    "lic": "CC BY-SA 4.0",
+    "art": "TheNuggeteer",
+    "desc": "Mount Mayon, as seen from the edge of the Mayon Volcano Natural Park at the AH26 highway in the town of Camalig, Albay."
+   },
+   {
+    "f": "Erickson_Banzuela_Balderama_-_Mayon_Volcano_Up-close.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Erickson Banzuela Balderama",
+    "desc": "Mayon Volcano Photo was taken: 2020-09-04 Canon EOS 77D 55-250mm Location: Sto. Domingo, Albay, Philippines"
+   },
+   {
+    "f": "Mayon_Volcano_emitting_smoke.jpg",
+    "w": 1431,
+    "h": 1320,
+    "lic": "CC BY-SA 4.0",
+    "art": "Buszmail",
+    "desc": "The Philippine Institute of Volcanology and Seismology (PHIVOLCS) reported eruptive activity at Mayon through January 2026."
+   },
+   {
+    "f": "Mayon_Volcano_close-up.jpg",
+    "w": 4000,
+    "h": 5000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Micluna",
+    "desc": "This close-up of Mayon Volcano reveals the stark contrast between regrowth and ruin. A lush vegetation beside scorched terrain shaped by past eruptions."
+   },
+   {
+    "f": "Mayon_Volcano_Eruption_at_Night.jpg",
+    "w": 3600,
+    "h": 2400,
+    "lic": "CC BY 4.0",
+    "art": "Bien02",
+    "desc": "My photo of Mayon Volcano spewing lava which can be visually seen at night."
+   },
+   {
+    "f": "Mayon_Volcano_lahar_trail.jpg",
+    "w": 1440,
+    "h": 1918,
+    "lic": "CC BY-SA 4.0",
+    "art": "Buszmail",
+    "desc": "The Philippine Institute of Volcanology and Seismology (PHIVOLCS) reported eruptive activity at Mayon through January 2026."
+   },
+   {
+    "f": "Daraga_Church_and_Mayon_Volcano_(Nov_2022).jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Eugene Alvin Villar (seav)",
+    "desc": "Façade of Daraga Church in Albay with Mayon Volcano in the background"
+   }
+  ]
+ },
+ "laing-3": {
+  "q": "Coconut milk Philippines",
+  "c": [
+   {
+    "f": "Chicken_Adobo_with_Coconut_Milk.jpg",
+    "w": 1200,
+    "h": 1200,
+    "lic": "CC BY-SA 4.0",
+    "art": "Khayri R.R. Woulfe",
+    "desc": "Chicken Adobo with Coconut Milk (Adobong Manok sa Gata) Adding coconut milk to the traditional Philippine chicken adobo adds creaminess to the dish and neutrali"
+   },
+   {
+    "f": "9129Processing_and_cooking_of_coconut_healing_oil_in_the_Philippines_35.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC0",
+    "art": "Judgefloro",
+    "desc": "Processing and cooking of coconut healing oil in the Philippines Food processing Cooking Coconut cream (or thick coconut milk) is extracted by grating the white"
+   },
+   {
+    "f": "9129Processing_and_cooking_of_coconut_healing_oil_in_the_Philippines_32.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC0",
+    "art": "Judgefloro",
+    "desc": "Processing and cooking of coconut healing oil in the Philippines Food processing Cooking Coconut cream (or thick coconut milk) is extracted by grating the white"
+   },
+   {
+    "f": "9129Processing_and_cooking_of_coconut_healing_oil_in_the_Philippines_21.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC0",
+    "art": "Judgefloro",
+    "desc": "Processing and cooking of coconut healing oil in the Philippines Food processing Cooking Coconut cream (or thick coconut milk) is extracted by grating the white"
+   },
+   {
+    "f": "9129Processing_and_cooking_of_coconut_healing_oil_in_the_Philippines_26.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC0",
+    "art": "Judgefloro",
+    "desc": "Processing and cooking of coconut healing oil in the Philippines Food processing Cooking Coconut cream (or thick coconut milk) is extracted by grating the white"
+   },
+   {
+    "f": "9129Processing_and_cooking_of_coconut_healing_oil_in_the_Philippines_24.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC0",
+    "art": "Judgefloro",
+    "desc": "Processing and cooking of coconut healing oil in the Philippines Food processing Cooking Coconut cream (or thick coconut milk) is extracted by grating the white"
+   },
+   {
+    "f": "9129Processing_and_cooking_of_coconut_healing_oil_in_the_Philippines_29.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC0",
+    "art": "Judgefloro",
+    "desc": "Processing and cooking of coconut healing oil in the Philippines Food processing Cooking Coconut cream (or thick coconut milk) is extracted by grating the white"
+   },
+   {
+    "f": "9129Processing_and_cooking_of_coconut_healing_oil_in_the_Philippines_25.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC0",
+    "art": "Judgefloro",
+    "desc": "Processing and cooking of coconut healing oil in the Philippines Food processing Cooking Coconut cream (or thick coconut milk) is extracted by grating the white"
+   },
+   {
+    "f": "9129Processing_and_cooking_of_coconut_healing_oil_in_the_Philippines_31.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC0",
+    "art": "Judgefloro",
+    "desc": "Processing and cooking of coconut healing oil in the Philippines Food processing Cooking Coconut cream (or thick coconut milk) is extracted by grating the white"
+   },
+   {
+    "f": "9129Processing_and_cooking_of_coconut_healing_oil_in_the_Philippines_33.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC0",
+    "art": "Judgefloro",
+    "desc": "Processing and cooking of coconut healing oil in the Philippines Food processing Cooking Coconut cream (or thick coconut milk) is extracted by grating the white"
+   },
+   {
+    "f": "9129Processing_and_cooking_of_coconut_healing_oil_in_the_Philippines_04.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC0",
+    "art": "Judgefloro",
+    "desc": "Processing and cooking of coconut healing oil in the Philippines Food processing Cooking Coconut cream (or thick coconut milk) is extracted by grating the white"
+   },
+   {
+    "f": "9129Processing_and_cooking_of_coconut_healing_oil_in_the_Philippines_01.jpg",
+    "w": 3456,
+    "h": 4608,
+    "lic": "CC0",
+    "art": "Judgefloro",
+    "desc": "Processing and cooking of coconut healing oil in the Philippines Food processing Cooking Coconut cream (or thick coconut milk) is extracted by grating the white"
+   }
+  ]
+ },
+ "lutefisk-0": {
+  "q": "Lutefisk",
+  "c": [
+   {
+    "f": "Preparing_for_Christmas_1950_(JOKAMT2Kot06-6).tif",
+    "w": 2897,
+    "h": 4592,
+    "lic": "CC BY 4.0",
+    "art": "Erkki Voutilainen",
+    "desc": "Preparing for Christmas in the Finnish countryside. Mrs. Aune Lampinen preparing the Christmas lutefisk in Porvoo rural commune on 18. December 1958."
+   },
+   {
+    "f": "Lutefisk.jpg",
+    "w": 800,
+    "h": 600,
+    "lic": "Public domain",
+    "art": "Ennorehling (talk · contribs)",
+    "desc": "This is a picture of traditional Norwegian lutefisk with extras (potato, bacon and mashed peas)."
+   },
+   {
+    "f": "Norway-Lutefisk-01.jpg",
+    "w": 768,
+    "h": 1024,
+    "lic": "CC BY 2.0",
+    "art": "by Adam_d",
+    "desc": "en:Lutefisk"
+   },
+   {
+    "f": "Lutefisk_Vines.JPG",
+    "w": 3888,
+    "h": 2592,
+    "lic": "CC BY-SA 3.0",
+    "art": "Jarvin Jarle Vines",
+    "desc": "Lutefisk, Tradisjonell, servert med poteter, ertestuing og bacon"
+   },
+   {
+    "f": "ForkLutefisk.jpg",
+    "w": 2546,
+    "h": 2038,
+    "lic": "CC BY-SA 3.0",
+    "art": "Jonathunder",
+    "desc": "A fork next to a serving of lutefisk at a Norwegian celebration at Christ Lutheran Church in Preston, Minnesota"
+   },
+   {
+    "f": "Fish_Lutefisk.JPG",
+    "w": 4896,
+    "h": 3672,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bertie79",
+    "desc": "Fischgericht"
+   },
+   {
+    "f": "Fiskebryggen,_Mathallen,_Fishmarket,_Bergen,_Norway_2018-03-16._Thunnus_(tuna,_tunfisk),_(lutefisk),_Sparus_aurata_(Gilt-head_bream,_dorade),_etc._Fjellskål_sea_food_store.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Wolfmann",
+    "desc": "Fiskebryggen, Mathallen, Fishmarket, Bergen, Norway 2018-03-16. Dicentrarchus labrax (European bass, havabbor), Thunnus (tuna, tunfisk), \"lutefisk\" (made from a"
+   },
+   {
+    "f": "ButteredLutefisk.JPG",
+    "w": 2037,
+    "h": 1447,
+    "lic": "CC BY-SA 3.0",
+    "art": "Jonathunder",
+    "desc": "A piece of lutefisk with melted butter served on a white plate"
+   },
+   {
+    "f": "Extra_Coop_Supermarket,_Amfi_Shopping_mall,_Osøyro,_Hordaland,_Norway,_2018-03-22._Traditional_Norwegian_cod_food_dish_for_sale_(\"lutefisk_av_skrei\").jpg",
+    "w": 2633,
+    "h": 3696,
+    "lic": "CC BY-SA 4.0",
+    "art": "Wolfmann",
+    "desc": "Extra Coop Supermarket, Amfi Shopping Mall in Osøyro, Hordaland, Norway. 2018-03-22. Traditional Norwegian cod food dish for sale (\"lutefisk av skrei\")"
+   },
+   {
+    "f": "LutefiskCookingPots.JPG",
+    "w": 1927,
+    "h": 1927,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jonathunder",
+    "desc": "Lutefisk boiling pots at a Minnesota church supper."
+   },
+   {
+    "f": "Fiskebryggen,_Mathallen,_Fishmarket,_Bergen,_Norway_2018-03-16._Thunnus_(tuna,_tunfisk),_(lutefisk),_Sparus_aurata_(Gilt-head_bream,_dorade),_whale_meat_(hvalkjøtt),_etc._at_Fjellskål_sea_food_store.jpg",
+    "w": 2973,
+    "h": 3964,
+    "lic": "CC BY-SA 4.0",
+    "art": "Wolfmann",
+    "desc": "Fiskebryggen, Mathallen, Fishmarket, Bergen, Norway 2018-03-16. Thunnus (tuna, tunfisk), \"lutefisk\" (made from aged stockfish or dried/salted whitefish and lye)"
+   },
+   {
+    "f": "Fiskebryggen,_Mathallen,_Fishmarket,_Bergen,_Norway_2018-03-16._Dicentrarchus_labrax_(European_bass,_havabbor),_Thunnus_(tuna,_tunfisk),_lutefisk,_Sparus_aurata_(Gilt-head_bream,_dorade),_etc._Fjellskål_sea_food_store.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Wolfmann",
+    "desc": "Fiskebryggen, Mathallen, Fishmarket, Bergen, Norway 2018-03-16. Dicentrarchus labrax (European bass, havabbor), Thunnus (tuna, tunfisk), \"lutefisk\" (made from a"
+   }
+  ]
+ },
+ "lutefisk-1": {
+  "q": "Stockfish drying racks Lofoten",
+  "c": [
+   {
+    "f": "Codfish_Drying_Flake,_Å_i_Lofoten_20150608_1.jpg",
+    "w": 6797,
+    "h": 4855,
+    "lic": "CC BY-SA 4.0",
+    "art": "DXR",
+    "desc": "Å i Lofoten, Nordland. Drying of cod fish heads. The head and the body of the cod fish are separated before drying. The heads are used for fertiliser."
+   },
+   {
+    "f": "Drying_Stockfish_Lofoten_2009_2.JPG",
+    "w": 3008,
+    "h": 2000,
+    "lic": "CC BY-SA 3.0",
+    "art": "User:Sveter (Please credit as \"Petr Šmerkl, Wikipedia\" in case you use this outs",
+    "desc": "Stockfish drying flakes in Å, Lofoten, Norway."
+   },
+   {
+    "f": "Drying_codfish_heads_hanging_in_Å_i_Lofoten,_Moskenesøya,_Lofoten,_Norway,_2015_April_-_2.jpg",
+    "w": 3072,
+    "h": 2048,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ximonic (Simo Räsänen)",
+    "desc": "Drying codfish heads hanging from fish racks in Å i Lofoten, Moskenesøya, Lofoten, Norway in 2015 April."
+   },
+   {
+    "f": "Drying_Stockfish_Lofoten_2009_1.JPG",
+    "w": 3008,
+    "h": 2000,
+    "lic": "CC BY-SA 3.0",
+    "art": "User:Sveter (Please credit as \"Petr Šmerkl, Wikipedia\" in case you use this outs",
+    "desc": "Stockfish drying flakes in Å, Lofoten, Norway."
+   },
+   {
+    "f": "Loaded_Drying_Racks_for_Stockfish_at_Henningsvær,_Lofoten,_Norway.jpg",
+    "w": 7278,
+    "h": 4094,
+    "lic": "CC BY-SA 2.0",
+    "art": "Christoph Strässler",
+    "desc": "Loaded Drying Racks for Stockfish at Henningsvær"
+   },
+   {
+    "f": "Drying_Stockfish_Lofoten_2009_3.JPG",
+    "w": 3008,
+    "h": 2000,
+    "lic": "CC BY-SA 3.0",
+    "art": "User:Sveter (Please credit as \"Petr Šmerkl, Wikipedia\" in case you use this outs",
+    "desc": "Stockfish drying flakes in Å, Lofoten, Norway."
+   },
+   {
+    "f": "Loaded_Drying_Racks_for_Stockfish_at_Reine,_Lofoten,_Norway.jpg",
+    "w": 8151,
+    "h": 4585,
+    "lic": "CC BY-SA 2.0",
+    "art": "Christoph Strässler",
+    "desc": "Loaded Drying Racks for Stockfish at Reine"
+   },
+   {
+    "f": "Drying_codfish_heads_hanging_in_Å_i_Lofoten,_Moskenesøya,_Lofoten,_Norway,_2015_April.jpg",
+    "w": 3072,
+    "h": 2048,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ximonic (Simo Räsänen)",
+    "desc": "Drying codfish heads hanging from fish racks in Å i Lofoten, Moskenesøya, Lofoten, Norway in 2015 April."
+   },
+   {
+    "f": "Lofoten_Stockfisch_5.JPG",
+    "w": 3444,
+    "h": 2586,
+    "lic": "CC BY-SA 3.0",
+    "art": "Zairon",
+    "desc": "Stockfish near Reine on Lofoten, Nordland Province, Northern Norway"
+   },
+   {
+    "f": "Lofoten_Stockfisch_4.JPG",
+    "w": 3444,
+    "h": 2586,
+    "lic": "CC BY-SA 3.0",
+    "art": "Zairon",
+    "desc": "Stockfish near Reine on Lofoten, Nordland Province, Northern Norway"
+   },
+   {
+    "f": "Lofoten_Stockfisch_2.JPG",
+    "w": 3444,
+    "h": 2586,
+    "lic": "CC BY-SA 3.0",
+    "art": "Zairon",
+    "desc": "Stockfish near Reine on Lofoten, Nordland Province, Northern Norway"
+   },
+   {
+    "f": "Rack_to_dry_cod_Lofoten_Norway.jpg",
+    "w": 2272,
+    "h": 1704,
+    "lic": "CC BY-SA 3.0",
+    "art": "No machine-readable author provided. ArneEide assumed (based on copyright claims",
+    "desc": "Empty racks ready for use, outside Henningsvær, Lofoten, Norway"
+   }
+  ]
+ },
+ "lutefisk-2": {
+  "q": "Lutefisk dinner",
+  "c": [
+   {
+    "f": "Charlie's_Cafe_Exceptionale_Traditional_Lutefisk_Dinner_Tent_Card_(1974)_-_DPLA_-_dcce3d8dabf29b250081f166e0ded677.jpg",
+    "w": 1214,
+    "h": 1070,
+    "lic": "Public domain",
+    "art": "",
+    "desc": "Tent card; white card printed in red and green; holly border; words \"Basta fisk pa jorden\" at bottom. Both sides are identical, listing dinner of lutefisk and s"
+   },
+   {
+    "f": "Charlie's_Cafe_Exceptionale_Traditional_Lutefisk_Dinner_Menu_Insert_(1972)_-_DPLA_-_fabcd3c429ce89b5b4c93ff84900479b.jpg",
+    "w": 1207,
+    "h": 1068,
+    "lic": "Public domain",
+    "art": "",
+    "desc": "Menu insert; white card printed in red and green; holly corner border; \"basta fisk pa jorden\" at bottom. Lists lutefisk and sides."
+   },
+   {
+    "f": "Charlie's_Cafe_Exceptionale_Traditional_Lutefisk_Dinner_and_Coffees_Tent_Card_(1973)_-_DPLA_-_c7382544787c2fed199f33f657d0c116_(page_1).jpg",
+    "w": 1203,
+    "h": 1199,
+    "lic": "Public domain",
+    "art": "",
+    "desc": "Folded tent card; white card printed in red; holly corner borders and illustration of snowman. One side lists dinner of lutefisk and sides, as well as drink of "
+   },
+   {
+    "f": "Charlie's_Cafe_Exceptionale_Traditional_Lutefisk_Dinner_and_Coffees_Tent_Card_(1973)_-_DPLA_-_c7382544787c2fed199f33f657d0c116_(page_2).jpg",
+    "w": 1207,
+    "h": 1200,
+    "lic": "Public domain",
+    "art": "",
+    "desc": "Folded tent card; white card printed in red; holly corner borders and illustration of snowman. One side lists dinner of lutefisk and sides, as well as drink of "
+   },
+   {
+    "f": "Charlie's_Cafe_Exceptionale_Traditional_Dinner_Menu_Insert_(1976)_-_DPLA_-_1be55d9b3c0e77451635706a97c63e1f.jpg",
+    "w": 1195,
+    "h": 1207,
+    "lic": "Public domain",
+    "art": "",
+    "desc": "Menu insert; white paper printed in red; holly corner border. Lists Canadian roast goose and sides, lutefisk-lefse dinner, as well as Tom and Jerry drink."
+   },
+   {
+    "f": "Charlie's_Cafe_Exceptionale_Traditional_Dinner_Menu_Insert_(1979)_-_DPLA_-_4f0c8562d807c105468cbb1cafed8903.jpg",
+    "w": 1203,
+    "h": 1203,
+    "lic": "Public domain",
+    "art": "",
+    "desc": "Menu insert; white paper printed in red; holly corner border. Lists Canadian roast goose and sides, lutefisk-lefse dinner, as well as walnut pie."
+   },
+   {
+    "f": "Charlie's_Cafe_Exceptionale_Holiday_Dinners_Menu_(1981)_-_DPLA_-_4c506ece809a7ca52a7a0bb957eb8375.jpg",
+    "w": 2089,
+    "h": 2091,
+    "lic": "Public domain",
+    "art": "",
+    "desc": "Single sheet; single-sided; bright green paper with black ink; holly border and illustration of candle with pine branches and pinecones; information \"for your h"
+   },
+   {
+    "f": "Charlie's_Cafe_Exceptionale_Holiday_Dinners_Menu_Insert_-_DPLA_-_a0f05ca45ba0a5a4e2febfe6bc4853b4.jpg",
+    "w": 1342,
+    "h": 1350,
+    "lic": "Public domain",
+    "art": "",
+    "desc": "Menu insert; white paper with red ink; holly border. Lists holiday dinner specials of roast goose or lutefisk and lefse, with sides, as well as English trifle."
+   }
+  ]
+ },
+ "lutefisk-3": {
+  "q": "Lofoten village winter",
+  "c": [
+   {
+    "f": "Sakrisøy_village_and_mountains_Lofoten_Norway.jpg",
+    "w": 2048,
+    "h": 1365,
+    "lic": "CC BY-SA 4.0",
+    "art": "Smtunli",
+    "desc": "Winter view of Sakrisøy, a small island village in the Lofoten archipelago, Nordland County, Norway. Traditional orange fishermen’s cabins stand on wooden stilt"
+   },
+   {
+    "f": "Sinding-WinterReineInLofoten.jpg",
+    "w": 6016,
+    "h": 3968,
+    "lic": "Public domain",
+    "art": "Otto Sinding",
+    "desc": "Winter, Reine in Lofoten"
+   },
+   {
+    "f": "Otto_Sinding_-_View_from_Reine_in_Lofoten_-_NG.M.00318_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+    "w": 4000,
+    "h": 2674,
+    "lic": "Public domain",
+    "art": "Otto Sinding",
+    "desc": ""
+   },
+   {
+    "f": "Night_In_Paradise_(138497861).jpeg",
+    "w": 2048,
+    "h": 1287,
+    "lic": "CC BY 3.0",
+    "art": "Russo Francesco F R P I X C O M",
+    "desc": "500px provided description: Reine bay, Lofoten islands - Norway [#sky ,#reflections ,#sea ,#mountains ,#winter ,#water ,#beach ,#travel ,#night ,#light ,#clouds"
+   },
+   {
+    "f": "Reine_At_Sunrise_(139429959).jpeg",
+    "w": 2048,
+    "h": 1244,
+    "lic": "CC BY 3.0",
+    "art": "Russo Francesco F R P I X C O M",
+    "desc": "500px provided description: Reine at sunrise Panoramic view [#trees ,#sky ,#landscape ,#sunrise ,#red ,#reflections ,#sea ,#sunset ,#mountains ,#winter ,#travel"
+   },
+   {
+    "f": "Northern_Lights._Study_from_North_Norway_(Anna_Boberg)_-_Nationalmuseum_-_21310.tif",
+    "w": 3136,
+    "h": 3916,
+    "lic": "Public domain",
+    "art": "Anna Boberg",
+    "desc": "In the summer of 1901, Anna Boberg made her first visit to the Lofoten islands off the north-west coast of Norway, where she was deeply impressed by the alpine "
    }
   ]
  }
