@@ -1,285 +1,290 @@
 [
  {
-  "f": "Authentic_Mapo_Tofu.jpg",
-  "out": "img/mapotofu.jpg",
+  "f": "Fugu_sashimi_(32738795990).jpg",
+  "out": "img/tessa.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Sichuan_Opera_(45898193155).jpg",
-  "out": "img/hist/mapotofu.jpg",
+  "f": "Shimonoseki_20080503_114546.jpg",
+  "out": "img/hist/tessa.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Sichuan_pepper,_including_husks,_seeds_and_stems.jpg",
-  "out": "img/inl/mapotofu-1.jpg",
+  "f": "Takifugu_rubripes_Kaikyokan1.jpg",
+  "out": "img/inl/tessa-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "HK_KTD_觀塘_Kwun_Tong_鱷魚恤中心_Crocodile_Center_shop_稻香茶居_Tao_Heung_Tea_House_Restaurant_醬料_sauce_October_2023_R12S_09.jpg",
-  "out": "img/inl/mapotofu-2.jpg",
+  "f": "Blowfish_restaurant_by_hkxforce_in_Osaka.jpg",
+  "out": "img/inl/tessa-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Nakji-bokkeum.jpg",
-  "out": "img/nakjibokkeum.jpg",
-  "mode": "square",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Long_arm_octopus_(Octopus_minor).jpg",
-  "out": "img/hist/nakjibokkeum.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Yeongyang-gochu-garu.jpg",
-  "out": "img/inl/nakjibokkeum-1.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Korean_cuisine-Bulgogi-Nakji_bokkeum.jpg",
-  "out": "img/inl/nakjibokkeum-2.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "ตำไทยไข่เค็ม_ส้มตำ_ตำถาด_Tumtaad_กระบี่_01.jpg",
-  "out": "img/somtam.jpg",
-  "mode": "square",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Growing_rice_in_Kaset_Wisai,_Isan_-_panoramio.jpg",
-  "out": "img/hist/somtam.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Shredded_papaya_(4707475314).jpg",
-  "out": "img/inl/somtam-1.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Bird's_eye_chili.jpg",
-  "out": "img/inl/somtam-2.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Lamb_vindaloo_in_Helsinki.jpg",
-  "out": "img/vindaloo.jpg",
-  "mode": "square",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Old_Goa,Church_of_Lady_of_Rosary.jpg",
-  "out": "img/hist/vindaloo.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Drying_Guntur_Chilli.jpg",
-  "out": "img/inl/vindaloo-1.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Kuřecí_vindalú.jpg",
-  "out": "img/inl/vindaloo-2.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Buff_Ema_datshi_with_Thingmo.jpg",
-  "out": "img/emadatshi.jpg",
-  "mode": "square",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "View_of_central_Thimphu_2019-07-21.jpg",
-  "out": "img/hist/emadatshi.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Bhutanese-red-rice.jpg",
-  "out": "img/inl/emadatshi-1.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Paro_day_1-66_(8203402808).jpg",
-  "out": "img/inl/emadatshi-2.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Flag_of_Bhutan.svg",
-  "out": "img/flags/bt.png",
+  "f": "Flag_of_Japan.svg",
+  "out": "img/flags/jp.png",
   "mode": "flag"
  },
  {
-  "f": "Half-chicken_(dark_meat)_at_Hattie_B's_with_side_of_baked_beans_and_mac_&_cheese.jpg",
-  "out": "img/hotchicken.jpg",
+  "f": "Pescado_con_aki.png",
+  "out": "img/ackee.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Broadway_(Nashville)_lights.jpg",
-  "out": "img/hist/hotchicken.jpg",
+  "f": "A._Duperly_&_Sons_-_Jubilee_Market,_Orange_Street,_Kingston,_Jamaica_8433582139.jpg",
+  "out": "img/hist/ackee.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "A_Fat_Red_Cayenne_Pepper.jpg",
-  "out": "img/inl/hotchicken-1.jpg",
+  "f": "2013.11-411-155_Akee,fruit(e-s),seed&aril_Bobo-Dioulasso,BF_sun10nov2013-1740h.jpg",
+  "out": "img/inl/ackee-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Princes_hot_chicken.jpg",
-  "out": "img/inl/hotchicken-2.jpg",
+  "f": "Ackee_001.jpg",
+  "out": "img/inl/ackee-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Aguachile_Verde.jpg",
-  "out": "img/aguachile.jpg",
+  "f": "BrunaBrandao_Pato_no_Tucupi_Belem_PA_(26185651117).jpg",
+  "out": "img/tucupi.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Mazatlán_Sinaloa_March_2021_-_Beautiful_Balconies.jpg",
-  "out": "img/hist/aguachile.jpg",
+  "f": "Belém_Ver-o-Peso_01.jpg",
+  "out": "img/hist/tucupi.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Starr_070730-7846_Capsicum_annuum.jpg",
-  "out": "img/inl/aguachile-1.jpg",
+  "f": "TUCUPI_-_panoramio.jpg",
+  "out": "img/inl/tucupi-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Aguachile_-_Tulum_QR.jpg",
-  "out": "img/inl/aguachile-2.jpg",
+  "f": "Acmella_oleracea_kz08.jpg",
+  "out": "img/inl/tucupi-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "\"rocoto\"_relleno.jpg",
-  "out": "img/rocoto.jpg",
+  "f": "Rajma_Chawal_by_Rama_Bhave.jpg",
+  "out": "img/rajma.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Arequipa_-_Plaza_de_Armas_-_panoramio.jpg",
-  "out": "img/hist/rocoto.jpg",
+  "f": "Fruit_Market,_Jammu,_ca.1875-ca.1940_(imp-cswc-GB-237-CSWC47-LS10-021).jpg",
+  "out": "img/hist/rajma.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Capsicum_pubescens_(Rocoto).JPG",
-  "out": "img/inl/rocoto-1.jpg",
+  "f": "Red_kidney_beans_2024-11-27.jpg",
+  "out": "img/inl/rajma-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Rocoto_relleno_(Lima).JPG",
-  "out": "img/inl/rocoto-2.jpg",
+  "f": "Rajma_Chawal,_from_India.jpg",
+  "out": "img/inl/rajma-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Goat_meat_pepper_soup_served_with_bread.jpg",
-  "out": "img/peppersoup.jpg",
+  "f": "Gosari.jpg",
+  "out": "img/gosari.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Mushin_Market_in_Lagos_Nigeria.jpg",
-  "out": "img/hist/peppersoup.jpg",
+  "f": "Fiddlehead_Fern_(curled-up_young_bracken_fern)_-_geograph.org.uk_-_6504729.jpg",
+  "out": "img/hist/gosari.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Nigerian_Scotch_Bonnet_Pepper.jpg",
-  "out": "img/inl/peppersoup-1.jpg",
+  "f": "Mild_bracken.jpg",
+  "out": "img/inl/gosari-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Catfish_pepper_soup_with_vegetables.jpg",
-  "out": "img/inl/peppersoup-2.jpg",
+  "f": "Sanchae-bibim-bap.jpg",
+  "out": "img/inl/gosari-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Lablabi_لبلابي.jpg",
-  "out": "img/lablabi.jpg",
+  "f": "Crumble_mit_Vanillesauce.jpg",
+  "out": "img/rhubarbcrumble.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "View_over_the_Medina_of_Tunis_02.jpg",
-  "out": "img/hist/lablabi.jpg",
+  "f": "Wakefield_Cathedral_-_5534865109.jpg",
+  "out": "img/hist/rhubarbcrumble.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Harissa_Sauce.JPG",
-  "out": "img/inl/lablabi-1.jpg",
+  "f": "Rheum_rhabarbarum.2006-04-27.uellue.jpg",
+  "out": "img/inl/rhubarbcrumble-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Lablabi_photo_5_لبلابي.jpg",
-  "out": "img/inl/lablabi-2.jpg",
+  "f": "Dinner_at_the_Greenbank_Hotel,_Falmouth,_Cornwall_-_Rhubarb_and_Apple_Crumble_with_custard_(42643631792).jpg",
+  "out": "img/inl/rhubarbcrumble-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Poularde_aux_morilles_002.JPG",
+  "out": "img/morilles.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "France_-_Village_du_Jura_(27669397052).jpg",
+  "out": "img/hist/morilles.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "2026-04-05_Z5-4020E_Achim-Lammerts_Morchella-esculenta.jpg",
+  "out": "img/inl/morilles-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Salon_de_l'agriculture_2011_-_Morilles_séchées_-_02.jpg",
+  "out": "img/inl/morilles-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Laing,_Bicolano_dish.jpg",
+  "out": "img/laing.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Daraga_Church_and_Mayon_Volcano_(Nov_2022).jpg",
+  "out": "img/hist/laing.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Tanaman_Daun_Talas_(Taro_Leaves).jpg",
+  "out": "img/inl/laing-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "9129Processing_and_cooking_of_coconut_healing_oil_in_the_Philippines_01.jpg",
+  "out": "img/inl/laing-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Lutefisk_Vines.JPG",
+  "out": "img/lutefisk.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Loaded_Drying_Racks_for_Stockfish_at_Henningsvær,_Lofoten,_Norway.jpg",
+  "out": "img/hist/lutefisk.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Norway-Lutefisk-01.jpg",
+  "out": "img/inl/lutefisk-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Sakrisøy_village_and_mountains_Lofoten_Norway.jpg",
+  "out": "img/inl/lutefisk-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Flag_of_Norway.svg",
+  "out": "img/flags/no.png",
+  "mode": "flag"
+ },
+ {
+  "f": "Saka-saka_-_pounded_and_cooked_cassava_leaves.jpg",
+  "out": "img/pondu.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Kinshasa_Farmers'_Market.jpg",
+  "out": "img/hist/pondu.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Cassava_leaves_to_be_pounded_to_make_sombe.jpg",
+  "out": "img/inl/pondu-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Sombe_-_boiled_pounded_cassava_leaves_01.jpg",
+  "out": "img/inl/pondu-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
