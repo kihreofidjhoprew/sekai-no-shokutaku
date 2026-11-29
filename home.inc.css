@@ -74,3 +74,6 @@ a.bn:hover{border-color:var(--red)}.bn strong{font-family:"Dela Gothic One",sans
 .wmore:hover{border-color:var(--red)}
 .wpall{display:inline-block;margin-top:10px;color:var(--red);font-weight:700;text-decoration:none;font-size:14px}
 .wpi[hidden]{display:none}
+header.band.hero{padding-top:10px}
+.hero nav .logo{font-size:clamp(26px,3.4vw,36px)}
+@media(max-width:600px){header.band.hero{padding-top:6px}.hero nav{gap:0 24px}}
