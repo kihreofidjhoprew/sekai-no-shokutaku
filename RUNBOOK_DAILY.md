@@ -69,7 +69,7 @@ python3 tools/actions.py fetch work_out/fetch_req.json   # 画像を img/... に
 python3 tools/finalize.py write      # new/<id>.json を書く(クレジットと追加日を入れる)
 python3 tools/ingest.py --dry        # 検証。エラーが出たら直す
 python3 tools/ingest.py              # data.json などに取り込む
-mkdir -p new/done && mv new/*.json new/done/
+# (取り込んだ new/*.json は ingest.py が new/done/ に移す)
 node gen.js /tmp/out https://sekainoshokutaku.sakura.ne.jp && python3 tools/flatten.py /tmp/out /tmp/site https://sekainoshokutaku.sakura.ne.jp
 ```
 組み立てでエラーが出たら直す。直せない料理は取り込みから外す(git で data.json などを戻してから、その料理を除いて ingest し直す)。

@@ -18,6 +18,8 @@ def art(a):
     m = re.match(r"This image was produced by me, ([^(.,]+)", a)
     if m: a = m.group(1)
     a = a.strip()
+    if not a or re.search(r"file history", a, re.I):
+        return "Wikimedia Commons の投稿者"
     return a if len(a) <= 60 else a[:57] + "…"
 if sys.argv[1] == "prep":
     S = json.load(open("work_out/search_all.json", encoding="utf-8"))
