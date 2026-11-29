@@ -1,0 +1,114 @@
+#!/usr/bin/env python3
+"""その日に追加した料理を Buffer 経由で X(@sekaishokutaku)に予約投稿する。
+  python3 tools/buffer_post.py test   -> 1皿分を Buffer の「下書き」に入れて動作確認(投稿はしない)
+  python3 tools/buffer_post.py daily  -> 今日(日本時間)追加した未投稿の料理を、最大10件、7:00から90分おきに予約
+環境変数: BUFFER_API_KEY
+投稿済みの記録: x_posted.json {"料理id": "予約した日"}
+"""
+import datetime, json, os, sys, urllib.request
+
+API = "https://api.buffer.com"
+SITE = "https://sekainoshokutaku.sakura.ne.jp"
+KEY = os.environ.get("BUFFER_API_KEY", "").strip()
+JST = datetime.timezone(datetime.timedelta(hours=9))
+LOG = "x_posted.json"
+MAX_PER_DAY = 10
+
+def gql(query, variables=None):
+    body = json.dumps({"query": query, "variables": variables or {}}).encode()
+    req = urllib.request.Request(API, data=body, headers={
+        "Authorization": "Bearer " + KEY, "Content-Type": "application/json",
+        "User-Agent": "sekai-no-shokutaku/1.0"})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            res = json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        sys.exit(f"Buffer API エラー HTTP {e.code}: {e.read()[:500]!r}")
+    if res.get("errors"):
+        sys.exit("Buffer API エラー: " + json.dumps(res["errors"], ensure_ascii=False)[:800])
+    return res["data"]
+
+def x_channel():
+    orgs = gql("query { account { organizations { id name } } }")["account"]["organizations"]
+    for o in orgs:
+        chs = gql("query($o:OrganizationId!){ channels(input:{organizationId:$o}) { id name service isQueuePaused } }",
+                  {"o": o["id"]})["channels"]
+        for c in chs:
+            if c["service"] in ("twitter", "x"):
+                print("チャンネル:", c["name"], c["service"], "停止中" if c.get("isQueuePaused") else "")
+                return c["id"]
+    sys.exit("Buffer に X のチャンネルが見つかりません。Buffer で @sekaishokutaku を連携してください。")
+
+def flag(code):
+    if len(code) != 2: return ""
+    return "".join(chr(0x1F1E6 + ord(ch) - 97) for ch in code.lower())
+
+def wlen(s):  # X の文字数(全角は2、URLは23として数える)
+    return sum(1 if ord(ch) < 0x1100 else 2 for ch in s)
+
+def text_for(d, flags):
+    fl = flag(flags.get(d["id"], [["", ""]])[0][0])
+    url = f"{SITE}/{d['id']}.html"
+    head = f"{fl} {d['n']}({d['c']})\n\n"
+    tail = f"\n\n#世界の料理 #世界の食卓図鑑\n"
+    body = d["d"]
+    budget = 280 - 23 - wlen(head) - wlen(tail) - 4
+    while wlen(body) > budget:
+        body = body[:-2]
+    if body != d["d"]:
+        body = body.rstrip("、。 ") + "…"
+    return head + body + tail + url
+
+def create(channel, text, image, due=None, draft=False):
+    inp = {"text": text, "channelId": channel, "schedulingType": "automatic",
+           "assets": [{"image": {"url": image}}]}
+    if draft:
+        inp.update(mode="addToQueue", saveToDraft=True)
+    else:
+        inp.update(mode="customScheduled", dueAt=due)
+    q = ("mutation($i:CreatePostInput!){ createPost(input:$i){ "
+         "... on PostActionSuccess { post { id dueAt } } ... on MutationError { message } } }")
+    r = gql(q, {"i": inp})["createPost"]
+    if "message" in r and "post" not in r:
+        sys.exit("予約に失敗: " + r["message"])
+    return r["post"]
+
+def main():
+    if not KEY:
+        sys.exit("BUFFER_API_KEY が設定されていません")
+    mode = sys.argv[1]
+    data = json.load(open("data.json", encoding="utf-8"))
+    D = data["D"]
+    flags = json.load(open("flags2.json", encoding="utf-8"))
+    log = json.load(open(LOG, encoding="utf-8")) if os.path.exists(LOG) else {}
+    ch = x_channel()
+    now = datetime.datetime.now(JST)
+    if mode == "test":
+        d = sorted(D, key=lambda x: -x.get("no", 0))[0]
+        t = text_for(d, flags)
+        print(t, "\n文字数(X換算):", wlen(t) - len(f"{SITE}/{d['id']}.html") + 23)
+        p = create(ch, t, f"{SITE}/{d['id']}.jpg", draft=True)
+        print("下書きを作成しました:", p["id"])
+        return
+    today = now.strftime("%Y-%m-%d")
+    done_today = sum(1 for v in log.values() if v == today)
+    cand = [d for d in sorted(D, key=lambda x: x.get("no", 0)) if d.get("ad") == today and d["id"] not in log]
+    room = MAX_PER_DAY - done_today
+    cand = cand[:max(0, room)]
+    if not cand:
+        print("今日予約する料理はありません(済み", done_today, "件)")
+        return
+    start = now.replace(hour=7, minute=0, second=0, microsecond=0)
+    slots = [start + datetime.timedelta(minutes=90 * (i + done_today)) for i in range(len(cand))]
+    earliest = now + datetime.timedelta(minutes=10)
+    if slots[0] < earliest:
+        shift = earliest - slots[0]
+        slots = [s + shift for s in slots]
+    for d, s in zip(cand, slots):
+        due = s.astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+        p = create(ch, text_for(d, flags), f"{SITE}/{d['id']}.jpg", due=due)
+        log[d["id"]] = today
+        json.dump(log, open(LOG, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+        print("予約:", d["n"], s.strftime("%H:%M"), p["id"])
+
+main()

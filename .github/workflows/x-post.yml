@@ -1,0 +1,41 @@
+name: Xへ予約投稿(Buffer)
+
+on:
+  workflow_run:
+    workflows: ["さくらへ公開"]
+    types: [completed]
+  schedule:
+    - cron: "30 21 * * *"   # 日本時間 6:30(念のための予備)
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: test(下書きで確認)または daily
+        required: true
+        default: test
+
+concurrency:
+  group: x-post
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  post:
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: 予約する
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python3 tools/buffer_post.py ${{ github.event.inputs.mode || 'daily' }}
+      - name: 記録を保存
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add x_posted.json
+          git commit -m "X予約の記録を更新" || exit 0
+          git pull --rebase -q origin main && git push -q origin HEAD:main
