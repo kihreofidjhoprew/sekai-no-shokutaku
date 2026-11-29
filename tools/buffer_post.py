@@ -110,6 +110,17 @@ def main():
         p = create(ch, t, f"{SITE}/{d['id']}.jpg", draft=True)
         print("下書きを作成しました:", p["id"])
         return
+    if mode == "trial":
+        ids = sys.argv[2].split(",")
+        for k, i in enumerate(ids):
+            d = next(x for x in D if x["id"] == i)
+            s = now + datetime.timedelta(minutes=5 + 10 * k)
+            due = s.astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+            p = create(ch, text_for(d, flags), f"{SITE}/{d['id']}.jpg", due=due)
+            log[i] = "trial-" + now.strftime("%Y-%m-%d")
+            print("予約:", d["n"], s.strftime("%H:%M"), p["id"])
+        json.dump(log, open(LOG, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+        return
     today = now.strftime("%Y-%m-%d")
     done_today = sum(1 for v in log.values() if v == today)
     cand = [d for d in sorted(D, key=lambda x: x.get("no", 0)) if d.get("ad") == today and d["id"] not in log]
