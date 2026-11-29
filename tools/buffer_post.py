@@ -125,6 +125,21 @@ def main():
                 if want is None or n["id"] in want:
                     print(st, n["id"], n["text"].split("\n")[0][:40])
         return
+    if mode == "custom":  # custom id1,id2,... HH:MM 間隔(分)
+        ids = sys.argv[2].split(",")
+        hh, mm = map(int, sys.argv[3].split(":")); step = int(sys.argv[4])
+        start = now.replace(hour=hh, minute=mm, second=0, microsecond=0)
+        if start < now + datetime.timedelta(minutes=5):
+            start = now + datetime.timedelta(minutes=5)
+        for k, i in enumerate(ids):
+            d = next(x for x in D if x["id"] == i)
+            s = start + datetime.timedelta(minutes=step * k)
+            due = s.astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+            p = create(ch, text_for(d, flags), f"{SITE}/{d['id']}.jpg", due=due)
+            log[i] = "custom-" + now.strftime("%Y-%m-%d")
+            json.dump(log, open(LOG, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+            print("予約:", d["n"], s.strftime("%H:%M"), p["id"])
+        return
     if mode == "trial":
         ids = sys.argv[2].split(",")
         for k, i in enumerate(ids):

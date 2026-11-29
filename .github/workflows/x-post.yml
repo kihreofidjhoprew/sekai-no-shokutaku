@@ -16,6 +16,10 @@ on:
         description: testで使う料理のid(空なら最新)
         required: false
         default: ""
+      args:
+        description: customの開始時刻と間隔(例 18:00 30)
+        required: false
+        default: ""
 
 concurrency:
   group: x-post
@@ -35,7 +39,7 @@ jobs:
       - name: 予約する
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
-        run: python3 tools/buffer_post.py ${{ github.event.inputs.mode || 'daily' }} ${{ github.event.inputs.dish }}
+        run: python3 tools/buffer_post.py ${{ github.event.inputs.mode || 'daily' }} ${{ github.event.inputs.dish }} ${{ github.event.inputs.args }}
       - name: 記録を保存
         run: |
           git config user.name "github-actions"
