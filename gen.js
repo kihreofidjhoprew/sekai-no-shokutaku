@@ -269,6 +269,7 @@ R('.steps{','.gl{font-size:12px;padding:1px 8px;border-radius:999px;border:1px s
 const CATS=['スパイス・ハーブ','唐辛子','調味料・ソース','乳製品・油脂','穀物・豆・粉','野菜・果物・木の実','肉・魚・加工品','パン・その他'];
 const use=Object.fromEntries(GL.map(g=>[g.id,D.filter(d=>d.ing.some(x=>Array.isArray(x)&&g.m.some(m=>x[0].includes(m))))]));
 const card=g=>{const im=GLI[g.id];return`<article class="gcard" id="g-${g.id}" data-c="${esc(g.c)}" data-t="${esc([g.n,g.o,g.d,g.j,...use[g.id].map(d=>d.n)].join(' ').toLowerCase())}"><div class="gtop">${im?`<img class="gimg" src="${DU('gl/'+g.id+'.jpg')}" alt="${esc(g.n)}の写真" width="480" height="480" loading="lazy">`:''}<div class="gti"><div class="gh"><h2>${esc(g.n)}</h2><span class="tag">${esc(g.c)}</span></div><p class="orig">${esc(g.o)}</p></div></div><p>${esc(g.d)}</p><div class="jp"><b>日本での入手・代用</b><p>${esc(g.j)}</p></div><div class="uses"><b>使う料理</b>${use[g.id].map(d=>`<a href="dishes/${d.id}.html">${flagH(d.id,'')}${esc(d.n)}</a>`).join('')}</div>${im?`<p class="gcr">写真:${esc(im.art||'作者不明')} / ${licH(im.lic)} / <a href="${fileUrl(im.f)}">Wikimedia Commons</a>(切り抜き)</p>`:''}</article>`};
+const GLJS=fs.readFileSync(path.join(__dirname,'glossary.inc.js'),'utf8').replace('__GC__',JSON.stringify(CATS.map(c=>{const gs=GL.filter(g=>g.c===c).sort((a,b)=>a.n.localeCompare(b.n,'ja'));const ig=gs.find(g=>GLI[g.id]);return[c,ig?DU('gl/'+ig.id+'.jpg'):'',gs.map(g=>[g.id,g.n])]}).filter(x=>x[2].length)).replace(/</g,'\\u003c'));
 const ttl2=`食材・スパイス辞典|世界の料理に出てくる${GL.length}の食材 - ${SITE}`;
 const dsc2='ベルベレ、ラス・エル・ハヌート、ケチャップマニス、ガランガル、ジャミードなど、世界の料理に出てくる珍しい食材とスパイスを解説。日本での入手方法や代用品、使う料理もまとめています。';
 const glLd={'@context':'https://schema.org','@type':'DefinedTermSet',name:'食材・スパイス辞典',inLanguage:'ja',hasDefinedTerm:GL.map(g=>({'@type':'DefinedTerm',name:g.n,alternateName:g.o,description:g.d}))};
@@ -285,6 +286,8 @@ ${jsonld(glLd)}
 .ghero{padding:28px 0 8px}.ghero h1{font-size:clamp(32px,5vw,48px);margin:0 0 10px}
 .tools{padding:12px 0;border-bottom:1px solid var(--line);margin-bottom:20px}
 .tools input{width:100%;max-width:520px;height:48px;border-radius:999px;border:2px solid var(--line);padding:0 20px;font:inherit;font-size:16px;background:var(--card);color:var(--ink)}
+${fs.readFileSync(path.join(__dirname,'nav.inc.css'),'utf8')}
+.side{position:static;max-height:none;overflow:visible}.gsec{margin-bottom:28px}.gmain .ggrid{grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr))}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.chips button{min-height:40px;padding:0 14px;border-radius:999px;border:2px solid var(--line);background:transparent;color:inherit;font:inherit;font-size:14px;cursor:pointer}.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .idx{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:14px;margin:0 0 24px}.idx a{color:var(--mute)}
 .ggrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(340px,100%),1fr));gap:18px}
@@ -302,24 +305,21 @@ ${jsonld(glLd)}
 <header><div class="wrap"><a class="logo" href="index.html">${SITE}</a><nav><a href="index.html#list">料理一覧</a><a href="glossary.html">食材・スパイス辞典</a></nav></div></header>
 <main class="wrap">
 <div class="ghero"><h1>食材・スパイス辞典</h1><p>レシピに出てくる、日本ではなじみの薄い食材やスパイス${GL.length}種を解説しています。どんな味や香りか、日本ではどこで手に入るか、手に入らないときに何で代用するか、そしてどの料理に使うかがわかります。</p></div>
-<div class="tools"><input id="q" type="search" placeholder="食材名・料理名・国名で探す(例:唐辛子、モロッコ)" aria-label="食材を検索"><div class="chips" id="chips"><button type="button" data-c="" aria-pressed="true">すべて</button>${CATS.map(c=>`<button type="button" data-c="${c}" aria-pressed="false">${c}</button>`).join('')}</div></div>
+<div class="tools"><input id="q" type="search" placeholder="食材名・料理名・国名で探す(例:唐辛子、モロッコ)" aria-label="食材を検索"></div>
+<div class="lay"><aside class="side"><div class="tabs" id="gtabs" role="navigation" aria-label="分類から探す"></div></aside><div class="gmain" id="gmain">
+<p class="achips" id="gcrumb"></p>
 ${CATS.map(c=>{const gs=GL.filter(g=>g.c===c);return gs.length?`<section class="gsec" data-c="${c}"><h2 style="font-size:clamp(24px,3vw,30px);margin:8px 0 14px">${c}</h2><div class="ggrid">${gs.map(card).join('')}</div></section>`:''}).join('')}
 <p class="none" id="none" hidden>該当する食材が見つかりませんでした。</p>
+</div></div>
 <dialog id="zoom" aria-label="写真の拡大表示"><button type="button" class="zx" aria-label="閉じる">×</button><img id="zimg" alt=""><p id="zcap"></p></dialog>
 <p class="note">解説は、各料理のレシピに合わせて独自にまとめたものです。入手先は時期や地域によって変わります。</p>
 </main>
 <footer><div class="wrap"><a href="index.html">${SITE}</a> | <a href="credits.html">画像の著作権表示</a></div></footer>
 <script>
 {
-const q=document.getElementById('q'),chips=document.getElementById('chips');let cat='';
-function f(){const t=q.value.trim().toLowerCase();let n=0;
- document.querySelectorAll('.gcard').forEach(c=>{const ok=(!cat||c.dataset.c===cat)&&(!t||c.dataset.t.includes(t));c.hidden=!ok;if(ok)n++});
- document.querySelectorAll('.gsec').forEach(s=>{s.hidden=![...s.querySelectorAll('.gcard')].some(c=>!c.hidden)});
- document.getElementById('none').hidden=n>0;}
-q.addEventListener('input',f);
+${GLJS}
 const z=document.getElementById('zoom'),zi=document.getElementById('zimg'),zc=document.getElementById('zcap');
 document.addEventListener('click',e=>{const im=e.target.closest('.gimg');if(im){const card=im.closest('.gcard');zi.src=im.src;zi.alt=im.alt;const cr=card.querySelector('.gcr');zc.innerHTML='<b>'+card.querySelector('h2').textContent+'</b>'+(cr?'<small>'+cr.innerHTML+'</small>':'');z.showModal();return}if(e.target===z||e.target.closest('.zx'))z.close()});
-chips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cat=b.dataset.c;chips.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));f()});
 }
 </script>
 </body></html>`;
