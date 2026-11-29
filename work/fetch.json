@@ -1,8 +1,248 @@
 [
  {
-  "out": "img/inl/moulesfrites-2.jpg",
-  "f": "Student_meal_in_belgium.jpg",
+  "out": "img/chilicrab.jpg",
+  "f": "Chilli_crab-01.jpg",
+  "lic": "CC BY-SA 2.0",
+  "art": "Dekcuf"
+ },
+ {
+  "out": "img/hist/chilicrab.jpg",
+  "f": "Singapore_Marina-Bay-at-night-01.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "CEphoto, Uwe Aranas"
+ },
+ {
+  "out": "img/inl/chilicrab-1.jpg",
+  "f": "Singapore-Hawker_Centre-1973-74-WUS08221.jpg",
   "lic": "CC BY-SA 4.0",
-  "art": ".Anja."
+  "art": "Rainer Halama"
+ },
+ {
+  "out": "img/inl/chilicrab-2.jpg",
+  "f": "Mud_crab_2.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "Vengolis"
+ },
+ {
+  "out": "img/banhxeo.jpg",
+  "f": "Bánh_xèo_(15826153307).jpg",
+  "lic": "CC BY-SA 2.0",
+  "art": "pelican from Tokyo, Japan"
+ },
+ {
+  "out": "img/hist/banhxeo.jpg",
+  "f": "Can_Tho,_Vietnam,_Floating_Market,_Boats.jpg",
+  "lic": "CC BY 4.0",
+  "art": "Vyacheslav Argenberg"
+ },
+ {
+  "out": "img/inl/banhxeo-1.jpg",
+  "f": "Ho_Chi_Minh_City,_Nguyen_Hue_Street,_2020-01_CN-02.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Steffen Schmitz (more photos)"
+ },
+ {
+  "out": "img/inl/banhxeo-2.jpg",
+  "f": "ဖက်ဖယ်ပင်.jpg",
+  "lic": "CC0",
+  "art": "စာကလေး SarKaLay"
+ },
+ {
+  "out": "img/lahmacun.jpg",
+  "f": "Lahmacun.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "No machine-readable author provided. Rainer Zenz assumed (based on copyright claims)."
+ },
+ {
+  "out": "img/hist/lahmacun.jpg",
+  "f": "Şanlıurfa_skyline.jpg",
+  "lic": "CC BY-SA 2.0",
+  "art": "Damien Halleux Radermecker"
+ },
+ {
+  "out": "img/inl/lahmacun-1.jpg",
+  "f": "Şanlıurfa_Fırat_Nehri_Üstünde.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "BoraPhotoVerse"
+ },
+ {
+  "out": "img/inl/lahmacun-2.jpg",
+  "f": "Detail_of_Door_in_Old_City_-_Gaziantep_(Antep)_-_Turkey_(5768978976)_(2).jpg",
+  "lic": "CC BY-SA 2.0",
+  "art": "Adam Jones from Kelowna, BC, Canada"
+ },
+ {
+  "out": "img/qurutob.jpg",
+  "f": "Tajik_qurutob_with_meat.png",
+  "lic": "CC0",
+  "art": "Zosya95"
+ },
+ {
+  "out": "img/hist/qurutob.jpg",
+  "f": "Pamir_Mountains,_Lake_Yashikul_viewed_from_the_south_(August_2017).jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Kondephy"
+ },
+ {
+  "out": "img/inl/qurutob-1.jpg",
+  "f": "Qurut_(WLF).jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Sinchalak Musulmon"
+ },
+ {
+  "out": "img/inl/qurutob-2.jpg",
+  "f": "Avenues_in_Dushanbe_12.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Шухрат Саъдиев"
+ },
+ {
+  "out": "img/flags/tj.png",
+  "f": "Flag_of_Tajikistan.svg",
+  "lic": "Public domain",
+  "art": "Unknown authorUnknown author"
+ },
+ {
+  "out": "img/tortilla.jpg",
+  "f": "Tortilla_Española.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Juan Emilio Prades Bel"
+ },
+ {
+  "out": "img/hist/tortilla.jpg",
+  "f": "Plaza_Mayor_de_Madrid_-_01.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "Carlos Delgado"
+ },
+ {
+  "out": "img/inl/tortilla-1.jpg",
+  "f": "Aberásturi_-_Planta_de_patata_01.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Basotxerri"
+ },
+ {
+  "out": "img/inl/tortilla-2.jpg",
+  "f": "(_Tapas_in_Spain,_Madrid_).jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "David Adam Kess"
+ },
+ {
+  "out": "img/msemen.jpg",
+  "f": "Rghaif_(detalle).jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "Tamorlan"
+ },
+ {
+  "out": "img/hist/msemen.jpg",
+  "f": "Medina_of_Fes,_Marocco.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Petar Milošević"
+ },
+ {
+  "out": "img/inl/msemen-1.jpg",
+  "f": "Jemaa_el-Fnaa_Marrakech_at_sunset.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Herokk"
+ },
+ {
+  "out": "img/inl/msemen-2.jpg",
+  "f": "Mint_tea,_Marrakesh.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Adam Harangozó"
+ },
+ {
+  "out": "img/buffalowings.jpg",
+  "f": "Buffalo_Wings_(6676460575).jpg",
+  "lic": "CC BY 2.0",
+  "art": "Charli Lopez from Rochester, USA"
+ },
+ {
+  "out": "img/hist/buffalowings.jpg",
+  "f": "Autumnal_skyline_view_from_Erie_Basin_Marina,_Buffalo,_New_York,_October_2012.jpg",
+  "lic": "CC BY 2.0",
+  "art": "Reading Tom from Reading, UK"
+ },
+ {
+  "out": "img/inl/buffalowings-1.jpg",
+  "f": "3Falls_Niagara.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "Saffron Blaze"
+ },
+ {
+  "out": "img/inl/buffalowings-2.jpg",
+  "f": "Hot_sauce_shelves_in_Rouses_Market,_New_Orleans_January_2025.jpg",
+  "lic": "CC BY-SA 2.0",
+  "art": "pelican"
+ },
+ {
+  "out": "img/chilesennogada.jpg",
+  "f": "Chiles_en_Nogada_estilo_Orizaba_01.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Isaacvp"
+ },
+ {
+  "out": "img/hist/chilesennogada.jpg",
+  "f": "Catedral_de_Puebla_-_amaneciendo.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Juan Carlos Fonseca Mata"
+ },
+ {
+  "out": "img/inl/chilesennogada-1.jpg",
+  "f": "Talavera_in_Puebla.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "ROberto Carlos Román Don"
+ },
+ {
+  "out": "img/inl/chilesennogada-2.jpg",
+  "f": "Pomegranate_(opened).jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Ivar Leidus"
+ },
+ {
+  "out": "img/moqueca.jpg",
+  "f": "Moqueca.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "BR"
+ },
+ {
+  "out": "img/hist/moqueca.jpg",
+  "f": "Largo_do_Pelourinho_Salvador_2019-9754_(cropped).jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Paul R. Burley"
+ },
+ {
+  "out": "img/inl/moqueca-1.jpg",
+  "f": "Dendê_oil.jpg",
+  "lic": "CC BY 4.0",
+  "art": "Jberkel"
+ },
+ {
+  "out": "img/inl/moqueca-2.jpg",
+  "f": "Praia_do_Flamengo,_Salvador_-_Rafael_Defavari.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Rafael Defavari"
+ },
+ {
+  "out": "img/whitebait.jpg",
+  "f": "Whitebait_Fritter.JPG",
+  "lic": "Public domain",
+  "art": "Inanga at English Wikipedia"
+ },
+ {
+  "out": "img/hist/whitebait.jpg",
+  "f": "Hokitika_River_in_Hokitika,_West_Coast,_New_Zealand.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Michal Klajban"
+ },
+ {
+  "out": "img/inl/whitebait-1.jpg",
+  "f": "Ōkārito_+_Whitebaiting_•_Nimmo_•_MRD_13.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Stewart Nimmo"
+ },
+ {
+  "out": "img/inl/whitebait-2.jpg",
+  "f": "Ōkārito_+_Whitebaiting_•_Nimmo_•_MRD_17.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Stewart Nimmo"
  }
 ]
