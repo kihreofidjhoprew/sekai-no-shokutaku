@@ -1,1 +1,317 @@
-[{"f":"Flag_of_Japan.svg","out":"img/flags/jp.png","mode":"flag"}]
+[
+ {
+  "f": "Smoked_Brisket_with_smoke_ring.jpg",
+  "out": "img/brisket.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Black's_Barbecue,_Lockhart,_Texas.jpg",
+  "out": "img/hist/brisket.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Briskets_and_ribs_at_Black's_Barbecue.jpg",
+  "out": "img/inl/brisket-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Smoked_brisket,_white_bread,_horseradish,_slaw,_(15452301364).jpg",
+  "out": "img/inl/brisket-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Butter_tarts_on_cutting_board(8293490785).jpg",
+  "out": "img/buttertart.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Kawartha_(9775488365).jpg",
+  "out": "img/hist/buttertart.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Maple_syrup_from_Canada_(4173693000).jpg",
+  "out": "img/inl/buttertart-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Butter_tarts_it's_a_Canadian_thing._(47104703864).jpg",
+  "out": "img/inl/buttertart-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "570935_testo_somsa_samsa_eda_uzbekistan_myaso_10086x7097_www.GdeFon.ru_.jpg",
+  "out": "img/samsa.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Chorsu_Bazaar_in_Tashkent.jpg",
+  "out": "img/hist/samsa.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Самарканд._Площадь-Регистан.jpg",
+  "out": "img/inl/samsa-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Samsa_of_Khiva.jpg",
+  "out": "img/inl/samsa-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Mofongo_de_chicharrón_de_cerdo.jpg",
+  "out": "img/mofongo.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Old_San_Juan_-_Calle_San_Justo.jpg",
+  "out": "img/hist/mofongo.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Green_Plantains_(Unsplash).jpg",
+  "out": "img/inl/mofongo-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Food_Mofongo_Camarones.JPG",
+  "out": "img/inl/mofongo-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Flag_of_Puerto_Rico.svg",
+  "out": "img/flags/pr.png",
+  "mode": "flag"
+ },
+ {
+  "f": "Salteñas_(Plaza_Mayor)-2011-01.JPG",
+  "out": "img/saltena.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "La_Paz-center.jpg",
+  "out": "img/hist/saltena.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Salteñas_in_Urbarí_-_Santa_Cruz_de_la_Sierra,_Bolivia.jpg",
+  "out": "img/inl/saltena-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Salteña_interior.jpg",
+  "out": "img/inl/saltena-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Flag_of_Bolivia.svg",
+  "out": "img/flags/bo.png",
+  "mode": "flag"
+ },
+ {
+  "f": "Masgouf.jpg",
+  "out": "img/masgouf.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "من_حدائق_كورنيش_ابو_نواس_....jpg",
+  "out": "img/hist/masgouf.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Tigris_in_Baghdad_1958_04.jpg",
+  "out": "img/inl/masgouf-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Masgouf,_an_Iraqi_tradition_-_Flickr_-_Al_Jazeera_English.jpg",
+  "out": "img/inl/masgouf-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Flag_of_Iraq.svg",
+  "out": "img/flags/iq.png",
+  "mode": "flag"
+ },
+ {
+  "f": "Rolex_wrap.jpg",
+  "out": "img/rolex.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Uganda_-_Kampala_street_scene.jpg",
+  "out": "img/hist/rolex.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Chapati_2025.jpg",
+  "out": "img/inl/rolex-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Pouring_the_rolex_egg_on_the_frying_pan.jpg",
+  "out": "img/inl/rolex-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Flag_of_Uganda.svg",
+  "out": "img/flags/ug.png",
+  "mode": "flag"
+ },
+ {
+  "f": "Larb_Nua_(5329148295).jpg",
+  "out": "img/larb.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "View_of_Mount_Phou_Si_and_Mekong_bank_at_sunset_seen_from_Wat_Chomphet_in_Luang_Prabang_Laos.jpg",
+  "out": "img/hist/larb.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Steaming_rice.jpg",
+  "out": "img/inl/larb-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Tray_with_food_in_Laos.jpg",
+  "out": "img/inl/larb-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Flag_of_Laos.svg",
+  "out": "img/flags/la.png",
+  "mode": "flag"
+ },
+ {
+  "f": "Restaurace_Pod_kaštanem,_Hory,_Czech_Republic_June_2022_-_Svíčková_na_smetaně.jpg",
+  "out": "img/svickova.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Prague_Old_Town_Square,_Czech_Republic_-_Oct_2010.jpg",
+  "out": "img/hist/svickova.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Svíčková_omáčka_-_mixování_zeleniny_tyčákem_18.jpg",
+  "out": "img/inl/svickova-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Svíčková_omáčka_20240810_120242.jpg",
+  "out": "img/inl/svickova-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Flag_of_the_Czech_Republic.svg",
+  "out": "img/flags/cz.png",
+  "mode": "flag"
+ },
+ {
+  "f": "Хан_Буз_001.jpg",
+  "out": "img/buuz.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Mongolian_lunar_new_year_festival,_in_Tsukuba_9.jpg",
+  "out": "img/hist/buuz.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.3
+ },
+ {
+  "f": "Mongolian_Ger.jpg",
+  "out": "img/inl/buuz-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "MongolianBuuz.JPG",
+  "out": "img/inl/buuz-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Flag_of_Mongolia.svg",
+  "out": "img/flags/mn.png",
+  "mode": "flag"
+ }
+]
