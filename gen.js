@@ -10,8 +10,8 @@ const spice=s=>s?`<span class="pep" role="img" aria-label="辛さ${s}">${'🌶�
 const tox=d=>d.p?`<span class="tox" role="img" aria-label="毒あり" title="毒あり・下ごしらえに注意">☠️</span>`:'';
 const MAN=new Set(fs.existsSync(path.join(__dirname,'imgs.json'))?JSON.parse(fs.readFileSync(path.join(__dirname,'imgs.json'),'utf8')):[]);
 const SLK=JSON.parse(fs.readFileSync(path.join(__dirname,'slides.json'),'utf8'));
-const GTAG='<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-54NBNXKR"></script>\n<script>\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag(\'js\', new Date());\n</script>';
-{const _w0=fs.writeFileSync;fs.writeFileSync=(f,c,...a)=>_w0(f,(typeof c==='string'&&String(f).endsWith('.html')&&!c.includes('GTM-54NBNXKR'))?c.replace(/<head>/i,m=>m+'\n'+GTAG):c,...a)}
+const GTAG='<script async src="https://www.googletagmanager.com/gtag/js?id=G-5ZT4GEY1HC"></script>\n<script>\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag(\'js\', new Date());\n  gtag(\'config\', \'G-5ZT4GEY1HC\');\n</script>';
+{const _w0=fs.writeFileSync;fs.writeFileSync=(f,c,...a)=>_w0(f,(typeof c==='string'&&String(f).endsWith('.html')&&!c.includes('G-5ZT4GEY1HC'))?c.replace(/<head>/i,m=>m+'\n'+GTAG):c,...a)}
 const IMGREF=process.argv[3]?true:false;
 if(IMGREF){const _w=fs.writeFileSync;fs.writeFileSync=(f,c,...a)=>_w(f,typeof c==='string'?(P=>c.split('\u0001IMG/').join(P).split('\\u0001IMG/').join(P))(String(f).includes(path.sep+'dishes'+path.sep)?'../img/':'img/'):c,...a)}
 const _DU={};const DU=(p)=>IMGREF?'\u0001IMG/'+p:_DU[p]||(_DU[p]=`data:${p.endsWith('.png')?'image/png':'image/jpeg'};base64,`+fs.readFileSync(path.join(__dirname,'img',p)).toString('base64'));
