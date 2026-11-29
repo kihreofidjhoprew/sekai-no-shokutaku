@@ -1,290 +1,905 @@
 [
  {
-  "f": "Fugu_sashimi_(32738795990).jpg",
-  "out": "img/tessa.jpg",
+  "f": "Moroccan_Pastilla.jpg",
+  "out": "img/bastilla.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Shimonoseki_20080503_114546.jpg",
-  "out": "img/hist/tessa.jpg",
+  "f": "Medina_of_Fes,_Marocco.jpg",
+  "out": "img/hist/bastilla.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Takifugu_rubripes_Kaikyokan1.jpg",
-  "out": "img/inl/tessa-1.jpg",
+  "f": "Medina_of_Fez_062023_146.jpg",
+  "out": "img/inl/bastilla-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Blowfish_restaurant_by_hkxforce_in_Osaka.jpg",
-  "out": "img/inl/tessa-2.jpg",
+  "f": "Pastilla_au_poulet.jpg",
+  "out": "img/inl/bastilla-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Flag_of_Japan.svg",
-  "out": "img/flags/jp.png",
+  "f": "Brik_tunisien,_mai_2020.jpg",
+  "out": "img/brik.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Sidi_Bou_Said,_Tunisia,_19_March_2018_DSC_8004.jpg",
+  "out": "img/hist/brik.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "ملسوقة.JPG",
+  "out": "img/inl/brik-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Door_Sidi_Bou_Said.jpg",
+  "out": "img/inl/brik-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Foul_Mohamed_Ahmed_-_foul.jpg",
+  "out": "img/fulmedames.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Khan_el-Khalili,_Cairo_Egypt_-_panoramio_(7).jpg",
+  "out": "img/hist/fulmedames.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Foul_Mdammis,_Tunisie.jpg",
+  "out": "img/inl/fulmedames-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Ful_medames.jpg",
+  "out": "img/inl/fulmedames-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Bazin.jpg",
+  "out": "img/bazeen.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "The_Clock_Tower_in_the_city_of_Tripoli,Libya.._and_the_minaret_of_Sidi_Hammouda_Mosque.jpg",
+  "out": "img/hist/bazeen.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Street_in_old_Tripoli_(5282720373).jpg",
+  "out": "img/inl/bazeen-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "بازين.jpg",
+  "out": "img/inl/bazeen-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Flag_of_Libya.svg",
+  "out": "img/flags/ly.png",
   "mode": "flag"
  },
  {
-  "f": "Pescado_con_aki.png",
-  "out": "img/ackee.jpg",
+  "f": "Harira_oranaise.png",
+  "out": "img/harira.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "A._Duperly_&_Sons_-_Jubilee_Market,_Orange_Street,_Kingston,_Jamaica_8433582139.jpg",
-  "out": "img/hist/ackee.jpg",
+  "f": "Jemaa_el-Fnaa_at_night.jpg",
+  "out": "img/hist/harira.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "2013.11-411-155_Akee,fruit(e-s),seed&aril_Bobo-Dioulasso,BF_sun10nov2013-1740h.jpg",
-  "out": "img/inl/ackee-1.jpg",
+  "f": "مائدة_افطار_رمضان.jpg",
+  "out": "img/inl/harira-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Ackee_001.jpg",
-  "out": "img/inl/ackee-2.jpg",
+  "f": "حريرة.jpg",
+  "out": "img/inl/harira-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "BrunaBrandao_Pato_no_Tucupi_Belem_PA_(26185651117).jpg",
-  "out": "img/tucupi.jpg",
+  "f": "الكسره.jpg",
+  "out": "img/kisra.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Belém_Ver-o-Peso_01.jpg",
-  "out": "img/hist/tucupi.jpg",
+  "f": "Faculty_of_Science_(University_of_Khartoum)_002.jpg",
+  "out": "img/hist/kisra.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "TUCUPI_-_panoramio.jpg",
-  "out": "img/inl/tucupi-1.jpg",
+  "f": "Tepelná_úprava_jídla_(Súdán)_001.jpg",
+  "out": "img/inl/kisra-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Acmella_oleracea_kz08.jpg",
-  "out": "img/inl/tucupi-2.jpg",
+  "f": "صينة_غداء_سوداني.jpg",
+  "out": "img/inl/kisra-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Rajma_Chawal_by_Rama_Bhave.jpg",
-  "out": "img/rajma.jpg",
-  "mode": "square",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Fruit_Market,_Jammu,_ca.1875-ca.1940_(imp-cswc-GB-237-CSWC47-LS10-021).jpg",
-  "out": "img/hist/rajma.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Red_kidney_beans_2024-11-27.jpg",
-  "out": "img/inl/rajma-1.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Rajma_Chawal,_from_India.jpg",
-  "out": "img/inl/rajma-2.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Gosari.jpg",
-  "out": "img/gosari.jpg",
-  "mode": "square",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Fiddlehead_Fern_(curled-up_young_bracken_fern)_-_geograph.org.uk_-_6504729.jpg",
-  "out": "img/hist/gosari.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Mild_bracken.jpg",
-  "out": "img/inl/gosari-1.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Sanchae-bibim-bap.jpg",
-  "out": "img/inl/gosari-2.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Crumble_mit_Vanillesauce.jpg",
-  "out": "img/rhubarbcrumble.jpg",
-  "mode": "square",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Wakefield_Cathedral_-_5534865109.jpg",
-  "out": "img/hist/rhubarbcrumble.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Rheum_rhabarbarum.2006-04-27.uellue.jpg",
-  "out": "img/inl/rhubarbcrumble-1.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Dinner_at_the_Greenbank_Hotel,_Falmouth,_Cornwall_-_Rhubarb_and_Apple_Crumble_with_custard_(42643631792).jpg",
-  "out": "img/inl/rhubarbcrumble-2.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Poularde_aux_morilles_002.JPG",
-  "out": "img/morilles.jpg",
-  "mode": "square",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "France_-_Village_du_Jura_(27669397052).jpg",
-  "out": "img/hist/morilles.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "2026-04-05_Z5-4020E_Achim-Lammerts_Morchella-esculenta.jpg",
-  "out": "img/inl/morilles-1.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Salon_de_l'agriculture_2011_-_Morilles_séchées_-_02.jpg",
-  "out": "img/inl/morilles-2.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Laing,_Bicolano_dish.jpg",
-  "out": "img/laing.jpg",
-  "mode": "square",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Daraga_Church_and_Mayon_Volcano_(Nov_2022).jpg",
-  "out": "img/hist/laing.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Tanaman_Daun_Talas_(Taro_Leaves).jpg",
-  "out": "img/inl/laing-1.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "9129Processing_and_cooking_of_coconut_healing_oil_in_the_Philippines_01.jpg",
-  "out": "img/inl/laing-2.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Lutefisk_Vines.JPG",
-  "out": "img/lutefisk.jpg",
-  "mode": "square",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Loaded_Drying_Racks_for_Stockfish_at_Henningsvær,_Lofoten,_Norway.jpg",
-  "out": "img/hist/lutefisk.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Norway-Lutefisk-01.jpg",
-  "out": "img/inl/lutefisk-1.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Sakrisøy_village_and_mountains_Lofoten_Norway.jpg",
-  "out": "img/inl/lutefisk-2.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Flag_of_Norway.svg",
-  "out": "img/flags/no.png",
+  "f": "Flag_of_Sudan.svg",
+  "out": "img/flags/sd.png",
   "mode": "flag"
  },
  {
-  "f": "Saka-saka_-_pounded_and_cooked_cassava_leaves.jpg",
-  "out": "img/pondu.jpg",
+  "f": "Senegalese_Thieboudienne.JPG",
+  "out": "img/thieboudienne.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Kinshasa_Farmers'_Market.jpg",
-  "out": "img/hist/pondu.jpg",
+  "f": "Saint-Louis_-_Ile_sud_(1).JPG",
+  "out": "img/hist/thieboudienne.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Cassava_leaves_to_be_pounded_to_make_sombe.jpg",
-  "out": "img/inl/pondu-1.jpg",
+  "f": "Fishing_Fleet,_Saint_Louis,_Senegal.jpg",
+  "out": "img/inl/thieboudienne-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Sombe_-_boiled_pounded_cassava_leaves_01.jpg",
-  "out": "img/inl/pondu-2.jpg",
+  "f": "Partage_d'un_repas_de_Thiéboudienne_rouge_à_Ndiaganiao,_Sénégal.jpg",
+  "out": "img/inl/thieboudienne-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "African_Chicken_Peanut_Stew_(37673757141).jpg",
+  "out": "img/mafe.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Grand_Marché_-_Bamako,_MALI.jpg",
+  "out": "img/hist/mafe.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Food_sales_stand_in_Mali's_capital_Bamako.._(23965606197).jpg",
+  "out": "img/inl/mafe-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Bamako-Le_Marché_(AOF)_(1).jpg",
+  "out": "img/inl/mafe-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Flag_of_Mali.svg",
+  "out": "img/flags/ml.png",
+  "mode": "flag"
+ },
+ {
+  "f": "SuyavarietiesTX.JPG",
+  "out": "img/suya.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Aerial_view_of_Kano,_Nigeria_2.png",
+  "out": "img/hist/suya.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Yajin_Abakuru.jpg",
+  "out": "img/inl/suya-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Suya_preparation_for_grilling_1.jpg",
+  "out": "img/inl/suya-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "“Kelewele”_in_Ghana.jpg",
+  "out": "img/kelewele.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Makola_Market,_Accra.jpg",
+  "out": "img/hist/kelewele.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "A_ripe_plantain.jpg",
+  "out": "img/inl/kelewele-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Kelewele_and_chicken.jpg",
+  "out": "img/inl/kelewele-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Waakye101.jpg",
+  "out": "img/waakye.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "2007_Accra_Fast_Food_001.jpg",
+  "out": "img/hist/waakye.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Waakye_in_leaves.jpg",
+  "out": "img/inl/waakye-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Waakye,_egg,_spaghetti_and_shitor.jpg",
+  "out": "img/inl/waakye-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Attieke_and_chicken.jpg",
+  "out": "img/attieke.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Plateau_2010,_Abidjan.jpg",
+  "out": "img/hist/attieke.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Attiéké_2.jpg",
+  "out": "img/inl/attieke-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Attiéké_en_Côte_d'Ivoire_01.jpg",
+  "out": "img/inl/attieke-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Flag_of_Côte_d'Ivoire.svg",
+  "out": "img/flags/ci.png",
+  "mode": "flag"
+ },
+ {
+  "f": "Aloko.jpg",
+  "out": "img/alloco.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Grand_Bassam_-_Rue_de_France_(Collection_L._Meteyer,_a_Grand-Bassam).jpg",
+  "out": "img/hist/alloco.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Grand_Bassam_ap_004.jpg",
+  "out": "img/inl/alloco-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Alloco_(frites_de_bananes).jpg",
+  "out": "img/inl/alloco-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Cachupa_2.jpg",
+  "out": "img/cachupa.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Mindelo_(S_Vicente,_Cabo_Verde).JPG",
+  "out": "img/hist/cachupa.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "São_Filipe-Légumes_pour_cachupa_(1).jpg",
+  "out": "img/inl/cachupa-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Качупа_-_традиционално_јадење_од_Зеленортски_острови.jpg",
+  "out": "img/inl/cachupa-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Flag_of_Cape_Verde.svg",
+  "out": "img/flags/cv.png",
+  "mode": "flag"
+ },
+ {
+  "f": "Tô_de_sorgho.jpg",
+  "out": "img/to.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Ouagadougou_street_in_2004_2.jpg",
+  "out": "img/hist/to.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Un_champ_de_mil.jpg",
+  "out": "img/inl/to-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Préparation_du_tô.jpg",
+  "out": "img/inl/to-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Flag_of_Burkina_Faso.svg",
+  "out": "img/flags/bf.png",
+  "mode": "flag"
+ },
+ {
+  "f": "Poulet_DG.JPG",
+  "out": "img/pouletdg.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Lake_parcour_vita_douala_Cameroon.jpg",
+  "out": "img/hist/pouletdg.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Bayam_Sellam_woman_selling_green_banana_and_ripe_plantain.jpg",
+  "out": "img/inl/pouletdg-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Poulet_D.G_du_Chef_Alex_Bella_Ola.jpeg",
+  "out": "img/inl/pouletdg-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Haumania_liebrechtsiana_-_leaves_used_to_wrap_cassava_dough_for_chikwangue.jpg",
+  "out": "img/chikwangue.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Quartier_OCH.jpg",
+  "out": "img/hist/chikwangue.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Chikwangue_(_manioc_en_bâton).jpg",
+  "out": "img/inl/chikwangue-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Chikwangue_-_cooked_cassava,_showing_detail_of_popular_leaves_for_wrapping.jpg",
+  "out": "img/inl/chikwangue-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Flag_of_the_Republic_of_the_Congo.svg",
+  "out": "img/flags/cg.png",
+  "mode": "flag"
+ },
+ {
+  "f": "Nyama_choma_barbeque.jpg",
+  "out": "img/nyamachoma.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Buffalo_Nairobi_Skyline_Savannah_Kenya_May19_R1600769.jpg",
+  "out": "img/hist/nyamachoma.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Kachumbari.jpg",
+  "out": "img/inl/nyamachoma-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Nyama_choma_during_a_christmas_past_9.JPG",
+  "out": "img/inl/nyamachoma-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Andazi.jpg",
+  "out": "img/mandazi.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Mombasa_old_town_view.JPG",
+  "out": "img/hist/mandazi.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Mandazi_Production.JPG",
+  "out": "img/inl/mandazi-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Kenyan_chai.jpg",
+  "out": "img/inl/mandazi-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Flag_of_Tanzania.svg",
+  "out": "img/flags/tz.png",
+  "mode": "flag"
+ },
+ {
+  "f": "Matoke_and_Chicken.jpg",
+  "out": "img/matoke.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Matoke_transport.jpg",
+  "out": "img/hist/matoke.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "A_banana_plantation_in_Bushenyi_district_next_to_Bushenyi_to_Kasese_road_in_western_Uganda.jpg",
+  "out": "img/inl/matoke-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Matoke_in_Kamuli_market.jpg",
+  "out": "img/inl/matoke-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Tibs_1.jpg",
+  "out": "img/tibs.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Churchill_Avenue,_Addis_Ababa,_September_2022.jpg",
+  "out": "img/hist/tibs.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "BerbereRedPeppers.JPG",
+  "out": "img/inl/tibs-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Tibs_in_Yod_Abyssinia.jpg",
+  "out": "img/inl/tibs-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Zigni.jpg",
+  "out": "img/zigni.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Tour_of_Asmara_Cycling_race,_Asmara_Eritrea.jpg",
+  "out": "img/hist/zigni.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Market_of_Asmara_(1890s).jpg",
+  "out": "img/inl/zigni-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "A_formal_serving_of_wat_atop_injera_in_Brussels,_Belgium.jpg",
+  "out": "img/inl/zigni-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Flag_of_Eritrea.svg",
+  "out": "img/flags/er.png",
+  "mode": "flag"
+ },
+ {
+  "f": "Dholl_puri.jpg",
+  "out": "img/dhollpuri.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Chinatown_in_Port_Louis,_Mauritius_1960s.jpg",
+  "out": "img/hist/dhollpuri.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Goya_yellow_split_peas.jpg",
+  "out": "img/inl/dhollpuri-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "DSCN2542_2_(5580425381).jpg",
+  "out": "img/inl/dhollpuri-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Flag_of_Mauritius.svg",
+  "out": "img/flags/mu.png",
+  "mode": "flag"
+ },
+ {
+  "f": "Ravitoto.jpg",
+  "out": "img/ravitoto.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Lake_Anosy,_Central_Antananarivo,_Capital_of_Madagascar,_Photo_by_Sascha_Grabow.jpg",
+  "out": "img/hist/ravitoto.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Piétinage_(4990813646).jpg",
+  "out": "img/inl/ravitoto-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Saka-saka_-_cassava_leaves_in_mortar_and_pestle.jpg",
+  "out": "img/inl/ravitoto-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Boerewors_braai.jpg",
+  "out": "img/boerewors.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Cape_Town_(ZA),_Table_Mountain_--_2024_--_2794+96+98+2800+01.jpg",
+  "out": "img/hist/boerewors.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Engogo_braai_fire.jpg",
+  "out": "img/inl/boerewors-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Braai_Boerewors.JPG",
+  "out": "img/inl/boerewors-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Malva_pudding_1.jpg",
+  "out": "img/malva.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Stellenbosch-region.JPG",
+  "out": "img/hist/malva.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "-2020-11-14_Homemade_Apricot_Jam,_Trimingham.JPG",
+  "out": "img/inl/malva-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Malva_pudding_Nairobi.jpg",
+  "out": "img/inl/malva-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Sadza_and_Boora.jpg",
+  "out": "img/sadza.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Harare_movers_and_shakers.jpg",
+  "out": "img/hist/sadza.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "8._Effect_of_urine_on_maize_growth_(5622103690).jpg",
+  "out": "img/inl/sadza-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Goat_Offal.JPG",
+  "out": "img/inl/sadza-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Flag_of_Zimbabwe.svg",
+  "out": "img/flags/zw.png",
+  "mode": "flag"
+ },
+ {
+  "f": "Seswaa_meal.jpg",
+  "out": "img/seswaa.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Gaborone,_Botswana_High_Court.jpg",
+  "out": "img/hist/seswaa.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Cattle_in_side_the_kraal.jpg",
+  "out": "img/inl/seswaa-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Seswaa.jpg",
+  "out": "img/inl/seswaa-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Flag_of_Botswana.svg",
+  "out": "img/flags/bw.png",
+  "mode": "flag"
+ },
+ {
+  "f": "Kapana_Braai.jpg",
+  "out": "img/kapana.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Iglesia_de_Cristo,_Windhoek,_Namibia,_2018-08-04,_DD_02.jpg",
+  "out": "img/hist/kapana.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Kapana_cooking.jpg",
+  "out": "img/inl/kapana-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Chopping_tomatoes,_onions_and_green_peppers_for_kapana_salsa_sauce.jpg",
+  "out": "img/inl/kapana-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Flag_of_Namibia.svg",
+  "out": "img/flags/na.png",
+  "mode": "flag"
+ },
+ {
+  "f": "Chakalaka.jpg",
+  "out": "img/chakalaka.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Welcome_to_Soweto.jpg",
+  "out": "img/hist/chakalaka.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Chakalaka_vegetable.jpg",
+  "out": "img/inl/chakalaka-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Putu_pap_and_beans_with_chakalaka.JPG",
+  "out": "img/inl/chakalaka-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
