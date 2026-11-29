@@ -1,317 +1,287 @@
 [
  {
-  "f": "Smoked_Brisket_with_smoke_ring.jpg",
-  "out": "img/brisket.jpg",
+  "f": "Authentic_Mapo_Tofu.jpg",
+  "out": "img/mapotofu.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Black's_Barbecue,_Lockhart,_Texas.jpg",
-  "out": "img/hist/brisket.jpg",
+  "f": "Sichuan_Opera_(45898193155).jpg",
+  "out": "img/hist/mapotofu.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Briskets_and_ribs_at_Black's_Barbecue.jpg",
-  "out": "img/inl/brisket-1.jpg",
+  "f": "Sichuan_pepper,_including_husks,_seeds_and_stems.jpg",
+  "out": "img/inl/mapotofu-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Smoked_brisket,_white_bread,_horseradish,_slaw,_(15452301364).jpg",
-  "out": "img/inl/brisket-2.jpg",
+  "f": "HK_KTD_觀塘_Kwun_Tong_鱷魚恤中心_Crocodile_Center_shop_稻香茶居_Tao_Heung_Tea_House_Restaurant_醬料_sauce_October_2023_R12S_09.jpg",
+  "out": "img/inl/mapotofu-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Butter_tarts_on_cutting_board(8293490785).jpg",
-  "out": "img/buttertart.jpg",
+  "f": "Nakji-bokkeum.jpg",
+  "out": "img/nakjibokkeum.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Kawartha_(9775488365).jpg",
-  "out": "img/hist/buttertart.jpg",
+  "f": "Long_arm_octopus_(Octopus_minor).jpg",
+  "out": "img/hist/nakjibokkeum.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Maple_syrup_from_Canada_(4173693000).jpg",
-  "out": "img/inl/buttertart-1.jpg",
+  "f": "Yeongyang-gochu-garu.jpg",
+  "out": "img/inl/nakjibokkeum-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Butter_tarts_it's_a_Canadian_thing._(47104703864).jpg",
-  "out": "img/inl/buttertart-2.jpg",
+  "f": "Korean_cuisine-Bulgogi-Nakji_bokkeum.jpg",
+  "out": "img/inl/nakjibokkeum-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "570935_testo_somsa_samsa_eda_uzbekistan_myaso_10086x7097_www.GdeFon.ru_.jpg",
-  "out": "img/samsa.jpg",
+  "f": "ตำไทยไข่เค็ม_ส้มตำ_ตำถาด_Tumtaad_กระบี่_01.jpg",
+  "out": "img/somtam.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Chorsu_Bazaar_in_Tashkent.jpg",
-  "out": "img/hist/samsa.jpg",
+  "f": "Growing_rice_in_Kaset_Wisai,_Isan_-_panoramio.jpg",
+  "out": "img/hist/somtam.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Самарканд._Площадь-Регистан.jpg",
-  "out": "img/inl/samsa-1.jpg",
+  "f": "Shredded_papaya_(4707475314).jpg",
+  "out": "img/inl/somtam-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Samsa_of_Khiva.jpg",
-  "out": "img/inl/samsa-2.jpg",
+  "f": "Bird's_eye_chili.jpg",
+  "out": "img/inl/somtam-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Mofongo_de_chicharrón_de_cerdo.jpg",
-  "out": "img/mofongo.jpg",
+  "f": "Lamb_vindaloo_in_Helsinki.jpg",
+  "out": "img/vindaloo.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Old_San_Juan_-_Calle_San_Justo.jpg",
-  "out": "img/hist/mofongo.jpg",
+  "f": "Old_Goa,Church_of_Lady_of_Rosary.jpg",
+  "out": "img/hist/vindaloo.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Green_Plantains_(Unsplash).jpg",
-  "out": "img/inl/mofongo-1.jpg",
+  "f": "Drying_Guntur_Chilli.jpg",
+  "out": "img/inl/vindaloo-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Food_Mofongo_Camarones.JPG",
-  "out": "img/inl/mofongo-2.jpg",
+  "f": "Kuřecí_vindalú.jpg",
+  "out": "img/inl/vindaloo-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Flag_of_Puerto_Rico.svg",
-  "out": "img/flags/pr.png",
+  "f": "Buff_Ema_datshi_with_Thingmo.jpg",
+  "out": "img/emadatshi.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "View_of_central_Thimphu_2019-07-21.jpg",
+  "out": "img/hist/emadatshi.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Bhutanese-red-rice.jpg",
+  "out": "img/inl/emadatshi-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Paro_day_1-66_(8203402808).jpg",
+  "out": "img/inl/emadatshi-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Flag_of_Bhutan.svg",
+  "out": "img/flags/bt.png",
   "mode": "flag"
  },
  {
-  "f": "Salteñas_(Plaza_Mayor)-2011-01.JPG",
-  "out": "img/saltena.jpg",
+  "f": "Half-chicken_(dark_meat)_at_Hattie_B's_with_side_of_baked_beans_and_mac_&_cheese.jpg",
+  "out": "img/hotchicken.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "La_Paz-center.jpg",
-  "out": "img/hist/saltena.jpg",
+  "f": "Broadway_(Nashville)_lights.jpg",
+  "out": "img/hist/hotchicken.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Salteñas_in_Urbarí_-_Santa_Cruz_de_la_Sierra,_Bolivia.jpg",
-  "out": "img/inl/saltena-1.jpg",
+  "f": "A_Fat_Red_Cayenne_Pepper.jpg",
+  "out": "img/inl/hotchicken-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Salteña_interior.jpg",
-  "out": "img/inl/saltena-2.jpg",
+  "f": "Princes_hot_chicken.jpg",
+  "out": "img/inl/hotchicken-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Flag_of_Bolivia.svg",
-  "out": "img/flags/bo.png",
-  "mode": "flag"
- },
- {
-  "f": "Masgouf.jpg",
-  "out": "img/masgouf.jpg",
+  "f": "Aguachile_Verde.jpg",
+  "out": "img/aguachile.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "من_حدائق_كورنيش_ابو_نواس_....jpg",
-  "out": "img/hist/masgouf.jpg",
+  "f": "Mazatlán_Sinaloa_March_2021_-_Beautiful_Balconies.jpg",
+  "out": "img/hist/aguachile.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Tigris_in_Baghdad_1958_04.jpg",
-  "out": "img/inl/masgouf-1.jpg",
+  "f": "Starr_070730-7846_Capsicum_annuum.jpg",
+  "out": "img/inl/aguachile-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Masgouf,_an_Iraqi_tradition_-_Flickr_-_Al_Jazeera_English.jpg",
-  "out": "img/inl/masgouf-2.jpg",
+  "f": "Aguachile_-_Tulum_QR.jpg",
+  "out": "img/inl/aguachile-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Flag_of_Iraq.svg",
-  "out": "img/flags/iq.png",
-  "mode": "flag"
- },
- {
-  "f": "Rolex_wrap.jpg",
-  "out": "img/rolex.jpg",
+  "f": "\"rocoto\"_relleno.jpg",
+  "out": "img/rocoto.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Uganda_-_Kampala_street_scene.jpg",
-  "out": "img/hist/rolex.jpg",
+  "f": "Arequipa_-_Plaza_de_Armas_-_panoramio.jpg",
+  "out": "img/hist/rocoto.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Chapati_2025.jpg",
-  "out": "img/inl/rolex-1.jpg",
+  "f": "Capsicum_pubescens_(Rocoto).JPG",
+  "out": "img/inl/rocoto-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Pouring_the_rolex_egg_on_the_frying_pan.jpg",
-  "out": "img/inl/rolex-2.jpg",
+  "f": "Rocoto_relleno_(Lima).JPG",
+  "out": "img/inl/rocoto-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Flag_of_Uganda.svg",
-  "out": "img/flags/ug.png",
-  "mode": "flag"
- },
- {
-  "f": "Larb_Nua_(5329148295).jpg",
-  "out": "img/larb.jpg",
+  "f": "Goat_meat_pepper_soup_served_with_bread.jpg",
+  "out": "img/peppersoup.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "View_of_Mount_Phou_Si_and_Mekong_bank_at_sunset_seen_from_Wat_Chomphet_in_Luang_Prabang_Laos.jpg",
-  "out": "img/hist/larb.jpg",
+  "f": "Mushin_Market_in_Lagos_Nigeria.jpg",
+  "out": "img/hist/peppersoup.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Steaming_rice.jpg",
-  "out": "img/inl/larb-1.jpg",
+  "f": "Nigerian_Scotch_Bonnet_Pepper.jpg",
+  "out": "img/inl/peppersoup-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Tray_with_food_in_Laos.jpg",
-  "out": "img/inl/larb-2.jpg",
+  "f": "Catfish_pepper_soup_with_vegetables.jpg",
+  "out": "img/inl/peppersoup-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Flag_of_Laos.svg",
-  "out": "img/flags/la.png",
-  "mode": "flag"
- },
- {
-  "f": "Restaurace_Pod_kaštanem,_Hory,_Czech_Republic_June_2022_-_Svíčková_na_smetaně.jpg",
-  "out": "img/svickova.jpg",
+  "f": "Lablabi_لبلابي.jpg",
+  "out": "img/lablabi.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Prague_Old_Town_Square,_Czech_Republic_-_Oct_2010.jpg",
-  "out": "img/hist/svickova.jpg",
+  "f": "View_over_the_Medina_of_Tunis_02.jpg",
+  "out": "img/hist/lablabi.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Svíčková_omáčka_-_mixování_zeleniny_tyčákem_18.jpg",
-  "out": "img/inl/svickova-1.jpg",
+  "f": "Harissa_Sauce.JPG",
+  "out": "img/inl/lablabi-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Svíčková_omáčka_20240810_120242.jpg",
-  "out": "img/inl/svickova-2.jpg",
+  "f": "Lablabi_photo_5_لبلابي.jpg",
+  "out": "img/inl/lablabi-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
- },
- {
-  "f": "Flag_of_the_Czech_Republic.svg",
-  "out": "img/flags/cz.png",
-  "mode": "flag"
- },
- {
-  "f": "Хан_Буз_001.jpg",
-  "out": "img/buuz.jpg",
-  "mode": "square",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Mongolian_lunar_new_year_festival,_in_Tsukuba_9.jpg",
-  "out": "img/hist/buuz.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.3
- },
- {
-  "f": "Mongolian_Ger.jpg",
-  "out": "img/inl/buuz-1.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "MongolianBuuz.JPG",
-  "out": "img/inl/buuz-2.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Flag_of_Mongolia.svg",
-  "out": "img/flags/mn.png",
-  "mode": "flag"
  }
 ]
