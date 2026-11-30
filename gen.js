@@ -346,7 +346,7 @@ s=s.replace("tbl.innerHTML=pick.map(id=>`<img src=\"img/${id}.jpg\" alt=\"\">`).
 R('.after-hero{padding-top:calc(6% + 32px)}','.after-hero{padding-top:clamp(28px,4vw,56px)}');
 R('.after-hero{padding-top:calc(10% + 24px)}','.after-hero{padding-top:28px}');
 R('.hero{background:var(--red);color:#fff;padding-bottom:0;','.hero{background:var(--red);color:#fff;padding-bottom:clamp(20px,2.5vw,36px);');
-s=s.replace(/<p class="lead">[^<]*<\/p>/,'<p class="lead"><strong class="upd">毎日10皿ずつ追加更新中!</strong></p>');
+s=s.replace(/<p class="lead">[^<]*<\/p>/,'<p class="lead"><strong class="upd">毎日3〜5皿ずつ追加更新中!</strong></p>');
 s=s.replace('\n</footer>','\n  <div class="wrap"><p class="slcr" id="slcr"></p></div>\n</footer>');
 R('.steps{','.upd{display:inline-flex;align-items:center;gap:8px;background:var(--sun);color:#1c1410;padding:4px 14px 4px 6px;line-height:1.3;border-radius:999px;margin-bottom:8px;text-shadow:none;font-size:clamp(17px,2vw,22px);font-weight:900;letter-spacing:.04em;box-shadow:0 0 0 2px rgba(255,255,255,.3),0 4px 12px rgba(0,0,0,.22)}.upd::before{content:"NEW";background:#c8321f;color:#fff;font-size:.62em;font-weight:900;padding:2px 8px;border-radius:999px;letter-spacing:.08em;animation:updp 1.6s ease-in-out infinite}@keyframes updp{50%{transform:scale(1.12)}}@media(prefers-reduced-motion:reduce){.upd::before{animation:none}}footer .slcr{margin:16px 0 0;opacity:.7}\n.steps{');
 R('    </form>\n  </div>','    </form>\n    <p class="slcap" id="slcap"></p>\n  </div>');

@@ -1,4 +1,4 @@
-# 毎日10皿追加の手順(無人実行用)
+# 毎日3〜5皿追加の手順(無人実行用)
 
 このリポジトリ(kihreofidjhoprew/sekai-no-shokutaku)の `main` に push すると、GitHub Actions がサイトを組み立てて、さくらのサーバーへ自動で公開する(deploy.yml)。
 写真の検索・取得も GitHub Actions(commons.yml)で行う。ブラウザやユーザーの PC は使わない。
@@ -13,10 +13,12 @@ pip install --break-system-packages -q pillow 2>/dev/null || true
 gh auth status || true      # gh が使えることを確認(使えなければ中止して報告)
 ```
 
-## 1. 料理を10皿選ぶ
+## 1. 料理を5皿選ぶ(1日3〜5皿)
+- 1日に追加するのは3〜5皿。量より質を優先し、ふだんは5皿を目指す。写真がそろわない料理は差し替え、どうしても無理なら3皿以上で公開してよい(2皿以下なら公開しない)。
+- 1皿ずつ、事実(由来・年代・地名)と分量・手順の整合をていねいに確かめる。
 - 掲載済み: `node -e 'const j=require("./data.json");console.log(j.D.map(d=>d.id+":"+d.n+":"+d.c+":"+d.r).join("\n"))'`
 - 同じ料理(別名や表記ゆれも含む)は選ばない。
-- 地域が偏らないようにする。料理の少ない地域・まだ載っていない国を優先し、10皿のうち同じ地域は最大3皿。
+- 地域が偏らないようにする。料理の少ない地域・まだ載っていない国を優先し、1日のうち同じ地域は最大2皿。
 - 地域キーとサブ地域(sb)は次のどれか(この表記そのまま):
   - asia: 東アジア / 東南アジア / 南アジア
   - mideast: 中東
@@ -30,7 +32,7 @@ gh auth status || true      # gh が使えることを確認(使えなければ�
 - 季節に合う料理(12月ならクリスマス・年末年始の料理など)を何皿か混ぜてもよい。
 - 写真が集まりそうな、ある程度知られた料理を選ぶ(Commons に写真がないと差し替えになる)。
 
-## 2. 写真を検索する(1回で10皿分)
+## 2. 写真を検索する(1回で全皿分。予備を1〜2皿含めてよい)
 `work_out/search_req.json` を作る。キーは料理の id(英小文字のみ)、値は検索語4つ(英語か現地語):
 1つ目=料理そのもの、2〜4つ目=歴史と背景に使う写真(その国の街並み・祭り・市場・材料・調理の様子など)。
 ```
@@ -79,7 +81,7 @@ node gen.js /tmp/out https://sekainoshokutaku.sakura.ne.jp && python3 tools/flat
 ## 5. 公開する
 ```
 git add -A
-git commit -m "料理を10皿追加(合計N皿)"     # 末尾に Co-Authored-By 行などセッションの指示どおりの署名
+git commit -m "料理をN皿追加(合計M皿)"     # 末尾に Co-Authored-By 行などセッションの指示どおりの署名
 git -c push.negotiate=true push origin main
 ```
 push 後、`gh run list -R kihreofidjhoprew/sekai-no-shokutaku -w deploy.yml -L 1` で公開の実行を確認し、完了まで待つ(`gh run view <id> --json status,conclusion`)。

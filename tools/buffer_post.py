@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """その日に追加した料理を Buffer 経由で X(@sekaishokutaku)に予約投稿する。
   python3 tools/buffer_post.py test   -> 1皿分を Buffer の「下書き」に入れて動作確認(投稿はしない)
-  python3 tools/buffer_post.py daily  -> 今日(日本時間)追加した未投稿の料理を、最大10件、7時前後から約90分(72〜108分のばらつき)おきに予約
+  python3 tools/buffer_post.py daily  -> 今日(日本時間)追加した未投稿の料理を、最大10件(1日3〜5皿追加なので通常3〜5件)、7時前後から約90分(72〜108分のばらつき)おきに予約
 環境変数: BUFFER_API_KEY
 投稿済みの記録: x_posted.json {"料理id": "予約した日"}
 """

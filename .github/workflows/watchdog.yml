@@ -18,8 +18,8 @@ jobs:
           TODAY=$(TZ=Asia/Tokyo date +%F)
           N=$(python3 -c "import json;print(sum(1 for d in json.load(open('data.json'))['D'] if d.get('ad')=='$TODAY'))")
           echo "今日($TODAY)の追加: $N 皿"
-          if [ "$N" -lt 10 ]; then
+          if [ "$N" -lt 3 ]; then
             gh issue create -R "$GITHUB_REPOSITORY" \
               --title "【要確認】$TODAY の料理の自動追加が行われていません(${N}皿)" \
-              --body "毎朝4:44の予定タスク「世界の食卓図鑑 毎日10皿追加」で、今日追加された料理が ${N} 皿でした(10皿の予定)。Claude に「今日の10皿を追加して」と頼んでください。"
+              --body "毎朝4:44の予定タスク「世界の食卓図鑑 毎日3〜5皿追加」で、今日追加された料理が ${N} 皿でした(3〜5皿の予定)。Claude に「今日の分の料理を追加して」と頼んでください。"
           fi
