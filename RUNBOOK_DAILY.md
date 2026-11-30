@@ -63,6 +63,12 @@ python3 tools/actions.py search work_out/search_req.json
 - bg は3段落(`\n\n` 区切り)、各120〜250字。1段落目=その料理がある情景、2段落目=起源と歴史、3段落目=いまの食べられ方・地域差。他サイトの文章を写さず自分の言葉で書く。確かでない伝説や由来は「〜という説がある」「〜と言い伝えられる」と書き、断定しない。年代や数字は確かなものだけ。
 - 文体は「です・ます」。漢字とかなのバランスは既存の料理に合わせる。
 
+### 3b. 過去の料理に X 用の書き出しを足す(毎日7件)
+X は1日10件投稿し、新しい料理で足りない分は過去の料理で埋める。そのため毎日、`x` が無い過去の料理を7件選んで書き出しを書く。
+- 対象: `python3 -c "import json;print([d['id']+':'+d['n']+':'+d['c'] for d in json.load(open('data.json'))['D'] if not d.get('x')][:15])"`
+- 料理ページの内容(data.json の d・bg)を読み、上の `"x"` と同じ決まり(85〜100字、改行2つまで、絵文字なし、文豪の随筆のような文体)で書く。
+- `work_out/addx.json` に `{"料理id": "書き出し", ...}` と書き、`python3 tools/addx.py work_out/addx.json` で data.json に追加する(サイトの表示は変わらない)。見送りが出たら直して再実行。
+
 ## 4. 写真を取得して仕上げる
 ```
 python3 tools/finalize.py prep                          # 参照を解決して work_out/fetch_req.json を作る

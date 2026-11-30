@@ -174,6 +174,18 @@ def main():
     cand = [d for d in sorted(D, key=lambda x: x.get("no", 0)) if d.get("ad") == today and d["id"] not in log]
     room = MAX_PER_DAY - done_today
     cand = cand[:max(0, room)]
+    # 1日10件にそろえる: 足りない分は、まだXに出していない過去の料理(書き出し x があるもの)で埋める。
+    # 今日の新しい料理が公開される前(朝の定時実行など)に埋めてしまわないよう、
+    # 今日の料理が公開済みのとき、または12時を過ぎたときだけ埋める。
+    has_new_today = any(d.get("ad") == today for d in D)
+    if has_new_today or now.hour >= 12:
+        fill = MAX_PER_DAY - done_today - len(cand)
+        if fill > 0:
+            pool = [d for d in D if log.get(d["id"]) == "skip" and d.get("x") and d.get("ad") != today]
+            random.Random(today + "fill").shuffle(pool)
+            cand = cand + pool[:fill]
+            if len(pool) < fill:
+                print("X用の書き出しがある過去の料理が足りず", fill - len(pool), "件埋められませんでした")
     if not cand:
         print("今日予約する料理はありません(済み", done_today, "件)")
         return

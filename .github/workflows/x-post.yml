@@ -5,7 +5,8 @@ on:
     workflows: ["さくらへ公開"]
     types: [completed]
   schedule:
-    - cron: "30 21 * * *"   # 日本時間 6:30(念のための予備)
+    - cron: "30 21 * * *"
+    - cron: "5 3 * * *"    # 日本時間 12:05(料理の追加がなかった日も過去の料理で10件にそろえる)   # 日本時間 6:30(念のための予備)
   workflow_dispatch:
     inputs:
       mode:
