@@ -1,128 +1,122 @@
 [
  {
-  "out": "img/tourtiere.jpg",
-  "f": "Tourtière_gâteau_2.JPG",
+  "out": "img/cheesesteak.jpg",
+  "f": "Philly_cheesesteak_with_french_fries.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "ZhengZhou"
+ },
+ {
+  "out": "img/hist/cheesesteak.jpg",
+  "f": "Independence_Hall,_Philadelphia.jpg",
   "lic": "CC BY-SA 3.0",
-  "art": "Jibi44"
+  "art": "lukemcurley"
  },
  {
-  "out": "img/hist/tourtiere.jpg",
-  "f": "Old_Port_of_Quebec_at_dusk_in_winter.jpg",
-  "lic": "CC0",
-  "art": "Wilfredor"
+  "out": "img/inl/cheesesteak-1.jpg",
+  "f": "ItalianMarketPhiladelphia.jpg",
+  "lic": "CC BY 3.0",
+  "art": "Massimo Catarinella"
  },
  {
-  "out": "img/inl/tourtiere-1.jpg",
-  "f": "Chateau_Frontenac_at_dusk_in_Quebec_City.jpg",
-  "lic": "CC0",
-  "art": "Wilfredor"
+  "out": "img/inl/cheesesteak-2.jpg",
+  "f": "Reading_Terminal_Market_(53587020195).jpg",
+  "lic": "CC BY 2.0",
+  "art": "ajay_suresh"
  },
  {
-  "out": "img/inl/tourtiere-2.jpg",
-  "f": "Duchesnay_(Québec)-Cabane_à_sucre_de_la_station_touristique_Duchesnay-2014-12-14.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Veillg1"
+  "out": "img/lobio.jpg",
+  "f": "Lobio_with_nuts.jpg",
+  "lic": "CC BY 3.0",
+  "art": "Georgian Recipes at Georgia About"
  },
  {
-  "out": "img/qutab.jpg",
-  "f": "Azerbaijani_national_dish_Qutab_with_meat.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Interfase"
- },
- {
-  "out": "img/hist/qutab.jpg",
-  "f": "Old_City_(Baku).JPG",
-  "lic": "CC BY-SA 3.0",
-  "art": "Photo by MrArifnajafov (Photography from the original)."
- },
- {
-  "out": "img/inl/qutab-1.jpg",
-  "f": "Maiden_Tower_(Baku,Azerbaijan).jpg",
-  "lic": "CC BY-SA 3.0",
-  "art": "farizabasov"
- },
- {
-  "out": "img/inl/qutab-2.jpg",
-  "f": "Karvarsaray,_Sheki_Old_City,_Azerbaijan.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Fanti Salms"
- },
- {
-  "out": "img/flags/az.png",
-  "f": "Flag_of_Azerbaijan.svg",
-  "lic": "Public domain",
-  "art": "SKopp and others"
- },
- {
-  "out": "img/manakish.jpg",
-  "f": "Za'atar_with_labneh_manakish_at_Agasi,_Lajpat_Nagar,_Delhi_(2025-08-13).jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Contrapunctus-1"
- },
- {
-  "out": "img/hist/manakish.jpg",
-  "f": "Corniche_Beirut_at_sunset,_seaside_promenade,_Beirut,_Lebanon.jpg",
+  "out": "img/hist/lobio.jpg",
+  "f": "Tbilisi,_Old_town,_Georgia.jpg",
   "lic": "CC BY 4.0",
   "art": "Vyacheslav Argenberg"
  },
  {
-  "out": "img/inl/manakish-1.jpg",
-  "f": "ByblosHarbour.jpg",
-  "lic": "CC BY-SA 2.5",
-  "art": "Heretiq"
- },
- {
-  "out": "img/inl/manakish-2.jpg",
-  "f": "Pyramid_of_Za'atar_(10805714486).jpg",
+  "out": "img/inl/lobio-1.jpg",
+  "f": "Rtveli--Vintage_in_Kakheti.jpg",
   "lic": "CC BY 2.0",
-  "art": "Jorge Láscar from Australia"
+  "art": "rugbyxm"
  },
  {
-  "out": "img/damper.jpg",
-  "f": "Wattleseed_Damper_(cropped).jpg",
+  "out": "img/inl/lobio-2.jpg",
+  "f": "Lobio_in_clay_pots_covered_with_mchadi.jpg",
+  "lic": "CC BY 3.0",
+  "art": "Georgian Recipes at Georgia About"
+ },
+ {
+  "out": "img/menemen.jpg",
+  "f": "Menemen_with_cheese.jpg",
   "lic": "CC BY-SA 4.0",
-  "art": "Finbar.concaig"
+  "art": "E4024"
  },
  {
-  "out": "img/hist/damper.jpg",
-  "f": "Petermann_Ranges_(AU),_Uluru-Kata_Tjuta_National_Park,_Uluru,_Kuniya_Walk_--_2019_--_3674.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Dietmar Rabich"
- },
- {
-  "out": "img/inl/damper-1.jpg",
-  "f": "Damper_(food).jpg",
+  "out": "img/hist/menemen.jpg",
+  "f": "Istanbul_Galata_Tower_IMG_7475_1800.jpg",
   "lic": "CC BY-SA 3.0",
-  "art": "Nachoman-au"
+  "art": "Alexxx1979"
  },
  {
-  "out": "img/inl/damper-2.jpg",
-  "f": "Billycan.jpg",
-  "lic": "CC BY-SA 2.0",
-  "art": "alx_chief"
+  "out": "img/inl/menemen-1.jpg",
+  "f": "Turkish_Breakfast_Spread.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Glassmug29"
  },
  {
-  "out": "img/bandejapaisa.jpg",
-  "f": "Bandeja_paisa_del_Chocolos_30062011.jpg",
+  "out": "img/inl/menemen-2.jpg",
+  "f": "Biber_in_Turkey.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "E4024"
+ },
+ {
+  "out": "img/langos.jpg",
+  "f": "Langos_Eger_Hungary.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "sikeri"
+ },
+ {
+  "out": "img/hist/langos.jpg",
+  "f": "Danube_and_Hungarian_Parliament_Building_by_night.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Florian Fèvre"
+ },
+ {
+  "out": "img/inl/langos-1.jpg",
+  "f": "Balaton_-_beach_in_Balatonföldvár.JPG",
   "lic": "CC BY-SA 3.0",
-  "art": "Dtarazona"
+  "art": "Pudelek (Marcin Szala)"
  },
  {
-  "out": "img/hist/bandejapaisa.jpg",
-  "f": "View_of_Guatapé_from_El_Peñón.jpg",
+  "out": "img/inl/langos-2.jpg",
+  "f": "Budapest_-_Great_Market_Hall_(Nagyvásárcsarnok).jpg",
+  "lic": "CC BY 4.0",
+  "art": "P. Hughes"
+ },
+ {
+  "out": "img/tteokbokki.jpg",
+  "f": "Tteokbokki_Dukki_Berlin.jpg",
   "lic": "CC BY-SA 4.0",
-  "art": "Dima Sergiyenko; Please attribute this image as the work of \"DiscoverWithDima.\""
+  "art": "Benreis"
  },
  {
-  "out": "img/inl/bandejapaisa-1.jpg",
-  "f": "Coffee_farm_in_Colombia.jpg",
-  "lic": "CC BY 2.0",
-  "art": "U.S. Fish and Wildlife Service Northeast Region"
+  "out": "img/hist/tteokbokki.jpg",
+  "f": "Gwangjang_Market,_Seoul_02.jpg",
+  "lic": "CC0",
+  "art": "Bgag"
  },
  {
-  "out": "img/inl/bandejapaisa-2.jpg",
-  "f": "Colombia-Guatape-Fachadas_01.jpg",
+  "out": "img/inl/tteokbokki-1.jpg",
+  "f": "Sindang-dong_Tteokbokki_town_in_2020.jpg",
+  "lic": "CC BY 4.0",
+  "art": "서울연구원"
+ },
+ {
+  "out": "img/inl/tteokbokki-2.jpg",
+  "f": "Garae-tteok.jpg",
   "lic": "CC BY-SA 4.0",
-  "art": "Javier Perez Montes"
+  "art": "Sulkkun"
  }
 ]
