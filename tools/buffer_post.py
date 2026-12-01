@@ -189,16 +189,28 @@ def main():
     if not cand:
         print("今日予約する料理はありません(済み", done_today, "件)")
         return
+    # 見られやすい時間帯(朝の通勤・昼休み・夜)に寄せて予約する。毎日少しずつずらして機械的に見えないようにする。
     rnd = random.Random(today)
-    start = now.replace(hour=7, minute=0, second=0, microsecond=0) + datetime.timedelta(minutes=rnd.randint(-12, 18), seconds=rnd.randint(0, 59))
-    slots, t = [], start + datetime.timedelta(minutes=90 * done_today)
-    for i in range(len(cand)):
-        slots.append(t)
-        t = t + datetime.timedelta(minutes=rnd.randint(72, 108), seconds=rnd.randint(0, 59))
+    PEAK = ["07:05", "07:48", "08:30", "12:08", "12:50", "18:35", "19:40", "20:35", "21:30", "22:22"]
+    base = []
+    for hm in PEAK:
+        h, m = map(int, hm.split(":"))
+        base.append(now.replace(hour=h, minute=m, second=0, microsecond=0)
+                    + datetime.timedelta(minutes=rnd.randint(-7, 7), seconds=rnd.randint(0, 59)))
     earliest = now + datetime.timedelta(minutes=10)
-    if slots[0] < earliest:
-        shift = earliest - slots[0]
-        slots = [s + shift for s in slots]
+    slots = [t for t in base[done_today:] if t >= earliest]
+    # 時間帯の枠が足りないとき(昼過ぎに実行した日など)は、午後(13:30〜)のすき間に40分前後あけて足す
+    t = max(earliest, now.replace(hour=13, minute=30, second=0, microsecond=0))
+    while len(slots) < len(cand):
+        t = t + datetime.timedelta(minutes=rnd.randint(36, 48), seconds=rnd.randint(0, 59))
+        if t >= now.replace(hour=18, minute=0, second=0, microsecond=0):
+            break
+        slots.append(t)
+    t = max(slots) if slots else earliest
+    while len(slots) < len(cand):
+        t = t + datetime.timedelta(minutes=rnd.randint(36, 48), seconds=rnd.randint(0, 59))
+        slots.append(t)
+    slots = sorted(slots)[:len(cand)]
     # 夜23時以降や翌日に回る予約は作らない(深夜の連投を防ぐ)
     limit = now.replace(hour=23, minute=0, second=0, microsecond=0)
     keep = [(d, s) for d, s in zip(cand, slots) if s <= limit]
