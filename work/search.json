@@ -1,2524 +1,2733 @@
 {
- "cheesesteak-0": {
-  "q": "Philly cheesesteak",
+ "tresleches-0": {
+  "q": "Tres leches cake",
   "c": [
    {
-    "f": "Cheesesteak_(19386149993).jpg",
-    "w": 5312,
-    "h": 2988,
-    "lic": "CC BY 2.0",
-    "art": "jeffreyw",
-    "desc": "Philly Cheesesteak"
-   },
-   {
-    "f": "Philly_Cheesesteak_-_5449870218.jpg",
-    "w": 3648,
-    "h": 2736,
-    "lic": "CC BY 2.0",
-    "art": "JoshBerglund19",
-    "desc": "Cheesesteak"
-   },
-   {
-    "f": "Philly_Cheesesteak_-_Whiz,_onions_and_peppers.jpg",
-    "w": 2448,
-    "h": 3264,
-    "lic": "CC BY 2.0",
-    "art": "TopRankMarketing",
-    "desc": "Cheesesteak"
-   },
-   {
-    "f": "Philly_cheesesteak_sandwich,_Philadelphia,_Pennsylvania,_USA_-_20120502.jpg",
-    "w": 1536,
-    "h": 2048,
-    "lic": "CC BY-SA 4.0",
-    "art": "Smuconlaw.",
-    "desc": "A Philly cheesesteak sandwich in Philadelphia, Pennsylvania, USA."
-   },
-   {
-    "f": "Philly_Cheesesteak_with_jalapeños,_cheez_whiz,_and_peppercinis_from_Buster's_in_San_Francisco.jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY 2.0",
-    "art": "permanently scatterbrained",
-    "desc": "i dunno how close this is to an actual philly from philly, but it's pretty freakin good."
-   },
-   {
-    "f": "Philly_Cheesesteak.jpg",
-    "w": 2304,
-    "h": 1728,
-    "lic": "CC BY 2.0",
-    "art": "Shoshanah",
-    "desc": "From Philly Me Up with onions, mushrooms, &amp; mozzarella Blogged here!"
-   },
-   {
-    "f": "Cheesesteak_&_Fries.jpg",
-    "w": 2304,
-    "h": 1728,
-    "lic": "CC BY 2.0",
-    "art": "Shoshanah",
-    "desc": "from Philly Me Up"
-   },
-   {
-    "f": "Cheesesteak_05_14_20.jpg",
-    "w": 4032,
-    "h": 2268,
-    "lic": "CC BY-SA 4.0",
-    "art": "17parkc",
-    "desc": "A Cheesesteak with a Fresh Roll, Chopped Steak, and A cheese blend."
-   },
-   {
-    "f": "The_Real_Deal,_Philly_Cheesesteak.jpg",
-    "w": 2913,
-    "h": 2191,
-    "lic": "CC BY 2.0",
-    "art": "Atlantic Community",
-    "desc": "Cheesesteak"
-   },
-   {
-    "f": "Philly_cheesesteak_with_french_fries.jpg",
-    "w": 3448,
-    "h": 2585,
-    "lic": "CC BY-SA 4.0",
-    "art": "ZhengZhou",
-    "desc": "Philly cheesesteak with french fries in Philadelphia, Pennsylvania"
-   },
-   {
-    "f": "Gentile_Bros._Philly_Cheesesteak.jpg",
-    "w": 2592,
-    "h": 1936,
-    "lic": "CC BY 2.0",
-    "art": "larryjh1234",
-    "desc": "A genuine Philly cheesesteak served at Gentile Bros. in Sarsota Florida"
-   },
-   {
-    "f": "Cheesesteak_-_heaven.jpg",
-    "w": 2048,
-    "h": 1536,
+    "f": "Tres_leches_cake.jpg",
+    "w": 2560,
+    "h": 1920,
     "lic": "CC BY-SA 2.0",
-    "art": "Phil Denton",
-    "desc": "i haven't had a cheesesteak in philly but this one was fabulous"
-   }
-  ]
- },
- "cheesesteak-1": {
-  "q": "Philadelphia Independence Hall",
-  "c": [
-   {
-    "f": "Exterior_of_the_Independence_Hall,_Aug_2019.jpg",
-    "w": 5568,
-    "h": 3712,
-    "lic": "CC BY-SA 3.0",
-    "art": "Mys 721tx",
-    "desc": "The north side of the Independence Hall, August 2019"
-   },
-   {
-    "f": "Independence_Hall,_Philadelphia_20240528.jpg",
-    "w": 3840,
-    "h": 2560,
-    "lic": "CC BY-SA 4.0",
-    "art": "颐园居",
-    "desc": "Independence Hall, Philadelphia"
-   },
-   {
-    "f": "Tourism_at_Independence_Hall_Philadelphia.jpg",
-    "w": 3996,
-    "h": 2969,
-    "lic": "CC BY-SA 4.0",
-    "art": "Myotus",
-    "desc": "Tourists touring at Independence Hall Philadelphia, Pennsylvania."
-   },
-   {
-    "f": "Independence_Hall_008.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Foolish Productions Photography",
-    "desc": "Independence Hall, Philadelphia, Pennsylvania. Photograph taken from Market Street between 5th and 6th Streets looking south."
-   },
-   {
-    "f": "Independence_Hall_at_Night.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Abhiram Juvvadi",
-    "desc": "Independence Hall, Philadelphia"
-   },
-   {
-    "f": "Crabgrass_Independence_Hall,_Philadelphia.jpg",
-    "w": 3653,
-    "h": 8789,
-    "lic": "CC BY-SA 4.0",
-    "art": "Myotus",
-    "desc": "Crabgrass at Independence Park looking toward Independence Hall, Philadelphia, Pennsylvania."
-   },
-   {
-    "f": "Chestnut_Street_in_front_of_Independence_Hall.jpg",
-    "w": 8496,
-    "h": 3666,
-    "lic": "CC BY-SA 4.0",
-    "art": "Myotus",
-    "desc": "Chestnut Street dividing Independence Park and Independence Hall, Philadelphia, Pennsylvania."
-   },
-   {
-    "f": "Independence_Hall_(2024).jpg",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC BY 4.0",
-    "art": "AramilFeraxa",
-    "desc": "Independence Hall w Filadelfii"
-   },
-   {
-    "f": "Independence_Hall,_Philadelphia_PA.JPG",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 3.0",
-    "art": "Kwdavids",
-    "desc": "Independence Hall, Philadelphia PA"
-   },
-   {
-    "f": "Sightseeing_bus-Independence_Hall_Philadelphia.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Myotus",
-    "desc": "Sightseeing bus in front of Independence Hall, Philadelphia, Pennsylvania."
-   },
-   {
-    "f": "Independence_Hall,_Philadelphia.jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 3.0",
-    "art": "lukemcurley",
-    "desc": "Snow covered Independence Hall, Philadelphia in December 2013."
-   },
-   {
-    "f": "2015_Independence_Hall_-_Philadelphia_03.JPG",
-    "w": 4473,
-    "h": 3355,
-    "lic": "CC BY-SA 4.0",
-    "art": "Farragutful",
-    "desc": "Independence Hall in Philadelphia, Pennsylvania."
-   }
-  ]
- },
- "cheesesteak-2": {
-  "q": "Reading Terminal Market",
-  "c": [
-   {
-    "f": "Reading_Terminal_Market.png",
-    "w": 1536,
-    "h": 1024,
-    "lic": "CC BY-SA 3.0",
-    "art": "Bruce Andersen",
-    "desc": "w:Reading Terminal Market"
-   },
-   {
-    "f": "Reading_Terminal_Market_(53587020195).jpg",
-    "w": 4478,
-    "h": 3359,
-    "lic": "CC BY 2.0",
-    "art": "ajay_suresh",
-    "desc": "Philadelphia, PA"
-   },
-   {
-    "f": "ReadingTerminalMarket2025.jpg",
-    "w": 1565,
-    "h": 1037,
-    "lic": "CC BY 4.0",
-    "art": "Mrmanager411",
-    "desc": "Crowds at the Reading Terminal Market in 2025"
-   },
-   {
-    "f": "Reading_Terminal_Market_(3399715590).jpg",
-    "w": 3888,
-    "h": 2592,
-    "lic": "CC BY-SA 2.0",
-    "art": "Quinn Dombrowski from Berkeley, USA",
-    "desc": "Similar style to Pike Place."
-   },
-   {
-    "f": "Reading_Terminal_Market_-_Sign_(53586791708).jpg",
-    "w": 5184,
-    "h": 3888,
-    "lic": "CC BY 2.0",
-    "art": "ajay_suresh",
-    "desc": "Philadelphia, PA"
-   },
-   {
-    "f": "Reading_Terminal_Market_(4164387202).jpg",
-    "w": 3072,
-    "h": 1728,
-    "lic": "CC BY 2.0",
-    "art": "LindsayT... from New York City, USA",
-    "desc": "Reading Terminal Market"
-   },
-   {
-    "f": "Reading_Terminal_Market_4.jpg",
-    "w": 2592,
-    "h": 1944,
-    "lic": "CC BY 2.0",
-    "art": "Eugene Kim from San Francisco, USA",
-    "desc": "Reading Terminal Market"
-   },
-   {
-    "f": "Reading_Terminal_Market_2.jpg",
-    "w": 3648,
-    "h": 2607,
-    "lic": "CC BY 2.0",
-    "art": "N1NJ4",
-    "desc": "Reading Terminal Market. Philadelphia, Pennsylvania, USA."
-   },
-   {
-    "f": "Reading_Terminal_Market_(RTM)_(4325490108)_(2).jpg",
-    "w": 2256,
-    "h": 1496,
-    "lic": "CC BY 2.0",
-    "art": "snowpea&amp;bokchoi",
-    "desc": "The famous reading terminal market in Philly"
-   },
-   {
-    "f": "Reading_Terminal_Market_Sign.JPG",
-    "w": 3648,
-    "h": 2736,
-    "lic": "CC BY-SA 3.0",
-    "art": "Jared Kofsky/PlaceNJ.com",
-    "desc": "The Reading Market sign."
-   },
-   {
-    "f": "Reading_Terminal_Market,_Philadelphia,_Pennsylvania_LCCN2011633394.tif",
-    "w": 5300,
-    "h": 6742,
-    "lic": "Public domain",
-    "art": "Carol M. Highsmith",
-    "desc": "Title: Reading Terminal Market, Philadelphia, Pennsylvania Physical description: 1 transparency : color ; 4 x 5 in. or smaller. Notes: Digital image produced by"
-   },
-   {
-    "f": "Reading_Terminal_Market_sign.jpg",
-    "w": 1809,
-    "h": 1206,
-    "lic": "CC BY-SA 3.0",
-    "art": "Bruce Andersen",
-    "desc": "en:Reading Terminal Market sign on 12th &amp; Filbert Sts"
-   }
-  ]
- },
- "cheesesteak-3": {
-  "q": "Philadelphia Italian Market",
-  "c": [
-   {
-    "f": "ItalianMarketPhiladelphia.jpg",
-    "w": 8000,
-    "h": 2049,
-    "lic": "CC BY 3.0",
-    "art": "Massimo Catarinella",
-    "desc": "The historic Italian Market in Philadelphia (PA), United States of America. The resolution of the original photograph is 12000*2975."
-   },
-   {
-    "f": "Italian_Market_Philadelphia_04.jpg",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "Bohemian Baltimore",
-    "desc": "Italian Market, Philadelphia, Pennsylvania."
-   },
-   {
-    "f": "Italian_Market_Philadelphia_05.jpg",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "Bohemian Baltimore",
-    "desc": "Italian Market, Philadelphia, Pennsylvania."
-   },
-   {
-    "f": "Italian_Market_Philadelphia_01.jpg",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "Bohemian Baltimore",
-    "desc": "Italian Market, Philadelphia, Pennsylvania."
-   },
-   {
-    "f": "Italian_Market_Philadelphia_09.jpg",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "Bohemian Baltimore",
-    "desc": "Italian Market, Philadelphia, Pennsylvania."
-   },
-   {
-    "f": "Italian_Market_Philadelphia_12.jpg",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "Bohemian Baltimore",
-    "desc": "Italian Market, Philadelphia, Pennsylvania."
-   },
-   {
-    "f": "Italian_Market_Philadelphia_14.jpg",
-    "w": 3456,
-    "h": 4608,
-    "lic": "CC BY-SA 4.0",
-    "art": "Bohemian Baltimore",
-    "desc": "Italian Market, Philadelphia, Pennsylvania."
-   },
-   {
-    "f": "Italian_Market_Philadelphia_03.jpg",
-    "w": 3456,
-    "h": 4608,
-    "lic": "CC BY-SA 4.0",
-    "art": "Bohemian Baltimore",
-    "desc": "Italian Market, Philadelphia, Pennsylvania."
-   },
-   {
-    "f": "Italian_Market_Philadelphia_02.jpg",
-    "w": 3456,
-    "h": 4608,
-    "lic": "CC BY-SA 4.0",
-    "art": "Bohemian Baltimore",
-    "desc": "Italian Market, Philadelphia, Pennsylvania."
-   },
-   {
-    "f": "Italian_Market_Philadelphia_13.jpg",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "Bohemian Baltimore",
-    "desc": "Italian Market, Philadelphia, Pennsylvania."
-   },
-   {
-    "f": "Italian_Market_Philadelphia_08.jpg",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "Bohemian Baltimore",
-    "desc": "Italian Market, Philadelphia, Pennsylvania."
-   },
-   {
-    "f": "Italian_Market_Philadelphia_11.jpg",
-    "w": 3456,
-    "h": 4608,
-    "lic": "CC BY-SA 4.0",
-    "art": "Bohemian Baltimore",
-    "desc": "Italian Market, Philadelphia, Pennsylvania."
-   }
-  ]
- },
- "lobio-0": {
-  "q": "Lobio",
-  "c": [
-   {
-    "f": "Lobio_with_summer_savory_and_ajika.jpg",
-    "w": 1286,
-    "h": 965,
-    "lic": "CC BY 3.0",
-    "art": "Georgian Recipes at Georgia About",
-    "desc": "Лобио приготовленное с чабером садовым и аджикой"
-   },
-   {
-    "f": "Lobio_Moscow_2023.jpg",
-    "w": 4032,
-    "h": 2268,
-    "lic": "CC BY 4.0",
-    "art": "Svetlov Artem",
+    "art": "",
     "desc": ""
    },
    {
-    "f": "Lobio_ingredients.png",
-    "w": 1485,
-    "h": 1788,
-    "lic": "CC BY-SA 4.0",
-    "art": "GeoO",
-    "desc": "Lobio ingredients. The visual was created on the basis of free images."
-   },
-   {
-    "f": "Lobio_with_nuts.jpg",
-    "w": 3430,
-    "h": 2798,
-    "lic": "CC BY 3.0",
-    "art": "Georgian Recipes at Georgia About",
-    "desc": "Лобио с орехами"
-   },
-   {
-    "f": "Pot_lobio_cropped.jpg",
-    "w": 777,
-    "h": 897,
-    "lic": "CC BY-SA 3.0",
-    "art": "Shayat1 ; cropped by Off-shell",
-    "desc": "Pot cooked lobio"
-   },
-   {
-    "f": "Lobio_with_pomegranate_juice.jpg",
-    "w": 1319,
-    "h": 1758,
-    "lic": "CC BY 3.0",
-    "art": "Georgian Recipes at Georgia About",
-    "desc": "Лобио с гранатовым соком"
-   },
-   {
-    "f": "Lobio_with_tomatoes.jpg",
-    "w": 4288,
-    "h": 3216,
-    "lic": "CC BY 3.0",
-    "art": "Georgian Recipes at Georgia About",
-    "desc": "Лобио с помидорами"
-   },
-   {
-    "f": "Lobio_with_green_onion.jpg",
-    "w": 1286,
-    "h": 965,
-    "lic": "CC BY 3.0",
-    "art": "Georgian Recipes at Georgia About",
-    "desc": "Лобио с зеленым луком"
-   },
-   {
-    "f": "Lobio_in_clay_pots_covered_with_mchadi.jpg",
-    "w": 3978,
-    "h": 2776,
-    "lic": "CC BY 3.0",
-    "art": "Georgian Recipes at Georgia About",
-    "desc": "Лобио (тушеные бобы) в глиняных горшочках, один из которых покрыт мчади (кукурузной лепешкой). Грузинские блюда"
-   },
-   {
-    "f": "Pot_lobio.jpg",
-    "w": 1200,
-    "h": 1600,
-    "lic": "CC BY-SA 3.0",
-    "art": "Shayat1",
-    "desc": "Pot cooked lobio."
-   },
-   {
-    "f": "Hotelo_en_Dongguan_06.jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 4.0",
-    "art": "RG72",
-    "desc": "Hotelo en Dongguan, Ĉinio."
-   },
-   {
-    "f": "Hotelo_en_Dongguan_05.jpg",
-    "w": 2448,
-    "h": 3264,
-    "lic": "CC BY-SA 4.0",
-    "art": "RG72",
-    "desc": "Hotelo en Dongguan, Ĉinio."
-   }
-  ]
- },
- "lobio-1": {
-  "q": "Tbilisi old town",
-  "c": [
-   {
-    "f": "Tbilisi,_Old_town,_Georgia.jpg",
-    "w": 4912,
-    "h": 3264,
+    "f": "Tres_leches_cake,_Germany.jpg",
+    "w": 4000,
+    "h": 3000,
     "lic": "CC BY 4.0",
-    "art": "Vyacheslav Argenberg",
-    "desc": "Old Tbilisi is located on both sides of the Kura River and represents a 19th-century urban fabric with largely eclectic architecture. Old town. Tbilisi, Georgia"
+    "art": "Struppig taucher",
+    "desc": "This image depicts a piece of tres leches cake with topping"
    },
    {
-    "f": "Old_Tbilisi_town_in_Tbilisi,_Georgia.jpg",
-    "w": 3886,
-    "h": 2914,
-    "lic": "CC BY-SA 4.0",
-    "art": "GeoO",
-    "desc": "Old Tbilisi town in Tbilisi, Georgia"
-   },
-   {
-    "f": "Tbilisi_Old_town_(Vakhtang_Gorgasali_Square).jpg",
-    "w": 3872,
-    "h": 2592,
-    "lic": "CC BY 2.0",
-    "art": "Jelger Groeneveld",
-    "desc": "The old center of Tbilisi."
-   },
-   {
-    "f": "Old_Tbilisi_town_in_Tbilisi,_Georgia_02.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "GeoO",
-    "desc": "Old Tbilisi town in Tbilisi, Georgia 02"
-   },
-   {
-    "f": "Fortress_and_Old_Town_of_Tbilisi_at_dusk,_Tbilisi,_Georgia.jpg",
-    "w": 2933,
-    "h": 2943,
-    "lic": "CC0",
-    "art": "LeontinaVarlamonva",
-    "desc": "Old Town of Tbilisi in the evening. New downtown visible in the background on horizon"
-   },
-   {
-    "f": "2025-06-02_Citizen_of_Tbilisi_Old_Town.jpg",
-    "w": 5163,
-    "h": 3442,
-    "lic": "CC BY 4.0",
-    "art": "Alexkom000",
-    "desc": "Citizen of Tbilisi Old Town"
-   },
-   {
-    "f": "Street_in_Tbilisi_Old_Town.jpg",
-    "w": 3456,
-    "h": 4903,
-    "lic": "CC BY-SA 2.0",
-    "art": "Macsimus Halbertus",
-    "desc": "Street in Tbilisi Old Town"
-   },
-   {
-    "f": "Tbilisi_at_night,_Old_town,_Georgia.jpg",
-    "w": 4912,
-    "h": 3264,
-    "lic": "CC BY 4.0",
-    "art": "Vyacheslav Argenberg",
-    "desc": "Old Tbilisi is located on both sides of the Kura River and represents a 19th-century urban fabric with largely eclectic architecture. Tbilisi at night. Tbilisi,"
-   },
-   {
-    "f": "Tbilisi_-_old_town_-_50572397287.jpg",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC BY 2.0",
-    "art": "Jelger Groeneveld",
-    "desc": "Georgia - Parliamentary Elections 2020"
-   },
-   {
-    "f": "Tbilisi_old_town_stare_miasto.png",
-    "w": 3036,
-    "h": 2010,
-    "lic": "CC BY-SA 2.0",
-    "art": "Kris D",
-    "desc": "Tbilisi old town"
-   },
-   {
-    "f": "Tbilisi_Old_Town_-_panoramio_(1).jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY-SA 3.0",
-    "art": "DJMX",
-    "desc": "Tbilisi Old Town"
-   },
-   {
-    "f": "(Renovated)_Old_Town,_Tbilisi,_Georgia.jpg",
-    "w": 3456,
-    "h": 4608,
-    "lic": "CC BY-SA 2.0",
-    "art": "Saskia Heijltjes",
-    "desc": "(Renovated) Old Town, Tbilisi, Georgia"
-   }
-  ]
- },
- "lobio-2": {
-  "q": "Georgian clay pot ketsi",
-  "c": []
- },
- "lobio-3": {
-  "q": "Kakheti vineyard",
-  "c": [
-   {
-    "f": "Kakheti,_Georgia_—_Georgian_vineyards.jpg",
-    "w": 900,
-    "h": 584,
-    "lic": "CC BY-SA 2.0",
-    "art": "Levan Gokadze (uploaded by Giorgi Balakhadze)",
-    "desc": "Kakheti, Georgia — Georgian vineyards"
-   },
-   {
-    "f": "Kakheti_(10065023153).jpg",
-    "w": 900,
-    "h": 584,
-    "lic": "CC BY-SA 2.0",
-    "art": "Levan Gokadze from Tbilisi, Georgia",
-    "desc": "Kakheti"
-   },
-   {
-    "f": "Kakheti_(10064888364).jpg",
-    "w": 900,
-    "h": 573,
-    "lic": "CC BY-SA 2.0",
-    "art": "Levan Gokadze from Tbilisi, Georgia",
-    "desc": "Kakheti"
-   },
-   {
-    "f": "Kakheti,_Georgia_—_Vines.jpg",
-    "w": 900,
-    "h": 576,
-    "lic": "CC BY-SA 2.0",
-    "art": "Levan Gokadze (uploaded by Giorgi Balakhadze)",
-    "desc": "Kakheti, Georgia — Vines"
-   },
-   {
-    "f": "Rtveli--Vintage_in_Kakheti.jpg",
-    "w": 2576,
-    "h": 1932,
-    "lic": "CC BY 2.0",
-    "art": "rugbyxm",
-    "desc": "Vineyard in Kakheti"
-   },
-   {
-    "f": "Rainbow_in_Kakheti.jpg",
-    "w": 4833,
-    "h": 3222,
-    "lic": "CC BY-SA 4.0",
-    "art": "Vladimir Pankratov",
-    "desc": "Радуга в Алазанской долине на фоне виноградников в районе Сигнахи"
-   },
-   {
-    "f": "Vendanges_en_Kakhetie_(A).jpg",
-    "w": 738,
-    "h": 565,
-    "lic": "Public domain",
-    "art": "Grigory Gagarin",
-    "desc": "Georgie. Vendanges en Kakhetie."
-   },
-   {
-    "f": "Vendanges_en_Kakhetie.jpg",
-    "w": 760,
-    "h": 627,
-    "lic": "Public domain",
-    "art": "Grigory Gagarin",
-    "desc": "Georgie. Vendanges en Kakhetie."
-   },
-   {
-    "f": "Vendanges_en_Kakhetie_(B).jpg",
-    "w": 2008,
-    "h": 1556,
-    "lic": "Public domain",
-    "art": "Grigory Gagarin",
-    "desc": "Georgie. Vendanges en Kakhetie."
-   },
-   {
-    "f": "Chateau_Zegaani_Vineyards.jpg",
-    "w": 5760,
-    "h": 3534,
-    "lic": "CC BY-SA 2.0",
-    "art": "Chateau Zegaani",
-    "desc": "Chateau Zegaani Vineyards in Akhasheni, Gurjaani,Kakheti"
-   }
-  ]
- },
- "menemen-0": {
-  "q": "Menemen",
-  "c": [
-   {
-    "f": "Menemen,_İzmir,_Turkey.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 3.0",
-    "art": "Ahmet Gürsakal",
-    "desc": "Menemen Republic Square"
-   },
-   {
-    "f": "Turkish_egg_dish_Menemen.jpg",
-    "w": 752,
-    "h": 599,
-    "lic": "CC BY-SA 4.0",
-    "art": "E4024",
-    "desc": "Menemen"
-   },
-   {
-    "f": "Neon_Teikhos'un_Keçileri,_İzmir_-_Menemen_Yanık_Köy.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ferit BAYCUMAN",
-    "desc": "Neon Teikhos'un Keçileri, İzmir - Menemen Yanık Köy Neon Teikhos Antik Kenti... Doğa Köy - Yanık Köy"
-   },
-   {
-    "f": "Menemen_Emiralem_Strawberry.jpg",
-    "w": 2048,
-    "h": 1152,
-    "lic": "CC BY-SA 4.0",
-    "art": "Samizambak",
-    "desc": "Menemen Emiralem Çileği"
-   },
-   {
-    "f": "Çiğli-Foça_Road,_Kubilay_Cd.jpg",
-    "w": 3840,
-    "h": 2160,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ayratayrat",
-    "desc": "Çiğli-Foça Road, Kubilay Cd."
-   },
-   {
-    "f": "Menemen_Gediz_Bridge.jpg",
-    "w": 2048,
-    "h": 1152,
-    "lic": "CC BY-SA 4.0",
-    "art": "B'Tian P. Dorsam",
-    "desc": "The old Menemen Gediz Bridge."
-   },
-   {
-    "f": "Çiğli-Foça_Road,_Kubilay_Cd_2.jpg",
-    "w": 3840,
-    "h": 2160,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ayratayrat",
-    "desc": "Çiğli-Foça Road, Kubilay Cd"
-   },
-   {
-    "f": "Menemen_Gediz_2.jpg",
-    "w": 2048,
-    "h": 1152,
-    "lic": "CC BY-SA 4.0",
-    "art": "B'Tian P. Dorsam",
-    "desc": "The Menemen Gediz Bridge."
-   },
-   {
-    "f": "Menemen_and_ayran.jpg",
-    "w": 2560,
-    "h": 1920,
-    "lic": "CC BY-SA 4.0",
-    "art": "E4024",
-    "desc": "\"Menemen\" is both a sunday breakfast or brunch item in Turkey and a small lunch at the same time. When it is eaten in breakfast is generally accompanied by tea,"
-   },
-   {
-    "f": "Menemen_in_pan.jpg",
-    "w": 4608,
-    "h": 2592,
-    "lic": "CC BY-SA 4.0",
-    "art": "FakirNL",
-    "desc": "Menemen (Turkish breakfast dish with eggs in spicy tomato sauce) in a pan"
-   },
-   {
-    "f": "Menemen_with_cheese.jpg",
-    "w": 2560,
-    "h": 1920,
-    "lic": "CC BY-SA 4.0",
-    "art": "E4024",
-    "desc": "Menemen with cheese in an Ankara bistro. The menemen was good enough, the cheese addition is dull."
-   },
-   {
-    "f": "Menemen_in_a_sahan.jpg",
-    "w": 2560,
-    "h": 1920,
-    "lic": "CC BY-SA 4.0",
-    "art": "E4024",
-    "desc": "\"Menemen\" (Turkish dish whose basic ingredients are eggs and tomatoes) in a \"sahan\" (copper cooking pan with two handles)."
-   }
-  ]
- },
- "menemen-1": {
-  "q": "Istanbul Galata Tower",
-  "c": [
-   {
-    "f": "20101106_Galata_Tower_Istanbul_Turkey_Panorama.jpg",
-    "w": 14000,
-    "h": 1664,
-    "lic": "CC BY-SA 3.0",
-    "art": "User:Ggia",
-    "desc": "Panorama of Istanbul under fog. With Galata Tower in the center."
-   },
-   {
-    "f": "Ceiling_of_Galata_Tower.jpg",
-    "w": 5826,
-    "h": 3869,
-    "lic": "CC0",
-    "art": "Julian Lupyan",
-    "desc": "Ceiling of Galata Tower, Istanbul, Türkiye .mw-parser-output .messagebox{margin:4px 0;width:auto;border-collapse:collapse;border:2px solid var(--border-color-pr"
-   },
-   {
-    "f": "Galata_Tower_January_2015.JPG",
-    "w": 2565,
-    "h": 5036,
-    "lic": "CC BY-SA 4.0",
-    "art": "Martin Falbisoner",
-    "desc": "Galata Tower, Istanbul"
-   },
-   {
-    "f": "Istanbul_Galata_Tower_IMG_7475_1800.jpg",
-    "w": 2700,
-    "h": 1800,
-    "lic": "CC BY-SA 3.0",
-    "art": "Alexxx1979",
-    "desc": "Istanbul. Galata Tower"
-   },
-   {
-    "f": "Istanbul_Galata_Tower_IMG_8211_1920.jpg",
-    "w": 2924,
-    "h": 1920,
-    "lic": "CC BY-SA 4.0",
-    "art": "Alexxx1979",
-    "desc": "Istanbul. Galata Tower"
-   },
-   {
-    "f": "Galata_Kulesi_-_01.jpg",
-    "w": 2174,
-    "h": 3261,
-    "lic": "CC BY-SA 3.0",
-    "art": "Carlos Delgado",
-    "desc": "Galata Tower, Istanbul, Turkey."
-   },
-   {
-    "f": "Galata_tower_01_23.jpg",
-    "w": 2416,
-    "h": 3292,
-    "lic": "CC BY-SA 4.0",
-    "art": "GrandEscogriffe",
-    "desc": "Photograph of the eastern side of Galata tower, Istanbul, with perspective correction."
-   },
-   {
-    "f": "View_of_Topkapı_Palace_from_the_Galata_Tower,_Istanbul,_Turkey_001.jpg",
-    "w": 2803,
-    "h": 4221,
-    "lic": "CC BY-SA 3.0",
-    "art": "Moonik",
-    "desc": "View of Topkapı Palace from the Galata Tower in Istanbul, Turkey."
-   },
-   {
-    "f": "Galata_Tower_(1)_-_Istanbul_(2022).jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "ImanFakhri",
-    "desc": "Galata Tower - Istanbul"
-   },
-   {
-    "f": "Istanbul_panorama_from_Galata_tower_-_1.jpg",
-    "w": 8334,
-    "h": 3798,
-    "lic": "CC0",
-    "art": "Ilya saffarian Tousi",
-    "desc": "By IPad pro 10.5"
-   },
-   {
-    "f": "The_Magnificent_Galata_Tower,_Istanbul_Turkey.jpg",
+    "f": "Ideal_Tres_Leches_King_Cake,_New_Orleans_2026_-_in_containers.jpg",
     "w": 3024,
     "h": 4032,
     "lic": "CC BY-SA 4.0",
-    "art": "Hannah IST",
-    "desc": "The Galata Tower is by far one of the most representative tourist attractions in Turkey . it is located in the Galata quarter of Instabul, which is easily acces"
+    "art": "Infrogmation of New Orleans",
+    "desc": "From \"Ideal\" Latin style grocery store. Available by slice, not by the full cake. Very good."
    },
    {
-    "f": "Istanbul_Galata_Tower_(236663843).jpeg",
-    "w": 2048,
-    "h": 1365,
-    "lic": "CC BY-SA 3.0",
-    "art": "Alexxx Malev",
-    "desc": "500px provided description: Istanbul. Galata Tower ???????. ????????? ????? [#autumn ,#city ,#????? ,#tower ,#istanbul ,#turkey ,#november ,#????? ,#?????? ,#??"
-   }
-  ]
- },
- "menemen-2": {
-  "q": "Turkish breakfast",
-  "c": [
+    "f": "Ideal_Tres_Leches_King_Cake,_New_Orleans_2026_-_on_plate.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Infrogmation of New Orleans",
+    "desc": "From \"Ideal\" Latin style grocery store. Available by slice, not by the full cake. Very good."
+   },
    {
-    "f": "Turkish_breakfast_-_Cambridge,_MA.jpg",
-    "w": 2059,
-    "h": 2063,
+    "f": "Tres_Leches.jpg",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY 2.5",
+    "art": "User:AndonicO",
+    "desc": "A Tres leches."
+   },
+   {
+    "f": "TresLechesCake.jpg",
+    "w": 720,
+    "h": 540,
     "lic": "CC0",
-    "art": "Daderot",
-    "desc": "Turkish breakfast - Cambridge, Massachusetts, USA."
+    "art": "Lorelei Norman (Beau002 (talk))",
+    "desc": "Tres Leches cake 2010"
    },
    {
-    "f": "Turkish_breakfast_in_Rumelihisarı.jpg",
-    "w": 4000,
-    "h": 2251,
-    "lic": "CC BY-SA 3.0",
-    "art": "Jwslubbock",
-    "desc": "Turkish breakfast in Rumelihisarı, Istanbul"
-   },
-   {
-    "f": "Turkish_breakfast_photo1.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Sami Mlouhi",
-    "desc": "Istanbul, Turkey"
-   },
-   {
-    "f": "Turkish_breakfast_photo3.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Sami Mlouhi",
-    "desc": "Istanbul, Turkey"
-   },
-   {
-    "f": "Breakfast_meal_on_Turkish_Airlines.jpg",
-    "w": 4080,
-    "h": 3072,
-    "lic": "CC0",
-    "art": "Houss 2020",
-    "desc": "A breakfast meal on Turkish Airlines"
-   },
-   {
-    "f": "Turkish_breakfast_photo2.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Sami Mlouhi",
-    "desc": "Istanbul, Turkey"
-   },
-   {
-    "f": "Turkish_Breakfast_Spread.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Glassmug29",
-    "desc": "Traditional Turkish breakfast spread including olives, olive oil, bread, cheese, and fresh vegetables."
-   },
-   {
-    "f": "Turkish_Breakfast_in_Alanya_(2003).jpg",
-    "w": 1312,
-    "h": 1984,
-    "lic": "CC BY-SA 3.0",
-    "art": "Manfred&amp;Barbara Aulbach",
-    "desc": "Turkish Breakfast in Alanya (2003)"
-   },
-   {
-    "f": "Buffet_breakfast,_Antalya,_Turkey.jpg",
-    "w": 2740,
-    "h": 3398,
+    "f": "Tres_Leches_Cake_(4).jpg",
+    "w": 1024,
+    "h": 683,
     "lic": "CC BY 2.0",
-    "art": "Sharon Hahn Darlin",
-    "desc": "Mai Inci Hotel breakfast"
+    "art": "Hungry Dudes",
+    "desc": "Rebanada de pastel tres leches"
    },
    {
-    "f": "Turkish_hotel_breakfast_02.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC0",
-    "art": "Grandmaster Huon",
-    "desc": "Turkish hotel breakfast"
-   },
-   {
-    "f": "Turkish_hotel_breakfast_01.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC0",
-    "art": "Grandmaster Huon",
-    "desc": "Turkish hotel breakfast"
-   },
-   {
-    "f": "Turkish_breakfast.jpg",
-    "w": 1280,
-    "h": 960,
+    "f": "Tres_Leches_Cake_(Three-Milk_Cake).jpg",
+    "w": 2252,
+    "h": 4000,
     "lic": "CC BY-SA 4.0",
-    "art": "Wimmiden",
-    "desc": "This photo has been taken in the country: Luxembourg"
-   }
-  ]
- },
- "menemen-3": {
-  "q": "Turkish green pepper sivri",
-  "c": [
-   {
-    "f": "Biber_in_Turkey.jpg",
-    "w": 2560,
-    "h": 1920,
-    "lic": "CC BY-SA 4.0",
-    "art": "E4024",
-    "desc": "Green and red \"sivri biber\" in Turkey. They all burn, especially the small, whitish-coloured ones in the backside."
+    "art": "Sannidhishetty",
+    "desc": "The delicate sponge soaked in sweet milk, light whipped cream frosting, and fresh strawberry and blueberry topping create a melt-in-the-mouth dessert experience"
    },
    {
-    "f": "\"Piliç_ızgara\"_or_grilled_chicken.jpg",
-    "w": 2560,
-    "h": 1920,
-    "lic": "CC BY-SA 4.0",
-    "art": "E4024",
-    "desc": "\"Piliç ızgara\" or grilled chicken from Turkey, with a couple of also grilled green peppers and fries."
-   },
-   {
-    "f": "Kofte_ve_patates_puresi.jpg",
-    "w": 2560,
-    "h": 1920,
-    "lic": "CC BY-SA 4.0",
-    "art": "E4024",
-    "desc": "\"Köfte ve patates püresi\" (Turkish meatballs and mashed potatoes) with \"kıl biber\" (special, very thin green pepper) and fried onions."
-   },
-   {
-    "f": "Biber_kızartması.jpg",
-    "w": 2560,
-    "h": 1920,
-    "lic": "CC BY-SA 4.0",
-    "art": "E4024",
-    "desc": "\"Biber kızartması\" (fried green peppers) are a favourite side or entry dish in Turkey during summertime. They are eaten with garlic yogurt sauce (or sometimes w"
-   }
-  ]
- },
- "langos-0": {
-  "q": "Lángos",
-  "c": [
-   {
-    "f": "Lángos,_13_December_2023.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "SonoGrazy",
-    "desc": "Lángos preparato a Budapest nel 2023"
-   },
-   {
-    "f": "Hungarian_Lángos.jpg",
-    "w": 5312,
-    "h": 3984,
-    "lic": "CC BY-SA 4.0",
-    "art": "MichalPL",
-    "desc": "Lángos"
-   },
-   {
-    "f": "The_last_Lángos.jpg",
-    "w": 3648,
-    "h": 2736,
-    "lic": "CC BY-SA 4.0",
-    "art": "Elekes Andor",
-    "desc": "The last Lángos. On the 28th of February, 2020. Retro Lángos Büfé closing."
-   },
-   {
-    "f": "Langos_Eger_Hungary.jpg",
+    "f": "Tres_leches_Peru.jpg",
     "w": 4608,
     "h": 3456,
     "lic": "CC BY-SA 4.0",
-    "art": "sikeri",
-    "desc": "Langos Eger Hungary"
+    "art": "MiguelAlanCS",
+    "desc": "Torta tres leches preparada en España"
    },
    {
-    "f": "Lángos_groß.jpg",
-    "w": 2976,
-    "h": 2141,
-    "lic": "CC BY-SA 3.0",
-    "art": "Kobako",
-    "desc": "Lángos"
-   },
-   {
-    "f": "Langø_-_lystbådehavnen.JPG",
-    "w": 2592,
-    "h": 1944,
-    "lic": "CC BY-SA 3.0",
-    "art": "Hubertus45",
-    "desc": "The yacht habour \"Langø Lystbådehavn\" at the fishing village \"Langø\" located on the island Lolland im east Denmark."
-   },
-   {
-    "f": "Gedenktafel_Józsa_Lángos,_Szent_Borbála_Straße,_2021_Tatabánya-Óváros.jpg",
-    "w": 1972,
-    "h": 1576,
-    "lic": "CC BY-SA 3.0",
-    "art": "Globetrotter19",
-    "desc": "'Árkád' building. A three storey residential building with a arcade extension, shops services Plaque to Józsa Lángos is on its facade - c. 3-7 Szent Borbála Str"
-   },
-   {
-    "f": "Langos_with_prawns.JPG",
-    "w": 2592,
-    "h": 1944,
-    "lic": "CC BY-SA 3.0",
-    "art": "Niklas Henriksson",
-    "desc": "Home made langos with prawn and caviar."
-   },
-   {
-    "f": "Az_utolsó_lángosra_várva.jpg",
-    "w": 3648,
-    "h": 2736,
+    "f": "Tres_leches_cake_2025.jpg",
+    "w": 900,
+    "h": 1600,
     "lic": "CC BY-SA 4.0",
-    "art": "Elekes Andor",
-    "desc": "Retro Lángos Büfé."
+    "art": "Samizambak",
+    "desc": "Tres leches cake"
    },
    {
-    "f": "Frankfurt_Mainfest_2025_-_(lángos).jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Dr. Thomas Liptak",
-    "desc": "Frankfurt am Main: de:Mainfest (de:Lángos-Stand)"
-   },
-   {
-    "f": "Lángos_ingredients.png",
-    "w": 1485,
-    "h": 1788,
-    "lic": "CC BY-SA 4.0",
-    "art": "GeoO",
-    "desc": "Lángos ingredients. The visual was created on the basis of free images."
-   },
-   {
-    "f": "Langoš_se_sýrem.jpg",
-    "w": 4096,
-    "h": 2304,
-    "lic": "CC BY 4.0",
-    "art": "V0lkanic",
-    "desc": "Langoš se sýrem, kečupem a tatarkou"
-   }
-  ]
- },
- "langos-1": {
-  "q": "Budapest Parliament Danube",
-  "c": [
-   {
-    "f": "HUN-2015-Budapest-Hungarian_Parliament_(Budapest)_2015-02.jpg",
-    "w": 8328,
-    "h": 4685,
-    "lic": "CC BY-SA 4.0",
-    "art": "Godot13",
-    "desc": "Hungarian Parliament Building, Budapest, Hungary, 2015."
-   },
-   {
-    "f": "Budapest_Parliament_4604.JPG",
-    "w": 2048,
-    "h": 1250,
-    "lic": "CC BY-SA 3.0",
-    "art": "Dirk Beyer",
-    "desc": "Parliament building, Budapest"
-   },
-   {
-    "f": "Széchenyi_Chain_Bridge_in_Budapest_at_night.jpg",
-    "w": 3580,
-    "h": 2000,
-    "lic": "CC0",
-    "art": "Wilfredor",
-    "desc": "Night view of The Széchenyi Chain Bridge from Buda Castle in Budapest, Hungary"
-   },
-   {
-    "f": "Hungarian_Parliament_Building_2023-9.jpg",
-    "w": 5078,
-    "h": 2856,
-    "lic": "CC0",
-    "art": "Pierre Blaché",
-    "desc": "Hungarian Parliament Building is the seat of the National Assembly of Hungary, a notable landmark of Hungary"
-   },
-   {
-    "f": "Parliament_Building_Budapest_Hungary.jpg",
+    "f": "Porción_de_Tres_Leches_(Perú).JPG",
     "w": 1600,
     "h": 1200,
     "lic": "Public domain",
-    "art": "Ercsaba74",
-    "desc": "Parliament Palace, Budapest, Hungary"
+    "art": "Dtarazona",
+    "desc": "Una porción de la tradicional torta \"Tres Leches\", resalta el acompañamiento de canela pulverizada que se aprecia en uno de sus costados."
    },
    {
-    "f": "Danube_and_Hungarian_Parliament_Building_by_night.jpg",
-    "w": 4928,
+    "f": "Porción_tres_leches_peru.jpg",
+    "w": 3096,
+    "h": 4128,
+    "lic": "CC BY-SA 4.0",
+    "art": "MiguelAlanCS",
+    "desc": "Una porción de torta tres leches de Perú"
+   }
+  ]
+ },
+ "tresleches-1": {
+  "q": "Granada Nicaragua",
+  "c": [
+   {
+    "f": "Cathedral_of_Granada_Nicaragua.jpg",
+    "w": 1552,
+    "h": 2324,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sebastian Scheper",
+    "desc": "Our Lady of the Assumption Cathedral of Granada seen from the bell tower of the La Merced Church, Nicaragua."
+   },
+   {
+    "f": "Granada,_Nicaragua_10.jpg",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY-SA 2.0",
+    "art": "Brian Johnson &amp; Dane Kantner",
+    "desc": "View of Granada, Nicaragua"
+   },
+   {
+    "f": "Granada_Nicaragua_8.jpg",
+    "w": 3264,
+    "h": 1742,
+    "lic": "CC BY-SA 3.0",
+    "art": "MongeNajera",
+    "desc": "Granada Nicaragua"
+   },
+   {
+    "f": "Granada_Nicaragua_5.jpg",
+    "w": 2448,
     "h": 3264,
-    "lic": "CC BY-SA 4.0",
-    "art": "Florian Fèvre",
-    "desc": "Le Danube et le Parlement Hongrois à Budapest, en Février 2018."
+    "lic": "CC BY-SA 3.0",
+    "art": "MongeNajera",
+    "desc": "Granada Nicaragua"
    },
    {
-    "f": "HUN-2015-Budapest-Hungarian_Parliament_(Budapest)_2015-01.jpg",
-    "w": 8328,
-    "h": 4685,
-    "lic": "CC BY-SA 4.0",
-    "art": "Godot13",
-    "desc": "Hungarian Parliament Building, Budapest, Hungary, 2015."
+    "f": "Granada_Nicaragua_7.jpg",
+    "w": 1804,
+    "h": 1742,
+    "lic": "CC BY-SA 3.0",
+    "art": "MongeNajera",
+    "desc": "Granada Nicaragua"
    },
    {
-    "f": "Budapest_Parliament_amk.jpg",
-    "w": 2456,
-    "h": 1276,
-    "lic": "CC BY-SA 2.5",
-    "art": "user:AngMoKio",
-    "desc": "Budapest Parliament."
+    "f": "Granada_Nicaragua_6.jpg",
+    "w": 3264,
+    "h": 1045,
+    "lic": "CC BY-SA 3.0",
+    "art": "MongeNajera",
+    "desc": "Granada Nicaragua"
    },
    {
-    "f": "Parliament,_Danube,_2025_Budapest_masimov_(3).jpg",
-    "w": 4000,
-    "h": 2252,
-    "lic": "CC BY 3.0",
-    "art": "Asif Masimov",
-    "desc": "New York Cafe Hungary"
+    "f": "Nicaragua_2017-03-15_(33978834325).jpg",
+    "w": 5304,
+    "h": 3791,
+    "lic": "CC BY-SA 2.0",
+    "art": "Guillaume Baviere from Uppsala, Sweden",
+    "desc": "Cathédrale Notre-Dame de l'Assomption à Granada, Nicaragua."
    },
    {
-    "f": "Parliament,_Danube,_2025_Budapest_masimov_(1).jpg",
-    "w": 4000,
-    "h": 2252,
-    "lic": "CC BY 3.0",
-    "art": "Asif Masimov",
-    "desc": "Budapest markt"
+    "f": "Granada_Nicaragua_3.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 3.0",
+    "art": "MongeNajera",
+    "desc": "Granada Nicaragua"
    },
    {
-    "f": "Budapest_parliament_at_night.jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC0",
-    "art": "Prolete",
-    "desc": "Budapest parliament at night"
+    "f": "Granada_Nicaragua_2.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 3.0",
+    "art": "MongeNajera",
+    "desc": "Granada Nicaragua"
    },
    {
-    "f": "Budapest_1993_-_Parliament_across_the_Danube.jpg",
-    "w": 2860,
-    "h": 1964,
-    "lic": "CC BY-SA 4.0",
-    "art": "Infrogmation",
-    "desc": "Budapest 1993 - Parliament building seen from across the Danube"
+    "f": "Granada_Nicaragua_9.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 3.0",
+    "art": "MongeNajera",
+    "desc": "Granada Nicaragua"
+   },
+   {
+    "f": "Granada,_Nicaragua_2.jpg",
+    "w": 1024,
+    "h": 683,
+    "lic": "CC BY-SA 2.0",
+    "art": "Carlos Adampol",
+    "desc": "View of Granada, Nicaragua with the Cathedral."
+   },
+   {
+    "f": "Granada,_Nicaragua_(5202141242).jpg",
+    "w": 1280,
+    "h": 851,
+    "lic": "CC BY 2.0",
+    "art": "Delwin Steven Campbell",
+    "desc": "Granada, Nicaragua"
    }
   ]
  },
- "langos-2": {
-  "q": "Lake Balaton beach",
+ "tresleches-2": {
+  "q": "León Nicaragua cathedral",
   "c": [
    {
-    "f": "Man_in_Lake_Balaton_Fortepan_15356.jpg",
-    "w": 1127,
-    "h": 944,
-    "lic": "CC BY-SA 3.0",
-    "art": "FOTO:Fortepan — ID 15356: Adományozó/Donor: Pálfi Balázs. archive copy at the Wa",
-    "desc": "Location: Hungary, Lake Balaton"
+    "f": "Nicaragua_2017-03-13_(32976253324).jpg",
+    "w": 6000,
+    "h": 3737,
+    "lic": "CC BY-SA 2.0",
+    "art": "Guillaume Baviere from Uppsala, Sweden",
+    "desc": "La Catedral de León, Nicaragua."
    },
    {
-    "f": "View_of_Lake_Balaton_from_Siófok_2010.jpg",
-    "w": 9016,
-    "h": 2773,
-    "lic": "CC BY-SA 3.0",
-    "art": "Gothika",
-    "desc": "A Balaton Siófoknál"
-   },
-   {
-    "f": "Hungary,_Lake_Balaton_Fortepan_8633.jpg",
-    "w": 2882,
-    "h": 2046,
-    "lic": "CC BY-SA 3.0",
-    "art": "FOTO:Fortepan — ID 8633: Adományozó/Donor: Saly Noémi.",
-    "desc": "Location: Hungary, Lake Balaton"
-   },
-   {
-    "f": "Balaton_-_beach_in_Balatonföldvár.JPG",
-    "w": 2592,
-    "h": 1944,
-    "lic": "CC BY-SA 3.0",
-    "art": "Pudelek (Marcin Szala)",
-    "desc": "Beach in Balatonföldvár, Hungary"
-   },
-   {
-    "f": "Hungary,_Lake_Balaton_Fortepan_75889.jpg",
-    "w": 3337,
-    "h": 2037,
-    "lic": "CC BY-SA 3.0",
-    "art": "FOTO:Fortepan — ID 75889: Adományozó/Donor: Péchy László. archive copy at the Wa",
-    "desc": "Location: Hungary, Lake Balaton Tags: shore, pier, boat, bathing, bathing suit"
-   },
-   {
-    "f": "View_of_Lake_Balaton_from_Siófok._2009.jpg",
-    "w": 5291,
-    "h": 1522,
-    "lic": "Public domain",
-    "art": "Gothika",
-    "desc": "Lake Balaton"
-   },
-   {
-    "f": "Hungary,_Lake_Balaton_Fortepan_7224.jpg",
-    "w": 3764,
-    "h": 2418,
-    "lic": "CC BY-SA 3.0",
-    "art": "FOTO:Fortepan — ID 7224: Adományozó/Donor: Csontos Péter.",
-    "desc": "Location: Hungary, Lake Balaton Tags: bathing suit, exercise"
-   },
-   {
-    "f": "Children_1954,_Lake_Balaton_Fortepan_18599.jpg",
-    "w": 2464,
-    "h": 2499,
-    "lic": "CC BY-SA 3.0",
-    "art": "FOTO:Fortepan — ID 18599: Adományozó/Donor: Pohl Pálma.",
-    "desc": "Location: Hungary, Lake Balaton Tags: double portrait, kids, bathing suit, smile, reed, summer"
-   },
-   {
-    "f": "Hungary,_Lake_Balaton_Fortepan_60920.jpg",
-    "w": 5492,
-    "h": 3553,
-    "lic": "CC BY-SA 3.0",
-    "art": "FOTO:Fortepan — ID 60920: Adományozó/Donor: Lencse Zoltán. archive copy at the W",
-    "desc": "Location: Hungary, Lake Balaton Tags: tableau, women, man, shades, pier, shore, reed, sandal, air mattress, boat, summer"
-   },
-   {
-    "f": "Hungary,_Lake_Balaton_Fortepan_7175.jpg",
-    "w": 2918,
-    "h": 1958,
-    "lic": "CC BY-SA 3.0",
-    "art": "FOTO:Fortepan — ID 7175: Adományozó/Donor: Csontos Péter. archive copy at the Wa",
-    "desc": "Location: Hungary, Lake Balaton Tags: holiday, fun"
-   },
-   {
-    "f": "Balatonboglár,_Balaton,_170.jpg",
-    "w": 4288,
-    "h": 2848,
-    "lic": "CC BY-SA 4.0",
-    "art": "Christo",
-    "desc": "Balatonboglár, Balaton"
-   },
-   {
-    "f": "Balatonaliga,_Balaton,_28.jpg",
-    "w": 4288,
-    "h": 2848,
-    "lic": "CC BY-SA 4.0",
-    "art": "Christo",
-    "desc": "Balatonaliga, Balaton"
-   }
-  ]
- },
- "langos-3": {
-  "q": "Budapest Great Market Hall",
-  "c": [
-   {
-    "f": "Budapest_-_Great_Market_Hall_(Nagyvásárcsarnok).jpg",
-    "w": 4288,
-    "h": 2848,
-    "lic": "CC BY 4.0",
-    "art": "P. Hughes",
-    "desc": "Great Market Hall (Nagyvásárcsarnok) in Budapest, Hungary"
-   },
-   {
-    "f": "Great_Market_Hall,_Budapest_1987.03.10_(1).tif",
-    "w": 4272,
-    "h": 2904,
-    "lic": "CC BY-SA 3.0",
-    "art": "Derzsi Elekes Andor",
-    "desc": "Live on the 10th of March, 1987. Budapest, the Great Market Hall. Visit on the paprica line. Delegation of politicians, the staff of the Market Hall. Elekes And"
-   },
-   {
-    "f": "Staircase_in_the_Great_Market_Hall,_Budapest,_Hungary_-_March_2025.jpg",
-    "w": 3845,
-    "h": 5768,
-    "lic": "CC BY-SA 4.0",
-    "art": "BLloydT",
-    "desc": "A woman climbs a staircase inside the Great Market Hall in Budapest, Hungary."
-   },
-   {
-    "f": "Budapest_great_market_hall.jpg",
-    "w": 4228,
-    "h": 2778,
-    "lic": "Public domain",
-    "art": "Dd-ang2s",
-    "desc": "Photo of the Great Market Hall in Budapest District IX., Hungary."
-   },
-   {
-    "f": "GreatMarketHallBudapest_2014.jpg",
-    "w": 5184,
-    "h": 3456,
-    "lic": "CC0",
-    "art": "Perituss",
-    "desc": "Rear facade of the Great Market Hall in Budapest, Hungary."
-   },
-   {
-    "f": "Great_Market_Hall_(Budapest)_2006.jpg",
+    "f": "León_Cathedral,_Nicaragua_(181123419).jpg",
     "w": 2048,
     "h": 1536,
-    "lic": "CC BY-SA 3.0",
-    "art": "Assayas",
-    "desc": "Great Market Hall (Budapest)"
+    "lic": "CC BY 3.0",
+    "art": "Daniel Aufgang",
+    "desc": "León Cathedral, Nicaragua"
    },
    {
-    "f": "Great_Market_Hall_Budapest_(14118071876).jpg",
-    "w": 1024,
-    "h": 768,
+    "f": "Léon_Cathedral_in_1907_(Nicaragua).jpg",
+    "w": 720,
+    "h": 580,
+    "lic": "Public domain",
+    "art": "UnknownUnknown",
+    "desc": ""
+   },
+   {
+    "f": "Facade_of_the_Heroes_and_Martyrs_Park,_and_the_León_Cathedral_in_Nicaragua_1998.jpg",
+    "w": 1800,
+    "h": 1204,
+    "lic": "CC BY-SA 4.0",
+    "art": "Thomas Dahlstrøm Nielsen",
+    "desc": "Facade of the Heroes and Martyrs Park, and the León Cathedral in Nicaragua 1998"
+   },
+   {
+    "f": "Facade_of_the_Monument_to_Máximo_Jerez,_and_the_Cathedral_of_León_in_Nicaragua_1998.jpg",
+    "w": 1800,
+    "h": 1234,
+    "lic": "CC BY-SA 4.0",
+    "art": "Thomas Dahlstrøm Nielsen",
+    "desc": "Facade of the Monument to Máximo Jerez, and the León Cathedral in Nicaragua 1998"
+   },
+   {
+    "f": "Altar_in_the_cathedral_of_Leon_(Nicaragua).jpg",
+    "w": 800,
+    "h": 600,
+    "lic": "CC BY-SA 4.0",
+    "art": "Leon petrosyan",
+    "desc": "Altar in the Cathedral of León, Nicaragua"
+   },
+   {
+    "f": "Catedral_León,_Nicaragua_por_Richard_Weiss.JPG",
+    "w": 1005,
+    "h": 754,
+    "lic": "CC0",
+    "art": "SqueakBox",
+    "desc": "Catedral de León, Nicaragua por Richard Weiss"
+   },
+   {
+    "f": "Facade_of_Cathedral_at_Sunset_-_Leon_-_Nicaragua_(31563044745).jpg",
+    "w": 3648,
+    "h": 2736,
     "lic": "CC BY-SA 2.0",
-    "art": "Clay Gilliland",
-    "desc": "Great Market Hall Budapest"
+    "art": "Adam Jones from Kelowna, BC, Canada",
+    "desc": "Facade of Cathedral at Sunset - Leon - Nicaragua"
    },
    {
-    "f": "Great_Market_Hall_Budapest_(13954636748).jpg",
-    "w": 1024,
-    "h": 768,
+    "f": "View_through_Cathedral_Entrance_-_Leon_-_Nicaragua_(31470335401).jpg",
+    "w": 2736,
+    "h": 3648,
     "lic": "CC BY-SA 2.0",
-    "art": "Clay Gilliland",
-    "desc": "Great Market Hall Budapest"
+    "art": "Adam Jones from Kelowna, BC, Canada",
+    "desc": "View through Cathedral Entrance - Leon - Nicaragua"
    },
    {
-    "f": "20211009_Great_Market_Hall_Budapest-0448.jpg",
-    "w": 5702,
-    "h": 3801,
-    "lic": "CC0",
-    "art": "Balon Greyjoy",
-    "desc": "Great Market Hall (Nagyvásárcsarnok) in Budapest, Hungary."
+    "f": "Nuns_with_Priest_on_Cathedral_Steps_-_Leon_-_Nicaragua_(31190955660).jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 2.0",
+    "art": "Adam Jones from Kelowna, BC, Canada",
+    "desc": "Nuns with Priest on Cathedral Steps - Leon - Nicaragua"
    },
    {
-    "f": "20211009_Great_Market_Hall_Budapest-0444.jpg",
-    "w": 5638,
-    "h": 3759,
-    "lic": "CC0",
-    "art": "Balon Greyjoy",
-    "desc": "Great Market Hall (Nagyvásárcsarnok) in Budapest, Hungary."
+    "f": "View_of_Cathedral_from_Roof_-_Leon_-_Nicaragua_(31548746806).jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 2.0",
+    "art": "Adam Jones from Kelowna, BC, Canada",
+    "desc": "View of Cathedral from Roof - León, Nicaragua"
    },
    {
-    "f": "20211009_Great_Market_Hall_Budapest-0452.jpg",
-    "w": 5572,
-    "h": 3715,
-    "lic": "CC0",
-    "art": "Balon Greyjoy",
-    "desc": "Great Market Hall (Nagyvásárcsarnok) in Budapest, Hungary."
-   },
-   {
-    "f": "20211009_Great_Market_Hall_Budapest-0457.jpg",
-    "w": 5760,
-    "h": 3840,
-    "lic": "CC0",
-    "art": "Balon Greyjoy",
-    "desc": "Great Market Hall (Nagyvásárcsarnok) in Budapest, Hungary."
+    "f": "Maximo_Jerez_Monument_-_León,_Nicaragua_2.jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "CC BY 2.0",
+    "art": "eric molina",
+    "desc": "Monument to Máximo Jerez in front of the Assumption Cathedral in León, Nicaragua"
    }
   ]
  },
- "tteokbokki-0": {
-  "q": "Tteokbokki",
+ "tresleches-3": {
+  "q": "Evaporated milk condensed milk",
   "c": [
    {
-    "f": "Korean.snacks-Tteokbokki-08.jpg",
-    "w": 1280,
-    "h": 960,
+    "f": "Evaporated_Milk_and_Sweetened_Condensed_Milk_at_Wellcome_Supermarket_Possession_Street_shop.jpg",
+    "w": 4128,
+    "h": 3096,
+    "lic": "CC BY-SA 4.0",
+    "art": "Naimcbim Woadd",
+    "desc": "HK SW 上環 Sheung Wan Possession Street shop Wellcome Supermarket goods in May 2020"
+   },
+   {
+    "f": "Condensed_and_evaporated_milk.jpg",
+    "w": 960,
+    "h": 720,
+    "lic": "CC BY-SA 4.0",
+    "art": "Anders Lagerås",
+    "desc": "Evaporated and condensed milk"
+   },
+   {
+    "f": "The_new_way._Highland_evaporated_cream_is_clean_milk._(back).jpg",
+    "w": 902,
+    "h": 1500,
     "lic": "CC BY 2.0",
-    "art": "by jetalone (flickr)",
-    "desc": "Tteokbokki (떡볶이), Korean dish made by pan-fried ttoeok or rice cake with fish cakes in goguchang sauce. (chili pepper sauce)."
+    "art": "Boston Public Library",
+    "desc": "File name: 10_03_000430b Binder label: Beverages Title: The new way. Highland evaporated cream is clean milk. [back] Created/Published: Chicago : Edwards, Deuts"
    },
    {
-    "f": "Beef_rice_pasta_-_Korpan.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC0",
-    "art": "Andy Li",
-    "desc": "Non spicy version."
-   },
-   {
-    "f": "Chicken_Rice_Pasta_-_Korpan.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC0",
-    "art": "Andy Li",
-    "desc": "Reqested non-spicy."
-   },
-   {
-    "f": "Vegen_rice_pasta_(spicy_ver.)_-_korpan.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC0",
-    "art": "Andy Li",
-    "desc": "Spicy version."
-   },
-   {
-    "f": "Vegen_rice_pasta_(spicy_ver.)_-_Korpan.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC0",
-    "art": "Andy Li",
-    "desc": "vegen rice pasta (spicy ver.) - Korpan"
-   },
-   {
-    "f": "Tteokbokki_making_process_step_3.jpg",
-    "w": 6016,
-    "h": 4512,
+    "f": "HK_SW_上環_Sheung_Wan_水坑口街_Possession_Street_惠康超級市場_Wellcome_Supermarket_sweet_milk_壽星公_黑白牌_鷹牌_三花牌_April_2021_SS2.jpg",
+    "w": 4128,
+    "h": 3096,
     "lic": "CC BY-SA 4.0",
-    "art": "Teemeah",
-    "desc": "Tteokbokki making process step 3: adding spring onions, gochujang+gochugaru+sugar, and two boiled eggs"
+    "art": "Chitoern Tamiha",
+    "desc": "HK SW 上環 Sheung Wan 水坑口街 Possession Street in April 2021"
    },
    {
-    "f": "Korean.snacks-Tteokbokki-01.jpg",
-    "w": 1024,
-    "h": 768,
+    "f": "Pacific_Coast_Condensed_Milk_Co,_Monroe_(CURTIS_291).jpeg",
+    "w": 768,
+    "h": 641,
+    "lic": "Public domain",
+    "art": "Asahel Curtis",
+    "desc": "Building also says \"Carnation Milk\". Subjects (LCTGM): Dairy products industry--Washington (State)--Monroe; Industrial facilities--Washington (State)--Monroe Su"
+   },
+   {
+    "f": "Pacific_Coast_Condensed_Milk_Co,_Chehalis_(CURTIS_292).jpeg",
+    "w": 768,
+    "h": 601,
+    "lic": "Public domain",
+    "art": "Asahel Curtis",
+    "desc": "*Subjects (LCTGM): Dairying--Washington (State)--Chehalis; Industrial facilities--Washington (State)--Chehalis; Railroad cars--Washington (State)--Chehalis Subj"
+   },
+   {
+    "f": "HK_Drink_Cafe_de_Carol_Red_Happiness_Milk_n_Paper_Cups_a.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 3.0",
+    "art": "Arenece",
+    "desc": "大家樂的水吧一景 - zh:紙杯和zh:雙喜牌zh:淡奶"
+   },
+   {
+    "f": "Pacific_Coast_Condensed_Milk_Co_works_at_Kent_(CURTIS_1399).jpeg",
+    "w": 768,
+    "h": 597,
+    "lic": "Public domain",
+    "art": "Asahel Curtis",
+    "desc": "*Subjects (LCTGM): Dairying--Washington (State)--Kent; Industrial facilities--Washington (State)--Kent; Carts &amp; wagons--Washington (State)--Kent Subjects (L"
+   },
+   {
+    "f": "Pacific_Coast_Condensed_Milk_Co,_Mount_Vernon_(CURTIS_269).jpeg",
+    "w": 768,
+    "h": 648,
+    "lic": "Public domain",
+    "art": "Asahel Curtis",
+    "desc": "*Subjects (LCTGM): Dairying--Washington (State)--Mount Vernon; Industrial facilities--Washington (State)--Mount Vernon Subjects (LCSH): Pacific Coast Condensed "
+   },
+   {
+    "f": "HK_SKD_TKO_Po_Yap_Road_將軍澳廣場_Tseung_Kwan_O_Plaza_K-mart_fresh_food_indoor_market_shop_Kai_Bo_Food_Supermarket_goods_sweet_milk_壽星公_cans_milk_July_2021_SS2.jpg",
+    "w": 4128,
+    "h": 3096,
+    "lic": "CC BY-SA 4.0",
+    "art": "Gai H WOO Yasol iM",
+    "desc": "HK SKD TKO Po Yap Road zh:將軍澳廣場 Tseung Kwan O Plaza K-mart fresh food indoor market evening in July 2021"
+   },
+   {
+    "f": "The_new_way._Highland_evaporated_cream_is_clean_milk._(front).jpg",
+    "w": 1500,
+    "h": 894,
+    "lic": "CC BY 2.0",
+    "art": "Boston Public Library",
+    "desc": "File name: 10_03_000430a Binder label: Beverages Title: The new way. Highland evaporated cream is clean milk. [front] Created/Published: Chicago : Edwards, Deut"
+   },
+   {
+    "f": "The_new_way._Highland_evaporated_cream_is_clean_milk._-_DPLA_-_f84a62ccfdbf2e55538ba59f3f3142fe_(page_2).jpg",
+    "w": 2007,
+    "h": 3339,
+    "lic": "Public domain",
+    "art": "",
+    "desc": "Title from item.; Date supplied by cataloger.; Helvetia Milk Condensing Co."
+   }
+  ]
+ },
+ "anticuchos-0": {
+  "q": "Anticuchos",
+  "c": [
+   {
+    "f": "Sliced-up_anticuchos_on_a_plate.jpg",
+    "w": 2533,
+    "h": 1281,
+    "lic": "CC0",
+    "art": "Ser Amantio di Nicolao",
+    "desc": "Sliced-up anticuchos on a plate"
+   },
+   {
+    "f": "Anticuchos_on_a_skewer,_Raices_Peruvian_Cuisine.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC0",
+    "art": "Ser Amantio di Nicolao",
+    "desc": "Anticuchos on a skewer"
+   },
+   {
+    "f": "Anticucho_del_Perú.JPG",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 3.0",
+    "art": "No machine-readable author provided. Manuel González Olaechea assumed (based on ",
+    "desc": "Description: Peruvian cuisine Name: Anticucho Country : Peru Photographer: © Manuel González Olaechea y Franco Shot date : February, 10th , 2007"
+   },
+   {
+    "f": "Anticuchos_-_Flickr_-_rvcolmenares.jpg",
+    "w": 6000,
+    "h": 4000,
     "lic": "CC BY-SA 2.0",
-    "art": "by johl",
-    "desc": "Tteokbokki, a Korean snack made with rice cake, fish cake, vegetables and gochujang condiment."
+    "art": "Rosa Virginia Colmenares from Santiago, Chile",
+    "desc": "Anticuchos"
    },
    {
-    "f": "Tteokbokki_making_process_step_5.jpg",
-    "w": 6016,
-    "h": 4512,
+    "f": "Cochabamba_-_Bolivia_-_Salay_dancers_eating_anticuchos.jpg",
+    "w": 762,
+    "h": 1041,
     "lic": "CC BY-SA 4.0",
-    "art": "Teemeah",
-    "desc": "Tteokbokki making process step 5: serving"
+    "art": "Guillotinado",
+    "desc": "Danzarines de salay compartiendo un anticucho después de la entrada del Corso de Corsos del carnaval cochabambino 2026"
    },
    {
-    "f": "Garaetteok_Tteokbokki.jpg",
+    "f": "Anticuchos!.JPG",
+    "w": 4752,
+    "h": 3168,
+    "lic": "CC BY-SA 4.0",
+    "art": "Isabel Saavedra Fierro",
+    "desc": "Comida deliciosamente típica Chilena!!!"
+   },
+   {
+    "f": "Anticuchos_(3551951757).jpg",
+    "w": 667,
+    "h": 1000,
+    "lic": "CC BY 2.0",
+    "art": "Jennifer Woodard Maderazo from Barcelona, Spain",
+    "desc": "at La Mar. &lt;a href=\"http://www.yelp.com/biz/la-mar-cebicheria-peruana-san-francisco-2\" rel=\"noreferrer nofollow\"&gt;www.yelp.com/biz/la-mar-cebicheria-peruan"
+   },
+   {
+    "f": "Anticuchos!!!.jpg",
+    "w": 2160,
+    "h": 3840,
+    "lic": "CC BY-SA 4.0",
+    "art": "Salome22081983",
+    "desc": "Los anticuchos son trozos de carne ensartadas en un fierro delgado, el cual se asa en la parrilla. Los anticuchos llevan carne de vacuno, trozos de cebolla, lon"
+   },
+   {
+    "f": "Anticuchos_en_Lima.jpg",
+    "w": 3456,
+    "h": 5184,
+    "lic": "CC BY 2.0",
+    "art": "Heather Sperling",
+    "desc": "Anticuchos at Mistura"
+   },
+   {
+    "f": "Anticuchos_de_Corazon.jpg",
+    "w": 3120,
+    "h": 4160,
+    "lic": "CC0",
+    "art": "August Dominus",
+    "desc": "peruansko jelo anticuchos de corazon, posluženo u restoranu u Arequipi"
+   },
+   {
+    "f": "Anticuchos_01.JPG",
+    "w": 4608,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Marco Antonio Correa Flores",
+    "desc": "Anticuchos en la parrilla"
+   },
+   {
+    "f": "Anticuchos_y_mollejitas.jpg",
+    "w": 800,
+    "h": 600,
+    "lic": "CC BY 2.0",
+    "art": "Jorge Gobbi",
+    "desc": "El plato de anticuchos y mollejitas que comí en Puro Corazón, un restaurante en San Miguel, Lima, que se especializa en platos basados en corazón de vaca. En el"
+   }
+  ]
+ },
+ "anticuchos-1": {
+  "q": "Lima Plaza de Armas",
+  "c": [
+   {
+    "f": "Escolta_presidencial,_Plaza_de_Armas,_Lima,_Perú,_2015-07-28,_DD_40.JPG",
+    "w": 4627,
+    "h": 5374,
+    "lic": "CC BY-SA 4.0",
+    "art": "Diego Delso",
+    "desc": "Presidential guard of Peru during Peru's National (Independence) Day in front of the Government Palace, Plaza de Armas, Lima, Peru."
+   },
+   {
+    "f": "Fuente,_Plaza_de_Armas,_Lima,_Perú,_2015-07-28,_DD_28.JPG",
+    "w": 5605,
+    "h": 8407,
+    "lic": "CC BY-SA 4.0",
+    "art": "Diego Delso",
+    "desc": "Fountains, Plaza de Armas, Lima, Peru"
+   },
+   {
+    "f": "Escolta_presidencial,_Plaza_de_Armas,_Lima,_Perú,_2015-07-28,_DD_27.JPG",
+    "w": 6083,
+    "h": 4055,
+    "lic": "CC BY-SA 4.0",
+    "art": "Diego Delso",
+    "desc": "Presidential guard, Plaza de Armas, Lima, Peru"
+   },
+   {
+    "f": "Catedral,_Plaza_de_Armas,_Lima,_Perú,_2015-07-28,_DD_31.JPG",
+    "w": 4899,
+    "h": 8620,
+    "lic": "CC BY-SA 4.0",
+    "art": "Diego Delso",
+    "desc": "Lima Cathedral, Peru"
+   },
+   {
+    "f": "Catedral,_Plaza_de_Armas,_Lima,_Perú,_2015-07-28,_DD_30.JPG",
+    "w": 5326,
+    "h": 8688,
+    "lic": "CC BY-SA 4.0",
+    "art": "Diego Delso",
+    "desc": "Lima Cathedral, Peru"
+   },
+   {
+    "f": "Catedral,_Plaza_de_Armas,_Lima,_Perú,_2015-07-28,_DD_34.JPG",
+    "w": 5100,
+    "h": 7756,
+    "lic": "CC BY-SA 4.0",
+    "art": "Diego Delso",
+    "desc": "Lima Cathedral, Peru"
+   },
+   {
+    "f": "Plaza_de_Armas,_Lima,_Peru.jpg",
+    "w": 2048,
+    "h": 694,
+    "lic": "CC BY-SA 2.0",
+    "art": "Allan Grey",
+    "desc": "Plaza de Armas, Lima, Peru"
+   },
+   {
+    "f": "La_Pila_Lima_Plaza_de_Armas_No._17._Eduardo_Polack,_Lima_(Perú).png",
+    "w": 1522,
+    "h": 858,
+    "lic": "Public domain",
+    "art": "Eduardo Polack",
+    "desc": "«La Pila Lima Plaza de Armas No. 17. Eduardo Polack, Lima (Perú).»"
+   },
+   {
+    "f": "Catedral,_Plaza_de_Armas,_Lima,_Perú,_2015-07-28,_DD_32.JPG",
+    "w": 4341,
+    "h": 8385,
+    "lic": "CC BY-SA 4.0",
+    "art": "Diego Delso",
+    "desc": "Lima Cathedral, Peru"
+   },
+   {
+    "f": "Palacio_Arzobispal,_Plaza_de_Armas,_Lima,_Perú,_2015-07-28,_DD_29.JPG",
+    "w": 5657,
+    "h": 8574,
+    "lic": "CC BY-SA 4.0",
+    "art": "Diego Delso",
+    "desc": "Archiepiscopal Palace, Plaza de Armas, Lima, Peru"
+   },
+   {
+    "f": "Lima_-_Plaza_de_Armas_Dusk3.jpg",
+    "w": 3008,
+    "h": 2000,
+    "lic": "CC BY 2.0",
+    "art": "robertluna3",
+    "desc": "Lima, Peru, Plaza de Armas at Dusk."
+   },
+   {
+    "f": "Lima_-_Plaza_de_Armas_Dusk2.jpg",
+    "w": 2973,
+    "h": 1982,
+    "lic": "CC BY 2.0",
+    "art": "robertluna3",
+    "desc": "Lima, Peru, Plaza de Armas at Dusk."
+   }
+  ]
+ },
+ "anticuchos-2": {
+  "q": "Barranco Lima",
+  "c": [
+   {
+    "f": "Barranco,_Lima,_Perú.jpg",
     "w": 4032,
     "h": 3024,
-    "lic": "CC0",
-    "art": "Kimseoeun2023079825",
-    "desc": "It’s a signature menu of tteokbokki franchise “woorihalme tteokbokki” It’s a tteokbokki which is consist of garraetteok."
+    "lic": "CC BY-SA 2.0",
+    "art": "Jaime Troncoso",
+    "desc": "graffitti en Barranco"
    },
    {
-    "f": "Tteokbokki_making_process_step_4.jpg",
-    "w": 3024,
-    "h": 4032,
+    "f": "Barranco,_Lima,_Perú._-_48529696967.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 2.0",
+    "art": "Jaime Troncoso",
+    "desc": "Barranco, Lima, Perú. - 48529696967"
+   },
+   {
+    "f": "Barranco_Playa.jpg",
+    "w": 3112,
+    "h": 1750,
     "lic": "CC BY-SA 4.0",
-    "art": "Teemeah",
-    "desc": "Tteokbokki making process step 4: boiling it down so that the sauce thickens"
+    "art": "BBCLCD",
+    "desc": "Port and beach at Barranco, suburb of Lima, Peru"
    },
    {
-    "f": "Tteokbokki_Dukki_Berlin.jpg",
+    "f": "Lima,_Peru_-_Highrise_Apartments_&_Park_(Barranco_District).jpg",
+    "w": 960,
+    "h": 720,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ianyou78",
+    "desc": "Highrise apartments &amp; park in Barranco District, Lima, Peru."
+   },
+   {
+    "f": "Lima,_Peru_-_Library_of_Barranco.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 3.0",
+    "art": "Donairesunovi",
+    "desc": "Library in Barranco District."
+   },
+   {
+    "f": "Canta_Rana,_Barranco,_Lima,_Peru.jpg",
+    "w": 3776,
+    "h": 2520,
+    "lic": "CC BY 2.0",
+    "art": "S. Sasaki",
+    "desc": "Canta Rana, Barranco, Lima, Peru."
+   },
+   {
+    "f": "Mural_Barranco,_Lima,_Perú.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 2.0",
+    "art": "Jaime Troncoso",
+    "desc": "Mural Barranco, Lima, Perú. don gato"
+   },
+   {
+    "f": "Lima,_Peru_-_Barranco_Skyline.jpg",
+    "w": 4928,
+    "h": 3264,
+    "lic": "CC BY 2.0",
+    "art": "Avodrocc",
+    "desc": "Barranco District, Lima, Peru city."
+   },
+   {
+    "f": "Bathing_in_Barranco_(Lima,_Peru).jpg",
+    "w": 800,
+    "h": 600,
+    "lic": "CC BY 2.0",
+    "art": "stevendamron",
+    "desc": "Bathing in Barranco."
+   },
+   {
+    "f": "Fachada_lateral_de_la_Parroquia_de_la_Santísima_Cruz,_en_Barranco,_Lima,_Peru.jpg",
+    "w": 1972,
+    "h": 3505,
+    "lic": "CC BY-SA 4.0",
+    "art": "YusmarBlanco",
+    "desc": "La Parroquia de la Santísima Cruz no solo es un ícono visual de Barranco, sino que su origen está profundamente ligado a la fe y a un evento que cambió el rostr"
+   },
+   {
+    "f": "Barranco_Marathon_2012_-_Lima,_Peru_001.jpg",
+    "w": 1632,
+    "h": 918,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ianyou78",
+    "desc": "Marathon in Barranco district, Lima, Peru."
+   },
+   {
+    "f": "Lima,_Peru_-_Barranco_monument.jpg",
+    "w": 2048,
+    "h": 1154,
+    "lic": "CC BY-SA 3.0",
+    "art": "Tremoro0",
+    "desc": "A monument in Barranco."
+   }
+  ]
+ },
+ "anticuchos-3": {
+  "q": "Ají panca",
+  "c": [
+   {
+    "f": "Ají_panca.jpg",
+    "w": 2567,
+    "h": 2094,
+    "lic": "CC BY-SA 4.0",
+    "art": "MiguelAlanCS",
+    "desc": "pasta de ají panca"
+   },
+   {
+    "f": "Pasta_de_aji_panca.jpg",
+    "w": 3380,
+    "h": 2602,
+    "lic": "CC BY-SA 4.0",
+    "art": "MiguelAlanCS",
+    "desc": "aji panca"
+   },
+   {
+    "f": "Bolsa_de_aji_panca.jpg",
+    "w": 3096,
+    "h": 4128,
+    "lic": "CC BY-SA 4.0",
+    "art": "MiguelAlanCS",
+    "desc": "Bolsa de Ají panca."
+   },
+   {
+    "f": "ChilisZumTrocknenAusgelgtPeru.jpg",
+    "w": 5000,
+    "h": 3333,
+    "lic": "CC BY-SA 4.0",
+    "art": "Heimfoto",
+    "desc": "Zum Trocknen ausgelegte Chilis in einem peruanischen Tal nahe des Pazifiks. Im Hintergrund Säcke voll mit getrockneten Chilis."
+   },
+   {
+    "f": "Ajies_secos_Arequipa_(Pérou).jpg",
+    "w": 1920,
+    "h": 1280,
+    "lic": "CC BY 2.0",
+    "art": "Christian Bellazzi",
+    "desc": "aji panca y aji mirasol"
+   },
+   {
+    "f": "Peruvian_adobo_chicken.JPG",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY 3.0",
+    "art": "Polytheorist",
+    "desc": "Peruvian Adobo Chicken (made from Aji Panca)"
+   },
+   {
+    "f": "Pasta_de_aji_amarillo.jpg",
+    "w": 3505,
+    "h": 3070,
+    "lic": "CC BY-SA 4.0",
+    "art": "MiguelAlanCS",
+    "desc": "aji panca"
+   },
+   {
+    "f": "Chuño,_chuño_tunta_y_especias,_mercado_Lanza.jpg",
+    "w": 719,
+    "h": 1270,
+    "lic": "CC BY-SA 4.0",
+    "art": "Q'orikenti",
+    "desc": "Chuño, chuño tunta, ají panca, ajo y otras especias, mercado Lanza, La Paz - Bolivia. #Wikimixtura23"
+   },
+   {
+    "f": "Le_piment_de_Big_Sun_à_l'ENSA_de_thies_04.jpg",
+    "w": 4496,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kalamuh 045",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Habanero_plant.jpg",
+    "w": 2862,
+    "h": 1816,
+    "lic": "CC BY-SA 4.0",
+    "art": "InitHello",
+    "desc": "A cultivated habanero plant with seven fruits, four of them partly mature, one approaching maturity, and two fully grown but not yet showing signs of ripening. "
+   },
+   {
+    "f": "Piment_Habanero_originaire_de_la_Mexique_02.jpg",
+    "w": 4928,
+    "h": 3280,
+    "lic": "CC BY-SA 4.0",
+    "art": "Abdelazizeric",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Piment_Bonda_man_jack_Capsicum_chinense.jpg",
+    "w": 1394,
+    "h": 1728,
+    "lic": "CC BY 4.0",
+    "art": "Arn",
+    "desc": "Capsicum chinense Piment Bonda man jack en pépinière à Château Gaillard en Martinique"
+   }
+  ]
+ },
+ "currywurst-0": {
+  "q": "Currywurst",
+  "c": [
+   {
+    "f": "Curryking-4612.jpg",
+    "w": 4581,
+    "h": 3054,
+    "lic": "CC BY-SA 4.0",
+    "art": "Superbass",
+    "desc": "Curry King extra scharf von Meica, erhitzt in der Mikrowelle und mit beiliegendem Currypulver bestreut"
+   },
+   {
+    "f": "Currywurst-2024.jpg",
+    "w": 2082,
+    "h": 1475,
+    "lic": "CC BY-SA 4.0",
+    "art": "Richard Mischau, Britta Mischau",
+    "desc": "Original Berliner Currywurst"
+   },
+   {
+    "f": "Currywurst-1.jpg",
+    "w": 2586,
+    "h": 2025,
+    "lic": "CC BY-SA 3.0",
+    "art": "Rainer Z ...",
+    "desc": "Currywurst, Berlin Stil"
+   },
+   {
+    "f": "German_Currywurst_-_The_Flying_Saucer_2024-10-07.jpg",
+    "w": 8160,
+    "h": 6144,
+    "lic": "CC0",
+    "art": "Andy Li",
+    "desc": "Oktoberfest specials. Description on menu: \"Served in a bun with traditional German currywurst sauce, gherkins and crispy onion\""
+   },
+   {
+    "f": "Currywurst_hamburg.jpg",
+    "w": 3701,
+    "h": 2340,
+    "lic": "CC BY-SA 4.0",
+    "art": "Elfabso",
+    "desc": "Currywurst with french fries"
+   },
+   {
+    "f": "20220430_currywurst.jpg",
+    "w": 4032,
+    "h": 2268,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ziko van Dijk",
+    "desc": "Currywurst, as ordered in Wuppertal (NRW, Germany). With french fries on a plate."
+   },
+   {
+    "f": "Currywurst_Imbiss.jpg",
     "w": 4000,
     "h": 3000,
     "lic": "CC BY-SA 4.0",
-    "art": "Benreis",
-    "desc": "Tteokbokki are fresh handmade rice cakes in spicy gochujang sauce with fresh carrots and spring onions. Photographed at the Korean restaurant DUKKI, Burgsdorfst"
+    "art": "DYVER",
+    "desc": "Mit Brot &amp; Kartoffelsalat"
    },
    {
-    "f": "Korean_rice_cake_(tteokbokki).jpg",
+    "f": "2023-01-23_Currywurst_in_Berlin.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Maksym Kozlenko",
+    "desc": "Currywurst in Berlin"
+   },
+   {
+    "f": "20221103_150533_Currywurst_im_Blätterteig.jpg",
+    "w": 4032,
+    "h": 2268,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ziko",
+    "desc": "Currywurst in flaky pastry, the Netherlands"
+   },
+   {
+    "f": "DB_Currywurst_Spezi_Rhine.jpg",
     "w": 3000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "D-44203",
+    "desc": "A meal consisting of vegan currywurst and French fries in the Bordrestaurant aboard a DB ICE 1 on the Left Rhine railway."
+   },
+   {
+    "f": "Currywurst_with_fries_at_Schindlers_Tankstelle,_Ritanlu_(20220909155157).jpg",
+    "w": 3869,
+    "h": 2579,
+    "lic": "CC BY-SA 4.0",
+    "art": "N509FZ",
+    "desc": "CNY 88. The currywurst is a fast food in Germany, but it's not the case in Beijing."
+   },
+   {
+    "f": "Currywurst_at_a_poutine_restaurant_in_Berlin.jpg",
+    "w": 4000,
     "h": 3000,
-    "lic": "CC0",
-    "art": "Fumikas Sagisavas",
-    "desc": "Korean rice cake (tteokbokki)"
+    "lic": "CC BY 4.0",
+    "art": "Alex Sirac",
+    "desc": "Currywurst at a poutine restaurant in Berlin"
    }
   ]
  },
- "tteokbokki-1": {
-  "q": "Seoul Gwangjang Market",
+ "currywurst-1": {
+  "q": "Berlin Brandenburg Gate",
   "c": [
    {
-    "f": "Gwangjang_Market,_Seoul_02.jpg",
-    "w": 3939,
-    "h": 2203,
-    "lic": "CC0",
-    "art": "Bgag",
-    "desc": "Gwangjang Market, Seoul"
+    "f": "Brandenburg_Gate_Quadriga_at_Night.jpg",
+    "w": 3032,
+    "h": 2274,
+    "lic": "CC BY-SA 2.5",
+    "art": "א (Aleph) Creator: Johann Gottfried Schadow",
+    "desc": "This picture is a close-up of the quadriga on top of the Brandenburg Gate in Berlin (Germany) at night. The sculpture was produced by Johann Gottfried Schadow i"
    },
    {
-    "f": "Dongdaemun_Shopping_Complex,_Seoul_4.jpg",
-    "w": 5400,
-    "h": 3600,
+    "f": "Brandenburger_Tor_morgens.jpg",
+    "w": 5009,
+    "h": 3347,
+    "lic": "CC BY-SA 3.0",
+    "art": "Thomas Wolf, www.foto-tw.de",
+    "desc": "The Brandenburg Gate in Berlin, Germany"
+   },
+   {
+    "f": "Brandenburger_Tor_nachts.jpg",
+    "w": 5138,
+    "h": 2584,
+    "lic": "CC BY-SA 3.0",
+    "art": "Thomas Wolf, www.foto-tw.de",
+    "desc": "The Brandenburg Gate in Berlin, Germany"
+   },
+   {
+    "f": "Brandenburger_Tor_nachts_2012-07.jpg",
+    "w": 5421,
+    "h": 2718,
+    "lic": "CC BY-SA 3.0",
+    "art": "Thomas Wolf, www.foto-tw.de",
+    "desc": "The Brandenburg Gate in Berlin, Germany"
+   },
+   {
+    "f": "Brandenburg_Gate_-_Brandenburger_Tor_-_Berlin_-_Germany_-_02.jpg",
+    "w": 6500,
+    "h": 4402,
+    "lic": "CC BY-SA 3.0",
+    "art": "Norbert Nagel",
+    "desc": "Brandenburg Gate, Berlin, Germany."
+   },
+   {
+    "f": "Brandenburg_Gate_-_Brandenburger_Tor_-_Berlin_-_Germany_-_01.jpg",
+    "w": 5800,
+    "h": 3921,
+    "lic": "CC BY-SA 3.0",
+    "art": "Norbert Nagel",
+    "desc": "Brandenburg Gate, Berlin, Germany."
+   },
+   {
+    "f": "Brandenburg_Gate_-_Brandenburger_Tor_-_Berlin_-_Germany_-_03.jpg",
+    "w": 6500,
+    "h": 4338,
+    "lic": "CC BY-SA 3.0",
+    "art": "Norbert Nagel",
+    "desc": "Brandenburg Gate, Berlin, Germany."
+   },
+   {
+    "f": "Mars_statue_-_Brandenburg_Gate_-_Brandenburger_Tor_-_Berlin_-_Germany.jpg",
+    "w": 4504,
+    "h": 6500,
+    "lic": "CC BY-SA 3.0",
+    "art": "Norbert Nagel",
+    "desc": "Mars statue, Brandenburg Gate, Berlin, Germany."
+   },
+   {
+    "f": "Minerva_statue_-_Brandenburg_Gate_-_Brandenburger_Tor_-_Berlin_-_Germany.jpg",
+    "w": 4297,
+    "h": 6500,
+    "lic": "CC BY-SA 3.0",
+    "art": "Norbert Nagel",
+    "desc": "Minerva Statue, Brandenburg Gate, Berlin, Germany."
+   },
+   {
+    "f": "Bundesarchiv_Bild_183-85458-0002,_Berlin,_Mauerbau,_Kampfgruppen_am_Brandenburger_Tor.jpg",
+    "w": 773,
+    "h": 800,
+    "lic": "CC BY-SA 3.0 de",
+    "art": "Peter Heinz Junge",
+    "desc": "Hinter den bewaffneten Kampfgruppen stehen mehrere Wasserwerfer IFA G5 SK-2 (Sonderkraftfahrzeug 2) bereit."
+   },
+   {
+    "f": "Berlin,_Brandenburger_Tor_--_2008_--_0153.jpg",
+    "w": 2957,
+    "h": 2262,
     "lic": "CC BY-SA 4.0",
-    "art": "kallerna",
-    "desc": "Gwangjang Market vendor serving food. Seoul, South Korea."
+    "art": "Dietmar Rabich",
+    "desc": "This is a picture of the Berliner Kulturdenkmal (cultural monument) with the ID"
    },
    {
-    "f": "Dongdaemun_Shopping_Complex,_Seoul_2.jpg",
-    "w": 5400,
-    "h": 3600,
+    "f": "View_of_the_Brandenburg_Gate_from_Victory_Column._Berlin,_Germany.jpg",
+    "w": 3836,
+    "h": 2760,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ввласенко",
+    "desc": "View of the Brandenburg Gate from Victory Column. Berlin, Germany"
+   }
+  ]
+ },
+ "currywurst-2": {
+  "q": "Berlin Kreuzberg street",
+  "c": [
+   {
+    "f": "Berlin,_Kreuzberg_Denkmal.jpg",
+    "w": 3234,
+    "h": 2156,
     "lic": "CC BY-SA 4.0",
-    "art": "kallerna",
-    "desc": "Gwangjang Market vendors serving food for customers. Seoul, South Korea."
+    "art": "Alta Falisa",
+    "desc": "Commemorative Memorial to the 1813 – 1815 Wars of Liberation from the napolenoic occupation of several German states (\"Befreiungskriege\"), designed in 1817 and "
    },
    {
-    "f": "Gwangjang_Market,_Seoul_01.jpg",
-    "w": 5184,
-    "h": 3456,
-    "lic": "CC0",
-    "art": "Bgag",
-    "desc": "Gwangjang Market, Seoul"
+    "f": "Berlin-Kreuzberg_Falckensteinstraße.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 3.0",
+    "art": "Assenmacher",
+    "desc": "Falckensteinstraße in Berlin-Kreuzberg (Germany)"
    },
    {
-    "f": "Seoul,_Jongno_District,_Gwangjang_Market,_Jeon.jpg",
+    "f": "Schöneberger_Straße,_Berlin-Kreuzberg,_Blick_Richtung_Norden-8340.jpg",
+    "w": 6656,
+    "h": 3744,
+    "lic": "CC BY-SA 4.0",
+    "art": "Raimond Spekking",
+    "desc": "Schöneberger Straße, Berlin-Kreuzberg, Blick Richtung Norden. Im linken Bereich die denkmalgeschützte Hochbahnstrecke"
+   },
+   {
+    "f": "Schöneberger_Straße,_Berlin-Kreuzberg,_Blick_Richtung_Süden-8338.jpg",
+    "w": 5885,
+    "h": 3310,
+    "lic": "CC BY-SA 4.0",
+    "art": "Raimond Spekking",
+    "desc": "Schöneberger Straße, Berlin-Kreuzberg, Blick Richtung Süden. Im rechten Bereich die denkmalgeschützte Hochbahnstrecke, mittig das Eingangsbauwerk zur U-Bahn-Sta"
+   },
+   {
+    "f": "Kreuzberg_Schöneberger_Straße.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Fridolin freudenfett",
+    "desc": "Kreuzberg Schöneberger Straße"
+   },
+   {
+    "f": "Kreuzberg_Schöneberger_Straße_KFZ-Werkstatt.jpg",
+    "w": 4080,
+    "h": 3060,
+    "lic": "CC BY-SA 4.0",
+    "art": "Fridolin freudenfett",
+    "desc": "Berlin-Kreuzberg, Schöneberger Straße 22, Gegenüber der Straße „Hafenplatz“. Ein alter Garagenkomplex mit KFZ-Werkstatt und einem Imbis zur Straße hin. Das Gelä"
+   },
+   {
+    "f": "Kreuzberg_Schöneberger_Straße_KFZ-Werkstatt-001.jpg",
+    "w": 4080,
+    "h": 3060,
+    "lic": "CC BY-SA 4.0",
+    "art": "Fridolin freudenfett",
+    "desc": "Berlin-Kreuzberg, Schöneberger Straße 22, Gegenüber der Straße „Hafenplatz“. Ein alter Garagenkomplex mit KFZ-Werkstatt und einem Imbis zur Straße hin. Das Gelä"
+   },
+   {
+    "f": "Kreuzberg_Schöneberger_Straße_KFZ-Werkstatt-002.jpg",
+    "w": 4080,
+    "h": 3060,
+    "lic": "CC BY-SA 4.0",
+    "art": "Fridolin freudenfett",
+    "desc": "Berlin-Kreuzberg, Schöneberger Straße 22, Gegenüber der Straße „Hafenplatz“. Ein alter Garagenkomplex mit KFZ-Werkstatt und einem Imbis zur Straße hin. Das Gelä"
+   },
+   {
+    "f": "Ghost_bike_Falckensteinstraße_Berlin_Kreuzberg_2022.jpg",
+    "w": 3968,
+    "h": 2976,
+    "lic": "CC BY-SA 4.0",
+    "art": "SupapleX",
+    "desc": "Ghost Bike in Erinnerung an einen bei einem Unfall getöteten Radfahrer an der Falckensteinstraße in Berlin Kreuzberg. Gedenkinschrift: \"† Radfahrer 71 Jahre 23."
+   },
+   {
+    "f": "M99_gemischtwarenladen-f-revolutionsbedarf_falckensteinstr_46_2023-09-03.png",
+    "w": 5113,
+    "h": 3841,
+    "lic": "CC BY-SA 4.0",
+    "art": "Babewyn",
+    "desc": "M99 Gemischtwarenladen für Revolutionsbedarf (im Exil) (M99 General Store for Revolution Supplies (in exile)), Falckensteinstraße 46 (from 1985 until its evicti"
+   },
+   {
+    "f": "Amtsgericht_Tempelhof-Kreuzberg,_Familiengericht,_Postbank-Hochhaus,_Berlin-Kreuzberg-0054.jpg",
+    "w": 6621,
+    "h": 5835,
+    "lic": "CC BY-SA 4.0",
+    "art": "Raimond Spekking",
+    "desc": "Amtsgericht Tempelhof-Kreuzberg, Familiengericht. rechts: Postbank-Hochhaus, im Umbau zur \"Die Macherei Berlin-Kreuzberg\", Berlin-Kreuzberg"
+   },
+   {
+    "f": "Berlin-Kreuzberg_Schöneberger_Straße.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 3.0",
+    "art": "Assenmacher",
+    "desc": "Schöneberger Straße in Berlin-Kreuzberg (Germany)"
+   }
+  ]
+ },
+ "currywurst-3": {
+  "q": "Currywurst stand Berlin",
+  "c": [
+   {
+    "f": "Currywurst_Stand_Berlin.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Geoprofi Lars",
+    "desc": "Currywurstbude an der Karl-Liebknecht-Straße nahe dem Alexanderplatz in Berlin-Mitte"
+   },
+   {
+    "f": "Savignyplatz_-_Hasenecke.jpg",
     "w": 6000,
     "h": 4000,
     "lic": "CC BY-SA 4.0",
-    "art": "Dr. Thomas Liptak",
-    "desc": "Seoul: Jongno District, Gwangjang Market (Jeon vendor)"
+    "art": "Joe Mabel",
+    "desc": "Hasenecke, currywurst stand at Savignyplatz, Berlin-Charlottenburg, Germany."
    },
    {
-    "f": "Korea-Seoul-Gwangjang_Market-01.jpg",
-    "w": 2272,
-    "h": 1704,
-    "lic": "CC BY-SA 2.0",
-    "art": "ayustety",
-    "desc": "Gwangjang Market, one of the Dongdaemun Markets"
-   },
-   {
-    "f": "Gwangjang_Market,_Seoul_2020-02-01.jpg",
-    "w": 3819,
-    "h": 2148,
-    "lic": "CC BY-SA 4.0",
-    "art": "Stck w This photo was taken with Sharp Aquos R3",
-    "desc": "Gwangjang Market, Seoul, South Korea"
-   },
-   {
-    "f": "Hong_Lim's_Banchan_stall,_Gwangjang_Market,_Seoul_2020-02-01.jpg",
-    "w": 4032,
-    "h": 2268,
-    "lic": "CC BY-SA 4.0",
-    "art": "Stck w This photo was taken with Sharp Aquos R3",
-    "desc": "Hong Lim's Banchan stall, located at #64-22, Gwangjang Market, Yeji-dong, Jongno-gu, Seoul."
-   },
-   {
-    "f": "Yukhoe_in_Gwangjang_Market,_Seoul.jpg",
-    "w": 5312,
-    "h": 2988,
+    "f": "Havelgarten_Berlin_Konradshoehe.jpg",
+    "w": 3750,
+    "h": 2667,
     "lic": "CC BY-SA 3.0",
-    "art": "Choi2451",
-    "desc": "2017년 11월 광장시장의 육회"
+    "art": "Th. Voekler",
+    "desc": "Vanishing species: Berlin sausage stand."
    },
    {
-    "f": "Seoul_market_sunday_morning.jpg",
-    "w": 2272,
-    "h": 1704,
+    "f": "Havelgarten_Berlin_Konradshoehe_1.jpg",
+    "w": 4000,
+    "h": 3000,
     "lic": "CC BY-SA 3.0",
-    "art": "Photographer: Gabriel Wicke",
-    "desc": "Preparations, Seoul market early Sunday morning. Hot water is prepared with hollow charcoal rings."
+    "art": "Th. Voekler",
+    "desc": "Vanishing species: Berlin sausage stand."
    },
    {
-    "f": "Dongdaemun_Shopping_Complex,_Seoul_3.jpg",
-    "w": 5400,
-    "h": 3600,
-    "lic": "CC BY-SA 4.0",
-    "art": "kallerna",
-    "desc": "Gwangjang Market, Seoul."
+    "f": "Man_about_to_eat_a_bratwurst_in_Berlin.jpg",
+    "w": 2021,
+    "h": 3343,
+    "lic": "CC BY 4.0",
+    "art": "Fresandia",
+    "desc": "My dad outside a currywurst stand at the Turmstrasse in Berlin, about to have lunch."
    },
    {
-    "f": "Dongdaemun_Shopping_Complex,_Seoul_1.jpg",
-    "w": 5400,
-    "h": 3600,
-    "lic": "CC BY-SA 4.0",
-    "art": "kallerna",
-    "desc": "Gwangjang Market, Seoul."
+    "f": "CharlottenburgNordSaatwinklerDamm2.JPG",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 3.0",
+    "art": "Fridolin freudenfett (Peter Kuley)",
+    "desc": "Berlin-Charlottenburg-Nord Currywurst Shack at Saatwinkler Damm"
+   },
+   {
+    "f": "Das_ist_all'_wurscht_(7204596030).jpg",
+    "w": 800,
+    "h": 621,
+    "lic": "CC BY 2.0",
+    "art": "Andy / Andrew Fogg from near Cambridge, UK",
+    "desc": "A snack stand. It amused me for some reason. I was tempted to sample his Currywurst but didn't."
+   },
+   {
+    "f": "Curry_schild.jpg",
+    "w": 936,
+    "h": 714,
+    "lic": "CC BY-SA 3.0",
+    "art": "Malud (Photographer), Rainer Zenz (Enhancer)",
+    "desc": "This can be found in Charlottenburg, Berlin where Herta Heuwer is said to have invented the Currywurst"
    }
   ]
  },
- "tteokbokki-2": {
-  "q": "Sindang-dong tteokbokki town",
+ "satay-0": {
+  "q": "Sate ayam",
   "c": [
    {
-    "f": "Sindang-dong_Tteokbokki_town_in_2020.jpg",
+    "f": "Sate_Ayam_Al-Huda_Jember.jpg",
+    "w": 3468,
+    "h": 4624,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ardfeb",
+    "desc": "Chicken satay"
+   },
+   {
+    "f": "Warung_Sate_H._Faqih_-_Sate_Ayam_172308.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY 4.0",
+    "art": "Abdul Hanif Arromy",
+    "desc": "Warung Sate H. Faqih merupakan salah satu restoran di Kabupaten Jombang. Restoran ini berada di Desa Cukir, Kecamatan Diwek, Kabupaten Jombang. Warung Sate H. F"
+   },
+   {
+    "f": "Sate_ayam_Ragusa_Jl_Veteran.JPG",
+    "w": 2712,
+    "h": 3616,
+    "lic": "CC BY 3.0",
+    "art": "Midori",
+    "desc": "Sate ayam di depan Es Krim Ragusa, Jalan Veteran, Jakarta."
+   },
+   {
+    "f": "Sate_Ayam_Panggang.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Meandkancil2020",
+    "desc": "imej ini diambil dengan IPhone 7."
+   },
+   {
+    "f": "Sate_ayam-1.JPG",
+    "w": 2736,
+    "h": 1824,
+    "lic": "CC BY-SA 4.0",
+    "art": "Lord Mountbatten",
+    "desc": "A portion of chicken satay in Jakarta"
+   },
+   {
+    "f": "Sate_ayam_merah_Banjarmasin.JPG",
+    "w": 3616,
+    "h": 2209,
+    "lic": "CC BY 3.0",
+    "art": "Midori",
+    "desc": "Chicken Satay, Banjarmasin"
+   },
+   {
+    "f": "Sate_ayam-Jakarta.JPG",
+    "w": 2736,
+    "h": 1824,
+    "lic": "CC BY-SA 4.0",
+    "art": "Lord Mountbatten",
+    "desc": "Chicken sate vendor in Central Jakarta"
+   },
+   {
+    "f": "Sate_ayam_sama_bumbu_kacang.jpg",
     "w": 1600,
-    "h": 1067,
+    "h": 1200,
     "lic": "CC BY 4.0",
-    "art": "서울연구원",
-    "desc": "2020년 신당동 떡볶이타운의 입구 모습"
+    "art": "Bapak Alex",
+    "desc": "Порция куриного сате с арахисовым соусом и небольшим количеством ачара"
+   },
+   {
+    "f": "Sate_Ayam_di_Rumah.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY 4.0",
+    "art": "Indonesiagood",
+    "desc": "Sepiring sate ayam yang disajikan di rumah."
+   },
+   {
+    "f": "Sate_ayam_lima_ribu_rupiah.jpg",
+    "w": 6000,
+    "h": 8000,
+    "lic": "CC BY 3.0",
+    "art": "Wiwik P",
+    "desc": "Sate iwak pitik lan lonthong"
+   },
+   {
+    "f": "Sate_ayam_Jalan_Sabang.JPG",
+    "w": 2848,
+    "h": 2136,
+    "lic": "CC BY-SA 3.0",
+    "art": "Midori",
+    "desc": "Chicken satay"
+   },
+   {
+    "f": "Sate_Ayam_dan_Sup_Bakso.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY 4.0",
+    "art": "Indonesiagood",
+    "desc": "Sate ayam dan sup bakso yang disajikan di rumah."
    }
   ]
  },
- "tteokbokki-3": {
-  "q": "Garae-tteok",
+ "satay-1": {
+  "q": "Yogyakarta Malioboro night",
   "c": [
    {
-    "f": "Garae-tteok.jpg",
-    "w": 1983,
-    "h": 1983,
+    "f": "Malioboro_at_night.jpg",
+    "w": 4479,
+    "h": 2519,
+    "lic": "CC BY 2.0",
+    "art": "Jorge Franganillo",
+    "desc": "Malioboro atmosphere at night"
+   },
+   {
+    "f": "Yogyakarta,_Jalan_Malioboro_-_Flickr_-_Jorge_Franganillo.jpg",
+    "w": 4441,
+    "h": 2960,
+    "lic": "CC BY 2.0",
+    "art": "Jorge Franganillo",
+    "desc": "Yogyakarta (Central Java, Indonesia)"
+   },
+   {
+    "f": "Hotel_Inna_Garuda,_dekat_Malioboro,_Yogyakarta_-_panoramio.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 3.0",
+    "art": "sugeng widodo",
+    "desc": "Hotel Inna Garuda, dekat Malioboro, Yogyakarta"
+   },
+   {
+    "f": "Jalan_Malioboro_street_sign_Yogyakarta_night.jpg",
+    "w": 1552,
+    "h": 2592,
+    "lic": "CC BY-SA 3.0",
+    "art": "Mutante",
+    "desc": "w:Jalan Malioboro"
+   },
+   {
+    "f": "Iconic_sign_at_Teras_Malioboro_1_at_night.jpg",
+    "w": 4240,
+    "h": 2384,
     "lic": "CC BY-SA 4.0",
-    "art": "Sulkkun",
-    "desc": "White garae-tteok and buckwheat garae-tteok"
+    "art": "Alharomain354",
+    "desc": "Iconic sign at Teras Malioboro 1 at night"
    },
    {
-    "f": "Tteokbokki_making_process_step_2.jpg",
-    "w": 6016,
-    "h": 4512,
-    "lic": "CC BY-SA 4.0",
-    "art": "Teemeah",
-    "desc": "Tteokbokki making process step 1: adding garaetteok (cylindrical shaped pounded rice)"
-   },
-   {
-    "f": "Tteokguk-tteok.jpg",
-    "w": 3120,
-    "h": 3120,
-    "lic": "CC BY-SA 4.0",
-    "art": "Sulkkun",
-    "desc": "White tteokguk-tteok and buckwheat tteokguk-tteok"
-   },
-   {
-    "f": "20150313가래떡_계절밥상_인사동점38.jpg",
-    "w": 5472,
-    "h": 3648,
-    "lic": "CC BY-SA 4.0",
-    "art": "최광모",
-    "desc": "가래떡, 2015년 3월 계절밥상 인사동점"
-   },
-   {
-    "f": "Stir-fried_rice_cakes_with_ground_pork,_gochujang,_and_gailan.jpg",
-    "w": 4160,
-    "h": 3120,
-    "lic": "CC BY-SA 2.0",
-    "art": "tyssejc",
-    "desc": "Stir-fried rice cakes with ground pork, gochujang, and gailan"
-   },
-   {
-    "f": "Garaetteok_Tteokbokki.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC0",
-    "art": "Kimseoeun2023079825",
-    "desc": "It’s a signature menu of tteokbokki franchise “woorihalme tteokbokki” It’s a tteokbokki which is consist of garraetteok."
-   },
-   {
-    "f": "Bangpung_(Peucedanum_japonicum)_tteok_for_tteokguk.jpg",
-    "w": 740,
-    "h": 555,
-    "lic": "CC BY 4.0",
-    "art": "경빈마마",
-    "desc": "bangpung (Peucedanum japonicum) tteok for tteokguk"
+    "f": "Yogyakarta_-_Flickr_-_Jorge_Franganillo.jpg",
+    "w": 4159,
+    "h": 2495,
+    "lic": "CC BY 2.0",
+    "art": "Jorge Franganillo",
+    "desc": "Jalan Dagen (Yogyakarta, Central Java, Indonesia)"
    }
   ]
  },
- "churros-0": {
-  "q": "Churros con chocolate",
+ "satay-2": {
+  "q": "Borobudur sunrise",
   "c": [
    {
-    "f": "Chocolate_con_churros_en_La_Giralda.jpg",
-    "w": 1500,
-    "h": 610,
-    "lic": "CC BY-SA 2.5",
-    "art": "Unknown authorUnknown author",
-    "desc": "Chocolate con churros en la confitería La Giralda"
-   },
-   {
-    "f": "Chocolate_con_churros_de_lazo.jpg",
-    "w": 2048,
-    "h": 1536,
+    "f": "Borobudur_Sunrise_2012-01-05.jpg",
+    "w": 4288,
+    "h": 2803,
     "lic": "CC BY 2.0",
-    "art": "LWY from Pasadena, USA",
-    "desc": "Chocolate a la taza con churros de lazo, en Madrid."
+    "art": "Justine Hong",
+    "desc": "Sunrise in Borobudur, Central Java, Indonesia"
    },
    {
-    "f": "Chocolate_con_churros_20180604_094957.jpg",
-    "w": 4032,
-    "h": 2268,
-    "lic": "CC BY-SA 2.0",
-    "art": "Jorge Castro Ruso",
-    "desc": "Chocolate con churros."
-   },
-   {
-    "f": "Churros_con_chocolate_Mexico_(32539051653).jpg",
-    "w": 5472,
-    "h": 3648,
-    "lic": "CC BY-SA 2.0",
-    "art": "mike from New York, NY, US",
-    "desc": "Churros con chocolate, en México."
-   },
-   {
-    "f": "Chocolate-con-churros.jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "Public domain",
-    "art": "No machine-readable author provided. Thierry Caro assumed (based on copyright cl",
-    "desc": "Photo d'une tasse de chocolat chaud accompagnée de churros."
-   },
-   {
-    "f": "Churros_el_hatillo.JPG",
-    "w": 3072,
-    "h": 2304,
-    "lic": "Public domain",
-    "art": "Enano275 at English Wikipedia",
-    "desc": "Churros with chocolate in en:El Hatillo Municipality."
-   },
-   {
-    "f": "Chocolate_con_churros_(27343655726).jpg",
-    "w": 3063,
-    "h": 2446,
+    "f": "Borobudur_Blue_Sunrise.jpg",
+    "w": 1279,
+    "h": 869,
     "lic": "CC BY 2.0",
-    "art": "Joy",
-    "desc": "Chocolate con churros"
+    "art": "Thrillseekr",
+    "desc": "Borobudur"
    },
    {
-    "f": "Churros_con_chocolate_-_currystrumpet.jpg",
-    "w": 640,
-    "h": 918,
+    "f": "Borobudur_Sunrise_and_Statue_2009-02-11.jpg",
+    "w": 1279,
+    "h": 869,
+    "lic": "CC BY 2.0",
+    "art": "Thrillseekr",
+    "desc": "Borobudur"
+   },
+   {
+    "f": "Borobudur_Sunrise_and_Stupa_2009-06-30.jpg",
+    "w": 3648,
+    "h": 2736,
     "lic": "CC BY-SA 2.0",
-    "art": "currystrumpet from Amsterdam, The Netherlands",
-    "desc": "Churros con chocolate en un establecimiento de Granada (Andalucía, España)."
+    "art": "F Mira",
+    "desc": "Borobudur, Magelang, near Yogyakarta, Java Indonesia. Just six days after leaving the peacefull and lost Brava Island, Cape Verde, I was half world away in Java"
    },
    {
-    "f": "Patagonia_Churros_and_Hot_Chocolate_(25545054993).jpg",
+    "f": "Plataran_Borobudur_sunrise.jpg",
+    "w": 1638,
+    "h": 2048,
+    "lic": "CC BY-SA 4.0",
+    "art": "Key.pramudia",
+    "desc": "Plataran Borobudur is located in Magelang, Indonesia"
+   },
+   {
+    "f": "Borobudur_-_Buddha_Statue_-_067_Sunrise_(11679153306).jpg",
     "w": 3264,
     "h": 2448,
     "lic": "CC BY 2.0",
-    "art": "Irwandy Mazwir",
-    "desc": "Patagonia Churros and Hot Chocolate"
+    "art": "Photo Dharma from Penang, Malaysia",
+    "desc": "067 Sunrise at Borobudur, Java Photograph of a Buddha statue at Borobudur in Java, Indonesia taken by Anandajoti."
    },
    {
-    "f": "Churros_con_chocolate_Barcelona.jpg",
-    "w": 3888,
+    "f": "Sunrise_at_Borobudur_temple.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Maulana Yusuf",
+    "desc": "Sunrise di candi Borobudur"
+   },
+   {
+    "f": "Borobudur_Sunrise_and_Volcano_View.jpg",
+    "w": 7293,
+    "h": 4864,
+    "lic": "CC BY-SA 4.0",
+    "art": "Christopher Michel",
+    "desc": "The sun rises over Borobudur Temple in Central Java."
+   },
+   {
+    "f": "Borobudur_Indonesia_2.jpg",
+    "w": 3872,
     "h": 2592,
-    "lic": "CC BY 2.0",
-    "art": "tahaji",
-    "desc": "Tomando unos churros con chocolate, en Barcelona."
+    "lic": "CC BY 4.0",
+    "art": "Philip Nalangan",
+    "desc": "Sunrise at Borobudur Temple in Indonesia"
    },
    {
-    "f": "Churros_con_Chocolate_en_San_Sebastián.jpg",
-    "w": 3504,
-    "h": 2336,
-    "lic": "CC BY 2.0",
-    "art": "Tim Lucas from Sydney, Australia",
-    "desc": "Crispy churros with thick, not-too-sweet chocolate. San Sebastian (Spain)"
+    "f": "Borobudur_Indonesia_1.jpg",
+    "w": 3428,
+    "h": 2592,
+    "lic": "CC BY 4.0",
+    "art": "Philip Nalangan",
+    "desc": "Sunrise at Borobudur Temple in Indonesia"
    },
    {
-    "f": "Churros_met_Chocoladesaus.jpg",
+    "f": "Borobudur-Temple-Park_Indonesia_Stupas-of-Borobudur-04.jpg",
+    "w": 4757,
+    "h": 3398,
+    "lic": "CC BY-SA 3.0",
+    "art": "CEphoto, Uwe Aranas",
+    "desc": "Borobudur temple Park, Indonesia: Open stupa at sunrise."
+   },
+   {
+    "f": "Borobudur_Indonesia_7.jpg",
+    "w": 2592,
+    "h": 3872,
+    "lic": "CC BY 4.0",
+    "art": "Philip Nalangan",
+    "desc": "Sunrise at Borobudur Temple in Indonesia"
+   }
+  ]
+ },
+ "satay-3": {
+  "q": "Indonesian peanut sauce",
+  "c": [
+   {
+    "f": "Chicken,_Rice_&_Peanut_Sauce_at_Nong's_Khao_Man_Gai,_Portland,_Oregon,_2025.jpg",
+    "w": 4010,
+    "h": 3019,
+    "lic": "CC BY-SA 4.0",
+    "art": "Another Believer",
+    "desc": "Chicken, Rice &amp; Peanut Sauce at Nong's Khao Man Gai, Portland, Oregon, U.S."
+   },
+   {
+    "f": "Pecel_Solo.JPG",
+    "w": 1701,
+    "h": 1502,
+    "lic": "CC BY-SA 3.0",
+    "art": "Gunawan Kartapranata",
+    "desc": "Pecel sometime spelled pecal, a Javanese salad of boiled spinach, beansprouts, yardlong beans, and krupuk, served in spicy peanut sauce. Served in a hotel in So"
+   },
+   {
+    "f": "Rujak_Buah_(Indonesian_Fruit_Salad).JPG",
+    "w": 2419,
+    "h": 1805,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sofiah Budiastuti",
+    "desc": "Rujak Buah is an Indonesian Fruit Salad. It is made of a mixture of fruits and spicy peanut sauce. Pestle and mortar sets are commonly used to make the sauce an"
+   },
+   {
+    "f": "Sos_Kacang_(dengan_bumbu_dan_chili).jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Meandkancil2020",
+    "desc": "imej ini diambil dengan IPhone 7."
+   },
+   {
+    "f": "Peanut_sauce_chicken_Satay_and_Milk_tea_in_Panjang_coffee_shop.jpg",
+    "w": 3573,
+    "h": 2880,
+    "lic": "CC BY-SA 4.0",
+    "art": "Firzafp",
+    "desc": "Sarapan makan Sate ayam berkuah kacang dan Teh susu di Toko Kopi Panjang, Pasar Muara Bungo, Muara Bungo."
+   },
+   {
+    "f": "Lamb_satay,_soup,_peanut_sauce_served_on_a_table;_2014.jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC BY-SA 3.0",
+    "art": "Rachmat04",
+    "desc": "Lamb satay, served with rice, soup, and peanut sauce in a restaurant in Bireuen regency, Aceh."
+   },
+   {
+    "f": "Pâte_de_riz_et_sauce_d'arachide_01.jpg",
+    "w": 4080,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Alfrednadjere",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Pâte_de_riz_et_sauce_d'arachide_06.jpg",
+    "w": 4080,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Alfrednadjere",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Pâte_de_riz_et_sauce_d'arachide_08.jpg",
+    "w": 4080,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Alfrednadjere",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Pâte_de_riz_et_sauce_d'arachide_05.jpg",
+    "w": 4080,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Alfrednadjere",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Pâte_de_riz_et_sauce_d'arachide_02.jpg",
+    "w": 4080,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Alfrednadjere",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Pâte_de_riz_et_sauce_d'arachide_03.jpg",
+    "w": 4080,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Alfrednadjere",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   }
+  ]
+ },
+ "chiliconcarne-0": {
+  "q": "Chili con carne",
+  "c": [
+   {
+    "f": "Bowl_of_chili.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 2.5",
+    "art": "Carstor",
+    "desc": "Bowl of Chili con Carne, made of ground pork, cubed beef, beans, tomatoes and hot peppers. Decorated with two Tortilla chips."
+   },
+   {
+    "f": "Chili_con_carne_50_A.jpg",
+    "w": 3576,
+    "h": 2761,
+    "lic": "CC0",
+    "art": "René Hourdry",
+    "desc": "Chili con carne"
+   },
+   {
+    "f": "Chili_con_carne_cuisson.jpg",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC0",
+    "art": "Aerith",
+    "desc": "Chili con carne"
+   },
+   {
+    "f": "Chili_con_carne_with_beef,_beans,_chili_peppers,_garlic,_black_pepper,_and_a_soft-boiled_egg_-_Massachusetts.jpg",
+    "w": 2611,
+    "h": 2611,
+    "lic": "CC0",
+    "art": "Daderot",
+    "desc": "Chili con carne with beef, beans, chili peppers, garlic, black pepper, and a soft-boiled egg - Massachusetts, USA."
+   },
+   {
+    "f": "Flickr_-_cyclonebill_-_Chili_con_carne_(2).jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 2.0",
+    "art": "cyclonebill",
+    "desc": "Chili con carne"
+   },
+   {
+    "f": "Chili_con_carne_(8085378954).jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "CC BY-SA 2.0",
+    "art": "cyclonebill from Copenhagen, Denmark",
+    "desc": "Chili con carne"
+   },
+   {
+    "f": "Chili_con_carne_in_Helsinki.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 3.0",
+    "art": "JIP",
+    "desc": "A plate of chili con carne, served at the Restaurant Day in Helsinki, Finland, on 16 February 2014."
+   },
+   {
+    "f": "Chili_con_carne_(7556966148).jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "CC BY-SA 2.0",
+    "art": "cyclonebill from Copenhagen, Denmark",
+    "desc": "Chili con carne"
+   },
+   {
+    "f": "McDonald's_Philippines_Chili_Con_Carne_Dunk_on_Burger.jpg",
+    "w": 1900,
+    "h": 1519,
+    "lic": "CC BY 4.0",
+    "art": "P1898",
+    "desc": "McDonald's Philippines Chili Con Carne Dunk launched in early 2025"
+   },
+   {
+    "f": "Chili_con_carne_(5034005470).jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "CC BY-SA 2.0",
+    "art": "cyclonebill from Copenhagen, Denmark",
+    "desc": "Chili con carne"
+   },
+   {
+    "f": "Chili_con_carne_(5123202867).jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "CC BY-SA 2.0",
+    "art": "cyclonebill from Copenhagen, Denmark",
+    "desc": "Chili con carne"
+   },
+   {
+    "f": "Chili_con_carne_with_pasta.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "JIP",
+    "desc": "Chili con carne with pasta instead of rice served as lunch at a private apartment in Helsinki, Finland. The bright red drops on top of the meat are Sriracha sau"
+   }
+  ]
+ },
+ "chiliconcarne-1": {
+  "q": "San Antonio River Walk",
+  "c": [
+   {
+    "f": "San_Antonio_River_Walk_at_night.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC0",
+    "art": "Mikael Häggström",
+    "desc": "San Antonio River Walk at night"
+   },
+   {
+    "f": "River_Walk_Reflections.jpg",
+    "w": 4585,
+    "h": 3252,
+    "lic": "CC BY 2.0",
+    "art": "Corey Leopold",
+    "desc": "Nighttime on the San Antonio Riverwalk Museum Reach."
+   },
+   {
+    "f": "River_walk_with_tower.jpg",
+    "w": 2160,
+    "h": 1441,
+    "lic": "CC BY 4.0",
+    "art": "Larry D. Moore",
+    "desc": "The San Antonio River Walk with the Tower of the Americas in the background in San Antonio, Texas, United States."
+   },
+   {
+    "f": "San_Antonio_riverwalk.jpg",
+    "w": 4080,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "3steph14",
+    "desc": "San Antonio riverwalk"
+   },
+   {
+    "f": "San_Antonio_Riverwalk_in_San_Antonio_Riverwalk_Historic_District.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sophiegirl527",
+    "desc": "San Antonio River Walk as it appeared in 2022, taken from a pedestrian bridge across the river. The building on the left is the La Mansion Del Rio."
+   },
+   {
+    "f": "San_Antonio_River_Walk_IMG_6093.tif",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC0",
+    "art": "Don McCulley",
+    "desc": "San Antonio River Walk on September 17, 2018."
+   },
+   {
+    "f": "River_Walk,_San_Antonio_1997_-_waterfall.jpg",
+    "w": 3072,
+    "h": 2048,
+    "lic": "CC BY 4.0",
+    "art": "Thomas Vogt",
+    "desc": "Texas, 1997 Photographed analog with a Canon AE-1 Program on Kodak Gold film and digitized on Kodak Photo CD in the 90s."
+   },
+   {
+    "f": "San_Antonio_Texas_River_Walk_circa_2018.jpg",
     "w": 1920,
-    "h": 1280,
+    "h": 1082,
     "lic": "CC BY-SA 4.0",
-    "art": "Christ.boogaerts",
-    "desc": "Dessert: Churros met Chocoladesaus"
+    "art": "Phil Slattery",
+    "desc": "View of the River Walk in San Antonio, Texas. Probably taken in 2018."
+   },
+   {
+    "f": "River_Walk,_San_Antonio_1997_-_2.jpg",
+    "w": 3072,
+    "h": 2048,
+    "lic": "CC BY 4.0",
+    "art": "Thomas Vogt",
+    "desc": "Texas, 1997 Photographed analog with a Canon AE-1 Program on Kodak Gold film and digitized on Kodak Photo CD in the 90s."
+   },
+   {
+    "f": "River_Walk,_San_Antonio_1997_-_3.jpg",
+    "w": 3072,
+    "h": 2048,
+    "lic": "CC BY 4.0",
+    "art": "Thomas Vogt",
+    "desc": "Texas, 1997 Photographed analog with a Canon AE-1 Program on Kodak Gold film and digitized on Kodak Photo CD in the 90s."
+   },
+   {
+    "f": "River_Walk,_San_Antonio_1997_-_1.jpg",
+    "w": 2048,
+    "h": 3072,
+    "lic": "CC BY 4.0",
+    "art": "Thomas Vogt",
+    "desc": "Texas, 1997 Photographed analog with a Canon AE-1 Program on Kodak Gold film and digitized on Kodak Photo CD in the 90s."
+   },
+   {
+    "f": "The_San_Antonio_River_Walk_(4816836941).jpg",
+    "w": 3100,
+    "h": 2068,
+    "lic": "CC BY 2.0",
+    "art": "Mark Bonica from Durham, NH, USA",
+    "desc": "After two weeks, we finally made it down to the main part of the River Walk. The kids were underwhelmed. They were hot, tired, and cranky and had no patience fo"
    }
   ]
  },
- "churros-1": {
-  "q": "Madrid Chocolatería San Ginés",
+ "chiliconcarne-2": {
+  "q": "Alamo Mission",
   "c": [
    {
-    "f": "Crowds_queue_to_enter_Madrid’s_iconic_Chocolatería_San_Ginés,_a_landmark_café_since_1894._Taken_December_1990.jpg",
-    "w": 1142,
-    "h": 1600,
+    "f": "Alamo_pano.jpg",
+    "w": 9214,
+    "h": 4157,
     "lic": "CC BY-SA 4.0",
-    "art": "Girlwholovessunset",
-    "desc": "Crowds queue to enter Madrid’s iconic Chocolatería San Ginés"
+    "art": "Daniel Schwen",
+    "desc": "The Alamo in San Antonio, Texas, USA"
    },
    {
-    "f": "Madrid_-_Chocolatería_San_Ginés_1.JPG",
-    "w": 1536,
-    "h": 2048,
-    "lic": "CC0",
-    "art": "Zarateman",
-    "desc": "Madrid - Chocolatería San Ginés"
-   },
-   {
-    "f": "Madrid_-_Chocolatería_San_Ginés_5.jpg",
-    "w": 1506,
-    "h": 1895,
-    "lic": "CC0",
-    "art": "Zarateman",
-    "desc": "Madrid - Chocolatería San Ginés"
-   },
-   {
-    "f": "Madrid_-_Chocolatería_San_Ginés_3.JPG",
-    "w": 1536,
-    "h": 2048,
-    "lic": "CC0",
-    "art": "Zarateman",
-    "desc": "Madrid - Chocolatería San Ginés"
-   },
-   {
-    "f": "Madrid_-_Chocolatería_San_Ginés_4.JPG",
-    "w": 1536,
-    "h": 2048,
-    "lic": "CC0",
-    "art": "Zarateman",
-    "desc": "Madrid - Chocolatería San Ginés"
-   },
-   {
-    "f": "Madrid_-_Chocolatería_San_Ginés_2.JPG",
-    "w": 1536,
-    "h": 2048,
-    "lic": "CC0",
-    "art": "Zarateman",
-    "desc": "Madrid - Chocolatería San Ginés"
-   },
-   {
-    "f": "The_Chocolatería_San_Ginés_in_Madrid,_Spain.JPG",
-    "w": 3456,
-    "h": 4608,
+    "f": "Alamo_Mission,_San_Antonio,_Texas,_USA.jpg",
+    "w": 4016,
+    "h": 2074,
     "lic": "CC BY-SA 4.0",
-    "art": "David Adam Kess",
-    "desc": "Inside the Chocolatería San Ginés in Madrid, Spain '"
+    "art": "Zygmunt Put Zetpe0202",
+    "desc": "Alamo Mission, San Antonio, Texas, USA"
    },
    {
-    "f": "Inside_the_Chocolatería_San_Ginés_in_Madrid,_Spain.JPG",
-    "w": 4608,
-    "h": 3456,
+    "f": "Alamo_at_Dusk_1.jpg",
+    "w": 2048,
+    "h": 1365,
+    "lic": "CC BY 4.0",
+    "art": "Ligocsicnarf89",
+    "desc": "Alamo Mission at dusk"
+   },
+   {
+    "f": "Visitors_to_the_Alamo_1.jpg",
+    "w": 2048,
+    "h": 1365,
+    "lic": "CC BY 4.0",
+    "art": "Ligocsicnarf89",
+    "desc": "Visitors at Alamo Plaza at dusk"
+   },
+   {
+    "f": "San_Antonio,_TX_-_Alamo_Mission_(Mission_San_Antonio_de_Valero)_-_panoramio.jpg",
+    "w": 1324,
+    "h": 1928,
+    "lic": "CC BY 3.0",
+    "art": "MARELBU",
+    "desc": "San Antonio, TX - Alamo Mission (Mission San Antonio de Valero)"
+   },
+   {
+    "f": "San_Antonio_,_TX_-_Alamo_Mission_(Mission_San_Antonio_de_Valero)_-_panoramio.jpg",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY 3.0",
+    "art": "MARELBU",
+    "desc": "San Antonio , TX - Alamo Mission (Mission San Antonio de Valero)"
+   },
+   {
+    "f": "San_Antonio,_TX_-_Alamo_Mission_(Mission_San_Antonio_de_Valero)_-_panoramio_(1).jpg",
+    "w": 2306,
+    "h": 1730,
+    "lic": "CC BY 3.0",
+    "art": "MARELBU",
+    "desc": "San Antonio, TX - Alamo Mission (Mission San Antonio de Valero)"
+   },
+   {
+    "f": "Alamo_Long_Barracks.jpg",
+    "w": 3648,
+    "h": 2736,
     "lic": "CC BY-SA 4.0",
-    "art": "David Adam Kess",
-    "desc": "Inside Chocolatería San Ginés in Madrid, Spain '"
+    "art": "Spiel",
+    "desc": "Originally the offices of the Spanish Missionaries, this building was where the Alamo fighters retreated to for their last stand during Santa Ana's forces in th"
    },
    {
-    "f": "Chocolatería_San_Ginés_in_Madrid,_Spain_'_at_the_bar.JPG",
-    "w": 4608,
-    "h": 3456,
+    "f": "San_Antonio,_TX_-_Alamo_Mission_(Mission_San_Antonio_de_Valero)_-_panoramio_(2).jpg",
+    "w": 1373,
+    "h": 1938,
+    "lic": "CC BY 3.0",
+    "art": "MARELBU",
+    "desc": "San Antonio, TX - Alamo Mission (Mission San Antonio de Valero)"
+   },
+   {
+    "f": "San_Antonio,_TX_-_Alamo_Mission_San_Antonio_de_Valero_-_panoramio.jpg",
+    "w": 1766,
+    "h": 1320,
+    "lic": "CC BY 3.0",
+    "art": "MARELBU",
+    "desc": "San Antonio, TX - Alamo Mission San Antonio de Valero"
+   },
+   {
+    "f": "Alamo_-_52134465867.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY 2.0",
+    "art": "Thank You (22.5 Millions+) views",
+    "desc": "San Antonio, Texas 1724 : On this spot it stands today ~ The Alamo, originally, was a religious outpost of the Spanish Empire named Mission San Antonio de Valer"
+   },
+   {
+    "f": "Alamo_Mission_San_Antonio_at_Night.jpg",
+    "w": 3925,
+    "h": 2617,
     "lic": "CC BY-SA 4.0",
-    "art": "David Adam Kess",
-    "desc": "Inside the Chocolatería San Ginés in Madrid, Spain '"
-   },
-   {
-    "f": "At_San_Gines_again._One_of_the_oldest_chocolate_con_churros_in_Madrid_(18761909709).jpg",
-    "w": 640,
-    "h": 640,
-    "lic": "CC BY-SA 2.0",
-    "art": "Ash Chuan from London, United Kingdom",
-    "desc": "At San Gines again. One of the oldest chocolate con churros in #mad #food #churros"
-   },
-   {
-    "f": "Chocolatería_San_Ginés_(10512648395).jpg",
-    "w": 4000,
-    "h": 2248,
-    "lic": "CC BY-SA 2.0",
-    "art": "WeI-chieh Chiu from Taipei, Taiwan",
-    "desc": "Chocolatería San Ginés"
-   },
-   {
-    "f": "Churros_at_Chocolatería_San_Ginés_in_Madrid,_Spain.JPG",
-    "w": 3456,
-    "h": 4608,
-    "lic": "CC BY-SA 4.0",
-    "art": "David Adam Kess",
-    "desc": "Churros at Chocolatería San Ginés in Madrid, Spain"
+    "art": "A. Michael Uhlmann",
+    "desc": "This is an image of a place or building that is listed on the National Register of Historic Places in the United States of America. Its reference number is 6600"
    }
   ]
  },
- "churros-2": {
-  "q": "Puerta del Sol Madrid",
+ "chiliconcarne-3": {
+  "q": "Texas chili cook-off",
   "c": [
    {
-    "f": "Interior_Árbol_de_Navidad_--_2013_--_Puerta_del_Sol,_Madrid,_España.jpg",
-    "w": 4820,
-    "h": 3216,
-    "lic": "CC BY-SA 3.0",
-    "art": "Jose María Ligero Loarte",
-    "desc": "Interior of the Christmas Tree, Puerta del Sol, Madrid."
+    "f": "Engineering_students_at_chili_cook-off,_University_of_Texas_at_Arlington_Engineering_building_(10002873).jpg",
+    "w": 2360,
+    "h": 1734,
+    "lic": "CC BY 4.0",
+    "art": "University of Texas at Arlington News Service Photograph Collection",
+    "desc": "Engineering students at chili cook-off, University of Texas at Arlington Engineering building."
    },
    {
-    "f": "Puerta_del_Sol_-_02.jpg",
-    "w": 3187,
-    "h": 2125,
-    "lic": "CC BY-SA 3.0",
-    "art": "Carlos Delgado",
-    "desc": "Puerta del Sol, Madrid, Spain."
+    "f": "Camp_Prosperity_Texas_Independance_Day_Chili_Cook-Off_DVIDS259899.jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "Public domain",
+    "art": "Sgt. Melissa Bright",
+    "desc": "In this image released by the Texas Army National Guard, Team BH3 gets their pot of chili ready to put on the grill. BH3 is one of eight teams competing in the "
    },
    {
-    "f": "Puerta_del_Sol_-_01.jpg",
-    "w": 2104,
-    "h": 2104,
-    "lic": "CC BY-SA 3.0",
-    "art": "Carlos Delgado",
-    "desc": "Puerta del Sol, Madrid, Spain."
+    "f": "Camp_Prosperity_Texas_Independance_Day_Chili_Cook-Off_DVIDS259900.jpg",
+    "w": 2848,
+    "h": 4288,
+    "lic": "Public domain",
+    "art": "Sgt. Melissa Bright",
+    "desc": "In this image released by the Texas Army National Guard, 1st Lt. Dagmar Murillo, Joint Area Support Group Help Desk, pitches horseshoes during the 72nd Infantry"
    },
    {
-    "f": "Puerta_del_Sol_(Madrid)_03.jpg",
-    "w": 1280,
-    "h": 960,
-    "lic": "CC BY-SA 2.0",
-    "art": "tnarik from Spain",
-    "desc": "Night view from the Puerta del Sol (Madrid, Spain)."
+    "f": "Camp_Prosperity_Texas_Independance_Day_Chili_Cook-Off_DVIDS259908.jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "Public domain",
+    "art": "Sgt. Melissa Bright",
+    "desc": "In this image released by the Texas Army National Guard, Capt. Richard Flores, 72nd Infantry Brigade Combat Team, dishes out chili during the 72nd IBCT Texas In"
    },
    {
-    "f": "Puerta_del_Sol_Madrid_December_2022_01.jpg",
-    "w": 3744,
-    "h": 5616,
-    "lic": "CC BY-SA 4.0",
-    "art": "Javier Perez Montes",
-    "desc": "Puerta del Sol in Madrid, seen from Calle del Carmen, December 2022."
+    "f": "Camp_Prosperity_Texas_Independance_Day_Chili_Cook-Off_DVIDS259906.jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "Public domain",
+    "art": "Sgt. Melissa Bright",
+    "desc": "In this image released by the Texas Army National Guard, spectators enjoy the festivities during the 72nd Infantry Brigade Combat Team Texas Independence Day Ce"
    },
    {
-    "f": "Navidad_-_Puerta_del_Sol_-_Madrid_-_02.jpg",
-    "w": 3480,
-    "h": 5220,
-    "lic": "CC BY-SA 4.0",
-    "art": "Javier Perez Montes",
-    "desc": "Christmas lights at Puerta del Sol, Madrid (Spain)."
+    "f": "Camp_Prosperity_Texas_Independance_Day_Chili_Cook-Off_DVIDS259910.jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "Public domain",
+    "art": "Sgt. Melissa Bright",
+    "desc": "In this image released by the Texas Army National Guard, Spc. Christopher Guardiola with the 551st Military Police Battalion from Fort Campbell, Ky., dices haba"
    },
    {
-    "f": "Navidad_-_Puerta_del_Sol_-_Madrid_-_01.jpg",
-    "w": 4000,
-    "h": 6000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Javier Perez Montes",
-    "desc": "Christmas lights at Puerta del Sol, Madrid (Spain)."
+    "f": "Camp_Prosperity_Texas_Independance_Day_Chili_Cook-Off_DVIDS259909.jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "Public domain",
+    "art": "Sgt. Melissa Bright",
+    "desc": "In this image released by the Texas Army National Guard, Team Silverado is presented with the first place prize during the 72nd Infantry Brigade Combat Team Tex"
    },
    {
-    "f": "2026-09-03_-_Puerta_del_Sol_in_Madrid_Spain.jpg",
-    "w": 14204,
-    "h": 10652,
-    "lic": "CC BY-SA 4.0",
-    "art": "Matt Joseph",
-    "desc": "Puerta del Sol in Madrid, Spain."
+    "f": "Camp_Prosperity_Texas_Independance_Day_Chili_Cook-Off_DVIDS259902.jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "Public domain",
+    "art": "Sgt. Melissa Bright",
+    "desc": "In this image released by the Texas Army National Guard, teams play volleyball during the 72nd Infantry Brigade Combat Team Texas Independence Day Celebration a"
    },
    {
-    "f": "Puerta_del_Sol_-_February_2024_-_Madrid_02.jpg",
-    "w": 5840,
-    "h": 3894,
-    "lic": "CC BY-SA 4.0",
-    "art": "Javier Pérez Montes",
-    "desc": "Puerta del Sol at night, on a rainy night on february 2024, Madrid (Spain)."
+    "f": "Camp_Prosperity_Texas_Independance_Day_Chili_Cook-Off_DVIDS259903.jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "Public domain",
+    "art": "Sgt. Melissa Bright",
+    "desc": "In this image released by the Texas Army National Guard, Command Sgt. Maj. Richard Sublett and Sgt. 1st Class Karen Perry with the 72nd Infantry Brigade Combat "
    },
    {
-    "f": "Puerta_del_Sol_-_February_2024_-_Madrid_03.jpg",
-    "w": 5848,
-    "h": 3899,
-    "lic": "CC BY-SA 4.0",
-    "art": "Javier Perez Montes",
-    "desc": "Puerta del Sol at night, on a rainy night on february 2024, Madrid (Spain)."
+    "f": "Flickr_-_The_U.S._Army_-_Texas_Independence_Day_Celebration_and_Chili-Cook_Off_on_Camp_Prosperity,_Baghdad.jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "Public domain",
+    "art": "The U.S. Army SGT Melissa Shaw/PAO NCOIC/DOD",
+    "desc": "The Texas Army National Guard, Team Silverado is presented with the first place prize during the 72nd Infantry Brigade Combat Team Texas Independence Day Celebr"
    },
    {
-    "f": "Puerta_del_Sol_-_December_2024_-_Madrid_01.jpg",
-    "w": 4811,
-    "h": 7209,
-    "lic": "CC BY-SA 4.0",
-    "art": "Javier Perez Montes",
-    "desc": "Puerta del Sol at night, on a rainy night on december 2024, Madrid (Spain)."
+    "f": "Last_Battle_over_Baghdad_Chili_Cook-off_DVIDS267930.jpg",
+    "w": 2464,
+    "h": 1632,
+    "lic": "Public domain",
+    "art": "Staff Sgt. Daniel Yarnall",
+    "desc": "Staff Sgt. Julio Aleman, from Belton, Texas, with Company B 72nd Special Troops Battalion, prepares his recipe of chili as he participates in the Last Battle ov"
    },
    {
-    "f": "Puerta_del_Sol_-_February_2024_-_Madrid_01.jpg",
+    "f": "Last_Battle_over_Baghdad_Chili_Cook-off_DVIDS267927.jpg",
+    "w": 2464,
+    "h": 1632,
+    "lic": "Public domain",
+    "art": "Staff Sgt. Daniel Yarnall",
+    "desc": "Spc James Scott from Hico, Texas, with Company B, 72nd Special Troops Battalion, judges chili as she participates in the Last Battle over Baghdad Chili Cook-off"
+   }
+  ]
+ },
+ "sinigang-0": {
+  "q": "Sinigang",
+  "c": [
+   {
+    "f": "Sinigang_na_Baboy.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY 2.0",
+    "art": "??? ??? from San Francisco, California, USA",
+    "desc": "A Filipino stew, using tamarind and pork. Mmmm."
+   },
+   {
+    "f": "Sinigang_na_Baboy_DSCF4234.jpg",
     "w": 6000,
     "h": 4000,
     "lic": "CC BY-SA 4.0",
-    "art": "Javier Pérez Montes",
-    "desc": "Puerta del Sol at night, on a rainy night on february 2024, Madrid (Spain)."
-   }
-  ]
- },
- "churros-3": {
-  "q": "Churrería",
-  "c": [
-   {
-    "f": "Churrería_La_Unión_(Mr._Churro).jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Daniel Capilla",
-    "desc": "Churrería La Unión (Mr. Churro), churrería-chocolatería-cafetería en el número 4 de la calle Eduardo R. España, Málaga, España."
+    "art": "Joy D. Ganaden",
+    "desc": "Filipino comfort food! Made with pork ribs, vegetables, and tamarind-flavored broth, it’s hearty and delicious on its own or served with steamed rice."
    },
    {
-    "f": "Churrería,_puesto_de_venta_de_churros_(España).jpg",
+    "f": "Fish_sinigang.jpg",
+    "w": 3200,
+    "h": 2400,
+    "lic": "CC BY-SA 4.0",
+    "art": "Copperhead02",
+    "desc": "sherep"
+   },
+   {
+    "f": "Sinigang_na_bangus_at_santol_(sinigang_with_milkfish_and_santol).jpg",
+    "w": 2020,
+    "h": 2020,
+    "lic": "CC BY-SA 4.0",
+    "art": "Judgefloro",
+    "desc": "Sinigang na bangus at santol (sinigang with milkfish and santol)"
+   },
+   {
+    "f": "Sinigang_na_Baboy_with_Taro.jpg",
+    "w": 4160,
+    "h": 2340,
+    "lic": "CC BY-SA 4.0",
+    "art": "MarvinBikolano",
+    "desc": "Sinigang na Baboy with Taro has a soury flavor made from tamarind. Its has a thick texture because of taro."
+   },
+   {
+    "f": "2949Cuisine_Meals_in_Bulacan_Sinigang_01.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC0",
+    "art": "Judgefloro",
+    "desc": "Cuisine Meals in Bulacan Sinigang Photos of food cuisine in Poblacion, Baliuag, Bulacan during Timeline of the 2020 coronavirus pandemic in the Philippines 2020"
+   },
+   {
+    "f": "2949Cuisine_Meals_in_Bulacan_Sinigang_02.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC0",
+    "art": "Judgefloro",
+    "desc": "Cuisine Meals in Bulacan Sinigang Photos of food cuisine in Poblacion, Baliuag, Bulacan during Timeline of the 2020 coronavirus pandemic in the Philippines 2020"
+   },
+   {
+    "f": "The_Best_Sinigang_Cuisine.jpg",
+    "w": 3286,
+    "h": 4929,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jessartcam",
+    "desc": "Sinigang na hipon is one of the best-tasting local cuisine in the Philippines. Its made of shrimp, tamarind fruit, tomato, water spinach, radish, onion, ginger "
+   },
+   {
+    "f": "Fely_J's_Sinigang_with_Guava.jpg",
+    "w": 3776,
+    "h": 2520,
+    "lic": "CC BY 2.0",
+    "art": "Yvette Tan",
+    "desc": "Fely J's Sinigang with Guava"
+   },
+   {
+    "f": "Sinigang_ng_Bangus_18.jpg",
     "w": 5184,
     "h": 3888,
     "lic": "CC BY-SA 4.0",
-    "art": "Juan Emilio Prades Bel",
-    "desc": "Churrería, puesto de venta de churros (España)"
+    "art": "Zarate123",
+    "desc": "Sinigang ng Bangus"
    },
    {
-    "f": "Churrería_in_Roldán,_Torre-Pacheco.jpg",
-    "w": 5269,
-    "h": 4224,
+    "f": "Sinigang_ng_Bangus_19.jpg",
+    "w": 5184,
+    "h": 3888,
+    "lic": "CC BY-SA 4.0",
+    "art": "Zarate123",
+    "desc": "Sinigang ng Bangus"
+   },
+   {
+    "f": "Sinigang_na_Baka_20161229.jpg",
+    "w": 1936,
+    "h": 2592,
+    "lic": "CC BY-SA 4.0",
+    "art": "Televido",
+    "desc": "Sinigang na Baka"
+   }
+  ]
+ },
+ "sinigang-1": {
+  "q": "Manila Intramuros",
+  "c": [
+   {
+    "f": "Manila,_Intramuros,_Philippines.jpg",
+    "w": 4000,
+    "h": 2667,
     "lic": "CC BY 4.0",
-    "art": "Anidae",
-    "desc": "Churrería in Roldán, Torre-Pacheco, Murcia, Spain"
+    "art": "Vyacheslav Argenberg",
+    "desc": "A historic walled area within the modern city of Manila. It was built by the Spaniards, more specifically by Miguel Lopez de Legaspi. Intramuros, Manila, Philip"
    },
    {
-    "f": "Churrería_El_Moro_2025_02.jpg",
+    "f": "Manila,_Intramuros,_Patio,_Philippines.jpg",
     "w": 4000,
-    "h": 6000,
-    "lic": "CC BY-SA 4.0",
-    "art": "ProtoplasmaKid",
-    "desc": "Cooks at Churrería El Moro, Mexico City, Mexico."
+    "h": 3000,
+    "lic": "CC BY 4.0",
+    "art": "Vyacheslav Argenberg",
+    "desc": "A historic walled area within the modern city of Manila. Intramuros, Manila, Philippines."
    },
    {
-    "f": "Churrería_El_Moro_2025_01.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "ProtoplasmaKid",
-    "desc": "People lining up to enter Churrería El Moro on Eje Central, Mexico City, Mexico."
-   },
-   {
-    "f": "Churrería_La_Albaceteña.jpg",
-    "w": 2976,
-    "h": 1984,
-    "lic": "CC0",
-    "art": "Hetemacaba",
-    "desc": "Puesto de Churrería La Albaceteña en la Feria de Albacete, Castilla-La Mancha, España."
-   },
-   {
-    "f": "Churrería_Buen_Paladar_desde_1959.jpg",
-    "w": 3000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Mentxuwiki",
-    "desc": "San Cristóbal de La Laguna, Tenerife, España"
-   },
-   {
-    "f": "Churrería_El_Moro_2025_03.jpg",
+    "f": "Manila,_Intramuros_Gardens,_Philippines.jpg",
     "w": 4000,
-    "h": 6000,
-    "lic": "CC BY-SA 4.0",
-    "art": "ProtoplasmaKid",
-    "desc": "Cook cuts meat al pastor to make tortas at Churrería El Moro, Mexico City, Mexico."
+    "h": 2667,
+    "lic": "CC BY 4.0",
+    "art": "Vyacheslav Argenberg",
+    "desc": "Intramuros, Manila, Philippines."
    },
    {
-    "f": "Churrería_El_Palomar.jpg",
-    "w": 3888,
-    "h": 2592,
-    "lic": "CC BY-SA 4.0",
-    "art": "Schumi4ever",
-    "desc": "Caferería y churrería El Palomar, en Huércal de Almería"
+    "f": "Manila,_Intramuros_Gardens_2,_Philippines.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY 4.0",
+    "art": "Vyacheslav Argenberg",
+    "desc": "Intramuros Gardens, Manila, Philippines."
    },
    {
-    "f": "Bilbao_-_Churrería_del_Arenal.jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC0",
-    "art": "Zarateman",
-    "desc": "Bilbao - Churrería del Arenal"
+    "f": "Manila,_Intramuros_Gardens_3,_Philippines.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY 4.0",
+    "art": "Vyacheslav Argenberg",
+    "desc": "A historic walled area within the modern city of Manila. Intramuros Gardens, Manila, Philippines."
    },
    {
-    "f": "Churrería_El_Moro_entrance,_Centro,_Eje_Central,_December_2025.jpg",
-    "w": 3180,
-    "h": 2875,
-    "lic": "CC BY-SA 4.0",
-    "art": "Keizers",
-    "desc": "Churrería El Moro entrance, Centro, Eje Central, December 2025"
+    "f": "Intramuros.jpg",
+    "w": 2007,
+    "h": 1400,
+    "lic": "CC BY-SA 3.0",
+    "art": "P199",
+    "desc": "Entry gate to Intramuros, Manila, the Philippines"
    },
    {
-    "f": "Churrería_Milagros_(6852008954).jpg",
-    "w": 1935,
-    "h": 2592,
+    "f": "Manila_as_seen_from_Intramuros.jpg",
+    "w": 5170,
+    "h": 3447,
     "lic": "CC BY-SA 2.0",
-    "art": "Xuanxu from Madrid, España",
-    "desc": "Chocolatería-churrería Milagros, calle Cardenal Silíceo, nº 3, Madrid, España."
-   }
-  ]
- },
- "souvlaki-0": {
-  "q": "Souvlaki",
-  "c": [
-   {
-    "f": "Souvlaki_in_Athens.JPG",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 4.0",
-    "art": "Miyagawa",
-    "desc": "Some souvlaki from a bit of a tourist trap in Athens."
+    "art": "Andrew Moore",
+    "desc": "Manila as seen from Intramuros"
    },
    {
-    "f": "Greek_chicken_souvlaki_merida.jpg",
-    "w": 4640,
-    "h": 3472,
-    "lic": "CC BY-SA 4.0",
-    "art": "Leeturtle",
-    "desc": "Greek chicken souvlaki merida"
-   },
-   {
-    "f": "Meat_for_souvlaki.jpg",
-    "w": 5472,
-    "h": 7296,
-    "lic": "CC BY 2.0",
-    "art": "George M. Groutas",
-    "desc": "Meat for souvlaki"
-   },
-   {
-    "f": "Preparing_souvlaki.jpg",
-    "w": 5472,
-    "h": 7296,
-    "lic": "CC BY 2.0",
-    "art": "George M. Groutas",
-    "desc": "Grilling souvlaki"
-   },
-   {
-    "f": "Lamb_Gyro_Souvlaki_Wrap_at_Skewers_on_Commercial.jpg",
-    "w": 2394,
-    "h": 3192,
-    "lic": "CC0",
-    "art": "StoppedTime",
-    "desc": "Lamb Gyro Souvlaki Wrap at Skewers Souvlaki Pita Bar on Commercial Drive, Vancouver"
-   },
-   {
-    "f": "Cypriot_automatic_turning_souvlaki_grill_with_pork_souvlaki_on_wild_beach_in_Limassol.jpg",
-    "w": 3072,
-    "h": 4096,
-    "lic": "CC BY-SA 4.0",
-    "art": "PerpetualTraveler",
-    "desc": "Cypriot automatic turning souvlaki grill with pork souvlaki on wild beach in Limassol"
-   },
-   {
-    "f": "Souvlaki_ingredients.png",
-    "w": 1485,
-    "h": 1856,
-    "lic": "CC BY-SA 4.0",
-    "art": "GeoO",
-    "desc": "Souvlaki ingredients. The visual was created on the basis of free images."
-   },
-   {
-    "f": "Сувлаки.jpg",
-    "w": 4002,
-    "h": 2724,
-    "lic": "CC BY-SA 4.0",
-    "art": "Pannet",
-    "desc": "Сувлаки"
-   },
-   {
-    "f": "Souvlakiplate.jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY 3.0",
-    "art": "Cifo Buscemi",
-    "desc": "Souvlakiplate"
-   },
-   {
-    "f": "Souvlaki_1.jpg",
-    "w": 1024,
-    "h": 768,
-    "lic": "CC BY 2.0",
-    "art": "pastitio",
-    "desc": "Souvlaki"
-   },
-   {
-    "f": "Souvlaki_Platter.jpg",
-    "w": 800,
-    "h": 600,
-    "lic": "Public domain",
-    "art": "en:User:Siqbal",
-    "desc": "Souvlaki Platter."
-   },
-   {
-    "f": "Lamb_souvlaki,_Lefkada.JPG",
-    "w": 3264,
-    "h": 2448,
+    "f": "Front_view_of_The_Cathedral_in_Intramuros,_Manila.jpg",
+    "w": 3648,
+    "h": 2736,
     "lic": "CC BY-SA 3.0",
-    "art": "Shadster",
-    "desc": "Lamb souvlaki, Greece, Lefkada"
-   }
-  ]
- },
- "souvlaki-1": {
-  "q": "Athens Plaka",
-  "c": [
-   {
-    "f": "2016-08-03_Greece,_Athens,_Plaka_DSC_9733_DxO_1.jpg",
-    "w": 2752,
-    "h": 4357,
-    "lic": "CC BY 4.0",
-    "art": "Laurens R. Krol",
-    "desc": "View of Epicharmou, Plaka, Athens, Greece"
+    "art": "Patrick Roque",
+    "desc": "Front view of The Cathedral in Intramuros, Manila as of April 2015."
    },
    {
-    "f": "The_Church_of_Saint_Irene_(Rinaki_of_Plaka)_on_August_15,_2020.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "George E. Koronaios",
-    "desc": "The Church of Saint Irene (Rinaki of Plaka) on August 15, 2020"
-   },
-   {
-    "f": "Building_in_Plaka,_Athens,_Greece.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC0",
-    "art": "Julian Lupyan",
-    "desc": "Building in Plaka, Athens, Greece"
-   },
-   {
-    "f": "Carrer_del_barri_de_Plaka,_Atenes.JPG",
-    "w": 3664,
-    "h": 2748,
-    "lic": "CC BY-SA 3.0",
-    "art": "Joanbanjo",
-    "desc": "Carrer del barri de Plaka, Atenes."
-   },
-   {
-    "f": "Plaka_district-Athens_22.JPG",
-    "w": 3776,
-    "h": 2520,
-    "lic": "CC0",
-    "art": "Spyrosdrakopoulos",
-    "desc": "The neighbourhood of Plaka in Athens,Greece dating back to the 1830's"
-   },
-   {
-    "f": "Plaka_Athens_(February_2019).jpg",
-    "w": 4032,
-    "h": 1960,
-    "lic": "CC BY-SA 4.0",
-    "art": "Texniths",
-    "desc": "View of Plaka in Athens"
-   },
-   {
-    "f": "Old_metal_door_in_Plaka_on_June_8,_2024.jpg",
+    "f": "Manila,_Fort_Santiago,_Walled_city_of_Intramuros,_Philippines.jpg",
     "w": 4000,
-    "h": 5333,
-    "lic": "CC BY-SA 4.0",
-    "art": "George E. Koronaios",
-    "desc": "Old metal door in Plaka."
+    "h": 2667,
+    "lic": "CC BY 4.0",
+    "art": "Vyacheslav Argenberg",
+    "desc": "Fort Santiago is a citadel built by Spanish conquistador, Miguel Lopez de Legazpi. The defense fortress is part of the structures of the walled city of Intramur"
    },
    {
-    "f": "The_Acropolis_of_Athens_from_Plaka_on_March_23,_2020.jpg",
-    "w": 6000,
-    "h": 4000,
+    "f": "Intramuros,_Manila_—_speaks_the_heart_of_history_louder.jpg",
+    "w": 772,
+    "h": 1404,
     "lic": "CC BY-SA 4.0",
-    "art": "George E. Koronaios",
-    "desc": "The Acropolis of Athens from Plaka on March 23, 2020."
+    "art": "Twinkiedust",
+    "desc": "From stone facades to peaceful cobblestone streets, remnants of the Spanish colonial era can still be seen inside intramuros' historic walls."
    },
    {
-    "f": "Dido,_Agias_Filotheis_Street,_Plaka._May_2019.jpg",
-    "w": 6000,
-    "h": 4000,
+    "f": "Intramuros_Panorama_View,_Manila,_Aug_2024.jpg",
+    "w": 4336,
+    "h": 1536,
     "lic": "CC BY-SA 4.0",
-    "art": "George E. Koronaios",
-    "desc": "Dido, Agias Filotheis Street, Plaka. Athens, Greece."
+    "art": "Ralff Nestor Nacor",
+    "desc": "Intramuros Panorama View, Manila, Aug 2024"
    },
    {
-    "f": "Building_at_12_Aggelikis_Chatzimichali_Street_in_Plaka,_Athens,_October_2025.jpg",
+    "f": "Intramuros_Grand_Marian_Procession.jpg",
+    "w": 3600,
+    "h": 2400,
+    "lic": "CC BY-SA 4.0",
+    "art": "Richmond Chi",
+    "desc": "An annual religious procession that takes place in honor of the Feast of the Immaculate Conception that takes place every First Sunday of December at the Plaza "
+   }
+  ]
+ },
+ "sinigang-2": {
+  "q": "Tamarind pods",
+  "c": [
+   {
+    "f": "Fakkham_inscription.jpg",
+    "w": 4752,
+    "h": 3168,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ohbendy",
+    "desc": "This inscription dates to CE 1581 (Chula Sakarat 943, which can be read at the beginning of the first line) The accompanying info: The first side has 34 lines w"
+   },
+   {
+    "f": "Detail_of_Fakkham_inscription.jpg",
+    "w": 2448,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ohbendy",
+    "desc": "This inscription dates to CE 1581 (Chula Sakarat 943, which can be read at the beginning of the first line) The accompanying info: The first side has 34 lines w"
+   },
+   {
+    "f": "Inscription_in_Fakkham.jpg",
+    "w": 3168,
+    "h": 4752,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ohbendy",
+    "desc": "Thai script in Fakkham style (also known as Thai Lanna, as opposed to Tham Lanna), dating from 1515 CE (2058 BE), found at Wat Si Umong Kham. On display in Phay"
+   },
+   {
+    "f": "Tamarind_Pods_(5201031112).jpg",
+    "w": 1000,
+    "h": 667,
+    "lic": "CC BY 2.0",
+    "art": "Leslie Seaton from Seattle, WA, USA",
+    "desc": "Bagged tamarind pods and lemons."
+   },
+   {
+    "f": "Tamarind_Pods_at_Bakin_Dogo_Market,_Kaduna_North.jpg",
+    "w": 4064,
+    "h": 3048,
+    "lic": "CC BY-SA 4.0",
+    "art": "Samsule2",
+    "desc": "Tamarind Pods at Bakin Dogo Market, Kaduna North"
+   },
+   {
+    "f": "Tamarind_pods.JPG",
+    "w": 3264,
+    "h": 2448,
+    "lic": "Public domain",
+    "art": "Wicki",
+    "desc": "Tamarind pods at a market in Mexico"
+   },
+   {
+    "f": "Tamarind_tree_(Tamarindus_indica)_photographed_in,_India.jpg",
     "w": 3072,
     "h": 4080,
-    "lic": "CC BY-SA 4.0",
-    "art": "FingerWiki",
-    "desc": "Historic building at 12 Aggelikis Chatzimichali Street in the Plaka neighbourhood of Athens, Greece. The photograph shows the façade with wooden shutters, a dec"
+    "lic": "CC0",
+    "art": "Clintacc",
+    "desc": "Tamarind tree (Tamarindus indica) bearing fruit pods"
    },
    {
-    "f": "The_Acropolis_of_Athens_from_the_neighborhood_of_Plaka_on_January_30,_2020.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "George E. Koronaios",
-    "desc": "The Acropolis of Athens from the neighborhood of Plaka on January 30, 2020."
+    "f": "Tamarind_pods_edible_part.jpg",
+    "w": 2124,
+    "h": 1593,
+    "lic": "CC BY 2.0 de",
+    "art": "Sonja Pauen - Stanhopea",
+    "desc": "Tamarind pods from Thailand, edible part on the bottom of the picture"
    },
    {
-    "f": "The_Acropolis_from_Plaka_on_December_19,_2019.jpg",
-    "w": 6000,
-    "h": 4000,
+    "f": "Tamarind_tree_(Tamarindus_indica)_with_pods.jpg",
+    "w": 3521,
+    "h": 4588,
     "lic": "CC BY-SA 4.0",
-    "art": "George E. Koronaios",
-    "desc": "The Acropolis from the neighborhood of Plaka on December 19, 2019."
+    "art": "Salil Kumar Mukherjee",
+    "desc": "Tamarind tree (Tamarindus indica) with pods, Durgapur, West Bengal, India."
+   },
+   {
+    "f": "Tamarind_(marketed).jpg",
+    "w": 1944,
+    "h": 2592,
+    "lic": "CC0",
+    "art": "David E Mead",
+    "desc": "tamarind (Tamarindus indica) pods and pulp for sale at a market in Baubau City, Buton Island, Indonesia"
    }
   ]
  },
- "souvlaki-2": {
-  "q": "Acropolis Athens",
+ "sinigang-3": {
+  "q": "Kangkong",
   "c": [
    {
-    "f": "Attica_06-13_Athens_50_View_from_Philopappos_-_Acropolis_Hill.jpg",
-    "w": 5000,
-    "h": 3125,
-    "lic": "CC BY-SA 3.0",
-    "art": "A.Savin",
-    "desc": "View from Philopappos Hill in Athens (Attica, Greece) — Acropolis of Athens"
-   },
-   {
-    "f": "Erechtheum_Acropolis_Athens_evening_moon.jpg",
-    "w": 3576,
-    "h": 3056,
-    "lic": "CC0",
-    "art": "Jebulon",
-    "desc": "Acropolis (Erechtheum) of Athens, from West, evening light. Moon."
-   },
-   {
-    "f": "20101024_Acropolis_panoramic_view_from_Areopagus_hill_Athens_Greece.jpg",
-    "w": 7000,
-    "h": 2286,
-    "lic": "CC BY-SA 3.0",
-    "art": "Ggia",
-    "desc": "Acropolis of Athens panorama (panoramic view from Areopagus hill), Athens, Greece."
-   },
-   {
-    "f": "1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg",
-    "w": 8640,
-    "h": 5760,
+    "f": "Ipomoea_aquatica_kz01.jpg",
+    "w": 3618,
+    "h": 2713,
     "lic": "CC BY-SA 4.0",
-    "art": "Giles Laurent",
-    "desc": "Acropolis of Athens in Greece at night"
+    "art": "Krzysztof Ziarnek, Kenraiz",
+    "desc": "Ipomoea aquatica in the Botanischer Garten, Berlin-Dahlem"
    },
    {
-    "f": "Restoration_work_Parthenon_facade_Acropolis_Athens_Greece.jpg",
-    "w": 4636,
-    "h": 2996,
-    "lic": "CC0",
-    "art": "Jebulon",
-    "desc": "Restoration work at the western facade of the Parthenon, Acropolis, Athens, Greece."
-   },
-   {
-    "f": "Owl_of_Athena,_Acropolis_museum,_Athens,_Greece-2.jpg",
-    "w": 3569,
-    "h": 4895,
-    "lic": "CC0",
-    "art": "Jebulon",
-    "desc": "The Owl of Athena. Acropolis museum (Acr.1347), 5th-c.B.-C., Athens, Greece."
-   },
-   {
-    "f": "Acropoclipse.jpg",
-    "w": 1740,
-    "h": 1158,
+    "f": "N_Ipoa_D1600.JPG",
+    "w": 1600,
+    "h": 1200,
     "lic": "CC BY-SA 3.0",
-    "art": "Elias Politis ( http://www.auhopu.com/ )",
-    "desc": "The total phase of the June 15 lunar eclipse lasted an impressive 100 minutes. Its entire duration is covered in this composite of a regular sequence of digital"
+    "art": "Eric Guinther",
+    "desc": "Leaves and flower of Ipomoea aquatica (Convolvulaceae), growing near Kahuku on O‘ahu in Hawai‘i."
    },
    {
-    "f": "Holy_Apostles_church_ancient_agora_from_Acropolis_Athens.jpg",
-    "w": 4230,
-    "h": 2826,
-    "lic": "CC0",
-    "art": "Jebulon",
-    "desc": "The church of the Holy Apostles (10th.c.) in the ancient Agora, as seen from the Acropolis. Athens, Greece"
-   },
-   {
-    "f": "View_of_the_Acropolis_of_Athens_from_Lycabettus,_20240531_1922_9902.jpg",
-    "w": 4002,
-    "h": 2672,
-    "lic": "CC BY 4.0",
-    "art": "Jakub Hałun",
-    "desc": "View of the Acropolis of Athens from Lycabettus Hill"
-   },
-   {
-    "f": "View_of_the_Acropolis_of_Athens_from_Lycabettus,_20240531_1930_9909.jpg",
-    "w": 3872,
-    "h": 2585,
-    "lic": "CC BY 4.0",
-    "art": "Jakub Hałun",
-    "desc": "View of the Acropolis of Athens from Lycabettus Hill"
-   },
-   {
-    "f": "View_of_the_Acropolis_of_Athens_from_the_Panathenaic_Stadium,_20240601_1007_0049.jpg",
-    "w": 4094,
-    "h": 2733,
-    "lic": "CC BY 4.0",
-    "art": "Jakub Hałun",
-    "desc": "View of the Acropolis of Athens from the Panathenaic Stadium"
-   },
-   {
-    "f": "View_of_the_Acropolis_of_Athens_from_the_Temple_of_Hephaestus,_20240531_1425_9748.jpg",
-    "w": 4820,
-    "h": 3218,
-    "lic": "CC BY 4.0",
-    "art": "Jakub Hałun",
-    "desc": "View of the Acropolis of Athens from the Temple of Hephaestus"
-   }
-  ]
- },
- "souvlaki-3": {
-  "q": "Greek pita gyros",
-  "c": [
-   {
-    "f": "Pita_giros.JPG",
-    "w": 3072,
-    "h": 2304,
-    "lic": "CC BY-SA 3.0",
-    "art": "Antonio Fajardo i López",
-    "desc": "Pita giros de porc (els dos primers) i de pollastre (l'últim)."
-   },
-   {
-    "f": "P1000104-Pita_Gyros_+_Wein.jpg",
-    "w": 4320,
-    "h": 2432,
-    "lic": "CC BY-SA 3.0",
-    "art": "Manfred&amp;Barbara Aulbach",
-    "desc": "From the \"Pita Gyros Grill\" in Gießen (Germany) we got this well tasting food at home. We served us a very good Greek white Retsina-Wine and a red French wine."
-   },
-   {
-    "f": "Pita_Gyros_à_Almyrida_(juillet_2021)_-_4.jpg",
-    "w": 1880,
-    "h": 3047,
-    "lic": "CC0",
-    "art": "Benoît Prieur",
-    "desc": "Almyrida, Crète, juillet 2021."
-   },
-   {
-    "f": "Lamb_Gyros_Sydney.jpg",
-    "w": 1500,
-    "h": 996,
-    "lic": "CC BY 2.0",
-    "art": "insatiablemunch",
-    "desc": "Lamb Gyros, The Yeeros Shop: Sydney Food Blog Review"
-   },
-   {
-    "f": "Pita_Gyros_à_Almyrida_(juillet_2021)_-_3.jpg",
-    "w": 2765,
-    "h": 2895,
-    "lic": "CC0",
-    "art": "Benoît Prieur",
-    "desc": "Almyrida, Crète, juillet 2021."
-   },
-   {
-    "f": "Gyro_with_fries.jpg",
-    "w": 3072,
-    "h": 2304,
-    "lic": "CC BY-SA 2.0",
-    "art": "D.L.",
-    "desc": "Taken at One's A Meal."
-   },
-   {
-    "f": "Nafplio_Gyros.jpg",
+    "f": "Ipomoea_aquatica_at_Organic_Unit,_FP,_UPM.jpg",
     "w": 4000,
     "h": 3000,
     "lic": "CC BY-SA 4.0",
-    "art": "Elgaard",
-    "desc": "Gyros in Nafplio"
+    "art": "Wee Hong",
+    "desc": "Water spinach planted in the Organic Unit at Faculty of Agriculture, UPM"
    },
    {
-    "f": "Restaurant_Ammos_(Almyrida)_-_un_Pita_Gyros_(2).jpg",
-    "w": 3180,
-    "h": 2095,
+    "f": "Arya-kangkung-ipomoea_aquatica-Pilangsari_2019_01.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 4.0",
+    "art": "Aris riyanto",
+    "desc": "ipomoea aquatica"
+   },
+   {
+    "f": "Ipomoea_aquatica_Blanco1.149-cropped.jpg",
+    "w": 1040,
+    "h": 1710,
+    "lic": "Public domain",
+    "art": "Francisco Manuel Blanco (O.S.A.)",
+    "desc": "Plate from book Ipomoea aquatica"
+   },
+   {
+    "f": "Ipomoea_aquatica_Blanco1.149.jpg",
+    "w": 1383,
+    "h": 2065,
+    "lic": "Public domain",
+    "art": "Francisco Manuel Blanco (O.S.A.)",
+    "desc": "Plate from book Ipomoea aquatica"
+   },
+   {
+    "f": "Ipomoea_aquatica_Blanco1.149.png",
+    "w": 1383,
+    "h": 2065,
+    "lic": "Public domain",
+    "art": "Francisco Manuel Blanco (O.S.A.)",
+    "desc": "Plate from book Ipomoea aquatica"
+   },
+   {
+    "f": "Immature_seeds_of_Ipomoea_aquatica_2.jpg",
+    "w": 8000,
+    "h": 6000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Plague",
+    "desc": "Immature seeds of Ipomoea aquatica Date: 3 January 2021 11:52 am Location: Bangladesh"
+   },
+   {
+    "f": "Ipomoea_aquatica_(water_spinach),_harvested_stems_and_leaves_(SaatPilot).jpg",
+    "w": 3000,
+    "h": 1648,
+    "lic": "CC BY 4.0",
+    "art": "Steffen Bauer (www.saatpilot.de)",
+    "desc": "Ipomoea aquatica, water spinach or kangkong, is a semi-aquatic tropical plant of the morning glory family, grown as a leaf vegetable for its tender hollow stems"
+   },
+   {
+    "f": "Ipomoea_aquatica_(water_spinach),_seeds_(SaatPilot).jpg",
+    "w": 2251,
+    "h": 3000,
+    "lic": "CC BY 4.0",
+    "art": "Steffen Bauer (www.saatpilot.de)",
+    "desc": "Ipomoea aquatica, water spinach or kangkong, is a semi-aquatic tropical plant of the morning glory family, grown as a leaf vegetable for its tender hollow stems"
+   },
+   {
+    "f": "Ipomoea_aquatica_(water_spinach),_young_plants_(SaatPilot).jpg",
+    "w": 3000,
+    "h": 3000,
+    "lic": "CC BY 4.0",
+    "art": "Steffen Bauer (www.saatpilot.de)",
+    "desc": "Ipomoea aquatica, water spinach or kangkong, is a semi-aquatic tropical plant of the morning glory family, grown as a leaf vegetable for its tender hollow stems"
+   },
+   {
+    "f": "Immature_seeds_of_Ipomoea_aquatica.jpg",
+    "w": 8000,
+    "h": 6000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Plague",
+    "desc": "Immature seeds of Ipomoea aquatica Date: 3 January 2021 11:52 am Location: Bangladesh"
+   }
+  ]
+ },
+ "risotto-0": {
+  "q": "Risotto alla milanese",
+  "c": [
+   {
+    "f": "Risotto_de_gambas,_restaurant_Danieli_(Vienne,_Autriche).jpg",
+    "w": 3779,
+    "h": 2789,
     "lic": "CC0",
     "art": "Benoît Prieur",
-    "desc": "Restaurant Ammos (Almyrida) - un Pita Gyros."
+    "desc": "Risotto de gambas, restaurant Danieli (Vienne, Autriche)."
    },
    {
-    "f": "Pita_Gyros_à_Almyrida_(juillet_2021)_-_1.jpg",
-    "w": 2195,
-    "h": 1979,
-    "lic": "CC0",
-    "art": "Benoît Prieur",
-    "desc": "Almyrida, Crète, juillet 2021."
+    "f": "Risotto_alla_Milanese.JPG",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 3.0",
+    "art": "Number55",
+    "desc": "Italian rice dish cooked in Milan ricepes"
    },
    {
-    "f": "Pita_Gyros_à_Almyrida_(juillet_2021)_-_2.jpg",
-    "w": 2797,
-    "h": 2923,
-    "lic": "CC0",
-    "art": "Benoît Prieur",
-    "desc": "Almyrida, Crète, juillet 2021."
+    "f": "Risotto_alla_milanese-Eisen.JPG",
+    "w": 1444,
+    "h": 1215,
+    "lic": "CC BY-SA 3.0",
+    "art": "Tamorlan",
+    "desc": "Risotto alla milanese"
    },
    {
-    "f": "Mix_Gyros_(Chicken_&_Pork)_Pitta_Wrap_-_Montague_Gyros_2025-12-06.jpg",
-    "w": 8160,
-    "h": 6144,
-    "lic": "CC0",
-    "art": "Andy Li",
-    "desc": "Description on menu: \"Fresh tomato, onion, lettuce, tzatziki &amp; chips.\""
+    "f": "Ossobuco_con_risotto_alla_milanese.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 4.0",
+    "art": "pier",
+    "desc": "ossobuco with risotto milanese style"
    },
    {
-    "f": "Pitta_Mushroom_Gyros_-_Montague_Gyros_2025-12-06.jpg",
-    "w": 8160,
-    "h": 6144,
+    "f": "Risotto_alla_milanese.JPG",
+    "w": 3888,
+    "h": 2592,
+    "lic": "CC BY-SA 3.0",
+    "art": "Tamorlan",
+    "desc": "Arroz a la milanesa"
+   },
+   {
+    "f": "Risotto_alla_milanese_with_a_parmesan_cookie_and_grilled_Italian_ham_(16308525099).jpg",
+    "w": 4288,
+    "h": 2581,
+    "lic": "CC BY-SA 2.0",
+    "art": "Thomas Strosse from Tielt, Belgium",
+    "desc": "Risotto alla milanese with a parmesan cookie and grilled Italian ham"
+   },
+   {
+    "f": "Risotto_Weihnachten_2020_04.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Burkhard Mücke",
+    "desc": "Zutaten zu Risotto alla milanese, Geschenk einer Wikipedia-Freundin"
+   },
+   {
+    "f": "Risotto_alla_milanese_con_ossobuco_di_vitello_piemontese_(4520612452).jpg",
+    "w": 1536,
+    "h": 2048,
+    "lic": "CC BY 2.0",
+    "art": "Micaela &amp; Massimo from Vaprio d'Adda (MI), Italy",
+    "desc": "Risotto alla milanese con ossobuco di vitello piemontese"
+   },
+   {
+    "f": "Risotto_alla_milanese_con_ossobuco_di_vitello_piemontese_(4520611482).jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY 2.0",
+    "art": "Micaela &amp; Massimo from Vaprio d'Adda (MI), Italy",
+    "desc": "Risotto alla milanese con ossobuco di vitello piemontese"
+   },
+   {
+    "f": "Risotto_giallo_(6954045202)_(cropped).jpg",
+    "w": 4928,
+    "h": 704,
+    "lic": "CC BY-SA 2.0",
+    "art": "Michele Ursino",
+    "desc": "risotto alla milanese"
+   },
+   {
+    "f": "Risotto_allo_zafferano_(5515768228).jpg",
+    "w": 4100,
+    "h": 2363,
+    "lic": "CC BY-SA 2.0",
+    "art": "Giorgio Minguzzi from Italy",
+    "desc": "Food blog: www.aranciaecioccolato.com/"
+   },
+   {
+    "f": "Risotto_giallo_(6954045202).jpg",
+    "w": 4928,
+    "h": 3264,
+    "lic": "CC BY-SA 2.0",
+    "art": "Michele Ursino",
+    "desc": "risotto alla milanese"
+   }
+  ]
+ },
+ "risotto-1": {
+  "q": "Milan Cathedral",
+  "c": [
+   {
+    "f": "View_west_along_Duomo_roof,_Milan.jpg",
+    "w": 3998,
+    "h": 3308,
+    "lic": "CC BY-SA 3.0",
+    "art": "Daniel Case",
+    "desc": "Looking west along the roof of the Duomo, Milan"
+   },
+   {
+    "f": "Bemberg_Fondation_Toulouse_-_La_cathédrale_de_Milan_1895_-_Walter_Sickert_23.7x15.9.jpg",
+    "w": 3965,
+    "h": 6068,
+    "lic": "Public domain",
+    "art": "Didier Descouens",
+    "desc": ""
+   },
+   {
+    "f": "20110724_Milan_Cathedral_5260.jpg",
+    "w": 3140,
+    "h": 2728,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jakub Hałun",
+    "desc": "Facade of the Milan Cathedral, Milano, Italy"
+   },
+   {
+    "f": "Milano,_Duomo_with_Milan_Cathedral_and_Galleria_Vittorio_Emanuele_II,_2016.jpg",
+    "w": 3048,
+    "h": 1786,
+    "lic": "CC BY-SA 4.0",
+    "art": "Steffen Schmitz",
+    "desc": "Milan (Lombardy, Italy) – Milan Cathedral – view from the southwest over the Piazza del Duomo (Cathedral Square) with the triumphal arch of the historic shoppin"
+   },
+   {
+    "f": "Milano_-_Duomo_di_Milano_-_Guglie,_composizione_-_2026-09-08_20-59-21_001.jpg",
+    "w": 5986,
+    "h": 6771,
+    "lic": "CC BY-SA 4.0",
+    "art": "Terragio67",
+    "desc": "The three spires depicted in the picture were photographed from Piazza del Duomo, at approximately 45°27'49.4\"N 9°11'24.6\"E. From left to right, they are the sp"
+   },
+   {
+    "f": "Milan_Duomo_with_tourists_in_Piazza.jpg",
+    "w": 5376,
+    "h": 3768,
+    "lic": "CC BY-SA 3.0",
+    "art": "Daniel Case",
+    "desc": "The Duomo of Milan seen from the Piazza, with tourists around on a typical summer day"
+   },
+   {
+    "f": "20110724_Milan_Cathedral_5266.jpg",
+    "w": 3921,
+    "h": 2604,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jakub Hałun",
+    "desc": "Milan Cathedral"
+   },
+   {
+    "f": "Looking_up_at_Duomo_spires,_Milan.jpg",
+    "w": 4032,
+    "h": 4928,
+    "lic": "CC BY-SA 3.0",
+    "art": "Daniel Case",
+    "desc": "A view up toward the spires of the Duomo di Milano from just outside its south wall"
+   },
+   {
+    "f": "Milano_Duomo_2392.jpg",
+    "w": 3856,
+    "h": 3164,
+    "lic": "CC BY-SA 4.0",
+    "art": "C messier",
+    "desc": "View of Duomo of Milan."
+   },
+   {
+    "f": "Duomo_cathedral_Milan_Italy.jpg",
+    "w": 5152,
+    "h": 3864,
+    "lic": "CC BY-SA 4.0",
+    "art": "Reem Al-Kashif",
+    "desc": "Duomo cathedral in Milan, Italy."
+   },
+   {
+    "f": "Duomo_Cathedral,_Milan._-_panoramio.jpg",
+    "w": 4288,
+    "h": 3216,
+    "lic": "CC BY 3.0",
+    "art": "2alessio8",
+    "desc": "Duomo Cathedral, Milan."
+   },
+   {
+    "f": "Cathedral_of_Milan_-_DPLA_-_67be40ce98eb1a93d59ff2f8de3ec379.jpg",
+    "w": 4256,
+    "h": 3870,
+    "lic": "Public domain",
+    "art": "Edmund F. Arras",
+    "desc": "Birds eye view of the Cathedral of Milan, or Duomo, amongst the buildings and neighborhood that surround it. The Arrases traveled through Milan on their tour of"
+   }
+  ]
+ },
+ "risotto-2": {
+  "q": "Galleria Vittorio Emanuele II",
+  "c": [
+   {
+    "f": "Galleria_Vittorio_Emanuele_II_2382.jpg",
+    "w": 2998,
+    "h": 4600,
+    "lic": "CC BY-SA 4.0",
+    "art": "C messier",
+    "desc": "The interior of Galleria Vittorio Emanuele II, Milan, with its glass dome."
+   },
+   {
+    "f": "Glass_fome_of_the_Galleria_Vittorio_Emanuele_II_in_Milan.JPG",
+    "w": 2000,
+    "h": 1500,
+    "lic": "CC BY 3.0 de",
+    "art": "High Contrast",
+    "desc": "The glass dome of the Galleria Vittorio Emanuele II in Milan, Italy, seen from the Milan Cathedral."
+   },
+   {
+    "f": "20110724_Galleria_Vittorio_Emanuele_II_Milan_5410.jpg",
+    "w": 2628,
+    "h": 3463,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jakub Hałun",
+    "desc": "Triumphal arch of Gallery Vittorio Emanuele II in Milan"
+   },
+   {
+    "f": "The_glass_dome_-_Galleria_Vittorio_Emanuele_II_-_Milan.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Terragio67",
+    "desc": "The glass dome - Galleria Vittorio Emanuele II - Milan"
+   },
+   {
+    "f": "Dome_of_the_Galleria_Vittorio_Emanuele_II.jpg",
+    "w": 4000,
+    "h": 4241,
+    "lic": "CC BY-SA 2.5 ca",
+    "art": "Óðinn",
+    "desc": "Dome of the Galleria Vittorio Emanuele II."
+   },
+   {
+    "f": "Milano,_Duomo_with_Milan_Cathedral_and_Galleria_Vittorio_Emanuele_II,_2016.jpg",
+    "w": 3048,
+    "h": 1786,
+    "lic": "CC BY-SA 4.0",
+    "art": "Steffen Schmitz",
+    "desc": "Milan (Lombardy, Italy) – Milan Cathedral – view from the southwest over the Piazza del Duomo (Cathedral Square) with the triumphal arch of the historic shoppin"
+   },
+   {
+    "f": "Galleria_Vittorio_Emanuele_Interno.jpg",
+    "w": 5760,
+    "h": 3840,
+    "lic": "CC BY-SA 4.0",
+    "art": "Maurizio Moro5153",
+    "desc": "Galleria Vittorio Emanuele II in the centre of Milan, connecting Piazza Duomo and Teatro alla Scala"
+   },
+   {
+    "f": "Milano_-_Galleria_Vittorio_Emanuele_II_-_dettagli_-_2026-09-27_13-42-47_001.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Terragio67",
+    "desc": "Milano - Galleria Vittorio Emanuele II - Ceiling"
+   },
+   {
+    "f": "Galleria_Vittorio_Emanuele_II_(Milano)_2022.jpg",
+    "w": 4314,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Terragio67",
+    "desc": "Galleria Vittorio Emanuele II (Milan) 2022"
+   },
+   {
+    "f": "Galleria_Vittorio_Emanuele_II_(Milan)_art.jpg",
+    "w": 4555,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "Faris El-Gwely",
+    "desc": "جاليريا فيكتور عمانوئيل الثاني، ميلانو، إيطاليا"
+   },
+   {
+    "f": "North_view_in_Galleria_Vittorio_Emanuele_II_from_rotunda.jpg",
+    "w": 3105,
+    "h": 5427,
+    "lic": "CC BY-SA 3.0",
+    "art": "Daniel Case",
+    "desc": "Looking north towards the Piazza della Scala from the center of the Galleria Vittorio Emanuele II, Milan."
+   },
+   {
+    "f": "Milano,_Galleria_Vittorio_Emanuele_II,_2016-06_CN-02.jpg",
+    "w": 2943,
+    "h": 2624,
+    "lic": "CC BY-SA 4.0",
+    "art": "Steffen Schmitz",
+    "desc": "Milan (Lombardy, Italy) – historic shopping mall Galleria Vittorio Emanuele II – view through the vertical aisle to the north"
+   }
+  ]
+ },
+ "risotto-3": {
+  "q": "Saffron threads",
+  "c": [
+   {
+    "f": "Iran_saffron_threads.jpg",
+    "w": 1613,
+    "h": 1545,
+    "lic": "Public domain",
+    "art": "Rainer Zenz",
+    "desc": "Iranian saffron threads"
+   },
+   {
+    "f": "Saffron_threads_in_a_glass_jar_(_Viora_Saffron_packaging).jpg",
+    "w": 1280,
+    "h": 853,
     "lic": "CC0",
-    "art": "Andy Li",
-    "desc": "Description on menu: \"Fresh tomato, onion, hummus &amp; chips.\""
+    "art": "ulleo",
+    "desc": "This image shows premium saffron threads in a glass jar, part of the product presentation used by Viora Saffron, a brand focused on high-quality saffron. The im"
+   },
+   {
+    "f": "Safran-Weinviertel_Niederreiter_2_Gramm_8285.jpg",
+    "w": 3520,
+    "h": 2356,
+    "lic": "CC BY-SA 4.0",
+    "art": "Hubertl",
+    "desc": "Saffron threads, Weinviertel (producer: Niederreiter), Karmelitermarkt, Vienna, Austria, February 2015"
+   },
+   {
+    "f": "Mauli_or_Kalava.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Aditya.Asopa",
+    "desc": "A bundle of Mauli (Kalava)"
+   },
+   {
+    "f": "Kalava_Mauli_Wikipedia.jpg",
+    "w": 3280,
+    "h": 2460,
+    "lic": "CC BY-SA 4.0",
+    "art": "Aditya.Asopa",
+    "desc": "A thread of Kalava (Mauli) tied in the right arm."
+   },
+   {
+    "f": "Saffron_Red_Thread_(_World's_Most_Expensive_Speices).jpg",
+    "w": 1080,
+    "h": 1080,
+    "lic": "CC BY-SA 4.0",
+    "art": "Umarsami",
+    "desc": "Saffron or kesar is famous for its medicinal use and top most expensive spice in the world."
+   },
+   {
+    "f": "Otus_mauli_restoration.jpeg",
+    "w": 2944,
+    "h": 3704,
+    "lic": "CC BY-SA 4.0",
+    "art": "El fosilmaníaco",
+    "desc": "Life restoration of the madeiran scops owl (Otus maul), a relative of the eurasian scops owl that lived in Madeira until de 15th century. This is an hypothetica"
+   },
+   {
+    "f": "Rakhi_Competition_at_SEABA_01.jpg_Rakhi_Competition_at_SEABA_03.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jagseer S Sidhu",
+    "desc": "Hand Made Rakhi by Mitali and Diksha, student of SEABA School"
+   },
+   {
+    "f": "Rakhi_Competition_at_SEABA_01.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jagseer S Sidhu",
+    "desc": "Hand made Rakhi by Gurmehak Kaur, student of SEABA School Lehragaga"
+   },
+   {
+    "f": "(Rakhi_flower)_Passiflora_'Soi_Fah'_at_VUDA_park_in_Visakhapatnam.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 3.0",
+    "art": "Adityamadhav83",
+    "desc": "Passiflora 'Soi Fah' Rakhi flower at VUDA park in Visakhapatnam"
+   },
+   {
+    "f": "SEABA_Rakhi_Competition_02.jpg",
+    "w": 4312,
+    "h": 5760,
+    "lic": "CC BY-SA 4.0",
+    "art": "Simranpreet dhiman",
+    "desc": "Handmade Rakhi"
+   },
+   {
+    "f": "Rakhi_Sawant.jpg",
+    "w": 585,
+    "h": 883,
+    "lic": "CC BY 3.0",
+    "art": "Bollywood Hungama",
+    "desc": "Rakhi Sawant at Zoom’s Holi bash"
    }
   ]
  }
