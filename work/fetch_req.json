@@ -1,140 +1,145 @@
 [
  {
-  "f": "Philly_cheesesteak_with_french_fries.jpg",
-  "out": "img/cheesesteak.jpg",
+  "f": "Tres_leches_cake,_Germany.jpg",
+  "out": "img/tresleches.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Independence_Hall,_Philadelphia.jpg",
-  "out": "img/hist/cheesesteak.jpg",
+  "f": "Nicaragua_2017-03-15_(33978834325).jpg",
+  "out": "img/hist/tresleches.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "ItalianMarketPhiladelphia.jpg",
-  "out": "img/inl/cheesesteak-1.jpg",
+  "f": "Facade_of_Cathedral_at_Sunset_-_Leon_-_Nicaragua_(31563044745).jpg",
+  "out": "img/inl/tresleches-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Reading_Terminal_Market_(53587020195).jpg",
-  "out": "img/inl/cheesesteak-2.jpg",
+  "f": "Condensed_and_evaporated_milk.jpg",
+  "out": "img/inl/tresleches-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Lobio_with_nuts.jpg",
-  "out": "img/lobio.jpg",
+  "f": "Flag_of_Nicaragua.svg",
+  "out": "img/flags/ni.png",
+  "mode": "flag"
+ },
+ {
+  "f": "Anticuchos_-_Flickr_-_rvcolmenares.jpg",
+  "out": "img/anticuchos.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Tbilisi,_Old_town,_Georgia.jpg",
-  "out": "img/hist/lobio.jpg",
+  "f": "Lima_-_Plaza_de_Armas_Dusk3.jpg",
+  "out": "img/hist/anticuchos.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Rtveli--Vintage_in_Kakheti.jpg",
-  "out": "img/inl/lobio-1.jpg",
+  "f": "Lima,_Peru_-_Barranco_Skyline.jpg",
+  "out": "img/inl/anticuchos-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Lobio_in_clay_pots_covered_with_mchadi.jpg",
-  "out": "img/inl/lobio-2.jpg",
+  "f": "Ajies_secos_Arequipa_(Pérou).jpg",
+  "out": "img/inl/anticuchos-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Menemen_with_cheese.jpg",
-  "out": "img/menemen.jpg",
+  "f": "2023-01-23_Currywurst_in_Berlin.jpg",
+  "out": "img/currywurst.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Istanbul_Galata_Tower_IMG_7475_1800.jpg",
-  "out": "img/hist/menemen.jpg",
+  "f": "Brandenburger_Tor_morgens.jpg",
+  "out": "img/hist/currywurst.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Turkish_Breakfast_Spread.jpg",
-  "out": "img/inl/menemen-1.jpg",
+  "f": "Currywurst_Stand_Berlin.jpg",
+  "out": "img/inl/currywurst-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Biber_in_Turkey.jpg",
-  "out": "img/inl/menemen-2.jpg",
+  "f": "Kreuzberg_Schöneberger_Straße.jpg",
+  "out": "img/inl/currywurst-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Langos_Eger_Hungary.jpg",
-  "out": "img/langos.jpg",
+  "f": "Sate_ayam-1.JPG",
+  "out": "img/satay.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Danube_and_Hungarian_Parliament_Building_by_night.jpg",
-  "out": "img/hist/langos.jpg",
+  "f": "Borobudur_Sunrise_and_Volcano_View.jpg",
+  "out": "img/hist/satay.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Balaton_-_beach_in_Balatonföldvár.JPG",
-  "out": "img/inl/langos-1.jpg",
+  "f": "Malioboro_at_night.jpg",
+  "out": "img/inl/satay-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Budapest_-_Great_Market_Hall_(Nagyvásárcsarnok).jpg",
-  "out": "img/inl/langos-2.jpg",
+  "f": "Peanut_sauce_chicken_Satay_and_Milk_tea_in_Panjang_coffee_shop.jpg",
+  "out": "img/inl/satay-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Tteokbokki_Dukki_Berlin.jpg",
-  "out": "img/tteokbokki.jpg",
+  "f": "Chili_con_carne_(8085378954).jpg",
+  "out": "img/chiliconcarne.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Gwangjang_Market,_Seoul_02.jpg",
-  "out": "img/hist/tteokbokki.jpg",
+  "f": "River_walk_with_tower.jpg",
+  "out": "img/hist/chiliconcarne.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Sindang-dong_Tteokbokki_town_in_2020.jpg",
-  "out": "img/inl/tteokbokki-1.jpg",
+  "f": "Alamo_at_Dusk_1.jpg",
+  "out": "img/inl/chiliconcarne-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Garae-tteok.jpg",
-  "out": "img/inl/tteokbokki-2.jpg",
+  "f": "Engineering_students_at_chili_cook-off,_University_of_Texas_at_Arlington_Engineering_building_(10002873).jpg",
+  "out": "img/inl/chiliconcarne-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
