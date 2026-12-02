@@ -1,122 +1,128 @@
 [
  {
-  "out": "img/cheesesteak.jpg",
-  "f": "Philly_cheesesteak_with_french_fries.jpg",
+  "out": "img/tresleches.jpg",
+  "f": "Tres_leches_cake,_Germany.jpg",
+  "lic": "CC BY 4.0",
+  "art": "Struppig taucher"
+ },
+ {
+  "out": "img/hist/tresleches.jpg",
+  "f": "Nicaragua_2017-03-15_(33978834325).jpg",
+  "lic": "CC BY-SA 2.0",
+  "art": "Guillaume Baviere from Uppsala, Sweden"
+ },
+ {
+  "out": "img/inl/tresleches-1.jpg",
+  "f": "Facade_of_Cathedral_at_Sunset_-_Leon_-_Nicaragua_(31563044745).jpg",
+  "lic": "CC BY-SA 2.0",
+  "art": "Adam Jones from Kelowna, BC, Canada"
+ },
+ {
+  "out": "img/inl/tresleches-2.jpg",
+  "f": "Condensed_and_evaporated_milk.jpg",
   "lic": "CC BY-SA 4.0",
-  "art": "ZhengZhou"
+  "art": "Anders Lagerås"
  },
  {
-  "out": "img/hist/cheesesteak.jpg",
-  "f": "Independence_Hall,_Philadelphia.jpg",
-  "lic": "CC BY-SA 3.0",
-  "art": "lukemcurley"
+  "out": "img/flags/ni.png",
+  "f": "Flag_of_Nicaragua.svg",
+  "lic": "Public domain",
+  "art": "C records"
  },
  {
-  "out": "img/inl/cheesesteak-1.jpg",
-  "f": "ItalianMarketPhiladelphia.jpg",
-  "lic": "CC BY 3.0",
-  "art": "Massimo Catarinella"
+  "out": "img/anticuchos.jpg",
+  "f": "Anticuchos_-_Flickr_-_rvcolmenares.jpg",
+  "lic": "CC BY-SA 2.0",
+  "art": "Rosa Virginia Colmenares from Santiago, Chile"
  },
  {
-  "out": "img/inl/cheesesteak-2.jpg",
-  "f": "Reading_Terminal_Market_(53587020195).jpg",
+  "out": "img/hist/anticuchos.jpg",
+  "f": "Lima_-_Plaza_de_Armas_Dusk3.jpg",
   "lic": "CC BY 2.0",
-  "art": "ajay_suresh"
+  "art": "robertluna3"
  },
  {
-  "out": "img/lobio.jpg",
-  "f": "Lobio_with_nuts.jpg",
-  "lic": "CC BY 3.0",
-  "art": "Georgian Recipes at Georgia About"
- },
- {
-  "out": "img/hist/lobio.jpg",
-  "f": "Tbilisi,_Old_town,_Georgia.jpg",
-  "lic": "CC BY 4.0",
-  "art": "Vyacheslav Argenberg"
- },
- {
-  "out": "img/inl/lobio-1.jpg",
-  "f": "Rtveli--Vintage_in_Kakheti.jpg",
+  "out": "img/inl/anticuchos-1.jpg",
+  "f": "Lima,_Peru_-_Barranco_Skyline.jpg",
   "lic": "CC BY 2.0",
-  "art": "rugbyxm"
+  "art": "Avodrocc"
  },
  {
-  "out": "img/inl/lobio-2.jpg",
-  "f": "Lobio_in_clay_pots_covered_with_mchadi.jpg",
-  "lic": "CC BY 3.0",
-  "art": "Georgian Recipes at Georgia About"
+  "out": "img/inl/anticuchos-2.jpg",
+  "f": "Ajies_secos_Arequipa_(Pérou).jpg",
+  "lic": "CC BY 2.0",
+  "art": "Christian Bellazzi"
  },
  {
-  "out": "img/menemen.jpg",
-  "f": "Menemen_with_cheese.jpg",
+  "out": "img/currywurst.jpg",
+  "f": "2023-01-23_Currywurst_in_Berlin.jpg",
   "lic": "CC BY-SA 4.0",
-  "art": "E4024"
+  "art": "Maksym Kozlenko"
  },
  {
-  "out": "img/hist/menemen.jpg",
-  "f": "Istanbul_Galata_Tower_IMG_7475_1800.jpg",
+  "out": "img/hist/currywurst.jpg",
+  "f": "Brandenburger_Tor_morgens.jpg",
   "lic": "CC BY-SA 3.0",
-  "art": "Alexxx1979"
+  "art": "Thomas Wolf, www.foto-tw.de"
  },
  {
-  "out": "img/inl/menemen-1.jpg",
-  "f": "Turkish_Breakfast_Spread.jpg",
+  "out": "img/inl/currywurst-1.jpg",
+  "f": "Currywurst_Stand_Berlin.jpg",
   "lic": "CC BY-SA 4.0",
-  "art": "Glassmug29"
+  "art": "Geoprofi Lars"
  },
  {
-  "out": "img/inl/menemen-2.jpg",
-  "f": "Biber_in_Turkey.jpg",
+  "out": "img/inl/currywurst-2.jpg",
+  "f": "Kreuzberg_Schöneberger_Straße.jpg",
   "lic": "CC BY-SA 4.0",
-  "art": "E4024"
+  "art": "Fridolin freudenfett"
  },
  {
-  "out": "img/langos.jpg",
-  "f": "Langos_Eger_Hungary.jpg",
+  "out": "img/satay.jpg",
+  "f": "Sate_ayam-1.JPG",
   "lic": "CC BY-SA 4.0",
-  "art": "sikeri"
+  "art": "Lord Mountbatten"
  },
  {
-  "out": "img/hist/langos.jpg",
-  "f": "Danube_and_Hungarian_Parliament_Building_by_night.jpg",
+  "out": "img/hist/satay.jpg",
+  "f": "Borobudur_Sunrise_and_Volcano_View.jpg",
   "lic": "CC BY-SA 4.0",
-  "art": "Florian Fèvre"
+  "art": "Christopher Michel"
  },
  {
-  "out": "img/inl/langos-1.jpg",
-  "f": "Balaton_-_beach_in_Balatonföldvár.JPG",
-  "lic": "CC BY-SA 3.0",
-  "art": "Pudelek (Marcin Szala)"
+  "out": "img/inl/satay-1.jpg",
+  "f": "Malioboro_at_night.jpg",
+  "lic": "CC BY 2.0",
+  "art": "Jorge Franganillo"
  },
  {
-  "out": "img/inl/langos-2.jpg",
-  "f": "Budapest_-_Great_Market_Hall_(Nagyvásárcsarnok).jpg",
+  "out": "img/inl/satay-2.jpg",
+  "f": "Peanut_sauce_chicken_Satay_and_Milk_tea_in_Panjang_coffee_shop.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Firzafp"
+ },
+ {
+  "out": "img/chiliconcarne.jpg",
+  "f": "Chili_con_carne_(8085378954).jpg",
+  "lic": "CC BY-SA 2.0",
+  "art": "cyclonebill from Copenhagen, Denmark"
+ },
+ {
+  "out": "img/hist/chiliconcarne.jpg",
+  "f": "River_walk_with_tower.jpg",
   "lic": "CC BY 4.0",
-  "art": "P. Hughes"
+  "art": "Larry D. Moore"
  },
  {
-  "out": "img/tteokbokki.jpg",
-  "f": "Tteokbokki_Dukki_Berlin.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Benreis"
- },
- {
-  "out": "img/hist/tteokbokki.jpg",
-  "f": "Gwangjang_Market,_Seoul_02.jpg",
-  "lic": "CC0",
-  "art": "Bgag"
- },
- {
-  "out": "img/inl/tteokbokki-1.jpg",
-  "f": "Sindang-dong_Tteokbokki_town_in_2020.jpg",
+  "out": "img/inl/chiliconcarne-1.jpg",
+  "f": "Alamo_at_Dusk_1.jpg",
   "lic": "CC BY 4.0",
-  "art": "서울연구원"
+  "art": "Ligocsicnarf89"
  },
  {
-  "out": "img/inl/tteokbokki-2.jpg",
-  "f": "Garae-tteok.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Sulkkun"
+  "out": "img/inl/chiliconcarne-2.jpg",
+  "f": "Engineering_students_at_chili_cook-off,_University_of_Texas_at_Arlington_Engineering_building_(10002873).jpg",
+  "lic": "CC BY 4.0",
+  "art": "University of Texas at Arlington News Service Photograph Collection"
  }
 ]
