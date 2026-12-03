@@ -1,8 +1,104 @@
 [
  {
-  "out": "img/inl/chiliconcarne-2.jpg",
-  "f": "San_Antonio_River_Walk_at_night.jpg",
+  "out": "img/sinigang.jpg",
+  "f": "Fish_sinigang.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Copperhead02"
+ },
+ {
+  "out": "img/hist/sinigang.jpg",
+  "f": "Manila,_Intramuros,_Philippines.jpg",
+  "lic": "CC BY 4.0",
+  "art": "Vyacheslav Argenberg"
+ },
+ {
+  "out": "img/inl/sinigang-1.jpg",
+  "f": "Tamarind_pods.JPG",
+  "lic": "Public domain",
+  "art": "Wicki"
+ },
+ {
+  "out": "img/inl/sinigang-2.jpg",
+  "f": "Ipomoea_aquatica_at_Organic_Unit,_FP,_UPM.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Wee Hong"
+ },
+ {
+  "out": "img/risotto.jpg",
+  "f": "Risotto_alla_Milanese.JPG",
+  "lic": "CC BY-SA 3.0",
+  "art": "Number55"
+ },
+ {
+  "out": "img/hist/risotto.jpg",
+  "f": "Duomo_cathedral_Milan_Italy.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Reem Al-Kashif"
+ },
+ {
+  "out": "img/inl/risotto-1.jpg",
+  "f": "The_glass_dome_-_Galleria_Vittorio_Emanuele_II_-_Milan.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Terragio67"
+ },
+ {
+  "out": "img/inl/risotto-2.jpg",
+  "f": "Safran-Weinviertel_Niederreiter_2_Gramm_8285.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Hubertl"
+ },
+ {
+  "out": "img/fishtacos.jpg",
+  "f": "Tacos_de_pescado_estilo_Ensenada.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Alejandra Mendoza Santillan"
+ },
+ {
+  "out": "img/hist/fishtacos.jpg",
+  "f": "Baja_coast_3.jpg",
+  "lic": "CC BY-SA 2.5",
+  "art": "Tomas Castelazo"
+ },
+ {
+  "out": "img/inl/fishtacos-1.jpg",
+  "f": "Ensenada_fish_market_2.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "Tomascastelazo"
+ },
+ {
+  "out": "img/inl/fishtacos-2.jpg",
+  "f": "Condiments_limes,_onions,_cilantro,_hot_salsa_(21751435716).jpg",
+  "lic": "CC BY 2.0",
+  "art": "T.Tseng"
+ },
+ {
+  "out": "img/cevapi.jpg",
+  "f": "Pazarski_ćevapi_-_cevapcici_from_Novi_Pazar_(Serbia)_03.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Miomir Magdevski"
+ },
+ {
+  "out": "img/hist/cevapi.jpg",
+  "f": "Sarajevo_Bascarsija_from_Trebevic.JPG",
+  "lic": "CC BY-SA 3.0",
+  "art": "Julian Nyča"
+ },
+ {
+  "out": "img/inl/cevapi-1.jpg",
+  "f": "Old_Bridge_in_Mostar_during_sunset.jpg",
   "lic": "CC0",
-  "art": "Mikael Häggström"
+  "art": "Duesseljan"
+ },
+ {
+  "out": "img/inl/cevapi-2.jpg",
+  "f": "Боснійський_хліб-лепіна_на_столі.jpg",
+  "lic": "CC0",
+  "art": "Krivtsovivan"
+ },
+ {
+  "out": "img/flags/ba.png",
+  "f": "Flag_of_Bosnia_and_Herzegovina.svg",
+  "lic": "Public domain",
+  "art": "Mladen Kolobarić"
  }
 ]
