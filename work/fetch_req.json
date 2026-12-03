@@ -1,1 +1,119 @@
-[{"f": "San_Antonio_River_Walk_at_night.jpg", "out": "img/inl/chiliconcarne-2.jpg", "mode": "wide", "fx": 0.5, "fy": 0.5}]
+[
+ {
+  "f": "Fish_sinigang.jpg",
+  "out": "img/sinigang.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Manila,_Intramuros,_Philippines.jpg",
+  "out": "img/hist/sinigang.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Tamarind_pods.JPG",
+  "out": "img/inl/sinigang-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Ipomoea_aquatica_at_Organic_Unit,_FP,_UPM.jpg",
+  "out": "img/inl/sinigang-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Risotto_alla_Milanese.JPG",
+  "out": "img/risotto.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Duomo_cathedral_Milan_Italy.jpg",
+  "out": "img/hist/risotto.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "The_glass_dome_-_Galleria_Vittorio_Emanuele_II_-_Milan.jpg",
+  "out": "img/inl/risotto-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Safran-Weinviertel_Niederreiter_2_Gramm_8285.jpg",
+  "out": "img/inl/risotto-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Tacos_de_pescado_estilo_Ensenada.jpg",
+  "out": "img/fishtacos.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Baja_coast_3.jpg",
+  "out": "img/hist/fishtacos.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Ensenada_fish_market_2.jpg",
+  "out": "img/inl/fishtacos-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Condiments_limes,_onions,_cilantro,_hot_salsa_(21751435716).jpg",
+  "out": "img/inl/fishtacos-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Pazarski_ćevapi_-_cevapcici_from_Novi_Pazar_(Serbia)_03.jpg",
+  "out": "img/cevapi.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Sarajevo_Bascarsija_from_Trebevic.JPG",
+  "out": "img/hist/cevapi.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Old_Bridge_in_Mostar_during_sunset.jpg",
+  "out": "img/inl/cevapi-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Боснійський_хліб-лепіна_на_столі.jpg",
+  "out": "img/inl/cevapi-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Flag_of_Bosnia_and_Herzegovina.svg",
+  "out": "img/flags/ba.png",
+  "mode": "flag"
+ }
+]
