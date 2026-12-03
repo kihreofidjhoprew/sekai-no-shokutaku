@@ -2,6 +2,7 @@
 // 料理ページの閲覧数を数える(ファイルに保存。公開フォルダの外に置く)
 header('Content-Type: application/json; charset=utf-8');
 header('Cache-Control: no-store');
+header('X-Robots-Tag: noindex, nofollow');
 $id = isset($_GET['id']) ? $_GET['id'] : '';
 if (!preg_match('/^[a-z0-9_-]{1,40}$/', $id) || !is_file(__DIR__ . "/$id.html")) {
   http_response_code(400); echo '{}'; exit;

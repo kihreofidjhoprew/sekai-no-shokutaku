@@ -381,6 +381,6 @@ fs.writeFileSync(path.join(OUT,'index.html'),s);
 if(BASE){
   const urls=['','glossary.html','credits.html',...D.map(d=>`dishes/${d.id}.html`)];
   fs.writeFileSync(path.join(OUT,'sitemap.xml'),`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u=>{const dd=D.find(x=>u==='dishes/'+x.id+'.html');const lm=dd&&dd.ad?dd.ad:new Date().toISOString().slice(0,10);return`<url><loc>${abs(u)}</loc><lastmod>${lm}</lastmod></url>`}).join('\n')}\n</urlset>\n`);
-  fs.writeFileSync(path.join(OUT,'robots.txt'),`User-agent: *\nAllow: /\nSitemap: ${abs('sitemap.xml')}\n`);
+  fs.writeFileSync(path.join(OUT,'robots.txt'),`User-agent: *\nAllow: /\nDisallow: /count.php\nDisallow: /rank.php\nSitemap: ${abs('sitemap.xml')}\n`);
 }
 console.log('done',OUT,BASE||'(no base)');

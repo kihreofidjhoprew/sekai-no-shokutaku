@@ -2,6 +2,7 @@
 // 閲覧数ランキング(上位N件)を返す
 header('Content-Type: application/json; charset=utf-8');
 header('Cache-Control: no-store');
+header('X-Robots-Tag: noindex, nofollow');
 $lim = isset($_GET['n']) ? max(1, min(20, (int) $_GET['n'])) : 5;
 $dir = dirname(__DIR__) . '/pv-counts';
 $out = array();
