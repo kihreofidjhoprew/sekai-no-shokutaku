@@ -1,38 +1,5 @@
 [
  {
-  "f": "Chicken_moambe_with_French_fries_(14792587921).jpg",
-  "out": "img/muamba.jpg",
-  "mode": "square",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Ilha_de_Luanda_01.JPG",
-  "out": "img/hist/muamba.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Luanda-SMiguelFort1.jpg",
-  "out": "img/inl/muamba-1.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Feijão_com_óleo_de_palma.jpg",
-  "out": "img/inl/muamba-2.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Flag_of_Angola.svg",
-  "out": "img/flags/ao.png",
-  "mode": "flag"
- },
- {
   "f": "ISOMBE.jpg",
   "out": "img/isombe.jpg",
   "mode": "square",
@@ -127,36 +94,69 @@
   "fy": 0.5
  },
  {
-  "f": "Pâte_d'ignames_(Fufu)_11.jpg",
-  "out": "img/fufu.jpg",
+  "f": "A_prepared_dish_of_palm_butter_soup.jpg",
+  "out": "img/palmbutter.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Lome_Beach_Togo_2.jpg",
-  "out": "img/hist/fufu.jpg",
+  "f": "Monrovia,_Liberia_-_panoramio_(89)_(cropped).jpg",
+  "out": "img/hist/palmbutter.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Marché_de_bè_(Lomé,Togo).jpg",
-  "out": "img/inl/fufu-1.jpg",
+  "f": "Beach_@_Grand_Bassa_County_Liberia,_Africa_-_panoramio.jpg",
+  "out": "img/inl/palmbutter-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Pounding_Fufu_in_Mortar.jpg",
-  "out": "img/inl/fufu-2.jpg",
+  "f": "Elaeis_guineensis_oil_palm_fruit_Portoviejo_Ecuador.jpg",
+  "out": "img/inl/palmbutter-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Flag_of_Togo.svg",
-  "out": "img/flags/tg.png",
+  "f": "Flag_of_Liberia.svg",
+  "out": "img/flags/lr.png",
+  "mode": "flag"
+ },
+ {
+  "f": "Amiwô_accompagné_de_la_viande_de_poulet.jpg",
+  "out": "img/amiwo.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "The_village_of_Ganvié_on_Lake_Nokoué.jpg",
+  "out": "img/hist/amiwo.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Entrée_de_la_cité_historique_de_Ouidah_01.jpg",
+  "out": "img/inl/amiwo-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Vue_panoramique_marché_Dantokpa_au_Bénin.jpg",
+  "out": "img/inl/amiwo-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Flag_of_Benin.svg",
+  "out": "img/flags/bj.png",
   "mode": "flag"
  }
 ]
