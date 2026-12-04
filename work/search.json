@@ -1,1662 +1,42 @@
 {
- "muamba-0": {
-  "q": "Muamba de galinha",
+ "pilaua-0": {
+  "q": "Pilau rice Tanzania",
   "c": [
    {
-    "f": "Chicken_moambe_with_French_fries_(14792587921).jpg",
-    "w": 4928,
-    "h": 3264,
-    "lic": "CC BY 2.0",
-    "art": "Fan Majie 範瑪姐",
-    "desc": "Chicken Moambe with French fries"
-   },
-   {
-    "f": "Poulet_à_la_moambe.JPG",
-    "w": 3456,
-    "h": 2304,
-    "lic": "CC BY-SA 4.0",
-    "art": "Brigade Piron",
-    "desc": "A dish of Poulet à la moambe (Chicken with Moambe sauce), considered the national dish of the Democratic Republic of the Congo, served with rice and Saka Saka ("
-   },
-   {
-    "f": "Muamba.jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY 3.0",
-    "art": "Adriao",
-    "desc": "Muamba, a typical dish from Angola (photographed in Lisbon, Portugal)."
-   },
-   {
-    "f": "Moambe_-_noix_de_palme_sauce_with_chicken.jpg",
-    "w": 904,
-    "h": 720,
-    "lic": "CC BY-SA 4.0",
-    "art": "T.K. Naliaka",
-    "desc": "Moambe sauce, here covering chicken, popular across central Africa. Crushing cooked, fresh pulp from the fruits of the oil palm, Elaeis guineensis and adding wa"
-   }
-  ]
- },
- "muamba-1": {
-  "q": "Luanda Ilha",
-  "c": [
-   {
-    "f": "Ilha_de_Luanda_01.JPG",
-    "w": 3648,
-    "h": 2736,
-    "lic": "CC BY-SA 3.0",
-    "art": "Fabio Vanin",
-    "desc": "Streets and buildings of Luanda. Photo by Fabio Vanin, Luanda, 2013."
-   },
-   {
-    "f": "Ilha_de_Luanda_02.JPG",
-    "w": 3648,
-    "h": 2736,
-    "lic": "CC BY-SA 3.0",
-    "art": "Fabio Vanin",
-    "desc": "Streets and buildings of Luanda. Photo by Fabio Vanin, Luanda, 2013."
-   },
-   {
-    "f": "Informal_settlement_Ilha_de_Luanda.JPG",
-    "w": 1280,
-    "h": 960,
-    "lic": "CC BY-SA 3.0",
-    "art": "Rui Gabriel Correia",
-    "desc": "Informal settlement in Luanda"
-   },
-   {
-    "f": "View_over_Luanda,_Angola.jpg",
-    "w": 1024,
-    "h": 681,
-    "lic": "CC BY-SA 2.0",
-    "art": "oneVillage Initiative",
-    "desc": "Blick über den Osten Luandas, Angola, im Hintergrund die Halbinsel Restinga"
-   },
-   {
-    "f": "Ilha_do_cabo_frio_-_ieapm.JPG",
-    "w": 3456,
-    "h": 2592,
-    "lic": "CC BY-SA 4.0",
-    "art": "IEAPM",
-    "desc": "ilha do farol"
-   },
-   {
-    "f": "Entrance_to_Gruta_Azul_on_Ilha_do_Cabo_Frio,_Arraial_do_Cabo,_Brazil.jpg",
-    "w": 8140,
-    "h": 5427,
-    "lic": "CC0",
-    "art": "Wilfredo Rodríguez (Wilfredor)",
-    "desc": "Entrance to Gruta Azul beneath cactus-covered cliffs on Ilha do Cabo Frio in Arraial do Cabo, Rio de Janeiro state, Brazil."
-   },
-   {
-    "f": "VistaPraiadoFarol-Arraial_do_Cabo-feb2016.jpg",
-    "w": 5464,
-    "h": 3648,
-    "lic": "CC BY-SA 3.0",
-    "art": "Ezarate",
-    "desc": "View of do Farol beach, Cabo Frio island, Brazil"
-   },
-   {
-    "f": "Rockfall_inside_a_sea_cave_on_Ilha_do_Cabo_Frio,_Arraial_do_Cabo,_Brazil.jpg",
-    "w": 8256,
-    "h": 5504,
-    "lic": "CC0",
-    "art": "Wilfredo Rodríguez (Wilfredor)",
-    "desc": "Rockfall and dark inner opening inside a sea cave on Ilha do Cabo Frio in Arraial do Cabo, Rio de Janeiro state, Brazil."
-   },
-   {
-    "f": "Vertical_rock_cleft_on_Ilha_do_Cabo_Frio,_Arraial_do_Cabo,_Brazil.jpg",
-    "w": 6940,
-    "h": 4797,
-    "lic": "CC0",
-    "art": "Wilfredo Rodríguez (Wilfredor)",
-    "desc": "Tall vertical cleft in a cactus-covered coastal rock face on Ilha do Cabo Frio in Arraial do Cabo, Rio de Janeiro state, Brazil."
-   },
-   {
-    "f": "VistaPraiadoFarol1-Arraial_do_Cabo-feb2016-1.jpg",
-    "w": 5464,
-    "h": 3648,
-    "lic": "CC BY-SA 3.0",
-    "art": "Ezarate",
-    "desc": "View of Farol beach, Cabo Frio island, Brazil"
-   },
-   {
-    "f": "Rockfall_at_a_sea_cave_on_Ilha_do_Cabo_Frio,_Arraial_do_Cabo,_Brazil.jpg",
-    "w": 8106,
-    "h": 5404,
-    "lic": "CC0",
-    "art": "Wilfredo Rodríguez (Wilfredor)",
-    "desc": "Large rockfall with angular boulders inside a sea cave on Ilha do Cabo Frio in Arraial do Cabo, Rio de Janeiro state, Brazil."
-   },
-   {
-    "f": "Gruta_Azul_beneath_cactus-covered_cliffs_on_Ilha_do_Cabo_Frio,_Brazil.jpg",
-    "w": 8036,
-    "h": 4644,
-    "lic": "CC0",
-    "art": "Wilfredo Rodríguez (Wilfredor)",
-    "desc": "Gruta Azul beneath a steep cactus-covered coastal cliff on Ilha do Cabo Frio in Arraial do Cabo, Rio de Janeiro state, Brazil."
-   }
-  ]
- },
- "muamba-2": {
-  "q": "Fortaleza de São Miguel Luanda",
-  "c": [
-   {
-    "f": "Luanda-SMiguelFort2.jpg",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY 2.0",
-    "art": "Erik Cleves Kristensen",
-    "desc": "Entrance to São Miguel Fortress in Luanda, Angola"
-   },
-   {
-    "f": "Luanda-SMiguelFort1.jpg",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY 2.0",
-    "art": "Erik Cleves Kristensen",
-    "desc": "São Miguel Fortress in Luanda, Angola"
-   },
-   {
-    "f": "Fortaleza_Luanda.JPG",
-    "w": 1200,
-    "h": 1600,
-    "lic": "CC0",
-    "art": "Paulo César Santos",
-    "desc": "Fort San Miguel, Luanda, Angola"
-   },
-   {
-    "f": "Fortaleza_de_Sao_Miguel_(20001640092).jpg",
-    "w": 1024,
-    "h": 768,
-    "lic": "CC BY 2.0",
-    "art": "David Stanley from Nanaimo, Canada",
-    "desc": "The Fortaleza de Sao Miguel (1576) is the oldest surviving building in Luanda, Angola. In early colonial times it was used for the slave trade but today it hous"
-   },
-   {
-    "f": "AspectoAereodaFortalezadeSMiguel.JPG",
-    "w": 3437,
-    "h": 1542,
-    "lic": "Public domain",
-    "art": "Xavier Lopes",
-    "desc": "Aspecto Aéreo da Fortaleza de S. Miguel"
-   },
-   {
-    "f": "Museu_Nacional_de_Historia_Militar.jpg",
-    "w": 1024,
-    "h": 768,
-    "lic": "CC BY 2.0",
-    "art": "David Stanley",
-    "desc": "The Museu Nacional de Historia Militar is housed in the Fortaleza de Sao Miguel (1576) in Luanda, Angola. Two North American T-6G Texan of the Portuguese Air Fo"
-   },
-   {
-    "f": "Rusting_North_American_T-6G_Texan_of_the_Portuguese_Airforce,_abandoned_in_Luanda,_Angola..jpg",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY 2.0",
-    "art": "Erik Cleves Kristensen",
-    "desc": "Rusting North American T-6G Texan of the Portuguese Airforce, abandoned in Luanda, Angola. Photo of the same airplane, during a reconnaissance mission, East of "
-   },
-   {
-    "f": "Gezicht_op_het_Fort_van_São_Miguel_te_Luanda_Fortaleza_de_S._Miguel_(titel_op_object)_Loanda_(serietitel),_RP-F-2001-7-683-3.jpg",
-    "w": 7650,
-    "h": 2996,
-    "lic": "CC0",
-    "art": "Rijksmuseum",
-    "desc": "IdentificatieTitel(s): Gezicht op het Fort van São Miguel te Luanda. Fortaleza de S. Miguel (titel op object). Loanda (serietitel)Objecttype: fotomechanische af"
-   },
-   {
-    "f": "USS_Hershel_\"Woody\"_Williams_Visits_Luanda,_Angola_(8596102).jpg",
-    "w": 4531,
-    "h": 2985,
-    "lic": "Public domain",
-    "art": "U.S. Navy photo by Petty Officer 1st Class Ridge Leoni",
-    "desc": "LUANDA, Angola (August 7, 2024) Sailors and Marines assigned to the expeditionary sea base USS Hershel \"Woody\" Williams (ESB 4) attend a guided tour at the Fort"
-   },
-   {
-    "f": "USS_Hershel_\"Woody\"_Williams_Visits_Luanda,_Angola_(8596104).jpg",
-    "w": 5876,
-    "h": 3078,
-    "lic": "Public domain",
-    "art": "U.S. Navy photo by Petty Officer 1st Class Ridge Leoni",
-    "desc": "LUANDA, Angola (August 7, 2024) Sailors and Marines assigned to the expeditionary sea base USS Hershel \"Woody\" Williams (ESB 4) attend a guided tour at the Fort"
-   },
-   {
-    "f": "USS_Hershel_\"Woody\"_Williams_Visits_Luanda,_Angola_(8596089).jpg",
-    "w": 5405,
-    "h": 3421,
-    "lic": "Public domain",
-    "art": "U.S. Navy photo by Petty Officer 1st Class Ridge Leoni",
-    "desc": "LUANDA, Angola (August 7, 2024) Sailors and Marines assigned to the expeditionary sea base USS Hershel \"Woody\" Williams (ESB 4) attend a guided tour at the Fort"
-   },
-   {
-    "f": "USS_Hershel_\"Woody\"_Williams_Visits_Luanda,_Angola_(8596103).jpg",
-    "w": 5333,
-    "h": 3372,
-    "lic": "Public domain",
-    "art": "U.S. Navy photo by Petty Officer 1st Class Ridge Leoni",
-    "desc": "LUANDA, Angola (August 7, 2024) Sailors and Marines assigned to the expeditionary sea base USS Hershel \"Woody\" Williams (ESB 4) attend a guided tour at the Fort"
-   }
-  ]
- },
- "muamba-3": {
-  "q": "Palm oil Angola",
-  "c": [
-   {
-    "f": "Feijão_com_óleo_de_palma.jpg",
-    "w": 1052,
-    "h": 808,
-    "lic": "CC BY 3.0",
-    "art": "Adriao",
-    "desc": "Beans with palm oil, a traditional dish of Angola."
-   },
-   {
-    "f": "Moamba_traditional_dish_in_Luanda.JPG",
-    "w": 1280,
-    "h": 960,
-    "lic": "CC BY-SA 3.0",
-    "art": "Rui Gabriel Correia",
-    "desc": "Moamba de galinha, traditional dish of Luanda - palm oil, chicken, cassava flour porridge, okra, plantains, wild spinach"
-   },
-   {
-    "f": "Kizaka_de_Cabinda.JPG",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ludmila.bose",
-    "desc": "Kizaka (ground Manioc leaves, fish, shrimp and butter beans, seasoned with garlic, parsley and red pepper, cooked in palm oil) is the most beloved and recognisa"
-   },
-   {
-    "f": "Ji_ahụrụ_ahụ_na_ukpaka.jpg",
-    "w": 768,
-    "h": 653,
-    "lic": "CC BY-SA 4.0",
-    "art": "IfyClassique",
-    "desc": "Roasted yam is a cherished food from the southeastern region of Nigeria and it holds deep cultural significance. It is not just a meal, but a symbol of celebrat"
-   },
-   {
-    "f": "Pommes_pilées_du_Cameroun.jpg",
-    "w": 4608,
-    "h": 3072,
-    "lic": "CC BY-SA 4.0",
-    "art": "Minette Lontsie",
-    "desc": "Mashed potatoes adn beans with palm oil, a Traditional dish from Cameroon"
-   },
-   {
-    "f": "Stamp_of_Brazil_-_1954_-_Colnect_960131_-_Sao_Paulo_and_Arms.jpeg",
-    "w": 900,
-    "h": 542,
-    "lic": "Public domain",
-    "art": "Post of Brazil",
-    "desc": "Stamp"
-   }
-  ]
- },
- "isombe-0": {
-  "q": "Isombe",
-  "c": [
-   {
-    "f": "ISOMBE_AND_RICE.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Mutiganda",
-    "desc": "This is an image with the theme \"Farm to Plate\" from:"
-   },
-   {
-    "f": "Isombe-2.jpg",
-    "w": 581,
-    "h": 770,
-    "lic": "CC0",
-    "art": "ManishimweAlban",
-    "desc": "Local Meal of the leaves of yams"
-   },
-   {
-    "f": "Isombe_iseye.jpg",
-    "w": 3792,
-    "h": 5056,
-    "lic": "CC BY-SA 4.0",
-    "art": "IGANZE",
-    "desc": "Casava leaves, this is a king of vegetables in Rwanda"
-   },
-   {
-    "f": "Gusya_isombe.jpg",
-    "w": 756,
-    "h": 1008,
-    "lic": "CC0",
-    "art": "Puerta25",
-    "desc": "Gusya isombe"
-   },
-   {
-    "f": "ISOMBE.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Mutiganda",
-    "desc": "This is an image with the theme \"Farm to Plate\" from:"
-   },
-   {
-    "f": "Isombe_mu_murima.jpg",
-    "w": 5760,
-    "h": 3840,
-    "lic": "CC0",
-    "art": "Camilopiz",
-    "desc": "Isombe imboga ziribwa mu murima aho ibimaze gukura."
-   },
-   {
-    "f": "Isombe_yo_mu_Rwanda.jpg",
-    "w": 3792,
-    "h": 5056,
-    "lic": "CC BY-SA 4.0",
-    "art": "IGANZE",
-    "desc": "cassava leaves vegetables in Rwanda"
-   },
-   {
-    "f": "Commerce_des_feuilles_de_manioc_(isombe_en_Kirundi).jpg",
-    "w": 2432,
-    "h": 2432,
-    "lic": "CC0",
-    "art": "KUBWIMANA Bienvenu",
-    "desc": "Commerce des feuilles de manioc"
-   },
-   {
-    "f": "Indyo_gakondo_isombe,ibijumba,_ibishyimbo,_isogi,_igitoki,avoka.jpg",
-    "w": 809,
-    "h": 1080,
-    "lic": "CC0",
-    "art": "NTNLWKR",
-    "desc": "traditional foods"
-   },
-   {
-    "f": "Aho_hambere_hahise_uko_twasekura_isombe_dukoresheje_isekuro_mu_burundi.jpg",
-    "w": 2448,
-    "h": 3264,
-    "lic": "CC BY-SA 4.0",
-    "art": "NIYUHIRE Octavie",
-    "desc": "This is an image with the theme \"Rites and Rituals\" from:"
-   },
-   {
-    "f": "Akaranga_ko_gutobora_isombe_tukazisekurira_mw'_isekuro_tudakoresheje_i_machine.jpg",
-    "w": 2448,
-    "h": 3264,
-    "lic": "CC BY-SA 4.0",
-    "art": "NIYUHIRE Octavie",
-    "desc": "This is an image with the theme \"Rites and Rituals\" from:"
-   },
-   {
-    "f": "Isombe.jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 4.0",
-    "art": "Endikuemmy",
-    "desc": "Isombo ni imboga zikomoka ku igihingwa cy'imyumbati"
-   }
-  ]
- },
- "isombe-1": {
-  "q": "Kigali",
-  "c": [
-   {
-    "f": "Green_Kigali.jpg",
-    "w": 1280,
-    "h": 852,
-    "lic": "CC BY-SA 4.0",
-    "art": "Dushime rw",
-    "desc": "Taken by Plaisir Muzogeye, this picture shows the Kigali City, one of the greenest cities in Africa."
-   },
-   {
-    "f": "Kigali_night_life.jpg",
-    "w": 2048,
-    "h": 1280,
-    "lic": "CC BY-SA 4.0",
-    "art": "Cchrtian",
-    "desc": "Well if anyone asks where the best night life in the world is well check out this beautiful city in africa the capital city of Rwanda not only is it the cleanes"
-   },
-   {
-    "f": "Buildings_in_Kigali_CBD,_Rwanda_3.jpg",
-    "w": 4080,
-    "h": 3060,
-    "lic": "CC0",
-    "art": "Schlawgclart",
-    "desc": "Building in Kigali"
-   },
-   {
-    "f": "Buildings_in_Kigali_CBD,_Rwanda_1.jpg",
-    "w": 4080,
-    "h": 3060,
-    "lic": "CC0",
-    "art": "Schlawgclart",
-    "desc": "Buildings in Kigali CBD"
-   },
-   {
-    "f": "Building_in_Kigali,_Rwanda.jpg",
-    "w": 4080,
-    "h": 3060,
-    "lic": "CC0",
-    "art": "Schlawgclart",
-    "desc": "Building in Kigali"
-   },
-   {
-    "f": "Buildings_in_Kigali_CBD,_Rwanda.jpg",
-    "w": 4080,
-    "h": 3060,
-    "lic": "CC0",
-    "art": "Schlawgclart",
-    "desc": "Buildings in Kigali"
-   },
-   {
-    "f": "A_building_in_Kigali,_Rwanda.jpg",
-    "w": 3060,
-    "h": 4080,
-    "lic": "CC0",
-    "art": "Schlawgclart",
-    "desc": "A building in Kigali"
-   },
-   {
-    "f": "Kigali_convention_centre.jpg",
-    "w": 3060,
-    "h": 4080,
-    "lic": "CC0",
-    "art": "Schlawgclart",
-    "desc": "Kigali convention centre"
-   },
-   {
-    "f": "Buildings_in_Kigali_CBD,_Rwanda_2.jpg",
-    "w": 4080,
-    "h": 3060,
-    "lic": "CC0",
-    "art": "Schlawgclart",
-    "desc": "Buildings in Kigali CBD"
-   },
-   {
-    "f": "Kigali_Golf_Club.jpg",
-    "w": 4496,
-    "h": 2688,
-    "lic": "CC BY-SA 4.0",
-    "art": "Gilbert Sibomana",
-    "desc": "This picture is showing Kigali Golf Club, it looks more beautiful, I was just passing by and took this pictures"
-   },
-   {
-    "f": "Kigali_1994.jpg",
-    "w": 7000,
-    "h": 5315,
-    "lic": "Public domain",
-    "art": "U.S. Defense Mapping Agency (DMA)",
-    "desc": "Old map of Kigali Rwanda from 1994"
-   },
-   {
-    "f": "Kigali,_the_cleanest_city_in_Africa.jpg",
-    "w": 3060,
-    "h": 4080,
-    "lic": "CC0",
-    "art": "Umutaramyi",
-    "desc": "Kigali is one of the cities all over the world.It is also the one cleanest city in Africa, Come and see."
-   }
-  ]
- },
- "isombe-2": {
-  "q": "Lake Kivu",
-  "c": [
-   {
-    "f": "Lake_Kivu_at_dawn.jpg",
-    "w": 1920,
-    "h": 1080,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kisambira",
-    "desc": "This is a photo of lake Kivu taken at dawn."
-   },
-   {
-    "f": "Lake_Kivu_beach_featuring_touring_boats.jpg",
-    "w": 4864,
-    "h": 2736,
-    "lic": "CC BY-SA 4.0",
-    "art": "MuitaHappy",
-    "desc": "Boat tours are a fun way to experience the vast Lake Kivu"
-   },
-   {
-    "f": "Lake_Kivu_(20439784294).jpg",
-    "w": 5760,
-    "h": 3840,
-    "lic": "CC BY-SA 2.0",
-    "art": "MONUSCO Photos",
-    "desc": "photo MONUSCO / Abel Kavanagh"
-   },
-   {
-    "f": "A_young_man_jogging_on_Lake_Kivu_public_beach.jpg",
-    "w": 4864,
-    "h": 2736,
-    "lic": "CC BY-SA 4.0",
-    "art": "MuitaHappy",
-    "desc": "The youth congregate on the beach for recreational activities such as running or swimming or lounging and even beach volleyball"
-   },
-   {
-    "f": "Along_Lake_Kivu.jpg",
-    "w": 3786,
-    "h": 2365,
-    "lic": "CC BY-SA 4.0",
-    "art": "Adebola Falade",
-    "desc": "2 people row a boat along the calm Lake Kivu in Rubavu, Rwanda"
-   },
-   {
-    "f": "Childhood_by_lake_Kivu.jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY-SA 4.0",
-    "art": "Hanah136",
-    "desc": "Children sailing in traditional boat in lake Kivu, Rwanda"
-   },
-   {
-    "f": "Img_Lake_Kivu100222_2.jpg",
-    "w": 5184,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "Tyron Amanpour",
-    "desc": "Lake Kivu separating Bukavu (In the foreground) and Cyangugu (In the background) as seen from Tumbimbi."
-   },
-   {
-    "f": "Sunset_on_lake_Kivu.jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC0",
-    "art": "NicyK20",
-    "desc": "This Picture was Taken in Nyamasheke, on Mountain top showing sunset on Lake Kivu"
-   },
-   {
-    "f": "Men_ride_a_boat_in_Kivu_Lake_in_Rubavu_District,_Rwanda._Emmanuel_Kwizera.jpg",
-    "w": 6711,
-    "h": 4474,
-    "lic": "CC BY-SA 4.0",
-    "art": "Emmanuelkwizera",
-    "desc": "Men ride a boat in Kivu Lake in Rubavu District, Rwanda. Emmanuel Kwizera"
-   },
-   {
-    "f": "Boating_on_lake_Kivu.jpg",
-    "w": 5624,
-    "h": 3752,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ludovic Hirlimann",
-    "desc": "One early morning I caught this person , on his boat, on the lake Kivu."
-   },
-   {
-    "f": "Lake_kivu_clouds.jpg",
-    "w": 960,
-    "h": 820,
-    "lic": "CC BY-SA 4.0",
-    "art": "Bayingana julius",
-    "desc": "Lake Kivu is one of the African Great Lakes. It lies on the border between the Democratic Republic of the Congo and Rwanda. it is the biggest lake in Rwanda and"
-   },
-   {
-    "f": "Lake_Kivu_image_1.jpg",
-    "w": 2560,
-    "h": 1920,
-    "lic": "CC0",
-    "art": "Fiston bamela",
-    "desc": "Image of Lake Kivu taken in Bukavu"
-   }
-  ]
- },
- "isombe-3": {
-  "q": "Cassava leaves",
-  "c": [
-   {
-    "f": "Sombe_sauce_with_meat_and_ovacado_01.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "BalukuBrian",
-    "desc": "Sombe sauce with meat and ovacado in it. Sombe is made using pounded cassava leaves and prepared with palm oil and any type of meat of fish. It is commonly eate"
-   },
-   {
-    "f": "Sombe_-_boiled_pounded_cassava_leaves_01.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "B722N",
-    "desc": "Sombe - boiled pounded cassava leaves"
-   },
-   {
-    "f": "Pounding_of_cassava_leaves_for_sombe_preparation.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "B722N",
-    "desc": "Cassava leaves that are going to be used for sombe (cassava leaves stew) are usually harvested in the evening"
-   },
-   {
-    "f": "Sombe_-_boiled_pounded_cassava_leaves_02.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "B722N",
-    "desc": "Sombe - boiled pounded cassava leaves"
-   },
-   {
-    "f": "Sombe_-_boiled_pounded_cassava_leaves_03.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "B722N",
-    "desc": "Sombe - boiled pounded cassava leaves"
-   },
-   {
-    "f": "Sombe_-_boiled_pounded_cassava_leaves_04.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "B722N",
-    "desc": "Sombe - boiled pounded cassava leaves"
-   },
-   {
-    "f": "Sombe_-_boiled_pounded_cassava_leaves_05.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "B722N",
-    "desc": "Sombe - boiled pounded cassava leaves"
-   },
-   {
-    "f": "Harvested_cassava_leaves_for_sombe_sauce_preparation.jpg",
-    "w": 2160,
-    "h": 3840,
-    "lic": "CC BY-SA 4.0",
-    "art": "B722N",
-    "desc": "Cassava leaves that are going to be used for sombe (cassava leaves stew) are usually harvested in the evening"
-   },
-   {
-    "f": "Cassava_leaves_to_be_pounded_to_make_sombe.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "B722N",
-    "desc": "Cassava leaves that are going to be used for sombe (cassava leaves stew) are usually harvested in the evening"
-   },
-   {
-    "f": "Pounded_cassava_leaves_mixed_with_palm_oil.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "B722N",
-    "desc": "Cassava leaves that are going to be used for sombe (cassava leaves stew) are usually harvested in the evening"
-   },
-   {
-    "f": "Pounded_cassava_leaves_mixed_with_palm_oil_02.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "B722N",
-    "desc": "Cassava leaves that are going to be used for sombe (cassava leaves stew) are usually harvested in the evening"
-   },
-   {
-    "f": "Sombe_sauce_with_meat_and_ovacado_02.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "BalukuBrian",
-    "desc": "Sombe sauce with meat and ovacado in it. Sombe is made using pounded cassava leaves and prepared with palm oil and any type of meat of fish. It is commonly eate"
-   }
-  ]
- },
- "chambo-0": {
-  "q": "Chambo fish Malawi",
-  "c": [
-   {
-    "f": "Chambo_(tilapia)_fish,_Blantyre_market,_Malawi.jpg",
-    "w": 2560,
-    "h": 1920,
-    "lic": "CC BY-SA 4.0",
-    "art": "Michaelphoya",
-    "desc": "This is an image of food from"
-   },
-   {
-    "f": "Placidochromis_electra_Chambo.jpg",
-    "w": 1200,
-    "h": 798,
-    "lic": "CC BY 2.0",
-    "art": "fffriendly",
-    "desc": "Likoma Island, Lake Malawi ... The guys are taken the fish to the fish farm ... malawi cichlidea for European aquariums ...chambo"
-   }
-  ]
- },
- "chambo-1": {
-  "q": "Lake Malawi",
-  "c": [
-   {
-    "f": "Canoes_on_Lake_Malawi.jpg",
-    "w": 800,
-    "h": 600,
-    "lic": "CC BY 2.0",
-    "art": "Yoni Lerner",
-    "desc": "Lake Malawi"
-   },
-   {
-    "f": "Cape_McLear,_Malawi_(2498445835).jpg",
-    "w": 3008,
-    "h": 2000,
-    "lic": "CC BY-SA 2.0",
-    "art": "Joachim Huber from Switzerland",
-    "desc": "Cape McLear, Malawi"
-   },
-   {
-    "f": "Lake_Malawi_seen_from_orbit.jpg",
-    "w": 2778,
-    "h": 3628,
-    "lic": "Public domain",
-    "art": "National Aeronautics and Space Administration (NASA)",
-    "desc": "Lake Malawi, photographed by astronauts aboard the Space Shuttle. Original image courtesy of the Image Analysis Laboratory, NASA Johnson Space Center (eol.jsc.n"
-   },
-   {
-    "f": "Otter_Point,_Cape_Maclear_(Malawi).jpg",
-    "w": 1365,
-    "h": 1024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Hans Hillewaert",
-    "desc": "View on Otter Point at Lake Malawi National Park. Cape Maclear, Malawi."
-   },
-   {
-    "f": "Lake_Malawi_Festiwal_PZKO_2019.jpg",
-    "w": 3968,
-    "h": 2976,
-    "lic": "CC BY 4.0",
-    "art": "User:Darwinek",
-    "desc": "Lake Malawi during the Festiwal PZKO 2019"
-   },
-   {
-    "f": "Likoma_Island,_Lake_Malawi_0525.jpg",
-    "w": 1200,
-    "h": 798,
-    "lic": "CC BY 2.0",
-    "art": "fffriendly",
-    "desc": "Likoma Island, Lake Malawidsc_0525.jpg"
-   },
-   {
-    "f": "Dugout_on_Lake_Malawi_(14874751077).jpg",
-    "w": 4246,
-    "h": 2820,
-    "lic": "CC BY-SA 2.0",
-    "art": "Ludger Heide",
-    "desc": "Dugout on Lake Malawi"
-   },
-   {
-    "f": "Haliaeetus_vocifer_-Cape_Maclear,_Malawi_-fishing-8d.jpg",
-    "w": 3008,
-    "h": 2000,
-    "lic": "CC BY-SA 2.0",
-    "art": "Joachim Huber",
-    "desc": "An African Fish Eagle near Cape Maclear, on the southern shore of Lake Malawi, Malawi."
-   },
-   {
-    "f": "Dugout_canoe_on_Lake_Malawi.jpg",
-    "w": 3545,
-    "h": 5416,
-    "lic": "CC BY-SA 4.0",
-    "art": "Salix Oculus",
-    "desc": "Einbaum auf dem Malawisee"
-   },
-   {
-    "f": "Lakeshore_village,_Malawi.jpg",
-    "w": 1068,
-    "h": 801,
-    "lic": "CC BY-SA 3.0",
-    "art": "Michael Phoya",
-    "desc": "A typical lakeshore village along the Lake Malawi"
-   },
-   {
-    "f": "Lake_malawi_national_park.jpg",
-    "w": 3471,
-    "h": 2060,
-    "lic": "CC BY 2.0",
-    "art": "Kevin Walsh from Oxford, England",
-    "desc": "Children playing on the edge of Lake Malawi. Unesco World Heritage Site: &lt;a href=\"http://whc.unesco.org/en/list/289\"&gt;Lake Malawi National Park&lt;/a&gt;"
-   },
-   {
-    "f": "Mwaya_Beach,_Malawi.jpg",
-    "w": 994,
-    "h": 694,
-    "lic": "CC BY-SA 3.0",
-    "art": "JackyR",
-    "desc": "Ablutions in Lake Malawi at Mwaya Beach, between Nkhata Bay and Nkhotakota, Malawi. The children were bathing, the women washing clothes or pots - and insisted "
-   }
-  ]
- },
- "chambo-2": {
-  "q": "Cape Maclear",
-  "c": [
-   {
-    "f": "Otter_Point,_Cape_Maclear_(Malawi).jpg",
-    "w": 1365,
-    "h": 1024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Hans Hillewaert",
-    "desc": "View on Otter Point at Lake Malawi National Park. Cape Maclear, Malawi."
-   },
-   {
-    "f": "Lake_Malawi_-_Cape_Maclear_-_Thumbi_Island_Sunset.jpg",
-    "w": 900,
+    "f": "Tanzania_food_-_Pilau_la_kwenye_kuni.png",
+    "w": 905,
     "h": 603,
-    "lic": "CC0",
-    "art": "",
-    "desc": ""
-   },
-   {
-    "f": "Cape_McLear,_Malawi_(2498445835).jpg",
-    "w": 3008,
-    "h": 2000,
-    "lic": "CC BY-SA 2.0",
-    "art": "Joachim Huber from Switzerland",
-    "desc": "Cape McLear, Malawi"
-   },
-   {
-    "f": "Morning_fish_guys_@_cape_maclear.jpg",
-    "w": 4608,
-    "h": 2592,
     "lic": "CC BY-SA 4.0",
-    "art": "GAGAN P V",
-    "desc": "This is an image of \"African people at work\" from"
-   },
-   {
-    "f": "Cape_McLear,_Malawi_(2499271326).jpg",
-    "w": 3008,
-    "h": 2000,
-    "lic": "CC BY-SA 2.0",
-    "art": "Joachim Huber from Switzerland",
-    "desc": "Cape McLear, Malawi"
-   },
-   {
-    "f": "Cape_McLear,_Malawi_(2498443819).jpg",
-    "w": 3008,
-    "h": 2000,
-    "lic": "CC BY-SA 2.0",
-    "art": "Joachim Huber from Switzerland",
-    "desc": "Cape McLear, Malawi"
-   },
-   {
-    "f": "Fish_Eagle,_Cape_McLear,_Malawi_(2499267744).jpg",
-    "w": 3008,
-    "h": 2000,
-    "lic": "CC BY-SA 2.0",
-    "art": "Joachim Huber from Switzerland",
-    "desc": "Fish Eagle, Cape McLear, Malawi"
-   },
-   {
-    "f": "Sunset_at_Cape_McLear,_Malawi_(2498458083).jpg",
-    "w": 3008,
-    "h": 2000,
-    "lic": "CC BY-SA 2.0",
-    "art": "Joachim Huber from Switzerland",
-    "desc": "Sunset at Cape McLear, Malawi"
-   },
-   {
-    "f": "Sunset_at_Cape_Macclear_(Malawi).jpg",
-    "w": 1365,
-    "h": 1024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Hans Hillewaert",
-    "desc": "Sun setting over Lake Malawi at Cape Macclear, Malawi."
-   },
-   {
-    "f": "Cape_McLear,_Malawi_(2499273862).jpg",
-    "w": 3008,
-    "h": 2000,
-    "lic": "CC BY-SA 2.0",
-    "art": "Joachim Huber from Switzerland",
-    "desc": "Cape McLear, Malawi"
-   },
-   {
-    "f": "War_Memorial,_Maclear,_Eastern_Cape._1914-1918_and_1939-1945._01.jpg",
-    "w": 4608,
-    "h": 3072,
-    "lic": "CC BY-SA 3.0",
-    "art": "A3alb",
-    "desc": "Maclear, Eastern Cape."
-   },
-   {
-    "f": "Graham_Maclachlan_-_Maclear,_South_Africa.jpg",
-    "w": 2592,
-    "h": 1936,
-    "lic": "CC BY-SA 3.0",
-    "art": "Graham Maclachlan",
-    "desc": "Maclear, South Africa"
-   }
-  ]
- },
- "chambo-3": {
-  "q": "Nsima",
-  "c": [
-   {
-    "f": "Ugali_and_cabbage.jpg",
-    "w": 2183,
-    "h": 1912,
-    "lic": "CC BY 2.0",
-    "art": "Mark Skipper",
-    "desc": "Uglai and cabbage. Ugali (also sometimes called sima or posho) is a cornmeal product and a staple starch component of many African meals, especially in Southern"
-   },
-   {
-    "f": "Ugali_Posho.jpg",
-    "w": 3984,
-    "h": 2656,
-    "lic": "CC0",
-    "art": "safaritravelplus",
-    "desc": "Known as Ugali in Kenya and as posho in Uganda"
-   },
-   {
-    "f": "Ugali_with_beef_and_sauce.JPG",
-    "w": 2592,
-    "h": 1944,
-    "lic": "CC BY-SA 3.0",
-    "art": "Chen Hualin",
-    "desc": "Ugali with beef and sauce, This photo has been taken by Mr.Chen Hualin in a bar inside the University of Dar es Salaam."
-   },
-   {
-    "f": "Ugali_random.jpg",
-    "w": 540,
-    "h": 720,
-    "lic": "CC BY-SA 4.0",
-    "art": "Thznguya",
+    "art": "Fredrick Mboma",
     "desc": "This is an image of food from"
    },
    {
-    "f": "Ugali_na_Sukumawiki.JPG",
-    "w": 3648,
-    "h": 2736,
+    "f": "Pilau_la_nyanya.jpg",
+    "w": 1200,
+    "h": 900,
     "lic": "CC BY-SA 4.0",
-    "art": "Bukulu Steven",
+    "art": "Misosi",
     "desc": "This is an image of food from"
    },
    {
-    "f": "A_plate_of_Ugali_with_fish_and_vegetables.jpg",
-    "w": 960,
-    "h": 720,
-    "lic": "CC BY-SA 3.0",
-    "art": "Amakobe",
-    "desc": "Ugali with fish and vegetables"
-   },
-   {
-    "f": "Ugali,_beef_and_vegetables.jpg",
-    "w": 1000,
-    "h": 562,
+    "f": "The_maasai_tribe_preparing_to_cook_rice.jpg",
+    "w": 5536,
+    "h": 4160,
     "lic": "CC BY-SA 4.0",
-    "art": "Mcokakafr",
-    "desc": "This is an image of food from"
-   },
-   {
-    "f": "Kenyan_Ugali_with_spinach.jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 4.0",
-    "art": "Manshoti",
-    "desc": "This is an image of food from"
-   },
-   {
-    "f": "Ugali_wa_nasi_na_mboga_mboga.JPG",
-    "w": 4320,
-    "h": 3240,
-    "lic": "CC BY-SA 4.0",
-    "art": "FelicityFeinman",
-    "desc": "This is an image of food from"
-   },
-   {
-    "f": "Ugali_and_Samaki_with_some_side_of_Sukumawiki.jpg",
-    "w": 3973,
-    "h": 2481,
-    "lic": "CC BY-SA 4.0",
-    "art": "Mvuli-Girl",
-    "desc": "This is an image of food from"
-   },
-   {
-    "f": "Ugali_&_Samaki.jpg",
-    "w": 2448,
-    "h": 2448,
-    "lic": "CC BY-SA 4.0",
-    "art": "RVRikhye",
-    "desc": "This is an image of food from"
-   },
-   {
-    "f": "Tanzania_Food_Ugali_and_Mlenda.jpg",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY-SA 4.0",
-    "art": "MWANI",
-    "desc": "No or incorrect country code indicated in the {{Wiki Loves Africa 2019 country}} template"
-   }
-  ]
- },
- "ifisashi-0": {
-  "q": "Ifisashi",
-  "c": [
-   {
-    "f": "Ifisashi.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY 4.0",
-    "art": "LittleT889",
-    "desc": "Ifisashi"
-   },
-   {
-    "f": "Dried_Vegetables_in_Zambia.jpg",
-    "w": 2048,
-    "h": 1152,
-    "lic": "CC BY-SA 4.0",
-    "art": "Jack Gusha Dumingu",
-    "desc": "This is an image of food from"
-   }
-  ]
- },
- "ifisashi-1": {
-  "q": "Victoria Falls Zambia",
-  "c": [
-   {
-    "f": "Cataratas_Victoria,_Zambia-Zimbabue,_2018-07-27,_DD_30-34_PAN.jpg",
-    "w": 16057,
-    "h": 5192,
-    "lic": "CC BY-SA 4.0",
-    "art": "Diego Delso",
-    "desc": "View of the Victoria Falls of the Zambezi River, border between Zambia (left side) and Zimbabwe (right side). The Victoria Falls is the largest sheet of falling"
-   },
-   {
-    "f": "Cataratas_Victoria,_Zambia-Zimbabue,_2018-07-27,_DD_05.jpg",
-    "w": 6820,
-    "h": 3891,
-    "lic": "CC BY-SA 4.0",
-    "art": "Diego Delso",
-    "desc": "Aerial view of the Victoria Falls of the Zambezi River, border between Zambia and Zimbabwe. The Victoria Falls is the largest sheet of falling water in the worl"
-   },
-   {
-    "f": "Cataratas_Victoria,_Zambia-Zimbabue,_2018-07-27,_DD_16-20_PAN.jpg",
-    "w": 11686,
-    "h": 2172,
-    "lic": "CC BY-SA 4.0",
-    "art": "Diego Delso",
-    "desc": "Aerial panoramic view of the Victoria Falls of the Zambezi River, border between Zambia and Zimbabwe. The Victoria Falls is the largest sheet of falling water i"
-   },
-   {
-    "f": "Mosi-oa-Tunya,_Livingstone_(20260519-P1075700).jpg",
-    "w": 3888,
-    "h": 5184,
-    "lic": "CC BY-SA 4.0",
-    "art": "Matti Blume",
-    "desc": "Mist of the Mosi-oa-Tunya falls rising from the Batoka Gorge in Zambia"
-   },
-   {
-    "f": "Cataratas_Victoria,_Zambia-Zimbabue,_2018-07-27,_DD_04.jpg",
-    "w": 4203,
-    "h": 6530,
-    "lic": "CC BY-SA 4.0",
-    "art": "Diego Delso",
-    "desc": "Aerial view of the Victoria Falls of the Zambezi River, border between Zambia (left side) and Zimbabwe (right side). The Victoria Falls is the largest sheet of "
-   },
-   {
-    "f": "Mosi-oa-Tunya,_Livingstone_(20260519-P1075699).jpg",
-    "w": 5184,
-    "h": 3888,
-    "lic": "CC BY-SA 4.0",
-    "art": "Matti Blume",
-    "desc": "View of the Mosi-oa-Tunya waterfalls from the Zambian side"
-   },
-   {
-    "f": "Puente_de_las_cataratas_Victoria,_Zambia-Zimbabue,_2018-07-27,_DD_10.jpg",
-    "w": 6291,
-    "h": 3760,
-    "lic": "CC BY-SA 4.0",
-    "art": "Diego Delso",
-    "desc": "Victoria Falls Bridge‎, Zambia-Zimbabwe"
-   },
-   {
-    "f": "Mosi-oa-Tunya,_Livingstone_(20260519-P1075665).jpg",
-    "w": 5184,
-    "h": 3888,
-    "lic": "CC BY-SA 4.0",
-    "art": "Matti Blume",
-    "desc": "Mosi-oa-Tunya waterfalls, seen from the Zambian side"
-   },
-   {
-    "f": "Cataratas_Victoria,_Zambia-Zimbabue,_2018-07-27,_DD_29.jpg",
-    "w": 8688,
-    "h": 5792,
-    "lic": "CC BY-SA 4.0",
-    "art": "Diego Delso",
-    "desc": "Victoria Falls, Zambia-Zimbabwe"
-   },
-   {
-    "f": "Cataratas_Victoria,_Zambia-Zimbabue,_2018-07-27,_DD_21.jpg",
-    "w": 7572,
-    "h": 4075,
-    "lic": "CC BY-SA 4.0",
-    "art": "Diego Delso",
-    "desc": "Victoria Falls, Zambia-Zimbabwe"
-   },
-   {
-    "f": "Victoria_falls,_zambia.jpg",
-    "w": 2816,
-    "h": 2112,
-    "lic": "CC BY-SA 3.0",
-    "art": "Someone35",
-    "desc": "victoria falls"
-   },
-   {
-    "f": "Cataratas_Victoria,_Zambia-Zimbabue,_2018-07-27,_DD_22.jpg",
-    "w": 8383,
-    "h": 5406,
-    "lic": "CC BY-SA 4.0",
-    "art": "Diego Delso",
-    "desc": "Victoria Falls, Zambia-Zimbabwe"
-   }
-  ]
- },
- "ifisashi-2": {
-  "q": "Lusaka market",
-  "c": [
-   {
-    "f": "Lusaka_curio_market.png",
-    "w": 1080,
-    "h": 768,
-    "lic": "CC BY-SA 4.0",
-    "art": "Allan samila",
-    "desc": "This is an image with the theme \"Health and Wellness in Africa\" from:"
-   },
-   {
-    "f": "Market_(5268486181).jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY 2.0",
-    "art": "SuSanA Secretariat",
-    "desc": "market"
-   },
-   {
-    "f": "Market_(5268484861).jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY 2.0",
-    "art": "SuSanA Secretariat",
-    "desc": "market"
-   },
-   {
-    "f": "Dry_fish_market_(5145096403).jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY 2.0",
-    "art": "SuSanA Secretariat",
-    "desc": "picture by Rahul Ingle oct 2010 dry fish marketclose to the Suspension bridge across the zambezi river on the way from Lusaka to Chipata"
-   },
-   {
-    "f": "Straw_market_(5145096859).jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY 2.0",
-    "art": "SuSanA Secretariat",
-    "desc": "picture by Rahul Ingle oct 2010 Straw market close to the Suspension bridge across the zambezi river on the way from Lusaka to Chipata"
-   },
-   {
-    "f": "Small_size_truck.jpg",
-    "w": 1920,
-    "h": 1949,
-    "lic": "CC BY-SA 4.0",
-    "art": "Webster Zulu",
-    "desc": "After broomsticks are made in the rural parts of Zambia they are transported to Lusaka city where they are sold at Buseko market,this is possible because of the"
-   },
-   {
-    "f": "Phone_Repair_&_Accessories_Stall.jpg",
-    "w": 1182,
-    "h": 1777,
-    "lic": "CC BY-SA 4.0",
-    "art": "Michael Kalimukwa",
-    "desc": "This is an image of \"African people at work\" from"
-   },
-   {
-    "f": "Dance_Time.jpg",
-    "w": 799,
-    "h": 1148,
-    "lic": "CC BY-SA 4.0",
-    "art": "Alex daudi",
-    "desc": "This photo its about a certain local band,this plays natural instruments,and the funny thing is that,they have got even their own dancer in the same band,and th"
-   }
-  ]
- },
- "ifisashi-3": {
-  "q": "Pumpkin leaves",
-  "c": [
-   {
-    "f": "Pumpkin_Leaves_or_Muboora.jpg",
-    "w": 4928,
-    "h": 3264,
-    "lic": "CC BY-SA 4.0",
-    "art": "Shark2025",
+    "art": "Bigvai Muhoti",
     "desc": "This is an image with the theme \"Farm to Plate\" from:"
    },
    {
-    "f": "PUMPKIN_LEAVES_(5).jpg",
-    "w": 5464,
-    "h": 8192,
+    "f": "Pilua_for_many.jpg",
+    "w": 3610,
+    "h": 2400,
     "lic": "CC BY-SA 4.0",
-    "art": "Dinkun Chen",
-    "desc": "PUMPKIN LEAVES"
-   },
-   {
-    "f": "PUMPKIN_LEAVES_(2).jpg",
-    "w": 6551,
-    "h": 4678,
-    "lic": "CC BY-SA 4.0",
-    "art": "Dinkun Chen",
-    "desc": "PUMPKIN LEAVES"
-   },
-   {
-    "f": "PUMPKIN_LEAVES_(4).jpg",
-    "w": 8192,
-    "h": 5464,
-    "lic": "CC BY-SA 4.0",
-    "art": "Dinkun Chen",
-    "desc": "PUMPKIN LEAVES"
-   },
-   {
-    "f": "PUMPKIN_LEAVES_(3).jpg",
-    "w": 8192,
-    "h": 5464,
-    "lic": "CC BY-SA 4.0",
-    "art": "Dinkun Chen",
-    "desc": "PUMPKIN LEAVES"
-   },
-   {
-    "f": "A_APHIDOIDEA_IN_PUMPKIN_LEAVES_(4).jpg",
-    "w": 8192,
-    "h": 5464,
-    "lic": "CC BY-SA 4.0",
-    "art": "Dinkun Chen",
-    "desc": "A APHIDOIDEA IN PUMPKIN LEAVES"
-   },
-   {
-    "f": "A_APHIDOIDEA_IN_PUMPKIN_LEAVES_(3).jpg",
-    "w": 8192,
-    "h": 5464,
-    "lic": "CC BY-SA 4.0",
-    "art": "Dinkun Chen",
-    "desc": "A APHIDOIDEA IN PUMPKIN LEAVES"
-   },
-   {
-    "f": "A_APHIDOIDEA_IN_PUMPKIN_LEAVES_(2).jpg",
-    "w": 5228,
-    "h": 2904,
-    "lic": "CC BY-SA 4.0",
-    "art": "Dinkun Chen",
-    "desc": "A APHIDOIDEA IN PUMPKIN LEAVES"
-   },
-   {
-    "f": "African_pumpkin_leaves._07.jpg",
-    "w": 8256,
-    "h": 5504,
-    "lic": "CC BY 4.0",
-    "art": "Denis kasozi",
-    "desc": "African pumpkin leaves."
-   },
-   {
-    "f": "African_pumpkin_leaves._03.jpg",
-    "w": 8256,
-    "h": 5504,
-    "lic": "CC BY 4.0",
-    "art": "Denis kasozi",
-    "desc": "African pumpkin leaves."
-   },
-   {
-    "f": "African_pumpkin_leaves._02.jpg",
-    "w": 8256,
-    "h": 5504,
-    "lic": "CC BY 4.0",
-    "art": "Denis kasozi",
-    "desc": "African pumpkin leaves."
-   },
-   {
-    "f": "African_pumpkin_leaves._04.jpg",
-    "w": 8256,
-    "h": 5504,
-    "lic": "CC BY 4.0",
-    "art": "Denis kasozi",
-    "desc": "African pumpkin leaves."
+    "art": "Galkey",
+    "desc": "A woman in wraparound khanga cooking pilau rice dish on open fire."
    }
   ]
  },
- "palmbutter-0": {
-  "q": "Palm butter Liberia",
-  "c": [
-   {
-    "f": "\"Palm_Butter\"_Liberia,_Africa_-_panoramio.jpg",
-    "w": 1024,
-    "h": 768,
-    "lic": "CC BY 3.0",
-    "art": "blk24ga",
-    "desc": "\"Palm Butter\" Liberia, Africa"
-   },
-   {
-    "f": "Palm_butter_fruits.jpg",
-    "w": 1280,
-    "h": 576,
-    "lic": "CC0",
-    "art": "Foundation Digital Schools Liberia",
-    "desc": "A seller of palm nuts(fruits)"
-   },
-   {
-    "f": "A_prepared_dish_of_palm_butter_soup.jpg",
-    "w": 1600,
-    "h": 720,
-    "lic": "CC0",
-    "art": "Foundation Digital Schools Liberia",
-    "desc": "A prepared dish of palm butter soup"
-   }
-  ]
- },
- "palmbutter-1": {
-  "q": "Monrovia",
-  "c": [
-   {
-    "f": "Monrovia,_Indiana.jpg",
-    "w": 5000,
-    "h": 3333,
-    "lic": "CC BY-SA 4.0",
-    "art": "Chris Flook",
-    "desc": "Photo from Small Town Indiana photo survey."
-   },
-   {
-    "f": "Monrovia_CA_San_Gabriel_Mountains_i210.JPG",
-    "w": 1920,
-    "h": 1440,
-    "lic": "CC BY-SA 3.0",
-    "art": "David Jordan",
-    "desc": "Interstate 210 in Monrovia, California with San Gabriel Mountains. Summit in upper right is Mount Bliss, (approx. 3240 feet AMSL). This summit is in the San Gab"
-   },
-   {
-    "f": "Monrovia_from_Mount_Wilson_2019.jpg",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "Antony-22",
-    "desc": "Monrovia, California viewed from Mount Wilson on a cloudy day in 2019"
-   },
-   {
-    "f": "Monrovia_High_School_in_Indiana.jpg",
-    "w": 4032,
-    "h": 1960,
-    "lic": "CC BY-SA 4.0",
-    "art": "Stickman42",
-    "desc": "Monrovia High School in Indiana"
-   },
-   {
-    "f": "MONROVIA_CALIF_tichnor_brothers_postcard_1_commonwealth_xs55n0221_image_primary.tif",
-    "w": 3328,
-    "h": 2155,
-    "lic": "CC0",
-    "art": "Tichnor Bros.",
-    "desc": "Monrovia, California"
-   },
-   {
-    "f": "Plymouth_Elementary_School_in_Monrovia,_CA.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC0",
-    "art": "Lchung9779",
-    "desc": "The front view of Plymouth Elementary School in Monrovia, CA in 2025"
-   },
-   {
-    "f": "Autumn_in_Monrovia_CA.jpg",
-    "w": 3264,
-    "h": 1952,
-    "lic": "CC BY-SA 3.0",
-    "art": "Holly Cheng",
-    "desc": "Trees with autumn leaves in Monrovia, CA. View is looking eastward down Huntington Blvd."
-   },
-   {
-    "f": "Monrovia_Geyser_1_-_Flickr_-_RBerteig.jpg",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY 2.0",
-    "art": "RBerteig",
-    "desc": "Someone clipped the fire hydrant and popped it off. I happened by only a few minutes after, and actually beat the Monrovia Fire crew that arrived to shut off th"
-   },
-   {
-    "f": "Cornerstone_of_Second_Baptist_Church,_Monrovia,_CA.jpg",
-    "w": 4080,
-    "h": 3072,
-    "lic": "CC BY-SA 4.0",
-    "art": "Robert Gill",
-    "desc": "Cornerstone of Second Baptist Church on Shamrock Ave. in Monrovia, CA"
-   },
-   {
-    "f": "Norman_Edward_Winblad_(1911-1980)_in_the_Daily_News-Post_and_Monrovia_News-Post_of_Monrovia,_California_on_4_September_1957.jpg",
-    "w": 546,
-    "h": 647,
-    "lic": "Public domain",
-    "art": "AnonymousUnknown author",
-    "desc": "Norman Edward Winblad (1911-1980) in the Daily News-Post and Monrovia News-Post of Monrovia, California on 4 September 1957"
-   },
-   {
-    "f": "ASC_Leiden_-_F._van_der_Kraaij_Collection_-_14_-_74_-_Local_tourists_along_an_asphalt_road_with_tall_trees_-_Kendeja_Village,_Monrovia,_Montserrado_County,_Liberia_-_1977-1978.jpg",
-    "w": 6589,
-    "h": 4358,
-    "lic": "CC BY-SA 4.0",
-    "art": "Fred van der Kraaij",
-    "desc": "Local tourists along an asphalt road with tall trees. Kendeja Village, Monrovia, Montserrado County, Liberia."
-   },
-   {
-    "f": "Monrovia_Station.jpg",
-    "w": 1152,
-    "h": 768,
-    "lic": "Public domain",
-    "art": "LACMTA",
-    "desc": "This is a photo of Monrovia station on the LACMTA Gold Line."
-   }
-  ]
- },
- "palmbutter-2": {
-  "q": "Liberia beach",
-  "c": [
-   {
-    "f": "Beach_@_Grand_Bassa_County_Liberia,_Africa_-_panoramio.jpg",
-    "w": 1024,
-    "h": 768,
-    "lic": "CC BY 3.0",
-    "art": "blk24ga",
-    "desc": "Beach @ Grand Bassa County Liberia, Africa"
-   },
-   {
-    "f": "Sea_turtles_released_in_beach_in_Liberia,_Liberia_-_panoramio.jpg",
-    "w": 2608,
-    "h": 1956,
-    "lic": "CC BY 3.0",
-    "art": "blk24ga",
-    "desc": "Sea turtles released in beach in Liberia, Liberia"
-   },
-   {
-    "f": "Sea_turtles_released_in_beach_in_Liberia,_Liberia_-_panoramio_(2).jpg",
-    "w": 1024,
-    "h": 768,
-    "lic": "CC BY 3.0",
-    "art": "blk24ga",
-    "desc": "Sea turtles released in beach in Liberia, Liberia"
-   },
-   {
-    "f": "Sea_turtles_released_in_beach_in_Liberia,_Liberia_-_panoramio_(4).jpg",
-    "w": 4608,
-    "h": 2592,
-    "lic": "CC BY 3.0",
-    "art": "blk24ga",
-    "desc": "Sea turtles released in beach in Liberia, Liberia"
-   },
-   {
-    "f": "Sea_turtles_released_in_beach_in_Liberia,_Liberia_-_panoramio_(1).jpg",
-    "w": 2608,
-    "h": 1467,
-    "lic": "CC BY 3.0",
-    "art": "blk24ga",
-    "desc": "Sea turtles released in beach in Liberia, Liberia"
-   },
-   {
-    "f": "Harper,_Liberia_-_panoramio.jpg",
-    "w": 1024,
-    "h": 768,
-    "lic": "CC BY 3.0",
-    "art": "blk24ga",
-    "desc": "Harper, Liberia"
-   },
-   {
-    "f": "Monvoria_Liberia.jpg",
-    "w": 1182,
-    "h": 665,
-    "lic": "CC BY-SA 4.0",
-    "art": "Pmuwanguzi",
-    "desc": "This is an image with the theme \"Home + Habitat in Africa\" from:"
-   },
-   {
-    "f": "Photo_of_Fish_town_Beach_and_waves.jpg",
-    "w": 3736,
-    "h": 5604,
-    "lic": "CC BY-SA 4.0",
-    "art": "Iamchisom",
-    "desc": "Photo of Fish town Beach and waves"
-   },
-   {
-    "f": "Liberia,_Africa_-_panoramio_(279).jpg",
-    "w": 900,
-    "h": 672,
-    "lic": "CC BY 3.0",
-    "art": "blk24ga",
-    "desc": "Liberia, Africa"
-   },
-   {
-    "f": "Monrovia,_Liberia_-_panoramio_(89)_(cropped).jpg",
-    "w": 2819,
-    "h": 1917,
-    "lic": "CC BY 3.0",
-    "art": "blk24ga",
-    "desc": "Monrovia, Liberia"
-   },
-   {
-    "f": "Liberia,_Africa_-_panoramio_(96).jpg",
-    "w": 1280,
-    "h": 960,
-    "lic": "CC BY 3.0",
-    "art": "blk24ga",
-    "desc": "Liberia, Africa"
-   },
-   {
-    "f": "Liberia,_Africa_-_panoramio_(62).jpg",
-    "w": 1024,
-    "h": 768,
-    "lic": "CC BY 3.0",
-    "art": "blk24ga",
-    "desc": "Liberia, Africa"
-   }
-  ]
- },
- "palmbutter-3": {
-  "q": "Oil palm fruit",
-  "c": [
-   {
-    "f": "Elaeis_guineensis_oil_palm_fruit_Portoviejo_Ecuador.jpg",
-    "w": 4256,
-    "h": 2832,
-    "lic": "CC BY-SA 3.0",
-    "art": "Cayambe",
-    "desc": "Fruit of Elaeis guineensis (oil palm) produced by a young palm at the botanical garden of Portoviejo, Ecuador."
-   },
-   {
-    "f": "Kimanis_Sabah_Workers-in-Palm-Oil-Plantation-02.jpg",
-    "w": 2000,
-    "h": 2000,
-    "lic": "CC BY-SA 3.0",
-    "art": "CEphoto, Uwe Aranas",
-    "desc": "Kimanis, Sabah: Estate workers in the Oil Palm Plantation of SAWIT Kinabalu"
-   },
-   {
-    "f": "Kimanis_Sabah_Palm-oil-fruits-of-Kimanis-Estate-01.jpg",
-    "w": 2688,
-    "h": 4032,
-    "lic": "CC BY-SA 3.0",
-    "art": "CEphoto, Uwe Aranas",
-    "desc": "Kimanis, Sabah: Palm oil fruit at Kimanis Estate, an Oil Palm Plantation of SAWIT Kinabalu."
-   },
-   {
-    "f": "Palm_Oils_-_outer_pulp_vs_kernel_from_African_Oil_Palm_-_Elaeis_guineenisis.jpg",
-    "w": 898,
-    "h": 709,
-    "lic": "CC BY-SA 4.0",
-    "art": "T.K. Naliaka",
-    "desc": "Shown two very different oils from the one fruit of the African Oil Palm (Elaeis guineenisis). The outer reddish-yellow fruit pulp is edible, rich in easily dig"
-   },
-   {
-    "f": "Kimanis_Sabah_Palm-oil-fruits-of-Kimanis-Estate-02.jpg",
-    "w": 4608,
-    "h": 3072,
-    "lic": "CC BY-SA 3.0",
-    "art": "CEphoto, Uwe Aranas",
-    "desc": "Kimanis, Sabah: Palm oil fruit at Kimanis Estate, an Oil Palm Plantation of SAWIT Kinabalu."
-   },
-   {
-    "f": "Palm_Oil_0.jpg",
-    "w": 6016,
-    "h": 4016,
-    "lic": "CC BY-SA 4.0",
-    "art": "Amuzujoe",
-    "desc": "Palm oil is extracted from a rip palm fruit.It is cooked, ponded, mashed and heated to extract the it oil. There are different ways of extracting palm oil or Re"
-   },
-   {
-    "f": "Oil_Palm_04.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Abisoye81",
-    "desc": "This is an image with the theme \"Farm to Plate\" from:"
-   },
-   {
-    "f": "Oil_Palm_07.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Abisoye81",
-    "desc": "This is an image with the theme \"Farm to Plate\" from:"
-   },
-   {
-    "f": "Oil_Palm_01.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Abisoye81",
-    "desc": "This is an image with the theme \"Farm to Plate\" from:"
-   },
-   {
-    "f": "Oil_Palm_05.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Abisoye81",
-    "desc": "This is an image with the theme \"Farm to Plate\" from:"
-   },
-   {
-    "f": "Oil_Palm_02.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Abisoye81",
-    "desc": "This is an image with the theme \"Farm to Plate\" from:"
-   },
-   {
-    "f": "Oil_Palm_08.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Abisoye81",
-    "desc": "This is an image with the theme \"Farm to Plate\" from:"
-   }
-  ]
- },
- "pilau-0": {
-  "q": "Pilau Zanzibar",
-  "c": [
-   {
-    "f": "Ark_is_docking_from_Bagamoyo_Tanzania.jpg",
-    "w": 4864,
-    "h": 2736,
-    "lic": "CC BY-SA 4.0",
-    "art": "Sarumakame",
-    "desc": "This is an image of \"African people at work\" from"
-   }
-  ]
- },
- "pilau-1": {
+ "pilaua-1": {
   "q": "Stone Town Zanzibar",
   "c": [
    {
@@ -1757,7 +137,7 @@
    }
   ]
  },
- "pilau-2": {
+ "pilaua-2": {
   "q": "Zanzibar spice farm",
   "c": [
    {
@@ -1809,7 +189,7 @@
     "desc": "This is an image with the theme \"Health and Wellness in Africa\" from:"
    },
    {
-    "f": "Laika_ac_Spice_Farm_(9787595682).jpg",
+    "f": "Laika_ac_Spice_Farm_(9787800466).jpg",
     "w": 3456,
     "h": 5184,
     "lic": "CC BY-SA 2.0",
@@ -1825,7 +205,7 @@
     "desc": "Spice Farm"
    },
    {
-    "f": "Laika_ac_Spice_Farm_(9787800466).jpg",
+    "f": "Laika_ac_Spice_Farm_(9787595682).jpg",
     "w": 3456,
     "h": 5184,
     "lic": "CC BY-SA 2.0",
@@ -1858,17 +238,9 @@
    }
   ]
  },
- "pilau-3": {
+ "pilaua-3": {
   "q": "Dhow Zanzibar",
   "c": [
-   {
-    "f": "Anderson-Morshead_1909_Dhows_in_Zanzibar_Harbour_historyofuniver00ande_0291.jpg",
-    "w": 4013,
-    "h": 2571,
-    "lic": "Public domain",
-    "art": "Anderson-Morshead, A. E. M",
-    "desc": "Dhows in Zanzibar Harbour . From: The history of the Universities' Mission to Central Africa, 1859-1909"
-   },
    {
     "f": "Dhow_boat_Zanzibar.jpg",
     "w": 3543,
@@ -1876,6 +248,14 @@
     "lic": "CC BY-SA 3.0",
     "art": "This photo was taken by Anton Zelenov. Please credit this with : Photo : Anton Z",
     "desc": "Dhow boat staying on the beach, Zanzibar, Tanzania"
+   },
+   {
+    "f": "Anderson-Morshead_1909_Dhows_in_Zanzibar_Harbour_historyofuniver00ande_0291.jpg",
+    "w": 4013,
+    "h": 2571,
+    "lic": "Public domain",
+    "art": "Anderson-Morshead, A. E. M",
+    "desc": "Dhows in Zanzibar Harbour . From: The history of the Universities' Mission to Central Africa, 1859-1909"
    },
    {
     "f": "Dhow_Zanzibar-2.jpg",
@@ -1894,17 +274,17 @@
     "desc": "Dhow in Zanzibar."
    },
    {
-    "f": "Dhow_Zanzibar-7.jpg",
-    "w": 2961,
-    "h": 1969,
+    "f": "Dhow_Zanzibar-3.jpg",
+    "w": 3888,
+    "h": 2592,
     "lic": "CC BY 2.5",
     "art": "Fanny Schertzer",
     "desc": "Dhow in Zanzibar."
    },
    {
-    "f": "Dhow_Zanzibar-3.jpg",
-    "w": 3888,
-    "h": 2592,
+    "f": "Dhow_Zanzibar-7.jpg",
+    "w": 2961,
+    "h": 1969,
     "lic": "CC BY 2.5",
     "art": "Fanny Schertzer",
     "desc": "Dhow in Zanzibar."
@@ -1959,310 +339,1094 @@
    }
   ]
  },
- "octopuscurry-0": {
-  "q": "Octopus curry Seychelles",
+ "chamboa-0": {
+  "q": "Fried chambo fish",
   "c": []
  },
- "octopuscurry-1": {
-  "q": "Victoria Seychelles",
+ "chamboa-1": {
+  "q": "Lake Malawi beach",
   "c": [
    {
-    "f": "Big_Ben_Clock_Tower_-_Victoria_-_Mahe_-_Seychelles_-_01.jpg",
-    "w": 5300,
-    "h": 3893,
-    "lic": "CC BY-SA 4.0",
-    "art": "NorbertNagel",
-    "desc": "Big Ben Clock Tower, Victoria, Mahe, Seychelles in 2025."
+    "f": "Lake_Malawi,_Malawi_(2499200974).jpg",
+    "w": 3008,
+    "h": 2000,
+    "lic": "CC BY-SA 2.0",
+    "art": "Joachim Huber from Switzerland",
+    "desc": "Lake Malawi, Malawi"
    },
    {
-    "f": "Big_Ben_Clock_Tower_-_Victoria_-_Mahe_-_Seychelles_-_02.jpg",
-    "w": 4000,
-    "h": 6000,
-    "lic": "CC BY-SA 4.0",
-    "art": "NorbertNagel",
-    "desc": "Victoria Clock Tower, Seychelles"
+    "f": "Lake_Malawi_(14874751957).jpg",
+    "w": 3445,
+    "h": 2295,
+    "lic": "CC BY-SA 2.0",
+    "art": "Ludger Heide",
+    "desc": "Lake Malawi"
    },
    {
-    "f": "Kung_Fu_Chicken_-_Victoria_-_Mahe_-_Seychelles.jpg",
-    "w": 6192,
-    "h": 4128,
-    "lic": "CC BY-SA 4.0",
-    "art": "NorbertNagel",
-    "desc": "Kung Fu Chicken restaurant, Victoria, Seychelles."
+    "f": "Lake_malawi_mozambico_coast.jpg",
+    "w": 1391,
+    "h": 967,
+    "lic": "CC BY-SA 3.0",
+    "art": "No machine-readable author provided. Moongateclimber assumed (based on copyright",
+    "desc": "Mozambico - coast of lake malawi, with a giant babob"
    },
    {
-    "f": "Arul_Mihu_Navashakti_Vinayakar_Temple_-_Victoria_-_Seychelles_-_01.jpg",
-    "w": 5053,
-    "h": 4054,
-    "lic": "CC BY-SA 4.0",
-    "art": "NorbertNagel",
-    "desc": "Temple Arul Mihu Navashakti Vinayakar, Victoria, Seychelles."
+    "f": "Likoma_Island,_Lake_Malawi_0525.jpg",
+    "w": 1200,
+    "h": 798,
+    "lic": "CC BY 2.0",
+    "art": "fffriendly",
+    "desc": "Likoma Island, Lake Malawidsc_0525.jpg"
    },
    {
-    "f": "Arul_Mihu_Navashakti_Vinayakar_Temple_-_Victoria_-_Seychelles_-_02.jpg",
-    "w": 5220,
-    "h": 4016,
+    "f": "Cleaning_dishes_(Lake_Malawi).jpg",
+    "w": 4351,
+    "h": 3264,
     "lic": "CC BY-SA 4.0",
-    "art": "NorbertNagel",
-    "desc": "Temple Arul Mihu Navashakti Vinayakar, Victoria, Seychelles."
+    "art": "Hans Hillewaert",
+    "desc": "Cleaning plates at Lake Malawi, Malawi"
    },
    {
-    "f": "Office_of_the_Mayor_of_Victoria_-_Mahe_-_Seychelles.jpg",
-    "w": 5800,
-    "h": 3867,
-    "lic": "CC BY-SA 4.0",
-    "art": "NorbertNagel",
-    "desc": "Office of the Mayor of Victoria, Victoria, Mahe, Seychelles."
+    "f": "Shore_at_malawi_lake.jpg",
+    "w": 3072,
+    "h": 2048,
+    "lic": "CC BY-SA 2.0",
+    "art": "i_pinz",
+    "desc": "Shore of Lake Malawishore at malawi lake"
    },
    {
-    "f": "National_Museum_of_History_-_Victoria_-_Mahe_-_Seychelles_-_01.jpg",
-    "w": 6000,
-    "h": 4026,
-    "lic": "CC BY-SA 4.0",
-    "art": "NorbertNagel",
-    "desc": "National Museum of History, Victoria, Mahe, Seychelles."
-   },
-   {
-    "f": "National_Museum_of_History_-_Victoria_-_Mahe_-_Seychelles_-_02.jpg",
-    "w": 5200,
-    "h": 3429,
-    "lic": "CC BY-SA 4.0",
-    "art": "NorbertNagel",
-    "desc": "National Museum of History, Victoria, Mahe, Seychelles."
-   },
-   {
-    "f": "Port-victoria_Seychelles.jpg",
+    "f": "Lake_Malawi_National_Park-109869.jpg",
     "w": 2048,
     "h": 1536,
-    "lic": "CC BY 2.5",
-    "art": "No machine-readable author provided. Clipper assumed (based on copyright claims)",
-    "desc": "Port Victoria inner harbour. Vue du port de Port-Victoria (Mahé)."
+    "lic": "CC BY-SA 3.0 igo",
+    "art": "Lazare Eloundou Assomo",
+    "desc": "Lake Malawi National Park (Malawi)"
    },
    {
-    "f": "Harbour_at_Victoria,_Seychelles.jpg",
-    "w": 4752,
-    "h": 3168,
-    "lic": "CC BY 2.0",
-    "art": "flowcomm",
-    "desc": "Harbour at Victoria, Seychelles"
+    "f": "Lake_Malawi_National_Park-109871.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 3.0 igo",
+    "art": "Lazare Eloundou Assomo",
+    "desc": "Lake Malawi National Park (Malawi)"
    },
    {
-    "f": "Victoria_(Seychelles)_1.jpg",
+    "f": "Sunset_at_Cape_McLear,_Malawi_(2498456845).jpg",
+    "w": 3008,
+    "h": 2000,
+    "lic": "CC BY-SA 2.0",
+    "art": "Joachim Huber from Switzerland",
+    "desc": "Sunset at Cape McLear, Malawi."
+   },
+   {
+    "f": "Shores_of_Lake_Malawi.jpg",
+    "w": 1080,
+    "h": 1080,
+    "lic": "CC BY-SA 4.0",
+    "art": "Marius Brand",
+    "desc": "This is an image of \"African people at work\" from"
+   },
+   {
+    "f": "Mwaya_Beach,_Malawi.jpg",
+    "w": 994,
+    "h": 694,
+    "lic": "CC BY-SA 3.0",
+    "art": "JackyR",
+    "desc": "Ablutions in Lake Malawi at Mwaya Beach, between Nkhata Bay and Nkhotakota, Malawi. The children were bathing, the women washing clothes or pots - and insisted "
+   },
+   {
+    "f": "Sunset_at_Cape_McLear,_Malawi_(2498453923).jpg",
+    "w": 3008,
+    "h": 2000,
+    "lic": "CC BY-SA 2.0",
+    "art": "Joachim Huber from Switzerland",
+    "desc": "Sunset at Cape McLear, Malawi."
+   }
+  ]
+ },
+ "chamboa-2": {
+  "q": "Cape Maclear",
+  "c": [
+   {
+    "f": "Otter_Point,_Cape_Maclear_(Malawi).jpg",
+    "w": 1365,
+    "h": 1024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Hans Hillewaert",
+    "desc": "View on Otter Point at Lake Malawi National Park. Cape Maclear, Malawi."
+   },
+   {
+    "f": "Lake_Malawi_-_Cape_Maclear_-_Thumbi_Island_Sunset.jpg",
+    "w": 900,
+    "h": 603,
+    "lic": "CC0",
+    "art": "",
+    "desc": ""
+   },
+   {
+    "f": "Cape_McLear,_Malawi_(2498445835).jpg",
+    "w": 3008,
+    "h": 2000,
+    "lic": "CC BY-SA 2.0",
+    "art": "Joachim Huber from Switzerland",
+    "desc": "Cape McLear, Malawi"
+   },
+   {
+    "f": "Morning_fish_guys_@_cape_maclear.jpg",
+    "w": 4608,
+    "h": 2592,
+    "lic": "CC BY-SA 4.0",
+    "art": "GAGAN P V",
+    "desc": "This is an image of \"African people at work\" from"
+   },
+   {
+    "f": "Cape_McLear,_Malawi_(2499271326).jpg",
+    "w": 3008,
+    "h": 2000,
+    "lic": "CC BY-SA 2.0",
+    "art": "Joachim Huber from Switzerland",
+    "desc": "Cape McLear, Malawi"
+   },
+   {
+    "f": "Fish_Eagle,_Cape_McLear,_Malawi_(2499267744).jpg",
+    "w": 3008,
+    "h": 2000,
+    "lic": "CC BY-SA 2.0",
+    "art": "Joachim Huber from Switzerland",
+    "desc": "Fish Eagle, Cape McLear, Malawi"
+   },
+   {
+    "f": "Cape_McLear,_Malawi_(2498443819).jpg",
+    "w": 3008,
+    "h": 2000,
+    "lic": "CC BY-SA 2.0",
+    "art": "Joachim Huber from Switzerland",
+    "desc": "Cape McLear, Malawi"
+   },
+   {
+    "f": "Sunset_at_Cape_McLear,_Malawi_(2498458083).jpg",
+    "w": 3008,
+    "h": 2000,
+    "lic": "CC BY-SA 2.0",
+    "art": "Joachim Huber from Switzerland",
+    "desc": "Sunset at Cape McLear, Malawi"
+   },
+   {
+    "f": "Sunset_at_Cape_Macclear_(Malawi).jpg",
+    "w": 1365,
+    "h": 1024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Hans Hillewaert",
+    "desc": "Sun setting over Lake Malawi at Cape Macclear, Malawi."
+   },
+   {
+    "f": "Cape_McLear,_Malawi_(2499273862).jpg",
+    "w": 3008,
+    "h": 2000,
+    "lic": "CC BY-SA 2.0",
+    "art": "Joachim Huber from Switzerland",
+    "desc": "Cape McLear, Malawi"
+   },
+   {
+    "f": "War_Memorial,_Maclear,_Eastern_Cape._1914-1918_and_1939-1945._01.jpg",
     "w": 4608,
     "h": 3072,
-    "lic": "CC0",
-    "art": "Vasilii Martynov",
-    "desc": "Victoria (Seychelles)"
+    "lic": "CC BY-SA 3.0",
+    "art": "A3alb",
+    "desc": "Maclear, Eastern Cape."
    },
    {
-    "f": "Seychelles-Mahé-victoria-kevin-gepford.jpg",
-    "w": 3840,
-    "h": 2160,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kevin Gepford",
-    "desc": "View of Mahé and Port Victoria, Seychelles."
+    "f": "War_Memorial,_Maclear,_Eastern_Cape._1914-1918_and_1939-1945._03.jpg",
+    "w": 2521,
+    "h": 1891,
+    "lic": "CC BY-SA 3.0",
+    "art": "A3alb",
+    "desc": "Maclear, Eastern Cape."
    }
   ]
  },
- "octopuscurry-2": {
-  "q": "Anse Source d'Argent",
+ "chamboa-3": {
+  "q": "Nsima Malawi",
   "c": [
    {
-    "f": "Anse_Source_d'Argent_2-La_Digue.jpg",
-    "w": 2000,
-    "h": 1435,
-    "lic": "CC BY-SA 4.0",
-    "art": "Tobias Alt, Tobi 87",
-    "desc": "Another spectacular beach of Anse Source d'Argent on the island of La Digue, Seychelles."
+    "f": "Nsima_-_on_a_plate_-_Malawi_-_Jan_2018_.jpg",
+    "w": 831,
+    "h": 1108,
+    "lic": "CC BY 3.0",
+    "art": "nesnad",
+    "desc": "Nsima"
    },
    {
-    "f": "Anse_Source_d'Argent_3-La_Digue.jpg",
-    "w": 2000,
-    "h": 1343,
-    "lic": "CC BY-SA 4.0",
-    "art": "Tobias Alt, Tobi 87",
-    "desc": "the spectacular beach of Anse Source d'Argent on the island of La Digue, Seychelles"
+    "f": "Friends_at_Chikondi_Malawi_eating_nsima,_ndiwo_and_masamba.jpg",
+    "w": 4284,
+    "h": 3022,
+    "lic": "CC BY-SA 2.0",
+    "art": "Lars Plougmann",
+    "desc": "Friends at Chikondi Malawi eating nsima, ndiwo and masamba."
    },
    {
-    "f": "Anse_Source_d'Argent_-_La_Digue_-_Seychelles_-_10.jpg",
-    "w": 6192,
-    "h": 4128,
-    "lic": "CC BY-SA 4.0",
-    "art": "NorbertNagel",
-    "desc": "Anse Source d'Argent, La Digue, Seychelles."
+    "f": "Flickr_-_ggallice_-_Nsima_^_chambo.jpg",
+    "w": 3294,
+    "h": 2196,
+    "lic": "CC BY 2.0",
+    "art": "Geoff Gallice from Gainesville, FL, USA",
+    "desc": "at Silver Spoon, Lilongwe, Malawi"
    },
    {
-    "f": "Anse_Source_d'Argent_-_La_Digue_-_Seychelles_-_04.jpg",
-    "w": 6192,
-    "h": 3879,
-    "lic": "CC BY-SA 4.0",
-    "art": "NorbertNagel",
-    "desc": "Anse Source d'Argent, La Digue, Seychelles."
+    "f": "Girl_with_nsima.jpg",
+    "w": 837,
+    "h": 1167,
+    "lic": "Public domain",
+    "art": "User:Worldcamp",
+    "desc": "Girl with nsimaTaken in January 06' at Kuchipala Primary School near Lilongwe, Malawi."
    },
    {
-    "f": "Anse_Source_d'Argent_-_La_Digue_-_Seychelles_-_03.jpg",
-    "w": 5984,
-    "h": 3830,
-    "lic": "CC BY-SA 4.0",
-    "art": "NorbertNagel",
-    "desc": "Anse Source d'Argent, La Digue, Seychelles."
-   },
-   {
-    "f": "Anse_Source_d'Argent_-_La_Digue_-_Seychelles_-_08.jpg",
-    "w": 5570,
-    "h": 3713,
-    "lic": "CC BY-SA 4.0",
-    "art": "NorbertNagel",
-    "desc": "Anse Source d'Argent, La Digue, Seychelles."
-   },
-   {
-    "f": "Anse_Source_d'Argent_-_La_Digue_-_Seychelles_-_02.jpg",
-    "w": 6066,
-    "h": 4044,
-    "lic": "CC BY-SA 4.0",
-    "art": "NorbertNagel",
-    "desc": "Anse Source d'Argent, La Digue, Seychelles."
-   },
-   {
-    "f": "Anse_Source_d'Argent_-_La_Digue_-_Seychelles_-_07.jpg",
-    "w": 6192,
-    "h": 3818,
-    "lic": "CC BY-SA 4.0",
-    "art": "NorbertNagel",
-    "desc": "Anse Source d'Argent, La Digue, Seychelles."
-   },
-   {
-    "f": "Anse_Source_d'Argent_-_La_Digue_-_Seychelles_-_01.jpg",
-    "w": 6141,
-    "h": 4094,
-    "lic": "CC BY-SA 4.0",
-    "art": "NorbertNagel",
-    "desc": "Anse Source d'Argent, La Digue, Seychelles."
-   },
-   {
-    "f": "Anse_Source_d'Argent_-_La_Digue_-_Seychelles_-_05.jpg",
-    "w": 6192,
-    "h": 4128,
-    "lic": "CC BY-SA 4.0",
-    "art": "NorbertNagel",
-    "desc": "Anse Source d'Argent, La Digue, Seychelles."
-   },
-   {
-    "f": "Anse_Source_d'Argent_-_La_Digue_-_Seychelles_-_09.jpg",
-    "w": 5981,
-    "h": 3854,
-    "lic": "CC BY-SA 4.0",
-    "art": "NorbertNagel",
-    "desc": "Anse Source d'Argent, La Digue, Seychelles."
-   },
-   {
-    "f": "Anse_Source_d'Argent_-_La_Digue_-_Seychelles_-_06.jpg",
-    "w": 6192,
-    "h": 4128,
-    "lic": "CC BY-SA 4.0",
-    "art": "NorbertNagel",
-    "desc": "Anse Source d'Argent, La Digue, Seychelles."
-   }
-  ]
- },
- "octopuscurry-3": {
-  "q": "Seychelles market",
-  "c": [
-   {
-    "f": "Market_Street_Victoria_Seychelles_2.jpg",
+    "f": "Nsima.JPG",
     "w": 4000,
-    "h": 3000,
+    "h": 2248,
     "lic": "CC BY-SA 4.0",
-    "art": "Radosław Botev",
-    "desc": "Market Street, Victoria, Seychelles"
+    "art": "Vicmwafu",
+    "desc": "This is an image of food from"
    },
    {
-    "f": "Fish_market_Seychelles_1.jpg",
-    "w": 2188,
-    "h": 1156,
-    "lic": "Public domain",
-    "art": "Photography by Dino Sassi - Marcel Fayon, Photo Eden LTD",
-    "desc": "Housewives buying fish, Seychelles"
-   },
-   {
-    "f": "Victoria_Market,_Seychelles_3.jpg",
-    "w": 1277,
-    "h": 717,
-    "lic": "CC0",
-    "art": "Radosław Botev",
-    "desc": "Victoria Market, Seychelles"
-   },
-   {
-    "f": "Victoria_Market,_Seychelles_1.jpg",
-    "w": 1281,
-    "h": 720,
-    "lic": "CC0",
-    "art": "Radosław Botev",
-    "desc": "Victoria Market, Seychelles"
-   },
-   {
-    "f": "Victoria_Market,_Seychelles_2.jpg",
-    "w": 1281,
-    "h": 720,
-    "lic": "CC0",
-    "art": "Radosław Botev",
-    "desc": "Victoria Market, Seychelles"
-   },
-   {
-    "f": "Market_in_Victoria,_Mahe_Island,_Seychelles_-_6301879058.jpg",
-    "w": 4022,
-    "h": 2959,
+    "f": "Flickr_-_ggallice_-_Eating_nsima.jpg",
+    "w": 2993,
+    "h": 1995,
     "lic": "CC BY 2.0",
-    "art": "Fabio Achilli",
-    "desc": "The market in the heart of Victoria, Mahe Island, Seychelles."
+    "art": "Geoff Gallice from Gainesville, FL, USA",
+    "desc": "at Silver Spoon, Lilongwe, Malawi"
    },
    {
-    "f": "Market_scene_Seychelles.jpg",
-    "w": 2178,
-    "h": 1585,
-    "lic": "Public domain",
-    "art": "Photography by Dino Sassi - Marcel Fayon, Photo Eden LTD",
-    "desc": "Market scene on the Seychelles"
+    "f": "MacDonald_2.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "MacDonald Nyirenda",
+    "desc": "This is an image from"
    },
    {
-    "f": "Vendors_and_produce,_Sir_Selwyn_Clarke_Market,_Victoria,_Seychelles_-_17539434362.jpg",
-    "w": 5472,
-    "h": 3648,
-    "lic": "CC BY 2.0",
-    "art": "So Seychelles",
-    "desc": "Victoria Market, Seychelles"
+    "f": "Local_Dish_Local_Restaurant.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "MacDonald Nyirenda",
+    "desc": "This is an image from"
    },
    {
-    "f": "Vendors_and_produce,_Sir_Selwyn_Clarke_Market,_Victoria,_Seychelles_-_17541241251.jpg",
-    "w": 5472,
-    "h": 3648,
-    "lic": "CC BY 2.0",
-    "art": "So Seychelles",
-    "desc": "Victoria Market, Seychelles"
+    "f": "Nfutso_as_served.JPG",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "ConstanceThyanga2",
+    "desc": "This is an image of food from"
+   }
+  ]
+ },
+ "chakhchoukha-0": {
+  "q": "Chakhchoukha",
+  "c": [
+   {
+    "f": "Lyon_7e_-_Restaurant_Air_du_Pays_-_Chakhchoukha_Biskra_Poulet.jpg",
+    "w": 3013,
+    "h": 2962,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sebleouf",
+    "desc": "Chakhchoukha Biskra Poulet (pâtes et poulet avec tomate, ail, coriandre et piment) ; servi au restaurant Air du Pays, rue de Marseille (Lyon 7e)."
    },
    {
-    "f": "Fish_in_Victoria_Market,_Seychelles.jpg",
-    "w": 1277,
-    "h": 718,
+    "f": "Chakhchoukha9.JPG",
+    "w": 934,
+    "h": 783,
+    "lic": "CC BY-SA 3.0",
+    "art": "Xufanc",
+    "desc": "Chakhchoukha, Marqa just cooked"
+   },
+   {
+    "f": "Algerian_Chakhchoukha.jpg",
+    "w": 735,
+    "h": 909,
     "lic": "CC0",
-    "art": "Radosław Botev",
-    "desc": "Fish in Victoria Market, Seychelles"
+    "art": "Plwnt",
+    "desc": "Algerian Chakhchoukha"
    },
    {
-    "f": "Victoria_Seychelles_1970s.jpg",
-    "w": 1065,
-    "h": 690,
+    "f": "Lyon_7e_-_Restaurant_Air_du_Pays_-_Chakhchoukha_Biskra_Agneau.jpg",
+    "w": 4128,
+    "h": 3096,
+    "lic": "CC0",
+    "art": "Romainbehar",
+    "desc": "Chakhchoukha Biskra Agneau (pâtes et agneau avec tomate, ail, coriandre et piment)."
+   },
+   {
+    "f": "Chakhchoukha.jpg",
+    "w": 1080,
+    "h": 715,
+    "lic": "CC BY-SA 4.0",
+    "art": "Slothtysloth",
+    "desc": "Chakhchoukha Biskria served with meat and merqa"
+   },
+   {
+    "f": "Lyon_7e_-_Restaurant_Air_du_Pays_-_Chakhchoukha_Msila_(sans_viande).jpg",
+    "w": 4128,
+    "h": 3096,
+    "lic": "CC0",
+    "art": "Romainbehar",
+    "desc": "Chakhchoukha Msila (sans viande)."
+   },
+   {
+    "f": "شخشوخة_بسكرية.jpg",
+    "w": 736,
+    "h": 981,
+    "lic": "CC0",
+    "art": "Plwnt",
+    "desc": "Algerian Chakhchoukha of Biskra"
+   },
+   {
+    "f": "شخشوخة_مسيلية.jpg",
+    "w": 3968,
+    "h": 2240,
+    "lic": "CC BY-SA 4.0",
+    "art": "Spotless Mind1988",
+    "desc": "الشخشوخة المسيلية هي أكلة تقليدية خاص بسكان مدينة المسيلة بالجزائر."
+   },
+   {
+    "f": "Chakhchoukha4.JPG",
+    "w": 1109,
+    "h": 938,
+    "lic": "CC BY-SA 3.0",
+    "art": "Xufanc",
+    "desc": "Chakhchoukha. Marqa already mixed with Rougag on a plate ready to eat"
+   },
+   {
+    "f": "Chakhchoukhah.jpg",
+    "w": 827,
+    "h": 711,
+    "lic": "CC BY-SA 4.0",
+    "art": "Slothtysloth",
+    "desc": "Algerian Chakhchoukha"
+   },
+   {
+    "f": "Chakhchoukha_Biskria.jpg",
+    "w": 960,
+    "h": 639,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nassima1Nilsen",
+    "desc": "شخشوخه بسكريه بالرقاق والمرق من الخضار"
+   },
+   {
+    "f": "Green_shakshuka_from_Oren's_Hummus.jpg",
+    "w": 3000,
+    "h": 4000,
+    "lic": "CC0",
+    "art": "Yaron Koren",
+    "desc": "Green shakshuka from the restaurant Oren's Hummus in San Francisco"
+   }
+  ]
+ },
+ "chakhchoukha-1": {
+  "q": "Constantine Algeria bridge",
+  "c": [
+   {
+    "f": "Pont_El_Kantara_(Constantine).jpg",
+    "w": 2568,
+    "h": 1712,
+    "lic": "CC BY 4.0",
+    "art": "Bernard Gagnon",
+    "desc": "El Kantara Bridge seen from Mellah Slimane Bridge, Constantine, Algeria"
+   },
+   {
+    "f": "Pont_des_Chutes_(Constantine)_05.jpg",
+    "w": 3864,
+    "h": 2576,
+    "lic": "CC BY 4.0",
+    "art": "Bernard Gagnon",
+    "desc": "Falls Bridge, Constantine, Algeria"
+   },
+   {
+    "f": "Constantine,_Algeria,_ca._1899.jpg",
+    "w": 3235,
+    "h": 2336,
     "lic": "Public domain",
-    "art": "Photography by Dino Sassi - Marcel Fayon, Photo Eden LTD",
-    "desc": "Busy shanty shops on Market Street, Victoria, Seychelles."
+    "art": "Detroit Publishing Co.",
+    "desc": "\"With great bridge, Constantine, Algeria\""
    },
    {
-    "f": "Fish_Mongers_Victoria_Market_Seychelles.jpg",
+    "f": "Constantine_infrastructures_-_Bridges_3.jpg",
+    "w": 2048,
+    "h": 1362,
+    "lic": "CC BY-SA 4.0",
+    "art": "Abdellah zou",
+    "desc": "Constantine infrastructures - Bridges"
+   },
+   {
+    "f": "Constantine,_Algeria,_Bridge-10.jpg",
+    "w": 800,
+    "h": 564,
+    "lic": "CC BY-SA 2.0",
+    "art": "Yves Jalabert",
+    "desc": "Constantine, Algeria, Bridge"
+   },
+   {
+    "f": "Constantine,_Algeria,_Bridge-11.jpg",
+    "w": 800,
+    "h": 540,
+    "lic": "CC BY-SA 2.0",
+    "art": "Yves Jalabert",
+    "desc": "Constantine, Algeria, Bridge"
+   },
+   {
+    "f": "Pont_des_Chutes_(Constantine)_04.jpg",
+    "w": 3439,
+    "h": 2178,
+    "lic": "CC BY 4.0",
+    "art": "Bernard Gagnon",
+    "desc": "Falls Bridge, Constantine, Algeria"
+   },
+   {
+    "f": "Pont_des_Chutes_(Constantine)_03.jpg",
+    "w": 4032,
+    "h": 2688,
+    "lic": "CC BY 4.0",
+    "art": "Bernard Gagnon",
+    "desc": "Falls Bridge, Constantine, Algeria"
+   },
+   {
+    "f": "Pont_des_Chutes_(Constantine)_02.jpg",
+    "w": 3545,
+    "h": 2205,
+    "lic": "CC BY 4.0",
+    "art": "Bernard Gagnon",
+    "desc": "Falls Bridge, Constantine, Algeria"
+   },
+   {
+    "f": "Constantine,_Pont_El_Kantara,_Algeria.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 2.0",
+    "art": "Alaa Benz",
+    "desc": "Constantine, Pont El Kantara, Algeria"
+   },
+   {
+    "f": "El_kantara_09830004.jpg",
     "w": 1024,
-    "h": 768,
+    "h": 1488,
+    "lic": "CC BY-SA 4.0",
+    "art": "G.Garitan",
+    "desc": "lors d'une reportage vers 1930."
+   },
+   {
+    "f": "El_kantara_09830003.jpg",
+    "w": 1024,
+    "h": 1492,
+    "lic": "CC BY-SA 4.0",
+    "art": "G.Garitan",
+    "desc": "lors d'une reportage vers 1930."
+   }
+  ]
+ },
+ "chakhchoukha-2": {
+  "q": "Biskra oasis",
+  "c": [
+   {
+    "f": "Jan_Ciągliński_-_Biskra_(Oasis_with_Palm_Trees)_-_MNK_II-b-411_-_National_Museum_Kraków.jpg",
+    "w": 4000,
+    "h": 3074,
+    "lic": "Public domain",
+    "art": "Jan Ciągliński",
+    "desc": ""
+   },
+   {
+    "f": "Halimo_EL_KANTARA_-_Oasis_dans_la_Wilaya_de_Biskra_.Site_classé.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 4.0",
+    "art": "Halimkadry",
+    "desc": "Link of the chain of stations of observations forming part of the ambitious project of the \" LIME of Numidie \" (AFRICAE FOSATUM) of the Roman army."
+   },
+   {
+    "f": "D461-_biskra._désert_et_oasis._-liv3-ch4.png",
+    "w": 1402,
+    "h": 1068,
+    "lic": "Public domain",
+    "art": "Élisée Reclus",
+    "desc": "biskra. désert et oasis"
+   },
+   {
+    "f": "D461-_biskra._désert_et_oasis._-liv3-ch4.jpg",
+    "w": 981,
+    "h": 748,
+    "lic": "Public domain",
+    "art": "Élisée Reclus",
+    "desc": "Version compactée pour liseuse du fichier PNG du même nom"
+   },
+   {
+    "f": "La_préparation_du_couscous_-_Oasis_de_Biskra,_Algérie.jpg",
+    "w": 2560,
+    "h": 1898,
+    "lic": "CC0",
+    "art": "Gervais-Courtellemont, Jules",
+    "desc": "La préparation du couscous - Oasis de Biskra, Algérie"
+   },
+   {
+    "f": "PSM_V52_D600_The_oasis_at_biskra.jpg",
+    "w": 1838,
+    "h": 2547,
+    "lic": "Public domain",
+    "art": "Unknown authorUnknown author",
+    "desc": "The oasis at Biskra"
+   },
+   {
+    "f": "Flussoase_bei_Biskra_(Peter_Ungar).jpg",
+    "w": 4511,
+    "h": 3008,
+    "lic": "CC BY-SA 3.0",
+    "art": "Dr. Peter Ungar",
+    "desc": "In Schichtkalken der südlichen Atlas-Abdachung eingesenkte Flussoase bei Biskra (Algerien). Das Bild diente zur Abnahme des in der Frankfurter 5. Klasse verwend"
+   },
+   {
+    "f": "Oasis_biskra.jpg",
+    "w": 3968,
+    "h": 2976,
+    "lic": "CC BY-SA 4.0",
+    "art": "Yassamine ouali",
+    "desc": ""
+   },
+   {
+    "f": "Neurdein_Phot._Environs_de_Biskra,_établissement_thermal_de_la_fontaine_chaude,_carte_postale_vers_1900._Sydney,_collection_DORA_(reproduced_in_'BISKRA_SORTILÈGES_D’UNE_OASIS'_by_Roger_Benjamin).jpg",
+    "w": 2818,
+    "h": 2066,
+    "lic": "Public domain",
+    "art": "Neurdein Phot.",
+    "desc": "Neurdein Phot. Environs de Biskra, établissement thermal de la fontaine chaude, carte postale vers 1900. Sydney, collection DORA (reproduced in 'BISKRA SORTILÈG"
+   },
+   {
+    "f": "ETH-BIB-Alt_Biskra,_Oasenweg-Dia_247-03761.tif",
+    "w": 3417,
+    "h": 2796,
+    "lic": "CC BY-SA 4.0",
+    "art": "Leo Wehrli",
+    "desc": "Kolorierung des Dias durch Margrit Wehrli-Frey"
+   },
+   {
+    "f": "The_oases_of_Biskra_and_Sidi_Okba._The_desert.jpg",
+    "w": 1500,
+    "h": 1288,
+    "lic": "Public domain",
+    "art": "William Vaughn Tupper Flickr uploader BPL",
+    "desc": "BPLDC no.: 08_04_000336 Page Title: The oases of Biskra and Sidi Okba. The desert Collection: Tupper Scrapbooks Collection Album: Volume 1: Algeria. Call no.: 4"
+   },
+   {
+    "f": "Antoine_Alary,_Ouled-Naïls_aux_bains,_Biskra,_vers_1860,_tirage_sur_papier_albuminé._Paris,_collection_Serge_Kakou.jpg",
+    "w": 2303,
+    "h": 1692,
+    "lic": "Public domain",
+    "art": "Antoine Alary, vers 1860, tirage sur papier albuminé. Paris, collection Serge Ka",
+    "desc": "Antoine Alary, Ouled-Naïls aux bains, Biskra, vers 1860, tirage sur papier albuminé. Paris, collection Serge Kakou"
+   }
+  ]
+ },
+ "chakhchoukha-3": {
+  "q": "Algerian couscous",
+  "c": [
+   {
+    "f": "Algerian_couscous_from_Kabylia.jpg",
+    "w": 827,
+    "h": 1022,
+    "lic": "CC BY-SA 4.0",
+    "art": "Slothtysloth",
+    "desc": "Algerian couscous from Kabylia"
+   },
+   {
+    "f": "Liat_Portal_for_Foodie_Disorder_-_Algerian_Couscous_with_Vegetables.jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "HaJunkiyada",
+    "desc": "High-quality photograph by Liat Portal showing a homemade plate of Algerian couscous served with cooked carrots, pumpkin, zucchini, chickpeas, and aromatic brot"
+   },
+   {
+    "f": "Liat_Portal_for_Foodie_Disorder_-_Algerian_couscous_with_seasonal_vegetables.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "HaJunkiyada",
+    "desc": "High-quality photograph by Liat Portal showing a bowl of traditional Algerian couscous prepared with squash, pumpkin, potatoes, turnip, sweet potato, chickpeas,"
+   },
+   {
+    "f": "Liat_Portal_for_Foodie_Disorder_-_Algerian_couscous_with_vegetable_soup_and_chicken.jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "HaJunkiyada",
+    "desc": "High-quality photograph by Liat Portal showing traditional Algerian couscous topped with a vegetable soup made of pumpkin, sweet potatoes, carrots, and green zu"
+   },
+   {
+    "f": "Liat_Portal_for_Foodie_Disorder_-_Algerian_dairy_couscous_with_fava_beans_and_turnip.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "HaJunkiyada",
+    "desc": "High-quality photograph by Liat Portal showing a homemade Algerian dairy couscous dish cooked by Liat Portal, made from fine couscous grains mixed with fresh gr"
+   },
+   {
+    "f": "Femme_arabe_portant_le_couscous,_ND_Phot_91a.jpg",
+    "w": 1843,
+    "h": 2844,
+    "lic": "Public domain",
+    "art": "",
+    "desc": "Algerian woman carrying a bowl with couscous"
+   },
+   {
+    "f": "Liat_Portal_for_Foodie_Disorder_-_Couscous_(Prepared).jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "HaJunkiyada",
+    "desc": "High-quality photograph by Liat Portal showing freshly prepared couscous made by the author, photographed before soup was added. This image documents couscous a"
+   },
+   {
+    "f": "Couscous-1.jpg",
+    "w": 2772,
+    "h": 1914,
+    "lic": "CC BY-SA 3.0",
+    "art": "Rainer Zenz",
+    "desc": "Couscous with vegetables and chickpeas."
+   },
+   {
+    "f": "Couscous_Blidéen.png",
+    "w": 1276,
+    "h": 950,
+    "lic": "CC BY-SA 4.0",
+    "art": "Photo : D. R.",
+    "desc": "Couscous El Hamama : Le plat Blidéen résistant"
+   },
+   {
+    "f": "Couscous_(Algérie,_lieu_exact_non_précisé).jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "Yasmine ziat",
+    "desc": "This is an image from"
+   },
+   {
+    "f": "Liat_Portal_for_Foodie_Disorder_-_Algerian_dairy_couscous_with_turnips_and_fava_beans.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "HaJunkiyada",
+    "desc": "High-quality photograph by Liat Portal showing Algerian dairy couscous prepared by her with butter, turnips, and fresh fava beans, served in a white bowl on a d"
+   },
+   {
+    "f": "Moroccan_cuscus,_from_Casablanca,_September_2018.jpg",
+    "w": 1080,
+    "h": 1191,
+    "lic": "CC BY-SA 4.0",
+    "art": "Lmmima",
+    "desc": "An overhead view of a communal platter of homemade Moroccan cuscus (كسكس), with chunks of squash (a species similar to kabocha cultivated in Morocco), zucchini "
+   }
+  ]
+ },
+ "fufu-0": {
+  "q": "Togo fufu",
+  "c": [
+   {
+    "f": "Fufu_(Lomé,_Togo).jpg",
+    "w": 1089,
+    "h": 809,
+    "lic": "CC BY-SA 4.0",
+    "art": "SebEsteban",
+    "desc": "This is an image from"
+   },
+   {
+    "f": "Pâte_d'ignames_(Fufu)_18.jpg",
+    "w": 4064,
+    "h": 3048,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ubkoumbogny",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Pâte_d'ignames_(Fufu)_01.jpg",
+    "w": 3048,
+    "h": 4064,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ubkoumbogny",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Pâte_d'ignames_(Fufu)_10.jpg",
+    "w": 4064,
+    "h": 3048,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ubkoumbogny",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Pâte_d'ignames_(Fufu)_27.jpg",
+    "w": 3048,
+    "h": 4064,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ubkoumbogny",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Pâte_d'ignames_(Fufu)_04.jpg",
+    "w": 3048,
+    "h": 4064,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ubkoumbogny",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Pâte_d'ignames_(Fufu)_11.jpg",
+    "w": 4064,
+    "h": 3048,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ubkoumbogny",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Pâte_d'ignames_(Fufu)_20.jpg",
+    "w": 4064,
+    "h": 3048,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ubkoumbogny",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Pâte_d'ignames_(Fufu)_03.jpg",
+    "w": 3048,
+    "h": 4064,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ubkoumbogny",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Pâte_d'ignames_(Fufu)_09.jpg",
+    "w": 4064,
+    "h": 3048,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ubkoumbogny",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Pâte_d'ignames_(Fufu)_24.jpg",
+    "w": 4064,
+    "h": 3048,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ubkoumbogny",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Pâte_d'ignames_(Fufu)_25.jpg",
+    "w": 4064,
+    "h": 3048,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ubkoumbogny",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   }
+  ]
+ },
+ "fufu-1": {
+  "q": "Lomé",
+  "c": [
+   {
+    "f": "Lome_Togo_Beach_Road.jpg",
+    "w": 6016,
+    "h": 4000,
+    "lic": "CC BY 4.0",
+    "art": "Philip Nalangan",
+    "desc": "The road next to Lome Beach in Togo"
+   },
+   {
+    "f": "Lome_Beach_Togo_2.jpg",
+    "w": 6016,
+    "h": 4000,
+    "lic": "CC BY 4.0",
+    "art": "Philip Nalangan",
+    "desc": "This image was uploaded as part of Wiki Loves Earth 2024."
+   },
+   {
+    "f": "Lome_Beach_Togo_1.jpg",
+    "w": 6016,
+    "h": 4000,
+    "lic": "CC BY 4.0",
+    "art": "Philip Nalangan",
+    "desc": "This image was uploaded as part of Wiki Loves Earth 2024."
+   },
+   {
+    "f": "Togo-coast-train_Lomé_1905-14.jpg",
+    "w": 2550,
+    "h": 1850,
+    "lic": "Public domain",
+    "art": "Deutsche Kolonialgesellschaft (DKG)",
+    "desc": "togo-coast-train at the railway station Lome"
+   },
+   {
+    "f": "Centre_Hospitalier_Universitaire_de_Lomé_(CHU_Campus).jpg",
+    "w": 3072,
+    "h": 4080,
+    "lic": "CC BY-SA 4.0",
+    "art": "Akouete",
+    "desc": "Centre Hospitalier Universitaire de Lomé (CHU Campus)"
+   },
+   {
+    "f": "Togocel_Lomé_01.jpg",
+    "w": 2802,
+    "h": 1772,
+    "lic": "CC BY-SA 4.0",
+    "art": "Serieminou",
+    "desc": "Bureaux de Togocel à Lomé au Togo"
+   },
+   {
+    "f": "Photo_de_Maison_à_Kégué_(Lomé).jpg",
+    "w": 4064,
+    "h": 3048,
+    "lic": "CC BY-SA 4.0",
+    "art": "Essowoe",
+    "desc": "Il s'agit d'un construction situé à Kégué à Lomé au Togo̹̹̹̹̹̹̹̹̹̹̹̹̹"
+   },
+   {
+    "f": "Photos_de_Lomé_4.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Hermannkass",
+    "desc": "paysage de Lomé depuis Adidodogomé"
+   },
+   {
+    "f": "Marché_de_bè_(Lomé,Togo).jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Akouete",
+    "desc": "Marché de bè (Lomé,Togo)"
+   },
+   {
+    "f": "Marché_de_bè_(Lomé,Togo)_2.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Akouete",
+    "desc": "Marché de bè (Lomé,Togo)"
+   },
+   {
+    "f": "Photos_de_Lomé_3.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Hermannkass",
+    "desc": "paysage de Lomé depuis Adidodogomé"
+   },
+   {
+    "f": "Photos_de_Lomé_2.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Hermannkass",
+    "desc": "paysage de Lomé depuis Adidodogomé"
+   }
+  ]
+ },
+ "fufu-2": {
+  "q": "Togo market",
+  "c": [
+   {
+    "f": "Akodessawa_Fetish_Market_2005.jpg",
+    "w": 1024,
+    "h": 683,
+    "lic": "CC BY-SA 4.0",
+    "art": "Alexander Sarlay",
+    "desc": "The Akodessawa Fetish Market in Lomé, Togo, West Africa is one of the biggest markets for voodoo paraphernalia."
+   },
+   {
+    "f": "Skulls_at_Akodessawa_Fetish_Market_2016.jpg",
+    "w": 1024,
+    "h": 683,
+    "lic": "CC BY-SA 4.0",
+    "art": "Alexander Sarlay",
+    "desc": "The Akodessawa Fetish Market in Lomé, Togo, West Africa is one of the biggest markets for voodoo paraphernalia."
+   },
+   {
+    "f": "Akodessawa_Fetish_Market_2008.jpg",
+    "w": 1024,
+    "h": 683,
+    "lic": "CC BY-SA 4.0",
+    "art": "Alexander Sarlay",
+    "desc": "The Akodessawa Fetish Market in Lomé, Togo, West Africa is one of the biggest markets for voodoo paraphernalia."
+   },
+   {
+    "f": "Akodessawa_Fetish_Market_2016.jpg",
+    "w": 1024,
+    "h": 683,
+    "lic": "CC BY-SA 4.0",
+    "art": "Alexander Sarlay",
+    "desc": "The Akodessawa Fetish Market in Lomé, Togo, West Africa is one of the biggest markets for voodoo paraphernalia."
+   },
+   {
+    "f": "Akodessawa_Fetish_Market_2016_Ausschnitt.jpg",
+    "w": 3115,
+    "h": 3115,
+    "lic": "CC BY-SA 4.0",
+    "art": "Alexander Sarlay",
+    "desc": "The Akodessawa Fetish Market in Lomé, Togo, West Africa is one of the biggest markets for voodoo paraphernalia."
+   },
+   {
+    "f": "Skulls_at_Akodessawa_Fetish_Market_2008.jpg",
+    "w": 1024,
+    "h": 683,
+    "lic": "CC BY-SA 4.0",
+    "art": "Alexander Sarlay",
+    "desc": "The Akodessawa Fetish Market in Lomé, Togo, West Africa is one of the biggest markets for voodoo paraphernalia."
+   },
+   {
+    "f": "Booth_at_Akodessawa_Fetish_Market_2016.jpg",
+    "w": 1024,
+    "h": 683,
+    "lic": "CC BY-SA 4.0",
+    "art": "Alexander Sarlay",
+    "desc": "The Akodessawa Fetish Market in Lomé, Togo, West Africa is one of the biggest markets for voodoo paraphernalia."
+   },
+   {
+    "f": "Booth_at_Akodessawa_Fetish_Market_2008.jpg",
+    "w": 1024,
+    "h": 683,
+    "lic": "CC BY-SA 4.0",
+    "art": "Alexander Sarlay",
+    "desc": "The Akodessawa Fetish Market in Lomé, Togo, West Africa is one of the biggest markets for voodoo paraphernalia."
+   },
+   {
+    "f": "Preparation_of_a_bat_at_Akodessawa_Fetish_Market_for_Voodoo_rituals.jpg",
+    "w": 1024,
+    "h": 683,
+    "lic": "CC BY-SA 4.0",
+    "art": "Alexander Sarlay",
+    "desc": "The Akodessawa Fetish Market in Lomé, Togo, West Africa is one of the biggest markets for voodoo paraphernalia."
+   },
+   {
+    "f": "Gingembre_au_Togo_03.jpg",
+    "w": 3120,
+    "h": 4160,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bamouzou",
+    "desc": "Gingembre au Togo"
+   },
+   {
+    "f": "Market_Girls,_Togo.jpg",
+    "w": 861,
+    "h": 1312,
+    "lic": "CC BY-SA 4.0",
+    "art": "Laura Sanders",
+    "desc": "These girls sell small items in the market. They are returning home at the end of the day."
+   },
+   {
+    "f": "Marché_de_Totsi_au_Togo_09.jpg",
+    "w": 4160,
+    "h": 3120,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bamouzou",
+    "desc": "Marché de Totsi au Togo"
+   }
+  ]
+ },
+ "fufu-3": {
+  "q": "Fufu pounding",
+  "c": [
+   {
+    "f": "Machine_for_pounding_Fufu.jpg",
+    "w": 5760,
+    "h": 3840,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sasu photography",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Fufu_Pounding_2.jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "daSupremo",
+    "desc": "Fufu pounding"
+   },
+   {
+    "f": "Fufu_pounding_3.jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "daSupremo",
+    "desc": "pounding fufu"
+   },
+   {
+    "f": "Pounding_fufu_1.jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "daSupremo",
+    "desc": "Fufu pounding"
+   },
+   {
+    "f": "Pounding_of_fufu_̠_1.jpg",
+    "w": 6036,
+    "h": 4020,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kwameghana",
+    "desc": "This is an image with the theme \"Home + Habitat in Africa\" from:"
+   },
+   {
+    "f": "Pounding_fufu_2026.jpg",
+    "w": 3060,
+    "h": 4080,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mzz afraw",
+    "desc": "A woman pounding fufu using the fufu mechanised machine 2026"
+   },
+   {
+    "f": "Pounding_Fufu_in_Ghana.jpg",
+    "w": 1200,
+    "h": 1600,
     "lic": "CC BY 2.0",
-    "art": "David Stanley",
-    "desc": "Fish mongers in the Sir Selwyn-Clarke Market in Victoria, Seychelles."
+    "art": "aripeskoe2",
+    "desc": "Pounding Fufu in Ghana"
+   },
+   {
+    "f": "A_Woman_Pounding_Fufu_in_Accra_Ghana.jpg",
+    "w": 1620,
+    "h": 1795,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sheihu Salawatia",
+    "desc": "A Woman Pounding Fufu in Accra Ghana"
+   },
+   {
+    "f": "Pounding_of_fufu.jpg",
+    "w": 6034,
+    "h": 4012,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kwameghana",
+    "desc": "This is an image with the theme \"Home + Habitat in Africa\" from:"
+   },
+   {
+    "f": "Pounding_Fufu_in_a_Bowl.jpg",
+    "w": 3072,
+    "h": 4096,
+    "lic": "CC BY-SA 4.0",
+    "art": "Johnnybam",
+    "desc": "This is an image with the theme \"Rites and Rituals\" from:"
+   },
+   {
+    "f": "Pounding_Fufu_in_Mortar.jpg",
+    "w": 3072,
+    "h": 4096,
+    "lic": "CC BY-SA 4.0",
+    "art": "Johnnybam",
+    "desc": "This is an image with the theme \"Rites and Rituals\" from:"
+   },
+   {
+    "f": "Fufu_pestle_01.jpg",
+    "w": 2160,
+    "h": 3840,
+    "lic": "CC BY-SA 4.0",
+    "art": "Agoetee 123",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
    }
   ]
  }
