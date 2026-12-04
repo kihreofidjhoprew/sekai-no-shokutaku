@@ -1,1432 +1,648 @@
 {
- "pilaua-0": {
-  "q": "Pilau rice Tanzania",
-  "c": [
-   {
-    "f": "Tanzania_food_-_Pilau_la_kwenye_kuni.png",
-    "w": 905,
-    "h": 603,
-    "lic": "CC BY-SA 4.0",
-    "art": "Fredrick Mboma",
-    "desc": "This is an image of food from"
-   },
-   {
-    "f": "Pilau_la_nyanya.jpg",
-    "w": 1200,
-    "h": 900,
-    "lic": "CC BY-SA 4.0",
-    "art": "Misosi",
-    "desc": "This is an image of food from"
-   },
-   {
-    "f": "The_maasai_tribe_preparing_to_cook_rice.jpg",
-    "w": 5536,
-    "h": 4160,
-    "lic": "CC BY-SA 4.0",
-    "art": "Bigvai Muhoti",
-    "desc": "This is an image with the theme \"Farm to Plate\" from:"
-   },
-   {
-    "f": "Pilua_for_many.jpg",
-    "w": 3610,
-    "h": 2400,
-    "lic": "CC BY-SA 4.0",
-    "art": "Galkey",
-    "desc": "A woman in wraparound khanga cooking pilau rice dish on open fire."
-   }
-  ]
- },
- "pilaua-1": {
-  "q": "Stone Town Zanzibar",
-  "c": [
-   {
-    "f": "Sail_Boat_Sunset_Stone_Town_Zanzibar_Oct26_OM3_1123.jpg",
-    "w": 4083,
-    "h": 3062,
-    "lic": "CC BY-SA 4.0",
-    "art": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl",
-    "desc": "Fishing boat sailing past the setting sun, Stone Town harbour, Unguja Urban West, Zanzibar"
-   },
-   {
-    "f": "Zanzibar_1_Ferry_Stone_Town_Harbour_Oct26_OM3_1114.jpg",
-    "w": 3450,
-    "h": 1380,
-    "lic": "CC BY-SA 4.0",
-    "art": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl",
-    "desc": "Zanzibar 1, IMO 9862243, Zan Fast Ferries, arriving at Stone Town harbour, Zanzibar"
-   },
-   {
-    "f": "Azam_Sea_Link_2_Ferry_Stone_Town_Oct26_OM3_1121.jpg",
-    "w": 4929,
-    "h": 2773,
-    "lic": "CC BY-SA 4.0",
-    "art": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl",
-    "desc": "Azam Sea Link 2 ferry anchored off Stone Town harbour, Zanzibar"
-   },
-   {
-    "f": "Beach_Stone_Town_Zanzibar_Oct26_A7CR_14408.jpg",
-    "w": 8653,
-    "h": 5769,
-    "lic": "CC BY-SA 4.0",
-    "art": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl",
-    "desc": "Beach with boats and people swimming, Stone Town harbour, Zanzibar"
-   },
-   {
-    "f": "Narrow_Street_Stone_Town_Zanzibar_Oct26_A7CR_14422.jpg",
-    "w": 5965,
-    "h": 8948,
-    "lic": "CC BY-SA 4.0",
-    "art": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl",
-    "desc": "Kenyatta Road, Balcony House restaurant on the right. Stone Town, Zanzibar"
-   },
-   {
-    "f": "Narrow_Street_Stone_Town_Zanzibar_Oct26_A7CR_14404.jpg",
-    "w": 5346,
-    "h": 9504,
-    "lic": "CC BY-SA 4.0",
-    "art": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl",
-    "desc": "Narrow street, Stone Town, Zanzibar"
-   },
-   {
-    "f": "Cat_Sitting_Street_Stone_Town_Zanzibar_Oct26_A7CR_14664.jpg",
-    "w": 7443,
-    "h": 4652,
-    "lic": "CC BY-SA 4.0",
-    "art": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl",
-    "desc": "Domestic cat (Felis catus) lying in a street in Stone Town, Zanzibar"
-   },
-   {
-    "f": "Puerto_de_Stone_Town,_Zanzíbar,_Tanzania,_2024-05-31,_DD_01.jpg",
-    "w": 8533,
-    "h": 2991,
-    "lic": "CC BY-SA 4.0",
-    "art": "Diego Delso",
-    "desc": "Harbour of Stone Town, Zanzibar, Tanzania"
-   },
-   {
-    "f": "Puerto_de_Stone_Town,_Zanzíbar,_Tanzania,_2024-05-31,_DD_03.jpg",
-    "w": 8688,
-    "h": 2230,
-    "lic": "CC BY-SA 4.0",
-    "art": "Diego Delso",
-    "desc": "Harbour of Stone Town, Zanzibar, Tanzania"
-   },
-   {
-    "f": "Puerto_de_Stone_Town,_Zanzíbar,_Tanzania,_2024-05-31,_DD_02.jpg",
-    "w": 8564,
-    "h": 3083,
-    "lic": "CC BY-SA 4.0",
-    "art": "Diego Delso",
-    "desc": "Harbour of Stone Town, Zanzibar, Tanzania"
-   },
-   {
-    "f": "Tembo_Hotel_Stone_Town_Zanzibar_Oct26_A7CR_14409.jpg",
-    "w": 8359,
-    "h": 5845,
-    "lic": "CC BY-SA 4.0",
-    "art": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl",
-    "desc": "Facade, Tembo Hotel, Stone Town, Zanzibar"
-   },
-   {
-    "f": "Fuerte_Viejo,_Stone_Town,_Zanzíbar,_Tanzania,_2024-05-31,_DD_32.jpg",
-    "w": 7164,
-    "h": 5647,
-    "lic": "CC BY-SA 4.0",
-    "art": "Diego Delso",
-    "desc": "Old Fort, Stone Town, Zanzibar, Tanzania"
-   }
-  ]
- },
- "pilaua-2": {
-  "q": "Zanzibar spice farm",
-  "c": [
-   {
-    "f": "Handmade_Crown_by_Spice_Farm_artists,_Zanzibar.jpg",
-    "w": 4188,
-    "h": 3648,
-    "lic": "CC BY-SA 4.0",
-    "art": "Rwebogora",
-    "desc": "This is an image with the theme \"Rites and Rituals\" from:"
-   },
-   {
-    "f": "Cocoa_fruit_growing_at_a_spice_farm_in_Zanzibar.jpg",
-    "w": 2000,
-    "h": 1325,
-    "lic": "CC BY-SA 4.0",
-    "art": "Erasmus Kamugisha",
-    "desc": "This is an image with the theme \"Health and Wellness in Africa\" from:"
-   },
-   {
-    "f": "Spice_farm,_Zanzibar.jpg",
-    "w": 2832,
-    "h": 2128,
-    "lic": "CC BY 2.0",
-    "art": "Irene",
-    "desc": "Spice farm, Zanzibar"
-   },
-   {
-    "f": "Jackfruit_growing_at_a_spice_farm_in_Zanzibar.jpg",
-    "w": 2000,
-    "h": 1325,
-    "lic": "CC BY-SA 4.0",
-    "art": "Erasmus Kamugisha",
-    "desc": "This is an image with the theme \"Health and Wellness in Africa\" from:"
-   },
-   {
-    "f": "2024-06-15_Zanzibar_spices_092025526.jpg",
-    "w": 3337,
-    "h": 2225,
-    "lic": "CC BY-SA 4.0",
-    "art": "Bärbel Miemietz",
-    "desc": "Lipstick tree (Bixa orellana) with fruits in a spice farm on the island of Zanzibar"
-   },
-   {
-    "f": "Lemon_farm_in_Zanzibar.jpg",
-    "w": 2000,
-    "h": 1325,
-    "lic": "CC BY-SA 4.0",
-    "art": "Erasmus Kamugisha",
-    "desc": "This is an image with the theme \"Health and Wellness in Africa\" from:"
-   },
-   {
-    "f": "Laika_ac_Spice_Farm_(9787800466).jpg",
-    "w": 3456,
-    "h": 5184,
-    "lic": "CC BY-SA 2.0",
-    "art": "Laika ac from USA",
-    "desc": "Spice Farm"
-   },
-   {
-    "f": "Laika_ac_Spice_Farm_(9787768205).jpg",
-    "w": 5184,
-    "h": 3456,
-    "lic": "CC BY-SA 2.0",
-    "art": "Laika ac from USA",
-    "desc": "Spice Farm"
-   },
-   {
-    "f": "Laika_ac_Spice_Farm_(9787595682).jpg",
-    "w": 3456,
-    "h": 5184,
-    "lic": "CC BY-SA 2.0",
-    "art": "Laika ac from USA",
-    "desc": "Spice Farm"
-   },
-   {
-    "f": "Laika_ac_Spice_Farm_(9787589082).jpg",
-    "w": 3456,
-    "h": 5184,
-    "lic": "CC BY-SA 2.0",
-    "art": "Laika ac from USA",
-    "desc": "Spice Farm, Zanzibar West, Tanzania."
-   },
-   {
-    "f": "Laika_ac_Spice_Farm_(9787784444).jpg",
-    "w": 3456,
-    "h": 5184,
-    "lic": "CC BY-SA 2.0",
-    "art": "Laika ac from USA",
-    "desc": "Spice Farm, Tanzania."
-   },
-   {
-    "f": "Laika_ac_Spice_Farm_(9787789454).jpg",
-    "w": 5184,
-    "h": 3456,
-    "lic": "CC BY-SA 2.0",
-    "art": "Laika ac from USA",
-    "desc": "Spice Farm"
-   }
-  ]
- },
- "pilaua-3": {
-  "q": "Dhow Zanzibar",
-  "c": [
-   {
-    "f": "Dhow_boat_Zanzibar.jpg",
-    "w": 3543,
-    "h": 2362,
-    "lic": "CC BY-SA 3.0",
-    "art": "This photo was taken by Anton Zelenov. Please credit this with : Photo : Anton Z",
-    "desc": "Dhow boat staying on the beach, Zanzibar, Tanzania"
-   },
-   {
-    "f": "Anderson-Morshead_1909_Dhows_in_Zanzibar_Harbour_historyofuniver00ande_0291.jpg",
-    "w": 4013,
-    "h": 2571,
-    "lic": "Public domain",
-    "art": "Anderson-Morshead, A. E. M",
-    "desc": "Dhows in Zanzibar Harbour . From: The history of the Universities' Mission to Central Africa, 1859-1909"
-   },
-   {
-    "f": "Dhow_Zanzibar-2.jpg",
-    "w": 3888,
-    "h": 2592,
-    "lic": "CC BY 2.5",
-    "art": "Fanny Schertzer",
-    "desc": "Dhow in Zanzibar."
-   },
-   {
-    "f": "Dhow_Zanzibar-6.jpg",
-    "w": 3888,
-    "h": 2592,
-    "lic": "CC BY 2.5",
-    "art": "Fanny Schertzer",
-    "desc": "Dhow in Zanzibar."
-   },
-   {
-    "f": "Dhow_Zanzibar-3.jpg",
-    "w": 3888,
-    "h": 2592,
-    "lic": "CC BY 2.5",
-    "art": "Fanny Schertzer",
-    "desc": "Dhow in Zanzibar."
-   },
-   {
-    "f": "Dhow_Zanzibar-7.jpg",
-    "w": 2961,
-    "h": 1969,
-    "lic": "CC BY 2.5",
-    "art": "Fanny Schertzer",
-    "desc": "Dhow in Zanzibar."
-   },
-   {
-    "f": "Dhow_Zanzibar-4.jpg",
-    "w": 3627,
-    "h": 2418,
-    "lic": "CC BY 2.5",
-    "art": "Fanny Schertzer",
-    "desc": "Dhow in Zanzibar."
-   },
-   {
-    "f": "Dhow_Zanzibar-5.jpg",
-    "w": 3762,
-    "h": 2509,
-    "lic": "CC BY 2.5",
-    "art": "Fanny Schertzer",
-    "desc": "Dhows in Zanzibar."
-   },
-   {
-    "f": "Dhow_off_Nungwi_Beach,_Zanzibar,_Tanzania.jpg",
-    "w": 2268,
-    "h": 4032,
-    "lic": "CC0",
-    "art": "Paul W",
-    "desc": "Dhow off Nungwi Beach, Zanzibar, Tanzania"
-   },
-   {
-    "f": "Zanzibar_Dhow.jpg",
-    "w": 1920,
-    "h": 1271,
-    "lic": "CC0",
-    "art": "safaritravelplus",
-    "desc": "A dhow is an Arab boat used by locals in Zanzibar for fishing and transport."
-   },
-   {
-    "f": "Dhow_Sunset,_Zanzibar_(10164046475).jpg",
-    "w": 4288,
-    "h": 2848,
-    "lic": "CC BY-SA 2.0",
-    "art": "Rod Waddington from Kergunyah, Australia",
-    "desc": "Dhow sunset, Zanzibar"
-   },
-   {
-    "f": "Dhow_Zanzibar-8.jpg",
-    "w": 3879,
-    "h": 2226,
-    "lic": "CC BY 2.5",
-    "art": "Fanny Schertzer",
-    "desc": "Dhows in Zanzibar."
-   }
-  ]
- },
- "chamboa-0": {
-  "q": "Fried chambo fish",
+ "cassavaleaf-0": {
+  "q": "Cassava leaf stew Sierra Leone",
   "c": []
  },
- "chamboa-1": {
-  "q": "Lake Malawi beach",
+ "cassavaleaf-1": {
+  "q": "Freetown",
   "c": [
    {
-    "f": "Lake_Malawi,_Malawi_(2499200974).jpg",
-    "w": 3008,
-    "h": 2000,
+    "f": "MV_Karadeniz_Powership_Doğan_Bey,_Freetown,_Sierra_Leone.jpg",
+    "w": 4754,
+    "h": 3169,
     "lic": "CC BY-SA 2.0",
-    "art": "Joachim Huber from Switzerland",
-    "desc": "Lake Malawi, Malawi"
+    "art": "Adrian Turner",
+    "desc": "MV Karadeniz Powership Doğan Bey, Freetown, Sierra Leone"
    },
    {
-    "f": "Lake_Malawi_(14874751957).jpg",
-    "w": 3445,
-    "h": 2295,
-    "lic": "CC BY-SA 2.0",
-    "art": "Ludger Heide",
-    "desc": "Lake Malawi"
+    "f": "Freetown,_Indiana.jpg",
+    "w": 5000,
+    "h": 3333,
+    "lic": "CC BY-SA 4.0",
+    "art": "Chris Flook",
+    "desc": "Photo from Small Town Indiana photo survey."
    },
    {
-    "f": "Lake_malawi_mozambico_coast.jpg",
-    "w": 1391,
-    "h": 967,
-    "lic": "CC BY-SA 3.0",
-    "art": "No machine-readable author provided. Moongateclimber assumed (based on copyright",
-    "desc": "Mozambico - coast of lake malawi, with a giant babob"
-   },
-   {
-    "f": "Likoma_Island,_Lake_Malawi_0525.jpg",
-    "w": 1200,
-    "h": 798,
+    "f": "Freetown-aerialview.jpg",
+    "w": 2048,
+    "h": 1536,
     "lic": "CC BY 2.0",
-    "art": "fffriendly",
-    "desc": "Likoma Island, Lake Malawidsc_0525.jpg"
+    "art": "David Hond",
+    "desc": "Aerial view of Freetown, Sierra Leone, a helicopter expedition to Lungii airport, over the Freetown Harbour."
    },
    {
-    "f": "Cleaning_dishes_(Lake_Malawi).jpg",
-    "w": 4351,
-    "h": 3264,
+    "f": "Freetown_Welcome_Sign.jpg",
+    "w": 2398,
+    "h": 1444,
     "lic": "CC BY-SA 4.0",
-    "art": "Hans Hillewaert",
-    "desc": "Cleaning plates at Lake Malawi, Malawi"
+    "art": "Quentin Melson",
+    "desc": "Freetown Welcome Sign"
    },
    {
-    "f": "Shore_at_malawi_lake.jpg",
-    "w": 3072,
-    "h": 2048,
+    "f": "Fort_Thornton_-_Freetown_-_Sierra_Leone.jpg",
+    "w": 1724,
+    "h": 1212,
     "lic": "CC BY-SA 2.0",
-    "art": "i_pinz",
-    "desc": "Shore of Lake Malawishore at malawi lake"
+    "art": "Brian Harrington Spier",
+    "desc": "Postcard of Fort Thornton, Freetown, Sierra Leone"
    },
    {
-    "f": "Lake_Malawi_National_Park-109869.jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY-SA 3.0 igo",
-    "art": "Lazare Eloundou Assomo",
-    "desc": "Lake Malawi National Park (Malawi)"
+    "f": "Freetown,_PEI_(14179337127).jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY 2.0",
+    "art": "Larry from Charlottetown, PEI, Canada",
+    "desc": "June 3, 2014"
    },
    {
-    "f": "Lake_Malawi_National_Park-109871.jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY-SA 3.0 igo",
-    "art": "Lazare Eloundou Assomo",
-    "desc": "Lake Malawi National Park (Malawi)"
+    "f": "Freetown,_PEI_(7916547026).jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY 2.0",
+    "art": "Larry from Charlottetown, PEI, Canada",
+    "desc": "September 2, 2012. Confederation Trail"
    },
    {
-    "f": "Sunset_at_Cape_McLear,_Malawi_(2498456845).jpg",
-    "w": 3008,
-    "h": 2000,
-    "lic": "CC BY-SA 2.0",
-    "art": "Joachim Huber from Switzerland",
-    "desc": "Sunset at Cape McLear, Malawi."
+    "f": "Freetown,_PEI_(18980054263).jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY 2.0",
+    "art": "Larry from Charlottetown, PEI, Canada",
+    "desc": "July 10, 2015. Confederation Trail"
    },
    {
-    "f": "Shores_of_Lake_Malawi.jpg",
-    "w": 1080,
-    "h": 1080,
-    "lic": "CC BY-SA 4.0",
-    "art": "Marius Brand",
-    "desc": "This is an image of \"African people at work\" from"
+    "f": "Freetown,_PEI_(8730120980).jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY 2.0",
+    "art": "Larry from Charlottetown, PEI, Canada",
+    "desc": "May 11, 2013"
    },
    {
-    "f": "Mwaya_Beach,_Malawi.jpg",
-    "w": 994,
-    "h": 694,
-    "lic": "CC BY-SA 3.0",
-    "art": "JackyR",
-    "desc": "Ablutions in Lake Malawi at Mwaya Beach, between Nkhata Bay and Nkhotakota, Malawi. The children were bathing, the women washing clothes or pots - and insisted "
+    "f": "Freetown,_PEI_(48655593293).jpg",
+    "w": 1800,
+    "h": 1200,
+    "lic": "CC BY 2.0",
+    "art": "Larry from Charlottetown, PEI, Canada",
+    "desc": "August 31, 2019"
    },
    {
-    "f": "Sunset_at_Cape_McLear,_Malawi_(2498453923).jpg",
-    "w": 3008,
-    "h": 2000,
-    "lic": "CC BY-SA 2.0",
-    "art": "Joachim Huber from Switzerland",
-    "desc": "Sunset at Cape McLear, Malawi."
+    "f": "Freetown,_PEI_(28546033918).jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY 2.0",
+    "art": "Larry from Charlottetown, PEI, Canada",
+    "desc": "May 28, 2018. Confederation Trail"
+   },
+   {
+    "f": "Freetown,_PEI_(47969393256).jpg",
+    "w": 1800,
+    "h": 1200,
+    "lic": "CC BY 2.0",
+    "art": "Larry from Charlottetown, PEI, Canada",
+    "desc": "May 30, 2019. Confederation Trail"
    }
   ]
  },
- "chamboa-2": {
-  "q": "Cape Maclear",
+ "cassavaleaf-2": {
+  "q": "Sierra Leone beach",
   "c": [
    {
-    "f": "Otter_Point,_Cape_Maclear_(Malawi).jpg",
-    "w": 1365,
-    "h": 1024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Hans Hillewaert",
-    "desc": "View on Otter Point at Lake Malawi National Park. Cape Maclear, Malawi."
-   },
-   {
-    "f": "Lake_Malawi_-_Cape_Maclear_-_Thumbi_Island_Sunset.jpg",
-    "w": 900,
-    "h": 603,
-    "lic": "CC0",
-    "art": "",
-    "desc": ""
-   },
-   {
-    "f": "Cape_McLear,_Malawi_(2498445835).jpg",
-    "w": 3008,
-    "h": 2000,
-    "lic": "CC BY-SA 2.0",
-    "art": "Joachim Huber from Switzerland",
-    "desc": "Cape McLear, Malawi"
-   },
-   {
-    "f": "Morning_fish_guys_@_cape_maclear.jpg",
-    "w": 4608,
-    "h": 2592,
-    "lic": "CC BY-SA 4.0",
-    "art": "GAGAN P V",
-    "desc": "This is an image of \"African people at work\" from"
-   },
-   {
-    "f": "Cape_McLear,_Malawi_(2499271326).jpg",
-    "w": 3008,
-    "h": 2000,
-    "lic": "CC BY-SA 2.0",
-    "art": "Joachim Huber from Switzerland",
-    "desc": "Cape McLear, Malawi"
-   },
-   {
-    "f": "Fish_Eagle,_Cape_McLear,_Malawi_(2499267744).jpg",
-    "w": 3008,
-    "h": 2000,
-    "lic": "CC BY-SA 2.0",
-    "art": "Joachim Huber from Switzerland",
-    "desc": "Fish Eagle, Cape McLear, Malawi"
-   },
-   {
-    "f": "Cape_McLear,_Malawi_(2498443819).jpg",
-    "w": 3008,
-    "h": 2000,
-    "lic": "CC BY-SA 2.0",
-    "art": "Joachim Huber from Switzerland",
-    "desc": "Cape McLear, Malawi"
-   },
-   {
-    "f": "Sunset_at_Cape_McLear,_Malawi_(2498458083).jpg",
-    "w": 3008,
-    "h": 2000,
-    "lic": "CC BY-SA 2.0",
-    "art": "Joachim Huber from Switzerland",
-    "desc": "Sunset at Cape McLear, Malawi"
-   },
-   {
-    "f": "Sunset_at_Cape_Macclear_(Malawi).jpg",
-    "w": 1365,
-    "h": 1024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Hans Hillewaert",
-    "desc": "Sun setting over Lake Malawi at Cape Macclear, Malawi."
-   },
-   {
-    "f": "Cape_McLear,_Malawi_(2499273862).jpg",
-    "w": 3008,
-    "h": 2000,
-    "lic": "CC BY-SA 2.0",
-    "art": "Joachim Huber from Switzerland",
-    "desc": "Cape McLear, Malawi"
-   },
-   {
-    "f": "War_Memorial,_Maclear,_Eastern_Cape._1914-1918_and_1939-1945._01.jpg",
-    "w": 4608,
-    "h": 3072,
-    "lic": "CC BY-SA 3.0",
-    "art": "A3alb",
-    "desc": "Maclear, Eastern Cape."
-   },
-   {
-    "f": "War_Memorial,_Maclear,_Eastern_Cape._1914-1918_and_1939-1945._03.jpg",
-    "w": 2521,
-    "h": 1891,
-    "lic": "CC BY-SA 3.0",
-    "art": "A3alb",
-    "desc": "Maclear, Eastern Cape."
-   }
-  ]
- },
- "chamboa-3": {
-  "q": "Nsima Malawi",
-  "c": [
-   {
-    "f": "Nsima_-_on_a_plate_-_Malawi_-_Jan_2018_.jpg",
-    "w": 831,
-    "h": 1108,
-    "lic": "CC BY 3.0",
-    "art": "nesnad",
-    "desc": "Nsima"
-   },
-   {
-    "f": "Friends_at_Chikondi_Malawi_eating_nsima,_ndiwo_and_masamba.jpg",
-    "w": 4284,
-    "h": 3022,
-    "lic": "CC BY-SA 2.0",
-    "art": "Lars Plougmann",
-    "desc": "Friends at Chikondi Malawi eating nsima, ndiwo and masamba."
-   },
-   {
-    "f": "Flickr_-_ggallice_-_Nsima_^_chambo.jpg",
-    "w": 3294,
-    "h": 2196,
-    "lic": "CC BY 2.0",
-    "art": "Geoff Gallice from Gainesville, FL, USA",
-    "desc": "at Silver Spoon, Lilongwe, Malawi"
-   },
-   {
-    "f": "Girl_with_nsima.jpg",
-    "w": 837,
-    "h": 1167,
-    "lic": "Public domain",
-    "art": "User:Worldcamp",
-    "desc": "Girl with nsimaTaken in January 06' at Kuchipala Primary School near Lilongwe, Malawi."
-   },
-   {
-    "f": "Nsima.JPG",
+    "f": "Beach_in_Freetown,_Sierra_Leone_(14176784751).jpg",
     "w": 4000,
     "h": 2248,
-    "lic": "CC BY-SA 4.0",
-    "art": "Vicmwafu",
-    "desc": "This is an image of food from"
-   },
-   {
-    "f": "Flickr_-_ggallice_-_Eating_nsima.jpg",
-    "w": 2993,
-    "h": 1995,
     "lic": "CC BY 2.0",
-    "art": "Geoff Gallice from Gainesville, FL, USA",
-    "desc": "at Silver Spoon, Lilongwe, Malawi"
+    "art": "Erik Cleves Kristensen",
+    "desc": "Beach in Freetown, Sierra Leone. Lion Mountains/Freetown Peninsula in the background."
    },
    {
-    "f": "MacDonald_2.jpg",
-    "w": 5184,
+    "f": "Fishermen_pulling_their_net_at_the_beach_Sierra_Leone.jpg",
+    "w": 1080,
+    "h": 607,
+    "lic": "CC0",
+    "art": "ODC-SIERRA-LEONE",
+    "desc": "fishermen pulling their net at the beach Sierra Leone"
+   },
+   {
+    "f": "Flickr_-_stringer_bel_-_Sunset_at_River_No._2_Village_Beach,_Sierra_Leone_(1).jpg",
+    "w": 1722,
+    "h": 1146,
+    "lic": "CC BY 2.0",
+    "art": "Annabel Symington",
+    "desc": "arguably the most beautiful beach in west Africa and just an hour's drive from Freetown."
+   },
+   {
+    "f": "Flickr_-_stringer_bel_-_River_No._2_Village_Beach,_Sierra_Leone_(2).jpg",
+    "w": 1722,
+    "h": 1146,
+    "lic": "CC BY 2.0",
+    "art": "Annabel Symington",
+    "desc": "arguably the most beautiful beach in west Africa and just an hour's drive from Freetown."
+   },
+   {
+    "f": "Flickr_-_stringer_bel_-_River_No._2_Village_Beach,_Sierra_Leone_(1).jpg",
+    "w": 1722,
+    "h": 1146,
+    "lic": "CC BY 2.0",
+    "art": "Annabel Symington",
+    "desc": "arguably the most beautiful beach in west Africa and just an hour's drive from Freetown."
+   },
+   {
+    "f": "Sierra_Leone_River_No_2_sunset.jpg",
+    "w": 1536,
+    "h": 2048,
+    "lic": "CC BY-SA 4.0",
+    "art": "Niroshan",
+    "desc": "Sierra Leone River No 2 Sunset."
+   },
+   {
+    "f": "Flickr_-_stringer_bel_-_River_No._2_Village_Beach,_Sierra_Leone_(3).jpg",
+    "w": 1722,
+    "h": 1146,
+    "lic": "CC BY 2.0",
+    "art": "Annabel Symington",
+    "desc": "arguably the most beautiful beach in west Africa and just an hour's drive from Freetown."
+   },
+   {
+    "f": "Zegenvisserij_in_Freetown,_Sierra_Leone,_-2_oktober_2010_a.jpg",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ghassan Mroue",
+    "desc": "地引網を引く人々。シエラレオネの首都フリータウンの西側にあるラムリー海岸にて。2010年10月上旬撮影。"
+   },
+   {
+    "f": "Flickr_-_stringer_bel_-_Sunset_at_River_No._2_Village_Beach,_Sierra_Leone.jpg",
+    "w": 1722,
+    "h": 1146,
+    "lic": "CC BY 2.0",
+    "art": "Annabel Symington",
+    "desc": "arguably the most beautiful beach in west Africa and just an hour's drive from Freetown."
+   },
+   {
+    "f": "Flickr_-_stringer_bel_-_River_No._2_Village_Beach,_Sierra_Leone.jpg",
+    "w": 1722,
+    "h": 1146,
+    "lic": "CC BY 2.0",
+    "art": "Annabel Symington",
+    "desc": "arguably the most beautiful beach in west Africa and just an hour's drive from Freetown."
+   },
+   {
+    "f": "Sierra_Leone_Freetown_1944_(3830631945).jpg",
+    "w": 960,
+    "h": 636,
+    "lic": "CC BY-SA 2.0",
+    "art": "Sludge G, 2009-08-17 21:20",
+    "desc": "Relaxation on the beach. Not sure who the superior types are....possibly RAMC officers or staff of the local Tropical Medicine laboratory whose headquarters was"
+   },
+   {
+    "f": "A_Canoe_At_The_River_Number_2_-_Sierra_Leone.JPG",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 3.0",
+    "art": "Hussein Kefel",
+    "desc": "A very beautiful natural resort in Sierra Leone. Freetown Peninsula. Lion Mountains in the background."
+   }
+  ]
+ },
+ "cassavaleaf-3": {
+  "q": "Cotton Tree Freetown",
+  "c": [
+   {
+    "f": "Cotton_Tree_(Sierra_Leone).jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 2.0 de",
+    "art": "Christian Trede",
+    "desc": "Cotton Tree, das Wahrzeichen von Freetown, Sierra Leone"
+   },
+   {
+    "f": "Cotton_tree_in_Freetown,_SL_-_Mapillary_(yIBZ74r6IsUFOaWtAPwhWw).jpg",
+    "w": 1882,
+    "h": 1284,
+    "lic": "CC BY-SA 4.0",
+    "art": "danbjoseph @ Mapillary.com",
+    "desc": "Cotton tree in Freetown, SL"
+   },
+   {
+    "f": "National_Museum_of_Sierra_Leone_at_Cotton_tree_in_Freetown_-_Mapillary_(Yp2BPDsT7TyNtrN6lZ4z9Q).jpg",
+    "w": 1764,
+    "h": 1370,
+    "lic": "CC BY-SA 4.0",
+    "art": "danbjoseph @ Mapillary.com",
+    "desc": "National Museum of Sierra Leone at Cotton tree in Freetown"
+   },
+   {
+    "f": "Freetown_Court_1984.jpg",
+    "w": 1936,
+    "h": 1344,
+    "lic": "CC BY-SA 2.0",
+    "art": "Brian Harrington Spier",
+    "desc": "The Supreme Court of Sierra Leone, in central Freetown with the famous Cotton Tree to the right."
+   },
+   {
+    "f": "1970_-_Cotton_Tree_Freetown_Salone.jpg",
+    "w": 1009,
+    "h": 826,
+    "lic": "CC BY-SA 4.0",
+    "art": "Batobureh",
+    "desc": "Photo was taken in October 1970."
+   },
+   {
+    "f": "Freetownstreet.jpg",
+    "w": 1296,
+    "h": 972,
+    "lic": "Public domain",
+    "art": "No machine-readable author provided. Aranae assumed (based on copyright claims).",
+    "desc": "Image of the streets of Freetown, Sierra Leone, showing the famous Cotton Tree in the distance. Photo was taken by me in 2005."
+   },
+   {
+    "f": "Cotton_Tree_with_stump_and_Sierra_Leonean_flag.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Smoking Tyre",
+    "desc": "Cotton Tree with stump and Sierra Leonean flag Freetown"
+   },
+   {
+    "f": "White_Silk_Cotton_Tree_at_Lalbaugh_Botanical_garden_Bangalore.jpg",
+    "w": 3072,
+    "h": 3980,
+    "lic": "CC BY-SA 4.0",
+    "art": "Emerald.168",
+    "desc": "It was a tourism trip where i captured this picture."
+   },
+   {
+    "f": "Cotton_Tree_Pier,_Cotton_Tree,_Queensland.jpg",
+    "w": 3942,
+    "h": 2958,
+    "lic": "CC BY-SA 4.0",
+    "art": "Chris Olszewski",
+    "desc": "Cotton Tree Pier, Cotton Tree, Queensland"
+   },
+   {
+    "f": "Cotton_Tree_Drive.jpg",
+    "w": 1200,
+    "h": 1600,
+    "lic": "CC BY-SA 2.5",
+    "art": "Baycrest",
+    "desc": "紅棉路 Cotton Tree Drive"
+   },
+   {
+    "f": "Cotton_Tree_Beach_in_Cotton_Tree,_Queensland_01.jpg",
+    "w": 3930,
+    "h": 2950,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kgbo",
+    "desc": "Cotton Tree Beach in Cotton Tree, Queensland"
+   },
+   {
+    "f": "Cotton_Tree_Drive_Flyover_towards_Tamar.jpg",
+    "w": 3920,
+    "h": 2940,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ceeseven",
+    "desc": "Cotton Tree Drive Flyover towards Tamar"
+   }
+  ]
+ },
+ "amiwo-0": {
+  "q": "Amiwo Benin",
+  "c": [
+   {
+    "f": "Un_plats_d'amiwo_au_poisson_au_benin.jpg",
+    "w": 4160,
+    "h": 2080,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adoscam",
+    "desc": "un plats d'amiwo au poisson au bénin"
+   },
+   {
+    "f": "Amiwô_accompagné_de_poisson_frit.jpg",
+    "w": 4608,
     "h": 3456,
     "lic": "CC BY-SA 4.0",
-    "art": "MacDonald Nyirenda",
-    "desc": "This is an image from"
+    "art": "Aimeabibis",
+    "desc": "Amiwô accompagné de poisson frit"
    },
    {
-    "f": "Local_Dish_Local_Restaurant.jpg",
-    "w": 5184,
+    "f": "Amiwô_accompagné_de_la_viande_de_poulet.jpg",
+    "w": 4608,
     "h": 3456,
     "lic": "CC BY-SA 4.0",
-    "art": "MacDonald Nyirenda",
-    "desc": "This is an image from"
+    "art": "Aimeabibis",
+    "desc": "Amiwô accompagné de la viande de poulet"
    },
    {
-    "f": "Nfutso_as_served.JPG",
+    "f": "Marmite_de_pâte_rouge_01.jpg",
+    "w": 960,
+    "h": 1280,
+    "lic": "CC0",
+    "art": "Leocyriaque",
+    "desc": "Marmite de pâte rouge"
+   }
+  ]
+ },
+ "amiwo-1": {
+  "q": "Ouidah",
+  "c": [
+   {
+    "f": "The_city_of_Ouidah.jpg",
+    "w": 8000,
+    "h": 5333,
+    "lic": "CC BY-SA 4.0",
+    "art": "DEGAN Gabin",
+    "desc": "entrance to the historic city of Ouidah"
+   },
+   {
+    "f": "Les_lieux_touristiques_de_Ouidah_01.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Saliousoft",
+    "desc": "Musée et place publique à Ouidah, ici le Fort français"
+   },
+   {
+    "f": "Entrée_de_la_cité_historique_de_Ouidah_01.jpg",
+    "w": 3840,
+    "h": 2160,
+    "lic": "CC0",
+    "art": "Ahouansouanna",
+    "desc": "Entrée de la cité historique de Ouidah en quittant cotonou"
+   },
+   {
+    "f": "Atelier_Wiki_loves_folklore_2024_à_Ouidah,_Bénin_01.jpg",
+    "w": 4080,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Aimeabibis",
+    "desc": "Atelier Wiki loves folklore 2024 à Ouidah, Bénin"
+   },
+   {
+    "f": "Pépit'Arts_à_la_célébration_du_Vodoun_Days_2024_a_Ouidah_au_Bénin.png",
+    "w": 4872,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Romario COFFI",
+    "desc": "Animation folklorique dans le cadre de vodoun days à Ouidah au Bénin"
+   },
+   {
+    "f": "Fresque_murale_à_Ouidah.jpg",
     "w": 3264,
     "h": 2448,
-    "lic": "CC BY-SA 4.0",
-    "art": "ConstanceThyanga2",
-    "desc": "This is an image of food from"
-   }
-  ]
- },
- "chakhchoukha-0": {
-  "q": "Chakhchoukha",
-  "c": [
-   {
-    "f": "Lyon_7e_-_Restaurant_Air_du_Pays_-_Chakhchoukha_Biskra_Poulet.jpg",
-    "w": 3013,
-    "h": 2962,
-    "lic": "CC BY-SA 4.0",
-    "art": "Sebleouf",
-    "desc": "Chakhchoukha Biskra Poulet (pâtes et poulet avec tomate, ail, coriandre et piment) ; servi au restaurant Air du Pays, rue de Marseille (Lyon 7e)."
-   },
-   {
-    "f": "Chakhchoukha9.JPG",
-    "w": 934,
-    "h": 783,
-    "lic": "CC BY-SA 3.0",
-    "art": "Xufanc",
-    "desc": "Chakhchoukha, Marqa just cooked"
-   },
-   {
-    "f": "Algerian_Chakhchoukha.jpg",
-    "w": 735,
-    "h": 909,
     "lic": "CC0",
-    "art": "Plwnt",
-    "desc": "Algerian Chakhchoukha"
+    "art": "Jack Djossou",
+    "desc": "Fresque murale à Ouidah"
    },
    {
-    "f": "Lyon_7e_-_Restaurant_Air_du_Pays_-_Chakhchoukha_Biskra_Agneau.jpg",
-    "w": 4128,
-    "h": 3096,
-    "lic": "CC0",
-    "art": "Romainbehar",
-    "desc": "Chakhchoukha Biskra Agneau (pâtes et agneau avec tomate, ail, coriandre et piment)."
-   },
-   {
-    "f": "Chakhchoukha.jpg",
-    "w": 1080,
-    "h": 715,
-    "lic": "CC BY-SA 4.0",
-    "art": "Slothtysloth",
-    "desc": "Chakhchoukha Biskria served with meat and merqa"
-   },
-   {
-    "f": "Lyon_7e_-_Restaurant_Air_du_Pays_-_Chakhchoukha_Msila_(sans_viande).jpg",
-    "w": 4128,
-    "h": 3096,
-    "lic": "CC0",
-    "art": "Romainbehar",
-    "desc": "Chakhchoukha Msila (sans viande)."
-   },
-   {
-    "f": "شخشوخة_بسكرية.jpg",
-    "w": 736,
-    "h": 981,
-    "lic": "CC0",
-    "art": "Plwnt",
-    "desc": "Algerian Chakhchoukha of Biskra"
-   },
-   {
-    "f": "شخشوخة_مسيلية.jpg",
-    "w": 3968,
-    "h": 2240,
-    "lic": "CC BY-SA 4.0",
-    "art": "Spotless Mind1988",
-    "desc": "الشخشوخة المسيلية هي أكلة تقليدية خاص بسكان مدينة المسيلة بالجزائر."
-   },
-   {
-    "f": "Chakhchoukha4.JPG",
-    "w": 1109,
-    "h": 938,
-    "lic": "CC BY-SA 3.0",
-    "art": "Xufanc",
-    "desc": "Chakhchoukha. Marqa already mixed with Rougag on a plate ready to eat"
-   },
-   {
-    "f": "Chakhchoukhah.jpg",
-    "w": 827,
-    "h": 711,
-    "lic": "CC BY-SA 4.0",
-    "art": "Slothtysloth",
-    "desc": "Algerian Chakhchoukha"
-   },
-   {
-    "f": "Chakhchoukha_Biskria.jpg",
-    "w": 960,
-    "h": 639,
-    "lic": "CC BY-SA 4.0",
-    "art": "Nassima1Nilsen",
-    "desc": "شخشوخه بسكريه بالرقاق والمرق من الخضار"
-   },
-   {
-    "f": "Green_shakshuka_from_Oren's_Hummus.jpg",
-    "w": 3000,
+    "f": "Ecran_géant_au_vodoundays_à_Ouidah_au_Bénin_17.png",
+    "w": 6000,
     "h": 4000,
-    "lic": "CC0",
-    "art": "Yaron Koren",
-    "desc": "Green shakshuka from the restaurant Oren's Hummus in San Francisco"
+    "lic": "CC BY-SA 4.0",
+    "art": "Romario COFFI",
+    "desc": "Animation folklorique dans le cadre de vodoun days à Ouidah au Bénin"
+   },
+   {
+    "f": "Groupe_Teriba_au_voudoundays_2024_à_Ouidah_au_Bénin.png",
+    "w": 3677,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Romario COFFI",
+    "desc": "Animation folklorique dans le cadre de vodoun days à Ouidah au Bénin"
+   },
+   {
+    "f": "Pépit'Arts_à_la_célébration_du_Vodoun_Days_2024_a_Ouidah_au_Bénin18.png",
+    "w": 4656,
+    "h": 3419,
+    "lic": "CC BY-SA 4.0",
+    "art": "Romario COFFI",
+    "desc": "Animation folklorique dans le cadre de vodoun days à Ouidah au Bénin"
+   },
+   {
+    "f": "Groupe_Teriba_au_Voudoun_Days_2024_à_Ouidah_au_Bénin.png",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Romario COFFI",
+    "desc": "Animation folklorique dans le cadre de vodoun days à Ouidah au Bénin"
+   },
+   {
+    "f": "Pépit'Arts_à_la_célébration_du_Vodoun_Days_2024_a_Ouidah_au_Bénin1.png",
+    "w": 3993,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Romario COFFI",
+    "desc": "Animation folklorique dans le cadre de vodoun days à Ouidah au Bénin"
+   },
+   {
+    "f": "Jah_baba_à_la_célébration_du_Vodun_Days_2024_à_Ouidah.7.png",
+    "w": 3976,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Romario COFFI",
+    "desc": "Animation folklorique dans le cadre de vodoun days à Ouidah au Bénin"
    }
   ]
  },
- "chakhchoukha-1": {
-  "q": "Constantine Algeria bridge",
+ "amiwo-2": {
+  "q": "Ganvie",
   "c": [
    {
-    "f": "Pont_El_Kantara_(Constantine).jpg",
-    "w": 2568,
-    "h": 1712,
-    "lic": "CC BY 4.0",
-    "art": "Bernard Gagnon",
-    "desc": "El Kantara Bridge seen from Mellah Slimane Bridge, Constantine, Algeria"
-   },
-   {
-    "f": "Pont_des_Chutes_(Constantine)_05.jpg",
-    "w": 3864,
-    "h": 2576,
-    "lic": "CC BY 4.0",
-    "art": "Bernard Gagnon",
-    "desc": "Falls Bridge, Constantine, Algeria"
-   },
-   {
-    "f": "Constantine,_Algeria,_ca._1899.jpg",
-    "w": 3235,
-    "h": 2336,
-    "lic": "Public domain",
-    "art": "Detroit Publishing Co.",
-    "desc": "\"With great bridge, Constantine, Algeria\""
-   },
-   {
-    "f": "Constantine_infrastructures_-_Bridges_3.jpg",
-    "w": 2048,
-    "h": 1362,
+    "f": "Pirogue_à_voile_ou_pirogue_à_balancier_de_type_béninois_sur_le_fleuve_de_Ganvié_05.jpg",
+    "w": 4402,
+    "h": 3300,
     "lic": "CC BY-SA 4.0",
-    "art": "Abdellah zou",
-    "desc": "Constantine infrastructures - Bridges"
+    "art": "Adoscam",
+    "desc": "Sailing pirogue or outrigger pirogue of the Beninese type on the Ganvié River in Benin"
    },
    {
-    "f": "Constantine,_Algeria,_Bridge-10.jpg",
-    "w": 800,
-    "h": 564,
-    "lic": "CC BY-SA 2.0",
-    "art": "Yves Jalabert",
-    "desc": "Constantine, Algeria, Bridge"
-   },
-   {
-    "f": "Constantine,_Algeria,_Bridge-11.jpg",
-    "w": 800,
-    "h": 540,
-    "lic": "CC BY-SA 2.0",
-    "art": "Yves Jalabert",
-    "desc": "Constantine, Algeria, Bridge"
-   },
-   {
-    "f": "Pont_des_Chutes_(Constantine)_04.jpg",
-    "w": 3439,
-    "h": 2178,
-    "lic": "CC BY 4.0",
-    "art": "Bernard Gagnon",
-    "desc": "Falls Bridge, Constantine, Algeria"
-   },
-   {
-    "f": "Pont_des_Chutes_(Constantine)_03.jpg",
-    "w": 4032,
-    "h": 2688,
-    "lic": "CC BY 4.0",
-    "art": "Bernard Gagnon",
-    "desc": "Falls Bridge, Constantine, Algeria"
-   },
-   {
-    "f": "Pont_des_Chutes_(Constantine)_02.jpg",
-    "w": 3545,
-    "h": 2205,
-    "lic": "CC BY 4.0",
-    "art": "Bernard Gagnon",
-    "desc": "Falls Bridge, Constantine, Algeria"
-   },
-   {
-    "f": "Constantine,_Pont_El_Kantara,_Algeria.jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY-SA 2.0",
-    "art": "Alaa Benz",
-    "desc": "Constantine, Pont El Kantara, Algeria"
-   },
-   {
-    "f": "El_kantara_09830004.jpg",
-    "w": 1024,
-    "h": 1488,
+    "f": "Benin_village_on_water_Ganvié.jpg",
+    "w": 2448,
+    "h": 1244,
     "lic": "CC BY-SA 4.0",
-    "art": "G.Garitan",
-    "desc": "lors d'une reportage vers 1930."
+    "art": "Dr. Ondřej Havelka (cestovatel)",
+    "desc": "Benin village on water Ganvié"
    },
    {
-    "f": "El_kantara_09830003.jpg",
-    "w": 1024,
-    "h": 1492,
+    "f": "The_village_of_Ganvié_on_Lake_Nokoué.jpg",
+    "w": 3169,
+    "h": 1668,
     "lic": "CC BY-SA 4.0",
-    "art": "G.Garitan",
-    "desc": "lors d'une reportage vers 1930."
+    "art": "Dr. Ondřej Havelka (cestovatel)",
+    "desc": "The village of Ganvié on Lake Nokoué"
+   },
+   {
+    "f": "Ganvie2.jpg",
+    "w": 2000,
+    "h": 1334,
+    "lic": "CC BY-SA 3.0",
+    "art": "Manu25 at French Wikipedia",
+    "desc": "fr:Ganvié (la Venise africaine) fr:Bénin en novembre 2008 par BRUNNER Emmanuel (manu25)"
+   },
+   {
+    "f": "Fon_people,_Benin,_West_Africa.jpg",
+    "w": 1494,
+    "h": 839,
+    "lic": "CC BY 4.0",
+    "art": "Dr. Ondřej Havelka (cestovatel)",
+    "desc": "Fon boy, Ganvié, Benin, Africa"
+   },
+   {
+    "f": "Vendeuse_de_tomates_à_Ganvié.jpg",
+    "w": 9216,
+    "h": 6912,
+    "lic": "CC BY-SA 4.0",
+    "art": "Saliousoft",
+    "desc": "Vendeuse de tomates à Ganvié"
+   },
+   {
+    "f": "Allée_ou_rue_des_amoureux_à_Ganvié.jpg",
+    "w": 9216,
+    "h": 6912,
+    "lic": "CC BY-SA 4.0",
+    "art": "Saliousoft",
+    "desc": "Allée des amoureux à Ganvié: c'est un lieu romantique de rencontre de jeunes amoureux"
+   },
+   {
+    "f": "A_Beninese_woman_paddles_to_a_nearby_market.jpg",
+    "w": 2500,
+    "h": 1220,
+    "lic": "CC BY 4.0",
+    "art": "Dr. Ondřej Havelka (cestovatel)",
+    "desc": "A Beninese woman paddles to a nearby market, Ganvié, Nokoué, Benin, West Africa"
+   },
+   {
+    "f": "Retour_de_l’école_en_pirogue_a_Ganvié.jpg",
+    "w": 2411,
+    "h": 1264,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bienvenue Tognon",
+    "desc": "dune case à une autre ou pour se rendre a l'école, il faut une pirogue. Ce village flottant dispose des rues aquatiques menant partout dans la cité. Reste à sav"
+   },
+   {
+    "f": "Jacinthe_d'eau_ou_Pontederia_crassipes_sur_le_fleuve_de_Ganvié_au_Bénin_28.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adoscam",
+    "desc": "Jacinthe d'eau ou Pontederia crassipes sur le fleuve de Ganvié au Bénin"
+   },
+   {
+    "f": "Jacinthe_d'eau_ou_Pontederia_crassipes_sur_le_fleuve_de_Ganvié_au_Bénin_16.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adoscam",
+    "desc": "Jacinthe d'eau ou Pontederia crassipes sur le fleuve de Ganvié au Bénin"
+   },
+   {
+    "f": "Elèves_en_pirogues_pour_l'école_à_Ganvié_au_Bénin.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adoscam",
+    "desc": "Elèves en pirogue pour l'école à Ganvié au Bénin."
    }
   ]
  },
- "chakhchoukha-2": {
-  "q": "Biskra oasis",
+ "amiwo-3": {
+  "q": "Cotonou market",
   "c": [
    {
-    "f": "Jan_Ciągliński_-_Biskra_(Oasis_with_Palm_Trees)_-_MNK_II-b-411_-_National_Museum_Kraków.jpg",
+    "f": "Autoroute_sous_la_passerelle_du_marché_dantokpa_à_Cotonou_Bénin.jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adoscam",
+    "desc": "Autoroute sous la passerelle du marché dantokpa à Cotonou Bénin"
+   },
+   {
+    "f": "Marché_Dantokpa_1.jpg",
     "w": 4000,
-    "h": 3074,
-    "lic": "Public domain",
-    "art": "Jan Ciągliński",
-    "desc": ""
-   },
-   {
-    "f": "Halimo_EL_KANTARA_-_Oasis_dans_la_Wilaya_de_Biskra_.Site_classé.jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY-SA 4.0",
-    "art": "Halimkadry",
-    "desc": "Link of the chain of stations of observations forming part of the ambitious project of the \" LIME of Numidie \" (AFRICAE FOSATUM) of the Roman army."
-   },
-   {
-    "f": "D461-_biskra._désert_et_oasis._-liv3-ch4.png",
-    "w": 1402,
-    "h": 1068,
-    "lic": "Public domain",
-    "art": "Élisée Reclus",
-    "desc": "biskra. désert et oasis"
-   },
-   {
-    "f": "D461-_biskra._désert_et_oasis._-liv3-ch4.jpg",
-    "w": 981,
-    "h": 748,
-    "lic": "Public domain",
-    "art": "Élisée Reclus",
-    "desc": "Version compactée pour liseuse du fichier PNG du même nom"
-   },
-   {
-    "f": "La_préparation_du_couscous_-_Oasis_de_Biskra,_Algérie.jpg",
-    "w": 2560,
-    "h": 1898,
-    "lic": "CC0",
-    "art": "Gervais-Courtellemont, Jules",
-    "desc": "La préparation du couscous - Oasis de Biskra, Algérie"
-   },
-   {
-    "f": "PSM_V52_D600_The_oasis_at_biskra.jpg",
-    "w": 1838,
-    "h": 2547,
-    "lic": "Public domain",
-    "art": "Unknown authorUnknown author",
-    "desc": "The oasis at Biskra"
-   },
-   {
-    "f": "Flussoase_bei_Biskra_(Peter_Ungar).jpg",
-    "w": 4511,
-    "h": 3008,
-    "lic": "CC BY-SA 3.0",
-    "art": "Dr. Peter Ungar",
-    "desc": "In Schichtkalken der südlichen Atlas-Abdachung eingesenkte Flussoase bei Biskra (Algerien). Das Bild diente zur Abnahme des in der Frankfurter 5. Klasse verwend"
-   },
-   {
-    "f": "Oasis_biskra.jpg",
-    "w": 3968,
-    "h": 2976,
-    "lic": "CC BY-SA 4.0",
-    "art": "Yassamine ouali",
-    "desc": ""
-   },
-   {
-    "f": "Neurdein_Phot._Environs_de_Biskra,_établissement_thermal_de_la_fontaine_chaude,_carte_postale_vers_1900._Sydney,_collection_DORA_(reproduced_in_'BISKRA_SORTILÈGES_D’UNE_OASIS'_by_Roger_Benjamin).jpg",
-    "w": 2818,
-    "h": 2066,
-    "lic": "Public domain",
-    "art": "Neurdein Phot.",
-    "desc": "Neurdein Phot. Environs de Biskra, établissement thermal de la fontaine chaude, carte postale vers 1900. Sydney, collection DORA (reproduced in 'BISKRA SORTILÈG"
-   },
-   {
-    "f": "ETH-BIB-Alt_Biskra,_Oasenweg-Dia_247-03761.tif",
-    "w": 3417,
-    "h": 2796,
-    "lic": "CC BY-SA 4.0",
-    "art": "Leo Wehrli",
-    "desc": "Kolorierung des Dias durch Margrit Wehrli-Frey"
-   },
-   {
-    "f": "The_oases_of_Biskra_and_Sidi_Okba._The_desert.jpg",
-    "w": 1500,
-    "h": 1288,
-    "lic": "Public domain",
-    "art": "William Vaughn Tupper Flickr uploader BPL",
-    "desc": "BPLDC no.: 08_04_000336 Page Title: The oases of Biskra and Sidi Okba. The desert Collection: Tupper Scrapbooks Collection Album: Volume 1: Algeria. Call no.: 4"
-   },
-   {
-    "f": "Antoine_Alary,_Ouled-Naïls_aux_bains,_Biskra,_vers_1860,_tirage_sur_papier_albuminé._Paris,_collection_Serge_Kakou.jpg",
-    "w": 2303,
-    "h": 1692,
-    "lic": "Public domain",
-    "art": "Antoine Alary, vers 1860, tirage sur papier albuminé. Paris, collection Serge Ka",
-    "desc": "Antoine Alary, Ouled-Naïls aux bains, Biskra, vers 1860, tirage sur papier albuminé. Paris, collection Serge Kakou"
-   }
-  ]
- },
- "chakhchoukha-3": {
-  "q": "Algerian couscous",
-  "c": [
-   {
-    "f": "Algerian_couscous_from_Kabylia.jpg",
-    "w": 827,
-    "h": 1022,
-    "lic": "CC BY-SA 4.0",
-    "art": "Slothtysloth",
-    "desc": "Algerian couscous from Kabylia"
-   },
-   {
-    "f": "Liat_Portal_for_Foodie_Disorder_-_Algerian_Couscous_with_Vegetables.jpg",
-    "w": 2448,
-    "h": 3264,
-    "lic": "CC BY-SA 4.0",
-    "art": "HaJunkiyada",
-    "desc": "High-quality photograph by Liat Portal showing a homemade plate of Algerian couscous served with cooked carrots, pumpkin, zucchini, chickpeas, and aromatic brot"
-   },
-   {
-    "f": "Liat_Portal_for_Foodie_Disorder_-_Algerian_couscous_with_seasonal_vegetables.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "HaJunkiyada",
-    "desc": "High-quality photograph by Liat Portal showing a bowl of traditional Algerian couscous prepared with squash, pumpkin, potatoes, turnip, sweet potato, chickpeas,"
-   },
-   {
-    "f": "Liat_Portal_for_Foodie_Disorder_-_Algerian_couscous_with_vegetable_soup_and_chicken.jpg",
-    "w": 2448,
-    "h": 3264,
-    "lic": "CC BY-SA 4.0",
-    "art": "HaJunkiyada",
-    "desc": "High-quality photograph by Liat Portal showing traditional Algerian couscous topped with a vegetable soup made of pumpkin, sweet potatoes, carrots, and green zu"
-   },
-   {
-    "f": "Liat_Portal_for_Foodie_Disorder_-_Algerian_dairy_couscous_with_fava_beans_and_turnip.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "HaJunkiyada",
-    "desc": "High-quality photograph by Liat Portal showing a homemade Algerian dairy couscous dish cooked by Liat Portal, made from fine couscous grains mixed with fresh gr"
-   },
-   {
-    "f": "Femme_arabe_portant_le_couscous,_ND_Phot_91a.jpg",
-    "w": 1843,
-    "h": 2844,
-    "lic": "Public domain",
-    "art": "",
-    "desc": "Algerian woman carrying a bowl with couscous"
-   },
-   {
-    "f": "Liat_Portal_for_Foodie_Disorder_-_Couscous_(Prepared).jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "HaJunkiyada",
-    "desc": "High-quality photograph by Liat Portal showing freshly prepared couscous made by the author, photographed before soup was added. This image documents couscous a"
-   },
-   {
-    "f": "Couscous-1.jpg",
-    "w": 2772,
-    "h": 1914,
-    "lic": "CC BY-SA 3.0",
-    "art": "Rainer Zenz",
-    "desc": "Couscous with vegetables and chickpeas."
-   },
-   {
-    "f": "Couscous_Blidéen.png",
-    "w": 1276,
-    "h": 950,
-    "lic": "CC BY-SA 4.0",
-    "art": "Photo : D. R.",
-    "desc": "Couscous El Hamama : Le plat Blidéen résistant"
-   },
-   {
-    "f": "Couscous_(Algérie,_lieu_exact_non_précisé).jpg",
-    "w": 2448,
-    "h": 3264,
-    "lic": "CC BY-SA 4.0",
-    "art": "Yasmine ziat",
-    "desc": "This is an image from"
-   },
-   {
-    "f": "Liat_Portal_for_Foodie_Disorder_-_Algerian_dairy_couscous_with_turnips_and_fava_beans.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "HaJunkiyada",
-    "desc": "High-quality photograph by Liat Portal showing Algerian dairy couscous prepared by her with butter, turnips, and fresh fava beans, served in a white bowl on a d"
-   },
-   {
-    "f": "Moroccan_cuscus,_from_Casablanca,_September_2018.jpg",
-    "w": 1080,
-    "h": 1191,
-    "lic": "CC BY-SA 4.0",
-    "art": "Lmmima",
-    "desc": "An overhead view of a communal platter of homemade Moroccan cuscus (كسكس), with chunks of squash (a species similar to kabocha cultivated in Morocco), zucchini "
-   }
-  ]
- },
- "fufu-0": {
-  "q": "Togo fufu",
-  "c": [
-   {
-    "f": "Fufu_(Lomé,_Togo).jpg",
-    "w": 1089,
-    "h": 809,
-    "lic": "CC BY-SA 4.0",
-    "art": "SebEsteban",
-    "desc": "This is an image from"
-   },
-   {
-    "f": "Pâte_d'ignames_(Fufu)_18.jpg",
-    "w": 4064,
-    "h": 3048,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ubkoumbogny",
-    "desc": "This is an image with the theme \"Farm to Plate\" from:"
-   },
-   {
-    "f": "Pâte_d'ignames_(Fufu)_01.jpg",
-    "w": 3048,
-    "h": 4064,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ubkoumbogny",
-    "desc": "This is an image with the theme \"Farm to Plate\" from:"
-   },
-   {
-    "f": "Pâte_d'ignames_(Fufu)_10.jpg",
-    "w": 4064,
-    "h": 3048,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ubkoumbogny",
-    "desc": "This is an image with the theme \"Farm to Plate\" from:"
-   },
-   {
-    "f": "Pâte_d'ignames_(Fufu)_27.jpg",
-    "w": 3048,
-    "h": 4064,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ubkoumbogny",
-    "desc": "This is an image with the theme \"Farm to Plate\" from:"
-   },
-   {
-    "f": "Pâte_d'ignames_(Fufu)_04.jpg",
-    "w": 3048,
-    "h": 4064,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ubkoumbogny",
-    "desc": "This is an image with the theme \"Farm to Plate\" from:"
-   },
-   {
-    "f": "Pâte_d'ignames_(Fufu)_11.jpg",
-    "w": 4064,
-    "h": 3048,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ubkoumbogny",
-    "desc": "This is an image with the theme \"Farm to Plate\" from:"
-   },
-   {
-    "f": "Pâte_d'ignames_(Fufu)_20.jpg",
-    "w": 4064,
-    "h": 3048,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ubkoumbogny",
-    "desc": "This is an image with the theme \"Farm to Plate\" from:"
-   },
-   {
-    "f": "Pâte_d'ignames_(Fufu)_03.jpg",
-    "w": 3048,
-    "h": 4064,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ubkoumbogny",
-    "desc": "This is an image with the theme \"Farm to Plate\" from:"
-   },
-   {
-    "f": "Pâte_d'ignames_(Fufu)_09.jpg",
-    "w": 4064,
-    "h": 3048,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ubkoumbogny",
-    "desc": "This is an image with the theme \"Farm to Plate\" from:"
-   },
-   {
-    "f": "Pâte_d'ignames_(Fufu)_24.jpg",
-    "w": 4064,
-    "h": 3048,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ubkoumbogny",
-    "desc": "This is an image with the theme \"Farm to Plate\" from:"
-   },
-   {
-    "f": "Pâte_d'ignames_(Fufu)_25.jpg",
-    "w": 4064,
-    "h": 3048,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ubkoumbogny",
-    "desc": "This is an image with the theme \"Farm to Plate\" from:"
-   }
-  ]
- },
- "fufu-1": {
-  "q": "Lomé",
-  "c": [
-   {
-    "f": "Lome_Togo_Beach_Road.jpg",
-    "w": 6016,
-    "h": 4000,
+    "h": 3000,
     "lic": "CC BY 4.0",
-    "art": "Philip Nalangan",
-    "desc": "The road next to Lome Beach in Togo"
+    "art": "Alacoolwiki",
+    "desc": "Abords du marché Dantokpa à Cotonou"
    },
    {
-    "f": "Lome_Beach_Togo_2.jpg",
-    "w": 6016,
-    "h": 4000,
-    "lic": "CC BY 4.0",
-    "art": "Philip Nalangan",
-    "desc": "This image was uploaded as part of Wiki Loves Earth 2024."
-   },
-   {
-    "f": "Lome_Beach_Togo_1.jpg",
-    "w": 6016,
-    "h": 4000,
-    "lic": "CC BY 4.0",
-    "art": "Philip Nalangan",
-    "desc": "This image was uploaded as part of Wiki Loves Earth 2024."
-   },
-   {
-    "f": "Togo-coast-train_Lomé_1905-14.jpg",
-    "w": 2550,
-    "h": 1850,
-    "lic": "Public domain",
-    "art": "Deutsche Kolonialgesellschaft (DKG)",
-    "desc": "togo-coast-train at the railway station Lome"
-   },
-   {
-    "f": "Centre_Hospitalier_Universitaire_de_Lomé_(CHU_Campus).jpg",
-    "w": 3072,
-    "h": 4080,
-    "lic": "CC BY-SA 4.0",
-    "art": "Akouete",
-    "desc": "Centre Hospitalier Universitaire de Lomé (CHU Campus)"
-   },
-   {
-    "f": "Togocel_Lomé_01.jpg",
-    "w": 2802,
-    "h": 1772,
-    "lic": "CC BY-SA 4.0",
-    "art": "Serieminou",
-    "desc": "Bureaux de Togocel à Lomé au Togo"
-   },
-   {
-    "f": "Photo_de_Maison_à_Kégué_(Lomé).jpg",
-    "w": 4064,
-    "h": 3048,
-    "lic": "CC BY-SA 4.0",
-    "art": "Essowoe",
-    "desc": "Il s'agit d'un construction situé à Kégué à Lomé au Togo̹̹̹̹̹̹̹̹̹̹̹̹̹"
-   },
-   {
-    "f": "Photos_de_Lomé_4.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Hermannkass",
-    "desc": "paysage de Lomé depuis Adidodogomé"
-   },
-   {
-    "f": "Marché_de_bè_(Lomé,Togo).jpg",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "Akouete",
-    "desc": "Marché de bè (Lomé,Togo)"
-   },
-   {
-    "f": "Marché_de_bè_(Lomé,Togo)_2.jpg",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "Akouete",
-    "desc": "Marché de bè (Lomé,Togo)"
-   },
-   {
-    "f": "Photos_de_Lomé_3.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Hermannkass",
-    "desc": "paysage de Lomé depuis Adidodogomé"
-   },
-   {
-    "f": "Photos_de_Lomé_2.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Hermannkass",
-    "desc": "paysage de Lomé depuis Adidodogomé"
-   }
-  ]
- },
- "fufu-2": {
-  "q": "Togo market",
-  "c": [
-   {
-    "f": "Akodessawa_Fetish_Market_2005.jpg",
-    "w": 1024,
-    "h": 683,
-    "lic": "CC BY-SA 4.0",
-    "art": "Alexander Sarlay",
-    "desc": "The Akodessawa Fetish Market in Lomé, Togo, West Africa is one of the biggest markets for voodoo paraphernalia."
-   },
-   {
-    "f": "Skulls_at_Akodessawa_Fetish_Market_2016.jpg",
-    "w": 1024,
-    "h": 683,
-    "lic": "CC BY-SA 4.0",
-    "art": "Alexander Sarlay",
-    "desc": "The Akodessawa Fetish Market in Lomé, Togo, West Africa is one of the biggest markets for voodoo paraphernalia."
-   },
-   {
-    "f": "Akodessawa_Fetish_Market_2008.jpg",
-    "w": 1024,
-    "h": 683,
-    "lic": "CC BY-SA 4.0",
-    "art": "Alexander Sarlay",
-    "desc": "The Akodessawa Fetish Market in Lomé, Togo, West Africa is one of the biggest markets for voodoo paraphernalia."
-   },
-   {
-    "f": "Akodessawa_Fetish_Market_2016.jpg",
-    "w": 1024,
-    "h": 683,
-    "lic": "CC BY-SA 4.0",
-    "art": "Alexander Sarlay",
-    "desc": "The Akodessawa Fetish Market in Lomé, Togo, West Africa is one of the biggest markets for voodoo paraphernalia."
-   },
-   {
-    "f": "Akodessawa_Fetish_Market_2016_Ausschnitt.jpg",
-    "w": 3115,
-    "h": 3115,
-    "lic": "CC BY-SA 4.0",
-    "art": "Alexander Sarlay",
-    "desc": "The Akodessawa Fetish Market in Lomé, Togo, West Africa is one of the biggest markets for voodoo paraphernalia."
-   },
-   {
-    "f": "Skulls_at_Akodessawa_Fetish_Market_2008.jpg",
-    "w": 1024,
-    "h": 683,
-    "lic": "CC BY-SA 4.0",
-    "art": "Alexander Sarlay",
-    "desc": "The Akodessawa Fetish Market in Lomé, Togo, West Africa is one of the biggest markets for voodoo paraphernalia."
-   },
-   {
-    "f": "Booth_at_Akodessawa_Fetish_Market_2016.jpg",
-    "w": 1024,
-    "h": 683,
-    "lic": "CC BY-SA 4.0",
-    "art": "Alexander Sarlay",
-    "desc": "The Akodessawa Fetish Market in Lomé, Togo, West Africa is one of the biggest markets for voodoo paraphernalia."
-   },
-   {
-    "f": "Booth_at_Akodessawa_Fetish_Market_2008.jpg",
-    "w": 1024,
-    "h": 683,
-    "lic": "CC BY-SA 4.0",
-    "art": "Alexander Sarlay",
-    "desc": "The Akodessawa Fetish Market in Lomé, Togo, West Africa is one of the biggest markets for voodoo paraphernalia."
-   },
-   {
-    "f": "Preparation_of_a_bat_at_Akodessawa_Fetish_Market_for_Voodoo_rituals.jpg",
-    "w": 1024,
-    "h": 683,
-    "lic": "CC BY-SA 4.0",
-    "art": "Alexander Sarlay",
-    "desc": "The Akodessawa Fetish Market in Lomé, Togo, West Africa is one of the biggest markets for voodoo paraphernalia."
-   },
-   {
-    "f": "Gingembre_au_Togo_03.jpg",
-    "w": 3120,
-    "h": 4160,
-    "lic": "CC BY-SA 4.0",
-    "art": "Bamouzou",
-    "desc": "Gingembre au Togo"
-   },
-   {
-    "f": "Market_Girls,_Togo.jpg",
-    "w": 861,
-    "h": 1312,
-    "lic": "CC BY-SA 4.0",
-    "art": "Laura Sanders",
-    "desc": "These girls sell small items in the market. They are returning home at the end of the day."
-   },
-   {
-    "f": "Marché_de_Totsi_au_Togo_09.jpg",
+    "f": "Vue_panoramique_marché_Dantokpa_au_Bénin.jpg",
     "w": 4160,
     "h": 3120,
     "lic": "CC BY-SA 4.0",
-    "art": "Bamouzou",
-    "desc": "Marché de Totsi au Togo"
-   }
-  ]
- },
- "fufu-3": {
-  "q": "Fufu pounding",
-  "c": [
-   {
-    "f": "Machine_for_pounding_Fufu.jpg",
-    "w": 5760,
-    "h": 3840,
-    "lic": "CC BY-SA 4.0",
-    "art": "Sasu photography",
-    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+    "art": "Adoscam",
+    "desc": "Vue panoramique marché au Dantokpa Bénin"
    },
    {
-    "f": "Fufu_Pounding_2.jpg",
-    "w": 2448,
+    "f": "Vue_panoramique_marché_Dantokpa_au_Bénin1.jpg",
+    "w": 4160,
+    "h": 3120,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adoscam",
+    "desc": "Vue panoramique marché Dantokpa au Bénin"
+   },
+   {
+    "f": "Marché_DANTOKPA.jpg",
+    "w": 4928,
     "h": 3264,
-    "lic": "CC BY-SA 4.0",
-    "art": "daSupremo",
-    "desc": "Fufu pounding"
-   },
-   {
-    "f": "Fufu_pounding_3.jpg",
-    "w": 2448,
-    "h": 3264,
-    "lic": "CC BY-SA 4.0",
-    "art": "daSupremo",
-    "desc": "pounding fufu"
-   },
-   {
-    "f": "Pounding_fufu_1.jpg",
-    "w": 2448,
-    "h": 3264,
-    "lic": "CC BY-SA 4.0",
-    "art": "daSupremo",
-    "desc": "Fufu pounding"
-   },
-   {
-    "f": "Pounding_of_fufu_̠_1.jpg",
-    "w": 6036,
-    "h": 4020,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kwameghana",
-    "desc": "This is an image with the theme \"Home + Habitat in Africa\" from:"
-   },
-   {
-    "f": "Pounding_fufu_2026.jpg",
-    "w": 3060,
-    "h": 4080,
-    "lic": "CC BY-SA 4.0",
-    "art": "Mzz afraw",
-    "desc": "A woman pounding fufu using the fufu mechanised machine 2026"
-   },
-   {
-    "f": "Pounding_Fufu_in_Ghana.jpg",
-    "w": 1200,
-    "h": 1600,
     "lic": "CC BY 2.0",
-    "art": "aripeskoe2",
-    "desc": "Pounding Fufu in Ghana"
+    "art": "jbdodane",
+    "desc": "Taken on 05 October 2013 in Benin around Ganvié freewheely.com: Cycling Africa beyond mountains and deserts until Cape Town"
    },
    {
-    "f": "A_Woman_Pounding_Fufu_in_Accra_Ghana.jpg",
-    "w": 1620,
-    "h": 1795,
+    "f": "Vendeur_de_draps_et_rideaux_le_long_du_boulevard_Saint-Michel_à_Cotonou_au_Bénin.jpg",
+    "w": 4608,
+    "h": 3456,
     "lic": "CC BY-SA 4.0",
-    "art": "Sheihu Salawatia",
-    "desc": "A Woman Pounding Fufu in Accra Ghana"
+    "art": "Saliousoft",
+    "desc": "vendeur de draps et rideaux le long du boulevard Saint-Michel à Cotonou au Bénin"
    },
    {
-    "f": "Pounding_of_fufu.jpg",
-    "w": 6034,
-    "h": 4012,
+    "f": "Sur_la_passerelle_du_marché_dantokpa_à_Cotonou_Bénin.jpg",
+    "w": 4877,
+    "h": 3251,
     "lic": "CC BY-SA 4.0",
-    "art": "Kwameghana",
-    "desc": "This is an image with the theme \"Home + Habitat in Africa\" from:"
+    "art": "Adoscam",
+    "desc": "Sur la passerelle du marché dantokpa à Cotonou Bénin"
    },
    {
-    "f": "Pounding_Fufu_in_a_Bowl.jpg",
-    "w": 3072,
-    "h": 4096,
+    "f": "Passerelle_du_marché_dantokpa_à_Cotonou_Bénin.jpg",
+    "w": 5472,
+    "h": 3648,
     "lic": "CC BY-SA 4.0",
-    "art": "Johnnybam",
-    "desc": "This is an image with the theme \"Rites and Rituals\" from:"
+    "art": "Adoscam",
+    "desc": "Passerelle du marché dantokpa à Cotonou Bénin"
    },
    {
-    "f": "Pounding_Fufu_in_Mortar.jpg",
-    "w": 3072,
-    "h": 4096,
+    "f": "VENDEUSE_DE_CONDIMENTS_SUR_LA_PASSERELLE_MARCHE_DANTOKPA-COTONOU_BENIN.jpg",
+    "w": 5472,
+    "h": 3648,
     "lic": "CC BY-SA 4.0",
-    "art": "Johnnybam",
-    "desc": "This is an image with the theme \"Rites and Rituals\" from:"
+    "art": "Adoscam",
+    "desc": "VENDEUSE DE CONDIMENTS SUR LA PASSERELLE MARCHE DANTOKPA-COTONOU BENIN"
    },
    {
-    "f": "Fufu_pestle_01.jpg",
-    "w": 2160,
-    "h": 3840,
+    "f": "Plaque_du_Commissariat_spécial_de_Dantokpa.jpg",
+    "w": 4608,
+    "h": 3456,
     "lic": "CC BY-SA 4.0",
-    "art": "Agoetee 123",
-    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+    "art": "Aimeabibis",
+    "desc": "Plaque du Commissariat spécial de Dantokpa"
+   },
+   {
+    "f": "Fish_market_of_Cotonou_Benin.jpg",
+    "w": 800,
+    "h": 600,
+    "lic": "CC BY-SA 2.0",
+    "art": "Theresa Carpenter from Cotonou, Benin",
+    "desc": "Fish market at the Port of Cotonou"
+   },
+   {
+    "f": "Marché_de_Dantokpa.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Philippe ABIODOUN",
+    "desc": "Dantokpa Market"
    }
   ]
  }
