@@ -1,14 +1,146 @@
 [
  {
-  "out": "img/hist/sinigang.jpg",
-  "f": "Manila,_Fort_Santiago,_Walled_city_of_Intramuros,_Philippines.jpg",
-  "lic": "CC BY 4.0",
-  "art": "Vyacheslav Argenberg"
+  "out": "img/muamba.jpg",
+  "f": "Chicken_moambe_with_French_fries_(14792587921).jpg",
+  "lic": "CC BY 2.0",
+  "art": "Fan Majie 範瑪姐"
  },
  {
-  "out": "img/hist/fishtacos.jpg",
-  "f": "Puerto_Ensenada.jpg",
+  "out": "img/hist/muamba.jpg",
+  "f": "Ilha_de_Luanda_01.JPG",
+  "lic": "CC BY-SA 3.0",
+  "art": "Fabio Vanin"
+ },
+ {
+  "out": "img/inl/muamba-1.jpg",
+  "f": "Luanda-SMiguelFort1.jpg",
   "lic": "CC BY 2.0",
-  "art": "cesar bojorquez from Tijuana, Mexico"
+  "art": "Erik Cleves Kristensen"
+ },
+ {
+  "out": "img/inl/muamba-2.jpg",
+  "f": "Feijão_com_óleo_de_palma.jpg",
+  "lic": "CC BY 3.0",
+  "art": "Adriao"
+ },
+ {
+  "out": "img/flags/ao.png",
+  "f": "Flag_of_Angola.svg",
+  "lic": "Public domain",
+  "art": "Original: Henrique de Carvalho Santos Vector: SKopp"
+ },
+ {
+  "out": "img/isombe.jpg",
+  "f": "ISOMBE.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Mutiganda"
+ },
+ {
+  "out": "img/hist/isombe.jpg",
+  "f": "Sunset_on_lake_Kivu.jpg",
+  "lic": "CC0",
+  "art": "NicyK20"
+ },
+ {
+  "out": "img/inl/isombe-1.jpg",
+  "f": "Green_Kigali.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Dushime rw"
+ },
+ {
+  "out": "img/inl/isombe-2.jpg",
+  "f": "Pounding_of_cassava_leaves_for_sombe_preparation.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "B722N"
+ },
+ {
+  "out": "img/flags/rw.png",
+  "f": "Flag_of_Rwanda.svg",
+  "lic": "Public domain",
+  "art": "Original: Unknown Vector: Zscout370"
+ },
+ {
+  "out": "img/ifisashi.jpg",
+  "f": "Ifisashi.jpg",
+  "lic": "CC BY 4.0",
+  "art": "LittleT889"
+ },
+ {
+  "out": "img/hist/ifisashi.jpg",
+  "f": "Mosi-oa-Tunya,_Livingstone_(20260519-P1075699).jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Matti Blume"
+ },
+ {
+  "out": "img/inl/ifisashi-1.jpg",
+  "f": "Dry_fish_market_(5145096403).jpg",
+  "lic": "CC BY 2.0",
+  "art": "SuSanA Secretariat"
+ },
+ {
+  "out": "img/inl/ifisashi-2.jpg",
+  "f": "Pumpkin_Leaves_or_Muboora.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Shark2025"
+ },
+ {
+  "out": "img/flags/zm.png",
+  "f": "Flag_of_Zambia.svg",
+  "lic": "Public domain",
+  "art": "Gabriel Ellison"
+ },
+ {
+  "out": "img/chakhchoukha.jpg",
+  "f": "Lyon_7e_-_Restaurant_Air_du_Pays_-_Chakhchoukha_Biskra_Agneau.jpg",
+  "lic": "CC0",
+  "art": "Romainbehar"
+ },
+ {
+  "out": "img/hist/chakhchoukha.jpg",
+  "f": "Pont_des_Chutes_(Constantine)_05.jpg",
+  "lic": "CC BY 4.0",
+  "art": "Bernard Gagnon"
+ },
+ {
+  "out": "img/inl/chakhchoukha-1.jpg",
+  "f": "Oasis_biskra.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Yassamine ouali"
+ },
+ {
+  "out": "img/inl/chakhchoukha-2.jpg",
+  "f": "La_préparation_du_couscous_-_Oasis_de_Biskra,_Algérie.jpg",
+  "lic": "CC0",
+  "art": "Gervais-Courtellemont, Jules"
+ },
+ {
+  "out": "img/fufu.jpg",
+  "f": "Pâte_d'ignames_(Fufu)_11.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Ubkoumbogny"
+ },
+ {
+  "out": "img/hist/fufu.jpg",
+  "f": "Lome_Beach_Togo_2.jpg",
+  "lic": "CC BY 4.0",
+  "art": "Philip Nalangan"
+ },
+ {
+  "out": "img/inl/fufu-1.jpg",
+  "f": "Marché_de_bè_(Lomé,Togo).jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Akouete"
+ },
+ {
+  "out": "img/inl/fufu-2.jpg",
+  "f": "Pounding_Fufu_in_Mortar.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Johnnybam"
+ },
+ {
+  "out": "img/flags/tg.png",
+  "f": "Flag_of_Togo.svg",
+  "lic": "Public domain",
+  "art": "See File history below for details."
  }
 ]
