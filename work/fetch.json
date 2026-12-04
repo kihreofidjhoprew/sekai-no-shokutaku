@@ -1,35 +1,5 @@
 [
  {
-  "out": "img/muamba.jpg",
-  "f": "Chicken_moambe_with_French_fries_(14792587921).jpg",
-  "lic": "CC BY 2.0",
-  "art": "Fan Majie 範瑪姐"
- },
- {
-  "out": "img/hist/muamba.jpg",
-  "f": "Ilha_de_Luanda_01.JPG",
-  "lic": "CC BY-SA 3.0",
-  "art": "Fabio Vanin"
- },
- {
-  "out": "img/inl/muamba-1.jpg",
-  "f": "Luanda-SMiguelFort1.jpg",
-  "lic": "CC BY 2.0",
-  "art": "Erik Cleves Kristensen"
- },
- {
-  "out": "img/inl/muamba-2.jpg",
-  "f": "Feijão_com_óleo_de_palma.jpg",
-  "lic": "CC BY 3.0",
-  "art": "Adriao"
- },
- {
-  "out": "img/flags/ao.png",
-  "f": "Flag_of_Angola.svg",
-  "lic": "Public domain",
-  "art": "Original: Henrique de Carvalho Santos Vector: SKopp"
- },
- {
   "out": "img/isombe.jpg",
   "f": "ISOMBE.jpg",
   "lic": "CC BY-SA 4.0",
@@ -114,33 +84,63 @@
   "art": "Gervais-Courtellemont, Jules"
  },
  {
-  "out": "img/fufu.jpg",
-  "f": "Pâte_d'ignames_(Fufu)_11.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Ubkoumbogny"
+  "out": "img/palmbutter.jpg",
+  "f": "A_prepared_dish_of_palm_butter_soup.jpg",
+  "lic": "CC0",
+  "art": "Foundation Digital Schools Liberia"
  },
  {
-  "out": "img/hist/fufu.jpg",
-  "f": "Lome_Beach_Togo_2.jpg",
-  "lic": "CC BY 4.0",
-  "art": "Philip Nalangan"
+  "out": "img/hist/palmbutter.jpg",
+  "f": "Monrovia,_Liberia_-_panoramio_(89)_(cropped).jpg",
+  "lic": "CC BY 3.0",
+  "art": "blk24ga"
  },
  {
-  "out": "img/inl/fufu-1.jpg",
-  "f": "Marché_de_bè_(Lomé,Togo).jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Akouete"
+  "out": "img/inl/palmbutter-1.jpg",
+  "f": "Beach_@_Grand_Bassa_County_Liberia,_Africa_-_panoramio.jpg",
+  "lic": "CC BY 3.0",
+  "art": "blk24ga"
  },
  {
-  "out": "img/inl/fufu-2.jpg",
-  "f": "Pounding_Fufu_in_Mortar.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Johnnybam"
+  "out": "img/inl/palmbutter-2.jpg",
+  "f": "Elaeis_guineensis_oil_palm_fruit_Portoviejo_Ecuador.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "Cayambe"
  },
  {
-  "out": "img/flags/tg.png",
-  "f": "Flag_of_Togo.svg",
+  "out": "img/flags/lr.png",
+  "f": "Flag_of_Liberia.svg",
   "lic": "Public domain",
-  "art": "See File history below for details."
+  "art": "Government of Liberia"
+ },
+ {
+  "out": "img/amiwo.jpg",
+  "f": "Amiwô_accompagné_de_la_viande_de_poulet.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Aimeabibis"
+ },
+ {
+  "out": "img/hist/amiwo.jpg",
+  "f": "The_village_of_Ganvié_on_Lake_Nokoué.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Dr. Ondřej Havelka (cestovatel)"
+ },
+ {
+  "out": "img/inl/amiwo-1.jpg",
+  "f": "Entrée_de_la_cité_historique_de_Ouidah_01.jpg",
+  "lic": "CC0",
+  "art": "Ahouansouanna"
+ },
+ {
+  "out": "img/inl/amiwo-2.jpg",
+  "f": "Vue_panoramique_marché_Dantokpa_au_Bénin.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Adoscam"
+ },
+ {
+  "out": "img/flags/bj.png",
+  "f": "Flag_of_Benin.svg",
+  "lic": "Public domain",
+  "art": "Drawn by User:SKopp, rewritten by User:Gabbe"
  }
 ]
