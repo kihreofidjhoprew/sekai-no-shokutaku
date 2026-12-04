@@ -1,1 +1,162 @@
-[{"f": "Manila,_Fort_Santiago,_Walled_city_of_Intramuros,_Philippines.jpg", "out": "img/hist/sinigang.jpg", "mode": "wide", "fx": 0.5, "fy": 0.5}, {"f": "Puerto_Ensenada.jpg", "out": "img/hist/fishtacos.jpg", "mode": "wide", "fx": 0.5, "fy": 0.5}]
+[
+ {
+  "f": "Chicken_moambe_with_French_fries_(14792587921).jpg",
+  "out": "img/muamba.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Ilha_de_Luanda_01.JPG",
+  "out": "img/hist/muamba.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Luanda-SMiguelFort1.jpg",
+  "out": "img/inl/muamba-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Feijão_com_óleo_de_palma.jpg",
+  "out": "img/inl/muamba-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Flag_of_Angola.svg",
+  "out": "img/flags/ao.png",
+  "mode": "flag"
+ },
+ {
+  "f": "ISOMBE.jpg",
+  "out": "img/isombe.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Sunset_on_lake_Kivu.jpg",
+  "out": "img/hist/isombe.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Green_Kigali.jpg",
+  "out": "img/inl/isombe-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Pounding_of_cassava_leaves_for_sombe_preparation.jpg",
+  "out": "img/inl/isombe-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Flag_of_Rwanda.svg",
+  "out": "img/flags/rw.png",
+  "mode": "flag"
+ },
+ {
+  "f": "Ifisashi.jpg",
+  "out": "img/ifisashi.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Mosi-oa-Tunya,_Livingstone_(20260519-P1075699).jpg",
+  "out": "img/hist/ifisashi.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Dry_fish_market_(5145096403).jpg",
+  "out": "img/inl/ifisashi-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Pumpkin_Leaves_or_Muboora.jpg",
+  "out": "img/inl/ifisashi-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Flag_of_Zambia.svg",
+  "out": "img/flags/zm.png",
+  "mode": "flag"
+ },
+ {
+  "f": "Lyon_7e_-_Restaurant_Air_du_Pays_-_Chakhchoukha_Biskra_Agneau.jpg",
+  "out": "img/chakhchoukha.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Pont_des_Chutes_(Constantine)_05.jpg",
+  "out": "img/hist/chakhchoukha.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Oasis_biskra.jpg",
+  "out": "img/inl/chakhchoukha-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "La_préparation_du_couscous_-_Oasis_de_Biskra,_Algérie.jpg",
+  "out": "img/inl/chakhchoukha-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Pâte_d'ignames_(Fufu)_11.jpg",
+  "out": "img/fufu.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Lome_Beach_Togo_2.jpg",
+  "out": "img/hist/fufu.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Marché_de_bè_(Lomé,Togo).jpg",
+  "out": "img/inl/fufu-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Pounding_Fufu_in_Mortar.jpg",
+  "out": "img/inl/fufu-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Flag_of_Togo.svg",
+  "out": "img/flags/tg.png",
+  "mode": "flag"
+ }
+]
