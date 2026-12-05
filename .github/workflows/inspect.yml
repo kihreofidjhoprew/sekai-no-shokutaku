@@ -25,3 +25,10 @@ jobs:
           echo ---- webp
           curl -sI "https://sekainoshokutaku.sakura.ne.jp/pepian.webp" | grep -iE "^HTTP|content-type|content-length"
           curl -s "https://sekainoshokutaku.sakura.ne.jp/pepian.html" | grep -o 'src="[^"]*pepian[^"]*"' | head -3
+          echo ---- sitemap check
+          for ua in "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" "curl/8"; do echo "UA: $ua"; curl -s -o /tmp/sm.xml -D - -A "$ua" https://sekainoshokutaku.sakura.ne.jp/sitemap.xml | grep -iE "^HTTP|content-type|content-length|x-robots|location"; head -c 300 /tmp/sm.xml; echo; grep -c "<loc>" /tmp/sm.xml; done
+          curl -s https://sekainoshokutaku.sakura.ne.jp/robots.txt
+          curl -sI http://sekainoshokutaku.sakura.ne.jp/sitemap.xml | grep -iE "^HTTP|location"
+          xmllint --noout /tmp/sm.xml && echo XML_OK
+          grep -iE "sitemap|deny|googlebot" /tmp/ls.txt || true
+          lftp --env-password -u ${{ secrets.FTP_USERNAME }} ${{ secrets.FTP_SERVER }} -e "set ftp:ssl-force true; set ftp:ssl-protect-data true; cat www/.htaccess; bye" 2>&1 | head -40 || true
