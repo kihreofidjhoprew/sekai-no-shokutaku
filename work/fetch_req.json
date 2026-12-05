@@ -1,162 +1,162 @@
 [
  {
-  "f": "ISOMBE.jpg",
-  "out": "img/isombe.jpg",
+  "f": "Karakol_-_247_(49359622038).jpg",
+  "out": "img/ashlanfu.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Sunset_on_lake_Kivu.jpg",
-  "out": "img/hist/isombe.jpg",
+  "f": "Kyrgyzstan_Karakol.jpg",
+  "out": "img/hist/ashlanfu.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Green_Kigali.jpg",
-  "out": "img/inl/isombe-1.jpg",
+  "f": "Ashlan-fu_ingredients_in_Karakol.jpg",
+  "out": "img/inl/ashlanfu-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Pounding_of_cassava_leaves_for_sombe_preparation.jpg",
-  "out": "img/inl/isombe-2.jpg",
+  "f": "Lake_Issyk-Kul,_Kyrgyzstan.jpg",
+  "out": "img/inl/ashlanfu-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Flag_of_Rwanda.svg",
-  "out": "img/flags/rw.png",
+  "f": "Flag_of_Kyrgyzstan.svg",
+  "out": "img/flags/kg.png",
   "mode": "flag"
  },
  {
-  "f": "Ifisashi.jpg",
-  "out": "img/ifisashi.jpg",
+  "f": "Jambalaya_-_3315899200.jpg",
+  "out": "img/jambalaya.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Mosi-oa-Tunya,_Livingstone_(20260519-P1075699).jpg",
-  "out": "img/hist/ifisashi.jpg",
+  "f": "Burgundy_St,_French_Quarter,_New_Orleans,_USA2.jpg",
+  "out": "img/hist/jambalaya.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Dry_fish_market_(5145096403).jpg",
-  "out": "img/inl/ifisashi-1.jpg",
+  "f": "Andouille_(6970895435).jpg",
+  "out": "img/inl/jambalaya-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Pumpkin_Leaves_or_Muboora.jpg",
-  "out": "img/inl/ifisashi-2.jpg",
+  "f": "Jambalaya_Cook-off_Chalmette_Louisiana.jpg",
+  "out": "img/inl/jambalaya-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Flag_of_Zambia.svg",
-  "out": "img/flags/zm.png",
+  "f": "Karjalanpiirakka-20060227.jpg",
+  "out": "img/karjalanpiirakka.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Ilosaari,_Joensuu.jpg",
+  "out": "img/hist/karjalanpiirakka.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Mill_cabin_in_Kesälahti_local_heritage_museum,_Kesälahti_village,_Kitee,_North_Karelia,_Finland,_2022_June.jpg",
+  "out": "img/inl/karjalanpiirakka-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Munavoi_(egg_butter)_and_Karelian_pasties.jpg",
+  "out": "img/inl/karjalanpiirakka-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Flag_of_Finland.svg",
+  "out": "img/flags/fi.png",
   "mode": "flag"
  },
  {
-  "f": "Lyon_7e_-_Restaurant_Air_du_Pays_-_Chakhchoukha_Biskra_Agneau.jpg",
-  "out": "img/chakhchoukha.jpg",
+  "f": "ঐতিহ্যবাহী_সর্ষে_ইলিশ.jpg",
+  "out": "img/shorsheilish.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Pont_des_Chutes_(Constantine)_05.jpg",
-  "out": "img/hist/chakhchoukha.jpg",
+  "f": "Fishing_boat_on_the_Padma_River_02.jpg",
+  "out": "img/hist/shorsheilish.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Oasis_biskra.jpg",
-  "out": "img/inl/chakhchoukha-1.jpg",
+  "f": "Hilsa_Fish_in_Dhaka-5.jpg",
+  "out": "img/inl/shorsheilish-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "La_préparation_du_couscous_-_Oasis_de_Biskra,_Algérie.jpg",
-  "out": "img/inl/chakhchoukha-2.jpg",
+  "f": "Shorshe_Illish-_Agartala-_Tripura.jpg",
+  "out": "img/inl/shorsheilish-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "A_prepared_dish_of_palm_butter_soup.jpg",
-  "out": "img/palmbutter.jpg",
-  "mode": "square",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Monrovia,_Liberia_-_panoramio_(89)_(cropped).jpg",
-  "out": "img/hist/palmbutter.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Beach_@_Grand_Bassa_County_Liberia,_Africa_-_panoramio.jpg",
-  "out": "img/inl/palmbutter-1.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Elaeis_guineensis_oil_palm_fruit_Portoviejo_Ecuador.jpg",
-  "out": "img/inl/palmbutter-2.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Flag_of_Liberia.svg",
-  "out": "img/flags/lr.png",
+  "f": "Flag_of_Bangladesh.svg",
+  "out": "img/flags/bd.png",
   "mode": "flag"
  },
  {
-  "f": "Amiwô_accompagné_de_la_viande_de_poulet.jpg",
-  "out": "img/amiwo.jpg",
+  "f": "Dominican_Mangu.jpg",
+  "out": "img/mangu.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "The_village_of_Ganvié_on_Lake_Nokoué.jpg",
-  "out": "img/hist/amiwo.jpg",
+  "f": "Calle_las_Damas,_Santo_Domingo,_Zona_Colonial.jpg",
+  "out": "img/hist/mangu.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Entrée_de_la_cité_historique_de_Ouidah_01.jpg",
-  "out": "img/inl/amiwo-1.jpg",
+  "f": "Mangu_3_golpes.png",
+  "out": "img/inl/mangu-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Vue_panoramique_marché_Dantokpa_au_Bénin.jpg",
-  "out": "img/inl/amiwo-2.jpg",
+  "f": "Dominican_breakfast.jpg",
+  "out": "img/inl/mangu-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Flag_of_Benin.svg",
-  "out": "img/flags/bj.png",
+  "f": "Flag_of_Dominican_Republic.svg",
+  "out": "img/flags/do.png",
   "mode": "flag"
  }
 ]
