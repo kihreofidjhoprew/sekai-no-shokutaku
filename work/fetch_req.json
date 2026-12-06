@@ -1,162 +1,162 @@
 [
  {
-  "f": "Karakol_-_247_(49359622038).jpg",
-  "out": "img/ashlanfu.jpg",
+  "f": "Khorkhog_2.JPG",
+  "out": "img/khorkhog.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Kyrgyzstan_Karakol.jpg",
-  "out": "img/hist/ashlanfu.jpg",
+  "f": "Mongolian_Ger.jpg",
+  "out": "img/hist/khorkhog.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Ashlan-fu_ingredients_in_Karakol.jpg",
-  "out": "img/inl/ashlanfu-1.jpg",
+  "f": "Khorkhog_1.JPG",
+  "out": "img/inl/khorkhog-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Lake_Issyk-Kul,_Kyrgyzstan.jpg",
-  "out": "img/inl/ashlanfu-2.jpg",
+  "f": "Sheep_herd_(2540223383).jpg",
+  "out": "img/inl/khorkhog-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Flag_of_Kyrgyzstan.svg",
-  "out": "img/flags/kg.png",
+  "f": "Pepperpot_(16135006279).jpg",
+  "out": "img/pepperpot.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Stabroek.JPG",
+  "out": "img/hist/pepperpot.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Jar_of_cassareep.jpg",
+  "out": "img/inl/pepperpot-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Kaieteur_Falls_Guyana_(2)_2007.jpg",
+  "out": "img/inl/pepperpot-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Flag_of_Guyana.svg",
+  "out": "img/flags/gy.png",
   "mode": "flag"
  },
  {
-  "f": "Jambalaya_-_3315899200.jpg",
-  "out": "img/jambalaya.jpg",
+  "f": "Plokkfiskur.jpg",
+  "out": "img/plokkfiskur.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Burgundy_St,_French_Quarter,_New_Orleans,_USA2.jpg",
-  "out": "img/hist/jambalaya.jpg",
+  "f": "Old_Harbour_of_Reykjavik_(5897420133).jpg",
+  "out": "img/hist/plokkfiskur.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Andouille_(6970895435).jpg",
-  "out": "img/inl/jambalaya-1.jpg",
+  "f": "Stockfisch_in_Iceland_2005.JPG",
+  "out": "img/inl/plokkfiskur-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Jambalaya_Cook-off_Chalmette_Louisiana.jpg",
-  "out": "img/inl/jambalaya-2.jpg",
+  "f": "Museo_marítimo_Ósvör,_Bolungarvík,_Vestfirðir,_Islandia,_2014-08-15,_DD_066.JPG",
+  "out": "img/inl/plokkfiskur-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Karjalanpiirakka-20060227.jpg",
-  "out": "img/karjalanpiirakka.jpg",
-  "mode": "square",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Ilosaari,_Joensuu.jpg",
-  "out": "img/hist/karjalanpiirakka.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Mill_cabin_in_Kesälahti_local_heritage_museum,_Kesälahti_village,_Kitee,_North_Karelia,_Finland,_2022_June.jpg",
-  "out": "img/inl/karjalanpiirakka-1.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Munavoi_(egg_butter)_and_Karelian_pasties.jpg",
-  "out": "img/inl/karjalanpiirakka-2.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Flag_of_Finland.svg",
-  "out": "img/flags/fi.png",
+  "f": "Flag_of_Iceland.svg",
+  "out": "img/flags/is.png",
   "mode": "flag"
  },
  {
-  "f": "ঐতিহ্যবাহী_সর্ষে_ইলিশ.jpg",
-  "out": "img/shorsheilish.jpg",
+  "f": "Pastizzi_(185043231).jpeg",
+  "out": "img/pastizzi.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Fishing_boat_on_the_Padma_River_02.jpg",
-  "out": "img/hist/shorsheilish.jpg",
+  "f": "Saint_Patrick's_Street_Valletta_(70394).jpg",
+  "out": "img/hist/pastizzi.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Hilsa_Fish_in_Dhaka-5.jpg",
-  "out": "img/inl/shorsheilish-1.jpg",
+  "f": "Pastizz_in_the_oven.jpg",
+  "out": "img/inl/pastizzi-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Shorshe_Illish-_Agartala-_Tripura.jpg",
-  "out": "img/inl/shorsheilish-2.jpg",
+  "f": "Marsaxlokk_Boat.JPG",
+  "out": "img/inl/pastizzi-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Flag_of_Bangladesh.svg",
-  "out": "img/flags/bd.png",
+  "f": "Flag_of_Malta.svg",
+  "out": "img/flags/mt.png",
   "mode": "flag"
  },
  {
-  "f": "Dominican_Mangu.jpg",
-  "out": "img/mangu.jpg",
+  "f": "Mas_huni-roshi087.JPG",
+  "out": "img/mashuni.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Calle_las_Damas,_Santo_Domingo,_Zona_Colonial.jpg",
-  "out": "img/hist/mangu.jpg",
+  "f": "Male-total.jpg",
+  "out": "img/hist/mashuni.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Mangu_3_golpes.png",
-  "out": "img/inl/mangu-1.jpg",
+  "f": "Traditional_Maldivian_Dhoni.jpg",
+  "out": "img/inl/mashuni-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Dominican_breakfast.jpg",
-  "out": "img/inl/mangu-2.jpg",
+  "f": "1_Male_Airport.jpg",
+  "out": "img/inl/mashuni-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Flag_of_Dominican_Republic.svg",
-  "out": "img/flags/do.png",
+  "f": "Flag_of_Maldives.svg",
+  "out": "img/flags/mv.png",
   "mode": "flag"
  }
 ]
