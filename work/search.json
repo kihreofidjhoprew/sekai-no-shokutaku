@@ -1,716 +1,132 @@
 {
- "shuwax-0": {
-  "q": "Shuwa",
+ "mashuni-0": {
+  "q": "Mas huni",
   "c": [
    {
-    "f": "Sciurus_vulgaris_Turku_cemetery.jpg",
-    "w": 1917,
-    "h": 1440,
+    "f": "Mas_huni-roshi087.JPG",
+    "w": 1136,
+    "h": 873,
     "lic": "CC BY-SA 3.0",
-    "art": "Markus Koljonen (Dilaudid)",
-    "desc": "Red squirrel (Sciurus vulgaris) on a tombstone in Turku cemetery."
-   },
+    "art": "Xavier Romero-Frias",
+    "desc": "Mas huni with chapati (roshi)"
+   }
+  ]
+ },
+ "mashuni-1": {
+  "q": "Male Maldives",
+  "c": [
    {
-    "f": "Shuwa_Arab_Design.jpg",
+    "f": "Male-total.jpg",
     "w": 3072,
-    "h": 4080,
-    "lic": "CC0",
-    "art": "M Bash Ne",
-    "desc": "It's a traditional material for shuwa Arab"
-   },
-   {
-    "f": "Shuwa_Arab_male_kids.jpg",
-    "w": 5184,
-    "h": 3456,
-    "lic": "CC BY 4.0",
-    "art": "Majalam",
-    "desc": "Shuwa Arab male kids"
-   },
-   {
-    "f": "Shuwa_Arab_male_kids_in_native_dress.jpg",
-    "w": 5184,
-    "h": 3456,
-    "lic": "CC BY 4.0",
-    "art": "Majalam",
-    "desc": "Shuwa Arab male kids in native dress"
-   },
-   {
-    "f": "Shuwa_Arab_men's_traditional_attire.jpg",
-    "w": 3456,
-    "h": 5184,
-    "lic": "CC BY 4.0",
-    "art": "Majalam",
-    "desc": "Shuwa Arab men's traditional attire"
-   },
-   {
-    "f": "Aurajoki_Turku_panorama.jpg",
-    "w": 7100,
-    "h": 2500,
-    "lic": "CC BY-SA 4.0",
-    "art": "kallerna",
-    "desc": "Panoramic view of Turku."
-   },
-   {
-    "f": "Turku_Science_Park.jpg",
-    "w": 2332,
-    "h": 3572,
+    "h": 2048,
     "lic": "CC BY-SA 3.0",
-    "art": "Markus Koljonen (Dilaudid)",
-    "desc": "Turku Science Park main building."
+    "art": "Shahee Ilyas",
+    "desc": "Malé, capital of Maldives"
    },
    {
-    "f": "Shuwa_Arab_girls_perfoming_their_cultural_dance_(5).jpg",
-    "w": 5184,
-    "h": 3456,
+    "f": "1_Male_Airport.jpg",
+    "w": 3743,
+    "h": 1734,
     "lic": "CC BY-SA 4.0",
-    "art": "SaraBah",
-    "desc": "Shuwa Arab girls perfoming their cultural dance"
+    "art": "Dr. Ondřej Havelka (cestovatel)",
+    "desc": "Aerial photo of International airport near the island of Male in the Maldives"
    },
    {
-    "f": "Turku_Cathedral_ceiling.jpg",
-    "w": 14780,
-    "h": 3696,
-    "lic": "CC BY-SA 4.0",
-    "art": "Virtual-Pano",
-    "desc": "This is a photo of a monument in Finland identified by the ID 'Turku Cathedral' (Q1187606)"
+    "f": "Flora_of_Male_islands,_Maldives_04.jpg",
+    "w": 4032,
+    "h": 2268,
+    "lic": "CC0",
+    "art": "Rajasekhar1961",
+    "desc": "Natural plants of Maldives"
    },
    {
-    "f": "Shuwa_Arab_girls_perfoming_their_cultural_dance_(4).jpg",
-    "w": 5184,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "SaraBah",
-    "desc": "Shuwa Arab girls perfoming their cultural dance"
+    "f": "Flora_of_Male_islands,_Maldives_09.jpg",
+    "w": 4032,
+    "h": 2268,
+    "lic": "CC0",
+    "art": "Rajasekhar1961",
+    "desc": "Natural plants of Maldives"
    },
    {
-    "f": "Shuwa_Arab_girls_perfoming_their_cultural_dance_(2).jpg",
-    "w": 3456,
-    "h": 5184,
-    "lic": "CC BY-SA 4.0",
-    "art": "SaraBah",
-    "desc": "Shuwa Arab girls perfoming their cultural dance"
+    "f": "Flora_of_Male_islands,_Maldives_03.jpg",
+    "w": 2268,
+    "h": 4032,
+    "lic": "CC0",
+    "art": "Rajasekhar1961",
+    "desc": "Natural plants of Maldives"
    },
    {
-    "f": "Shuwa_Arab_girls_perfoming_their_cultural_dance_(1).jpg",
-    "w": 5184,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "SaraBah",
-    "desc": "Shuwa Arab girls perfoming their cultural dance"
+    "f": "Flora_of_Male_islands,_Maldives_20.jpg",
+    "w": 2268,
+    "h": 4032,
+    "lic": "CC0",
+    "art": "Rajasekhar1961",
+    "desc": "Natural plants of Maldives"
+   },
+   {
+    "f": "Flora_of_Male_islands,_Maldives_06.jpg",
+    "w": 2268,
+    "h": 4032,
+    "lic": "CC0",
+    "art": "Rajasekhar1961",
+    "desc": "Natural plants of Maldives"
+   },
+   {
+    "f": "Flora_of_Male_islands,_Maldives_12.jpg",
+    "w": 4032,
+    "h": 2268,
+    "lic": "CC0",
+    "art": "Rajasekhar1961",
+    "desc": "Natural plants of Maldives"
+   },
+   {
+    "f": "Flora_of_Male_islands,_Maldives_14.jpg",
+    "w": 4032,
+    "h": 2268,
+    "lic": "CC0",
+    "art": "Rajasekhar1961",
+    "desc": "Natural plants of Maldives"
+   },
+   {
+    "f": "Flora_of_Male_islands,_Maldives_13.jpg",
+    "w": 2268,
+    "h": 4032,
+    "lic": "CC0",
+    "art": "Rajasekhar1961",
+    "desc": "Natural plants of Maldives"
+   },
+   {
+    "f": "Flora_of_Male_islands,_Maldives_01.jpg",
+    "w": 4032,
+    "h": 2268,
+    "lic": "CC0",
+    "art": "Rajasekhar1961",
+    "desc": "Natural plants of Maldives"
+   },
+   {
+    "f": "Flora_of_Male_islands,_Maldives_08.jpg",
+    "w": 2268,
+    "h": 4032,
+    "lic": "CC0",
+    "art": "Rajasekhar1961",
+    "desc": "Natural plants of Maldives"
    }
   ]
  },
- "shuwax-1": {
-  "q": "Shuwa Eid Oman",
+ "mashuni-2": {
+  "q": "Maldivian roshi",
   "c": []
  },
- "shuwax-2": {
-  "q": "Omani rice meat platter",
-  "c": []
- },
- "pastizzi-0": {
-  "q": "Pastizzi",
+ "mashuni-3": {
+  "q": "Maldives tuna fishing dhoni",
   "c": [
    {
-    "f": "Pastizzi_and_Kinnie_(cropped).JPG",
-    "w": 3636,
-    "h": 2236,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kritzolina",
-    "desc": "Cheese pastizzi and Kinnie Nov 2014"
-   },
-   {
-    "f": "Pastizzi_in_Rabat_Nov_2014.JPG",
-    "w": 3648,
-    "h": 2736,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kritzolina",
-    "desc": "Pastizzi in Rabat Nov 2014"
-   },
-   {
-    "f": "Pastizzi_(185043231).jpeg",
-    "w": 960,
-    "h": 618,
-    "lic": "CC BY 3.0",
-    "art": "Monica Farrugia",
-    "desc": "500px provided description: 'Pastizzi' has a unique taste. These cheese or pea cakes are a must when you visit Malta..... [#Maltese traditional food....'Pastizz"
-   },
-   {
-    "f": "Cheese_pastizzi_and_Kinnie_Nov_2014.JPG",
-    "w": 3648,
-    "h": 2736,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kritzolina",
-    "desc": "Cheese pastizzi and Kinnie Nov 2014"
-   },
-   {
-    "f": "Pastizzi_before_going_into_the_oven,_Rabat_Nov_2014.JPG",
-    "w": 3648,
-    "h": 2736,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kritzolina",
-    "desc": "Pastizzi before going into the oven, Rabat Nov 2014"
-   },
-   {
-    "f": "Welcome_to_Pastizzi_Paradise._Traditional_maltese_pastry.jpg",
-    "w": 4371,
-    "h": 2914,
-    "lic": "CC BY-SA 4.0",
-    "art": "Renata Apan",
-    "desc": "Pastizzi (singular is pastizz) are a small pastry made with a crisp flaky dough and typically stuffed with fillings like ricotta cheese, mushy peas or nowadays "
-   },
-   {
-    "f": "Pastizzi.jpg",
-    "w": 1024,
-    "h": 768,
+    "f": "Traditional_Maldivian_Dhoni.jpg",
+    "w": 1006,
+    "h": 620,
     "lic": "CC BY-SA 2.0",
-    "art": "Charles Haynes",
-    "desc": "Pastizzi, Malta."
-   },
-   {
-    "f": "Welcome_to_Pastizzi_Paradise_-_Feel_the_taste_and_listen_PASTIZZI.jpg",
-    "w": 2936,
-    "h": 2936,
-    "lic": "CC BY-SA 4.0",
-    "art": "Renata Apan",
-    "desc": "Pastizzi (singular is pastizz) are a small pastry made with a crisp flaky dough and typically stuffed with fillings like ricotta cheese, mushy peas or nowadays "
-   },
-   {
-    "f": "Pastizzerija.jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Marcuscalabresus",
-    "desc": "Pastizzerija a La Valletta"
-   },
-   {
-    "f": "Pastizz_in_the_oven.jpg",
-    "w": 5472,
-    "h": 3648,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kritzolina",
-    "desc": "Pastizz in the oven"
-   },
-   {
-    "f": "Traditional_Maltese_pastry_-_pastizzi.jpg",
-    "w": 7387,
-    "h": 5073,
-    "lic": "CC BY-SA 4.0",
-    "art": "Renata Apan",
-    "desc": "Pastizzi usually have a filling either of ricotta or curried peas. Pastizzi are a popular and well-known traditional Maltese food."
-   },
-   {
-    "f": "Fresh_Pastizzi.jpg",
-    "w": 3264,
-    "h": 2187,
-    "lic": "CC BY-SA 4.0",
-    "art": "Bellina 09",
-    "desc": "The term 'pastizzi' has been officially added to the Oxford English Dictionary. This baker proudly shows off the freshly baked pastizzi done in a traditional ov"
-   }
-  ]
- },
- "pastizzi-1": {
-  "q": "Valletta Malta",
-  "c": [
-   {
-    "f": "Saint_Patrick's_Street_Valletta_(70394).jpg",
-    "w": 3456,
-    "h": 4608,
-    "lic": "CC BY-SA 4.0",
-    "art": "Rhododendrites",
-    "desc": "St Patrick Street (Triq San Patrizju) in Valletta facing the Basilica of Our Lady of Mount Carmel"
-   },
-   {
-    "f": "Saint_Christopher_Street_in_Valletta_(32711).jpg",
-    "w": 4539,
-    "h": 3397,
-    "lic": "CC BY-SA 4.0",
-    "art": "Rhododendrites",
-    "desc": "Saint Christopher Street at Ursula Street in Valletta - statue of St. Roque"
-   },
-   {
-    "f": "Auberge_de_Castille,_Valletta_001.jpg",
-    "w": 3949,
-    "h": 2470,
-    "lic": "CC BY-SA 4.0",
-    "art": "Matthew Axiak",
-    "desc": "This media is about Maltese cultural property with inventory number 01127."
-   },
-   {
-    "f": "Malta_Valletta_BW_2011-10-07_12-32-05.JPG",
-    "w": 2804,
-    "h": 2252,
-    "lic": "CC BY-SA 3.0",
-    "art": "Berthold Werner",
-    "desc": "Malta, Valletta, anglikanische St. Paul's Kathedrale"
-   },
-   {
-    "f": "Our_Lady_of_Mount_Carmel_and_St_Pauls_Pro-Cathedral.jpg",
-    "w": 4252,
-    "h": 2835,
-    "lic": "CC BY-SA 4.0",
-    "art": "This photo was taken by Anton Zelenov. Please credit this with : Photo : Anton Z",
-    "desc": "Valletta skyline with Our Lady of Mount Carmel and St Paul's Pro-Cathedral Photographed from St. Andrew's Bastion"
-   },
-   {
-    "f": "Malta_Valletta_BW_2011-10-07_10-41-05.JPG",
-    "w": 3431,
-    "h": 2566,
-    "lic": "CC BY-SA 3.0",
-    "art": "Berthold Werner",
-    "desc": "Malta, Valletta, Law Courts"
-   },
-   {
-    "f": "City_Gate,_Valletta_002.jpg",
-    "w": 4064,
-    "h": 2515,
-    "lic": "CC BY-SA 4.0",
-    "art": "Matthew Axiak",
-    "desc": "This media is about Maltese cultural property with inventory number 1576."
-   },
-   {
-    "f": "Malta_Valletta_BW_2011-10-07_12-43-20.JPG",
-    "w": 3594,
-    "h": 2574,
-    "lic": "CC BY-SA 3.0",
-    "art": "Berthold Werner",
-    "desc": "Malta, Valletta, Restaurant in der Triq L-Arcisqof, Archbishop Street"
-   },
-   {
-    "f": "Malta_Valletta_BW_2011-10-07_12-06-45.JPG",
-    "w": 2438,
-    "h": 3658,
-    "lic": "CC BY-SA 3.0",
-    "art": "Berthold Werner",
-    "desc": "Malta Valletta, Triq L-Arcisqof, Archbishop Street, Hostel de Verdelin, also known as Palazzo Verdelin or the Casa delle Colombe"
-   },
-   {
-    "f": "Malta_Valletta_BW_2011-10-07_12-15-25.JPG",
-    "w": 3558,
-    "h": 2552,
-    "lic": "CC BY-SA 3.0",
-    "art": "Berthold Werner",
-    "desc": "Malta Valletta, Palace Square, Office of the Attorney General (Malta)"
-   },
-   {
-    "f": "Valletta_(80624p).jpg",
-    "w": 9239,
-    "h": 4147,
-    "lic": "CC BY-SA 4.0",
-    "art": "Rhododendrites",
-    "desc": "Valletta cliff walk"
-   },
-   {
-    "f": "Valletta-view-from-senglea-edit1.jpg",
-    "w": 7253,
-    "h": 1441,
-    "lic": "Public domain",
-    "art": "Myriam Thyes – edited by Adam Cuerden",
-    "desc": "Malta, Valletta, seen from Senglea, panorama of Valletta's south coast"
-   }
-  ]
- },
- "pastizzi-2": {
-  "q": "Mdina Malta",
-  "c": [
-   {
-    "f": "Catedral_de_San_Pablo,_Mdina,_isla_de_Malta,_Malta,_2021-08-25,_DD_150-152_HDR.jpg",
-    "w": 6175,
-    "h": 5059,
-    "lic": "CC BY-SA 4.0",
-    "art": "Diego Delso",
-    "desc": "This media is about Maltese cultural property with inventory number 02197."
-   },
-   {
-    "f": "Malta_Mdina_BW_2011-10-05_13-41-26.JPG",
-    "w": 2022,
-    "h": 3205,
-    "lic": "CC BY-SA 3.0",
-    "art": "Berthold Werner",
-    "desc": "Malta, Mdina, Main Gate"
-   },
-   {
-    "f": "Catedral_de_San_Pablo,_Mdina,_isla_de_Malta,_Malta,_2021-08-25,_DD_137.jpg",
-    "w": 4726,
-    "h": 4791,
-    "lic": "CC BY-SA 4.0",
-    "art": "Diego Delso",
-    "desc": "This media is about Maltese cultural property with inventory number 02197."
-   },
-   {
-    "f": "Catedral_de_San_Pablo,_Mdina,_isla_de_Malta,_Malta,_2021-08-25,_DD_136.jpg",
-    "w": 4924,
-    "h": 4051,
-    "lic": "CC BY-SA 4.0",
-    "art": "Diego Delso",
-    "desc": "This media is about Maltese cultural property with inventory number 02197."
-   },
-   {
-    "f": "Casa_Mdina,_Mdina,_isla_de_Malta,_Malta,_2021-08-25,_DD_157.jpg",
-    "w": 7491,
-    "h": 5155,
-    "lic": "CC BY-SA 4.0",
-    "art": "Diego Delso",
-    "desc": "This media is about Maltese cultural property with inventory number 01192."
-   },
-   {
-    "f": "Malta_Mdina_BW_2011-10-05_13-02-11_1.JPG",
-    "w": 3496,
-    "h": 2482,
-    "lic": "CC BY-SA 3.0",
-    "art": "Berthold Werner",
-    "desc": "Malta, Mdina, Kathedrale St. Paul"
-   },
-   {
-    "f": "Puerta_en_Mdina,_isla_de_Malta,_Malta,_2021-08-25,_DD_157.jpg",
-    "w": 4556,
-    "h": 6479,
-    "lic": "CC BY-SA 4.0",
-    "art": "Diego Delso",
-    "desc": "This media is about Maltese cultural property with inventory number 01444."
-   },
-   {
-    "f": "Catedral_de_San_Pablo,_Mdina,_isla_de_Malta,_Malta,_2021-08-25,_DD_138-140_HDR.jpg",
-    "w": 4242,
-    "h": 6476,
-    "lic": "CC BY-SA 4.0",
-    "art": "Diego Delso",
-    "desc": "This media is about Maltese cultural property with inventory number 02197."
-   },
-   {
-    "f": "Catedral_de_San_Pablo,_Mdina,_isla_de_Malta,_Malta,_2021-08-25,_DD_144-146_HDR.jpg",
-    "w": 5904,
-    "h": 4902,
-    "lic": "CC BY-SA 4.0",
-    "art": "Diego Delso",
-    "desc": "This media is about Maltese cultural property with inventory number 02197."
-   },
-   {
-    "f": "Catedral_de_San_Pablo,_Mdina,_isla_de_Malta,_Malta,_2021-08-25,_DD_143-155_HDR.jpg",
-    "w": 4587,
-    "h": 6880,
-    "lic": "CC BY-SA 4.0",
-    "art": "Diego Delso",
-    "desc": "This media is about Maltese cultural property with inventory number 02197."
-   },
-   {
-    "f": "Catedral_de_San_Pablo,_Mdina,_isla_de_Malta,_Malta,_2021-08-25,_DD_147-149_HDR.jpg",
-    "w": 4211,
-    "h": 7011,
-    "lic": "CC BY-SA 4.0",
-    "art": "Diego Delso",
-    "desc": "This media is about Maltese cultural property with inventory number 02197."
-   },
-   {
-    "f": "Catedral_de_San_Pablo,_Mdina,_isla_de_Malta,_Malta,_2021-08-25,_DD_141-143_HDR.jpg",
-    "w": 8680,
-    "h": 5563,
-    "lic": "CC BY-SA 4.0",
-    "art": "Diego Delso",
-    "desc": "This media is about Maltese cultural property with inventory number 02197."
-   }
-  ]
- },
- "pastizzi-3": {
-  "q": "Marsaxlokk luzzu boats",
-  "c": [
-   {
-    "f": "Marsaxlokk_Boat.JPG",
-    "w": 3888,
-    "h": 2592,
-    "lic": "Public domain",
-    "art": "Vlad beu",
-    "desc": "Marsaxlokk Boat"
-   },
-   {
-    "f": "Luzzu_eye.jpg",
-    "w": 4956,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "AntonellaVella",
-    "desc": "The traditional luzzu boat found in Malta"
-   },
-   {
-    "f": "Fishing_boats_at_Marsaxlokk_9a_(35843172634).jpg",
-    "w": 4059,
-    "h": 2165,
-    "lic": "CC BY 2.0",
-    "art": "Tony Hisgett from Birmingham, UK",
-    "desc": "Fishing boats at Marsaxlokk 9a"
-   },
-   {
-    "f": "Fishing_boats_at_Marsaxlokk_8_(6800196326).jpg",
-    "w": 5184,
-    "h": 3456,
-    "lic": "CC BY 2.0",
-    "art": "Tony Hisgett from Birmingham, UK",
-    "desc": "Fishing boats at Marsaxlokk 8"
-   },
-   {
-    "f": "Fisherman_preparing_traditional_maltese_fishing_boat_luzzu_for_summer_season.jpg",
-    "w": 7123,
-    "h": 5278,
-    "lic": "CC BY-SA 4.0",
-    "art": "Renata Apan",
-    "desc": "Fisherman preparing traditional maltese fishing boat luzzu for summer season. Man painting fishing boat in traditional maltese fishing village Marsaxlokk"
-   },
-   {
-    "f": "Fishing_boats_at_Marsaxlokk_9_(6800166808).jpg",
-    "w": 5184,
-    "h": 3456,
-    "lic": "CC BY 2.0",
-    "art": "Tony Hisgett from Birmingham, UK",
-    "desc": "Fishing boats at Marsaxlokk 9"
-   },
-   {
-    "f": "Fishing_boats_at_Marsaxlokk_6_(6946296999).jpg",
-    "w": 2784,
-    "h": 4818,
-    "lic": "CC BY 2.0",
-    "art": "Tony Hisgett from Birmingham, UK",
-    "desc": "Fishing boats at Marsaxlokk 6"
-   },
-   {
-    "f": "MarsaXlokk_Luzzu.jpg",
-    "w": 5184,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "Benjamin Borg",
-    "desc": "Maltese \"Luzzu\" boats at sunset."
-   },
-   {
-    "f": "Fishing_boat_at_Marsaxlokk_-_panoramio.jpg",
-    "w": 2736,
-    "h": 3648,
-    "lic": "CC BY 3.0",
-    "art": "ianpudsey",
-    "desc": "Fishing boat at Marsaxlokk"
-   },
-   {
-    "f": "Fishing_boat_marsaxlokk_-_panoramio.jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 3.0",
-    "art": "Robert Vassallo",
-    "desc": "fishing boat marsaxlokk"
-   },
-   {
-    "f": "Eyes_of_luzzu._Details_of_traditional_maltese_fishing_boat.jpg",
-    "w": 3338,
-    "h": 4822,
-    "lic": "CC BY-SA 4.0",
-    "art": "Renata Apan",
-    "desc": "The Maltese Luzzu is one of Malta’s oldest traditions and dates back to the time of the Phoenicians. In old south of Malta villages Marsaxlokk or Marsaskala is "
-   },
-   {
-    "f": "Fishing_boat_at_Marsaxlokk_-_panoramio_(1).jpg",
-    "w": 2736,
-    "h": 3648,
-    "lic": "CC BY 3.0",
-    "art": "ianpudsey",
-    "desc": "Fishing boat at Marsaxlokk"
-   }
-  ]
- },
- "kalakukko-0": {
-  "q": "Kalakukko",
-  "c": [
-   {
-    "f": "Kalakukko.jpg",
-    "w": 1926,
-    "h": 903,
-    "lic": "CC BY-SA 3.0",
-    "art": "fi:Käyttäjä:Kompak",
-    "desc": "Kalakukko, traditional food from Savonia, Finland"
-   },
-   {
-    "f": "Kalakukko_in_Lohja.jpg",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "JIP",
-    "desc": "A slice of Kalakukko with butter spread on it served at a private apartment in Lohja, Finland."
-   },
-   {
-    "f": "Kalakukko_and_red_wine.jpg",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "JIP",
-    "desc": "A slice of kalakukko and a glass of red wine as an evening snack at a private apartment in Helsinki, Finland."
-   },
-   {
-    "f": "Kalakukko_in_France_(unopened).jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 3.0",
-    "art": "JIP",
-    "desc": "A traditional Finnish kalakukko, made in Savonia, Finland, bought in Helsinki, Finland, prepared to be eaten in Colomars, Alpes-Maritimes, France."
-   },
-   {
-    "f": "Kalakukko_in_France_(opened).jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 3.0",
-    "art": "JIP",
-    "desc": "A traditional Finnish kalakukko, made in Savonia, Finland, bought in Helsinki, Finland, prepared to be eaten in Colomars, Alpes-Maritimes, France."
-   },
-   {
-    "f": "Kalakukko_at_the_Old_Market_Hall_in_Helsinki_Finland_June_2024.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY 4.0",
-    "art": "Sinikka Halme",
-    "desc": "Kalakukko for sale at the Old Market Hall in Helsinki in Finland. Kalakukko is a traditional Finnish dish from the region of Savonia made from fish (e.g., perch"
-   },
-   {
-    "f": "Slice_of_kalakukko_and_glass_of_beer.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "JIP",
-    "desc": "A slice of authentic kalakukko from Savonia, Finland and a glass of Finnish lager beer, served as an evening snack at a private apartment in Helsinki, Finland."
-   },
-   {
-    "f": "Parikkala,_Rautalahti,_kalakukko_siivutettuna_pöydässä_sekä_muita_perinneruokia_1978_(KUVKDD1777).jpg",
-    "w": 1200,
-    "h": 816,
-    "lic": "CC BY 4.0",
-    "art": "Soile Rinno",
-    "desc": "fyysinen kuvaus: vaaka"
-   },
-   {
-    "f": "Buffet_food_at_Kameraseura_Christmas_party.jpg",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "JIP",
-    "desc": "Buffet food at the Christmas party of the Finnish camera club Kameraseura. From the top: Finnish Christmas ham with mustard, a slice of kalakukko (a Finnish dis"
-   },
-   {
-    "f": "Kalakukkoja_myydään_asiakkaille_Kuopion_torilla_1960_(KK5596-26.RV.10).tif",
-    "w": 4943,
-    "h": 4899,
-    "lic": "CC BY 4.0",
-    "art": "Pekka Kyytinen",
-    "desc": "mustavalkoinen"
-   },
-   {
-    "f": "Kalakukko_(opened).jpg",
-    "w": 800,
-    "h": 600,
-    "lic": "CC BY-SA 3.0",
-    "art": "Rst2000",
-    "desc": "Traditional Savonian (Eastern Finland) 'Kalakukko' made with European Perch and pork belly"
-   },
-   {
-    "f": "Kuopio_market_place_2011.jpg",
-    "w": 759,
-    "h": 610,
-    "lic": "CC0",
-    "art": "Lentävä Kalakukko",
-    "desc": "Kuopio market place in Finland, fleemarket"
-   }
-  ]
- },
- "kalakukko-1": {
-  "q": "Kuopio",
-  "c": [
-   {
-    "f": "Kuopio_Market_Hall_2020.jpg",
-    "w": 5000,
-    "h": 3340,
-    "lic": "CC BY-SA 4.0",
-    "art": "kallerna",
-    "desc": "Kuopio Market Hall"
-   },
-   {
-    "f": "Kuopio_Cathedral.jpg",
-    "w": 5000,
-    "h": 3345,
-    "lic": "CC BY-SA 4.0",
-    "art": "kallerna",
-    "desc": "Kuopio Cathedral."
-   },
-   {
-    "f": "Downtown_Kuopio_and_Kallavesi_as_seen_from_Puijo_tower,_Kuopio,_North_Savo,_Finland,_2023_April_-_2.jpg",
-    "w": 4200,
-    "h": 2800,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ximonic (Simo Räsänen)",
-    "desc": "Downtown Kuopio and Kallavesi lake as seen from Puijo tower, Kuopio, North Savo, Finland in 2023 April."
-   },
-   {
-    "f": "VR_Sr1_3015_Kuopio_Drawbridge.jpg",
-    "w": 6720,
-    "h": 4480,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kabelleger / David Gubler",
-    "desc": "VR-Yhtymä Oy Sr1 3015 crosses the lift bridge north of Kuopio (Finland) with a southbound lumber train."
-   },
-   {
-    "f": "Kuopio_Montage.jpg",
-    "w": 1750,
-    "h": 2952,
-    "lic": "CC BY-SA 3.0",
-    "art": "Cartingcarl, Snellmana, Vikelo, Tumi-1983, Tiia Monto, Kulmalukko, Ras, Ludovic ",
-    "desc": "A montage of the city of Kuopio, Finland. Includes pictures (clockwise from top-left) of the cityscape of the center, the Puijo Tower, the Kuopio Market Hall, t"
-   },
-   {
-    "f": "Kuopio_market_square.jpg",
-    "w": 2121,
-    "h": 1193,
-    "lic": "CC BY-SA 3.0",
-    "art": "Tiia Monto",
-    "desc": "Kuopio market square"
-   },
-   {
-    "f": "Kuopio_-_Sepänkatu_9.jpg",
-    "w": 5304,
-    "h": 3632,
-    "lic": "CC BY-SA 4.0",
-    "art": "Tiia Monto",
-    "desc": "This is a photo of a monument in Finland identified by the ID 200217"
-   },
-   {
-    "f": "Kallaveden_lukio_-_Maaherrankatu_2_-_Kuopio_-_4.jpg",
-    "w": 4888,
-    "h": 2990,
-    "lic": "CC BY-SA 3.0",
-    "art": "Paju~commonswiki",
-    "desc": "Kallaveden lukion punatiilirakennus Piispanpuiston pohjoislaidalla, osoitteessa Maaherrankatu 2, Kuopion Väinälänniemen kaupunginosassa."
-   },
-   {
-    "f": "Kuopio_aerial_6.jpg",
-    "w": 4570,
-    "h": 2485,
-    "lic": "CC BY-SA 4.0",
-    "art": "kallerna",
-    "desc": "Aerial view of Kuopio."
-   },
-   {
-    "f": "Kuopio_-_Pehr_Adolf_Kruskopf_-_Finland_framställdt_i_teckningar_-_84.jpg",
-    "w": 2700,
-    "h": 2025,
-    "lic": "Public domain",
-    "art": "Pehr Adolf Kruskopf",
-    "desc": "Kuopio, litografi av Pehr Adolf Kruskopf (1805-1852) publicerad i Finland framställdt i teckningar (1845–1852), redigerad av Zacharias Topelius (1818-1898)."
-   },
-   {
-    "f": "Mäntykampus_2,_Kuopio.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC0",
-    "art": "MailariX",
-    "desc": "Männistön koulu valmistui vuonna 1933. Koulua laajennettiin 1950- ja 1970-luvuilla. Mäntykampus on koulun ympärille rakennettu kokonaisuus, jossa on erilaisia a"
-   },
-   {
-    "f": "Utsigt_af_Kuopio_från_syd-vest_-_Hjalmar_Munsterhjelm_-_En_resa_i_Finland_-_032.jpg",
-    "w": 2560,
-    "h": 1920,
-    "lic": "Public domain",
-    "art": "Hjalmar Munsterhjelm",
-    "desc": "Utsigt af Kuopio från syd-vest, stålstick av Hjalmar Munsterhjelm (1840-1905) publicerad i En resa i Finland (1872–1874), redigerad av Zacharias Topelius (1818-"
+    "art": "BadrNaseem",
+    "desc": "Traditionally Maldivians, as masters of the sea, used small dhonis and trawled outside the atoll enclosure reef for big game such as sailfish, swordfish, marlin"
    }
   ]
  }
