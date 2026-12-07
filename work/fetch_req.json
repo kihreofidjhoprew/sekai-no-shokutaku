@@ -1,162 +1,167 @@
 [
  {
-  "f": "Khorkhog_2.JPG",
-  "out": "img/khorkhog.jpg",
+  "f": "Cepelinai_Kaunas_2023.jpg",
+  "out": "img/cepelinai.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Mongolian_Ger.jpg",
-  "out": "img/hist/khorkhog.jpg",
+  "f": "Vilnius_old_town_by_Augustas_Didzgalvis.jpg",
+  "out": "img/hist/cepelinai.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Khorkhog_1.JPG",
-  "out": "img/inl/khorkhog-1.jpg",
+  "f": "Trakai_Island_11.jpg",
+  "out": "img/inl/cepelinai-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Sheep_herd_(2540223383).jpg",
-  "out": "img/inl/khorkhog-2.jpg",
+  "f": "Cepelinai_Sauce.JPG",
+  "out": "img/inl/cepelinai-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Pepperpot_(16135006279).jpg",
-  "out": "img/pepperpot.jpg",
-  "mode": "square",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Stabroek.JPG",
-  "out": "img/hist/pepperpot.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Jar_of_cassareep.jpg",
-  "out": "img/inl/pepperpot-1.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Kaieteur_Falls_Guyana_(2)_2007.jpg",
-  "out": "img/inl/pepperpot-2.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Flag_of_Guyana.svg",
-  "out": "img/flags/gy.png",
+  "f": "Flag_of_Lithuania.svg",
+  "out": "img/flags/lt.png",
   "mode": "flag"
  },
  {
-  "f": "Plokkfiskur.jpg",
-  "out": "img/plokkfiskur.jpg",
+  "f": "Banitsa_borzo.jpg",
+  "out": "img/banitsa.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Old_Harbour_of_Reykjavik_(5897420133).jpg",
-  "out": "img/hist/plokkfiskur.jpg",
+  "f": "Renovated_house_in_plovdiv_old_town.jpg",
+  "out": "img/hist/banitsa.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Stockfisch_in_Iceland_2005.JPG",
-  "out": "img/inl/plokkfiskur-1.jpg",
+  "f": "Rila_Monastery_(Рилски_манастир)_-_by_Pudelek.JPG",
+  "out": "img/inl/banitsa-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Museo_marítimo_Ósvör,_Bolungarvík,_Vestfirðir,_Islandia,_2014-08-15,_DD_066.JPG",
-  "out": "img/inl/plokkfiskur-2.jpg",
+  "f": "Bulgarian_yogurt.JPG",
+  "out": "img/inl/banitsa-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Flag_of_Iceland.svg",
-  "out": "img/flags/is.png",
+  "f": "Flag_of_Bulgaria.svg",
+  "out": "img/flags/bg.png",
   "mode": "flag"
  },
  {
-  "f": "Pastizzi_(185043231).jpeg",
-  "out": "img/pastizzi.jpg",
+  "f": "Griot_haïtien.jpg",
+  "out": "img/griot.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Saint_Patrick's_Street_Valletta_(70394).jpg",
-  "out": "img/hist/pastizzi.jpg",
+  "f": "View_of_Cap-Haitien.jpg",
+  "out": "img/hist/griot.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Pastizz_in_the_oven.jpg",
-  "out": "img/inl/pastizzi-1.jpg",
+  "f": "Citadelle_Laferrière_Aerial_View.jpg",
+  "out": "img/inl/griot-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Marsaxlokk_Boat.JPG",
-  "out": "img/inl/pastizzi-2.jpg",
+  "f": "Pikliz.jpg",
+  "out": "img/inl/griot-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Flag_of_Malta.svg",
-  "out": "img/flags/mt.png",
+  "f": "Flag_of_Haiti.svg",
+  "out": "img/flags/ht.png",
   "mode": "flag"
  },
  {
-  "f": "Mas_huni-roshi087.JPG",
-  "out": "img/mashuni.jpg",
+  "f": "Encebollado_mixtoo.jpg",
+  "out": "img/encebollado.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Male-total.jpg",
-  "out": "img/hist/mashuni.jpg",
+  "f": "Vista_del_Malecón_2000.jpg",
+  "out": "img/hist/encebollado.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Traditional_Maldivian_Dhoni.jpg",
-  "out": "img/inl/mashuni-1.jpg",
+  "f": "2022-10-04a_Wide_view_of_the_city_of_Manta,_Ecuador.jpg",
+  "out": "img/inl/encebollado-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "1_Male_Airport.jpg",
-  "out": "img/inl/mashuni-2.jpg",
+  "f": "Encebollado..jpg",
+  "out": "img/inl/encebollado-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Flag_of_Maldives.svg",
-  "out": "img/flags/mv.png",
+  "f": "Flag_of_Ecuador.svg",
+  "out": "img/flags/ec.png",
+  "mode": "flag"
+ },
+ {
+  "f": "Ambuyat_in_Bandar_Seri_Begawan_Brunei.jpg",
+  "out": "img/ambuyat.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Kampong_Ayer_Brunei_Darussalam.jpg",
+  "out": "img/hist/ambuyat.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Omar_Ali_Saifuddien_Mosque,_Bandar_Seri_Begawan;_March_2009.jpg",
+  "out": "img/inl/ambuyat-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Kampong_Ayer_Cultural_&_Tourism_Gallery.jpg",
+  "out": "img/inl/ambuyat-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Flag_of_Brunei.svg",
+  "out": "img/flags/bn.png",
   "mode": "flag"
  }
 ]
