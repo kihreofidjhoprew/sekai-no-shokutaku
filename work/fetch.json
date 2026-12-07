@@ -1,146 +1,152 @@
 [
  {
-  "out": "img/khorkhog.jpg",
-  "f": "Khorkhog_2.JPG",
+  "out": "img/cepelinai.jpg",
+  "f": "Cepelinai_Kaunas_2023.jpg",
+  "lic": "CC0",
+  "art": "Bdx"
+ },
+ {
+  "out": "img/hist/cepelinai.jpg",
+  "f": "Vilnius_old_town_by_Augustas_Didzgalvis.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "BigHead"
+ },
+ {
+  "out": "img/inl/cepelinai-1.jpg",
+  "f": "Trakai_Island_11.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Scotch Mist"
+ },
+ {
+  "out": "img/inl/cepelinai-2.jpg",
+  "f": "Cepelinai_Sauce.JPG",
+  "lic": "CC BY-SA 3.0",
+  "art": "Jpatokal"
+ },
+ {
+  "out": "img/flags/lt.png",
+  "f": "Flag_of_Lithuania.svg",
   "lic": "Public domain",
-  "art": "Brücke-Osteuropa"
+  "art": "Original: Jonas Basanavičius, Tadas Daugirdas and Antanas Žmuidzinavičius Vector: SKopp The SVG code is valid. This flag was created with a text editor.Previous version had been created with Inkscape (1930 bytes) f now 14.15% of previous size Please do not replace the simplified code of this file with a version created with Inkscape or any other graphical vector graphics editor"
  },
  {
-  "out": "img/hist/khorkhog.jpg",
-  "f": "Mongolian_Ger.jpg",
-  "lic": "CC BY-SA 2.0",
-  "art": "Mark Fischer"
+  "out": "img/banitsa.jpg",
+  "f": "Banitsa_borzo.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "borzo"
  },
  {
-  "out": "img/inl/khorkhog-1.jpg",
-  "f": "Khorkhog_1.JPG",
-  "lic": "Public domain",
-  "art": "Brücke-Osteuropa"
- },
- {
-  "out": "img/inl/khorkhog-2.jpg",
-  "f": "Sheep_herd_(2540223383).jpg",
+  "out": "img/hist/banitsa.jpg",
+  "f": "Renovated_house_in_plovdiv_old_town.jpg",
   "lic": "CC BY 2.0",
-  "art": "Francisco Anzola"
+  "art": "Faces&amp;&amp;Places"
  },
  {
-  "out": "img/pepperpot.jpg",
-  "f": "Pepperpot_(16135006279).jpg",
+  "out": "img/inl/banitsa-1.jpg",
+  "f": "Rila_Monastery_(Рилски_манастир)_-_by_Pudelek.JPG",
+  "lic": "CC BY-SA 3.0",
+  "art": "Pudelek (Marcin Szala)"
+ },
+ {
+  "out": "img/inl/banitsa-2.jpg",
+  "f": "Bulgarian_yogurt.JPG",
+  "lic": "CC BY-SA 3.0",
+  "art": "Ned Jelyazkov"
+ },
+ {
+  "out": "img/flags/bg.png",
+  "f": "Flag_of_Bulgaria.svg",
+  "lic": "Public domain",
+  "art": "SKopp"
+ },
+ {
+  "out": "img/griot.jpg",
+  "f": "Griot_haïtien.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Lëa-Kim Châteauneuf"
+ },
+ {
+  "out": "img/hist/griot.jpg",
+  "f": "View_of_Cap-Haitien.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "Rémi Kaupp"
+ },
+ {
+  "out": "img/inl/griot-1.jpg",
+  "f": "Citadelle_Laferrière_Aerial_View.jpg",
+  "lic": "Public domain",
+  "art": "SPC Gibran Torres, United States Army"
+ },
+ {
+  "out": "img/inl/griot-2.jpg",
+  "f": "Pikliz.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "LittleT889"
+ },
+ {
+  "out": "img/flags/ht.png",
+  "f": "Flag_of_Haiti.svg",
+  "lic": "Public domain",
+  "art": "(colours and size changes of the now deleted versions) Madden, Vzb83, Denelson83, Chanheigeorge, Zscout370 and Nightstallion Coat of arms :Lokal_Profil and Myriam Thyes"
+ },
+ {
+  "out": "img/encebollado.jpg",
+  "f": "Encebollado_mixtoo.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Montielec98"
+ },
+ {
+  "out": "img/hist/encebollado.jpg",
+  "f": "Vista_del_Malecón_2000.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Freddy eduardo"
+ },
+ {
+  "out": "img/inl/encebollado-1.jpg",
+  "f": "2022-10-04a_Wide_view_of_the_city_of_Manta,_Ecuador.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Gordon Leggett"
+ },
+ {
+  "out": "img/inl/encebollado-2.jpg",
+  "f": "Encebollado..jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Maryte Peralta"
+ },
+ {
+  "out": "img/flags/ec.png",
+  "f": "Flag_of_Ecuador.svg",
+  "lic": "Public domain",
+  "art": "President of the Republic of Ecuador, first uploaded by Denelson83 as Flag of Ecuador.svg, modifications by Husunqu, Zscout370"
+ },
+ {
+  "out": "img/ambuyat.jpg",
+  "f": "Ambuyat_in_Bandar_Seri_Begawan_Brunei.jpg",
   "lic": "CC BY 2.0",
-  "art": "Simon Abrams from Brooklyn, USA"
+  "art": "e_chaya"
  },
  {
-  "out": "img/hist/pepperpot.jpg",
-  "f": "Stabroek.JPG",
-  "lic": "CC BY-SA 3.0",
-  "art": "(WT-shared) Roundtheworld 15:21, 16 November 2010 (EST)"
+  "out": "img/hist/ambuyat.jpg",
+  "f": "Kampong_Ayer_Brunei_Darussalam.jpg",
+  "lic": "CC BY 4.0",
+  "art": "the Tourism Development Department of Brunei"
  },
  {
-  "out": "img/inl/pepperpot-1.jpg",
-  "f": "Jar_of_cassareep.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Estheim"
+  "out": "img/inl/ambuyat-1.jpg",
+  "f": "Omar_Ali_Saifuddien_Mosque,_Bandar_Seri_Begawan;_March_2009.jpg",
+  "lic": "CC0",
+  "art": "Bernard Spragg. NZ"
  },
  {
-  "out": "img/inl/pepperpot-2.jpg",
-  "f": "Kaieteur_Falls_Guyana_(2)_2007.jpg",
-  "lic": "CC BY-SA 3.0",
-  "art": "Bill Cameron"
+  "out": "img/inl/ambuyat-2.jpg",
+  "f": "Kampong_Ayer_Cultural_&_Tourism_Gallery.jpg",
+  "lic": "CC0",
+  "art": "Mx. Granger"
  },
  {
-  "out": "img/flags/gy.png",
-  "f": "Flag_of_Guyana.svg",
+  "out": "img/flags/bn.png",
+  "f": "Flag_of_Brunei.svg",
   "lic": "Public domain",
-  "art": "Whitney Smith"
- },
- {
-  "out": "img/plokkfiskur.jpg",
-  "f": "Plokkfiskur.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Jasnaah"
- },
- {
-  "out": "img/hist/plokkfiskur.jpg",
-  "f": "Old_Harbour_of_Reykjavik_(5897420133).jpg",
-  "lic": "CC BY-SA 2.0",
-  "art": "Helgi Halldórsson from Reykjavík, Iceland"
- },
- {
-  "out": "img/inl/plokkfiskur-1.jpg",
-  "f": "Stockfisch_in_Iceland_2005.JPG",
-  "lic": "CC BY-SA 3.0",
-  "art": "Chris 73"
- },
- {
-  "out": "img/inl/plokkfiskur-2.jpg",
-  "f": "Museo_marítimo_Ósvör,_Bolungarvík,_Vestfirðir,_Islandia,_2014-08-15,_DD_066.JPG",
-  "lic": "CC BY-SA 4.0",
-  "art": "Diego Delso"
- },
- {
-  "out": "img/flags/is.png",
-  "f": "Flag_of_Iceland.svg",
-  "lic": "Public domain",
-  "art": "Original: Matthías Þórðarson Vector: Árni Dagur and Magasjukur2"
- },
- {
-  "out": "img/pastizzi.jpg",
-  "f": "Pastizzi_(185043231).jpeg",
-  "lic": "CC BY 3.0",
-  "art": "Monica Farrugia"
- },
- {
-  "out": "img/hist/pastizzi.jpg",
-  "f": "Saint_Patrick's_Street_Valletta_(70394).jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Rhododendrites"
- },
- {
-  "out": "img/inl/pastizzi-1.jpg",
-  "f": "Pastizz_in_the_oven.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Kritzolina"
- },
- {
-  "out": "img/inl/pastizzi-2.jpg",
-  "f": "Marsaxlokk_Boat.JPG",
-  "lic": "Public domain",
-  "art": "Vlad beu"
- },
- {
-  "out": "img/flags/mt.png",
-  "f": "Flag_of_Malta.svg",
-  "lic": "Public domain",
-  "art": "See File history below for details."
- },
- {
-  "out": "img/mashuni.jpg",
-  "f": "Mas_huni-roshi087.JPG",
-  "lic": "CC BY-SA 3.0",
-  "art": "Xavier Romero-Frias"
- },
- {
-  "out": "img/hist/mashuni.jpg",
-  "f": "Male-total.jpg",
-  "lic": "CC BY-SA 3.0",
-  "art": "Shahee Ilyas"
- },
- {
-  "out": "img/inl/mashuni-1.jpg",
-  "f": "Traditional_Maldivian_Dhoni.jpg",
-  "lic": "CC BY-SA 2.0",
-  "art": "BadrNaseem"
- },
- {
-  "out": "img/inl/mashuni-2.jpg",
-  "f": "1_Male_Airport.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Dr. Ondřej Havelka (cestovatel)"
- },
- {
-  "out": "img/flags/mv.png",
-  "f": "Flag_of_Maldives.svg",
-  "lic": "Public domain",
-  "art": "See File history, below, for details."
+  "art": "Nightstallion"
  }
 ]
