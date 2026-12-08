@@ -1,77 +1,1192 @@
 {
- "nsima-0": {
-  "q": "Nsima Malawi",
+ "crnirizot-0": {
+  "q": "Crni rizot",
   "c": [
    {
-    "f": "Nsima_-_on_a_plate_-_Malawi_-_Jan_2018_.jpg",
-    "w": 831,
-    "h": 1108,
-    "lic": "CC BY 3.0",
-    "art": "nesnad",
-    "desc": "Nsima"
+    "f": "Risotto_al_nero_di_seppia.jpg",
+    "w": 2048,
+    "h": 1266,
+    "lic": "CC BY 2.0",
+    "art": "Micaela &amp; Massimo",
+    "desc": "Risotto al nero di seppia con brunoise di zucchine croccanti."
    },
    {
-    "f": "Friends_at_Chikondi_Malawi_eating_nsima,_ndiwo_and_masamba.jpg",
-    "w": 4284,
-    "h": 3022,
+    "f": "Risotto_Al_Nero_Di_Seppia_in_Hong_Kong.jpg",
+    "w": 4736,
+    "h": 3552,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ceeseven",
+    "desc": "Risotto Al Nero Di Seppia in Hong Kong"
+   },
+   {
+    "f": "Risotto_al_nero_di_seppia_con_brunoise_di_zucchine_croccanti_(4520624020).jpg",
+    "w": 1536,
+    "h": 2048,
+    "lic": "CC BY 2.0",
+    "art": "Micaela &amp; Massimo from Vaprio d'Adda (MI), Italy",
+    "desc": "Risotto al nero di seppia con brunoise di zucchine croccanti"
+   },
+   {
+    "f": "Risotto_negro_(4480704691).jpg",
+    "w": 3648,
+    "h": 2736,
     "lic": "CC BY-SA 2.0",
-    "art": "Lars Plougmann",
-    "desc": "Friends at Chikondi Malawi eating nsima, ndiwo and masamba."
+    "art": "pelican from Tokyo, Japan",
+    "desc": "At Kamenice, Dubrovnik, Croatia."
    },
    {
-    "f": "Flickr_-_ggallice_-_Nsima_^_chambo.jpg",
-    "w": 3294,
-    "h": 2196,
-    "lic": "CC BY 2.0",
-    "art": "Geoff Gallice from Gainesville, FL, USA",
-    "desc": "at Silver Spoon, Lilongwe, Malawi"
+    "f": "Risotto_med_blæksprutteblæk_(5782739026)_greater_exposure.jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "CC BY-SA 2.0",
+    "art": "cyclonebill from Copenhagen, Denmark. Exposure adjusted by User:Andrew Dalby",
+    "desc": "Risotto med blæksprutteblæk (Risotto with squid ink)"
    },
    {
-    "f": "Girl_with_nsima.jpg",
-    "w": 837,
-    "h": 1167,
-    "lic": "Public domain",
-    "art": "User:Worldcamp",
-    "desc": "Girl with nsimaTaken in January 06' at Kuchipala Primary School near Lilongwe, Malawi."
+    "f": "Risotto_med_blæksprutteblæk_(5782739026).jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "CC BY-SA 2.0",
+    "art": "cyclonebill from Copenhagen, Denmark",
+    "desc": "Risotto med blæksprutteblæk (Risotto with squid ink)"
    },
    {
-    "f": "Nsima.JPG",
+    "f": "CuttleFishInkPaellaRisottoTakikomigohan_IkaMeshi.jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY-SA 4.0",
+    "art": "サフィル",
+    "desc": "パエリヤやリゾットの手法を用いた烏賊墨の炊込みご飯(イカ飯)に柚子を添えて"
+   },
+   {
+    "f": "Crni_Rizoto_-_Pizzeria_Desetka_(14848569142).jpg",
+    "w": 2848,
+    "h": 2136,
+    "lic": "CC BY-SA 2.0",
+    "art": "Haydn Blackey from Cardiff, Wales",
+    "desc": "Black Risotto - as rich and flavoursome as it sounds. The squid ink gives the risotto a depth of flavour that is very memorable. Excellent. black risotto"
+   },
+   {
+    "f": "Black_Risotto.jpg",
+    "w": 3000,
+    "h": 2116,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sumit Surai",
+    "desc": "Croatian Black Risotto with Cuttlefish Ink"
+   }
+  ]
+ },
+ "crnirizot-1": {
+  "q": "Dubrovnik old town",
+  "c": [
+   {
+    "f": "Dubrovnik_Old_Town_1.jpg",
+    "w": 5100,
+    "h": 3140,
+    "lic": "CC BY-SA 4.0",
+    "art": "kallerna",
+    "desc": "Morning view of the Old Town of Dubrovnik and its city walls, an UNESCO Heritage Site since 1979."
+   },
+   {
+    "f": "Stari_grad_Dubrovnik,_Ilijaš.jpg",
+    "w": 3000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Tarik Alimanović",
+    "desc": "Stari grad Dubrovnik, Ilijaš"
+   },
+   {
+    "f": "Dubrovnik_Old_Town_From_Minčeta_Tower.jpg",
     "w": 4000,
-    "h": 2248,
+    "h": 5648,
     "lic": "CC BY-SA 4.0",
-    "art": "Vicmwafu",
-    "desc": "This is an image of food from"
+    "art": "Sumitsurai",
+    "desc": "The view of the old town of Dubrovnik from inside Minčeta Tower"
    },
    {
-    "f": "Flickr_-_ggallice_-_Eating_nsima.jpg",
-    "w": 2993,
-    "h": 1995,
+    "f": "Casco_viejo_de_Dubrovnik,_Croacia,_2014-04-14,_DD_07.JPG",
+    "w": 5556,
+    "h": 3574,
+    "lic": "CC BY-SA 3.0",
+    "art": "Diego Delso",
+    "desc": "Early morning view of the Old Town of Dubrovnik and its city walls, an UNESCO Heritage Site since 1979. The former Republic of Ragusa was a maritime republic ce"
+   },
+   {
+    "f": "Casco_viejo_de_Dubrovnik,_Croacia,_2014-04-14,_DD_04.JPG",
+    "w": 5218,
+    "h": 2840,
+    "lic": "CC BY-SA 3.0",
+    "art": "Diego Delso",
+    "desc": "Early morning view of the Old Town of Dubrovnik and its city walls, an UNESCO Heritage Site since 1979. The former Republic of Ragusa was a maritime republic ce"
+   },
+   {
+    "f": "Dubrovnik_Old_Town_2.jpg",
+    "w": 5100,
+    "h": 3370,
+    "lic": "CC BY-SA 4.0",
+    "art": "kallerna",
+    "desc": "Morning view of the Old Town of Dubrovnik and its city walls, an UNESCO Heritage Site since 1979."
+   },
+   {
+    "f": "Dubrovnik_Old_Town_3.jpg",
+    "w": 5100,
+    "h": 3410,
+    "lic": "CC BY-SA 4.0",
+    "art": "kallerna",
+    "desc": "Morning view of the Old Town of Dubrovnik and its city walls, an UNESCO Heritage Site since 1979."
+   },
+   {
+    "f": "Dubrovnik_old_town,_June_2024.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mehman",
+    "desc": "The image of Dubrovnik's old town."
+   },
+   {
+    "f": "Dubrovnik_old_town_aerial_20261010.jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY 4.0",
+    "art": "VynedJ",
+    "desc": "Aerial photograph of the Dubrovnik old town, Croatia, taken from a landing aircraft."
+   },
+   {
+    "f": "Dubrovnik_-_The_old_town_(1).jpg",
+    "w": 2304,
+    "h": 1728,
+    "lic": "CC BY-SA 4.0",
+    "art": "ГП",
+    "desc": "The old town in Dubrovnik (detail)"
+   },
+   {
+    "f": "Dubrovnik_Old_Town_(5782431713).jpg",
+    "w": 3648,
+    "h": 2736,
     "lic": "CC BY 2.0",
-    "art": "Geoff Gallice from Gainesville, FL, USA",
-    "desc": "at Silver Spoon, Lilongwe, Malawi"
+    "art": "Sean MacEntee from Monaghan, Ireland",
+    "desc": "Dubrovnik Old Town"
    },
    {
-    "f": "MacDonald_2.jpg",
-    "w": 5184,
-    "h": 3456,
+    "f": "Stone_stairway_in_Dubrovnik_Old_Town_at_night_2023.jpg",
+    "w": 1920,
+    "h": 2560,
     "lic": "CC BY-SA 4.0",
-    "art": "MacDonald Nyirenda",
-    "desc": "This is an image from"
-   },
+    "art": "Furkan Akkurt",
+    "desc": "Stone stairway in the Old Town of Dubrovnik, Croatia, at night. Lanterns illuminate a narrow alley with stone buildings on both sides."
+   }
+  ]
+ },
+ "crnirizot-2": {
+  "q": "Split Croatia harbour",
+  "c": [
    {
-    "f": "Local_Dish_Local_Restaurant.jpg",
-    "w": 5184,
-    "h": 3456,
+    "f": "Harbour,_Split_(P1080940-Pano).jpg",
+    "w": 11842,
+    "h": 2586,
     "lic": "CC BY-SA 4.0",
-    "art": "MacDonald Nyirenda",
-    "desc": "This is an image from"
+    "art": "Matti Blume",
+    "desc": "Panoramic view of the harbour of Split, Croatia"
    },
    {
-    "f": "Nfutso_as_served.JPG",
+    "f": "Bartol_Kasic,_Split_(P1080964).jpg",
+    "w": 3770,
+    "h": 2721,
+    "lic": "CC BY-SA 4.0",
+    "art": "Matti Blume",
+    "desc": "Bartol Kašić in the Port of Split, Croatia"
+   },
+   {
+    "f": "Harbour,_Split_(P1080858).jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Matti Blume",
+    "desc": "Catamaran ferry, FOR - IMO 7514488, in Split, Croatia on May 26, 2019."
+   },
+   {
+    "f": "Harbour,_Split_(P1080918).jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Matti Blume",
+    "desc": "Jadrolinija ferry “Zadar” in Split, Croatia"
+   },
+   {
+    "f": "Harbour,_Split_(P1080965).jpg",
+    "w": 3663,
+    "h": 2747,
+    "lic": "CC BY-SA 4.0",
+    "art": "Matti Blume",
+    "desc": "RoRo ferry Zadar in Split, Croatia"
+   },
+   {
+    "f": "Speed_boat_coming_from_the_Split_harbour,_seen_from_a_ferry,_Croatia_(PPL1-Corrected)_julesvernex2.jpg",
+    "w": 6176,
+    "h": 2879,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jules Verne Times Two",
+    "desc": "Speed boat coming from the Split harbour, seen from a ferry, Croatia (PPL1-Corrected)"
+   },
+   {
+    "f": "Harbour,_Split_(P1080866).jpg",
+    "w": 3111,
+    "h": 2074,
+    "lic": "CC BY-SA 4.0",
+    "art": "Matti Blume",
+    "desc": "Split, Croatia"
+   },
+   {
+    "f": "Pilot,_Split_(P1080943).jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Matti Blume",
+    "desc": "Split, Croatia"
+   },
+   {
+    "f": "Harbour,_Split_(P1080840).jpg",
+    "w": 4000,
+    "h": 2250,
+    "lic": "CC BY-SA 4.0",
+    "art": "Matti Blume",
+    "desc": "Split, Croatia"
+   },
+   {
+    "f": "Harbour,_Split_(P1080842).jpg",
+    "w": 4000,
+    "h": 2250,
+    "lic": "CC BY-SA 4.0",
+    "art": "Matti Blume",
+    "desc": "Two small cruise ships moored in the harbor of Split, Croatia"
+   },
+   {
+    "f": "Harbour,_Split_(P1080843).jpg",
+    "w": 3033,
+    "h": 2276,
+    "lic": "CC BY-SA 4.0",
+    "art": "Matti Blume",
+    "desc": "Split, Croatia"
+   },
+   {
+    "f": "Harbour,_Split_(P1080841).jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Matti Blume",
+    "desc": "Split, Croatia"
+   }
+  ]
+ },
+ "crnirizot-3": {
+  "q": "Cuttlefish ink",
+  "c": [
+   {
+    "f": "Sepia_smithi.jpg",
+    "w": 3639,
+    "h": 2729,
+    "lic": "CC BY 2.0",
+    "art": "Rickard Zerpe",
+    "desc": "Smith's Cuttlefish (Sepia smithi) - Morotai, Indonesia"
+   },
+   {
+    "f": "Cuttlefish_ink_sausages.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC0",
+    "art": "Fumikas Sagisavas",
+    "desc": "Cuttlefish ink sausages"
+   },
+   {
+    "f": "Cuttlefish_ink_sausages_(20241026).jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC0",
+    "art": "Fumikas Sagisavas",
+    "desc": "Cuttlefish ink sausages"
+   },
+   {
+    "f": "Frozen_cuttlefish_ink_sausages.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC0",
+    "art": "Fumikas Sagisavas",
+    "desc": "Frozen cuttlefish ink sausages"
+   },
+   {
+    "f": "Sepia_común_(Sepia_officinalis),_Parque_natural_de_la_Arrábida,_Portugal,_2021-09-07,_DD_04.jpg",
+    "w": 2551,
+    "h": 3826,
+    "lic": "CC BY-SA 4.0",
+    "art": "Diego Delso",
+    "desc": "Common cuttlefish (Sepia officinalis), Arrábida National Park, Portugal. The common cuttlefish is one of the largest and best-known cuttlefish species. They are"
+   },
+   {
+    "f": "Sepia_común_(Sepia_officinalis),_Parque_natural_de_la_Arrábida,_Portugal,_2020-07-21,_DD_62.jpg",
+    "w": 3776,
+    "h": 2517,
+    "lic": "CC BY-SA 4.0",
+    "art": "Diego Delso",
+    "desc": "Common cuttlefish (Sepia officinalis), Arrábida National Park, Portugal. The common cuttlefish is one of the largest and best-known cuttlefish species. They are"
+   },
+   {
+    "f": "Linguine_with_cuttlefish.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "Public domain",
+    "art": "Schellack at English Wikipedia",
+    "desc": "Linguine with cuttlefish and cuttlefish ink sauce, served at an osteria in Venice. Photo taken Feb 2008"
+   },
+   {
+    "f": "Squid_ink_kkwabaegi.jpg",
+    "w": 740,
+    "h": 986,
+    "lic": "CC BY-SA 2.0 kr",
+    "art": "복많이",
+    "desc": "Meongmul-kkwabaegi (squid ink twisted doughnuts)"
+   },
+   {
+    "f": "Linguine_coloured_with_cuttlefish_ink.jpg",
+    "w": 2563,
+    "h": 2563,
+    "lic": "CC BY-SA 3.0",
+    "art": "BastienM",
+    "desc": "Linguine à l'encre de seiche."
+   },
+   {
+    "f": "Fried_rice_with_squid_ink_(7770037224).jpg",
+    "w": 3739,
+    "h": 2492,
+    "lic": "CC BY-SA 2.0",
+    "art": "pelican from Tokyo, Japan",
+    "desc": "Fried rice with squid ink"
+   },
+   {
+    "f": "Venetian_flavor_ink_juice_spaghetti.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC0",
+    "art": "Fumikas Sagisavas",
+    "desc": "Venetian flavor ink juice spaghetti"
+   },
+   {
+    "f": "Sepia_común_(Sepia_officinalis),_Catania,_Sicilia,_Italia,_2025-04-04,_DD_02.jpg",
+    "w": 4598,
+    "h": 3065,
+    "lic": "CC BY-SA 4.0",
+    "art": "Diego Delso",
+    "desc": "Common cuttlefish (Sepia officinalis), Catania, Sicily, Italy"
+   }
+  ]
+ },
+ "halusky-0": {
+  "q": "Bryndzove halusky",
+  "c": [
+   {
+    "f": "Bryndzové_halušky.jpg",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC BY 2.0",
+    "art": "Matus Kacmar",
+    "desc": "Bryndzové halušky"
+   },
+   {
+    "f": "Bryndzove_halusky_slovak_cuisine.jpg",
+    "w": 3312,
+    "h": 3312,
+    "lic": "CC BY-SA 3.0",
+    "art": "Backpack Foodie",
+    "desc": "Bryndzové halušky, Slovak national dish"
+   },
+   {
+    "f": "BryndzoveHalusky.JPG",
+    "w": 2448,
+    "h": 3264,
+    "lic": "Public domain",
+    "art": "Photograph by Jessica Schmidt",
+    "desc": "Photograph of a prepared meal of Bryndzové Halušky, the National Dish of the Slovak Republic."
+   },
+   {
+    "f": "Bryndzové_halušky_so_slaninou.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC0",
+    "art": "Gregory finster",
+    "desc": "Bryndzové halušky so slaninou"
+   },
+   {
+    "f": "Skalica,_bryndzové_halušky.jpg",
+    "w": 3968,
+    "h": 2976,
+    "lic": "CC BY-SA 4.0",
+    "art": "Palickap",
+    "desc": "Skalica, Slovakia."
+   },
+   {
+    "f": "BryndzoveHaluskySeSlaninou.JPG",
+    "w": 2048,
+    "h": 1536,
+    "lic": "Public domain",
+    "art": "Oldsoft",
+    "desc": "\"Bryndzove halusky\" - national dish of the Slovak Republic"
+   },
+   {
+    "f": "Halusky_s_bryndzou.jpg",
+    "w": 2292,
+    "h": 1800,
+    "lic": "CC BY 3.0",
+    "art": "Honza Groh (Jagro)",
+    "desc": "Halušky s brindzou, tradičné slovenské jedlo"
+   },
+   {
+    "f": "Halušky_s_brynzou_a_uzeninou.jpg",
+    "w": 4416,
+    "h": 3312,
+    "lic": "CC BY 3.0",
+    "art": "Dezidor",
+    "desc": "Halušky s brynzou a uzeninou"
+   },
+   {
+    "f": "HaluskyzoZiaru.JPG",
+    "w": 2273,
+    "h": 2013,
+    "lic": "Public domain",
+    "art": "Foxburg alias Pavel Liska",
+    "desc": "HALUSKY - Slovak National Food"
+   },
+   {
+    "f": "Словачки_кнедли_од_компир_со_крем_сирење_и_сланина.jpg",
+    "w": 3468,
+    "h": 4624,
+    "lic": "CC BY-SA 4.0",
+    "art": "TravelerMK",
+    "desc": "Bryndzové halušky with bacon"
+   },
+   {
+    "f": "Sztrapacska.jpg",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 4.0",
+    "art": "Christo",
+    "desc": "sztrapacska"
+   },
+   {
+    "f": "Bryndzové_halušky,_Orava.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY 4.0",
+    "art": "MOs810",
+    "desc": "Bryndzové halušky na Orawie."
+   }
+  ]
+ },
+ "halusky-1": {
+  "q": "Bratislava old town",
+  "c": [
+   {
+    "f": "Bratislava_CoA_(Old_town_hall).JPG",
+    "w": 2351,
+    "h": 1792,
+    "lic": "CC BY-SA 3.0",
+    "art": "Pudelek (Marcin Szala)",
+    "desc": "Old town hall in Bratislava - Coat of arms of city"
+   },
+   {
+    "f": "East_entrance_of_the_Old_Town_Hall_courtyard_(Bratislava,_Slovakia)_julesvernex2.jpg",
+    "w": 5868,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jules Verne Times Two",
+    "desc": "East entrance of the Old Town Hall courtyard (Bratislava, Slovakia)"
+   },
+   {
+    "f": "Bratislava_-_Hlavné_námestie_(radnica).jpg",
+    "w": 2670,
+    "h": 1824,
+    "lic": "CC BY-SA 3.0",
+    "art": "Pudelek (Marcin Szala)",
+    "desc": "Bratislava (Pressburg, Pozsony) - market square"
+   },
+   {
+    "f": "Bratislava_Old_Town_(Staré_mesto).jpg",
+    "w": 600,
+    "h": 800,
+    "lic": "CC BY-SA 2.0",
+    "art": "J_Makk",
+    "desc": "Taken from the Bratislava Castle hill.Bratislava Old Town (Staré mesto)"
+   },
+   {
+    "f": "Hlavné_námestie-The_napoleonic_soldier,_Old_Town_Hall_and_Roland_Fountain-Bratislava.JPG",
+    "w": 4288,
+    "h": 2848,
+    "lic": "CC BY 2.0",
+    "art": "https://www.flickr.com/photos/jlascar/",
+    "desc": "Hlavné námestie - The napoleonic soldier, Old Town Hall and Roland Fountain: Hlavné námestie (literally \"Main Square\") is one of the best known squares in Brati"
+   },
+   {
+    "f": "Bratislava_Old_Town_Hall.jpg",
+    "w": 3456,
+    "h": 5184,
+    "lic": "CC BY-SA 4.0",
+    "art": "Valerio2468",
+    "desc": "Bratislava Old Town Hall (Stará radnica), Slovakia."
+   },
+   {
+    "f": "Window-Old-Town-Hall-Bratislava-2012.jpg",
+    "w": 2736,
+    "h": 3648,
+    "lic": "CC BY 4.0",
+    "art": "Acediscovery",
+    "desc": "Window in the Old Town Hall, Bratislava, Slovakia in September 2012"
+   },
+   {
+    "f": "Stare_Mesto_from_Bratislava_Castle.jpg",
+    "w": 5585,
+    "h": 3723,
+    "lic": "CC BY-SA 4.0",
+    "art": "Krzysztof Golik",
+    "desc": "View of Staré Mesto seen from Bratislava Castle, Bratislava Region, Slovakia"
+   },
+   {
+    "f": "Old_Town_Hall,_Bratislava,_20210727_0951_0247.jpg",
+    "w": 3690,
+    "h": 3492,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jakub Hałun",
+    "desc": "Old Town Hall, Bratislava"
+   },
+   {
+    "f": "Bratislava_Old_Town_(3706932185).jpg",
+    "w": 4240,
+    "h": 1981,
+    "lic": "CC BY 2.0",
+    "art": "xlibber",
+    "desc": "A view of the Old Town in Bratislava from the UFO tower on the bridge."
+   },
+   {
+    "f": "Old_Town_Hall,_Bratislava_2.jpg",
+    "w": 4608,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Slyronit",
+    "desc": "Old Town Hall, Bratislava"
+   },
+   {
+    "f": "Bratislava,_Staré_Mesto,_Hrad,_pohled_na_centrum_města.jpg",
+    "w": 2848,
+    "h": 2136,
+    "lic": "CC BY-SA 3.0",
+    "art": "I would appreciate being notified if you use my work outside Wikimedia. More of ",
+    "desc": "Old town in Bratislava by night"
+   }
+  ]
+ },
+ "halusky-2": {
+  "q": "High Tatras Slovakia",
+  "c": [
+   {
+    "f": "High_Tatras_Slovakia_-_sunset.jpg",
+    "w": 5848,
+    "h": 3899,
+    "lic": "CC BY-SA 4.0",
+    "art": "Akkbula",
+    "desc": "A view of orange clouds at sunset from the road from Stary Smokovec to Hrebienok, High Tatra Mountains, Slovakia."
+   },
+   {
+    "f": "Slovakia_High_Tatras_TZ77.JPG",
+    "w": 2816,
+    "h": 1896,
+    "lic": "CC BY 3.0",
+    "art": "Jozef Kotulič",
+    "desc": "Vŕbka úzkolistá (Chamaenerium angustifolium) Osada Tatranské Zruby"
+   },
+   {
+    "f": "Slovakia_High_Tatras_64.jpg",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY-SA 3.0",
+    "art": "Jozef Kotulič",
+    "desc": "Východ Slnka pohľad z Tatranských Zrubov"
+   },
+   {
+    "f": "Slovakia_High_Tatras_65.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 3.0",
+    "art": "Jozef Kotulič",
+    "desc": "Východ Slnka pohľad z Tatranských Zrubov"
+   },
+   {
+    "f": "Slovakia_High_Tatras_TP52.JPG",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY 3.0",
+    "art": "Jozef Kotulič",
+    "desc": "Vŕbka úzkolistá (Chamaenerium angustifolium). Tatranská Polianka osada vo Vysokých Tatrách"
+   },
+   {
+    "f": "Mi-8_High_Tatras_Slovakia_(10).jpg",
+    "w": 602,
+    "h": 803,
+    "lic": "CC BY-SA 3.0",
+    "art": "Tatransky",
+    "desc": "Mil Mi-8 vo Veľkej Studenej doline vo Vysokých Tatrách. Zvážal na Hrebienok pokrivené dielce vrtuľníka Mil Mi-4, ktorý havaroval v roku 1969."
+   },
+   {
+    "f": "Slovakia_High_Tatras_TP46.JPG",
+    "w": 2304,
+    "h": 3072,
+    "lic": "CC BY 3.0",
+    "art": "Jozef Kotulič",
+    "desc": "Tatranská Polianka, osada vo Vysokých Tatrách. Busta Jiří Wolker."
+   },
+   {
+    "f": "“Hike_to_Kriváň”_within_High_Tatras,_Slovakia_(8042139).jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "Public domain",
+    "art": "U.S. Army 343MPAD by Master Sgt. Matthew Siemion",
+    "desc": "Civil Affairs Team 3215, A/432nd Civil Affairs Battalion along with 1-32 CAV, members of the US Embassy Country team, and staff from the Social Sciences departm"
+   },
+   {
+    "f": "Slovakia_High_Tatras_66.jpg",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY-SA 3.0",
+    "art": "Jozef Kotulič",
+    "desc": "Východ Slnka pohľad z Tatranských Zrubov"
+   },
+   {
+    "f": "Slovakia_High_Tatras_P_12.jpg",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY-SA 3.0",
+    "art": "Jozef Kotulič",
+    "desc": "Cesta na Popradské pleso okolitá príroda. Vysoké Tatry."
+   },
+   {
+    "f": "“Hike_to_Kriváň”_within_High_Tatras,_Slovakia_(8042135).jpg",
+    "w": 1632,
+    "h": 1224,
+    "lic": "Public domain",
+    "art": "U.S. Army 343MPAD by Master Sgt. Matthew Siemion",
+    "desc": "Civil Affairs Team 3215, A/432nd Civil Affairs Battalion along with 1-32 CAV, members of the US Embassy Country team, and staff from the Social Sciences departm"
+   },
+   {
+    "f": "Slovakia_High_Tatras_St5.JPG",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY 3.0",
+    "art": "Jozef Kotulič",
+    "desc": "Dolina Studeného potoka nad Tatranskou Lesnou. Stromy po polome."
+   }
+  ]
+ },
+ "halusky-3": {
+  "q": "Bryndza cheese",
+  "c": [
+   {
+    "f": "Bryndza_cheese.jpg",
+    "w": 768,
+    "h": 576,
+    "lic": "CC BY-SA 3.0",
+    "art": "Maciarka",
+    "desc": "Bryndza cheese"
+   },
+   {
+    "f": "00901_Beskider_Bryndza-Käse_mit_Kuchengewürze.JPG",
+    "w": 4081,
+    "h": 4750,
+    "lic": "CC BY-SA 4.0",
+    "art": "Silar",
+    "desc": "Beskidische Gemüsesorten und Küchengewürze."
+   },
+   {
+    "f": "Бринза_з_козячого_молока_01.jpg",
+    "w": 4624,
+    "h": 2604,
+    "lic": "CC BY-SA 4.0",
+    "art": "Berser25",
+    "desc": "Домашня бринза з козячого молока Чернігівщина 2025 рік"
+   },
+   {
+    "f": "Бринза_з_козячого_молока_02.jpg",
+    "w": 4624,
+    "h": 3468,
+    "lic": "CC BY-SA 4.0",
+    "art": "Berser25",
+    "desc": "Домашня бринза з козячого молока Чернігівщина 2025 рік"
+   },
+   {
+    "f": "Aged_Bessarabian_bryndza.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "VileGecko",
+    "desc": "A bar of aged homemade Bessarabian bryndza"
+   },
+   {
+    "f": "00901_Beskider_Bryndza-Käse_aus_Ziegenmilch_2013;_Goat's-milk_cheeses_from_Poland;_Northern_Subcarpathians.JPG",
+    "w": 4928,
+    "h": 3264,
+    "lic": "CC BY-SA 3.0",
+    "art": "Silar",
+    "desc": "goats cheeses from poland"
+   },
+   {
+    "f": "Pn-syrkombinat-2004-cheese-rosich-430.jpg",
+    "w": 1257,
+    "h": 893,
+    "lic": "CC BY-SA 3.0",
+    "art": "Фотокорреспондент Ю. Н. Частов",
+    "desc": "Продукты Переславского сыркомбината, сыр «Брынза», сыр «Осетинский» (молодой рассольный сыр), сыр «Росич» (созревает 5 дней), сыр «Пастуший» в трёхлитровом ведр"
+   },
+   {
+    "f": "Бринза_м'яка_в_розсолі_-_20260810_164830.jpg",
+    "w": 8160,
+    "h": 6120,
+    "lic": "CC BY-SA 4.0",
+    "art": "Микола Василечко",
+    "desc": "Сир розсільний «Бринза м'яка в розсолі» виробництва ТзОВ «Укрмолпродукт» (с. Злинець Дубенського району Рівненської области України"
+   },
+   {
+    "f": "Бринза_м'яка_в_розсолі_-_20260810_164820.jpg",
+    "w": 6120,
+    "h": 8160,
+    "lic": "CC BY-SA 4.0",
+    "art": "Микола Василечко",
+    "desc": "Сир розсільний «Бринза м'яка в розсолі» виробництва ТзОВ «Укрмолпродукт» (с. Злинець Дубенського району Рівненської области України"
+   },
+   {
+    "f": "Bryndza_podh,_Poznan_Smaki_Regionow.jpg",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC BY-SA 4.0",
+    "art": "MOs810",
+    "desc": "Sery z Podhala."
+   },
+   {
+    "f": "Landwirtschaftliche_Ausstellung_in_Rudawka_Rymanowska-007.JPG",
+    "w": 4928,
+    "h": 3264,
+    "lic": "CC BY-SA 3.0",
+    "art": "Silar",
+    "desc": "Landwirtschaftliche Ausstellung in Rudawka Rymanowska"
+   },
+   {
+    "f": "Cocoloşi.JPG",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 3.0",
+    "art": "El bes",
+    "desc": "cocoloşi, balls of mămăligă (romanian polenta) filled with brânză (cheese), that are put on the barbecue. This is a traditional dish of romanian sheperds (cioba"
+   }
+  ]
+ },
+ "sancocho-0": {
+  "q": "Sancocho panameno",
+  "c": []
+ },
+ "sancocho-1": {
+  "q": "Panama City Casco Viejo",
+  "c": [
+   {
+    "f": "Casco_viejo_de_Dubrovnik,_Croacia,_2014-04-14,_DD_04.JPG",
+    "w": 5218,
+    "h": 2840,
+    "lic": "CC BY-SA 3.0",
+    "art": "Diego Delso",
+    "desc": "Early morning view of the Old Town of Dubrovnik and its city walls, an UNESCO Heritage Site since 1979. The former Republic of Ragusa was a maritime republic ce"
+   },
+   {
+    "f": "Casco_viejo_de_Dubrovnik,_Croacia,_2014-04-14,_DD_07.JPG",
+    "w": 5556,
+    "h": 3574,
+    "lic": "CC BY-SA 3.0",
+    "art": "Diego Delso",
+    "desc": "Early morning view of the Old Town of Dubrovnik and its city walls, an UNESCO Heritage Site since 1979. The former Republic of Ragusa was a maritime republic ce"
+   },
+   {
+    "f": "Casco_viejo_de_Dubrovnik,_Croacia,_2014-04-13,_DD_18.JPG",
+    "w": 5225,
+    "h": 3385,
+    "lic": "CC BY-SA 3.0",
+    "art": "Diego Delso",
+    "desc": "Old city of Dubrovnik, Croatia"
+   },
+   {
+    "f": "Panama_Casco_Antiguo_panorama.jpg",
+    "w": 13683,
+    "h": 3989,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ivo Kruusamägi",
+    "desc": "Panoram of Casco Viejo in Panama City."
+   },
+   {
+    "f": "Vitoria_-_Casco_Viejo_-_Rampa_mecánica_03.jpg",
+    "w": 3363,
+    "h": 4479,
+    "lic": "CC BY-SA 4.0",
+    "art": "Basotxerri",
+    "desc": "Escalator at Cantón de la Soledad Street in the Old Town. Vitoria-Gasteiz, Basque Country, Spain"
+   },
+   {
+    "f": "Panama_City_Casco_Viejo.jpg",
     "w": 3264,
     "h": 2448,
     "lic": "CC BY-SA 4.0",
-    "art": "ConstanceThyanga2",
+    "art": "Holacocacola1968",
+    "desc": "A picture of Panama City's Casco Viejo from the top"
+   },
+   {
+    "f": "Panama_City_-_Casco_Viejo.jpg",
+    "w": 5184,
+    "h": 2916,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dr. Thomas Liptak",
+    "desc": "Panama City: Casco Viejo"
+   },
+   {
+    "f": "Old_Panama_City_-_Casco_Viejo_-_Panama_-_panoramio_(5).jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "CC BY 3.0",
+    "art": "David Broad",
+    "desc": "Old Panama City - Casco Viejo - Panama"
+   },
+   {
+    "f": "Casco_Viejo_(Old_City)_Trio_-_Panama_City_-_Panama_(11427376006).jpg",
+    "w": 3626,
+    "h": 2301,
+    "lic": "CC BY-SA 2.0",
+    "art": "Adam Jones from Kelowna, BC, Canada",
+    "desc": "Casco Viejo (Old City) Trio - Panama City - Panama"
+   },
+   {
+    "f": "Old_Panama_City_-_Casco_Viejo_-_Panama_-_panoramio_(10).jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "CC BY 3.0",
+    "art": "David Broad",
+    "desc": "Old Panama City - Casco Viejo - Panama"
+   },
+   {
+    "f": "Street_in_Casco_Viejo,_Panama_City_2013.JPG",
+    "w": 2592,
+    "h": 1936,
+    "lic": "CC BY-SA 4.0",
+    "art": "MusikAnimal",
+    "desc": "Typical street in Casco Viejo, Panama 2013"
+   },
+   {
+    "f": "Old_Panama_City_-_Casco_Viejo_-_Panama_-_panoramio_(13).jpg",
+    "w": 2848,
+    "h": 4288,
+    "lic": "CC BY 3.0",
+    "art": "David Broad",
+    "desc": "Old Panama City - Casco Viejo - Panama"
+   }
+  ]
+ },
+ "sancocho-2": {
+  "q": "Panama Canal Miraflores",
+  "c": [
+   {
+    "f": "Miraflores_Locks_Panama_1914.JPG",
+    "w": 6147,
+    "h": 708,
+    "lic": "Public domain",
+    "art": "Gordon Panoramic Photo Co.",
+    "desc": "Miraflores Locks, Panama Canal in 1914."
+   },
+   {
+    "f": "Panama_Canal_-_Pacific_Side_Entrance.jpg",
+    "w": 831,
+    "h": 686,
+    "lic": "CC BY-SA 2.0",
+    "art": "Camilo Molina derivative work: MrPanyGoff",
+    "desc": "Pacific Side Entrance of the Panama Canal. In the foreground part of Panama city is visible together with the Bridge of the Americas. In the background (right) "
+   },
+   {
+    "f": "WorkerAtMirafloresLocksPanamaCanal.jpg",
+    "w": 3784,
+    "h": 2520,
+    "lic": "CC BY-SA 3.0",
+    "art": "Markus Leupold-Löwenthal",
+    "desc": "Worker on the Miraflores locks, Panama-Canal, Panama"
+   },
+   {
+    "f": "06._Canal_de_Panama_(17).JPG",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY 3.0",
+    "art": "Elemaki",
+    "desc": "Doppeltes Tor in den Mirafloresschleusen (Panamakanal)"
+   },
+   {
+    "f": "Panama_Canal_Miraflores_Locks.jpg",
+    "w": 1500,
+    "h": 1009,
+    "lic": "CC BY-SA 3.0",
+    "art": "User:Stan Shebs",
+    "desc": "Panama Canal Miraflores Locks, looking northwards, towards Miraflores Lake, with the Pedro Miguel locks visible in the background. In the foreground, on the end"
+   },
+   {
+    "f": "Miraflores_Locks,_Panama_Canal..jpg",
+    "w": 4272,
+    "h": 2848,
+    "lic": "CC BY-SA 3.0",
+    "art": "Crystalcollado",
+    "desc": "This is a picture of the panamanian cultural heritage monument with the ID"
+   },
+   {
+    "f": "Canal_de_Panama._Exclusas_de_miraflores._-_Flickr_-_MaxiV4.jpg",
+    "w": 1365,
+    "h": 2048,
+    "lic": "CC BY 2.0",
+    "art": "Maxi Vanicatte from Panama Ciudad , Panama",
+    "desc": "This is a picture of the panamanian cultural heritage monument with the ID"
+   },
+   {
+    "f": "Miraflores_Locks_Panama_canal_2.jpg",
+    "w": 4326,
+    "h": 2241,
+    "lic": "CC BY-SA 3.0",
+    "art": "GameOfLight",
+    "desc": "This is a picture of the panamanian cultural heritage monument with the ID"
+   },
+   {
+    "f": "Canal_de_Panama_-_Miraflores_2009-2_-_CJRD.jpg",
+    "w": 4272,
+    "h": 2848,
+    "lic": "CC BY-SA 3.0",
+    "art": "Carlos J. Ramirez",
+    "desc": "This is a picture of the panamanian cultural heritage monument with the ID"
+   },
+   {
+    "f": "Canal_de_Panama_-_Miraflores_-_Detalle_de_Remolcador_-_CJRD.jpg",
+    "w": 4290,
+    "h": 2856,
+    "lic": "CC BY-SA 3.0",
+    "art": "Carlos J. Ramirez",
+    "desc": "This is a picture of the panamanian cultural heritage monument with the ID"
+   },
+   {
+    "f": "Miraflores_Locks_Panama_canal.jpg",
+    "w": 4912,
+    "h": 2926,
+    "lic": "CC BY-SA 3.0",
+    "art": "GameOfLight",
+    "desc": "This is a picture of the panamanian cultural heritage monument with the ID"
+   },
+   {
+    "f": "Miraflores_Locks,_Panama_-_11.jpg",
+    "w": 6016,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ivo Kruusamägi",
+    "desc": "This is a picture of the panamanian cultural heritage monument with the ID"
+   }
+  ]
+ },
+ "sancocho-3": {
+  "q": "Culantro Eryngium foetidum",
+  "c": [
+   {
+    "f": "Culantro_(Eryngium_foetidum)_7.jpg",
+    "w": 3920,
+    "h": 2204,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mokkie",
+    "desc": "Eryngium foetidum. Common names: Culantro. False Coriander. Sawtooth coriander. Stinking Shoreweed. Ketumbar Jawa (Malay). 假香荽 (Chinese). Family: UMBELLIFERAE O"
+   },
+   {
+    "f": "Culantro_(Eryngium_foetidum).jpg",
+    "w": 2204,
+    "h": 3920,
+    "lic": "CC BY-SA 3.0",
+    "art": "Mokkie",
+    "desc": "Eryngium foetidum. Common names: Culantro. False Coriander. Sawtooth coriander. Stinking Shoreweed. Ketumbar Jawa (Malay). 假香荽 (Chinese). Family: UMBELLIFERAE O"
+   },
+   {
+    "f": "Culantro_(Eryngium_foetidum)_4.jpg",
+    "w": 2204,
+    "h": 3190,
+    "lic": "CC BY-SA 3.0",
+    "art": "Mokkie",
+    "desc": "Eryngium foetidum. Common names: Culantro. False Coriander. 假香荽 (Chinese)."
+   },
+   {
+    "f": "Culantro_(Eryngium_foetidum)_2.jpg",
+    "w": 2204,
+    "h": 3920,
+    "lic": "CC BY-SA 3.0",
+    "art": "Mokkie",
+    "desc": "Eryngium foetidum. Common names: Culantro. False Coriander. 假香荽 (Chinese). See http://eol.org/pages/584334/names/common_names. Was labelled as \"Parsley (Thai)\" "
+   },
+   {
+    "f": "Culantro_(Eryngium_foetidum)_3.jpg",
+    "w": 3920,
+    "h": 2204,
+    "lic": "CC BY-SA 3.0",
+    "art": "Mokkie",
+    "desc": "Eryngium foetidum. Common names: Culantro. False Coriander. 假香荽 (Chinese). See http://eol.org/pages/584334/names/common_names. Was labelled as \"Parsley (Thai)\" "
+   },
+   {
+    "f": "Culantro_(Eryngium_foetidum)_1.jpg",
+    "w": 2204,
+    "h": 3920,
+    "lic": "CC BY-SA 3.0",
+    "art": "Mokkie",
+    "desc": "Eryngium foetidum. Common names: Culantro. False Coriander. 假香荽 (Chinese). See http://eol.org/pages/584334/names/common_names. Was labelled as \"Parsley (Thai)\" "
+   },
+   {
+    "f": "Culantro_(Eryngium_foetidum)_6.jpg",
+    "w": 3920,
+    "h": 2204,
+    "lic": "CC BY-SA 3.0",
+    "art": "Mokkie",
+    "desc": "Eryngium foetidum. Common names: Culantro. False Coriander. Stinking Shoreweed. Ketumbar Jawa (Malay). 假香荽 (Chinese)."
+   },
+   {
+    "f": "Culantro_(Eryngium_foetidum)_5.jpg",
+    "w": 3920,
+    "h": 2204,
+    "lic": "CC BY-SA 3.0",
+    "art": "Mokkie",
+    "desc": "Eryngium foetidum. Common names: Culantro. False Coriander. Stinking Shoreweed. Ketumbar Jawa (Malay). 假香荽 (Chinese)."
+   },
+   {
+    "f": "Eryngium_foetidum_800_3904.jpg",
+    "w": 800,
+    "h": 800,
+    "lic": "CC BY-SA 2.5",
+    "art": "User:OpenCage (Daiju Azuma)",
+    "desc": "メコン（ベトナム料理）のフォ・ガーに付いてきた香草（和名：オオバコエンドロ、通称：ノコギリコリアンダー）とモヤシとレモン。味はシャンツァイよりもまろやかな感じで，分厚くちょっと固い歯応え。 オオバコエドロ、ノコギリコリアンダー、パクチー・ファラン（タイ語）（Spiritweed, false coriander, cu"
+   },
+   {
+    "f": "Culantro.jpg",
+    "w": 5773,
+    "h": 4330,
+    "lic": "CC BY-SA 4.0",
+    "art": "পাপৰি বৰা",
+    "desc": "মান ধনীয়া"
+   },
+   {
+    "f": "Eryngium_foetidum_(Apiaceae).jpg",
+    "w": 4016,
+    "h": 3008,
+    "lic": "CC BY-SA 4.0",
+    "art": "Filo gèn'",
+    "desc": "Eryngium foetidum"
+   },
+   {
+    "f": "EryngiumfoetidumMM.jpg",
+    "w": 2129,
+    "h": 2313,
+    "lic": "CC BY-SA 3.0",
+    "art": "Maxintaft",
+    "desc": "Foliage of Eryngium foetidum (Culantro)"
+   }
+  ]
+ },
+ "nsima-0": {
+  "q": "Nsima",
+  "c": [
+   {
+    "f": "Ugali_and_cabbage.jpg",
+    "w": 2183,
+    "h": 1912,
+    "lic": "CC BY 2.0",
+    "art": "Mark Skipper",
+    "desc": "Uglai and cabbage. Ugali (also sometimes called sima or posho) is a cornmeal product and a staple starch component of many African meals, especially in Southern"
+   },
+   {
+    "f": "Ugali_Posho.jpg",
+    "w": 3984,
+    "h": 2656,
+    "lic": "CC0",
+    "art": "safaritravelplus",
+    "desc": "Known as Ugali in Kenya and as posho in Uganda"
+   },
+   {
+    "f": "Ugali_with_beef_and_sauce.JPG",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 3.0",
+    "art": "Chen Hualin",
+    "desc": "Ugali with beef and sauce, This photo has been taken by Mr.Chen Hualin in a bar inside the University of Dar es Salaam."
+   },
+   {
+    "f": "Ugali_random.jpg",
+    "w": 540,
+    "h": 720,
+    "lic": "CC BY-SA 4.0",
+    "art": "Thznguya",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "A_plate_of_Ugali_with_fish_and_vegetables.jpg",
+    "w": 960,
+    "h": 720,
+    "lic": "CC BY-SA 3.0",
+    "art": "Amakobe",
+    "desc": "Ugali with fish and vegetables"
+   },
+   {
+    "f": "Ugali,_beef_and_vegetables.jpg",
+    "w": 1000,
+    "h": 562,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mcokakafr",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Kenyan_Ugali_with_spinach.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Manshoti",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Ugali_wa_nasi_na_mboga_mboga.JPG",
+    "w": 4320,
+    "h": 3240,
+    "lic": "CC BY-SA 4.0",
+    "art": "FelicityFeinman",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Ugali_na_Sukumawiki.JPG",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bukulu Steven",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Ugali_and_Samaki_with_some_side_of_Sukumawiki.jpg",
+    "w": 3973,
+    "h": 2481,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mvuli-Girl",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Tanzania_Food_Ugali_and_Mlenda.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 4.0",
+    "art": "MWANI",
+    "desc": "No or incorrect country code indicated in the {{Wiki Loves Africa 2019 country}} template"
+   },
+   {
+    "f": "Ugali_&_Samaki.jpg",
+    "w": 2448,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "RVRikhye",
     "desc": "This is an image of food from"
    }
   ]
@@ -205,17 +1320,17 @@
     "desc": "Pacific spadefish (Chaetodipterus zonatus) at the Scarborough SEA LIFE Sanctuary in England."
    },
    {
-    "f": "Hal_-_Chaetodipterus_zonatus_-_4.jpg",
-    "w": 3652,
-    "h": 2434,
+    "f": "Hal_-_Chaetodipterus_zonatus_-_3.jpg",
+    "w": 4320,
+    "h": 2881,
     "lic": "CC BY-SA 4.0",
     "art": "Emőke Dénes",
     "desc": "Pacific spadefish (Chaetodipterus zonatus) at the Scarborough SEA LIFE Sanctuary in England."
    },
    {
-    "f": "Hal_-_Chaetodipterus_zonatus_-_3.jpg",
-    "w": 4320,
-    "h": 2881,
+    "f": "Hal_-_Chaetodipterus_zonatus_-_4.jpg",
+    "w": 3652,
+    "h": 2434,
     "lic": "CC BY-SA 4.0",
     "art": "Emőke Dénes",
     "desc": "Pacific spadefish (Chaetodipterus zonatus) at the Scarborough SEA LIFE Sanctuary in England."
@@ -346,14 +1461,6 @@
     "desc": "Food Lover's Market Kanengo"
    },
    {
-    "f": "Food_Lover's_Market_Kanengo_bananas.jpg",
-    "w": 3000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Victuallers",
-    "desc": "Food Lover's Market Kanengo 2026"
-   },
-   {
     "f": "Food_Lover's_Market_Kanengo_cafe.jpg",
     "w": 4000,
     "h": 3000,
@@ -370,6 +1477,14 @@
     "desc": "Food Lover's Market Kanengo 2026"
    },
    {
+    "f": "Food_Lover's_Market_Kanengo_bananas.jpg",
+    "w": 3000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Victuallers",
+    "desc": "Food Lover's Market Kanengo 2026"
+   },
+   {
     "f": "Food_Lover's_Market_Kanengo_melons_and_squashes.jpg",
     "w": 4000,
     "h": 3000,
@@ -379,343 +1494,407 @@
    }
   ]
  },
- "ambuyat-0": {
-  "q": "Ambuyat",
+ "luqaimat-0": {
+  "q": "Luqaimat",
   "c": [
    {
-    "f": "Ambuyat_in_Bandar_Seri_Begawan_Brunei.jpg",
-    "w": 1024,
-    "h": 768,
-    "lic": "CC BY 2.0",
-    "art": "e_chaya",
-    "desc": "Ambuyat, the local delicacy of Brunei, as well in Sarawak, Labuan and Sabah."
+    "f": "Lokma_Galata_Bridge.JPG",
+    "w": 4053,
+    "h": 3057,
+    "lic": "CC BY 3.0",
+    "art": "Benreis",
+    "desc": "Lokma, dough balls, fried and doused with sugar syrup. Sold next to the Galata Bridge in Istanbul in plastic cups as street food."
    },
    {
-    "f": "Ambuyat.jpg",
-    "w": 593,
-    "h": 640,
-    "lic": "CC BY 2.0",
-    "art": "Juan Pablo",
-    "desc": "Ambuyat is a Bruneian dish derived from the interior trunk of the sago palm. It is a starchy bland substance, similar to tapioca starch."
-   },
-   {
-    "f": "HK_SKD_TKO_將軍澳廣場_Tseung_Kwan_O_Plaza_mall_shop_food_展銷會_fair_sweet_甜品_dessert_January_2023_Px3.jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Hhwu M20225",
-    "desc": "HK SKD TKO zh:將軍澳廣場 Tseung Kwan O Plaza mall in January 2023 芝麻卷 Black sesame rolls 桂花糕 椰汁糕 Coconut puddings 紅豆糕 西米糕"
-   },
-   {
-    "f": "Adau_Gayoh_2025_20250501_120439.jpg",
-    "w": 3000,
-    "h": 4000,
+    "f": "20241207_Bursa'da_lokma_kuruğu.jpg",
+    "w": 3056,
+    "h": 3056,
     "lic": "CC0",
-    "art": "Taufik",
-    "desc": "Adau Gayoh 2025"
-   }
-  ]
- },
- "ambuyat-1": {
-  "q": "Kampong Ayer Brunei",
-  "c": [
-   {
-    "f": "Kampong_Ayer,_Brunei_in_January_2026_(DSCF1416).jpg",
-    "w": 5268,
-    "h": 3512,
-    "lic": "CC BY-SA 4.0",
-    "art": "Yu Chu Chin",
-    "desc": "Kampong Ayer, Brunei on 18 January 2026."
+    "art": "Basak",
+    "desc": "Koza Han önünde lokma kuyruğu, Bursa."
    },
    {
-    "f": "Kampong_Ayer_17_December_2023_03.jpg",
-    "w": 6740,
-    "h": 4492,
-    "lic": "CC BY-SA 4.0",
-    "art": "Yu Chu Chin",
-    "desc": "Kampong Ayer on 17 December 2023."
-   },
-   {
-    "f": "Kampong_Ayer_Brunei_Darussalam.jpg",
-    "w": 1208,
-    "h": 880,
-    "lic": "CC BY 4.0",
-    "art": "the Tourism Development Department of Brunei",
-    "desc": "Kampong Ayer is the historic heart of Brunei, where vibrant water-village life thrives gracefully upon the Brunei River."
-   },
-   {
-    "f": "Kampong_Ayer_Cultural_&_Tourism_Gallery.jpg",
-    "w": 4160,
-    "h": 3120,
-    "lic": "CC0",
-    "art": "Mx. Granger",
-    "desc": "Kampong Ayer Cultural &amp; Tourism Gallery in Kampong Ayer, Brunei."
-   },
-   {
-    "f": "Jeti_16,_Kampong_Ayer,_Brunei,_April_2025.jpg",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "Calistemon",
-    "desc": "Jeti 16, Kampong Ayer, Brunei"
-   },
-   {
-    "f": "Jeti_6,_Kampong_Ayer,_Brunei,_April_2025.jpg",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "Calistemon",
-    "desc": "Jeti 6, Kampong Ayer, Brunei"
-   },
-   {
-    "f": "Jeti_1,_Kampong_Ayer,_Brunei,_April_2025.jpg",
-    "w": 4471,
-    "h": 3354,
-    "lic": "CC BY-SA 4.0",
-    "art": "Calistemon",
-    "desc": "Jeti 1, Kampong Ayer, Brunei"
-   },
-   {
-    "f": "Handicraft_making_at_the_Kampong_Ayer_Cultural_and_Tourism_Gallery.jpg",
-    "w": 1024,
-    "h": 768,
-    "lic": "CC BY 2.0",
-    "art": "e_chaya",
-    "desc": "Handicraft making at the Kampong Ayer Cultural and Tourism Gallery."
-   },
-   {
-    "f": "View_from_the_Waterfront_Bandar_Seri_Begawan,_Brunei_01.jpg",
-    "w": 6960,
-    "h": 4640,
-    "lic": "CC BY-SA 4.0",
-    "art": "Yu Chu Chin",
-    "desc": "View from the Waterfront Bandar Seri Begawan, Brunei."
-   },
-   {
-    "f": "Kampong_Ayer,_Brunei_in_January_2026_(DSCF1418).jpg",
-    "w": 7645,
-    "h": 5097,
-    "lic": "CC BY-SA 4.0",
-    "art": "Yu Chu Chin",
-    "desc": "Kampong Ayer, Brunei on 18 January 2026."
-   },
-   {
-    "f": "Kampong_Ayer,_Brunei_in_January_2026_(DSCF1420).jpg",
-    "w": 7546,
-    "h": 5030,
-    "lic": "CC BY-SA 4.0",
-    "art": "Yu Chu Chin",
-    "desc": "Kampong Ayer, Brunei on 18 January 2026."
-   },
-   {
-    "f": "Kampong_Ayer,_Brunei_in_January_2026_(DSCF1419).jpg",
-    "w": 5472,
-    "h": 3648,
-    "lic": "CC BY-SA 4.0",
-    "art": "Yu Chu Chin",
-    "desc": "Kampong Ayer, Brunei on 18 January 2026."
-   }
-  ]
- },
- "ambuyat-2": {
-  "q": "Omar Ali Saifuddien Mosque",
-  "c": [
-   {
-    "f": "Sultan_Omar_Ali_Saifuddin_Mosque_02.jpg",
-    "w": 3933,
-    "h": 2622,
-    "lic": "CC BY 2.0",
-    "art": "sam garza from Los Angeles, USA",
-    "desc": "Dusk at the Sultan Omar Ali Saifuddin Mosque in Brunei on the eve of Ramadan."
-   },
-   {
-    "f": "Sultan_Omar_Ali_Saifuddien_Mosque;_2002.jpg",
+    "f": "Loukoumades.jpg",
     "w": 800,
     "h": 600,
+    "lic": "CC BY-SA 2.0",
+    "art": "Flickr.com user \"avlxyz\"",
+    "desc": "Lokoumades, a type of deep fried Greek pastry."
+   },
+   {
+    "f": "Lokma123.jpg",
+    "w": 11840,
+    "h": 5328,
+    "lic": "CC BY-SA 4.0",
+    "art": "Satirdan kahraman",
+    "desc": "Lokma123"
+   },
+   {
+    "f": "Sam'dan_lokma_tatlisi.jpg",
+    "w": 860,
+    "h": 646,
+    "lic": "CC BY 2.0",
+    "art": "elif ayse",
+    "desc": "Lokma"
+   },
+   {
+    "f": "Lokma_áruda.jpg",
+    "w": 3568,
+    "h": 2376,
+    "lic": "CC BY 2.0",
+    "art": "Christopher",
+    "desc": "Sicak Izmir Lokma I gave these a try, and of course they were sweet, but pretty tasty. I was only able to eat half of what I was given, but that's not so unusua"
+   },
+   {
+    "f": "Lokma_in_İzmir.jpg",
+    "w": 4016,
+    "h": 2660,
+    "lic": "CC BY-SA 2.0",
+    "art": "Scott Dexter",
+    "desc": "Lokma in İzmir"
+   },
+   {
+    "f": "Lokma_et_al.jpg",
+    "w": 2560,
+    "h": 1920,
     "lic": "CC BY-SA 3.0",
-    "art": "Daniel Weiss",
-    "desc": "Mosque in the centre of Bandar Seri Begawan (BSB) capital of Negara Brunei Darussalam"
+    "art": "E4024",
+    "desc": "Una seleccion de postres turcos: Baklava, şöbiyet y kadayıf estan en primera fila, de izquierda a derecha. Detras: Lokma, şekerpare, kalburabastı, un postre de "
    },
    {
-    "f": "Omar_Ali_Saifuddien_Mosque,_Bandar_Seri_Begawan;_March_2009.jpg",
-    "w": 3541,
-    "h": 2253,
-    "lic": "CC0",
-    "art": "Bernard Spragg. NZ",
-    "desc": "Omar Ali Saifuddien Mosque is an Islamic mosque in Bandar Seri Begawan, the capital of Brunei. It is often considered as one of the most beautiful mosques in th"
+    "f": "Lokma_Zamidar_Bari_1.jpg",
+    "w": 9097,
+    "h": 4535,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rangan Datta Wiki",
+    "desc": "Lokma Zamidar Bari"
    },
    {
-    "f": "Omar_Ali_Saifuddien_Mosque_Brunei_3.jpg",
-    "w": 6016,
-    "h": 4000,
+    "f": "Turkish_Lokma.jpg",
+    "w": 1920,
+    "h": 2560,
+    "lic": "CC BY-SA 4.0",
+    "art": "E4024",
+    "desc": "Lokma, un dulce de masa frito, de la cocina turca."
+   },
+   {
+    "f": "Haşhaşlı_Lokma.jpg",
+    "w": 1600,
+    "h": 900,
+    "lic": "CC BY-SA 4.0",
+    "art": "Samizambak",
+    "desc": "Poppy Seed Lokma"
+   },
+   {
+    "f": "2019_Marin_Greek_Festival_-_Sarah_Stierch_11.jpg",
+    "w": 4032,
+    "h": 3024,
     "lic": "CC BY 4.0",
-    "art": "Philip Nalangan",
-    "desc": "The iconic Omar Ali Saifuddien Mosque in Bandar Seri Begawan, Brunei is one of the most beautiful mosques in Asia-Pacific"
-   },
-   {
-    "f": "Omar_Ali_Saifuddien_Mosque,_Bandar_Seri_Begawan,_Brunei.jpg",
-    "w": 5184,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "Uhooep",
-    "desc": "Omar Ali Saifuddien Mosque, Bandar Seri Begawan, Brunei"
-   },
-   {
-    "f": "Omar_Ali_Saifuddien_Mosque,_Brunei,_April_2025_05.jpg",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "Calistemon",
-    "desc": "The Omar Ali Saifuddien Mosque in Brunei"
-   },
-   {
-    "f": "Omar_Ali_Saifuddien_Mosque,_Brunei,_April_2025_06.jpg",
-    "w": 3456,
-    "h": 4608,
-    "lic": "CC BY-SA 4.0",
-    "art": "Calistemon",
-    "desc": "The Omar Ali Saifuddien Mosque in Brunei"
-   },
-   {
-    "f": "Omar_Ali_Saifuddien_Mosque,_Brunei,_April_2025_03.jpg",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "Calistemon",
-    "desc": "The Omar Ali Saifuddien Mosque in Brunei"
-   },
-   {
-    "f": "Omar_Ali_Saifuddien_Mosque_and_Food_Street_Yayasan_SHHB,_April_2025_01.jpg",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "Calistemon",
-    "desc": "The Omar Ali Saifuddien Mosque with Food Street Yayasan SHHB in the foreground, Brunei"
-   },
-   {
-    "f": "Interior_of_Omar_Ali_Saifuddien_Mosque,_April_2025.jpg",
-    "w": 4370,
-    "h": 3277,
-    "lic": "CC BY-SA 4.0",
-    "art": "Calistemon",
-    "desc": "The Interior of the Omar Ali Saifuddien Mosque in Brunei"
-   },
-   {
-    "f": "Omar_Ali_Saifuddien_Mosque,_Brunei,_April_2025_01.jpg",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "Calistemon",
-    "desc": "The Omar Ali Saifuddien Mosque in Brunei"
-   },
-   {
-    "f": "Omar_Ali_Saifuddien_Mosque,_Brunei,_April_2025_04.jpg",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "Calistemon",
-    "desc": "The Omar Ali Saifuddien Mosque in Brunei"
+    "art": "Missvain",
+    "desc": "Loukoumades at the 2019 Marin Greek Festival in Novato, California"
    }
   ]
  },
- "ambuyat-3": {
-  "q": "Sago palm starch",
+ "luqaimat-1": {
+  "q": "Dubai Creek abra",
   "c": [
    {
-    "f": "Sago_Palm_being_harvested_for_Sago_production_PNG.jpg",
-    "w": 1200,
-    "h": 1258,
-    "lic": "CC BY-SA 3.0",
-    "art": "Toksave",
-    "desc": "A Sago palm is \"harvested\" so that the starch can be used for Sago production, East Sepik Province, Papua New Guinea"
-   },
-   {
-    "f": "Dried_sago_pearls.jpg",
-    "w": 3000,
-    "h": 3000,
-    "lic": "CC0",
-    "art": "Fumikas Sagisavas",
-    "desc": "Dried sago pearls"
-   },
-   {
-    "f": "Dried_sago.jpg",
-    "w": 3060,
-    "h": 4080,
+    "f": "Abra_at_Dubai_Creek_(_Old_Dubai_).jpg",
+    "w": 2155,
+    "h": 3221,
     "lic": "CC BY-SA 4.0",
-    "art": "Enziee",
-    "desc": "Dried sago is a starch extracted from the centers of tropical palm stems, processed into small, white granules or pearls."
+    "art": "selmaperictuzla",
+    "desc": "Abra at Dubai Creek, Old Dubai, United Arab Emirates."
    },
    {
-    "f": "White_sago.jpg",
-    "w": 3060,
-    "h": 4080,
-    "lic": "CC BY-SA 4.0",
-    "art": "Enziee",
-    "desc": "Dried sago is a starch extracted from the centers of tropical palm stems, processed into small, white granules or pearls."
-   },
-   {
-    "f": "Sago_pancake_Papua_New_Guinea.jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY-SA 3.0",
-    "art": "Toksave",
-    "desc": "a sago pancake made only with water and starch from the Sago palm - basic food for many people especially in parts of Papua New Guinea and parts of Indonesia. P"
-   },
-   {
-    "f": "A_Papuan_woman_extracts_starch_sago_from_the_spongy_center_of_the_palm_stems._(17821831174).jpg",
-    "w": 1500,
-    "h": 1000,
+    "f": "Dubai_Creek_from_an_abra_3.jpg",
+    "w": 3072,
+    "h": 2304,
     "lic": "Public domain",
-    "art": "USAID Indonesia",
-    "desc": "Sago plant that produces the staple food for people in Eastern Indonesia is disappearing due to deforestation. Seorang ibu di Papua mengekstrak pati dari dalam "
+    "art": "CT Cooper",
+    "desc": "Dubai Creek as viewed from an abra within Dubai, United Arab Emirates."
    },
    {
-    "f": "Big_sago_pearls.jpg",
-    "w": 3000,
-    "h": 3000,
-    "lic": "CC0",
-    "art": "Fumikas Sagisavas",
-    "desc": "Big sago pearls"
+    "f": "Dubai_Creek_from_an_abra_5.jpg",
+    "w": 3072,
+    "h": 2304,
+    "lic": "Public domain",
+    "art": "CT Cooper",
+    "desc": "Dubai Creek as viewed from an abra within Dubai, United Arab Emirates."
    },
    {
-    "f": "Ad_of_Zephaniah_Kingsley_Sr.jpg",
-    "w": 1420,
-    "h": 1161,
+    "f": "Dubai_Creek_from_an_abra_6.jpg",
+    "w": 3072,
+    "h": 2304,
+    "lic": "Public domain",
+    "art": "CT Cooper",
+    "desc": "Dubai Creek as viewed from an abra within Dubai, United Arab Emirates."
+   },
+   {
+    "f": "Dubai_Creek_from_an_abra_9.jpg",
+    "w": 3072,
+    "h": 2304,
+    "lic": "Public domain",
+    "art": "CT Cooper",
+    "desc": "Dubai Creek as viewed from an abra within Dubai, United Arab Emirates."
+   },
+   {
+    "f": "Dubai_Creek_from_an_abra_7.jpg",
+    "w": 3072,
+    "h": 2304,
+    "lic": "Public domain",
+    "art": "CT Cooper",
+    "desc": "Dubai Creek as viewed from an abra within Dubai, United Arab Emirates."
+   },
+   {
+    "f": "Dubai_Creek_from_an_abra_4.jpg",
+    "w": 3072,
+    "h": 2304,
+    "lic": "Public domain",
+    "art": "CT Cooper",
+    "desc": "Dubai Creek as viewed from an abra within Dubai, United Arab Emirates."
+   },
+   {
+    "f": "Dubai_Creek_from_an_abra_8.jpg",
+    "w": 3072,
+    "h": 2304,
+    "lic": "Public domain",
+    "art": "CT Cooper",
+    "desc": "Dubai Creek as viewed from an abra within Dubai, United Arab Emirates."
+   },
+   {
+    "f": "Dubai_Creek_from_an_abra_2.jpg",
+    "w": 3072,
+    "h": 2304,
+    "lic": "Public domain",
+    "art": "CT Cooper",
+    "desc": "Dubai Creek as viewed from an abra within Dubai, United Arab Emirates."
+   },
+   {
+    "f": "Abra_with_passengers_in_Dubai_Creek_2.jpg",
+    "w": 3072,
+    "h": 2304,
+    "lic": "Public domain",
+    "art": "CT Cooper",
+    "desc": "Abra carrying passengers across Dubai Creek within Dubai, United Arab Emirates."
+   },
+   {
+    "f": "Abra_Dubai_Creek.jpg",
+    "w": 2268,
+    "h": 2261,
     "lic": "CC BY-SA 4.0",
-    "art": "Deisenbe",
-    "desc": "See w:Zephaniah Kingsley?"
+    "art": "StanislavHills",
+    "desc": "Traditional board for transportation from one side of Dubai Creek to another in an abra, Dubai, United Arab Emirates."
    },
    {
-    "f": "Memotong_sagu_Kering.jpg",
-    "w": 2674,
-    "h": 2137,
-    "lic": "CC BY-SA 4.0",
-    "art": "Keenan63",
-    "desc": "Sago is a typical Papuan food, which is usually made into papeda."
-   },
-   {
-    "f": "RAMAS_SAGU.jpg",
-    "w": 2304,
-    "h": 4096,
-    "lic": "CC BY-SA 4.0",
-    "art": "Lefaan",
-    "desc": "KALI MOKERE. KAMPUNG MOKERE. PAPUA BARAT"
-   },
-   {
-    "f": "Sago_gs.jpg",
+    "f": "Abra_ferry_boats,_Dubai_Creek.jpg",
     "w": 4896,
     "h": 3672,
     "lic": "CC BY-SA 4.0",
-    "art": "Gausanchennai",
-    "desc": "Sago image"
+    "art": "Jpbowen",
+    "desc": "Abra ferry boats, Dubai Creek, Dubai, UAE."
+   }
+  ]
+ },
+ "luqaimat-2": {
+  "q": "Al Fahidi Historical Neighbourhood",
+  "c": [
+   {
+    "f": "Camello_y_campamento,_Al_Bastakiya,_Dubai,_2009-11-23,_DD_8878.jpg",
+    "w": 1561,
+    "h": 1169,
+    "lic": "CC BY-SA 3.0",
+    "art": "Diego Delso",
+    "desc": "Al Bastakiya, Dubai"
    },
    {
-    "f": "Sago_plant.jpg",
-    "w": 2753,
-    "h": 3211,
+    "f": "Al_Fahidi_Historical_Neighbourhood_(Bastakiya).jpg",
+    "w": 3888,
+    "h": 2592,
+    "lic": "CC BY 2.0",
+    "art": "Ankur Panchbudhe",
+    "desc": "Al Fahidi Historical Neighbourhood (Bastakiya)"
+   },
+   {
+    "f": "Al_Fahidi_Historical_Neighbourhood,_Dubai.jpg",
+    "w": 6550,
+    "h": 4367,
     "lic": "CC BY-SA 4.0",
-    "art": "RukayatAjeigbe",
-    "desc": "Sago plant"
+    "art": "Delta.jpg",
+    "desc": "This illustation is part of the Images from UAE in Lens Competition"
+   },
+   {
+    "f": "Al_Fahidi_Historical_Neighbourhood_(Bastakiya)_-_30965960757.jpg",
+    "w": 3876,
+    "h": 1836,
+    "lic": "CC BY 2.0",
+    "art": "Ankur Panchbudhe",
+    "desc": "Al Fahidi Historical Neighbourhood (Bastakiya)"
+   },
+   {
+    "f": "Al_Fahidi_Bench.jpg",
+    "w": 5504,
+    "h": 8256,
+    "lic": "CC BY-SA 4.0",
+    "art": "Daftation",
+    "desc": "A bench in Al Fahidi Historical Neighbourhood in Dubai, UAE."
+   },
+   {
+    "f": "Al_Bastakiya_Dubai.jpg",
+    "w": 1024,
+    "h": 688,
+    "lic": "CC BY 2.0",
+    "art": "jensimon7",
+    "desc": "Al Bastakiya"
+   },
+   {
+    "f": "Al_Bastakiya_15.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC0",
+    "art": "EditQ",
+    "desc": "Al Bastakiya"
+   },
+   {
+    "f": "Al_Bastakiya_8.jpg",
+    "w": 3000,
+    "h": 4000,
+    "lic": "CC0",
+    "art": "EditQ",
+    "desc": "Al Bastakiya"
+   },
+   {
+    "f": "Al_Bastakiya_2.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC0",
+    "art": "EditQ",
+    "desc": "Al Bastakiya"
+   },
+   {
+    "f": "Al_Bastakiya_20.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC0",
+    "art": "EditQ",
+    "desc": "Al Bastakiya"
+   },
+   {
+    "f": "Al_Bastakiya_19.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC0",
+    "art": "EditQ",
+    "desc": "Al Bastakiya"
+   },
+   {
+    "f": "Al_Bastakiya_9.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC0",
+    "art": "EditQ",
+    "desc": "Al Bastakiya"
+   }
+  ]
+ },
+ "luqaimat-3": {
+  "q": "Date syrup",
+  "c": [
+   {
+    "f": "Rub-libyan-syrup.JPG",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 3.0",
+    "art": "w:en:User:Hakeem.gadi",
+    "desc": "A bowl of rub (Libyan dates syrup). Shown here in a Japanese bowl."
+   },
+   {
+    "f": "Rub'_al_Khali_(Arabian_Empty_Quarter)_sand_dunes_imaged_by_Terra_(EOS_AM-1).jpg",
+    "w": 3656,
+    "h": 4124,
+    "lic": "Public domain",
+    "art": "NASA/GSFC/METI/ERSDAC/JAROS, and U.S./Japan ASTER Science Team",
+    "desc": "Image of sand dunes in Rub' al Khali, Arabia's \"empty quarter\". Acquired by the Advanced Spaceborne Thermal Emission and Reflection Radiometer, or ASTER, aboard"
+   },
+   {
+    "f": "Dates_syrup.jpg",
+    "w": 1600,
+    "h": 1204,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bhuvaneshwari kandhasamy",
+    "desc": "Syrup"
+   },
+   {
+    "f": "Rub_al_Khali_002.JPG",
+    "w": 3553,
+    "h": 1987,
+    "lic": "CC BY-SA 3.0",
+    "art": "Nepenthes",
+    "desc": "Rub' al Khali or Empty Quarter is the largest sand desert on earth."
+   },
+   {
+    "f": "Phoenicopterus_ruber_in_São_Paulo_Zoo.jpg",
+    "w": 4025,
+    "h": 2673,
+    "lic": "CC0",
+    "art": "Wilfredo Rodríguez (Wilfredor)",
+    "desc": "Flamingo-americano (Phoenicopterus ruber) no Parque Zoológico de São Paulo."
+   },
+   {
+    "f": "دوشاب_گیری_خرما.jpg",
+    "w": 960,
+    "h": 1280,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ahmadrknowledge",
+    "desc": "Date syrup extraction"
+   },
+   {
+    "f": "Traditional_Soruchagli_pithe_and_Nolen_gur,_photographed_in_West_Bengal,_India,_January_18,_2024.jpg",
+    "w": 4160,
+    "h": 3120,
+    "lic": "CC0",
+    "art": "Billjones94",
+    "desc": "Traditional Soruchagli pithe and Nolen gur, photographed in West Bengal, India, January 18, 2024."
+   },
+   {
+    "f": "Date_syrup.jpg",
+    "w": 3048,
+    "h": 4064,
+    "lic": "CC0",
+    "art": "KISUMAR123",
+    "desc": "Date syrup"
+   },
+   {
+    "f": "Cascata_del_Silan_02.jpg",
+    "w": 3888,
+    "h": 5184,
+    "lic": "CC BY-SA 4.0",
+    "art": "Syrio",
+    "desc": "Silan waterfall (Valrovina, Bassano del Grappa, Veneto, Italy)"
+   },
+   {
+    "f": "Syrup_grades_large.JPG",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 3.0",
+    "art": "Dvortygirl",
+    "desc": "Vermont maple syrup. Grade A varieties, left to right: Golden Colour and Delicate Taste (previously \"Vermont Fancy\"), Amber Color and Rich Taste (previously Gra"
+   },
+   {
+    "f": "معجون_تمر.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 4.0",
+    "art": "Touzrimounir",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Cascata_del_Silan_04.jpg",
+    "w": 3888,
+    "h": 5184,
+    "lic": "CC BY-SA 4.0",
+    "art": "Syrio",
+    "desc": "Silan waterfall (Valrovina, Bassano del Grappa, Veneto, Italy)"
    }
   ]
  }
