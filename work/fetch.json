@@ -1,152 +1,92 @@
 [
  {
-  "out": "img/cepelinai.jpg",
-  "f": "Cepelinai_Kaunas_2023.jpg",
-  "lic": "CC0",
-  "art": "Bdx"
+  "out": "img/crnirizot.jpg",
+  "f": "Risotto_negro_(4480704691).jpg",
+  "lic": "CC BY-SA 2.0",
+  "art": "pelican from Tokyo, Japan"
  },
  {
-  "out": "img/hist/cepelinai.jpg",
-  "f": "Vilnius_old_town_by_Augustas_Didzgalvis.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "BigHead"
- },
- {
-  "out": "img/inl/cepelinai-1.jpg",
-  "f": "Trakai_Island_11.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Scotch Mist"
- },
- {
-  "out": "img/inl/cepelinai-2.jpg",
-  "f": "Cepelinai_Sauce.JPG",
+  "out": "img/hist/crnirizot.jpg",
+  "f": "Casco_viejo_de_Dubrovnik,_Croacia,_2014-04-14,_DD_07.JPG",
   "lic": "CC BY-SA 3.0",
-  "art": "Jpatokal"
+  "art": "Diego Delso"
  },
  {
-  "out": "img/flags/lt.png",
-  "f": "Flag_of_Lithuania.svg",
+  "out": "img/inl/crnirizot-1.jpg",
+  "f": "Sepia_común_(Sepia_officinalis),_Parque_natural_de_la_Arrábida,_Portugal,_2020-07-21,_DD_62.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Diego Delso"
+ },
+ {
+  "out": "img/inl/crnirizot-2.jpg",
+  "f": "Harbour,_Split_(P1080843).jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Matti Blume"
+ },
+ {
+  "out": "img/flags/hr.png",
+  "f": "Flag_of_Croatia.svg",
   "lic": "Public domain",
-  "art": "Original: Jonas Basanavičius, Tadas Daugirdas and Antanas Žmuidzinavičius Vector: SKopp The SVG code is valid. This flag was created with a text editor.Previous version had been created with Inkscape (1930 bytes) f now 14.15% of previous size Please do not replace the simplified code of this file with a version created with Inkscape or any other graphical vector graphics editor"
+  "art": "Nightstallion, Elephantus, Neoneo13, Denelson83, Rainman, R-41, Minestrone, Lupo, Zscout370,MaGa (based on Decision of the Parliament)"
  },
  {
-  "out": "img/banitsa.jpg",
-  "f": "Banitsa_borzo.jpg",
-  "lic": "CC BY-SA 3.0",
-  "art": "borzo"
+  "out": "img/halusky.jpg",
+  "f": "Bryndzové_halušky_so_slaninou.jpg",
+  "lic": "CC0",
+  "art": "Gregory finster"
  },
  {
-  "out": "img/hist/banitsa.jpg",
-  "f": "Renovated_house_in_plovdiv_old_town.jpg",
-  "lic": "CC BY 2.0",
-  "art": "Faces&amp;&amp;Places"
- },
- {
-  "out": "img/inl/banitsa-1.jpg",
-  "f": "Rila_Monastery_(Рилски_манастир)_-_by_Pudelek.JPG",
+  "out": "img/hist/halusky.jpg",
+  "f": "Bratislava_-_Hlavné_námestie_(radnica).jpg",
   "lic": "CC BY-SA 3.0",
   "art": "Pudelek (Marcin Szala)"
  },
  {
-  "out": "img/inl/banitsa-2.jpg",
-  "f": "Bulgarian_yogurt.JPG",
+  "out": "img/inl/halusky-1.jpg",
+  "f": "Slovakia_High_Tatras_TP52.JPG",
+  "lic": "CC BY 3.0",
+  "art": "Jozef Kotulič"
+ },
+ {
+  "out": "img/inl/halusky-2.jpg",
+  "f": "Bryndza_cheese.jpg",
   "lic": "CC BY-SA 3.0",
-  "art": "Ned Jelyazkov"
+  "art": "Maciarka"
  },
  {
-  "out": "img/flags/bg.png",
-  "f": "Flag_of_Bulgaria.svg",
+  "out": "img/flags/sk.png",
+  "f": "Flag_of_Slovakia.svg",
   "lic": "Public domain",
-  "art": "SKopp"
+  "art": "Original: Ladislav Čisárik and Ladislav Vrtel Vector: SKopp"
  },
  {
-  "out": "img/griot.jpg",
-  "f": "Griot_haïtien.jpg",
+  "out": "img/bolobao.jpg",
+  "f": "Pineapple_bun_in_breakfast.jpg",
   "lic": "CC BY-SA 4.0",
-  "art": "Lëa-Kim Châteauneuf"
+  "art": "Geoffreyrabbit"
  },
  {
-  "out": "img/hist/griot.jpg",
-  "f": "View_of_Cap-Haitien.jpg",
+  "out": "img/hist/bolobao.jpg",
+  "f": "Vista_del_Puerto_de_Victoria_desde_Sky100,_Hong_Kong,_2013-08-09,_DD_10.JPG",
   "lic": "CC BY-SA 3.0",
-  "art": "Rémi Kaupp"
+  "art": "Diego Delso"
  },
  {
-  "out": "img/inl/griot-1.jpg",
-  "f": "Citadelle_Laferrière_Aerial_View.jpg",
-  "lic": "Public domain",
-  "art": "SPC Gibran Torres, United States Army"
+  "out": "img/inl/bolobao-1.jpg",
+  "f": "Cha_Chaan_Teng_7267.JPG",
+  "lic": "CC BY-SA 3.0",
+  "art": "T1NH0 (talk)"
  },
  {
-  "out": "img/inl/griot-2.jpg",
-  "f": "Pikliz.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "LittleT889"
- },
- {
-  "out": "img/flags/ht.png",
-  "f": "Flag_of_Haiti.svg",
-  "lic": "Public domain",
-  "art": "(colours and size changes of the now deleted versions) Madden, Vzb83, Denelson83, Chanheigeorge, Zscout370 and Nightstallion Coat of arms :Lokal_Profil and Myriam Thyes"
- },
- {
-  "out": "img/encebollado.jpg",
-  "f": "Encebollado_mixtoo.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Montielec98"
- },
- {
-  "out": "img/hist/encebollado.jpg",
-  "f": "Vista_del_Malecón_2000.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Freddy eduardo"
- },
- {
-  "out": "img/inl/encebollado-1.jpg",
-  "f": "2022-10-04a_Wide_view_of_the_city_of_Manta,_Ecuador.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Gordon Leggett"
- },
- {
-  "out": "img/inl/encebollado-2.jpg",
-  "f": "Encebollado..jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Maryte Peralta"
- },
- {
-  "out": "img/flags/ec.png",
-  "f": "Flag_of_Ecuador.svg",
-  "lic": "Public domain",
-  "art": "President of the Republic of Ecuador, first uploaded by Denelson83 as Flag of Ecuador.svg, modifications by Husunqu, Zscout370"
- },
- {
-  "out": "img/ambuyat.jpg",
-  "f": "Ambuyat_in_Bandar_Seri_Begawan_Brunei.jpg",
+  "out": "img/inl/bolobao-2.jpg",
+  "f": "Pineapple_Bun_with_Butter_inside.jpg",
   "lic": "CC BY 2.0",
-  "art": "e_chaya"
+  "art": "Dennis Wong"
  },
  {
-  "out": "img/hist/ambuyat.jpg",
-  "f": "Kampong_Ayer_Brunei_Darussalam.jpg",
-  "lic": "CC BY 4.0",
-  "art": "the Tourism Development Department of Brunei"
- },
- {
-  "out": "img/inl/ambuyat-1.jpg",
-  "f": "Omar_Ali_Saifuddien_Mosque,_Bandar_Seri_Begawan;_March_2009.jpg",
-  "lic": "CC0",
-  "art": "Bernard Spragg. NZ"
- },
- {
-  "out": "img/inl/ambuyat-2.jpg",
-  "f": "Kampong_Ayer_Cultural_&_Tourism_Gallery.jpg",
-  "lic": "CC0",
-  "art": "Mx. Granger"
- },
- {
-  "out": "img/flags/bn.png",
-  "f": "Flag_of_Brunei.svg",
+  "out": "img/flags/hk.png",
+  "f": "Flag_of_Hong_Kong.svg",
   "lic": "Public domain",
-  "art": "Nightstallion"
+  "art": "Designed by Tao Ho SVG code of 24 November 2005 version copied from Open Clip Art SVG code of 20 August 2011 version by Alkari SVG code of 6 September 2021 version by Mike Rohsopht"
  }
 ]
