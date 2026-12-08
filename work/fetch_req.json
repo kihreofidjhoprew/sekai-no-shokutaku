@@ -1,167 +1,101 @@
 [
  {
-  "f": "Cepelinai_Kaunas_2023.jpg",
-  "out": "img/cepelinai.jpg",
+  "f": "Risotto_negro_(4480704691).jpg",
+  "out": "img/crnirizot.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Vilnius_old_town_by_Augustas_Didzgalvis.jpg",
-  "out": "img/hist/cepelinai.jpg",
+  "f": "Casco_viejo_de_Dubrovnik,_Croacia,_2014-04-14,_DD_07.JPG",
+  "out": "img/hist/crnirizot.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Trakai_Island_11.jpg",
-  "out": "img/inl/cepelinai-1.jpg",
+  "f": "Sepia_común_(Sepia_officinalis),_Parque_natural_de_la_Arrábida,_Portugal,_2020-07-21,_DD_62.jpg",
+  "out": "img/inl/crnirizot-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Cepelinai_Sauce.JPG",
-  "out": "img/inl/cepelinai-2.jpg",
+  "f": "Harbour,_Split_(P1080843).jpg",
+  "out": "img/inl/crnirizot-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Flag_of_Lithuania.svg",
-  "out": "img/flags/lt.png",
+  "f": "Flag_of_Croatia.svg",
+  "out": "img/flags/hr.png",
   "mode": "flag"
  },
  {
-  "f": "Banitsa_borzo.jpg",
-  "out": "img/banitsa.jpg",
+  "f": "Bryndzové_halušky_so_slaninou.jpg",
+  "out": "img/halusky.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Renovated_house_in_plovdiv_old_town.jpg",
-  "out": "img/hist/banitsa.jpg",
+  "f": "Bratislava_-_Hlavné_námestie_(radnica).jpg",
+  "out": "img/hist/halusky.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Rila_Monastery_(Рилски_манастир)_-_by_Pudelek.JPG",
-  "out": "img/inl/banitsa-1.jpg",
+  "f": "Slovakia_High_Tatras_TP52.JPG",
+  "out": "img/inl/halusky-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Bulgarian_yogurt.JPG",
-  "out": "img/inl/banitsa-2.jpg",
+  "f": "Bryndza_cheese.jpg",
+  "out": "img/inl/halusky-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Flag_of_Bulgaria.svg",
-  "out": "img/flags/bg.png",
+  "f": "Flag_of_Slovakia.svg",
+  "out": "img/flags/sk.png",
   "mode": "flag"
  },
  {
-  "f": "Griot_haïtien.jpg",
-  "out": "img/griot.jpg",
+  "f": "Pineapple_bun_in_breakfast.jpg",
+  "out": "img/bolobao.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "View_of_Cap-Haitien.jpg",
-  "out": "img/hist/griot.jpg",
+  "f": "Vista_del_Puerto_de_Victoria_desde_Sky100,_Hong_Kong,_2013-08-09,_DD_10.JPG",
+  "out": "img/hist/bolobao.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Citadelle_Laferrière_Aerial_View.jpg",
-  "out": "img/inl/griot-1.jpg",
+  "f": "Cha_Chaan_Teng_7267.JPG",
+  "out": "img/inl/bolobao-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Pikliz.jpg",
-  "out": "img/inl/griot-2.jpg",
+  "f": "Pineapple_Bun_with_Butter_inside.jpg",
+  "out": "img/inl/bolobao-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Flag_of_Haiti.svg",
-  "out": "img/flags/ht.png",
-  "mode": "flag"
- },
- {
-  "f": "Encebollado_mixtoo.jpg",
-  "out": "img/encebollado.jpg",
-  "mode": "square",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Vista_del_Malecón_2000.jpg",
-  "out": "img/hist/encebollado.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "2022-10-04a_Wide_view_of_the_city_of_Manta,_Ecuador.jpg",
-  "out": "img/inl/encebollado-1.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Encebollado..jpg",
-  "out": "img/inl/encebollado-2.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Flag_of_Ecuador.svg",
-  "out": "img/flags/ec.png",
-  "mode": "flag"
- },
- {
-  "f": "Ambuyat_in_Bandar_Seri_Begawan_Brunei.jpg",
-  "out": "img/ambuyat.jpg",
-  "mode": "square",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Kampong_Ayer_Brunei_Darussalam.jpg",
-  "out": "img/hist/ambuyat.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Omar_Ali_Saifuddien_Mosque,_Bandar_Seri_Begawan;_March_2009.jpg",
-  "out": "img/inl/ambuyat-1.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Kampong_Ayer_Cultural_&_Tourism_Gallery.jpg",
-  "out": "img/inl/ambuyat-2.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Flag_of_Brunei.svg",
-  "out": "img/flags/bn.png",
+  "f": "Flag_of_Hong_Kong.svg",
+  "out": "img/flags/hk.png",
   "mode": "flag"
  }
 ]
