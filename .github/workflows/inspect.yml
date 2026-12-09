@@ -32,3 +32,6 @@ jobs:
           xmllint --noout /tmp/sm.xml && echo XML_OK
           grep -iE "sitemap|deny|googlebot" /tmp/ls.txt || true
           lftp --env-password -u ${{ secrets.FTP_USERNAME }} ${{ secrets.FTP_SERVER }} -e "set ftp:ssl-force true; set ftp:ssl-protect-data true; cat www/.htaccess; bye" 2>&1 | head -40 || true
+          echo ---- redirect check
+          for u in https://sekainoshokutaku.sakura.ne.jp/larb.html http://sekainoshokutaku.sakura.ne.jp/larb.html https://www.tabisurukitchen.com/larb.html http://www.tabisurukitchen.com/ http://tabisurukitchen.com/larb.html https://tabisurukitchen.com/larb.html https://sekainoshokutaku.sakura.ne.jp/google95e57173abe8005d.html https://tabisurukitchen.com/google95e57173abe8005d.html; do echo "== $u"; curl -s -o /dev/null -D - "$u" | grep -iE "^HTTP|^location"; done
+          lftp --env-password -u ${{ secrets.FTP_USERNAME }} ${{ secrets.FTP_SERVER }} -e "set ftp:ssl-force true; set ftp:ssl-protect-data true; cat www/.htaccess; bye" 2>&1 | head -12
