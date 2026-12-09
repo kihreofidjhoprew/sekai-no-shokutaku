@@ -8,7 +8,7 @@
 import datetime, json, os, sys, urllib.request
 
 API = "https://api.buffer.com"
-SITE = "https://sekainoshokutaku.sakura.ne.jp"
+SITE = "https://tabisurukitchen.com"
 KEY = os.environ.get("BUFFER_API_KEY", "").strip()
 JST = datetime.timezone(datetime.timedelta(hours=9))
 LOG = "x_posted.json"

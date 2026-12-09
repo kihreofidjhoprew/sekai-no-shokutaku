@@ -1,3 +1,12 @@
+# 旧アドレス(さくらの初期ドメイン)と www 付きは、新しいドメインの同じページへ恒久的に転送する(301)
+# ただし Search Console の所有確認ファイルは旧アドレスでも読めるように残す
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{REQUEST_URI} !^/google[0-9a-f]+\.html$
+  RewriteCond %{HTTP_HOST} ^(sekainoshokutaku\.sakura\.ne\.jp|www\.tabisurukitchen\.com)$ [NC]
+  RewriteRule ^(.*)$ https://tabisurukitchen.com/$1 [R=301,L]
+</IfModule>
+
 # ページは毎回新しいものを確認させる(古い表示が残らないように)
 <IfModule mod_headers.c>
   <FilesMatch "\.(html|xml|txt)$">

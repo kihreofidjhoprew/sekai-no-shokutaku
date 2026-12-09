@@ -80,7 +80,7 @@ python3 tools/finalize.py write      # new/<id>.json を書く(クレジット�
 python3 tools/ingest.py --dry        # 検証。エラーが出たら直す
 python3 tools/ingest.py              # data.json などに取り込む
 # (取り込んだ new/*.json は ingest.py が new/done/ に移す)
-node gen.js /tmp/out https://sekainoshokutaku.sakura.ne.jp && python3 tools/flatten.py /tmp/out /tmp/site https://sekainoshokutaku.sakura.ne.jp
+node gen.js /tmp/out https://tabisurukitchen.com && python3 tools/flatten.py /tmp/out /tmp/site https://tabisurukitchen.com
 ```
 組み立てでエラーが出たら直す。直せない料理は取り込みから外す(git で data.json などを戻してから、その料理を除いて ingest し直す)。
 
@@ -92,7 +92,7 @@ git -c push.negotiate=true push origin main
 ```
 push 後、`gh run list -R kihreofidjhoprew/sekai-no-shokutaku -w deploy.yml -L 1` で公開の実行を確認し、完了まで待つ(`gh run view <id> --json status,conclusion`)。
 失敗したら `gh run view <id> --log-failed` で原因を見て、直せるなら直して再 push、直せなければ報告する。
-成功したら、追加した料理のページ(例 https://sekainoshokutaku.sakura.ne.jp/moussaka.html)を WebFetch で1つ開き、見出しと写真クレジットが出ていることを確認する。
+成功したら、追加した料理のページ(例 https://tabisurukitchen.com/moussaka.html)を WebFetch で1つ開き、見出しと写真クレジットが出ていることを確認する。
 
 ## 6. 報告
 SendUserMessage で、日本語で短く: 追加した料理名(国名つき)、合計皿数、差し替えた料理とその理由、うまくいかなかったこと。

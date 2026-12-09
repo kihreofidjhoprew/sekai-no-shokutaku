@@ -2,7 +2,7 @@
 const fs=require('fs'),path=require('path');
 const OUT=process.argv[2]||'out', BASE=(process.argv[3]||'').replace(/\/$/,'');
 const {REG,D,CR}=JSON.parse(fs.readFileSync(path.join(__dirname,'data.json'),'utf8'));
-const SITE='世界の食卓図鑑';
+const SITE='旅するキッチン';
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const jsonld=o=>`<script type="application/ld+json">${JSON.stringify(o).replace(/</g,'\\u003c')}</script>`;
 const abs=p=>BASE?BASE+'/'+p:'';
@@ -183,7 +183,7 @@ const ttl=`${SITE}|世界の料理${D.length}皿の本格レシピと歴史を�
 const dsc=`フォー、パエリア、ビリヤニ、インジェラ、モレ・ポブラーノまで。アジア・中東・ヨーロッパ・アフリカ・アメリカ大陸・オセアニアの料理${D.length}皿を、材料と分量つきの本格レシピ、作り方、歴史と背景とともに写真で紹介する料理図鑑です。`;
 const itemList={'@context':'https://schema.org','@type':'ItemList',name:`世界の料理${D.length}皿`,itemListElement:D.map((d,k)=>({'@type':'ListItem',position:k+1,name:d.n,...(BASE?{url:abs(`dishes/${d.id}.html`)}:{})}))};
 const site={'@context':'https://schema.org','@type':'WebSite',name:SITE,inLanguage:'ja',description:dsc,...(BASE?{url:abs('')}:{})};
-R('<title>世界の食卓図鑑</title>',`<title>${ttl}</title>
+R('<title>旅するキッチン</title>',`<title>${ttl}</title>
 <meta name="description" content="${dsc}">
 ${BASE?`<link rel="canonical" href="${abs('')}">`:''}
 <meta property="og:type" content="website">

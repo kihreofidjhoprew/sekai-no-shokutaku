@@ -21,8 +21,8 @@ jobs:
 
       - name: サイトを組み立てる
         run: |
-          node gen.js out https://sekainoshokutaku.sakura.ne.jp
-          python3 tools/flatten.py out site https://sekainoshokutaku.sakura.ne.jp
+          node gen.js out https://tabisurukitchen.com
+          python3 tools/flatten.py out site https://tabisurukitchen.com
           cp -a static/. site/
 
       - name: 画像を WebP に変換して遅延読み込みを付ける

@@ -13,21 +13,21 @@ jobs:
           echo "files: $(wc -l < /tmp/ls.txt)"
           grep -iE 'index|htaccess|^d|dish\.css' /tmp/ls.txt || true
           echo ---- HEAD
-          curl -sI https://sekainoshokutaku.sakura.ne.jp/ | head -20
+          curl -sI https://tabisurukitchen.com/ | head -20
           echo ---- root title
-          curl -s https://sekainoshokutaku.sakura.ne.jp/ | grep -o '～[^<]*皿～' | head -2
+          curl -s https://tabisurukitchen.com/ | grep -o '～[^<]*皿～' | head -2
           echo ---- index.html title
-          curl -s https://sekainoshokutaku.sakura.ne.jp/index.html | grep -o '～[^<]*皿～' | head -2
+          curl -s https://tabisurukitchen.com/index.html | grep -o '～[^<]*皿～' | head -2
           echo ---- headers html
-          curl -sI https://sekainoshokutaku.sakura.ne.jp/tessa.html | grep -i cache
+          curl -sI https://tabisurukitchen.com/tessa.html | grep -i cache
           echo ---- counter
-          curl -s -A "Mozilla/5.0 test" "https://sekainoshokutaku.sakura.ne.jp/count.php?id=larb&inc=0"; echo; curl -s -A "Mozilla/5.0 test" "https://sekainoshokutaku.sakura.ne.jp/rank.php"
+          curl -s -A "Mozilla/5.0 test" "https://tabisurukitchen.com/count.php?id=larb&inc=0"; echo; curl -s -A "Mozilla/5.0 test" "https://tabisurukitchen.com/rank.php"
           echo ---- webp
-          curl -sI "https://sekainoshokutaku.sakura.ne.jp/pepian.webp" | grep -iE "^HTTP|content-type|content-length"
-          curl -s "https://sekainoshokutaku.sakura.ne.jp/pepian.html" | grep -o 'src="[^"]*pepian[^"]*"' | head -3
+          curl -sI "https://tabisurukitchen.com/pepian.webp" | grep -iE "^HTTP|content-type|content-length"
+          curl -s "https://tabisurukitchen.com/pepian.html" | grep -o 'src="[^"]*pepian[^"]*"' | head -3
           echo ---- sitemap check
-          for ua in "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" "curl/8"; do echo "UA: $ua"; curl -s -o /tmp/sm.xml -D - -A "$ua" https://sekainoshokutaku.sakura.ne.jp/sitemap.xml | grep -iE "^HTTP|content-type|content-length|x-robots|location"; head -c 300 /tmp/sm.xml; echo; grep -c "<loc>" /tmp/sm.xml; done
-          curl -s https://sekainoshokutaku.sakura.ne.jp/robots.txt
+          for ua in "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" "curl/8"; do echo "UA: $ua"; curl -s -o /tmp/sm.xml -D - -A "$ua" https://tabisurukitchen.com/sitemap.xml | grep -iE "^HTTP|content-type|content-length|x-robots|location"; head -c 300 /tmp/sm.xml; echo; grep -c "<loc>" /tmp/sm.xml; done
+          curl -s https://tabisurukitchen.com/robots.txt
           curl -sI http://sekainoshokutaku.sakura.ne.jp/sitemap.xml | grep -iE "^HTTP|location"
           xmllint --noout /tmp/sm.xml && echo XML_OK
           grep -iE "sitemap|deny|googlebot" /tmp/ls.txt || true

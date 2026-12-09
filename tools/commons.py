@@ -7,7 +7,7 @@
 import io, json, os, re, sys, time, urllib.parse, urllib.request
 from PIL import Image, ImageDraw, ImageFont
 
-UA = "SekaiNoShokutakuBot/1.0 (https://sekainoshokutaku.sakura.ne.jp/; github kihreofidjhoprew)"
+UA = "TabisuruKitchenBot/1.0 (https://tabisurukitchen.com/; github kihreofidjhoprew)"
 API = "https://commons.wikimedia.org/w/api.php"
 OK = re.compile(r"^(CC BY(-SA)? [0-9.]+( [A-Za-z]+)?|CC0( 1\.0)?|Public domain|PD.*)$", re.I)
 
