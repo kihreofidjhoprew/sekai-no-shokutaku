@@ -1,216 +1,1700 @@
 {
- "sancocho-0": {
-  "q": "Barranquilla Colombia",
+ "pljeskavica-0": {
+  "q": "Pljeskavica",
   "c": [
    {
-    "f": "Barranquilla,_el_mar_desde_las_Bocas_de_Cenizas-20050625.jpg",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY-SA 2.5",
-    "art": "Moyogo",
-    "desc": "Sunset from the jetee of the Bocas de Cenizas, Barranquilla."
+    "f": "Pleskavitsa.JPG",
+    "w": 3426,
+    "h": 2724,
+    "lic": "CC BY 3.0",
+    "art": "Biso",
+    "desc": "Pljeskavica - is a patty dish popular in most of the Balkans."
    },
    {
-    "f": "Barranquilla_Montage.jpg",
-    "w": 1001,
-    "h": 1201,
-    "lic": "CC BY-SA 3.0",
-    "art": "Mr.Jhosimar",
-    "desc": "Photo montage of the city of Barranquilla,Colombia."
-   },
-   {
-    "f": "2019_Barranquilla_(Colombia)_-_Teatro_Colón.jpg",
-    "w": 4940,
-    "h": 3706,
+    "f": "Pljeskavica_cheese_chili.jpg",
+    "w": 1200,
+    "h": 1599,
     "lic": "CC BY-SA 4.0",
-    "art": "Felipe Restrepo Acosta",
-    "desc": "2019 Barranquilla (Colombia) - Teatro Colón"
+    "art": "דוב",
+    "desc": "קציצת פלסקביצה ממולאת בגבינה וצ'ילי גרוס"
    },
    {
-    "f": "2019_Barranquilla_(Colombia)_-_Fachada_del_Teatro_Colón.jpg",
+    "f": "Pljeskavica_ingredients.png",
+    "w": 1485,
+    "h": 1856,
+    "lic": "CC BY-SA 4.0",
+    "art": "GeoO",
+    "desc": "Pljeskavica ingredients. The visual was created on the basis of free images."
+   },
+   {
+    "f": "Pljeskavica_at_Znak_Pitanja.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Fred Cherrygarden",
+    "desc": "Pljeskavica as served at the Kafana “?” (Znak Pitanja), the oldest tavern in Belgrade, Serbia."
+   },
+   {
+    "f": "Pljeskavica_(Sarajevo).JPG",
+    "w": 3456,
+    "h": 2592,
+    "lic": "CC BY-SA 4.0",
+    "art": "BiHVolim",
+    "desc": "Pljeskavica from Sarajevo, Bosnia"
+   },
+   {
+    "f": "Pljeskavica_(5800860560).jpg",
+    "w": 3008,
+    "h": 2000,
+    "lic": "CC BY 2.0",
+    "art": "erik forsberg from Helsingborg, Sweden",
+    "desc": "pljeskavica pljeskavicas on grill"
+   },
+   {
+    "f": "Pljeskavica_1.JPG",
+    "w": 3216,
+    "h": 2144,
+    "lic": "CC0",
+    "art": "Brücke-Osteuropa",
+    "desc": "Pljeskavica - Kroatisches Hacksteak, Kroatisches Restaurant Tamaris, Dresden"
+   },
+   {
+    "f": "Pljeskavica_2.JPG",
+    "w": 3216,
+    "h": 2144,
+    "lic": "CC0",
+    "art": "Brücke-Osteuropa",
+    "desc": "Pljeskavica - Kroatisches Hacksteak, Kroatisches Restaurant Tamaris, Dresden"
+   },
+   {
+    "f": "1._Mai,_Pljeskavica,_2024_Stadtwäldchen.jpg",
+    "w": 2272,
+    "h": 1704,
+    "lic": "CC BY-SA 4.0",
+    "art": "Globetrotter19",
+    "desc": "Yugoslavian Foods Pljeskavica 1st of May/May Day in City Park neighborhood, Zugló district of Budapest."
+   },
+   {
+    "f": "Pljeskavica.jpg",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 3.0",
+    "art": "Petar Milošević",
+    "desc": "Pljeskavica served in Bitola, Macedonia."
+   },
+   {
+    "f": "Плескавица.jpg",
+    "w": 3468,
+    "h": 4624,
+    "lic": "CC BY-SA 4.0",
+    "art": "Тиверополник",
+    "desc": "Плескавица"
+   },
+   {
+    "f": "Македонска_девојачка_плескавица.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC0",
+    "art": "Делфина",
+    "desc": "Macedonian girl's burger, with minced pork."
+   }
+  ]
+ },
+ "pljeskavica-1": {
+  "q": "Belgrade Kalemegdan",
+  "c": [
+   {
+    "f": "Kalemegdan,_a10.jpg",
+    "w": 3968,
+    "h": 2976,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mickey Mystique",
+    "desc": "Kalemegdan"
+   },
+   {
+    "f": "Kalemegdan,_a04.jpg",
+    "w": 3968,
+    "h": 2976,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mickey Mystique",
+    "desc": "Kalemegdan, topovi"
+   },
+   {
+    "f": "Kalemegdan,_a17.jpg",
+    "w": 3968,
+    "h": 2976,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mickey Mystique",
+    "desc": "Kalemegdan"
+   },
+   {
+    "f": "Kalemegdan,_a14.jpg",
+    "w": 3968,
+    "h": 2976,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mickey Mystique",
+    "desc": "Kalemegdan"
+   },
+   {
+    "f": "Kalemegdan,_a13.jpg",
+    "w": 3968,
+    "h": 2976,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mickey Mystique",
+    "desc": "Kalemegdan"
+   },
+   {
+    "f": "Kalemegdan,_a06.jpg",
+    "w": 3968,
+    "h": 2976,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mickey Mystique",
+    "desc": "Kalemegdan"
+   },
+   {
+    "f": "Kalemegdan,_a23.jpg",
+    "w": 3968,
+    "h": 2976,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mickey Mystique",
+    "desc": "Kalemegdan"
+   },
+   {
+    "f": "Kalemegdan_Belgrade_busts.jpg",
+    "w": 3872,
+    "h": 2592,
+    "lic": "CC BY 2.0",
+    "art": "George Groutas",
+    "desc": "Kalemegdan is a fortress and park in an urban area neighborhood of Belgrade, the capital of Serbia. It is located in Belgrade's municipality of Stari Grad."
+   },
+   {
+    "f": "Belgrade_Fortress_Kalemegdan-9878.NEF.jpg",
+    "w": 2971,
+    "h": 2000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Zcvetkovic",
+    "desc": "Kalemegdan is the most beautiful and the most famous park in Belgrade, Serbia. It is located above the confluence of the Sava river into the river Danube, insid"
+   },
+   {
+    "f": "Kalemegdan,_Belgrade_Fortress.jpg",
     "w": 5184,
-    "h": 3888,
+    "h": 3113,
     "lic": "CC BY-SA 4.0",
-    "art": "Felipe Restrepo Acosta",
-    "desc": "2019 Barranquilla (Colombia) - Teatro Colón"
+    "art": "BrankaVV",
+    "desc": "Belgrade Fortress Kalemegdan (Serbia)."
    },
    {
-    "f": "2019_Barranquilla_(Colombia)_-_Forms_del_Teatro_Colón.jpg",
-    "w": 3801,
-    "h": 5067,
-    "lic": "CC BY-SA 4.0",
-    "art": "Felipe Restrepo Acosta",
-    "desc": "2019 Barranquilla (Colombia) - Teatro Colón"
-   },
-   {
-    "f": "Ciudad_de_Turbo_(IMO_5293286)_Barranquilla_1992.jpg",
-    "w": 3505,
-    "h": 2304,
-    "lic": "CC BY-SA 4.0",
-    "art": "Niels Johannes",
-    "desc": "C1-M-AV1 type cargo vessel Ciudad de Turbo at Barranquilla, 4 September 1992"
-   },
-   {
-    "f": "Puerto_Mocho,_Barranquilla.jpg",
-    "w": 1600,
-    "h": 900,
-    "lic": "CC BY-SA 2.0",
-    "art": "Jair Varela",
-    "desc": "Playa de Puerto Mocho, ubicada en la ciudad de Barranquilla, Colombia 11.062723689366605, -74.84409376292963"
-   },
-   {
-    "f": "Pista_de_BMX_Daniel_Barragán,_Barranquilla_(Colombia).jpg",
-    "w": 1984,
-    "h": 1488,
-    "lic": "CC BY-SA 4.0",
-    "art": "Aquos",
-    "desc": "Pista de BMX Daniel Barragán, Barranquilla (Colombia)."
-   },
-   {
-    "f": "Fábrica_de_Cultura,_Barranquilla,_Colombia.jpg",
-    "w": 2048,
-    "h": 1666,
-    "lic": "CC BY-SA 4.0",
-    "art": "A.Arango and L.B. Cano",
-    "desc": "Developed by ETH Zurich in collaboration with an international network of partners, the Fábrica de Cultura: BAQ will provide a “maker space” for teaching young "
-   },
-   {
-    "f": "Barranquilla,_Colombia_-_Vista_desde_el_Museo_Romantico.JPG",
-    "w": 2048,
-    "h": 1536,
+    "f": "Belgrade_Kalemegdan,_winter_1928-29_(colorized).jpg",
+    "w": 2060,
+    "h": 1259,
     "lic": "Public domain",
-    "art": "",
-    "desc": ""
+    "art": "Unknown authorUnknown author",
+    "desc": "Kalemegdan at the winter of 1928-29 (colorized)"
    },
    {
-    "f": "Barranquilla,_Colombia_street_view.jpg",
-    "w": 2816,
-    "h": 2112,
-    "lic": "CC BY 2.5",
-    "art": "--F3rn4nd0 06:31, 27 March 2007 (UTC)",
-    "desc": "Image of Barranquilla, Colombia."
-   },
-   {
-    "f": "World_Peace_and_Liberty_Award_Barranquilla_Colombia.jpg",
-    "w": 960,
-    "h": 1280,
+    "f": "Belgrade_Fortress_Kalemegdan-9890.NEF.jpg",
+    "w": 3002,
+    "h": 2000,
     "lic": "CC BY-SA 4.0",
-    "art": "Jdvillalobos",
-    "desc": "World Peace and Liberty Award Barranquilla Colombia"
+    "art": "Zcvetkovic",
+    "desc": "Kalemegdan is the most beautiful and the most famous park in Belgrade, Serbia. It is located above the confluence of the Sava river into the river Danube, insid"
    }
   ]
  },
- "sancocho-1": {
-  "q": "Paseo de olla Colombia",
+ "pljeskavica-2": {
+  "q": "Knez Mihailova Street",
   "c": [
    {
-    "f": "Preprando_alimentos.jpg",
-    "w": 1920,
-    "h": 1280,
-    "lic": "CC BY-SA 4.0",
-    "art": "Duberb",
-    "desc": "Mujeres firmantes de paz preparando un sancocho en paseo de olla en el rio, un elemento muy particular de la region"
-   }
-  ]
- },
- "sancocho-2": {
-  "q": "Magdalena River Barranquilla",
-  "c": [
-   {
-    "f": "Barranquilla_-_Río_Magdalena_-_panoramio_(35).jpg",
-    "w": 2252,
-    "h": 1172,
+    "f": "Knez_Mihailova_Street.JPG",
+    "w": 3200,
+    "h": 2400,
     "lic": "CC BY-SA 3.0",
-    "art": "TMbux",
-    "desc": "Barranquilla - Río Magdalena"
+    "art": "NinoBeg",
+    "desc": "Knez Mihailova Street"
    },
    {
-    "f": "Embarcaciones_río_Magdalena_Jardín_del_Río_Gran_Malecón_Barranquilla_2026-07-30-2.jpg",
+    "f": "Pyramid_on_Knez_Mihailova_Street.jpg",
+    "w": 3072,
+    "h": 4096,
+    "lic": "CC BY-SA 4.0",
+    "art": "ΣΙΤ",
+    "desc": "The Pyramid on Knez Mihailova Street in Belgrade, Serbia,showing its geographical latitude (N 44° 49' 14\") and elevation (116.75 m) inscriptions. Also pictured "
+   },
+   {
+    "f": "Knez_Mihailova_street,_Belgrade_(by_Pudelek)_2.JPG",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 3.0 rs",
+    "art": "Pudelek (Marcin Szala)",
+    "desc": "Knez Mihailova street, Belgrade"
+   },
+   {
+    "f": "Knez_Mihailova_street,_Belgrade_(by_Pudelek).JPG",
+    "w": 1627,
+    "h": 2452,
+    "lic": "CC BY-SA 3.0 rs",
+    "art": "Pudelek (Marcin Szala)",
+    "desc": "Knez Mihailova street, Belgrade"
+   },
+   {
+    "f": "Bělehrad,_Knez_Mihailova_IV.jpg",
+    "w": 4770,
+    "h": 3178,
+    "lic": "CC BY 3.0",
+    "art": "I would appreciate being notified if you use my work outside Wikimedia. More of ",
+    "desc": "Knez Mihajlova Street in central Belgrade"
+   },
+   {
+    "f": "Knez_Mihailova_ulica.JPG",
+    "w": 3216,
+    "h": 4288,
+    "lic": "CC BY-SA 3.0",
+    "art": "Photoshooterka",
+    "desc": "This is a photo of Cultural Heritage site of Serbia number ПКИЦ 1"
+   },
+   {
+    "f": "Knez_Mihailova_ulica_u_ogledalu.JPG",
+    "w": 4239,
+    "h": 3184,
+    "lic": "CC BY-SA 3.0",
+    "art": "Photoshooterka",
+    "desc": "This is a photo of Cultural Heritage site of Serbia number ПКИЦ 1"
+   },
+   {
+    "f": "Knez_Mihailova_u_ogledalu.JPG",
+    "w": 3476,
+    "h": 3216,
+    "lic": "CC BY-SA 3.0",
+    "art": "Photoshooterka",
+    "desc": "This is a photo of Cultural Heritage site of Serbia number ПКИЦ 1"
+   },
+   {
+    "f": "Knez_Mihailova_II.jpg",
+    "w": 2651,
+    "h": 3454,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dekanski",
+    "desc": "This is a photo of Cultural Heritage site of Serbia number ПКИЦ 1"
+   },
+   {
+    "f": "Knez_Mihailova_svirači.jpg",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 3.0",
+    "art": "Djordje Stakić",
+    "desc": "Кнез Михаилова - детаљ, народни оркестар"
+   },
+   {
+    "f": "Knez_Mihailova_ulica,_Beograd.JPG",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 3.0",
+    "art": "Bebauautu",
+    "desc": "Knez Mihailova ulica, Beograd - putokazi"
+   },
+   {
+    "f": "Knez_Mihailova_ulica,_Beograd_1.JPG",
+    "w": 3456,
+    "h": 5184,
+    "lic": "CC BY-SA 3.0",
+    "art": "Bebauautu",
+    "desc": "Knez Mihailova ulica, Beograd"
+   }
+  ]
+ },
+ "pljeskavica-3": {
+  "q": "Kajmak",
+  "c": [
+   {
+    "f": "Kaymak_in_Turkey.jpg",
+    "w": 2560,
+    "h": 1608,
+    "lic": "CC BY-SA 4.0",
+    "art": "E4024",
+    "desc": "Turkish kaymak, used on top of many desserts of the cuisine of Turkey."
+   },
+   {
+    "f": "DulceDeLeche.jpg",
+    "w": 2136,
+    "h": 2848,
+    "lic": "CC BY 2.0",
+    "art": "audinou from Paris, France",
+    "desc": "a jar of dulce de lecheDulce de leche"
+   },
+   {
+    "f": "Dulce_de_leche_Milkaut.jpg",
+    "w": 2235,
+    "h": 3271,
+    "lic": "CC BY-SA 3.0",
+    "art": "Foto por openfoodfacts-contributors por Open Food Facts",
+    "desc": "Dulce de leche manufactured by Milkaut"
+   },
+   {
+    "f": "Kajmak_i_priganice.jpg",
+    "w": 3744,
+    "h": 2686,
+    "lic": "CC BY-SA 4.0",
+    "art": "Milica Buha",
+    "desc": "Kaymak and priganice (kind of doughnuts), traditional meal in Montenegro"
+   },
+   {
+    "f": "Kajmak_and_Pršut_from_Montenegro_02.jpg",
+    "w": 4160,
+    "h": 3120,
+    "lic": "CC BY-SA 4.0",
+    "art": "Milica Buha",
+    "desc": "Kaymak and Njeguško pršut (prosciutto) from Montenegro"
+   },
+   {
+    "f": "Flan_con_dulce_de_leche_y_crema.jpg",
+    "w": 3000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pequeño mar",
+    "desc": "Flan con dulce de leche y crema, servido en un restaurante de Buenos Aires, Argentina, 2023."
+   },
+   {
+    "f": "Kajmak_and_Pršut_from_Montenegro_01.jpg",
+    "w": 4160,
+    "h": 3120,
+    "lic": "CC BY-SA 4.0",
+    "art": "Milica Buha",
+    "desc": "Kaymak and Njeguško pršut (prosciutto) from Montenegro"
+   },
+   {
+    "f": "Kajmak_and_Pršut_from_Montenegro_03.jpg",
+    "w": 4160,
+    "h": 3120,
+    "lic": "CC BY-SA 4.0",
+    "art": "Milica Buha",
+    "desc": "Kaymak and Njeguško pršut (prosciutto) from Montenegro"
+   },
+   {
+    "f": "Proceso_de_relleno_con_dulce_de_leche.jpg",
+    "w": 2000,
+    "h": 1333,
+    "lic": "CC BY 4.0",
+    "art": "Madamebiblio",
+    "desc": "Campeonato mundial del alfajor 2025"
+   },
+   {
+    "f": "Iraqi_Kaymak-Mosul.jpg",
+    "w": 4000,
+    "h": 2252,
+    "lic": "CC BY-SA 4.0",
+    "art": "Abdulsalam Al Dabbagh",
+    "desc": "قيمر عراقي-الموصل"
+   },
+   {
+    "f": "Cream_Drop.jpg",
+    "w": 2592,
+    "h": 3872,
+    "lic": "CC BY 2.0",
+    "art": "Kyle May",
+    "desc": "The theme of this photo is white. Shot in RAW. Used on and off-camera strobe and reflectors. No Photoshop except to rotate and convert for Web (so painful). Thi"
+   },
+   {
+    "f": "Dulce_de_leche_ingredients.png",
+    "w": 1485,
+    "h": 1788,
+    "lic": "CC BY-SA 4.0",
+    "art": "GeoO",
+    "desc": "Dulce de leche ingredients. The visual was created on the basis of free images."
+   }
+  ]
+ },
+ "tavekosi-0": {
+  "q": "Tave kosi",
+  "c": [
+   {
+    "f": "TAVE_KOSI-_agnello_allo_yogurt_albanese.jpg",
+    "w": 1024,
+    "h": 656,
+    "lic": "CC BY 2.0",
+    "art": "fugzu",
+    "desc": "appena sfornato ricetta/recipe sul mio Blog ilmondodiluvi.blogspot.com"
+   },
+   {
+    "f": "TAVE_KOSI-_agnello_allo_yogurt_albanese_-_5648689941.jpg",
+    "w": 1024,
+    "h": 743,
+    "lic": "CC BY 2.0",
+    "art": "fugzu",
+    "desc": "con un po' di riso pilaf ricetta/recipe sul mio Blog ilmondodiluvi.blogspot.com"
+   },
+   {
+    "f": "Tavë_kosi.jpg",
+    "w": 2670,
+    "h": 3311,
+    "lic": "CC BY-SA 4.0",
+    "art": "MirelaAndoni",
+    "desc": "Baked yogurt with lamb meat"
+   },
+   {
+    "f": "Tavë_kosi_in_an_earthenware_dish.jpg",
+    "w": 1698,
+    "h": 1850,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mooonswimmer",
+    "desc": "Tavë kosi, an Albanian casserole of lamb baked with yogurt, served in an earthenware dish at a restaurant in Prizren, Kosovo"
+   },
+   {
+    "f": "Tave_kosi.jpg",
+    "w": 768,
+    "h": 1024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Blerina.gica",
+    "desc": "Tave kosi"
+   },
+   {
+    "f": "Tave_kosi_me_mish_qengji.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Beseni2022",
+    "desc": "Tave kosi me mish qengji. Tave kosi elbasani."
+   },
+   {
+    "f": "Elbasan_tava.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 4.0",
+    "art": "E4024",
+    "desc": "Elbasan tava, from the Turkish cuisine."
+   },
+   {
+    "f": "Elbasan_tavë.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Violeta Myftari Gatimet Shqiptare",
+    "desc": "Elbasan tavë"
+   },
+   {
+    "f": "Elbasan_tavë_me_mish_qengji.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Violeta Myftari Gatimet Shqiptare",
+    "desc": "Elbasan tavë me mish qengji"
+   },
+   {
+    "f": "Tavë_kosi_(tavë_Elbasani).jpg",
+    "w": 1032,
+    "h": 774,
+    "lic": "CC BY-SA 4.0",
+    "art": "Muhamed Tereziu",
+    "desc": "Tavë kosi ose tavë Elbasani, is one of the most characteristic Albanian dishes. It is prepared with lamb or mutton, yogurt eggs and a little rice (optional)"
+   },
+   {
+    "f": "Tavë_kosi_në_sofër.jpg",
+    "w": 1170,
+    "h": 1168,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nesakitchenhome",
+    "desc": "Tavë kosi në sofër"
+   },
+   {
+    "f": "Tavë_kosi_me_mish_pule.jpg",
     "w": 1280,
     "h": 960,
     "lic": "CC BY-SA 4.0",
-    "art": "Jdvillalobos",
-    "desc": "Embarcaciones río Magdalena Jardín del Río Gran Malecón Barranquilla 2026-07-30"
-   },
+    "art": "Klea E. A.*",
+    "desc": "Sour cream casserole with chicken"
+   }
+  ]
+ },
+ "tavekosi-1": {
+  "q": "Elbasan Albania",
+  "c": [
    {
-    "f": "Barranquilla_-_Río_Magdalena_-_panoramio_(54).jpg",
-    "w": 2376,
-    "h": 1727,
+    "f": "Elbasan_Arena_stadium_in_Elbasan,_Albania_2.jpg",
+    "w": 3200,
+    "h": 2368,
     "lic": "CC BY-SA 3.0",
-    "art": "TMbux",
-    "desc": "Barranquilla - Río Magdalena"
+    "art": "Leeturtle",
+    "desc": "View from the main entrance of the stadium of Elbasan, Albania. The venue was renovated in 2014 and hosts some of the games of the Albanian national team and of"
    },
    {
-    "f": "Barranquilla_Zona_Industrial.jpg",
-    "w": 1777,
-    "h": 973,
-    "lic": "Public domain",
-    "art": "Jesús González",
-    "desc": "View of the industrial zone of Barranquilla (Colombia) from the Magdalena river."
+    "f": "Elbasan_Arena_2016.jpg",
+    "w": 4912,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "Albinfo",
+    "desc": "Elbasan Arena, sports stadium in Elbasan"
    },
    {
-    "f": "Barranquilla_Bridge_over_Magdalena_River,_Colombia.jpg",
-    "w": 2816,
-    "h": 2112,
-    "lic": "CC BY 2.5",
-    "art": "--F3rn4nd0 05:52, 27 March 2007 (UTC)",
-    "desc": "Image of the old Barranquilla bridge over magdalena river, Colombia"
+    "f": "Elbasan_Arena_2016_(cropped).jpg",
+    "w": 4399,
+    "h": 2461,
+    "lic": "CC BY-SA 4.0",
+    "art": "Albinfo",
+    "desc": "Elbasan Arena, sports stadium in Elbasan"
    },
    {
-    "f": "Washerwomen_on_the_Magdalena,_near_Barranquilla,_South_America_LCCN2005677285.jpg",
-    "w": 5120,
-    "h": 3492,
-    "lic": "Public domain",
-    "art": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
-    "desc": "Title: Washerwomen on the Magdalena, near Barranquilla, South America Abstract/medium: 1 photographic print : stereograph."
+    "f": "Ruzhdi_Bizhuta_Stadium1.jpg",
+    "w": 1600,
+    "h": 1100,
+    "lic": "CC BY-SA 3.0",
+    "art": "Oltianruci",
+    "desc": "The Ruzhdi Bizhuta Stadium, home of KF Elbasani"
    },
    {
-    "f": "Barranquilla_desde_el_tajamar_occidental.jpg",
+    "f": "Elbasan_Arena.jpg",
+    "w": 956,
+    "h": 717,
+    "lic": "CC BY-SA 4.0",
+    "art": "Vergogc",
+    "desc": "Elbasan Arena Stadium"
+   },
+   {
+    "f": "Elbasan_-_Naziresha_Mosque_(by_Pudelek).JPG",
+    "w": 1746,
+    "h": 2856,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pudelek",
+    "desc": "This is a photo of a monument in Albania, number:"
+   },
+   {
+    "f": "Elbasan,_Albania_-_traditional_Albanian_clothing.jpg",
+    "w": 3194,
+    "h": 2459,
+    "lic": "CC BY 2.0",
+    "art": "Sharon Hahn Darlin",
+    "desc": "traditional Albanian clothing"
+   },
+   {
+    "f": "Elbasan_Castle,_Elbasan,_Albania_-_29_October_2022.jpg",
+    "w": 3639,
+    "h": 2757,
+    "lic": "CC BY 2.0",
+    "art": "Sharon Hahn Darlin",
+    "desc": "Elbasan Castle, Elbasan, Albania"
+   },
+   {
+    "f": "Elbasan,_Albania_-_View_through_Arch,_2022.jpg",
+    "w": 2745,
+    "h": 2883,
+    "lic": "CC BY 2.0",
+    "art": "Sharon Hahn Darlin",
+    "desc": "Elbasan, Albania - View through Arch, 2022"
+   },
+   {
+    "f": "Elbasan_Castle,_Elbasan,_Albania_October_2022.jpg",
+    "w": 3856,
+    "h": 2892,
+    "lic": "CC BY 2.0",
+    "art": "Sharon Hahn Darlin",
+    "desc": "Elbasan Castle, Elbasan, Albania October 2022"
+   },
+   {
+    "f": "Elbasan,_Albania_-_Stone_room.jpg",
+    "w": 3963,
+    "h": 2972,
+    "lic": "CC BY 2.0",
+    "art": "Sharon Hahn Darlin",
+    "desc": "not a chapel, just a little sitting room"
+   },
+   {
+    "f": "Elbasan,_Albania_-_Candlestick_style_telephone.jpg",
+    "w": 2804,
+    "h": 3883,
+    "lic": "CC BY 2.0",
+    "art": "Sharon Hahn Darlin",
+    "desc": "candlestick telephone - but with push button numbers"
+   }
+  ]
+ },
+ "tavekosi-2": {
+  "q": "Berat Albania",
+  "c": [
+   {
+    "f": "2011_Berat,_Meczet_Kawalerów.JPG",
+    "w": 2569,
+    "h": 2804,
+    "lic": "CC BY-SA 4.0",
+    "art": "Marcin Konsek",
+    "desc": "This is a photo of a monument in Albania, number:"
+   },
+   {
+    "f": "The_old_city_of_Berat.jpg",
+    "w": 4592,
+    "h": 3448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ivan Koev",
+    "desc": "Old city of Berat"
+   },
+   {
+    "f": "Berat_-_view_from_castle.JPG",
+    "w": 2161,
+    "h": 1512,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pudelek",
+    "desc": "This is a photo of a monument in Albania, number:"
+   },
+   {
+    "f": "Berat_(by_Pudelek).jpg",
+    "w": 3425,
+    "h": 1824,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pudelek",
+    "desc": "Berat, Albania"
+   },
+   {
+    "f": "Berat_Castle_(by_Pudelek)_2.JPG",
+    "w": 2304,
+    "h": 1536,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pudelek",
+    "desc": "This is a photo of a monument in Albania, number:"
+   },
+   {
+    "f": "Berat_-_Gorica_Bridge_(by_Pudelek).JPG",
+    "w": 3056,
+    "h": 2037,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pudelek",
+    "desc": "This is a photo of a monument in Albania, number:"
+   },
+   {
+    "f": "Berat,_Albania_November_2022_-_Gate.jpg",
+    "w": 2379,
+    "h": 1984,
+    "lic": "CC BY 2.0",
+    "art": "Sharon Hahn Darlin",
+    "desc": "Berat, Albania November 2022 - Gate"
+   },
+   {
+    "f": "Berat,_Albania_November_2022_-_Breakfast.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY 2.0",
+    "art": "Sharon Hahn Darlin",
+    "desc": "Berat, Albania November 2022 - Breakfast"
+   },
+   {
+    "f": "Berat,_Albania_November_2022_-_Shops_and_Truck.jpg",
+    "w": 3869,
+    "h": 2570,
+    "lic": "CC BY 2.0",
+    "art": "Sharon Hahn Darlin",
+    "desc": "Berat, Albania November 2022 - Shops and Truck"
+   },
+   {
+    "f": "Berat,_Albania_November_2022_-_Horse_at_the_Ruins_of_the_White_Mosque,_Berat_Castle.jpg",
+    "w": 3688,
+    "h": 2766,
+    "lic": "CC BY 2.0",
+    "art": "Sharon Hahn Darlin",
+    "desc": "The Ruins of the White Mosque, Berat Castle"
+   },
+   {
+    "f": "Berat,_Albania_November_2022_-_Castle_view,_Coffee_and_Flag.jpg",
+    "w": 3971,
+    "h": 2978,
+    "lic": "CC BY 2.0",
+    "art": "Sharon Hahn Darlin",
+    "desc": "🇦🇱 ☕️"
+   },
+   {
+    "f": "Berat,_Albania_November_2022_-_Petrol_Station.jpg",
+    "w": 3806,
+    "h": 2854,
+    "lic": "CC BY 2.0",
+    "art": "Sharon Hahn Darlin",
+    "desc": "Berat, Albania November 2022 - Petrol Station"
+   }
+  ]
+ },
+ "tavekosi-3": {
+  "q": "Albanian yogurt",
+  "c": [
+   {
+    "f": "Salcë_kosi_me_ullinj.jpg",
+    "w": 2862,
+    "h": 3708,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rrezjaediellit",
+    "desc": "Strained yogurt with olives"
+   },
+   {
+    "f": "Kos_i_mesëm_bjekshë.jpg",
+    "w": 1242,
+    "h": 2208,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mi cereza",
+    "desc": "Miks frutash"
+   },
+   {
+    "f": "Kos_deleje.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Gatimet shqiptare",
+    "desc": "kos deleje"
+   },
+   {
+    "f": "Kos_deleje_nga_bjeshkët_e_Rugovës.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Gatimet shqiptare",
+    "desc": "kos deleje"
+   },
+   {
+    "f": "Kos_me_mjaltë_dhe_arra.jpg",
+    "w": 2569,
+    "h": 3574,
+    "lic": "CC BY-SA 4.0",
+    "art": "MirelaAndoni",
+    "desc": "Kos shtëpie me mjaltë dhe arra"
+   },
+   {
+    "f": "Mantia_me_kos.jpg",
+    "w": 4160,
+    "h": 3120,
+    "lic": "CC BY-SA 4.0",
+    "art": "Violeta Myftari Gatimet Shqiptare",
+    "desc": "Mantia me kos"
+   },
+   {
+    "f": "Fli_saçi_me_djath,_kos_dhe_speca.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Gatimet shqiptare",
+    "desc": "fli saçi"
+   },
+   {
+    "f": "Mantija_me_kos_dhe_hudhër.jpg",
+    "w": 2048,
+    "h": 1531,
+    "lic": "CC BY-SA 4.0",
+    "art": "Gatimet shqiptare",
+    "desc": "mantija"
+   },
+   {
+    "f": "Dhallë_served_in_Agroturizëm_via_Egnatia_near_Peqin_in_Albania.jpg",
+    "w": 3056,
+    "h": 3056,
+    "lic": "CC0",
+    "art": "Vyolltsa",
+    "desc": "​Dhallë, buttermilk, a refreshing, savory yogurt drink. It is made by whisking together plain yogurt, cold water, and a pinch of salt."
+   },
+   {
+    "f": "Tavë_kosi.jpg",
+    "w": 2670,
+    "h": 3311,
+    "lic": "CC BY-SA 4.0",
+    "art": "MirelaAndoni",
+    "desc": "Baked yogurt with lamb meat"
+   },
+   {
+    "f": "Dredhanik_me_djathë_dhe_kos.jpg",
+    "w": 2867,
+    "h": 4297,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rrezjaediellit",
+    "desc": "Spiral phyllo pie with cheese and yogurt"
+   },
+   {
+    "f": "Burani_set.jpg",
+    "w": 3000,
+    "h": 3583,
+    "lic": "CC BY-SA 4.0",
+    "art": "JonaSali29",
+    "desc": "burani with yogurt and grilled squash"
+   }
+  ]
+ },
+ "minchi-0": {
+  "q": "Minchi Macau",
+  "c": [
+   {
+    "f": "Minchi.jpg",
     "w": 2048,
     "h": 1536,
     "lic": "CC BY 3.0",
-    "art": "José David Villalobos",
-    "desc": "Barranquilla a lo lejos desde el tajamar occidental"
-   },
+    "art": "Adriao",
+    "desc": "Minchi, a dish from Macau."
+   }
+  ]
+ },
+ "minchi-1": {
+  "q": "Senado Square Macau",
+  "c": [
    {
-    "f": "Jardín_del_Río_Gran_Malecón_Barranquilla_2026-07-30-4.jpg",
-    "w": 960,
-    "h": 1280,
+    "f": "Light_and_shadow_(in_Macau).jpg",
+    "w": 3456,
+    "h": 4608,
     "lic": "CC BY-SA 4.0",
-    "art": "Jdvillalobos",
-    "desc": "Jardín del Río Gran Malecón Barranquilla 2026-07-30"
+    "art": "Pauloleong2002",
+    "desc": "An exhibition located at Senado Square in Macau, for Jade Rabbit Mid-Autumn festival ( In Chinese folklore, the Jade Rabbit was an animal that lived on the moon"
    },
    {
-    "f": "Jardín_del_Río_Gran_Malecón_Barranquilla_2026-07-30-2.jpg",
-    "w": 960,
-    "h": 1280,
-    "lic": "CC BY-SA 4.0",
-    "art": "Jdvillalobos",
-    "desc": "Jardín del Río Gran Malecón Barranquilla 2026-07-30"
+    "f": "Senado_Square,_Macau_-_20101117.jpg",
+    "w": 2592,
+    "h": 3872,
+    "lic": "CC BY-SA 3.0",
+    "art": "Jacklee.",
+    "desc": "Largo do Senado (Senado Square), Macau."
    },
    {
-    "f": "Embarcaciones_Jardín_del_Río_Gran_Malecón_Barranquilla_2026-07-30.jpg",
-    "w": 960,
-    "h": 1280,
-    "lic": "CC BY-SA 4.0",
-    "art": "Jdvillalobos",
-    "desc": "Embarcaciones Jardín del Río Gran Malecón Barranquilla 2026-07-30"
+    "f": "Senado_Square,_Macau_(5235016236).jpg",
+    "w": 2000,
+    "h": 3008,
+    "lic": "CC BY 2.0",
+    "art": "Rob Young from United Kingdom",
+    "desc": "Senado Square, Macau"
    },
    {
-    "f": "Washerwomen_on_the_Magdalena,_near_Barranquilla,_South_America_LCCN2005677285_(cropped).jpg",
-    "w": 4515,
-    "h": 2734,
+    "f": "Senado_Square_,_Macau_-_panoramio.jpg",
+    "w": 2048,
+    "h": 2047,
+    "lic": "CC BY 3.0",
+    "art": "Николай Максимович",
+    "desc": "Senado Square , Macau"
+   },
+   {
+    "f": "Senado_Square_,_Macau_-_panoramio_(2).jpg",
+    "w": 2048,
+    "h": 2048,
+    "lic": "CC BY 3.0",
+    "art": "Николай Максимович",
+    "desc": "Senado Square , Macau"
+   },
+   {
+    "f": "Macau_Senate_Square_at_Night.jpg",
+    "w": 1542,
+    "h": 1156,
     "lic": "Public domain",
-    "art": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
-    "desc": "Title: Washerwomen on the Magdalena, near Barranquilla, South America Abstract/medium: 1 photographic print : stereograph."
+    "art": "The Red Hat of Pat Ferrick at English Wikipedia",
+    "desc": "Senátní náměstí v Macau v noci"
    },
    {
-    "f": "Jardín_del_Río_Gran_Malecón_Barranquilla_2026-07-30-3.jpg",
-    "w": 1280,
+    "f": "Macau_-_Senado_Square.jpg",
+    "w": 6016,
+    "h": 4016,
+    "lic": "CC BY 2.0",
+    "art": "kewl",
+    "desc": "Macau"
+   },
+   {
+    "f": "Senado_Square_,_Macau_-_panoramio_(1).jpg",
+    "w": 2048,
+    "h": 2048,
+    "lic": "CC BY 3.0",
+    "art": "Николай Максимович",
+    "desc": "Senado Square , Macau"
+   },
+   {
+    "f": "Centre_of_Makau.jpg",
+    "w": 800,
+    "h": 600,
+    "lic": "CC BY 2.5",
+    "art": "Андрей Суриков / Andrey Surikov. Original uploader was Сура at ru.wikipedia",
+    "desc": "Одна из центральных площадей Макао / Macau centre. Главная площадь старого Макао известна мостовой из волнистой мозаики."
+   },
+   {
+    "f": "'Senado_Square'_during_Christmas_festivities..jpg",
+    "w": 1797,
+    "h": 1170,
+    "lic": "Public domain",
+    "art": "Rudolph.A.furtado",
+    "desc": "\"Senado Square\" which has an area of approx 3700Sq m is a traditional Portuguese era townsquare."
+   },
+   {
+    "f": "Senado_Square_in_Macau01.jpg",
+    "w": 1440,
     "h": 960,
+    "lic": "CC BY-SA 3.0",
+    "art": "Kounosu",
+    "desc": "Senado Square on Christmas"
+   },
+   {
+    "f": "Senado_Square_(47620936).jpeg",
+    "w": 2048,
+    "h": 1355,
+    "lic": "CC BY-SA 3.0",
+    "art": "Chris Brown",
+    "desc": "500px provided description: Senado Square [#Macau ,#Senado Square]"
+   }
+  ]
+ },
+ "minchi-2": {
+  "q": "Ruins of St. Paul's Macau",
+  "c": [
+   {
+    "f": "Na_Tcha_Temple_and_the_Ruins_of_St._Paul's.jpg",
+    "w": 3120,
+    "h": 4160,
+    "lic": "CC0",
+    "art": "Mx. Granger",
+    "desc": "Contrasts in historic Macau: a still-active traditional Chinese temple peeks out from behind the ruins of St. Paul's Cathedral."
+   },
+   {
+    "f": "Ruins_of_St._Paul,_Macau,_during_a_festival.jpg",
+    "w": 2322,
+    "h": 4128,
     "lic": "CC BY-SA 4.0",
-    "art": "Jdvillalobos",
-    "desc": "Jardín del Río Gran Malecón Barranquilla 2026-07-30"
+    "art": "Inaki.alegria",
+    "desc": "Ruins of St. Paul, Macau, during a festival, January 2023"
+   },
+   {
+    "f": "Ruins_of_St_Paul's,_Macau_(30843847251).jpg",
+    "w": 3456,
+    "h": 5184,
+    "lic": "CC BY-SA 2.0",
+    "art": "Joybot",
+    "desc": "I can't quite believe this is the same Macau I visited in 1998, when this place just seemed to be deserted."
+   },
+   {
+    "f": "Ruins_of_St._Paul's_-_Macau_(2017).jpg",
+    "w": 960,
+    "h": 1280,
+    "lic": "CC BY-SA 4.0",
+    "art": "Thom Devereux",
+    "desc": "The front of the Ruins of St Pauls on the old island of Macau."
+   },
+   {
+    "f": "The_Ruins_of_St._Paul's_in_Macau.jpg",
+    "w": 4317,
+    "h": 3110,
+    "lic": "CC BY-SA 4.0",
+    "art": "BenjPhoto",
+    "desc": "The façade over the small hill, with the stone steps leading up to it and the tourists who crowd the stairs."
+   },
+   {
+    "f": "Ruins_Of_St_Paul's_Cathedral,_Macau.jpg",
+    "w": 2186,
+    "h": 2145,
+    "lic": "CC BY-SA 3.0",
+    "art": "Brenden Brain",
+    "desc": "Ruins Of St Paul's Cathedral, Macau"
+   },
+   {
+    "f": "Ruins_of_St._Pauls,_Macau_(5234431699).jpg",
+    "w": 2000,
+    "h": 3008,
+    "lic": "CC BY 2.0",
+    "art": "Rob Young from United Kingdom",
+    "desc": "Ruins of St. Pauls, Macau"
+   },
+   {
+    "f": "Ruins_of_St_Pauls,_Macau_(2051952763).jpg",
+    "w": 3045,
+    "h": 2285,
+    "lic": "CC BY 2.0",
+    "art": "yeowatzup",
+    "desc": "Ruins of St Paul's, Macau"
+   },
+   {
+    "f": "Ruins_of_St_Pauls,_Macau_(2051961545).jpg",
+    "w": 2304,
+    "h": 3072,
+    "lic": "CC BY 2.0",
+    "art": "yeowatzup",
+    "desc": "Ruins of St Paul's, Macau"
+   },
+   {
+    "f": "Ruins_of_St_Pauls,_Macau_(2052747518).jpg",
+    "w": 2304,
+    "h": 3072,
+    "lic": "CC BY 2.0",
+    "art": "yeowatzup",
+    "desc": "Ruins of St Paul's, Macau"
+   },
+   {
+    "f": "The_Ruins_of_St._Pauls,_Macau_(6847680308).jpg",
+    "w": 4064,
+    "h": 2699,
+    "lic": "CC BY 2.0",
+    "art": "Michal Osmenda from Brussels, Belgium",
+    "desc": "The Ruins of St. Paul's (Portuguese: Ruínas de São Paulo, Chinese: 大三巴牌坊; pinyin: Dàsānbā Páifāng) refers to the ruins of a 16th century complex in Macau includ"
+   },
+   {
+    "f": "Ruins_of_St._Paul's,_Macau.JPG",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 3.0",
+    "art": "User:Løken",
+    "desc": "Ruins of St. Paul's, Macau"
+   }
+  ]
+ },
+ "minchi-3": {
+  "q": "Macanese cuisine",
+  "c": [
+   {
+    "f": "Cuisine_in_Macau_1.jpg",
+    "w": 1536,
+    "h": 2560,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pauloleong2002",
+    "desc": "This photo has been taken in the country: China"
+   },
+   {
+    "f": "Buffet_in_Macau_3.jpg",
+    "w": 2560,
+    "h": 1536,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pauloleong2002",
+    "desc": "Buffet in Macau"
+   },
+   {
+    "f": "Buffet_in_Macau_2.jpg",
+    "w": 2560,
+    "h": 1536,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pauloleong2002",
+    "desc": "Buffet in Macau"
+   },
+   {
+    "f": "Banana_split_(outside_its_origin).jpg",
+    "w": 1516,
+    "h": 1942,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pauloleong2002",
+    "desc": "This photo has been taken in the country: Vietnam"
+   },
+   {
+    "f": "Portuguese_food_in_Macau_2.jpg",
+    "w": 2560,
+    "h": 1536,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pauloleong2002",
+    "desc": "This photo has been taken in the country: China"
+   },
+   {
+    "f": "蛋白燕窩撻.jpg",
+    "w": 2560,
+    "h": 1536,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pauloleong2002",
+    "desc": "Egg tart (contain only egg white and edible bird's nest )"
+   },
+   {
+    "f": "葡式雜燴.jpg",
+    "w": 2560,
+    "h": 1536,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pauloleong2002",
+    "desc": "This photo has been taken in the country: China"
+   },
+   {
+    "f": "鐵板餐.jpg",
+    "w": 2534,
+    "h": 1211,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pauloleong2002",
+    "desc": "Iron-plate meal, characterized by the use of a heated iron plate and serve the food.The plate makes the sauce boil instantly, and the sauce's water quickly evap"
+   },
+   {
+    "f": "腐竹白果糖水.jpg",
+    "w": 2560,
+    "h": 1536,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pauloleong2002",
+    "desc": "Dried Bean curd and Ginkgo Dessert, which is quite common in Macau."
+   },
+   {
+    "f": "Hainanese_chicken_rice_(in_Macau).jpg",
+    "w": 2560,
+    "h": 1536,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pauloleong2002",
+    "desc": "Hainanese chicken rice, which is a dish very common in Macau."
+   },
+   {
+    "f": "Buffet_in_Macau_1.jpg",
+    "w": 2560,
+    "h": 1536,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pauloleong2002",
+    "desc": "Buffet in Macau"
+   },
+   {
+    "f": "Vegetarian_food_of_Macao_(in_Thai_style).jpg",
+    "w": 3456,
+    "h": 4608,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pauloleong2002",
+    "desc": "This photo has been taken in the country: China"
+   }
+  ]
+ },
+ "conchsalad-0": {
+  "q": "Conch salad Bahamas",
+  "c": [
+   {
+    "f": "Conch_salad_2022_2.jpg",
+    "w": 2058,
+    "h": 1242,
+    "lic": "CC BY 3.0",
+    "art": "Hannah On The Go",
+    "desc": "Conch salad being prepared in the Bahamas, March 2022"
+   },
+   {
+    "f": "Conch_salad_2022_3.jpg",
+    "w": 2088,
+    "h": 1242,
+    "lic": "CC BY 3.0",
+    "art": "Hannah On The Go",
+    "desc": "Conch salad being prepared in the Bahamas, March 2022"
+   },
+   {
+    "f": "Conch_salad_2022_1.jpg",
+    "w": 1926,
+    "h": 1172,
+    "lic": "CC BY 3.0",
+    "art": "Hannah On The Go",
+    "desc": "Conch salad being prepared in the Bahamas, March 2022"
+   }
+  ]
+ },
+ "conchsalad-1": {
+  "q": "Nassau Bahamas",
+  "c": [
+   {
+    "f": "American_Tourists_in_Nassau,_Bahamas,_1962.tif",
+    "w": 1243,
+    "h": 1227,
+    "lic": "CC BY 4.0",
+    "art": "Kathy Vreeland",
+    "desc": "American Tourists in Nassau, Bahamas, 1962."
+   },
+   {
+    "f": "Nassau_Bahamas,_view_from_cruise_ship,_May_1992_01.jpg",
+    "w": 5705,
+    "h": 4137,
+    "lic": "CC BY-SA 4.0",
+    "art": "Infrogmation",
+    "desc": "Nassau Bahamas, view from cruise ship at dock, May 1992"
+   },
+   {
+    "f": "Nassau,_Bahamas_aerial_view.jpg",
+    "w": 7275,
+    "h": 4850,
+    "lic": "CC BY 4.0",
+    "art": "Quintin Soloviev",
+    "desc": "Aerial view of downtown Nassau, Bahamas (pop. 292,522), the capital and largest city of The Bahamas."
+   },
+   {
+    "f": "Signage_encouraging_condom_usage_in_Nassau,_the_Bahamas.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC0",
+    "art": "SinaSabet28",
+    "desc": "Signage encouraging condom usage in Nassau, the Bahamas"
+   },
+   {
+    "f": "Nassau_-_Addington_House.jpg",
+    "w": 4953,
+    "h": 3703,
+    "lic": "CC BY 4.0",
+    "art": "P. Hughes",
+    "desc": "Addington House, Nassau, Bahamas"
+   },
+   {
+    "f": "Tourist_locations_Guide_Post,_Nassau,_Bahamas_(2019).jpg",
+    "w": 3456,
+    "h": 3456,
+    "lic": "CC BY 2.0",
+    "art": "Just a Brazilian man from Brazil",
+    "desc": "Nassau, Bahamas"
+   },
+   {
+    "f": "Nassau_-_Magna_Carta_Court.jpg",
+    "w": 5140,
+    "h": 3843,
+    "lic": "CC BY 4.0",
+    "art": "P. Hughes",
+    "desc": "Magna Carta Court, Parliament Street, Nassau, Bahamas"
+   },
+   {
+    "f": "Nassau_-_Annunciation_Greek_Orthodox_Church.jpg",
+    "w": 4652,
+    "h": 3874,
+    "lic": "CC BY 4.0",
+    "art": "P. Hughes",
+    "desc": "Annunciation Greek Orthodox Church, Nassau, Bahamas"
+   },
+   {
+    "f": "Nassau_-_Colonial_house_architecture.jpg",
+    "w": 5009,
+    "h": 3964,
+    "lic": "CC BY 4.0",
+    "art": "P. Hughes",
+    "desc": "On West Street, next to Greek Orthodox church"
+   },
+   {
+    "f": "Queen's_staircase,_Nassau,_Bahamas.jpg",
+    "w": 3565,
+    "h": 5221,
+    "lic": "CC BY-SA 3.0",
+    "art": "JERRYE AND ROY KLOTZ MD",
+    "desc": "CARVED OUT OF SOLID LIMESTONE IN THE LATE 18TH C. BY SLAVES; IT HAS 65 STEPS AND IS NAMED FOR QUEEN VICTORIA WHO REIGNED FOR 65 YEARS; THIS IS THE VIEW FROM THE"
+   },
+   {
+    "f": "Nassau_-_conch_shells.jpg",
+    "w": 5704,
+    "h": 4024,
+    "lic": "CC BY 4.0",
+    "art": "P. Hughes",
+    "desc": "Conch shells, Nassau, Bahamas"
+   },
+   {
+    "f": "Tourist_hugs_a_local_woman,_Nassau,_Bahamas_(2005).jpg",
+    "w": 1536,
+    "h": 2048,
+    "lic": "CC BY-SA 3.0",
+    "art": "colonelu,danut",
+    "desc": "NASSAU-BAHAMAS"
+   }
+  ]
+ },
+ "conchsalad-2": {
+  "q": "Arawak Cay",
+  "c": [
+   {
+    "f": "Arawak_Cay.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY 4.0",
+    "art": "LittleT889",
+    "desc": "Arawak Cay"
+   },
+   {
+    "f": "Arawak_Cay_2.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY 4.0",
+    "art": "LittleT889",
+    "desc": "Arawak Cay"
+   },
+   {
+    "f": "Bahamas_1988_(089)_New_Providence_Coral_World,_Nassau_(22871087664).jpg",
+    "w": 6395,
+    "h": 4137,
+    "lic": "CC BY-SA 2.0",
+    "art": "Rüdiger Stehn from Kiel, Deutschland",
+    "desc": "Blick vom Cable Beach zur Arawak Cay und dahinter Silver Cay (auch Coral Island oder Crystal Cay genannt) mit der Turm von Coral World (später Crystal Cay Marin"
+   },
+   {
+    "f": "Bahamas_1988_(092)_New_Providence_Coral_World,_Nassau_(23473033666).jpg",
+    "w": 6368,
+    "h": 4140,
+    "lic": "CC BY-SA 2.0",
+    "art": "Rüdiger Stehn from Kiel, Deutschland",
+    "desc": "Blick vom Arawak Cay nach Silver Cay (auch Coral Island oder Crystal Cay genannt) mit dem Turm von Coral Island &lt;a href=\"https://de.wikipedia.org/wiki/Nassau"
+   }
+  ]
+ },
+ "conchsalad-3": {
+  "q": "Queen conch shell",
+  "c": [
+   {
+    "f": "Queen_Conch_shell._Kilmaronock,_Military_Road,_West_Dunbartonshire.jpg",
+    "w": 4896,
+    "h": 2752,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rosser1954",
+    "desc": "Queen Conch shell. Kilmaronock, Military Road, West Dunbartonshire"
+   },
+   {
+    "f": "Queen_Conch_Shell_-_DPLA_-_6d662cdc4abca15490e3e5ab4d18612e.jpg",
+    "w": 2000,
+    "h": 1312,
+    "lic": "Public domain",
+    "art": "Department of the Interior. U.S. Fish and Wildlife Service. National Conservatio",
+    "desc": "Note: Some of the following information may have arrived from the agency cut off or incomplete. Alternative Title: Strombus gigas. Creator: Heilemann, Tami. Des"
+   },
+   {
+    "f": "Queen_conch_quary_and_shell_heap._Nassau_(38869939351).jpg",
+    "w": 1500,
+    "h": 1008,
+    "lic": "CC BY 2.0",
+    "art": "Dr Mary Gillham Archive Project",
+    "desc": "Nassau Conch fisheries and fish"
+   },
+   {
+    "f": "Nassau_-_conch_shells.jpg",
+    "w": 5704,
+    "h": 4024,
+    "lic": "CC BY 4.0",
+    "art": "P. Hughes",
+    "desc": "Conch shells, Nassau, Bahamas"
+   },
+   {
+    "f": "Strombus_gigas_shell_(queen_conch)_(San_Salvador_Island,_Bahamas)_1_(15955706170).jpg",
+    "w": 3000,
+    "h": 2400,
+    "lic": "CC BY 2.0",
+    "art": "James St. John",
+    "desc": "Strombus gigas Linnaeus, 1758 - queen conch shell on shallow subtidal seafloor (aragonite sand substrate). (photo taken by Mark Peter) Gastropods are slug-like "
+   },
+   {
+    "f": "Live_Queen_Conch,_Guantanamo.jpg",
+    "w": 752,
+    "h": 543,
+    "lic": "Public domain",
+    "art": "Unknown authorUnknown author",
+    "desc": "photo of living Lobatus gigas, the Queen Conch is a large, marine, gastropod mollusk. It has a spiral-shaped shell with a glossy pink or orange interior."
+   },
+   {
+    "f": "Queen_Conch_from_Cobblers_Reef.jpg",
+    "w": 800,
+    "h": 726,
+    "lic": "CC BY-SA 3.0",
+    "art": "Johnmartindavies",
+    "desc": "Not only is the shell of this Cobblers Reef Conch spectacular, but well prepared the meat is as tasty as a lobster."
+   },
+   {
+    "f": "Strombus_gigas_(queen_conch)_4_(49051596043).jpg",
+    "w": 2160,
+    "h": 2531,
+    "lic": "CC BY 2.0",
+    "art": "James St. John",
+    "desc": "Strombus gigas Linnaeus, 1758 - queen conch (abapertural view; ~9.0 centimeters across at its widest) This species is also known as Eustrombus gigas and Lobatus"
+   },
+   {
+    "f": "Old_queen_Conch_shells._Sanded_over._Little_San_Salvador._(38839906912).jpg",
+    "w": 1500,
+    "h": 977,
+    "lic": "CC BY 2.0",
+    "art": "Dr Mary Gillham Archive Project",
+    "desc": "Marine Life. Lagoon. Little San Salvador."
+   },
+   {
+    "f": "Strombus_gigas_(queen_conch)_3_(25058998465).jpg",
+    "w": 2278,
+    "h": 2743,
+    "lic": "CC BY 2.0",
+    "art": "James St. John",
+    "desc": "Strombus gigas Linnaeus, 1758 - queen conch (apertural view) (public display, Bailey-Matthews Shell Museum, Sanibel Island, Florida, USA) This species is also k"
+   },
+   {
+    "f": "Strombus_gigas_(queen_conch)_2_(24466211606).jpg",
+    "w": 3215,
+    "h": 2446,
+    "lic": "CC BY 2.0",
+    "art": "James St. John",
+    "desc": "Strombus gigas Linnaeus, 1758 - queen conch (apical view) (public display, Bailey-Matthews Shell Museum, Sanibel Island, Florida, USA) This species is also know"
+   },
+   {
+    "f": "Strombus_gigas_(queen_conch)_6_(49051596283).jpg",
+    "w": 2849,
+    "h": 2414,
+    "lic": "CC BY 2.0",
+    "art": "James St. John",
+    "desc": "Strombus gigas Linnaeus, 1758 - queen conch (apical view; ~9.2 centimeters across at its widest) This species is also known as Eustrombus gigas and Lobatus giga"
+   }
+  ]
+ },
+ "octopuscurry-0": {
+  "q": "Octopus curry Seychelles",
+  "c": []
+ },
+ "octopuscurry-1": {
+  "q": "Victoria Seychelles market",
+  "c": [
+   {
+    "f": "Market_Street_Victoria_Seychelles_2.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Radosław Botev",
+    "desc": "Market Street, Victoria, Seychelles"
+   },
+   {
+    "f": "Victoria_Market,_Seychelles_3.jpg",
+    "w": 1277,
+    "h": 717,
+    "lic": "CC0",
+    "art": "Radosław Botev",
+    "desc": "Victoria Market, Seychelles"
+   },
+   {
+    "f": "Victoria_Market,_Seychelles_1.jpg",
+    "w": 1281,
+    "h": 720,
+    "lic": "CC0",
+    "art": "Radosław Botev",
+    "desc": "Victoria Market, Seychelles"
+   },
+   {
+    "f": "Victoria_Market,_Seychelles_2.jpg",
+    "w": 1281,
+    "h": 720,
+    "lic": "CC0",
+    "art": "Radosław Botev",
+    "desc": "Victoria Market, Seychelles"
+   },
+   {
+    "f": "Market_in_Victoria,_Mahe_Island,_Seychelles_-_6301879058.jpg",
+    "w": 4022,
+    "h": 2959,
+    "lic": "CC BY 2.0",
+    "art": "Fabio Achilli",
+    "desc": "The market in the heart of Victoria, Mahe Island, Seychelles."
+   },
+   {
+    "f": "Vendors_and_produce,_Sir_Selwyn_Clarke_Market,_Victoria,_Seychelles_-_17541241251.jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY 2.0",
+    "art": "So Seychelles",
+    "desc": "Victoria Market, Seychelles"
+   },
+   {
+    "f": "Vendors_and_produce,_Sir_Selwyn_Clarke_Market,_Victoria,_Seychelles_-_17539434362.jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY 2.0",
+    "art": "So Seychelles",
+    "desc": "Victoria Market, Seychelles"
+   },
+   {
+    "f": "Victoria_Seychelles_1970s.jpg",
+    "w": 1065,
+    "h": 690,
+    "lic": "Public domain",
+    "art": "Photography by Dino Sassi - Marcel Fayon, Photo Eden LTD",
+    "desc": "Busy shanty shops on Market Street, Victoria, Seychelles."
+   },
+   {
+    "f": "Fish_in_Victoria_Market,_Seychelles.jpg",
+    "w": 1277,
+    "h": 718,
+    "lic": "CC0",
+    "art": "Radosław Botev",
+    "desc": "Fish in Victoria Market, Seychelles"
+   },
+   {
+    "f": "Fish_Mongers_Victoria_Market_Seychelles.jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC BY 2.0",
+    "art": "David Stanley",
+    "desc": "Fish mongers in the Sir Selwyn-Clarke Market in Victoria, Seychelles."
+   },
+   {
+    "f": "Fish_market_Seychelles_1.jpg",
+    "w": 2188,
+    "h": 1156,
+    "lic": "Public domain",
+    "art": "Photography by Dino Sassi - Marcel Fayon, Photo Eden LTD",
+    "desc": "Housewives buying fish, Seychelles"
+   },
+   {
+    "f": "Vendors_and_produce,_Sir_Selwyn_Clarke_Market,_Victoria,_Seychelles.jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY 2.0",
+    "art": "So Seychelles",
+    "desc": "Victoria Market, Seychelles"
+   }
+  ]
+ },
+ "octopuscurry-2": {
+  "q": "La Digue Anse Source d'Argent",
+  "c": [
+   {
+    "f": "Anse_Source_d'Argent_2-La_Digue.jpg",
+    "w": 2000,
+    "h": 1435,
+    "lic": "CC BY-SA 4.0",
+    "art": "Tobias Alt, Tobi 87",
+    "desc": "Another spectacular beach of Anse Source d'Argent on the island of La Digue, Seychelles."
+   },
+   {
+    "f": "Anse_Source_d'Argent_-_La_Digue_-_Seychelles_-_10.jpg",
+    "w": 6192,
+    "h": 4128,
+    "lic": "CC BY-SA 4.0",
+    "art": "NorbertNagel",
+    "desc": "Anse Source d'Argent, La Digue, Seychelles."
+   },
+   {
+    "f": "Anse_Source_d'Argent_-_La_Digue_-_Seychelles_-_04.jpg",
+    "w": 6192,
+    "h": 3879,
+    "lic": "CC BY-SA 4.0",
+    "art": "NorbertNagel",
+    "desc": "Anse Source d'Argent, La Digue, Seychelles."
+   },
+   {
+    "f": "Anse_Source_d'Argent_-_La_Digue_-_Seychelles_-_03.jpg",
+    "w": 5984,
+    "h": 3830,
+    "lic": "CC BY-SA 4.0",
+    "art": "NorbertNagel",
+    "desc": "Anse Source d'Argent, La Digue, Seychelles."
+   },
+   {
+    "f": "Anse_Source_d'Argent_-_La_Digue_-_Seychelles_-_05.jpg",
+    "w": 6192,
+    "h": 4128,
+    "lic": "CC BY-SA 4.0",
+    "art": "NorbertNagel",
+    "desc": "Anse Source d'Argent, La Digue, Seychelles."
+   },
+   {
+    "f": "Anse_Source_d'Argent_-_La_Digue_-_Seychelles_-_08.jpg",
+    "w": 5570,
+    "h": 3713,
+    "lic": "CC BY-SA 4.0",
+    "art": "NorbertNagel",
+    "desc": "Anse Source d'Argent, La Digue, Seychelles."
+   },
+   {
+    "f": "Anse_Source_d'Argent_-_La_Digue_-_Seychelles_-_02.jpg",
+    "w": 6066,
+    "h": 4044,
+    "lic": "CC BY-SA 4.0",
+    "art": "NorbertNagel",
+    "desc": "Anse Source d'Argent, La Digue, Seychelles."
+   },
+   {
+    "f": "Anse_Source_d'Argent_-_La_Digue_-_Seychelles_-_06.jpg",
+    "w": 6192,
+    "h": 4128,
+    "lic": "CC BY-SA 4.0",
+    "art": "NorbertNagel",
+    "desc": "Anse Source d'Argent, La Digue, Seychelles."
+   },
+   {
+    "f": "Anse_Source_d'Argent_-_La_Digue_-_Seychelles_-_07.jpg",
+    "w": 6192,
+    "h": 3818,
+    "lic": "CC BY-SA 4.0",
+    "art": "NorbertNagel",
+    "desc": "Anse Source d'Argent, La Digue, Seychelles."
+   },
+   {
+    "f": "Anse_Source_d'Argent_-_La_Digue_-_Seychelles_-_09.jpg",
+    "w": 5981,
+    "h": 3854,
+    "lic": "CC BY-SA 4.0",
+    "art": "NorbertNagel",
+    "desc": "Anse Source d'Argent, La Digue, Seychelles."
+   },
+   {
+    "f": "Anse_Source_d'Argent_-_La_Digue_-_Seychelles_-_01.jpg",
+    "w": 6141,
+    "h": 4094,
+    "lic": "CC BY-SA 4.0",
+    "art": "NorbertNagel",
+    "desc": "Anse Source d'Argent, La Digue, Seychelles."
+   },
+   {
+    "f": "Anse_Source_d'Argent_3-La_Digue.jpg",
+    "w": 2000,
+    "h": 1343,
+    "lic": "CC BY-SA 4.0",
+    "art": "Tobias Alt, Tobi 87",
+    "desc": "the spectacular beach of Anse Source d'Argent on the island of La Digue, Seychelles"
+   }
+  ]
+ },
+ "octopuscurry-3": {
+  "q": "Seychelles fishing boat",
+  "c": [
+   {
+    "f": "LAFLANM_SZ045_-_Fishing_Boat_-_Mahe_-_Seychelles.jpg",
+    "w": 5800,
+    "h": 3561,
+    "lic": "CC BY-SA 4.0",
+    "art": "NorbertNagel",
+    "desc": "Fishing boat LAFLANM SZ045 in Anse Royale, Mahe, Seychelles."
+   },
+   {
+    "f": "Albatros_-_Anse_Royale_-_Mahe_-_Seychelles_-_01.jpg",
+    "w": 4500,
+    "h": 2735,
+    "lic": "CC BY-SA 4.0",
+    "art": "NorbertNagel",
+    "desc": "Fishing boat Albatros in Anse Royale, Mahe, Seychelles."
+   },
+   {
+    "f": "Fishing_boat_ashore_in_Beau_Vallon,_Seychelles.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sarvesh Lutchmun",
+    "desc": "A fishing boat ashore in Beau Vallon, Seychelles, with an inflatable boat on the beach and a catamaran in the lagoon of Beau Vallon."
+   },
+   {
+    "f": "Stamp_of_Seychelles_-_1952_-_Colnect_307264_-_Fishing_Boat.jpeg",
+    "w": 994,
+    "h": 852,
+    "lic": "Public domain",
+    "art": "Post of Seychelles",
+    "desc": "Stamp"
+   },
+   {
+    "f": "Stamp_of_Seychelles_-_1952_-_Colnect_307259_-_Fishing_Boat.jpeg",
+    "w": 981,
+    "h": 829,
+    "lic": "Public domain",
+    "art": "Post of Seychelles",
+    "desc": "Stamp"
+   },
+   {
+    "f": "Fishing_Boats_-_Anse_Royale_-_Mahe_-_Seychelles.jpg",
+    "w": 6000,
+    "h": 3512,
+    "lic": "CC BY-SA 4.0",
+    "art": "NorbertNagel",
+    "desc": "Fishing boats in Anse Royale, Mahe, Seychelles."
+   },
+   {
+    "f": "Stamp_of_Seychelles_-_1938_-_Colnect_267743_-_Fishing_canoe.jpeg",
+    "w": 1016,
+    "h": 829,
+    "lic": "Public domain",
+    "art": "Post of Seychelles",
+    "desc": "Stamp"
+   },
+   {
+    "f": "Seychelles_Aride_Island_Fishing_Boat_-_panoramio.jpg",
+    "w": 3245,
+    "h": 4921,
+    "lic": "CC BY-SA 3.0",
+    "art": "Colin J Taylor",
+    "desc": "Seychelles Aride Island Fishing Boat"
+   },
+   {
+    "f": "Stamp_of_Seychelles_-_1941_-_Colnect_307409_-_Fishing_Canoe.jpeg",
+    "w": 1024,
+    "h": 841,
+    "lic": "Public domain",
+    "art": "Post of Seychelles",
+    "desc": "Stamp"
+   },
+   {
+    "f": "Stamp_of_Seychelles_-_1941_-_Colnect_269029_-_Fishing_canoe.jpeg",
+    "w": 990,
+    "h": 834,
+    "lic": "Public domain",
+    "art": "Post of Seychelles",
+    "desc": "Stamp"
+   },
+   {
+    "f": "Stamp_of_Seychelles_-_1966_-_Colnect_307284_-_Fishing_Boat.jpeg",
+    "w": 1024,
+    "h": 810,
+    "lic": "Public domain",
+    "art": "Post of Seychelles",
+    "desc": "Stamp"
+   },
+   {
+    "f": "Stamp_of_Seychelles_-_1952_-_Colnect_307261_-_Fishing_Boat.jpeg",
+    "w": 1018,
+    "h": 848,
+    "lic": "Public domain",
+    "art": "Post of Seychelles",
+    "desc": "Stamp"
    }
   ]
  }
