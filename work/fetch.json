@@ -1,92 +1,92 @@
 [
  {
-  "out": "img/crnirizot.jpg",
-  "f": "Risotto_negro_(4480704691).jpg",
-  "lic": "CC BY-SA 2.0",
-  "art": "pelican from Tokyo, Japan"
- },
- {
-  "out": "img/hist/crnirizot.jpg",
-  "f": "Casco_viejo_de_Dubrovnik,_Croacia,_2014-04-14,_DD_07.JPG",
-  "lic": "CC BY-SA 3.0",
-  "art": "Diego Delso"
- },
- {
-  "out": "img/inl/crnirizot-1.jpg",
-  "f": "Sepia_común_(Sepia_officinalis),_Parque_natural_de_la_Arrábida,_Portugal,_2020-07-21,_DD_62.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Diego Delso"
- },
- {
-  "out": "img/inl/crnirizot-2.jpg",
-  "f": "Harbour,_Split_(P1080843).jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Matti Blume"
- },
- {
-  "out": "img/flags/hr.png",
-  "f": "Flag_of_Croatia.svg",
-  "lic": "Public domain",
-  "art": "Nightstallion, Elephantus, Neoneo13, Denelson83, Rainman, R-41, Minestrone, Lupo, Zscout370,MaGa (based on Decision of the Parliament)"
- },
- {
-  "out": "img/halusky.jpg",
-  "f": "Bryndzové_halušky_so_slaninou.jpg",
-  "lic": "CC0",
-  "art": "Gregory finster"
- },
- {
-  "out": "img/hist/halusky.jpg",
-  "f": "Bratislava_-_Hlavné_námestie_(radnica).jpg",
-  "lic": "CC BY-SA 3.0",
-  "art": "Pudelek (Marcin Szala)"
- },
- {
-  "out": "img/inl/halusky-1.jpg",
-  "f": "Slovakia_High_Tatras_TP52.JPG",
+  "out": "img/pljeskavica.jpg",
+  "f": "Pleskavitsa.JPG",
   "lic": "CC BY 3.0",
-  "art": "Jozef Kotulič"
+  "art": "Biso"
  },
  {
-  "out": "img/inl/halusky-2.jpg",
-  "f": "Bryndza_cheese.jpg",
-  "lic": "CC BY-SA 3.0",
-  "art": "Maciarka"
- },
- {
-  "out": "img/flags/sk.png",
-  "f": "Flag_of_Slovakia.svg",
-  "lic": "Public domain",
-  "art": "Original: Ladislav Čisárik and Ladislav Vrtel Vector: SKopp"
- },
- {
-  "out": "img/bolobao.jpg",
-  "f": "Pineapple_bun_in_breakfast.jpg",
+  "out": "img/hist/pljeskavica.jpg",
+  "f": "Kalemegdan,_Belgrade_Fortress.jpg",
   "lic": "CC BY-SA 4.0",
-  "art": "Geoffreyrabbit"
+  "art": "BrankaVV"
  },
  {
-  "out": "img/hist/bolobao.jpg",
-  "f": "Vista_del_Puerto_de_Victoria_desde_Sky100,_Hong_Kong,_2013-08-09,_DD_10.JPG",
-  "lic": "CC BY-SA 3.0",
-  "art": "Diego Delso"
+  "out": "img/inl/pljeskavica-1.jpg",
+  "f": "Bělehrad,_Knez_Mihailova_IV.jpg",
+  "lic": "CC BY 3.0",
+  "art": "I would appreciate being notified if you use my work outside Wikimedia. More of my work can be found in my personal gallery."
  },
  {
-  "out": "img/inl/bolobao-1.jpg",
-  "f": "Cha_Chaan_Teng_7267.JPG",
-  "lic": "CC BY-SA 3.0",
-  "art": "T1NH0 (talk)"
- },
- {
-  "out": "img/inl/bolobao-2.jpg",
-  "f": "Pineapple_Bun_with_Butter_inside.jpg",
+  "out": "img/inl/pljeskavica-2.jpg",
+  "f": "Pljeskavica_(5800860560).jpg",
   "lic": "CC BY 2.0",
-  "art": "Dennis Wong"
+  "art": "erik forsberg from Helsingborg, Sweden"
  },
  {
-  "out": "img/flags/hk.png",
-  "f": "Flag_of_Hong_Kong.svg",
+  "out": "img/flags/rs.png",
+  "f": "Flag_of_Serbia.svg",
   "lic": "Public domain",
-  "art": "Designed by Tao Ho SVG code of 24 November 2005 version copied from Open Clip Art SVG code of 20 August 2011 version by Alkari SVG code of 6 September 2021 version by Mike Rohsopht"
+  "art": "See File history below for details."
+ },
+ {
+  "out": "img/tavekosi.jpg",
+  "f": "Tavë_kosi.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "MirelaAndoni"
+ },
+ {
+  "out": "img/hist/tavekosi.jpg",
+  "f": "Elbasan_Castle,_Elbasan,_Albania_October_2022.jpg",
+  "lic": "CC BY 2.0",
+  "art": "Sharon Hahn Darlin"
+ },
+ {
+  "out": "img/inl/tavekosi-1.jpg",
+  "f": "The_old_city_of_Berat.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Ivan Koev"
+ },
+ {
+  "out": "img/inl/tavekosi-2.jpg",
+  "f": "Elbasan,_Albania_-_View_through_Arch,_2022.jpg",
+  "lic": "CC BY 2.0",
+  "art": "Sharon Hahn Darlin"
+ },
+ {
+  "out": "img/flags/al.png",
+  "f": "Flag_of_Albania.svg",
+  "lic": "Public domain",
+  "art": "Sadik Kaceli"
+ },
+ {
+  "out": "img/minchi.jpg",
+  "f": "Minchi.jpg",
+  "lic": "CC BY 3.0",
+  "art": "Adriao"
+ },
+ {
+  "out": "img/hist/minchi.jpg",
+  "f": "Macau_Senate_Square_at_Night.jpg",
+  "lic": "Public domain",
+  "art": "The Red Hat of Pat Ferrick at English Wikipedia"
+ },
+ {
+  "out": "img/inl/minchi-1.jpg",
+  "f": "Ruins_Of_St_Paul's_Cathedral,_Macau.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "Brenden Brain"
+ },
+ {
+  "out": "img/inl/minchi-2.jpg",
+  "f": "Senado_Square_(47620936).jpeg",
+  "lic": "CC BY-SA 3.0",
+  "art": "Chris Brown"
+ },
+ {
+  "out": "img/flags/mo.png",
+  "f": "Flag_of_Macau.svg",
+  "lic": "Public domain",
+  "art": "see File history"
  }
 ]
