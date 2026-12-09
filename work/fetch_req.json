@@ -1,101 +1,101 @@
 [
  {
-  "f": "Risotto_negro_(4480704691).jpg",
-  "out": "img/crnirizot.jpg",
+  "f": "Pleskavitsa.JPG",
+  "out": "img/pljeskavica.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Casco_viejo_de_Dubrovnik,_Croacia,_2014-04-14,_DD_07.JPG",
-  "out": "img/hist/crnirizot.jpg",
+  "f": "Kalemegdan,_Belgrade_Fortress.jpg",
+  "out": "img/hist/pljeskavica.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Sepia_común_(Sepia_officinalis),_Parque_natural_de_la_Arrábida,_Portugal,_2020-07-21,_DD_62.jpg",
-  "out": "img/inl/crnirizot-1.jpg",
+  "f": "Bělehrad,_Knez_Mihailova_IV.jpg",
+  "out": "img/inl/pljeskavica-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Harbour,_Split_(P1080843).jpg",
-  "out": "img/inl/crnirizot-2.jpg",
+  "f": "Pljeskavica_(5800860560).jpg",
+  "out": "img/inl/pljeskavica-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Flag_of_Croatia.svg",
-  "out": "img/flags/hr.png",
+  "f": "Flag_of_Serbia.svg",
+  "out": "img/flags/rs.png",
   "mode": "flag"
  },
  {
-  "f": "Bryndzové_halušky_so_slaninou.jpg",
-  "out": "img/halusky.jpg",
+  "f": "Tavë_kosi.jpg",
+  "out": "img/tavekosi.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Bratislava_-_Hlavné_námestie_(radnica).jpg",
-  "out": "img/hist/halusky.jpg",
+  "f": "Elbasan_Castle,_Elbasan,_Albania_October_2022.jpg",
+  "out": "img/hist/tavekosi.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Slovakia_High_Tatras_TP52.JPG",
-  "out": "img/inl/halusky-1.jpg",
+  "f": "The_old_city_of_Berat.jpg",
+  "out": "img/inl/tavekosi-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Bryndza_cheese.jpg",
-  "out": "img/inl/halusky-2.jpg",
+  "f": "Elbasan,_Albania_-_View_through_Arch,_2022.jpg",
+  "out": "img/inl/tavekosi-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Flag_of_Slovakia.svg",
-  "out": "img/flags/sk.png",
+  "f": "Flag_of_Albania.svg",
+  "out": "img/flags/al.png",
   "mode": "flag"
  },
  {
-  "f": "Pineapple_bun_in_breakfast.jpg",
-  "out": "img/bolobao.jpg",
+  "f": "Minchi.jpg",
+  "out": "img/minchi.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Vista_del_Puerto_de_Victoria_desde_Sky100,_Hong_Kong,_2013-08-09,_DD_10.JPG",
-  "out": "img/hist/bolobao.jpg",
+  "f": "Macau_Senate_Square_at_Night.jpg",
+  "out": "img/hist/minchi.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Cha_Chaan_Teng_7267.JPG",
-  "out": "img/inl/bolobao-1.jpg",
+  "f": "Ruins_Of_St_Paul's_Cathedral,_Macau.jpg",
+  "out": "img/inl/minchi-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Pineapple_Bun_with_Butter_inside.jpg",
-  "out": "img/inl/bolobao-2.jpg",
+  "f": "Senado_Square_(47620936).jpeg",
+  "out": "img/inl/minchi-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Flag_of_Hong_Kong.svg",
-  "out": "img/flags/hk.png",
+  "f": "Flag_of_Macau.svg",
+  "out": "img/flags/mo.png",
   "mode": "flag"
  }
 ]
