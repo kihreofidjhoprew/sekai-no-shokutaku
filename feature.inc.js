@@ -23,7 +23,11 @@ const S=[
  {k:'map',tag:'地図から探す',d:by.plov||D[0],t:`${nC}の国と地域、${D.length}皿`,x:'世界地図の国をクリックすると、その国の料理が出てきます。',href:'#area',btn:'地図を開く'}
 ];
 if(XM&&by.stollen)S.unshift({k:'xmas',tag:'12月の特集',d:by.stollen,t:'世界のクリスマス料理',x:'シュトーレンやパネットーネ、フィリピンのレチョン、ウクライナのクティアまで。クリスマスの食卓に並ぶ22皿を集めました。',href:'christmas.html',btn:'特集を見る'});
-const slide=(s,i)=>{const d=s.d,href=s.href||`dishes/${d.id}.html`;return `<a class="fs fs-${s.k}" href="${href}" data-i="${i}" aria-roledescription="スライド" aria-label="${i+1} / ${S.length}"><div class="ft"><span class="ftag">${s.tag}</span><h2>${s.t||d.n}</h2><p class="fc">${s.t?'':`${fl(d)}${d.c}`}</p><p class="fd">${s.x||d.d}</p><span class="fb">${s.btn} →</span></div><div class="fp"><img src="img/${d.id}.jpg" alt="${d.n}の写真" width="600" height="600"${i?' loading="lazy"':''}></div></a>`};
+const pickIds=a=>a.map(id=>by[id]).filter(Boolean);
+const ALT={xmas:pickIds(['stollen','panettone','buchedenoel','lechon','kutia','pavlova','tamales']),hot:hot.slice(0,5),quick:quick.slice(0,5),map:pickIds(['plov','pho','tagine','margherita','tacos','asado','kokoda','falafel'])};
+for(const s of S)if(ALT[s.k]&&ALT[s.k].length>1)s.alt=ALT[s.k];
+const pics=(s,i)=>{const L=s.alt||[s.d];return L.map((d,k)=>`<img class="${k?'':'on'}" src="img/${d.id}.jpg" alt="${d.n}の写真" width="600" height="600"${i||k?' loading="lazy"':''}>`).join('')+(s.alt?`<span class="fcap">${s.alt[0].n}<small>${s.alt[0].c}</small></span>`:'')};
+const slide=(s,i)=>{const d=s.d,href=s.href||`dishes/${d.id}.html`;return `<a class="fs fs-${s.k}" href="${href}" data-i="${i}" aria-roledescription="スライド" aria-label="${i+1} / ${S.length}"><div class="ft"><span class="ftag">${s.tag}</span><h2>${s.t||d.n}</h2><p class="fc">${s.t?'':`${fl(d)}${d.c}`}</p><p class="fd">${s.x||d.d}</p><span class="fb">${s.btn} →</span></div><div class="fp">${pics(s,i)}</div></a>`};
 const track=fx.querySelector('.ftr'),dots=fx.querySelector('.fdots');
 const draw=()=>{track.innerHTML=S.map(slide).join('');dots.innerHTML=S.map((s,i)=>`<button type="button" aria-label="${i+1}枚目へ" data-i="${i}"></button>`).join('')};
 draw();
@@ -40,12 +44,13 @@ fx.querySelector('.fprev').onclick=()=>{go(cur-1);hold()};
 fx.querySelector('.fnext').onclick=()=>{go(cur+1);hold()};
 dots.onclick=e=>{const b=e.target.closest('button');if(b){go(+b.dataset.i);hold()}};
 let timer,paused=false;
-const tick=()=>{clearInterval(timer);timer=setInterval(()=>{if(!paused&&!document.hidden)go(cur+1)},4000)};
+const tick=()=>{clearInterval(timer);timer=setInterval(()=>{if(!paused&&!document.hidden)go(cur+1)},5500)};
 const hold=()=>{tick()};
 fx.addEventListener('mouseenter',()=>paused=true);fx.addEventListener('mouseleave',()=>paused=false);
 fx.addEventListener('focusin',()=>paused=true);fx.addEventListener('focusout',()=>paused=false);
 track.addEventListener('touchstart',()=>{paused=true},{passive:true});track.addEventListener('touchend',()=>{setTimeout(()=>paused=false,4000)},{passive:true});
 addEventListener('resize',()=>go(cur,false));
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(()=>{if(document.hidden)return;[...track.children].forEach((el,i)=>{const s=S[i];if(!s||!s.alt)return;const im=el.querySelectorAll('.fp img');const n=im.length;let c=[...im].findIndex(x=>x.classList.contains('on'));im[c].classList.remove('on');c=(c+1)%n;im[c].classList.add('on');const cap=el.querySelector('.fcap');if(cap)cap.innerHTML=s.alt[c].n+'<small>'+s.alt[c].c+'</small>'})},4000);
 requestAnimationFrame(()=>go(0,false));
 if(!matchMedia('(prefers-reduced-motion:reduce)').matches)tick();
 }
