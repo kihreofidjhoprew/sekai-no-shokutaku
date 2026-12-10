@@ -1,101 +1,129 @@
 [
  {
-  "f": "Pleskavitsa.JPG",
-  "out": "img/pljeskavica.jpg",
+  "f": "Potica_(9501040588).jpg",
+  "out": "img/potica.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Kalemegdan,_Belgrade_Fortress.jpg",
-  "out": "img/hist/pljeskavica.jpg",
+  "f": "Ljubljana_Christmas_Market_Lights_(37927553515).jpg",
+  "out": "img/hist/potica.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Bělehrad,_Knez_Mihailova_IV.jpg",
-  "out": "img/inl/pljeskavica-1.jpg",
+  "f": "Јатки_од_ореви.jpg",
+  "out": "img/inl/potica-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Pljeskavica_(5800860560).jpg",
-  "out": "img/inl/pljeskavica-2.jpg",
+  "f": "Poticza_nut_bread_2020.png",
+  "out": "img/inl/potica-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Flag_of_Serbia.svg",
-  "out": "img/flags/rs.png",
+  "f": "Flag_of_Slovenia.svg",
+  "out": "img/flags/si.png",
   "mode": "flag"
  },
  {
-  "f": "Tavë_kosi.jpg",
-  "out": "img/tavekosi.jpg",
+  "f": "Latvian_piragi_(bacon_buns).jpg",
+  "out": "img/piragi.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Elbasan_Castle,_Elbasan,_Albania_October_2022.jpg",
-  "out": "img/hist/tavekosi.jpg",
+  "f": "Riga_Old_Town_Square.jpg",
+  "out": "img/hist/piragi.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "The_old_city_of_Berat.jpg",
-  "out": "img/inl/tavekosi-1.jpg",
+  "f": "Līgo_pīrādziņi.jpg",
+  "out": "img/inl/piragi-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Elbasan,_Albania_-_View_through_Arch,_2022.jpg",
-  "out": "img/inl/tavekosi-2.jpg",
+  "f": "20181223_115401_Christmas_market,_Riga,_Latvia.jpg",
+  "out": "img/inl/piragi-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Flag_of_Albania.svg",
-  "out": "img/flags/al.png",
+  "f": "Flag_of_Latvia.svg",
+  "out": "img/flags/lv.png",
   "mode": "flag"
  },
  {
-  "f": "Minchi.jpg",
-  "out": "img/minchi.jpg",
+  "f": "Muhumarra_w_foccacia_(3967177145).jpg",
+  "out": "img/muhammara.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Macau_Senate_Square_at_Night.jpg",
-  "out": "img/hist/minchi.jpg",
+  "f": "Aleppo_souq_9193.jpg",
+  "out": "img/hist/muhammara.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Ruins_Of_St_Paul's_Cathedral,_Macau.jpg",
-  "out": "img/inl/minchi-1.jpg",
+  "f": "Aleppo_pepper_jarred.jpg",
+  "out": "img/inl/muhammara-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Senado_Square_(47620936).jpeg",
-  "out": "img/inl/minchi-2.jpg",
+  "f": "Muhammara.jpg",
+  "out": "img/inl/muhammara-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Flag_of_Macau.svg",
-  "out": "img/flags/mo.png",
+  "f": "Flag_of_Syria.svg",
+  "out": "img/flags/sy.png",
   "mode": "flag"
+ },
+ {
+  "f": "Japanese_Osechi.jpg",
+  "out": "img/osechi.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Hatsumode_@_Kanda_Myojin_Shrine_(11773779634).jpg",
+  "out": "img/hist/osechi.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Kuromame_001.jpg",
+  "out": "img/inl/osechi-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Osechi_yoyaku.jpg",
+  "out": "img/inl/osechi-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
  }
 ]
