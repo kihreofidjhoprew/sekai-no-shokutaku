@@ -67,7 +67,7 @@ h2{font-size:clamp(24px,3vw,30px);margin:0 0 12px}section{margin:0 0 36px}
 .note{font-size:13px;color:var(--mute)}.pcred{font-size:11px;line-height:1.6;color:var(--mute);opacity:.7;border-top:1px solid var(--line);padding-top:14px;margin-top:28px}.pcred h2{font-size:11px;font-family:inherit;font-weight:700;color:inherit;margin:0 0 4px}.pcred ul{margin:0 0 6px;padding:0;list-style:none}.pcred li{margin-bottom:2px}.pcred li b{font-weight:400}.pcred p{margin:0}.pcred a{color:inherit;text-decoration-color:color-mix(in srgb,currentColor 40%,transparent)}
 footer{background:var(--red);color:#fff;padding:28px 0;margin-top:40px}footer a{color:#fff}
 @media(max-width:700px){.hero,.cols{grid-template-columns:1fr}.hero img{max-width:320px;margin:auto}}`;
-fs.writeFileSync(path.join(OUT,'dishes','dish.css'),css);
+fs.writeFileSync(path.join(OUT,'dishes','dish.css'),css+'\n'+fs.readFileSync(path.join(__dirname,'bright.inc.css'),'utf8'));
 
 const head=(title,desc,url,img)=>`<!DOCTYPE html>
 <html lang="ja">
@@ -376,6 +376,7 @@ s=s.replace("function render(){","const PAGE=24;let SHOWN=PAGE;\nconst moreEl=((
 .replace(a,"grid.innerHTML=L.length?L.slice(0,SHOWN).map(")
 .replace(b,b+"\n  {const n=L.length,v=Math.min(SHOWN,n);moreEl.hidden=v>=n;moreEl.querySelector('#moreBtn').textContent=`さらに表示(残り${n-v}皿)`;moreEl.querySelector('#moreInfo').textContent=`${n}皿中 ${v}皿を表示中`;if(moreIO){moreIO.disconnect();if(v<n)moreIO.observe(moreEl)}}");
 s=s.replace('</style>','.pager{text-align:center;margin:26px 0 8px}.pager[hidden]{display:none}#moreBtn{min-height:48px;padding:10px 28px;border-radius:999px;border:2px solid var(--red);background:transparent;color:var(--red);font:inherit;font-weight:700;cursor:pointer}#moreBtn:hover{background:var(--red);color:#fff}#moreInfo{color:var(--mute);font-size:13px;margin:8px 0 0}\n</style>');}
+s=s.replace('</head>',()=>'<style>'+fs.readFileSync(path.join(__dirname,'bright.inc.css'),'utf8')+'</style>\n</head>');
 fs.writeFileSync(path.join(OUT,'index.html'),s);
 
 if(BASE){
