@@ -1,92 +1,116 @@
 [
  {
-  "out": "img/pljeskavica.jpg",
-  "f": "Pleskavitsa.JPG",
-  "lic": "CC BY 3.0",
-  "art": "Biso"
- },
- {
-  "out": "img/hist/pljeskavica.jpg",
-  "f": "Kalemegdan,_Belgrade_Fortress.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "BrankaVV"
- },
- {
-  "out": "img/inl/pljeskavica-1.jpg",
-  "f": "Bělehrad,_Knez_Mihailova_IV.jpg",
-  "lic": "CC BY 3.0",
-  "art": "I would appreciate being notified if you use my work outside Wikimedia. More of my work can be found in my personal gallery."
- },
- {
-  "out": "img/inl/pljeskavica-2.jpg",
-  "f": "Pljeskavica_(5800860560).jpg",
+  "out": "img/potica.jpg",
+  "f": "Potica_(9501040588).jpg",
   "lic": "CC BY 2.0",
-  "art": "erik forsberg from Helsingborg, Sweden"
+  "art": "Michael R Perry"
  },
  {
-  "out": "img/flags/rs.png",
-  "f": "Flag_of_Serbia.svg",
-  "lic": "Public domain",
-  "art": "See File history below for details."
+  "out": "img/hist/potica.jpg",
+  "f": "Ljubljana_Christmas_Market_Lights_(37927553515).jpg",
+  "lic": "CC BY-SA 2.0",
+  "art": "Oleg Brovko from Trieste, Italy"
  },
  {
-  "out": "img/tavekosi.jpg",
-  "f": "Tavë_kosi.jpg",
+  "out": "img/inl/potica-1.jpg",
+  "f": "Јатки_од_ореви.jpg",
   "lic": "CC BY-SA 4.0",
-  "art": "MirelaAndoni"
+  "art": "Sentimentalna"
  },
  {
-  "out": "img/hist/tavekosi.jpg",
-  "f": "Elbasan_Castle,_Elbasan,_Albania_October_2022.jpg",
-  "lic": "CC BY 2.0",
-  "art": "Sharon Hahn Darlin"
- },
- {
-  "out": "img/inl/tavekosi-1.jpg",
-  "f": "The_old_city_of_Berat.jpg",
+  "out": "img/inl/potica-2.jpg",
+  "f": "Poticza_nut_bread_2020.png",
   "lic": "CC BY-SA 4.0",
-  "art": "Ivan Koev"
+  "art": "WhatamIdoing"
  },
  {
-  "out": "img/inl/tavekosi-2.jpg",
-  "f": "Elbasan,_Albania_-_View_through_Arch,_2022.jpg",
+  "out": "img/flags/si.png",
+  "f": "Flag_of_Slovenia.svg",
+  "lic": "Public domain",
+  "art": "Original: Marko Pogačnik Vector: Achim1999"
+ },
+ {
+  "out": "img/piragi.jpg",
+  "f": "Latvian_piragi_(bacon_buns).jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Sara McCleary"
+ },
+ {
+  "out": "img/hist/piragi.jpg",
+  "f": "Riga_Old_Town_Square.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Steven1991"
+ },
+ {
+  "out": "img/inl/piragi-1.jpg",
+  "f": "Līgo_pīrādziņi.jpg",
   "lic": "CC BY 2.0",
-  "art": "Sharon Hahn Darlin"
+  "art": "Kārlis Dambrāns"
  },
  {
-  "out": "img/flags/al.png",
-  "f": "Flag_of_Albania.svg",
+  "out": "img/inl/piragi-2.jpg",
+  "f": "20181223_115401_Christmas_market,_Riga,_Latvia.jpg",
+  "lic": "CC0",
+  "art": "Rakoon"
+ },
+ {
+  "out": "img/flags/lv.png",
+  "f": "Flag_of_Latvia.svg",
   "lic": "Public domain",
-  "art": "Sadik Kaceli"
+  "art": "Original: Ansis Cīrulis Vector: SKopp"
  },
  {
-  "out": "img/minchi.jpg",
-  "f": "Minchi.jpg",
-  "lic": "CC BY 3.0",
-  "art": "Adriao"
+  "out": "img/muhammara.jpg",
+  "f": "Muhumarra_w_foccacia_(3967177145).jpg",
+  "lic": "CC BY 2.0",
+  "art": "Karen and Brad Emerson"
  },
  {
-  "out": "img/hist/minchi.jpg",
-  "f": "Macau_Senate_Square_at_Night.jpg",
+  "out": "img/hist/muhammara.jpg",
+  "f": "Aleppo_souq_9193.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Dosseman"
+ },
+ {
+  "out": "img/inl/muhammara-1.jpg",
+  "f": "Aleppo_pepper_jarred.jpg",
+  "lic": "CC0",
+  "art": "TheTechnician27"
+ },
+ {
+  "out": "img/inl/muhammara-2.jpg",
+  "f": "Muhammara.jpg",
   "lic": "Public domain",
-  "art": "The Red Hat of Pat Ferrick at English Wikipedia"
+  "art": "Bazel"
  },
  {
-  "out": "img/inl/minchi-1.jpg",
-  "f": "Ruins_Of_St_Paul's_Cathedral,_Macau.jpg",
+  "out": "img/flags/sy.png",
+  "f": "Flag_of_Syria.svg",
+  "lic": "Public domain",
+  "art": "Modification by AnonMoos of PD image File:Flag of Syria (1930–1958, 1961–1963).svg (previous non-vector versions were by Coup de crayon 2011)"
+ },
+ {
+  "out": "img/osechi.jpg",
+  "f": "Japanese_Osechi.jpg",
+  "lic": "Public domain",
+  "art": ""
+ },
+ {
+  "out": "img/hist/osechi.jpg",
+  "f": "Hatsumode_@_Kanda_Myojin_Shrine_(11773779634).jpg",
+  "lic": "CC BY 2.0",
+  "art": "Guilhem Vellut from Annecy, France"
+ },
+ {
+  "out": "img/inl/osechi-1.jpg",
+  "f": "Kuromame_001.jpg",
+  "lic": "CC0",
+  "art": "Ocdp"
+ },
+ {
+  "out": "img/inl/osechi-2.jpg",
+  "f": "Osechi_yoyaku.jpg",
   "lic": "CC BY-SA 3.0",
-  "art": "Brenden Brain"
- },
- {
-  "out": "img/inl/minchi-2.jpg",
-  "f": "Senado_Square_(47620936).jpeg",
-  "lic": "CC BY-SA 3.0",
-  "art": "Chris Brown"
- },
- {
-  "out": "img/flags/mo.png",
-  "f": "Flag_of_Macau.svg",
-  "lic": "Public domain",
-  "art": "see File history"
+  "art": "7'o'7"
  }
 ]
