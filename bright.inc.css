@@ -89,3 +89,8 @@ header.hero{padding-bottom:4px}.hero p.lead{margin-bottom:0}#area{padding-top:28
 .fp img{opacity:0;transition:opacity 1.4s ease}.fp img.on{opacity:1}
 .fcap{position:absolute;right:10px;bottom:10px;font-size:12px;font-weight:700;color:#fff;background:rgba(30,20,14,.6);padding:3px 9px;border-radius:3px;z-index:1}
 .fcap small{font-weight:400;margin-left:8px;opacity:.85;font-size:11px}
+/* ---- 地図を大きく ---- */
+.wm{grid-template-columns:1fr}
+.wpanel{min-height:0}
+.wpl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr));gap:8px}
+@media(max-width:700px){.wmap{margin:0 calc(50% - 50vw);border-radius:0;border-left:0;border-right:0}}
