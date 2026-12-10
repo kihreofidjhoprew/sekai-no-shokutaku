@@ -116,7 +116,7 @@ ${jsonld(ld)}
 ${jsonld(crumbs)}
 </head>
 <body>
-<header><div class="wrap"><a class="logo" href="../index.html">${SITE}</a><nav><a href="../index.html#list">料理一覧</a><a href="../glossary.html">食材・スパイス辞典</a><a href="../index.html#today">今日の一皿</a></nav></div></header>
+<header><div class="wrap"><a class="logo" href="../index.html">${SITE}</a><nav><a href="../index.html#list">料理一覧</a><a href="../glossary.html">食材・スパイス辞典</a><a href="../index.html#today">今日の一皿</a><a href="../christmas.html">クリスマス特集</a></nav></div></header>
 <main class="wrap">
 <p class="crumb"><a href="../index.html">${SITE}</a> › <a href="../index.html#list">${esc(REG[d.r][0])}</a> › ${esc(d.n)}</p>
 <article>
@@ -302,7 +302,7 @@ ${fs.readFileSync(path.join(__dirname,'nav.inc.css'),'utf8')}
 .gtop{display:flex;gap:16px;align-items:center;margin-bottom:10px}.gimg{width:112px;height:112px;border-radius:12px;object-fit:cover;flex:none;display:block}.gti{flex:1}.gcr{font-size:11px;color:var(--mute);opacity:.75;margin:12px 0 0!important}.gcr a{color:inherit}.gimg{cursor:zoom-in;transition:transform .15s}.gimg:hover{transform:scale(1.04)}#zoom{border:0;border-radius:18px;padding:0;background:var(--bg);color:var(--ink);max-width:min(560px,94vw);width:100%;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.4)}#zoom::backdrop{background:rgba(0,0,0,.7)}#zoom img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;display:block}#zoom p{margin:0;padding:12px 18px 16px;display:flex;flex-direction:column;gap:4px}#zoom p b{font-size:18px}#zoom small{font-size:12px;color:var(--mute)}#zoom small a{color:inherit}.zx{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;font-size:24px;line-height:1;cursor:pointer}@media(max-width:500px){.gimg{width:76px;height:76px}.gtop{gap:12px}.gh h2{font-size:21px}}.none{color:var(--mute);padding:30px 0}@media(max-width:700px){.tools{position:static}.gcard{scroll-margin-top:16px}}
 </style>
 </head><body>
-<header><div class="wrap"><a class="logo" href="index.html">${SITE}</a><nav><a href="index.html#list">料理一覧</a><a href="glossary.html">食材・スパイス辞典</a></nav></div></header>
+<header><div class="wrap"><a class="logo" href="index.html">${SITE}</a><nav><a href="index.html#list">料理一覧</a><a href="glossary.html">食材・スパイス辞典</a><a href="christmas.html">クリスマス特集</a></nav></div></header>
 <main class="wrap">
 <div class="ghero"><h1>食材・スパイス辞典</h1><p>レシピに出てくる、日本ではなじみの薄い食材やスパイス${GL.length}種を解説しています。どんな味や香りか、日本ではどこで手に入るか、手に入らないときに何で代用するか、そしてどの料理に使うかがわかります。</p></div>
 <div class="tools"><input id="q" type="search" placeholder="食材名・料理名・国名で探す(例:唐辛子、モロッコ)" aria-label="食材を検索"></div>
@@ -380,11 +380,13 @@ if(!s.includes('<h1><span class="sub">'))throw new Error('h1 not found');
 s=s.replace('    <h1><span class="sub">',()=>'    <section class="fx" id="fx" aria-roledescription="カルーセル" aria-label="おすすめ"><div class="ftr"></div><button type="button" class="fnav fprev" aria-label="前へ">‹</button><button type="button" class="fnav fnext" aria-label="次へ">›</button><div class="fdots"></div></section>\n    <h1><span class="sub">');
 if(s.split('renderTabs();render();renderToday();').length!==2)throw new Error('feature anchor');
 s=s.replace('renderTabs();render();renderToday();',()=>fs.readFileSync(path.join(__dirname,'feature.inc.js'),'utf8')+'\nrenderTabs();render();renderToday();');
+s=s.replace('<a href="#area">地域</a>','<a href="christmas.html" class="xmas">クリスマス特集</a><a href="#area">地域</a>');
 s=s.replace('</head>',()=>'<style>'+fs.readFileSync(path.join(__dirname,'bright.inc.css'),'utf8')+'</style>\n</head>');
+require('./xmas.inc.js')({D,FLG,SITE,BASE,abs,esc,jsonld,flagH,fs,path,OUT});
 fs.writeFileSync(path.join(OUT,'index.html'),s);
 
 if(BASE){
-  const urls=['','glossary.html','credits.html',...D.map(d=>`dishes/${d.id}.html`)];
+  const urls=['','christmas.html','glossary.html','credits.html',...D.map(d=>`dishes/${d.id}.html`)];
   fs.writeFileSync(path.join(OUT,'sitemap.xml'),`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u=>{const dd=D.find(x=>u==='dishes/'+x.id+'.html');const lm=dd&&dd.ad?dd.ad:new Date().toISOString().slice(0,10);return`<url><loc>${abs(u)}</loc><lastmod>${lm}</lastmod></url>`}).join('\n')}\n</urlset>\n`);
   fs.writeFileSync(path.join(OUT,'robots.txt'),`User-agent: *\nAllow: /\nDisallow: /count.php\nDisallow: /rank.php\nSitemap: ${abs('sitemap.xml')}\n`);
 }

@@ -13,6 +13,8 @@ const day=Math.floor(Date.now()/864e5);
 const pool=D.filter(d=>!used.includes(d.id));
 const today=pool[day%pool.length];used.push(today.id);
 const nC=new Set(D.flatMap(d=>(FLG[d.id]||[]).map(x=>x[1]))).size;
+const now=new Date(),mo=now.getMonth()+1,dd=now.getDate();
+const XM=(mo===11&&dd>=15)||(mo===12&&dd<=25);
 const S=[
  {k:'pop',tag:'いま読まれている料理',d:pick(D,used),t:null,href:null,btn:'レシピを見る'},
  {k:'new',tag:'新しく追加した料理',d:newest,btn:'レシピを見る'},
@@ -20,13 +22,15 @@ const S=[
  {k:'quick',tag:'平日の夜に',d:q1,t:'30分で作れる世界の料理',x:`「${q1.n}」など、帰ってからでも作れる手早い料理を集めました。`,href:'#rank',btn:'一覧を見る'},
  {k:'map',tag:'地図から探す',d:by.plov||D[0],t:`${nC}の国と地域、${D.length}皿`,x:'世界地図の国をクリックすると、その国の料理が出てきます。',href:'#area',btn:'地図を開く'}
 ];
+if(XM&&by.stollen)S.unshift({k:'xmas',tag:'12月の特集',d:by.stollen,t:'世界のクリスマス料理',x:'シュトーレンやパネットーネ、フィリピンのレチョン、ウクライナのクティアまで。クリスマスの食卓に並ぶ22皿を集めました。',href:'christmas.html',btn:'特集を見る'});
 const slide=(s,i)=>{const d=s.d,href=s.href||`dishes/${d.id}.html`;return `<a class="fs fs-${s.k}" href="${href}" data-i="${i}" aria-roledescription="スライド" aria-label="${i+1} / ${S.length}"><div class="ft"><span class="ftag">${s.tag}</span><h2>${s.t||d.n}</h2><p class="fc">${s.t?'':`${fl(d)}${d.c}`}</p><p class="fd">${s.x||d.d}</p><span class="fb">${s.btn} →</span></div><div class="fp"><img src="img/${d.id}.jpg" alt="${d.n}の写真" width="600" height="600"${i?' loading="lazy"':''}></div></a>`};
 const track=fx.querySelector('.ftr'),dots=fx.querySelector('.fdots');
 const draw=()=>{track.innerHTML=S.map(slide).join('');dots.innerHTML=S.map((s,i)=>`<button type="button" aria-label="${i+1}枚目へ" data-i="${i}"></button>`).join('')};
 draw();
 // 人気ランキング1位が取れたら1枚目に反映
 const pk=document.getElementById('pk');
-const syncPop=()=>{const a=pk&&pk.querySelector('a[data-id]');if(a&&by[a.dataset.id]&&S[0].d.id!==a.dataset.id){S[0].d=by[a.dataset.id];const el=track.children[0];if(el)el.outerHTML=slide(S[0],0);}};
+const PI=S.findIndex(s=>s.k==='pop');
+const syncPop=()=>{const a=pk&&pk.querySelector('a[data-id]');if(a&&by[a.dataset.id]&&S[PI].d.id!==a.dataset.id){S[PI].d=by[a.dataset.id];const el=track.children[PI];if(el)el.outerHTML=slide(S[PI],PI);}};
 if(pk){syncPop();new MutationObserver(syncPop).observe(pk,{childList:true})}
 let cur=0;
 const go=(i,smooth=true)=>{cur=(i+S.length)%S.length;const el=track.children[cur];if(!el)return;track.scrollTo({left:el.offsetLeft-(track.clientWidth-el.clientWidth)/2,behavior:smooth&&!matchMedia('(prefers-reduced-motion:reduce)').matches?'smooth':'auto'});mark()};

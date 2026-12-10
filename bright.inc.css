@@ -84,3 +84,5 @@ header.hero .slides,header.hero .slcap,footer .slcr{display:none}
 @media(max-width:700px){.hero h1{font-size:19px;word-break:keep-all;overflow-wrap:anywhere}.hero h1 .sub{display:block}.hero nav{margin-bottom:16px}}
 #sform,#kw{display:none!important}
 header.hero{padding-bottom:4px}.hero p.lead{margin-bottom:0}#area{padding-top:28px}
+.fs-xmas{background:#2f4a37}
+.hero nav .links a.xmas{color:#2f4a37;border-bottom:2px solid #2f4a37}
