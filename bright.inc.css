@@ -82,3 +82,4 @@ header.hero .slides,header.hero .slcap,footer .slcr{display:none}
 @media(max-width:700px){.fs{grid-template-columns:1fr;min-height:0;flex-basis:86vw}.fp{order:-1;aspect-ratio:16/10}.ft{padding:18px 18px 20px;gap:8px}.fs h2{font-size:22px}.fd{font-size:14px;-webkit-line-clamp:2}.fnav{display:none}.ftr{gap:10px;padding:0 7vw}}
 .hero nav{margin-bottom:22px}
 @media(max-width:700px){.hero h1{font-size:19px;word-break:keep-all;overflow-wrap:anywhere}.hero h1 .sub{display:block}.hero nav{margin-bottom:16px}}
+#sform,#kw{display:none!important}
