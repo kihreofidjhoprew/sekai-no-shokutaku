@@ -1,52 +1,58 @@
-/* BRIGHT THEME: 明るいクリーム地 + トマトレッド + サフラン + ハーブグリーン */
-:root{--bg:light-dark(#fffaf3,#17110e);--ink:light-dark(#2a1d15,#f4ece4);--mute:light-dark(#7a685c,#b5a69b);--red:light-dark(#f2542d,#b8341f);--red2:light-dark(#d9411c,#8f2216);--sun:light-dark(#ffc83d,#d39a1c);--green:light-dark(#22a66a,#3ccf8a);--card:light-dark(#ffffff,#221a16);--line:light-dark(#f2e3d2,#3a2e27);--peach:light-dark(#fff0e1,#1d1612);--shadow:light-dark(0 6px 22px rgba(160,80,30,.10),0 6px 22px rgba(0,0,0,.35))}
-body{background:var(--bg)}
-/* ---- home hero ---- */
+/* 明るい配色で固定(端末のダークモード設定に関係なく)。
+   紙の料理雑誌のような落ち着いた見た目:グラデーション・ぼかし・大きすぎる角丸・浮き上がる影は使わない */
+html:root,html:root[data-theme]{color-scheme:light!important}
+:root{--bg:#fbf8f3;--ink:#231a14;--mute:#6f6257;--red:#d4472b;--red2:#b83a20;--sun:#f4c542;--green:#3d8b5a;--card:#ffffff;--line:#e6ddd2;--peach:#f6efe4}
+body{background:var(--bg);color:var(--ink)}
+.chili,:root[data-theme=dark] .chili{color:var(--red)}
+/* ---- トップの写真 ---- */
 header.hero{background:var(--peach);color:var(--ink)}
-.slides::after{background:linear-gradient(90deg,light-dark(rgba(255,250,243,.96),rgba(23,17,14,.86)) 0%,light-dark(rgba(255,250,243,.88),rgba(23,17,14,.6)) 40%,light-dark(rgba(255,250,243,.25),rgba(23,17,14,.25)) 72%,transparent 100%),linear-gradient(0deg,light-dark(rgba(255,240,225,.9),rgba(23,17,14,.5)) 0%,transparent 30%)}
+.slides::after{background:linear-gradient(90deg,rgba(251,248,243,.94) 0%,rgba(251,248,243,.86) 45%,rgba(251,248,243,.35) 80%,rgba(251,248,243,.2) 100%)}
 .hero h1,.hero .lead,.kw span,.slcap{text-shadow:none}
 .hero h1{color:var(--ink)}.hero h1 .sub{color:var(--red)}
 .hero .logo,.hero nav .logo{color:var(--red)}
-.hero nav{background:light-dark(rgba(255,255,255,.82),rgba(23,17,14,.6));backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-radius:999px;padding:6px 8px 6px 22px;box-shadow:var(--shadow)}
-.hero nav .links a{color:var(--ink);font-weight:700;border-radius:999px}
-.hero nav .links a:hover{background:light-dark(#ffe6d9,#3a2018);color:var(--red)}
-.search input{border:2px solid light-dark(#f6d9c4,#3a2e27);box-shadow:var(--shadow);background:light-dark(#fff,#221a16);color:var(--ink)}
-.search input:focus{border-color:var(--red);outline:none}
-.btn{background:var(--red);color:#fff;box-shadow:0 6px 16px light-dark(rgba(242,84,45,.35),rgba(0,0,0,.4));transition:transform .15s,filter .15s}
-.btn:hover{transform:translateY(-1px);filter:brightness(1.06)}
-.today .btn{background:var(--ink);color:var(--bg)}
+.hero nav{border-bottom:2px solid var(--ink);padding-bottom:6px}
+.hero nav .links a{color:var(--ink);font-weight:700;border-radius:0;padding:10px 10px}
+.hero nav .links a:hover{background:none;color:var(--red);text-decoration:underline;text-underline-offset:6px}
+.search input{border:1px solid #cdbfae;border-radius:4px;background:#fff;color:var(--ink);box-shadow:none}
+.search input:focus{border-color:var(--ink);outline:none}
+.btn{background:var(--red);color:#fff;border-radius:4px;box-shadow:none}
+.btn:hover{background:var(--red2);filter:none}
+.today .btn{background:var(--ink);color:#fff}
 .kw span{opacity:1;color:var(--mute);font-weight:700}
-.kw button{background:light-dark(#fff,rgba(0,0,0,.35));color:var(--ink);border:1px solid light-dark(#f2d8c6,rgba(255,255,255,.3));backdrop-filter:none;font-weight:700;transition:background .15s,color .15s}
-.kw button:hover{background:var(--green);border-color:var(--green);color:#fff}
-.slcap{color:var(--mute)}
-.upd{box-shadow:0 4px 12px rgba(242,160,45,.35)}
-@media(max-width:700px){.slides::after{background:linear-gradient(0deg,light-dark(rgba(255,250,243,.97),rgba(23,17,14,.9)) 0%,light-dark(rgba(255,250,243,.85),rgba(23,17,14,.7)) 60%,light-dark(rgba(255,250,243,.55),rgba(23,17,14,.45)) 100%)}.hero nav{background:none;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none;border-radius:0;padding:0}}
-/* ---- sections & cards ---- */
+.kw button{background:#fff;color:var(--ink);border:1px solid #d6c9b9;border-radius:3px;backdrop-filter:none;font-weight:400}
+.kw button:hover{border-color:var(--red);color:var(--red)}
+.slcap{color:var(--mute);font-weight:400}
+.upd{box-shadow:none;border-radius:3px;font-weight:700}
+@media(max-width:700px){.slides::after{background:rgba(251,248,243,.88)}}
+/* ---- 見出し・セクション ---- */
 .hm.alt{background:var(--peach)}
 h2{color:var(--ink)}
-.hh h2,.head2 h2,section>h2{position:relative;padding-bottom:10px}
-.hh h2::after,.head2 h2::after{content:"";position:absolute;left:0;bottom:0;width:48px;height:5px;border-radius:5px;background:linear-gradient(90deg,var(--red),var(--sun))}
-.card,.rc,.bn,.nc,.gt,.wpanel,.side,.rk a,.story{background:var(--card);border-color:var(--line);box-shadow:var(--shadow)}
-.card,.rc,.bn,.nc,.gt,.rk a{transition:transform .2s,box-shadow .2s,border-color .2s}
-.card:hover,.rc:hover,.bn:hover,.nc:hover,.gt:hover,.rk a:hover{transform:translateY(-4px);box-shadow:0 14px 34px light-dark(rgba(160,80,30,.18),rgba(0,0,0,.5));border-color:light-dark(#ffcdb5,#5a3a2c)}
-.card .pic,.hc img,.rc img{transition:transform .35s}
-.card:hover .pic img,.hc:hover img{transform:scale(1.05)}
-.hc img{border-radius:16px}
-.tab,.wz button,.chips button{background:var(--card);border-color:var(--line)}
-.tab[aria-pressed=true],.wz button[aria-pressed=true],.chips button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
-.nv[aria-pressed=true]{background:var(--red)}
+.hh,.head2{border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:18px}
+/* ---- カード類:白地+細い線、控えめな角丸 ---- */
+.card,.rc,.bn,.nc,.gt,.wpanel,.side,.rk a,.story,.wpi,.sh,.gcard{background:var(--card);border:1px solid var(--line);border-radius:6px;box-shadow:none}
+.card:hover,.rc:hover,.bn:hover,.nc:hover,.gt:hover,.rk a:hover{transform:none;border-color:#c9b8a4}
+.card:hover h3,.rc:hover h3,.hc:hover h3{color:var(--red)}
+.card .pic,.hc img,.rc img,.nc img,.rk a>img,.ri,.wpi img,.story img,.today #tdPic{border-radius:4px}
+.today #tdPic{box-shadow:none}
+.wmap{background:#eaf2f4;border-radius:6px}
+.tab,.wz button,.chips button{background:#fff;border:1px solid var(--line);border-radius:3px}
+.tab[aria-pressed=true],.wz button[aria-pressed=true],.chips button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.nv{border-radius:4px}.nv[aria-pressed=true]{background:var(--ink)}.ic{border-radius:4px}
+.nv small{border-radius:3px}
 .more,.bn a{color:var(--red)}
-.wmap{background:light-dark(#e7f6fb,#14202a)}
-.facts li{background:light-dark(#fff3e8,#2a201b);border-color:light-dark(#f8dcc6,#3a2e27)}
-.chili{color:var(--red)}
-.toxw{background:light-dark(#fff1ef,#3a1513)}
-#moreBtn{background:var(--red)!important;color:#fff!important;border-color:var(--red)!important}
-/* ---- inner page header & footer ---- */
-body>header:not(.hero){background:light-dark(rgba(255,255,255,.92),rgba(23,17,14,.92));color:var(--ink);border-bottom:1px solid var(--line);box-shadow:0 2px 14px light-dark(rgba(160,80,30,.08),rgba(0,0,0,.4));position:sticky;top:0;z-index:20;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.facts li{background:#fff;border:1px solid var(--line);border-radius:3px}
+.rkn{border-radius:3px;box-shadow:none;border:0;width:30px;height:30px;font-size:16px}
+.rkn.rn1{background:#c9971c}.rkn.rn2{background:#8a939c}.rkn.rn3{background:#a8622c}.rkn.rn4,.rkn.rn5{background:#5c5047}
+.toxw{background:#fff1ef;border-radius:6px}
+#moreBtn{background:var(--ink)!important;color:#fff!important;border-color:var(--ink)!important;border-radius:4px!important;box-shadow:none!important}
+dialog{border-radius:8px}
+/* ---- 料理ページのヘッダー・フッター ---- */
+body>header:not(.hero){background:#fff;color:var(--ink);border-bottom:2px solid var(--ink)}
 body>header:not(.hero) .logo{color:var(--red);text-decoration:none}
-body>header:not(.hero) nav a{color:var(--ink);font-weight:700;text-decoration:none;padding:6px 12px;border-radius:999px}
-body>header:not(.hero) nav a:hover{background:light-dark(#ffe6d9,#3a2018);color:var(--red)}
-footer{background:linear-gradient(135deg,light-dark(#ffe3cf,#1d1612),light-dark(#fff3c9,#1d1612));color:var(--ink)}
-footer a{color:var(--red)}
-footer .logo{color:var(--red)}
-.steps li::before{background:linear-gradient(135deg,var(--red),#ff8a3d)}
+body>header:not(.hero) nav a{color:var(--ink);font-weight:700;text-decoration:none;padding:6px 10px}
+body>header:not(.hero) nav a:hover{color:var(--red);text-decoration:underline;text-underline-offset:6px}
+footer{background:var(--ink);color:#f1e9df}
+footer a{color:#fff}
+footer .logo{color:#fff}
+.steps li::before{background:var(--red);border-radius:3px}
+.hero>img,.hero picture img,div.hero img{border-radius:4px;box-shadow:none}
