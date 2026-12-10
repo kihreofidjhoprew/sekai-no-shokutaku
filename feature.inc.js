@@ -1,0 +1,48 @@
+{
+const fx=document.getElementById('fx');
+if(fx){
+const by=Object.fromEntries(D.map(d=>[d.id,d]));
+const newest=[...D].sort((x,y)=>(y.no||0)-(x.no||0))[0];
+const hot=[...D].sort((a,b)=>b.s-a.s||D.indexOf(a)-D.indexOf(b));
+const quick=D.filter(d=>d.tm==='約30分');
+const pick=(L,ex)=>L.find(d=>!ex.includes(d.id))||L[0];
+const used=[newest.id];
+const h1=pick(hot,used);used.push(h1.id);
+const q1=pick(quick,used);used.push(q1.id);
+const day=Math.floor(Date.now()/864e5);
+const pool=D.filter(d=>!used.includes(d.id));
+const today=pool[day%pool.length];used.push(today.id);
+const nC=new Set(D.flatMap(d=>(FLG[d.id]||[]).map(x=>x[1]))).size;
+const S=[
+ {k:'pop',tag:'いま読まれている料理',d:pick(D,used),t:null,href:null,btn:'レシピを見る'},
+ {k:'new',tag:'新しく追加した料理',d:newest,btn:'レシピを見る'},
+ {k:'hot',tag:'激辛ランキング',d:h1,t:'汗が止まらない、世界の激辛料理',x:`1位は${h1.c}の「${h1.n}」。辛さの目安が高い順に5皿を紹介しています。`,href:'#rank',btn:'ランキングを見る'},
+ {k:'quick',tag:'平日の夜に',d:q1,t:'30分で作れる世界の料理',x:`「${q1.n}」など、帰ってからでも作れる手早い料理を集めました。`,href:'#rank',btn:'一覧を見る'},
+ {k:'map',tag:'地図から探す',d:by.plov||D[0],t:`${nC}の国と地域、${D.length}皿`,x:'世界地図の国をクリックすると、その国の料理が出てきます。',href:'#area',btn:'地図を開く'}
+];
+const slide=(s,i)=>{const d=s.d,href=s.href||`dishes/${d.id}.html`;return `<a class="fs fs-${s.k}" href="${href}" data-i="${i}" aria-roledescription="スライド" aria-label="${i+1} / ${S.length}"><div class="ft"><span class="ftag">${s.tag}</span><h2>${s.t||d.n}</h2><p class="fc">${s.t?'':`${fl(d)}${d.c}`}</p><p class="fd">${s.x||d.d}</p><span class="fb">${s.btn} →</span></div><div class="fp"><img src="img/${d.id}.jpg" alt="${d.n}の写真" width="600" height="600"${i?' loading="lazy"':''}></div></a>`};
+const track=fx.querySelector('.ftr'),dots=fx.querySelector('.fdots');
+const draw=()=>{track.innerHTML=S.map(slide).join('');dots.innerHTML=S.map((s,i)=>`<button type="button" aria-label="${i+1}枚目へ" data-i="${i}"></button>`).join('')};
+draw();
+// 人気ランキング1位が取れたら1枚目に反映
+const pk=document.getElementById('pk');
+const syncPop=()=>{const a=pk&&pk.querySelector('a[data-id]');if(a&&by[a.dataset.id]&&S[0].d.id!==a.dataset.id){S[0].d=by[a.dataset.id];const el=track.children[0];if(el)el.outerHTML=slide(S[0],0);}};
+if(pk){syncPop();new MutationObserver(syncPop).observe(pk,{childList:true})}
+let cur=0;
+const go=(i,smooth=true)=>{cur=(i+S.length)%S.length;const el=track.children[cur];if(!el)return;track.scrollTo({left:el.offsetLeft-(track.clientWidth-el.clientWidth)/2,behavior:smooth&&!matchMedia('(prefers-reduced-motion:reduce)').matches?'smooth':'auto'});mark()};
+const mark=()=>[...dots.children].forEach((b,i)=>b.setAttribute('aria-current',i===cur?'true':'false'));
+let st;track.addEventListener('scroll',()=>{clearTimeout(st);st=setTimeout(()=>{const c=track.scrollLeft+track.clientWidth/2;let best=0,bd=1e9;[...track.children].forEach((el,i)=>{const m=Math.abs(el.offsetLeft+el.clientWidth/2-c);if(m<bd){bd=m;best=i}});cur=best;mark()},80)},{passive:true});
+fx.querySelector('.fprev').onclick=()=>{go(cur-1);hold()};
+fx.querySelector('.fnext').onclick=()=>{go(cur+1);hold()};
+dots.onclick=e=>{const b=e.target.closest('button');if(b){go(+b.dataset.i);hold()}};
+let timer,paused=false;
+const tick=()=>{clearInterval(timer);timer=setInterval(()=>{if(!paused&&!document.hidden)go(cur+1)},5500)};
+const hold=()=>{tick()};
+fx.addEventListener('mouseenter',()=>paused=true);fx.addEventListener('mouseleave',()=>paused=false);
+fx.addEventListener('focusin',()=>paused=true);fx.addEventListener('focusout',()=>paused=false);
+track.addEventListener('touchstart',()=>{paused=true},{passive:true});track.addEventListener('touchend',()=>{setTimeout(()=>paused=false,4000)},{passive:true});
+addEventListener('resize',()=>go(cur,false));
+requestAnimationFrame(()=>go(0,false));
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)tick();
+}
+}

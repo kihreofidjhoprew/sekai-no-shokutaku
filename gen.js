@@ -376,6 +376,10 @@ s=s.replace("function render(){","const PAGE=24;let SHOWN=PAGE;\nconst moreEl=((
 .replace(a,"grid.innerHTML=L.length?L.slice(0,SHOWN).map(")
 .replace(b,b+"\n  {const n=L.length,v=Math.min(SHOWN,n);moreEl.hidden=v>=n;moreEl.querySelector('#moreBtn').textContent=`さらに表示(残り${n-v}皿)`;moreEl.querySelector('#moreInfo').textContent=`${n}皿中 ${v}皿を表示中`;if(moreIO){moreIO.disconnect();if(v<n)moreIO.observe(moreEl)}}");
 s=s.replace('</style>','.pager{text-align:center;margin:26px 0 8px}.pager[hidden]{display:none}#moreBtn{min-height:48px;padding:10px 28px;border-radius:999px;border:2px solid var(--red);background:transparent;color:var(--red);font:inherit;font-weight:700;cursor:pointer}#moreBtn:hover{background:var(--red);color:#fff}#moreInfo{color:var(--mute);font-size:13px;margin:8px 0 0}\n</style>');}
+if(!s.includes('<h1><span class="sub">'))throw new Error('h1 not found');
+s=s.replace('    <h1><span class="sub">',()=>'    <section class="fx" id="fx" aria-roledescription="カルーセル" aria-label="おすすめ"><div class="ftr"></div><button type="button" class="fnav fprev" aria-label="前へ">‹</button><button type="button" class="fnav fnext" aria-label="次へ">›</button><div class="fdots"></div></section>\n    <h1><span class="sub">');
+if(s.split('renderTabs();render();renderToday();').length!==2)throw new Error('feature anchor');
+s=s.replace('renderTabs();render();renderToday();',()=>fs.readFileSync(path.join(__dirname,'feature.inc.js'),'utf8')+'\nrenderTabs();render();renderToday();');
 s=s.replace('</head>',()=>'<style>'+fs.readFileSync(path.join(__dirname,'bright.inc.css'),'utf8')+'</style>\n</head>');
 fs.writeFileSync(path.join(OUT,'index.html'),s);
 
