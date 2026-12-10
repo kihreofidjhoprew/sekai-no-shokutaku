@@ -40,7 +40,7 @@ fx.querySelector('.fprev').onclick=()=>{go(cur-1);hold()};
 fx.querySelector('.fnext').onclick=()=>{go(cur+1);hold()};
 dots.onclick=e=>{const b=e.target.closest('button');if(b){go(+b.dataset.i);hold()}};
 let timer,paused=false;
-const tick=()=>{clearInterval(timer);timer=setInterval(()=>{if(!paused&&!document.hidden)go(cur+1)},5500)};
+const tick=()=>{clearInterval(timer);timer=setInterval(()=>{if(!paused&&!document.hidden)go(cur+1)},4000)};
 const hold=()=>{tick()};
 fx.addEventListener('mouseenter',()=>paused=true);fx.addEventListener('mouseleave',()=>paused=false);
 fx.addEventListener('focusin',()=>paused=true);fx.addEventListener('focusout',()=>paused=false);
