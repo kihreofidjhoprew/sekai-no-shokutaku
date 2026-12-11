@@ -94,3 +94,5 @@ header.hero{padding-bottom:4px}.hero p.lead{margin-bottom:0}#area{padding-top:28
 .wpanel{min-height:0}
 .wpl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr));gap:8px}
 @media(max-width:700px){.wmap{margin:0 calc(50% - 50vw);border-radius:0;border-left:0;border-right:0}}
+.fs-ny{background:#2b3a55}
+.hero nav .links a.ny{color:#2b3a55;border-bottom:2px solid #2b3a55}

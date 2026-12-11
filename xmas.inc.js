@@ -11,7 +11,7 @@ const SEC=[
 const by=Object.fromEntries(D.map(d=>[d.id,d]));
 for(const s of SEC)for(const id of s[3])if(!by[id])throw new Error('xmas: no dish '+id);
 const ids=SEC.flatMap(s=>s[3]);
-const line=d=>{const ss=d.bg.replace(/\n/g,'').split('。').filter(Boolean);const t=ss.find(x=>x.includes('クリスマス'))||ss.find(x=>/イブ|待降節|聖夜/.test(x))||ss[0];return t+'。'};
+const line=d=>{const ss=d.bg.replace(/\n/g,'').split('。').filter(s=>s.length>=16);const t=ss.find(x=>x.includes('クリスマス'))||ss.find(x=>/イブ|待降節|聖夜/.test(x))||ss[0];return t+'。'};
 const card=d=>`<a class="xc" href="dishes/${d.id}.html"><img src="img/${d.id}.jpg" alt="${esc(d.n)}の写真" width="600" height="600" loading="lazy"><div class="xt"><span class="xco">${flagH(d.id)}${esc(d.c)}</span><h3>${esc(d.n)}</h3><p class="xd">${esc(d.d)}</p><p class="xl">${esc(line(d))}</p><span class="xb">作り方を見る →</span></div></a>`;
 const ttl=`世界のクリスマス料理${ids.length}選|お菓子・イブの食卓・南半球のクリスマス - ${SITE}`;
 const dsc=`シュトーレン、パネットーネ、ブッシュ・ド・ノエルから、ウクライナのクティア、フィリピンのレチョン、ベネズエラのハジャカまで。世界のクリスマスの食卓に並ぶ${ids.length}皿を、作り方と背景つきで紹介します。`;
@@ -48,7 +48,7 @@ ${jsonld(ld)}
 @media(max-width:700px){.xhero .in{grid-template-columns:1fr}.xhero .pics{grid-template-columns:repeat(4,1fr)}}
 </style>
 </head><body>
-<header><div class="wrap"><a class="logo" href="index.html">${SITE}</a><nav><a href="index.html#list">料理一覧</a><a href="glossary.html">食材・スパイス辞典</a><a href="christmas.html">クリスマス特集</a></nav></div></header>
+<header><div class="wrap"><a class="logo" href="index.html">${SITE}</a><nav><a href="index.html#list">料理一覧</a><a href="glossary.html">食材・スパイス辞典</a><a href="christmas.html">クリスマス特集</a><a href="newyear.html">正月料理</a></nav></div></header>
 <main class="wrap">
 <p class="crumb" style="font-size:13px;margin:14px 0"><a href="index.html">${SITE}</a> › クリスマス特集</p>
 <section class="xhero"><div class="in"><div><span class="kick">12月の特集</span><h1>世界のクリスマス料理</h1>
@@ -59,7 +59,7 @@ ${jsonld(ld)}
 ${SEC.map(s=>`<section class="xsec" id="${s[0]}"><h2>${s[1]}</h2><p>${s[2]}</p><div class="xg">${s[3].map(id=>card(by[id])).join('')}</div></section>`).join('\n')}
 <div class="xend"><b>ほかの国の料理も見る</b><p style="margin:6px 0 0">${D.length}皿の料理は、<a href="index.html#area">世界地図</a>や<a href="index.html#list">料理一覧</a>から探せます。</p></div>
 </main>
-<footer><div class="wrap"><a href="index.html">${SITE}</a> | <a href="christmas.html">クリスマス特集</a> | <a href="credits.html">画像の著作権表示</a></div></footer>
+<footer><div class="wrap"><a href="index.html">${SITE}</a> | <a href="christmas.html">クリスマス特集</a> | <a href="newyear.html">世界の正月料理</a> | <a href="credits.html">画像の著作権表示</a></div></footer>
 </body></html>`;
 fs.writeFileSync(path.join(OUT,'christmas.html'),html);
 return ids;

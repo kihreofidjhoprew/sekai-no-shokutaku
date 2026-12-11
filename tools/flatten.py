@@ -21,7 +21,7 @@ RULES = [
     (re.compile(PRE + r"(\.\./)?img/gl/"), "gl-"),
     (re.compile(PRE + r"(\.\./)?img/"), ""),
     (re.compile(PRE + r"(\.\./)?dishes/"), ""),
-    (re.compile(r"\.\./(index|glossary|credits|christmas)\.html"), r"\1.html"),
+    (re.compile(r"\.\./(index|glossary|credits|christmas|newyear)\.html"), r"\1.html"),
     (re.compile(r"%2Fdishes%2F"), "%2F"),
 ]
 if BASE:

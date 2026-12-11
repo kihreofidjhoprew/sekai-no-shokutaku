@@ -15,6 +15,7 @@ const today=pool[day%pool.length];used.push(today.id);
 const nC=new Set(D.flatMap(d=>(FLG[d.id]||[]).map(x=>x[1]))).size;
 const now=new Date(),mo=now.getMonth()+1,dd=now.getDate();
 const XM=(mo===11&&dd>=15)||(mo===12&&dd<=25);
+const NY=(mo===12)||(mo<=2);
 const S=[
  {k:'pop',tag:'いま読まれている料理',d:pick(D,used),t:null,href:null,btn:'レシピを見る'},
  {k:'new',tag:'新しく追加した料理',d:newest,btn:'レシピを見る'},
@@ -22,9 +23,10 @@ const S=[
  {k:'quick',tag:'平日の夜に',d:q1,t:'30分で作れる世界の料理',x:`「${q1.n}」など、帰ってからでも作れる手早い料理を集めました。`,href:'#rank',btn:'一覧を見る'},
  {k:'map',tag:'地図から探す',d:by.plov||D[0],t:`${nC}の国と地域、${D.length}皿`,x:'世界地図の国をクリックすると、その国の料理が出てきます。',href:'#area',btn:'地図を開く'}
 ];
+if(NY&&by.jiaozi)S.unshift({k:'ny',tag:'年末年始の特集',d:by.osechi||by.jiaozi,t:'世界の正月料理',x:'おせち、韓国のトックク、中国の水餃子、オランダの揚げ菓子オリボーレン、ギリシャの硬貨入りケーキまで。新年に食べる15皿を集めました。',href:'newyear.html',btn:'特集を見る'});
 if(XM&&by.stollen)S.unshift({k:'xmas',tag:'12月の特集',d:by.stollen,t:'世界のクリスマス料理',x:'シュトーレンやパネットーネ、フィリピンのレチョン、ウクライナのクティアまで。クリスマスの食卓に並ぶ22皿を集めました。',href:'christmas.html',btn:'特集を見る'});
 const pickIds=a=>a.map(id=>by[id]).filter(Boolean);
-const ALT={xmas:pickIds(['stollen','panettone','buchedenoel','lechon','kutia','pavlova','tamales']),hot:hot.slice(0,5),quick:quick.slice(0,5),map:pickIds(['plov','pho','tagine','margherita','tacos','asado','kokoda','falafel'])};
+const ALT={ny:pickIds(['osechi','jiaozi','tteokguk','banhchung','oliebollen','vasilopita','olivier','sabzipolo']),xmas:pickIds(['stollen','panettone','buchedenoel','lechon','kutia','pavlova','tamales']),hot:hot.slice(0,5),quick:quick.slice(0,5),map:pickIds(['plov','pho','tagine','margherita','tacos','asado','kokoda','falafel'])};
 for(const s of S)if(ALT[s.k]&&ALT[s.k].length>1)s.alt=ALT[s.k];
 const pics=(s,i)=>{const L=s.alt||[s.d];return L.map((d,k)=>`<img class="${k?'':'on'}" src="img/${d.id}.jpg" alt="${d.n}の写真" width="600" height="600"${i||k?' loading="lazy"':''}>`).join('')+(s.alt?`<span class="fcap">${s.alt[0].n}<small>${s.alt[0].c}</small></span>`:'')};
 const slide=(s,i)=>{const d=s.d,href=s.href||`dishes/${d.id}.html`;return `<a class="fs fs-${s.k}" href="${href}" data-i="${i}" aria-roledescription="スライド" aria-label="${i+1} / ${S.length}"><div class="ft"><span class="ftag">${s.tag}</span><h2>${s.t||d.n}</h2><p class="fc">${s.t?'':`${fl(d)}${d.c}`}</p><p class="fd">${s.x||d.d}</p><span class="fb">${s.btn} →</span></div><div class="fp">${pics(s,i)}</div></a>`};
