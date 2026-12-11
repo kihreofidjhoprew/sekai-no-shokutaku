@@ -1,35 +1,35 @@
 [
  {
-  "f": "Ahjupannil_küpsev_seapraad,_selle_all_vormis_viinerid_ja_verivorstid.jpg",
-  "out": "img/verivorst.jpg",
+  "f": "Potato_pancakes.jpg",
+  "out": "img/draniki.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Christmas_Market_in_the_Town_Hall_Square.jpg",
-  "out": "img/hist/verivorst.jpg",
+  "f": "Мінск._Сквер_па_плошчы_Незалежнасці.jpg",
+  "out": "img/hist/draniki.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Potis_keevad_hapukapsad_lihaga.jpg",
-  "out": "img/inl/verivorst-1.jpg",
+  "f": "2024.04.19_Potato_Pancakes_Belarusian_Draniki_Restaurants_of_Gostiny_Dwor_Nekhachevo.jpg",
+  "out": "img/inl/draniki-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Boudin3.jpg",
-  "out": "img/inl/verivorst-2.jpg",
+  "f": "Frische,_selbstgemachte_Reibekuchen-8786.jpg",
+  "out": "img/inl/draniki-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Flag_of_Estonia.svg",
-  "out": "img/flags/ee.png",
+  "f": "Flag_of_Belarus.svg",
+  "out": "img/flags/by.png",
   "mode": "flag"
  },
  {
