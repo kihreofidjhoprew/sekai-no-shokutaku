@@ -1,285 +1,2065 @@
 {
- "jiaozi2-0": {
-  "q": "Chinese New Year Beijing",
+ "verivorst-0": {
+  "q": "Verivorst",
   "c": [
    {
-    "f": "Liulichang_East_St_during_Changdian_Temple_Fair_(20240210144753).jpg",
-    "w": 7123,
-    "h": 4749,
-    "lic": "CC BY-SA 4.0",
-    "art": "N509FZ",
-    "desc": "Year of the Loong this year."
-   },
-   {
-    "f": "Chinese_New_Year_couplets_on_a_door_in_Beijing_(20220131125237).jpg",
-    "w": 4032,
-    "h": 2688,
-    "lic": "CC BY-SA 4.0",
-    "art": "N509FZ",
-    "desc": "And this is a culinary-themed pair."
-   },
-   {
-    "f": "Chinese_New_Year_couplets_on_a_door_in_Beijing_(20220131125222).jpg",
-    "w": 3997,
-    "h": 2665,
-    "lic": "CC BY-SA 4.0",
-    "art": "N509FZ",
-    "desc": "To the Year of the Tiger."
-   },
-   {
-    "f": "Liulichang_West_St_during_Changdian_Temple_Fair_(20240210143259).jpg",
-    "w": 6666,
-    "h": 4444,
-    "lic": "CC BY-SA 4.0",
-    "art": "N509FZ",
-    "desc": "Look at the crowd..."
-   },
-   {
-    "f": "Chinese_New_Year_fireworks_in_Xibeiwang,_Haidian,_Beijing_(20210212210710).jpg",
-    "w": 5417,
-    "h": 3611,
-    "lic": "CC BY-SA 4.0",
-    "art": "N509FZ",
-    "desc": "Taken from the edge of a residential community."
-   },
-   {
-    "f": "Chinese_New_Year_fireworks_in_Xibeiwang,_Haidian,_Beijing_(20210212210709).jpg",
-    "w": 6078,
-    "h": 4052,
-    "lic": "CC BY-SA 4.0",
-    "art": "N509FZ",
-    "desc": "Taken from the edge of a residential community."
-   },
-   {
-    "f": "Liulichang_West_St_during_Changdian_Temple_Fair_(20240210143344).jpg",
-    "w": 7123,
-    "h": 4749,
-    "lic": "CC BY-SA 4.0",
-    "art": "N509FZ",
-    "desc": "Towards the east."
-   },
-   {
-    "f": "Chinese_New_Year_lanterns_at_Beijing_Financial_Street_(20230118163553).jpg",
-    "w": 4032,
-    "h": 2688,
-    "lic": "CC BY-SA 4.0",
-    "art": "N509FZ",
-    "desc": "Year of Rabbit."
-   },
-   {
-    "f": "Chinese_New_Year_lanterns_at_Beijing_Financial_Street_(20230118162730).jpg",
-    "w": 4032,
-    "h": 2688,
-    "lic": "CC BY-SA 4.0",
-    "art": "N509FZ",
-    "desc": "Year of Rabbit."
-   },
-   {
-    "f": "Liulichang_West_St_during_Changdian_Temple_Fair_(20240210142743).jpg",
-    "w": 6788,
-    "h": 4525,
-    "lic": "CC BY-SA 4.0",
-    "art": "N509FZ",
-    "desc": "A temple of fair without snacks."
-   },
-   {
-    "f": "Poem_display_area_at_2024_Changdian_Temple_Fair_(20240210142806).jpg",
-    "w": 6788,
-    "h": 4525,
-    "lic": "CC BY-SA 4.0",
-    "art": "N509FZ",
-    "desc": "These will also be lit at night."
-   },
-   {
-    "f": "Poem_display_area_at_2024_Changdian_Temple_Fair_(20240210142046).jpg",
-    "w": 7337,
-    "h": 4891,
-    "lic": "CC BY-SA 4.0",
-    "art": "N509FZ",
-    "desc": "At Liulichang West St."
-   }
-  ]
- },
- "jiaozi2-1": {
-  "q": "Making jiaozi",
-  "c": [
-   {
-    "f": "Jiaozi_2.jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 3.0",
-    "art": "Azchael",
-    "desc": "Making Chinese dumplings calles Jiaozi"
-   },
-   {
-    "f": "BENTO_STUFF_-D_(2754879654).jpg",
+    "f": "20260915_Blood_sausage_in_Minsk.jpg",
     "w": 4000,
-    "h": 3000,
+    "h": 2252,
+    "lic": "CC BY 4.0",
+    "art": "Sergey A.",
+    "desc": "Блюдо с кровяной колбасой, яичницей, картофельным пюре и гречкой. Ресторан Васильки, Минск, Беларусь. Белорусская национальная кухня."
+   },
+   {
+    "f": "20260915_Blood_sausage_in_Minsk_(17909).jpg",
+    "w": 4000,
+    "h": 2252,
+    "lic": "CC BY 4.0",
+    "art": "Sergey A.",
+    "desc": "Блюдо с кровяной колбасой, яичницей, картофельным пюре и гречкой. Ресторан Васильки, Минск, Беларусь. Белорусская национальная кухня."
+   },
+   {
+    "f": "Кровяная_колбаса.jpg",
+    "w": 4167,
+    "h": 3087,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pannet",
+    "desc": "Кровяная колбаса"
+   },
+   {
+    "f": "Blood_Hmong_sausage.jpg",
+    "w": 3843,
+    "h": 2683,
+    "lic": "CC0",
+    "art": "Pingnova",
+    "desc": "A package of fresh raw Hmong blood sausage. This variety of Hmong sausage incorporates pork or beef blood in addition to the coarsely ground meat and spices. Br"
+   },
+   {
+    "f": "Blood_sausage_hrvatska.jpg",
+    "w": 1884,
+    "h": 2338,
+    "lic": "CC0",
+    "art": "Gvjekoslav",
+    "desc": "Blood sausage served with sauerkraut and \"restani krumpir\" (potatoes baked with onions)"
+   },
+   {
+    "f": "Blood_sausage_with_lemongrass.jpg",
+    "w": 2048,
+    "h": 1371,
     "lic": "CC BY-SA 2.0",
-    "art": "Tare Panda",
-    "desc": "Soo happy just looking at it and plotting lunch ^____^ Got the stuff in CA saving probably more money than the airfare (from VA) than if I had bought all the it"
+    "art": "Alpha from Melbourne, Australia",
+    "desc": "I couldn't resist the lure of blood sausages. These weren't anything special though. While all the ingredients were fresh, what I had expected to be a rich, smo"
    },
    {
-    "f": "Making_potstickers_6.jpeg",
-    "w": 960,
-    "h": 720,
+    "f": "(20260106)_Delikatess_Fleischrotwurst_01.jpg",
+    "w": 4624,
+    "h": 3468,
+    "lic": "CC BY-SA 4.0",
+    "art": "Roy Zuo",
+    "desc": "K-Classic Delikatess Fleischrotwurst 200 g"
+   },
+   {
+    "f": "(20260106)_Delikatess_Fleischrotwurst_02.jpg",
+    "w": 4624,
+    "h": 3468,
+    "lic": "CC BY-SA 4.0",
+    "art": "Roy Zuo",
+    "desc": "K-Classic Delikatess Fleischrotwurst 200 g"
+   },
+   {
+    "f": "Boudin3.jpg",
+    "w": 2560,
+    "h": 1920,
     "lic": "CC BY-SA 3.0",
-    "art": "User:Quadell",
-    "desc": "When finished with the folds, the potsticker (jiaozi) should look like this. No filling should fall out."
+    "art": "Emmanuel Boutet",
+    "desc": "Blood sausage making: The blood sausage is filled, ready to be boiled."
    },
    {
-    "f": "Making_potstickers_7.jpeg",
-    "w": 960,
-    "h": 720,
-    "lic": "CC BY-SA 3.0",
-    "art": "User:Quadell",
-    "desc": "Uncooked potstickers (jiaozi) can be stored in the refrigerator for a day, or in the freezer for weeks or months, before cooking."
-   }
-  ]
- },
- "jiaozi2-2": {
-  "q": "Jiaozi filling",
-  "c": [
-   {
-    "f": "Shrimp_jiaozi_by_misocrazy_at_Din_Tai_Fung,_Arcadia.jpg",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY 2.0",
-    "art": "misocrazy from Din Tai Fung Dumpling House in South Baldwin Avenue Arcadia, Cali",
-    "desc": "(Taken by Pengrin.)Mo' Shrimp Dumplings"
-   },
-   {
-    "f": "Wrapping_Chinese_dumplings.jpg",
+    "f": "Suan_cai,_pork,_and_Chinese_blood_sausage_stew.jpg",
     "w": 4032,
     "h": 3024,
     "lic": "CC BY-SA 4.0",
-    "art": "Amakuha",
-    "desc": "A woman in a restaurant in Hong Kong is wrapping dumplings. She's throwing a dumpling into a box to her left. A stack of dough wrappers lays in front of her on "
+    "art": "Techyan",
+    "desc": "​酸菜炖猪肉配血肠"
    },
    {
-    "f": "Making_potstickers_6.jpeg",
-    "w": 960,
-    "h": 720,
-    "lic": "CC BY-SA 3.0",
-    "art": "User:Quadell",
-    "desc": "When finished with the folds, the potsticker (jiaozi) should look like this. No filling should fall out."
-   },
-   {
-    "f": "Yujiao_and_Yuce_-_Chaozhou_-_20170301.jpg",
-    "w": 4240,
-    "h": 2832,
+    "f": "Blood_sausage_made_in_Buryatia,_Russia.png",
+    "w": 1081,
+    "h": 1224,
     "lic": "CC BY-SA 4.0",
-    "art": "DragonSamYU",
-    "desc": "Yujiao (鱼饺) and Yuce (鱼册) offered in a restaurant in Chaozhou downtown. Yujiao is fish jiaozi, Yuce means a roll like a book, both are pork filling with crust m"
+    "art": "Oleg Bor",
+    "desc": "Blood sausage made in Buryatia, Russia"
    },
    {
-    "f": "Yujiao_and_Yumian_-_Chaozhou_-_20170301.jpg",
-    "w": 4240,
-    "h": 2832,
-    "lic": "CC BY-SA 4.0",
-    "art": "DragonSamYU",
-    "desc": "Yujiao and Yumian offered in a restaurant in Chaozhou downtown. Yujiao is a kind of jiaozi with pork filling while its crust is made of diced fish and wheat sta"
+    "f": "Korean_blood_sausage-Sundae-01.jpg",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY 2.0",
+    "art": "SauceSupreme",
+    "desc": "Blood sausage @ CKR"
    }
   ]
  },
- "banh2-0": {
-  "q": "Banh chung making",
+ "verivorst-1": {
+  "q": "Tallinn Christmas market",
   "c": [
    {
-    "f": "Goi_banh_chung.jpg",
-    "w": 1000,
-    "h": 750,
-    "lic": "Public domain",
-    "art": "vi:Lưu Ly",
-    "desc": "Bánh chưng making"
+    "f": "Christmas_Market_in_the_Town_Hall_Square.jpg",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY 2.0",
+    "art": "Marit &amp; Toomas Hinnosaar",
+    "desc": "A Christmas tree and a Christmas market on Town Hall Square (Raekoja plats), Tallinn, Estonia."
    },
    {
-    "f": "Tet_holiday_in_Vietnam.jpg",
-    "w": 3137,
-    "h": 2048,
+    "f": "Tallinn_Christmas_market_2017.jpg",
+    "w": 1706,
+    "h": 960,
     "lic": "CC BY-SA 4.0",
-    "art": "This is Thảo",
-    "desc": "A Vietnamese family is making bánh tét (or bánh đòn, Vietnamese sticky rice cake) on the biggest traditional holiday of Vietnam, Tết holiday, the Vietnamese Lun"
+    "art": "Araldica81",
+    "desc": "Frame of Tallinn Christmas Market in 2017"
    },
    {
-    "f": "Ancient_Tomb_Complex_in_Phước_Vĩnh_Đông_Commune,_Cần_Giuộc,_Việt_Nam_(31).jpg",
-    "w": 3994,
-    "h": 2657,
-    "lic": "CC BY 4.0",
-    "art": "SouthernSensibility",
-    "desc": "ANCIENT TOMB COMPLEX IN PHƯỚC VĨNH ĐÔNG COMMUNE, CẦN GIUỘC: 1. General Introduction: An ancient tomb complex located in Phứoc Vĩnh Đông Commune, Can Giuoc, situ"
+    "f": "Tallinn_Christmas_market_2.JPG",
+    "w": 3200,
+    "h": 2400,
+    "lic": "CC0",
+    "art": "Ypsilon from Finland",
+    "desc": "Christmas market on Tallinn's Town Hall Square."
    },
    {
-    "f": "Ancient_Tomb_Complex_in_Phước_Vĩnh_Đông_Commune,_Cần_Giuộc,_Việt_Nam_(48).jpg",
-    "w": 6048,
-    "h": 4024,
-    "lic": "CC BY 4.0",
-    "art": "SouthernSensibility",
-    "desc": "ANCIENT TOMB COMPLEX IN PHƯỚC VĨNH ĐÔNG COMMUNE, CẦN GIUỘC: 1. General Introduction: An ancient tomb complex located in Phứoc Vĩnh Đông Commune, Can Giuoc, situ"
+    "f": "Tallinn_Christmas_Market_2018.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC0",
+    "art": "Ypsilon from Finland",
+    "desc": "View of the 2018 edition of the Tallinn Christmas market on the town hall square (Raekoja plats)."
    },
    {
-    "f": "Ancient_Tomb_Complex_in_Phước_Vĩnh_Đông_Commune,_Cần_Giuộc,_Việt_Nam_(6).jpg",
-    "w": 6048,
-    "h": 4024,
-    "lic": "CC BY 4.0",
-    "art": "SouthernSensibility",
-    "desc": "ANCIENT TOMB COMPLEX IN PHƯỚC VĨNH ĐÔNG COMMUNE, CẦN GIUỘC: 1. General Introduction: An ancient tomb complex located in Phứoc Vĩnh Đông Commune, Can Giuoc, situ"
+    "f": "Tallinn_Christmas_Market_2016_3.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC0",
+    "art": "Ypsilon from Finland",
+    "desc": "Tallinn Christmas Market on Raekoja plats."
    },
    {
-    "f": "Poster_of_Post_about_Ancient_Tomb_Complex_in_Phước_Vĩnh_Đông_Commune,_Cần_Giuộc,_Việt_Nam_(50).jpg",
-    "w": 4348,
-    "h": 2893,
-    "lic": "CC BY 4.0",
-    "art": "SouthernSensibility",
-    "desc": "ANCIENT TOMB COMPLEX IN PHƯỚC VĨNH ĐÔNG COMMUNE, CẦN GIUỘC: 1. General Introduction: An ancient tomb complex located in Phứoc Vĩnh Đông Commune, Can Giuoc, situ"
+    "f": "Tallinn_Christmas_Market_2016_1.jpg",
+    "w": 3456,
+    "h": 4608,
+    "lic": "CC0",
+    "art": "Ypsilon from Finland",
+    "desc": "Tallinn Christmas Market on Raekoja Plats."
    },
    {
-    "f": "Ancient_Tomb_Complex_in_Phuoc_Vinh_Dong_Commune,_Can_Giuoc_(1).jpg",
-    "w": 5087,
-    "h": 3385,
-    "lic": "CC BY 4.0",
-    "art": "SouthernSensibility",
-    "desc": "ANCIENT TOMB COMPLEX IN PHƯỚC VĨNH ĐÔNG COMMUNE, CẦN GIUỘC: 1. General Introduction: An ancient tomb complex located in Phứoc Vĩnh Đông Commune, Can Giuoc, situ"
+    "f": "Tallinn_Christmas_Market_2016_2.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC0",
+    "art": "Ypsilon from Finland",
+    "desc": "Tallinn Christmas Market on Raekoja Plats."
    },
    {
-    "f": "Ancient_Tomb_Complex_in_Phước_Vĩnh_Đông_Commune,_Cần_Giuộc,_Việt_Nam_(18).jpg",
-    "w": 6048,
-    "h": 4024,
-    "lic": "CC BY 4.0",
-    "art": "SouthernSensibility",
-    "desc": "ANCIENT TOMB COMPLEX IN PHƯỚC VĨNH ĐÔNG COMMUNE, CẦN GIUỘC: 1. General Introduction: An ancient tomb complex located in Phứoc Vĩnh Đông Commune, Can Giuoc, situ"
+    "f": "Tallinn_Christmas_Market_in_2019_2.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC0",
+    "art": "Ypsilon from Finland",
+    "desc": "Tallinn Christmas Market 2019, view towards the city hall."
    },
    {
-    "f": "Ancient_Tomb_Complex_in_Phước_Vĩnh_Đông_Commune,_Cần_Giuộc,_Việt_Nam_(23).jpg",
-    "w": 4024,
-    "h": 6048,
-    "lic": "CC BY 4.0",
-    "art": "SouthernSensibility",
-    "desc": "ANCIENT TOMB COMPLEX IN PHƯỚC VĨNH ĐÔNG COMMUNE, CẦN GIUỘC: 1. General Introduction: An ancient tomb complex located in Phứoc Vĩnh Đông Commune, Can Giuoc, situ"
+    "f": "Tallinn_Christmas_Market_in_2019_1.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC0",
+    "art": "Ypsilon from Finland",
+    "desc": "The 2019 Tallinn Christmas market, view towards the Christmas tree and northern end of the square."
    },
    {
-    "f": "Ancient_Tomb_Complex_in_Phước_Vĩnh_Đông_Commune,_Cần_Giuộc,_Việt_Nam_(2).jpg",
-    "w": 6048,
-    "h": 4024,
-    "lic": "CC BY 4.0",
-    "art": "SouthernSensibility",
-    "desc": "ANCIENT TOMB COMPLEX IN PHƯỚC VĨNH ĐÔNG COMMUNE, CẦN GIUỘC: 1. General Introduction: An ancient tomb complex located in Phứoc Vĩnh Đông Commune, Can Giuoc, situ"
+    "f": "Tallinna_jõuluturg_2017.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Tusklikupreili",
+    "desc": "An evening at the Christmas market in the Town Hall Square in the Old Town of Tallinn, Estonia. The medieval Town Hall can be seen on the right."
    },
    {
-    "f": "Ancient_Tomb_Complex_in_Phước_Vĩnh_Đông_Commune,_Cần_Giuộc,_Việt_Nam_(45).jpg",
-    "w": 6048,
-    "h": 4024,
-    "lic": "CC BY 4.0",
-    "art": "SouthernSensibility",
-    "desc": "ANCIENT TOMB COMPLEX IN PHƯỚC VĨNH ĐÔNG COMMUNE, CẦN GIUỘC: 1. General Introduction: An ancient tomb complex located in Phứoc Vĩnh Đông Commune, Can Giuoc, situ"
+    "f": "Tallinn_Christmas_market_2014_2.JPG",
+    "w": 3200,
+    "h": 2400,
+    "lic": "CC0",
+    "art": "Ypsilon from Finland",
+    "desc": "Christmas market on Tallinn's Old Town Hall Square."
    },
    {
-    "f": "Ancient_Tomb_Complex_in_Phước_Vĩnh_Đông_Commune,_Cần_Giuộc,_Việt_Nam_(12).jpg",
-    "w": 4568,
-    "h": 3039,
+    "f": "Tallinn_Christmas_market_2014_3.JPG",
+    "w": 3200,
+    "h": 2400,
+    "lic": "CC0",
+    "art": "Ypsilon from Finland",
+    "desc": "Christmas market on Tallinn's Old Town Hall Square."
+   }
+  ]
+ },
+ "verivorst-2": {
+  "q": "Lingonberry jam",
+  "c": [
+   {
+    "f": "LingonberryJam.jpeg",
+    "w": 700,
+    "h": 662,
+    "lic": "CC BY-SA 3.0",
+    "art": "The original uploader was Hephaestos at English Wikipedia.",
+    "desc": "Lingonberry jam Photo by en:User:Hephaestos 2/13/2004 GFDL"
+   },
+   {
+    "f": "Mustamakkara_Meal.jpg",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sampo Ruohomäki. Previously unpublished personal photo, permission to publish im",
+    "desc": "Mustamakkara, lingonberry jam, milk and donut"
+   },
+   {
+    "f": "Blodpudding-2.jpg",
+    "w": 3539,
+    "h": 2359,
+    "lic": "Public domain",
+    "art": "David Castor (dcastor)",
+    "desc": "Swedish black pudding, blodpudding, served with boiled potatoes, lingonberry jam, and cucumber."
+   },
+   {
+    "f": "Smastad_Coffee_Roasters_-_August_2025_-_Sarah_Stierch_02.jpg",
+    "w": 3334,
+    "h": 2500,
+    "lic": "CC0",
+    "art": "Missvain",
+    "desc": "Lingonberry jam bar at Smastad Coffee Roasters, Sonoma, California"
+   },
+   {
+    "f": "Mustamakkara1.jpg",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 3.0",
+    "art": "Cryonic07",
+    "desc": "Mustamakkara(Tapola) and lingonberry jam. Traditional blood sausage from Tampere, Finland."
+   },
+   {
+    "f": "Kaalilaatikko_with_lingonberries.jpg",
+    "w": 2759,
+    "h": 2513,
+    "lic": "CC0",
+    "art": "Kotivalo",
+    "desc": "Kaalilaatikko (casserole made with cabbage) with lingonberries"
+   },
+   {
+    "f": "Köttbullar_och_potatismos_från_Cronwalls_gatukök_i_Falköping_8579.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Gunnar Creutz",
+    "desc": "Meatballs and mashed potato with lingonberry jam from a snack bar in Falköping, Västra Götaland County, Sweden."
+   },
+   {
+    "f": "Beef_with_horseradishsauce_(Krenfleisch),_dumplings,_lingonberry_jam,_Aufsesser_brewery.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nemracc",
+    "desc": "Prime boiled beef in a horseradish sauce with cranberries and potato dumplings"
+   },
+   {
+    "f": "LINGONSYLT.jpg",
+    "w": 2272,
+    "h": 1704,
+    "lic": "CC BY 2.0",
+    "art": "rick",
+    "desc": "Lingonberry jam at Ikea in Alameda, California."
+   },
+   {
+    "f": "Altpolnische_Gänsebrust_mit_Klößen_(1).jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dr. Bernd Gross",
+    "desc": "Altpolnische Gänsebrust mit gebratenen Orangen, Preiselbeeren und gebratenen Klößen, Restaurant am Rathaus: Pod Fredra Restauracja, Wroclaw / Breslau"
+   },
+   {
+    "f": "Wiener_Schnitzel_mit_Preiselbeeren_2.jpg",
+    "w": 2592,
+    "h": 1552,
+    "lic": "CC0",
+    "art": "Brücke-Osteuropa",
+    "desc": "Wiener Schnitzel mit Preiselbeeren sowie Kartoffelsalat im Restaurant \"Kanzlei\" in Dresden"
+   },
+   {
+    "f": "Wiener_Schnitzel_mit_Preiselbeeren_3.jpg",
+    "w": 2592,
+    "h": 1552,
+    "lic": "CC0",
+    "art": "Brücke-Osteuropa",
+    "desc": "Wiener Schnitzel mit Preiselbeeren sowie Kartoffelsalat im Restaurant \"Kanzlei\" in Dresden"
+   }
+  ]
+ },
+ "verivorst-3": {
+  "q": "Estonian Christmas food",
+  "c": [
+   {
+    "f": "Potis_keevad_hapukapsad_lihaga.jpg",
+    "w": 3920,
+    "h": 2204,
+    "lic": "CC BY-SA 3.0",
+    "art": "Pikk de Päkk",
+    "desc": "Potis keevad hapukapsad lihaga"
+   },
+   {
+    "f": "Ahjupannil_küpsev_seapraad,_selle_all_vormis_viinerid_ja_verivorstid.jpg",
+    "w": 3920,
+    "h": 2204,
+    "lic": "CC BY-SA 3.0",
+    "art": "Pikk de Päkk",
+    "desc": "Ahjupannil küpsev seapraad, selle all vormis viinerid ja verivorstid"
+   },
+   {
+    "f": "Cabbage_with_mushrooms.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 3.0",
+    "art": "Chris Olszewski",
+    "desc": "Cabbage with mushrooms served on Christmas Eve"
+   }
+  ]
+ },
+ "tavce-0": {
+  "q": "Tavče gravče",
+  "c": [
+   {
+    "f": "Тавче_Гравче.jpg",
+    "w": 4480,
+    "h": 6720,
+    "lic": "CC BY-SA 4.0",
+    "art": "Cuklev",
+    "desc": "Tavče gravče traditionally served with long hot peppers"
+   },
+   {
+    "f": "Тавче_гравче_3.jpg",
+    "w": 3904,
+    "h": 5243,
+    "lic": "CC BY-SA 4.0",
+    "art": "Наташа Величковска",
+    "desc": "Traditional macedonian dish - beans"
+   },
+   {
+    "f": "Tavce_gravce.jpg",
+    "w": 830,
+    "h": 577,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nenadimitrovski81",
+    "desc": "Traditional Macedonian Meal"
+   },
+   {
+    "f": "Грав_во_тава(тафче_гравче)_(3).jpg",
+    "w": 5000,
+    "h": 3337,
+    "lic": "CC BY-SA 4.0",
+    "art": "Oliver Manev",
+    "desc": "Tavče gravče is a traditional Macedonian dish. It is prepared with fresh beans and it can be found in almost all restaurants in Macedonia and all over the Maced"
+   },
+   {
+    "f": "Gravče_na_tavče.jpg",
+    "w": 4096,
+    "h": 3072,
+    "lic": "CC0",
+    "art": "August Dominus",
+    "desc": "gravče na tavče, posluženo u restoranu u Skoplju, Sjeverna Makedonija"
+   },
+   {
+    "f": "Тавче_гравче_во_земјен_сад.jpg",
+    "w": 4788,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Aleksandar Cokrevski",
+    "desc": "Gravce Tavce"
+   },
+   {
+    "f": "Bob_-_Macedonian_style.jpg",
+    "w": 3008,
+    "h": 2000,
+    "lic": "CC BY-SA 2.0",
+    "art": "B K",
+    "desc": "en:Tavče Gravče"
+   },
+   {
+    "f": "Грав_во_тава(тавче_гравче)_(2).jpg",
+    "w": 5000,
+    "h": 3337,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ivana Kuzmanovska",
+    "desc": "Tavce gravce is a traditional Macedonian dish. It is prepared with fresh beans and it can be found in almost all restaurants in Macedonia and all over the Maced"
+   },
+   {
+    "f": "Македонски_златни_зрна.jpg",
+    "w": 5016,
+    "h": 3335,
+    "lic": "CC BY-SA 4.0",
+    "art": "Daniela Stefanoska",
+    "desc": "Macedonian beans"
+   },
+   {
+    "f": "Тавче_гравче_во_земјена_тава.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ivanadukoska",
+    "desc": "beans in a pot"
+   },
+   {
+    "f": "Тавче_гравче_4.jpg",
+    "w": 3819,
+    "h": 5516,
+    "lic": "CC BY-SA 4.0",
+    "art": "Наташа Величковска",
+    "desc": "Traditional macedonian dish - beans"
+   },
+   {
+    "f": "Тавче_гравче_2.jpg",
+    "w": 3819,
+    "h": 5517,
+    "lic": "CC BY-SA 4.0",
+    "art": "Наташа Величковска",
+    "desc": "Traditional macedonian dish - beans"
+   }
+  ]
+ },
+ "tavce-1": {
+  "q": "Skopje Old Bazaar",
+  "c": [
+   {
+    "f": "Skopje_(Скопје,_Shkupi)_-_Old_Bazaar_street.JPG",
+    "w": 1362,
+    "h": 2164,
+    "lic": "CC BY-SA 3.0",
+    "art": "Pudelek",
+    "desc": "This image was uploaded as part of Wiki Loves Monuments 2014."
+   },
+   {
+    "f": "Skopje_OldBazaar.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "Public domain",
+    "art": "Nikkyb",
+    "desc": "The Old Bazaar in Skopje, Macedonia"
+   },
+   {
+    "f": "Skopje_Old_Bazaar_1.jpg",
+    "w": 5400,
+    "h": 3600,
+    "lic": "CC BY-SA 4.0",
+    "art": "kallerna",
+    "desc": "Old Bazaar, Skopje."
+   },
+   {
+    "f": "Skopje_Old_Bazaar_2.jpg",
+    "w": 5400,
+    "h": 3600,
+    "lic": "CC BY-SA 4.0",
+    "art": "kallerna",
+    "desc": "Old Bazaar, Skopje."
+   },
+   {
+    "f": "Old_Bazaar,_Skopje_2018.jpg",
+    "w": 2912,
+    "h": 4368,
+    "lic": "CC BY 2.0",
+    "art": "Mike Norton",
+    "desc": "Skopje bazaar in 2018"
+   },
+   {
+    "f": "Old_Bazaar_Skopje_entrance.JPG",
+    "w": 1673,
+    "h": 2049,
+    "lic": "Public domain",
+    "art": "Dvacet",
+    "desc": "Entrance to Skopje's Old Bazaar"
+   },
+   {
+    "f": "СК_Old_Bazaar,_Skopje_(33319857913).jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 2.0",
+    "art": "Dan from Brussels, Europe",
+    "desc": "Skopje, Macedonia"
+   },
+   {
+    "f": "Old_Bazaar,_Skopje.jpg",
+    "w": 955,
+    "h": 912,
+    "lic": "Public domain",
+    "art": "Unknown authorUnknown author",
+    "desc": "1963 Skopje earthquake: Old Bazaar This media file is produced by Wikipedian in Residence in Category:Wikipedian in Residence at DARM in 2016."
+   },
+   {
+    "f": "СК_Old_Bazaar,_Skopje_(Стара_чаршија,_Скопје)_(34130477505).jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 2.0",
+    "art": "Dan from Brussels, Europe",
+    "desc": "Skopje, Macedonia"
+   },
+   {
+    "f": "СК_Old_Bazaar,_Skopje_(Стара_чаршија,_Скопје)_(33319014523).jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 2.0",
+    "art": "Dan from Brussels, Europe",
+    "desc": "Skopje, Macedonia"
+   },
+   {
+    "f": "Ćevapčići_(Ћевапчићи)_in_the_Old_Bazaar,_Skopje_(Скопје)_(33972910242).jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 2.0",
+    "art": "Dan from Brussels, Europe",
+    "desc": "Ćevapčići (Ћевапчићи) in the Old Bazaar, Skopje (Скопје)"
+   },
+   {
+    "f": "Umbrellas_in_Skopje_Old_Bazaar.jpg",
+    "w": 3984,
+    "h": 2656,
+    "lic": "CC0",
+    "art": "mklempar",
+    "desc": "Umbrellas covering a street in the Old Bazaar of Skopje, Macedonia"
+   }
+  ]
+ },
+ "tavce-2": {
+  "q": "Tetovo beans",
+  "c": [
+   {
+    "f": "Тавче-Гравче.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kiril Petreski",
+    "desc": "Tavce-Gravce -Traditional Macedonian specialty, which is prepared from Tetovo beans."
+   }
+  ]
+ },
+ "tavce-3": {
+  "q": "Ohrid",
+  "c": [
+   {
+    "f": "Church_of_St._John_at_Kaneo_6.jpg",
+    "w": 5210,
+    "h": 3315,
+    "lic": "CC BY-SA 4.0",
+    "art": "kallerna",
+    "desc": "Church of St. John at Kaneo, Ohrid, North Macedonia."
+   },
+   {
+    "f": "Ohrid_from_Samuel's_Fortress_2.jpg",
+    "w": 6010,
+    "h": 2510,
+    "lic": "CC BY-SA 4.0",
+    "art": "kallerna",
+    "desc": "Ohrid seen from Samuel's Fortress."
+   },
+   {
+    "f": "Albania_-_Lin_and_Ohrid_Lake.JPG",
+    "w": 4820,
+    "h": 1435,
+    "lic": "CC BY-SA 3.0",
+    "art": "Pudelek (Marcin Szala)",
+    "desc": "Albania - village Lin and Lake Ohrid."
+   },
+   {
+    "f": "Vista_de_Ohrid,_Macedonia,_2014-04-17,_DD_02.JPG",
+    "w": 5549,
+    "h": 2073,
+    "lic": "CC BY-SA 3.0",
+    "art": "Diego Delso",
+    "desc": "View of Ohrid, Macedonia"
+   },
+   {
+    "f": "Lake_Ohrid,_Macedonia-Albania_viewed_from_a_NASA_satellite.jpg",
+    "w": 2051,
+    "h": 2656,
+    "lic": "Public domain",
+    "art": "NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team",
+    "desc": "Lake Ohrid straddles the border between North Macedonia and Albania. It is one of Europe's oldest (3-5 million years old) and deepest (almost 300 m) lakes, with"
+   },
+   {
+    "f": "Ilindenci_in_Ohrid_1941.png",
+    "w": 884,
+    "h": 593,
+    "lic": "CC BY-SA 4.0",
+    "art": "St Kliment Ohridski, Skopje",
+    "desc": "Here are some of the Ilindenci/ Macedonian revolutionaries in the city of Ohrid in 1941 where this photo was taken. These men where part of the revolutionary or"
+   },
+   {
+    "f": "Snowy_Ohrid_Lake.jpg",
+    "w": 6000,
+    "h": 7500,
+    "lic": "CC BY 3.0",
+    "art": "M4r51n",
+    "desc": "Lake Ohrid during snowfall"
+   },
+   {
+    "f": "Lake_Ohrid_and_Ancient_Theatre_of_Ohrid,_North_Macedonia,_2022-08-29.jpg",
+    "w": 3888,
+    "h": 2860,
+    "lic": "CC BY 2.0",
+    "art": "Sharon Hahn Darlin",
+    "desc": "Ancient Macedonian Theatre Антички македонски театар"
+   },
+   {
+    "f": "OhridskoEzeroKarpaSvNikola.jpg",
+    "w": 3795,
+    "h": 2541,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ptahhotep",
+    "desc": "Lake Ohrid with near the village of Trpejca, Macedonia"
+   },
+   {
+    "f": "Lake_Ohrid_and_Ancient_Theatre_of_Ohrid,_North_Macedonia,_2022-08-27.jpg",
+    "w": 3999,
+    "h": 2461,
+    "lic": "CC BY 2.0",
+    "art": "Sharon Hahn Darlin",
+    "desc": "Ancient Macedonian Theatre Антички македонски театар Lake Ohrid, North Macedonia 🇲🇰"
+   },
+   {
+    "f": "Ohrid,_North_Macedonia_2022-09-24_Old_Chinar_Ohrid_Restaurant.jpg",
+    "w": 2973,
+    "h": 3876,
+    "lic": "CC BY 2.0",
+    "art": "Sharon Hahn Darlin",
+    "desc": "тавче гравче (tavče gravče), шопска салата (shopska salad), Стар Чинар Охрид (Old Chinar Ohrid) restaurant"
+   },
+   {
+    "f": "Lake_Ohrid_near_Ohrid.JPG",
+    "w": 2558,
+    "h": 1843,
+    "lic": "CC BY-SA 3.0",
+    "art": "Pudelek (Marcin Szala)",
+    "desc": "А ruined pier in Lake Ohrid near the city Ohrid"
+   }
+  ]
+ },
+ "nyembwe-0": {
+  "q": "Poulet nyembwe",
+  "c": [
+   {
+    "f": "Chicken_moambe_with_French_fries_(14792587921).jpg",
+    "w": 4928,
+    "h": 3264,
+    "lic": "CC BY 2.0",
+    "art": "Fan Majie 範瑪姐",
+    "desc": "Chicken Moambe with French fries"
+   },
+   {
+    "f": "Poulet_à_la_moambe.JPG",
+    "w": 3456,
+    "h": 2304,
+    "lic": "CC BY-SA 4.0",
+    "art": "Brigade Piron",
+    "desc": "A dish of Poulet à la moambe (Chicken with Moambe sauce), considered the national dish of the Democratic Republic of the Congo, served with rice and Saka Saka ("
+   },
+   {
+    "f": "Muamba.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY 3.0",
+    "art": "Adriao",
+    "desc": "Muamba, a typical dish from Angola (photographed in Lisbon, Portugal)."
+   },
+   {
+    "f": "Moamba_traditional_dish_in_Luanda.JPG",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC BY-SA 3.0",
+    "art": "Rui Gabriel Correia",
+    "desc": "Moamba de galinha, traditional dish of Luanda - palm oil, chicken, cassava flour porridge, okra, plantains, wild spinach"
+   },
+   {
+    "f": "Plat_de_Nyembwe.jpg",
+    "w": 1016,
+    "h": 762,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mabiala serge",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Moambe_-_noix_de_palme_sauce_with_chicken.jpg",
+    "w": 904,
+    "h": 720,
+    "lic": "CC BY-SA 4.0",
+    "art": "T.K. Naliaka",
+    "desc": "Moambe sauce, here covering chicken, popular across central Africa. Crushing cooked, fresh pulp from the fruits of the oil palm, Elaeis guineensis and adding wa"
+   }
+  ]
+ },
+ "nyembwe-1": {
+  "q": "Libreville",
+  "c": [
+   {
+    "f": "Libreville_by_night.jpg",
+    "w": 5120,
+    "h": 2880,
+    "lic": "CC BY-SA 4.0",
+    "art": "Shirmy25",
+    "desc": "Vue aérienne de nuit du centre-ville de Libreville"
+   },
+   {
+    "f": "Boulevard_de_l'indépendance_Libreville_.jpg",
+    "w": 1920,
+    "h": 1080,
+    "lic": "CC BY-SA 4.0",
+    "art": "Delrick Trevor",
+    "desc": "Le Boulevard du front de mer au centre-ville de Libreville"
+   },
+   {
+    "f": "Libreville,_Baie_des_Rois.jpg",
+    "w": 1710,
+    "h": 960,
+    "lic": "CC BY-SA 4.0",
+    "art": "Shirmy25",
+    "desc": "Skate park baie des rois, Libreville"
+   },
+   {
+    "f": "Libreville_frond_de_mer.jpg",
+    "w": 1920,
+    "h": 1080,
+    "lic": "CC BY-SA 4.0",
+    "art": "Shirmy25",
+    "desc": "Bord de mer du centre administratif de Libreville"
+   },
+   {
+    "f": "Libreville_bord_de_mer.jpg",
+    "w": 1920,
+    "h": 1080,
+    "lic": "CC BY-SA 4.0",
+    "art": "Shirmy25",
+    "desc": "Vue aérienne du bord de mer de la Ville de Libreville, Image prise au dessus du boulevard de l'indépendance"
+   },
+   {
+    "f": "Baie_du_cap,_l’estuaire_de_Libreville_au_Gabon.jpg",
+    "w": 8192,
+    "h": 2714,
+    "lic": "CC BY-SA 4.0",
+    "art": "VIGNA christian",
+    "desc": "Bay of the cap, the estuary of Libreville in Gabon."
+   },
+   {
+    "f": "Libreville1.jpg",
+    "w": 908,
+    "h": 584,
+    "lic": "CC BY-SA 3.0",
+    "art": "Global Photographer",
+    "desc": "Libreville, Gabon"
+   },
+   {
+    "f": "Charleville_place_ducale.jpg",
+    "w": 3246,
+    "h": 1935,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ad Meskens",
+    "desc": "The Place ducale is the most important square of Charleville-Mezières. It was constructed in 1606 by Clément Métezeau. Charleville Mezières is a French town in "
+   },
+   {
+    "f": "Ventes_de_fruits_tropicaux_à_Libreville.jpg",
+    "w": 4752,
+    "h": 3168,
+    "lic": "CC BY-SA 4.0",
+    "art": "TARIK ESNOW",
+    "desc": "This is an image of \"African people at work\" from"
+   },
+   {
+    "f": "Baie_des_rois_Libreville.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 4.0",
+    "art": "Shirmy25",
+    "desc": "La baie des rois à Libreville vue de nuit"
+   },
+   {
+    "f": "Feronnier_à_libreville.jpg",
+    "w": 4752,
+    "h": 3168,
+    "lic": "CC BY-SA 4.0",
+    "art": "TARIK ESNOW",
+    "desc": "This is an image of \"African people at work\" from"
+   },
+   {
+    "f": "Boulevard_de_l'indépendance_à_Libreville.jpg",
+    "w": 1920,
+    "h": 1080,
+    "lic": "CC BY-SA 4.0",
+    "art": "Shirmy25",
+    "desc": "Vue aérienne du boulevard de l'indépendance au bord de mer de Libreville"
+   }
+  ]
+ },
+ "nyembwe-2": {
+  "q": "Palm nut",
+  "c": [
+   {
+    "f": "Palm_nut_vulture_(Gypohierax_angolensis)_in_flight,_Semliki_Wildlife_Reserve.jpg",
+    "w": 2748,
+    "h": 1832,
+    "lic": "CC BY-SA 4.0",
+    "art": "Charles J. Sharp",
+    "desc": "Palm nut vulture (Gypohierax angolensis) in flight, Semliki Wildlife Reserve, Uganda"
+   },
+   {
+    "f": "Palm_nut_002.jpg",
+    "w": 4928,
+    "h": 3280,
+    "lic": "CC BY-SA 4.0",
+    "art": "Amuzujoe",
+    "desc": "ripe palm nut"
+   },
+   {
+    "f": "Palm_nut_003.jpg",
+    "w": 2709,
+    "h": 1910,
+    "lic": "CC BY-SA 4.0",
+    "art": "Amuzujoe",
+    "desc": "ripe palm nut"
+   },
+   {
+    "f": "Palm_nut_001.jpg",
+    "w": 4928,
+    "h": 3280,
+    "lic": "CC BY-SA 4.0",
+    "art": "Amuzujoe",
+    "desc": "ripe palm nut"
+   },
+   {
+    "f": "Palm_nut_soup_close_up.jpg",
+    "w": 3936,
+    "h": 5248,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nkansahrexford",
+    "desc": "Palm nut soup on fire"
+   },
+   {
+    "f": "Fufu_with_palm_nut_soup,_snail_and_tilapia.JPG",
+    "w": 4320,
+    "h": 3240,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kiarasanchez12",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Palm_nut_vulture_(Gypohierax_angolensis)_on_nest.jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY-SA 4.0",
+    "art": "Charles J. Sharp",
+    "desc": "Palm nut vulture (Gypohierax angolensis) on nest, Kazinga Channel, Uganda"
+   },
+   {
+    "f": "Palm_nut_soup.jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rberchie",
+    "desc": "palm nut soup"
+   },
+   {
+    "f": "Palm_nut_soup_with_fish.jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rberchie",
+    "desc": "Palm nut soup with fish"
+   },
+   {
+    "f": "Palm_nut_Soup.JPG",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 4.0",
+    "art": "Blackmapapa",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Palm_nut_soup_fisheye.jpg",
+    "w": 3936,
+    "h": 5248,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nkansahrexford",
+    "desc": "A fisheye view of palm nut soup on a coal pot"
+   },
+   {
+    "f": "Palm_nut_soup_on_fire.jpg",
+    "w": 3936,
+    "h": 5248,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nkansahrexford",
+    "desc": "Palm nut soup on fire in fisheye"
+   }
+  ]
+ },
+ "nyembwe-3": {
+  "q": "Gabon market",
+  "c": [
+   {
+    "f": "Produit_agricole_du_Gabon_33.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kani Beat",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Produit_agricole_du_Gabon_17.jpg",
+    "w": 3840,
+    "h": 2160,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kani Beat",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Gabon_Bushmeat_(46406558231).jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC BY 2.0",
+    "art": "David Stanley from Nanaimo, Canada",
+    "desc": "Duiker carcasses for sale at a roadside market in Franceville."
+   },
+   {
+    "f": "Produit_agricole_du_Gabon_19.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kani Beat",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Quartier_Issac_Fish_Market_(45312415155).jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC BY 2.0",
+    "art": "David Stanley from Nanaimo, Canada",
+    "desc": "The market in Quartier Issac at Lambarene, Gabon, Central Africa, specializes in smoked fish."
+   },
+   {
+    "f": "06830jfSibul_Gabon_Abucay_Center_Roman_Superhighway_Bataanfvf_19.JPG",
+    "w": 4608,
+    "h": 3456,
+    "lic": "Public domain",
+    "art": "Judgefloro",
+    "desc": "Barangay Sibul, is beside and in front of Barangay Gabon, Abucay, Bataan, Bataan Province, Saint Pio Chapel, Sitio Gumpay, Sibul Nature Resort of Abucay, Bataan"
+   },
+   {
+    "f": "06830jfSibul_Gabon_Abucay_Center_Roman_Superhighway_Bataanfvf_07.JPG",
+    "w": 4608,
+    "h": 3456,
+    "lic": "Public domain",
+    "art": "Judgefloro",
+    "desc": "Barangay Sibul, is beside and in front of Barangay Gabon, Abucay, Bataan, Bataan Province, Saint Pio Chapel, Sitio Gumpay, Sibul Nature Resort of Abucay, Bataan"
+   },
+   {
+    "f": "06830jfSibul_Gabon_Abucay_Center_Roman_Superhighway_Bataanfvf_09.JPG",
+    "w": 4608,
+    "h": 3456,
+    "lic": "Public domain",
+    "art": "Judgefloro",
+    "desc": "Barangay Sibul, is beside and in front of Barangay Gabon, Abucay, Bataan, Bataan Province, Saint Pio Chapel, Sitio Gumpay, Sibul Nature Resort of Abucay, Bataan"
+   },
+   {
+    "f": "06830jfSibul_Gabon_Abucay_Center_Roman_Superhighway_Bataanfvf_11.JPG",
+    "w": 4608,
+    "h": 3456,
+    "lic": "Public domain",
+    "art": "Judgefloro",
+    "desc": "Barangay Sibul, is beside and in front of Barangay Gabon, Abucay, Bataan, Bataan Province, Saint Pio Chapel, Sitio Gumpay, Sibul Nature Resort of Abucay, Bataan"
+   },
+   {
+    "f": "06830jfSibul_Gabon_Abucay_Center_Roman_Superhighway_Bataanfvf_21.JPG",
+    "w": 4608,
+    "h": 3456,
+    "lic": "Public domain",
+    "art": "Judgefloro",
+    "desc": "Barangay Sibul, is beside and in front of Barangay Gabon, Abucay, Bataan, Bataan Province, Saint Pio Chapel, Sitio Gumpay, Sibul Nature Resort of Abucay, Bataan"
+   },
+   {
+    "f": "06830jfSibul_Gabon_Abucay_Center_Roman_Superhighway_Bataanfvf_17.JPG",
+    "w": 4608,
+    "h": 3456,
+    "lic": "Public domain",
+    "art": "Judgefloro",
+    "desc": "Barangay Sibul, is beside and in front of Barangay Gabon, Abucay, Bataan, Bataan Province, Saint Pio Chapel, Sitio Gumpay, Sibul Nature Resort of Abucay, Bataan"
+   },
+   {
+    "f": "06830jfSibul_Gabon_Abucay_Center_Roman_Superhighway_Bataanfvf_06.JPG",
+    "w": 4608,
+    "h": 3456,
+    "lic": "Public domain",
+    "art": "Judgefloro",
+    "desc": "Barangay Sibul, is beside and in front of Barangay Gabon, Abucay, Bataan, Bataan Province, Saint Pio Chapel, Sitio Gumpay, Sibul Nature Resort of Abucay, Bataan"
+   }
+  ]
+ },
+ "cassava-0": {
+  "q": "Cassava leaves stew",
+  "c": [
+   {
+    "f": "Sombe_sauce_with_meat_and_ovacado_01.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "BalukuBrian",
+    "desc": "Sombe sauce with meat and ovacado in it. Sombe is made using pounded cassava leaves and prepared with palm oil and any type of meat of fish. It is commonly eate"
+   },
+   {
+    "f": "Pounding_of_cassava_leaves_for_sombe_preparation.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "B722N",
+    "desc": "Cassava leaves that are going to be used for sombe (cassava leaves stew) are usually harvested in the evening"
+   },
+   {
+    "f": "Harvested_cassava_leaves_for_sombe_sauce_preparation.jpg",
+    "w": 2160,
+    "h": 3840,
+    "lic": "CC BY-SA 4.0",
+    "art": "B722N",
+    "desc": "Cassava leaves that are going to be used for sombe (cassava leaves stew) are usually harvested in the evening"
+   },
+   {
+    "f": "Tshaka_Madesu_(Beans_＆_cassava_leaves_stew).jpg",
+    "w": 4932,
+    "h": 3283,
+    "lic": "CC BY-SA 4.0",
+    "art": "OussamaHamama",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Cassava_leaves_to_be_pounded_to_make_sombe.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "B722N",
+    "desc": "Cassava leaves that are going to be used for sombe (cassava leaves stew) are usually harvested in the evening"
+   },
+   {
+    "f": "Pounded_cassava_leaves_mixed_with_palm_oil.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "B722N",
+    "desc": "Cassava leaves that are going to be used for sombe (cassava leaves stew) are usually harvested in the evening"
+   },
+   {
+    "f": "Pounded_cassava_leaves_mixed_with_palm_oil_02.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "B722N",
+    "desc": "Cassava leaves that are going to be used for sombe (cassava leaves stew) are usually harvested in the evening"
+   },
+   {
+    "f": "Sombe_-_boiled_pounded_cassava_leaves_01.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "B722N",
+    "desc": "Sombe - boiled pounded cassava leaves"
+   },
+   {
+    "f": "Sombe_sauce_with_meat_and_ovacado_02.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "BalukuBrian",
+    "desc": "Sombe sauce with meat and ovacado in it. Sombe is made using pounded cassava leaves and prepared with palm oil and any type of meat of fish. It is commonly eate"
+   },
+   {
+    "f": "Sombe_-_boiled_pounded_cassava_leaves_02.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "B722N",
+    "desc": "Sombe - boiled pounded cassava leaves"
+   },
+   {
+    "f": "Sombe_-_boiled_pounded_cassava_leaves_03.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "B722N",
+    "desc": "Sombe - boiled pounded cassava leaves"
+   },
+   {
+    "f": "Sombe_-_boiled_pounded_cassava_leaves_04.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "B722N",
+    "desc": "Sombe - boiled pounded cassava leaves"
+   }
+  ]
+ },
+ "cassava-1": {
+  "q": "Freetown",
+  "c": [
+   {
+    "f": "MV_Karadeniz_Powership_Doğan_Bey,_Freetown,_Sierra_Leone.jpg",
+    "w": 4754,
+    "h": 3169,
+    "lic": "CC BY-SA 2.0",
+    "art": "Adrian Turner",
+    "desc": "MV Karadeniz Powership Doğan Bey, Freetown, Sierra Leone"
+   },
+   {
+    "f": "Freetown,_Indiana.jpg",
+    "w": 5000,
+    "h": 3333,
+    "lic": "CC BY-SA 4.0",
+    "art": "Chris Flook",
+    "desc": "Photo from Small Town Indiana photo survey."
+   },
+   {
+    "f": "Freetown-aerialview.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY 2.0",
+    "art": "David Hond",
+    "desc": "Aerial view of Freetown, Sierra Leone, a helicopter expedition to Lungii airport, over the Freetown Harbour."
+   },
+   {
+    "f": "Freetown_Welcome_Sign.jpg",
+    "w": 2398,
+    "h": 1444,
+    "lic": "CC BY-SA 4.0",
+    "art": "Quentin Melson",
+    "desc": "Freetown Welcome Sign"
+   },
+   {
+    "f": "Fort_Thornton_-_Freetown_-_Sierra_Leone.jpg",
+    "w": 1724,
+    "h": 1212,
+    "lic": "CC BY-SA 2.0",
+    "art": "Brian Harrington Spier",
+    "desc": "Postcard of Fort Thornton, Freetown, Sierra Leone"
+   },
+   {
+    "f": "Freetown,_PEI_(14179337127).jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY 2.0",
+    "art": "Larry from Charlottetown, PEI, Canada",
+    "desc": "June 3, 2014"
+   },
+   {
+    "f": "Freetown,_PEI_(7916547026).jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY 2.0",
+    "art": "Larry from Charlottetown, PEI, Canada",
+    "desc": "September 2, 2012. Confederation Trail"
+   },
+   {
+    "f": "Freetown,_PEI_(18980054263).jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY 2.0",
+    "art": "Larry from Charlottetown, PEI, Canada",
+    "desc": "July 10, 2015. Confederation Trail"
+   },
+   {
+    "f": "Freetown,_PEI_(8730120980).jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY 2.0",
+    "art": "Larry from Charlottetown, PEI, Canada",
+    "desc": "May 11, 2013"
+   },
+   {
+    "f": "Freetown,_PEI_(48655593293).jpg",
+    "w": 1800,
+    "h": 1200,
+    "lic": "CC BY 2.0",
+    "art": "Larry from Charlottetown, PEI, Canada",
+    "desc": "August 31, 2019"
+   },
+   {
+    "f": "Freetown,_PEI_(47969393256).jpg",
+    "w": 1800,
+    "h": 1200,
+    "lic": "CC BY 2.0",
+    "art": "Larry from Charlottetown, PEI, Canada",
+    "desc": "May 30, 2019. Confederation Trail"
+   },
+   {
+    "f": "Freetown,_PEI_(28546033918).jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY 2.0",
+    "art": "Larry from Charlottetown, PEI, Canada",
+    "desc": "May 28, 2018. Confederation Trail"
+   }
+  ]
+ },
+ "cassava-2": {
+  "q": "Cassava leaves",
+  "c": [
+   {
+    "f": "Sombe_sauce_with_meat_and_ovacado_01.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "BalukuBrian",
+    "desc": "Sombe sauce with meat and ovacado in it. Sombe is made using pounded cassava leaves and prepared with palm oil and any type of meat of fish. It is commonly eate"
+   },
+   {
+    "f": "Sombe_-_boiled_pounded_cassava_leaves_01.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "B722N",
+    "desc": "Sombe - boiled pounded cassava leaves"
+   },
+   {
+    "f": "Sombe_-_boiled_pounded_cassava_leaves_03.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "B722N",
+    "desc": "Sombe - boiled pounded cassava leaves"
+   },
+   {
+    "f": "Sombe_-_boiled_pounded_cassava_leaves_02.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "B722N",
+    "desc": "Sombe - boiled pounded cassava leaves"
+   },
+   {
+    "f": "Sombe_-_boiled_pounded_cassava_leaves_04.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "B722N",
+    "desc": "Sombe - boiled pounded cassava leaves"
+   },
+   {
+    "f": "Pounding_of_cassava_leaves_for_sombe_preparation.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "B722N",
+    "desc": "Cassava leaves that are going to be used for sombe (cassava leaves stew) are usually harvested in the evening"
+   },
+   {
+    "f": "Sombe_-_boiled_pounded_cassava_leaves_05.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "B722N",
+    "desc": "Sombe - boiled pounded cassava leaves"
+   },
+   {
+    "f": "Harvested_cassava_leaves_for_sombe_sauce_preparation.jpg",
+    "w": 2160,
+    "h": 3840,
+    "lic": "CC BY-SA 4.0",
+    "art": "B722N",
+    "desc": "Cassava leaves that are going to be used for sombe (cassava leaves stew) are usually harvested in the evening"
+   },
+   {
+    "f": "Cassava_leaves_to_be_pounded_to_make_sombe.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "B722N",
+    "desc": "Cassava leaves that are going to be used for sombe (cassava leaves stew) are usually harvested in the evening"
+   },
+   {
+    "f": "Pounded_cassava_leaves_mixed_with_palm_oil.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "B722N",
+    "desc": "Cassava leaves that are going to be used for sombe (cassava leaves stew) are usually harvested in the evening"
+   },
+   {
+    "f": "Pounded_cassava_leaves_mixed_with_palm_oil_02.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "B722N",
+    "desc": "Cassava leaves that are going to be used for sombe (cassava leaves stew) are usually harvested in the evening"
+   },
+   {
+    "f": "Sombe_sauce_with_meat_and_ovacado_02.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "BalukuBrian",
+    "desc": "Sombe sauce with meat and ovacado in it. Sombe is made using pounded cassava leaves and prepared with palm oil and any type of meat of fish. It is commonly eate"
+   }
+  ]
+ },
+ "cassava-3": {
+  "q": "Sierra Leone food",
+  "c": [
+   {
+    "f": "Lamb_and_Rice.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Salone titi",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Bored_stones-National_Museum_of_Sierra_Leone_(1).jpg",
+    "w": 3396,
+    "h": 2591,
+    "lic": "CC BY-SA 2.0",
+    "art": "John Atherton",
+    "desc": "Photo taken in 1968 at the Sierra Leone Museum, Freetown. Scale in centimetres. From ethnographic analogy, these were probably used locally as digging stick wei"
+   },
+   {
+    "f": "Mothers_celebrate_breastfeeding_week_in_Sierra_Leone_(6189456718).jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "Public domain",
+    "art": "USAID Africa Bureau",
+    "desc": "On August 4th, 2011, Sierra Leone’s Ministry of Health and Sanitation celebrated this year’s World Breastfeeding Week and its themes of communication and youth "
+   },
+   {
+    "f": "Food_Distribution_for_an_ebola_affected_family_John_Obey_Sierra_Leone.jpg",
+    "w": 5184,
+    "h": 2916,
+    "lic": "CC BY-SA 4.0",
+    "art": "User:JuliaBroska",
+    "desc": "Food packets that are distributed to families that are affected of ebola in the village of John Obey in Sierra Leone 2014"
+   },
+   {
+    "f": "Market_stall.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Salone titi",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "SierraLeone_Hofstra_326.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sjoerd Hofstra",
+    "desc": "The leader of the religious ceremony making the ceremonial food."
+   },
+   {
+    "f": "SierraLeone_Hofstra_248.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sjoerd Hofstra",
+    "desc": "Two men, one being the leader of the religious ceremony dividing the ceremonial food."
+   },
+   {
+    "f": "Boiled_Beef.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Salone titi",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "A_French_sailor_carrying_fresh_pineapples_on_board_the_submarine_depot_ship_HMS_MERCATOR_at_Freetown,_Sierra_Leone,_August_1943._A18857.jpg",
+    "w": 2480,
+    "h": 1706,
+    "lic": "Public domain",
+    "art": "Royal Navy official photographer",
+    "desc": "A French sailor carrying fresh pineapples on board the submarine depot ship HMS MERCATOR at Freetown, Sierra Leone, August 1943. A French submariner rating carr"
+   },
+   {
+    "f": "Dinner_is_served.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Salone titi",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Oils.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Salone titi",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "SierraLeone_Hofstra_278.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sjoerd Hofstra",
+    "desc": "The leader of the religious ceremony dividing the ceremonial food."
+   }
+  ]
+ },
+ "chickenrice-0": {
+  "q": "Hainanese chicken rice",
+  "c": [
+   {
+    "f": "Hainanese_chicken_rice_(in_Macau).jpg",
+    "w": 2560,
+    "h": 1536,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pauloleong2002",
+    "desc": "Hainanese chicken rice, which is a dish very common in Macau."
+   },
+   {
+    "f": "Hainanese_chicken_rice.jpg",
+    "w": 4032,
+    "h": 3024,
     "lic": "CC BY 4.0",
-    "art": "SouthernSensibility",
-    "desc": "ANCIENT TOMB COMPLEX IN PHƯỚC VĨNH ĐÔNG COMMUNE, CẦN GIUỘC: 1. General Introduction: An ancient tomb complex located in Phứoc Vĩnh Đông Commune, Can Giuoc, situ"
+    "art": "Misaochan",
+    "desc": ""
+   },
+   {
+    "f": "Hainanese_chicken_rice_in_Singapore.jpg",
+    "w": 2560,
+    "h": 1536,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pauloleong2002",
+    "desc": "This photo has been taken in the country: Singapore"
+   },
+   {
+    "f": "Hainanese_Chicken_Rice,_with_asparagus.jpg",
+    "w": 3102,
+    "h": 2327,
+    "lic": "CC BY 2.0",
+    "art": "T.Tseng",
+    "desc": "Hainanese Chicken Rice with asparagus at Flock and Fowl in Las Vegas, Nevada"
+   },
+   {
+    "f": "Hainanese_Chicken_Rice.jpg",
+    "w": 1000,
+    "h": 624,
+    "lic": "CC BY 2.5",
+    "art": "No machine-readable author provided. Terence assumed (based on copyright claims)",
+    "desc": "Hainanese Chicken Rice. Taken by Terence Ong in March 2006, modified by Vsion."
+   },
+   {
+    "f": "Hainanese_chicken_rice_in_hk.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Peachyeung316",
+    "desc": "Hoinanese chicken rice in local Thai restaurant at yuen long"
+   },
+   {
+    "f": "Hainanese_Chicken_Rice,_with_fried_egg_and_buttermilk_fried_chicken_skin.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY 2.0",
+    "art": "T.Tseng",
+    "desc": "Hainanese Chicken Rice, with fried egg and buttermilk fried chicken skin at Flock and Fowl in Las Vegas, Nevada"
+   },
+   {
+    "f": "Speical_hainanese_chicken_rice_in_hk.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Peachyeung316",
+    "desc": "hoinonese chicken rice in local Thai restaurant at Yuen long"
+   },
+   {
+    "f": "Hainanese_chicken_rice_at_Thai_Ten.jpg",
+    "w": 5184,
+    "h": 3888,
+    "lic": "CC BY-SA 4.0",
+    "art": "Peachyeung316",
+    "desc": "Hainanese chicken rice at Thai Ten"
+   },
+   {
+    "f": "Hainanese_Chicken_Rice_on_Glass_Dish.jpg",
+    "w": 4736,
+    "h": 3552,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ceeseven",
+    "desc": "Hainanese Chicken Rice on Glass Dish"
+   },
+   {
+    "f": "Hainanese_Chicken_Rice_(3_sauces).jpg",
+    "w": 3981,
+    "h": 2986,
+    "lic": "CC BY-SA 4.0",
+    "art": "Zheng Zhou",
+    "desc": "Hainanese Chicken Rice (3 sauces)"
+   },
+   {
+    "f": "Hainanese_chicken_rice_20230510.jpg",
+    "w": 3000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Fumikas Sagisavas",
+    "desc": "Hainanese chicken rice"
+   }
+  ]
+ },
+ "chickenrice-1": {
+  "q": "Maxwell Food Centre",
+  "c": [
+   {
+    "f": "Maxwell_Food_Centre.jpg",
+    "w": 6720,
+    "h": 4480,
+    "lic": "CC BY-SA 4.0",
+    "art": "Aaaatu",
+    "desc": "Maxwell Food Centre"
+   },
+   {
+    "f": "Maxwell_Food_Centre,_2025.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC0",
+    "art": "Actuall7",
+    "desc": "The Maxwell Food Centre in 2025."
+   },
+   {
+    "f": "Maxwell_Food_Centre,_external_view.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kbseah",
+    "desc": "Maxwell Food Centre external view from South Bridge Road."
+   },
+   {
+    "f": "Chinese_new_years_good_luck_procession_in_Maxwell_food_centre.jpg",
+    "w": 6318,
+    "h": 4212,
+    "lic": "CC BY-SA 4.0",
+    "art": "Aaaatu",
+    "desc": "Chinese New Years good luck procession in Maxwell food centre. As a part of the tradition the dragon goes to wish luck and prosper to each business in the food "
+   },
+   {
+    "f": "The_band_of_the_Chinese_New_Years_good_luck_procession_in_Maxwell_food_centre.jpg",
+    "w": 6666,
+    "h": 4444,
+    "lic": "CC BY-SA 4.0",
+    "art": "Aaaatu",
+    "desc": "The band of the Chinese New Years good luck procession in Maxwell food centre."
+   },
+   {
+    "f": "Maxwell_Food_Centre,_2024_(02).jpg",
+    "w": 3968,
+    "h": 2232,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bahnfrend",
+    "desc": "Exterior view of the Maxwell Food Centre, Chinatown, Singapore"
+   },
+   {
+    "f": "Maxwell_Food_Centre,_2024_(01).jpg",
+    "w": 3812,
+    "h": 2143,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bahnfrend",
+    "desc": "Exterior view of the Maxwell Food Centre, Chinatown, Singapore"
+   },
+   {
+    "f": "Maxwell_Food_Centre,_2024_(11).jpg",
+    "w": 3956,
+    "h": 2212,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bahnfrend",
+    "desc": "Interior view of the Maxwell Food Centre, Chinatown, Singapore"
+   },
+   {
+    "f": "Maxwell_Food_Centre,_2024_(04).jpg",
+    "w": 3968,
+    "h": 2232,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bahnfrend",
+    "desc": "Interior view of the Maxwell Food Centre, Chinatown, Singapore"
+   },
+   {
+    "f": "Maxwell_Food_Centre,_2024_(07).jpg",
+    "w": 3952,
+    "h": 2202,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bahnfrend",
+    "desc": "Interior view of the Maxwell Food Centre, Chinatown, Singapore"
+   },
+   {
+    "f": "Maxwell_Food_Centre,_2024_(10).jpg",
+    "w": 3315,
+    "h": 2210,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bahnfrend",
+    "desc": "Interior view of the Maxwell Food Centre, Chinatown, Singapore"
+   },
+   {
+    "f": "Maxwell_Food_Centre,_2024_(08).jpg",
+    "w": 3968,
+    "h": 2232,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bahnfrend",
+    "desc": "Interior view of the Maxwell Food Centre, Chinatown, Singapore"
+   }
+  ]
+ },
+ "chickenrice-2": {
+  "q": "Chicken rice Singapore",
+  "c": [
+   {
+    "f": "Hong_Kong_Soya_Sauce_Chicken_Rice_and_Noodle_-_Singapore_-_March_28_2017.jpg",
+    "w": 4608,
+    "h": 3072,
+    "lic": "CC BY 4.0",
+    "art": "Nesnad",
+    "desc": "Hong Kong Soya Sauce Chicken Rice and Noodle is a street food stall in Singapore."
+   },
+   {
+    "f": "Rice_with_roasted_chicken_and_char_siu_in_Singapore_-_20131004.jpg",
+    "w": 3920,
+    "h": 2204,
+    "lic": "CC0",
+    "art": "ProjectManhattan.",
+    "desc": "Roasted chicken and roast pork (char siew) rice commonly consumed in Singapore."
+   },
+   {
+    "f": "Hainanese_chicken_rice_in_Singapore_-_20140213.jpg",
+    "w": 1200,
+    "h": 799,
+    "lic": "CC BY 2.0",
+    "art": "RM Bulseco from Davao City, Philippines.",
+    "desc": "Hainanese chicken rice from the Tian Tian Hainanese Chicken Rice stall in Maxwell Food Centre, Singapore."
+   },
+   {
+    "f": "Hainanese_Chicken_Rice_-_Singapore_Chom_Chom_(256158484).jpg",
+    "w": 800,
+    "h": 600,
+    "lic": "CC BY-SA 2.0",
+    "art": "Alpha from Melbourne, Australia",
+    "desc": "Hainanese Chicken Rice - Singapore Chom Chom Not bad chicken rice. I would have prefered it un-deboned. Singapore Chom Chom 188 Bourke St Melbourne 3000 (03) 96"
+   },
+   {
+    "f": "Claypot_Chicken_Rice,_Singapore.JPG",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 3.0",
+    "art": "Banej",
+    "desc": "Claypot chicken rice served with sliced chicken, salted fish, chinese sausage and vegetables. The rice is cooked in the claypot first and the cooked ingredients"
+   },
+   {
+    "f": "Singapore_style_Hainanese_Chicken_Rice_from_Sing_La.jpg",
+    "w": 5184,
+    "h": 3888,
+    "lic": "CC BY-SA 4.0",
+    "art": "Peachyeung316",
+    "desc": "Singapore style Hainanese Chicken Rice from Sing La Asian Restaurant"
+   },
+   {
+    "f": "Singapore_food_-_Tian_Tian_chicken_rice_Nov_2016.jpg",
+    "w": 2048,
+    "h": 1152,
+    "lic": "CC BY-SA 4.0",
+    "art": "Orderinchaos",
+    "desc": "Tian Tian chicken rice at the Maxwell Food Centre, Singapore."
+   },
+   {
+    "f": "Hainanese_Chicken_Rice_(3_sauces).jpg",
+    "w": 3981,
+    "h": 2986,
+    "lic": "CC BY-SA 4.0",
+    "art": "Zheng Zhou",
+    "desc": "Hainanese Chicken Rice (3 sauces)"
+   },
+   {
+    "f": "Claypot_Chicken_Rice_by_Banej,_Singapore.jpg",
+    "w": 2117,
+    "h": 2296,
+    "lic": "CC BY-SA 3.0",
+    "art": "Banej",
+    "desc": "Claypot chicken rice served with sliced chicken, salted fish, chinese sausage and vegetables. The rice is cooked in the claypot first and the cooked ingredients"
+   },
+   {
+    "f": "Hainanese_chicken_rice_in_Singapore.jpg",
+    "w": 2560,
+    "h": 1536,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pauloleong2002",
+    "desc": "This photo has been taken in the country: Singapore"
+   },
+   {
+    "f": "Chicken_Rice_Shop-SG.JPG",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY 2.5",
+    "art": "Taken by Terence Ong in October 2006.",
+    "desc": "The Chicken Rice Shop at VivoCity, Singapore."
+   },
+   {
+    "f": "Singapore_Changi_Airport_Terminal_4_food_court_Hainanese_chicken_rice_13-11-2023.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "LN9267",
+    "desc": "​這張照片在新加坡樟宜機場拍攝。"
+   }
+  ]
+ },
+ "chickenrice-3": {
+  "q": "Singapore hawker centre",
+  "c": [
+   {
+    "f": "Seah_Im_Food_Centre.JPG",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY 2.5",
+    "art": "Terence Ong",
+    "desc": "Seah Im Food Centre."
+   },
+   {
+    "f": "Seah_Im_Food_Centre,_interior.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kbseah",
+    "desc": "Seah Im Food Centre (hawker centre in Bukit Merah, Singapore)"
+   },
+   {
+    "f": "Seah_Im_Food_Centre_(77259).jpg",
+    "w": 3000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kbseah",
+    "desc": "Seah Im Food Centre (hawker centre in Bukit Merah, Singapore)"
+   },
+   {
+    "f": "Seah_Im_Food_Centre,_walkway_from_pedestrian_bridge.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kbseah",
+    "desc": "Seah Im Food Centre (hawker centre in Bukit Merah, Singapore)"
+   },
+   {
+    "f": "Seah_Im_Food_Centre.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kbseah",
+    "desc": "Seah Im Food Centre (hawker centre in Bukit Merah, Singapore)"
+   },
+   {
+    "f": "Singapore_Hawker_Alexandra_Food_Centre.jpg",
+    "w": 4000,
+    "h": 1800,
+    "lic": "CC BY-SA 4.0",
+    "art": "Exec8",
+    "desc": "Singapore Hawker Alexandra Food Centre"
+   },
+   {
+    "f": "Woodleigh_Village_Hawker_Centre,_exterior.jpg",
+    "w": 3885,
+    "h": 2914,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kbseah",
+    "desc": "Woodleigh Village Hawker Centre, located in a mixed use building in Woodleigh, Singapore, viewed from across pedestrian bridge"
+   },
+   {
+    "f": "Woodleigh_Village_Hawker_Centre,_interior.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kbseah",
+    "desc": "Food stalls at Woodleigh Village Hawker Centre, located in a mixed use building in Woodleigh, Singapore"
+   },
+   {
+    "f": "Woodleigh_Village_Hawker_Centre,_exterior_(46714).jpg",
+    "w": 3833,
+    "h": 2875,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kbseah",
+    "desc": "Woodleigh Village Hawker Centre, located in a mixed use building in Woodleigh, Singapore, viewed from across pedestrian bridge"
+   },
+   {
+    "f": "Singapore-Hawker_Centre-1973-74-WUS08221.jpg",
+    "w": 5745,
+    "h": 3830,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rainer Halama",
+    "desc": "Singapore-Hawker Centre in 1973/74"
+   },
+   {
+    "f": "Singapore-Hawker_Centre.1973-74-WUS08151.jpg",
+    "w": 5859,
+    "h": 3906,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rainer Halama",
+    "desc": "Singapore - Hawker Centre - 1973/74"
+   },
+   {
+    "f": "Margaret_Drive_Hawker_Centre,_exterior.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kbseah",
+    "desc": "Margaret Drive Hawker Centre, a hawker centre in Singapore"
+   }
+  ]
+ },
+ "draniki-0": {
+  "q": "Draniki",
+  "c": [
+   {
+    "f": "Frische,_selbstgemachte_Reibekuchen-8786.jpg",
+    "w": 3663,
+    "h": 2747,
+    "lic": "CC BY-SA 4.0",
+    "art": "Raimond Spekking",
+    "desc": "Fresh potato pancakes"
+   },
+   {
+    "f": "Potato_pancakes.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 2.0",
+    "art": "Photo made by Daniel Spils and uploaded to flickr.com",
+    "desc": "Potato pancakes."
+   },
+   {
+    "f": "Draniki-spb.jpg",
+    "w": 2048,
+    "h": 1152,
+    "lic": "CC BY-SA 4.0",
+    "art": "Messir",
+    "desc": "Драники в Торговом Центре \"Пик\" на Сенной (Санкт-Петербург)"
+   },
+   {
+    "f": "Belorussian_national_potato_meal_\"draniki\"_and_a_cup_of_drink..JPG",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 3.0",
+    "art": "Александр Корчик",
+    "desc": "Обед в кафе в Минске."
+   },
+   {
+    "f": "Potato_pancakes_with_meat_filling-2.jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY-SA 4.0",
+    "art": "Eugene Zelenko",
+    "desc": "Potato pancakes with meat filling. Thanks, Olga!"
+   },
+   {
+    "f": "Potato_pancakes_with_meat_filling-1.jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY-SA 4.0",
+    "art": "Eugene Zelenko",
+    "desc": "Potato pancakes with meat filling. Thanks, Olga!"
+   },
+   {
+    "f": "Potato_pancakes_with_meat_filling-4.jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY-SA 4.0",
+    "art": "Eugene Zelenko",
+    "desc": "Potato pancakes with meat filling. Thanks, Olga!"
+   },
+   {
+    "f": "Potato_pancakes_with_meat_filling-3.jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY-SA 4.0",
+    "art": "Eugene Zelenko",
+    "desc": "Potato pancakes with meat filling. Thanks, Olga!"
+   },
+   {
+    "f": "020260516_141010_Potato_pancakes_with_meat_goulash.jpg",
+    "w": 3000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Auctor quaerendae",
+    "desc": "Potato pancakes with meat goulash in Poland"
+   },
+   {
+    "f": "2024.04.19_Potato_Pancakes_Belarusian_Draniki_Restaurants_of_Gostiny_Dwor_Nekhachevo.jpg",
+    "w": 3843,
+    "h": 2882,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rabbi Mendl",
+    "desc": "Драники в ресторане \"Гостиного двора\" в Нехачево, Ивацевичский район, Брестская область"
+   },
+   {
+    "f": "Potato_pancake_ingredients.png",
+    "w": 1080,
+    "h": 1350,
+    "lic": "CC BY-SA 4.0",
+    "art": "GeoO",
+    "desc": "Potato pancake ingredients. The visual was created on the basis of free images."
+   },
+   {
+    "f": "Potato_pancakes_-_December_2023_-_Sarah_Stierch_05.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY 4.0",
+    "art": "Missvain",
+    "desc": "Potato pancakes on Christmas eve"
+   }
+  ]
+ },
+ "draniki-1": {
+  "q": "Minsk",
+  "c": [
+   {
+    "f": "Mińsk_Mazowiecki_Pałac_Dernałowiczów_2012.jpg",
+    "w": 4996,
+    "h": 2157,
+    "lic": "CC BY-SA 3.0",
+    "art": "Marcin Białek",
+    "desc": "Pałac Dernałowiczów w Mińsku Mazowieckim."
+   },
+   {
+    "f": "RFS_Minsk_127.jpg",
+    "w": 5616,
+    "h": 3744,
+    "lic": "CC BY 2.0",
+    "art": "Joost J. Bakker from IJmuiden",
+    "desc": "RFS Minsk 127 Ropucha Class LPD (project 775/775M)"
+   },
+   {
+    "f": "Minsk,_Belarus,_Serebryanka.jpg",
+    "w": 4000,
+    "h": 2250,
+    "lic": "CC0",
+    "art": "Dzmitry Rylko",
+    "desc": "Shot from a drone. Author: Dima Rylko https://vk.com/dimarylko https://www.instagram.com/dzmitry_rylko/"
+   },
+   {
+    "f": "Belarus-minsk-two-bicycles-on-a-lock.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC0",
+    "art": "Vitaly Zdanevich",
+    "desc": "Nothing special."
+   },
+   {
+    "f": "Stadler_train_in_Minsk_Metro_(010620)_1.jpg",
+    "w": 4755,
+    "h": 3170,
+    "lic": "CC BY-SA 4.0",
+    "art": "Homoatrox",
+    "desc": "Stadler M110/M111 train in Minsk (Mahilioŭskaja station)."
+   },
+   {
+    "f": "Мінск._Сквер_па_плошчы_Незалежнасці.jpg",
+    "w": 2506,
+    "h": 1577,
+    "lic": "CC BY-SA 3.0",
+    "art": "Zedlik",
+    "desc": "Independence square. Minsk, Belarus. Left to right: House of Government, Church of Saints Simon and Helena, the house where Ryhor Šyrma lived (Belarusian conduc"
+   },
+   {
+    "f": "Minsk_map3.png",
+    "w": 4278,
+    "h": 1829,
+    "lic": "CC BY-SA 2.0",
+    "art": "OpenStreetMap contributorsOpenStreetMap contributors",
+    "desc": "Map of Minsk"
+   },
+   {
+    "f": "BDK-43_\"Minsk\"_in_Baltiysk.jpg",
+    "w": 1142,
+    "h": 659,
+    "lic": "CC BY 3.0",
+    "art": "Fastboy",
+    "desc": "BDK-43 \"Minsk\" in Baltiysk, Russia."
+   },
+   {
+    "f": "Minsk_aircraft_carrier.jpg",
+    "w": 2426,
+    "h": 1078,
+    "lic": "Public domain",
+    "art": "SSGT GLENN LINDSEY",
+    "desc": "An aerial port beam view of the Soviet Kiev class aircraft carrier Minsk underway."
+   },
+   {
+    "f": "Belarus-minsk-green-circle-for-bicycles.png",
+    "w": 1517,
+    "h": 1030,
+    "lic": "CC BY-SA 4.0",
+    "art": "Минское Велосипедное Общество",
+    "desc": "В рамках проекта «Городское велодвижение в Беларуси» была разработана концепция велосипедного маршрута «Зеленое велокольцо», которую включили в генеральный план"
+   },
+   {
+    "f": "Russian-empire--minsk--cyclist.jpg",
+    "w": 1000,
+    "h": 634,
+    "lic": "Public domain",
+    "art": "Unknown authorUnknown author",
+    "desc": "Cyclist in Russian Empire, Minsk"
+   },
+   {
+    "f": "Kazimiraŭskaja_street_(Minsk).jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY-SA 3.0",
+    "art": "Homoatrox",
+    "desc": "Kazimiraŭskaja street. Minsk, Belarus"
+   }
+  ]
+ },
+ "draniki-2": {
+  "q": "Potato pancakes Belarus",
+  "c": [
+   {
+    "f": "2024.04.19_Potato_Pancakes_Belarusian_Draniki_Restaurants_of_Gostiny_Dwor_Nekhachevo.jpg",
+    "w": 3843,
+    "h": 2882,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rabbi Mendl",
+    "desc": "Драники в ресторане \"Гостиного двора\" в Нехачево, Ивацевичский район, Брестская область"
+   },
+   {
+    "f": "20260915_Hilton_Minsk_breakfast.jpg",
+    "w": 4000,
+    "h": 2252,
+    "lic": "CC BY 4.0",
+    "art": "Sergey A.",
+    "desc": "Завтрак в отеле DoubleTree by Hilton Минск. На тарелке: драники, машанка (грибы и мясо в сливочном соусе), яичница-глазунья с соусом Табаско, помидоры черри, го"
+   },
+   {
+    "f": "20260915_Hilton_Minsk_breakfast_(65924).jpg",
+    "w": 4000,
+    "h": 2252,
+    "lic": "CC BY 4.0",
+    "art": "Sergey A.",
+    "desc": "Завтрак в отеле DoubleTree by Hilton Минск. На тарелке: драники, машанка (грибы и мясо в сливочном соусе), яичница-глазунья с соусом Табаско, помидоры черри, го"
+   },
+   {
+    "f": "20190526_153158_May_2019_in_Minsk.jpg",
+    "w": 4608,
+    "h": 2592,
+    "lic": "CC0",
+    "art": "Rakoon",
+    "desc": "May 2019 in Minsk"
+   }
+  ]
+ },
+ "draniki-3": {
+  "q": "Machanka",
+  "c": [
+   {
+    "f": "Machanka.jpg",
+    "w": 3456,
+    "h": 2592,
+    "lic": "CC BY-SA 3.0",
+    "art": "Kagor",
+    "desc": "uk:Мачанка. Страва з домашнього uk:сиру та сметани"
    }
   ]
  }
