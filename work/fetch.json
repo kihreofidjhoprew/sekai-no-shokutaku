@@ -1,33 +1,33 @@
 [
  {
-  "out": "img/verivorst.jpg",
-  "f": "Ahjupannil_küpsev_seapraad,_selle_all_vormis_viinerid_ja_verivorstid.jpg",
+  "out": "img/draniki.jpg",
+  "f": "Potato_pancakes.jpg",
+  "lic": "CC BY-SA 2.0",
+  "art": "Photo made by Daniel Spils and uploaded to flickr.com"
+ },
+ {
+  "out": "img/hist/draniki.jpg",
+  "f": "Мінск._Сквер_па_плошчы_Незалежнасці.jpg",
   "lic": "CC BY-SA 3.0",
-  "art": "Pikk de Päkk"
+  "art": "Zedlik"
  },
  {
-  "out": "img/hist/verivorst.jpg",
-  "f": "Christmas_Market_in_the_Town_Hall_Square.jpg",
-  "lic": "CC BY 2.0",
-  "art": "Marit &amp; Toomas Hinnosaar"
+  "out": "img/inl/draniki-1.jpg",
+  "f": "2024.04.19_Potato_Pancakes_Belarusian_Draniki_Restaurants_of_Gostiny_Dwor_Nekhachevo.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Rabbi Mendl"
  },
  {
-  "out": "img/inl/verivorst-1.jpg",
-  "f": "Potis_keevad_hapukapsad_lihaga.jpg",
-  "lic": "CC BY-SA 3.0",
-  "art": "Pikk de Päkk"
+  "out": "img/inl/draniki-2.jpg",
+  "f": "Frische,_selbstgemachte_Reibekuchen-8786.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Raimond Spekking"
  },
  {
-  "out": "img/inl/verivorst-2.jpg",
-  "f": "Boudin3.jpg",
-  "lic": "CC BY-SA 3.0",
-  "art": "Emmanuel Boutet"
- },
- {
-  "out": "img/flags/ee.png",
-  "f": "Flag_of_Estonia.svg",
+  "out": "img/flags/by.png",
+  "f": "Flag_of_Belarus.svg",
   "lic": "Public domain",
-  "art": "Original: Unknown author Vector: SKopp, PeepP and ‍others"
+  "art": "Nikolai Gusev"
  },
  {
   "out": "img/tavce.jpg",
