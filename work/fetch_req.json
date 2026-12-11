@@ -1,127 +1,196 @@
 [
  {
-  "f": "Potica_(9501040588).jpg",
-  "out": "img/potica.jpg",
+  "f": "Tteokguk.jpg",
+  "out": "img/tteokguk.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Ljubljana_Christmas_Market_Lights_(37927553515).jpg",
-  "out": "img/hist/potica.jpg",
+  "f": "Fireworks_of_Korean_New_year's_day_eve.jpg",
+  "out": "img/hist/tteokguk.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Јатки_од_ореви.jpg",
-  "out": "img/inl/potica-1.jpg",
+  "f": "Garae-tteok.jpg",
+  "out": "img/inl/tteokguk-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Poticza_nut_bread_2020.png",
-  "out": "img/inl/potica-2.jpg",
+  "f": "Tteokguk_made_in_2018.jpeg",
+  "out": "img/inl/tteokguk-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Flag_of_Slovenia.svg",
-  "out": "img/flags/si.png",
-  "mode": "flag"
- },
- {
-  "f": "Latvian_piragi_(bacon_buns).jpg",
-  "out": "img/piragi.jpg",
+  "f": "Jiaozi_at_Xialinyuan_Dumplings_Restaurant,_Beijing_(20190528113622).jpg",
+  "out": "img/jiaozi.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Riga_Old_Town_Square.jpg",
-  "out": "img/hist/piragi.jpg",
+  "f": "Liulichang_East_St_during_Changdian_Temple_Fair_(20240210144753).jpg",
+  "out": "img/hist/jiaozi.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Līgo_pīrādziņi.jpg",
-  "out": "img/inl/piragi-1.jpg",
+  "f": "Jiaozi_2.jpg",
+  "out": "img/inl/jiaozi-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "20181223_115401_Christmas_market,_Riga,_Latvia.jpg",
-  "out": "img/inl/piragi-2.jpg",
+  "f": "Chinese_New_Year_couplets_on_a_door_in_Beijing_(20220131125222).jpg",
+  "out": "img/inl/jiaozi-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Flag_of_Latvia.svg",
-  "out": "img/flags/lv.png",
-  "mode": "flag"
- },
- {
-  "f": "Muhumarra_w_foccacia_(3967177145).jpg",
-  "out": "img/muhammara.jpg",
+  "f": "Banh_chung_1.JPG",
+  "out": "img/banhchung.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Aleppo_souq_9193.jpg",
-  "out": "img/hist/muhammara.jpg",
+  "f": "Hoa_đào.JPG",
+  "out": "img/hist/banhchung.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Aleppo_pepper_jarred.jpg",
-  "out": "img/inl/muhammara-1.jpg",
+  "f": "Banh_chung,_Tet_VinaKUL_2013.jpg",
+  "out": "img/inl/banhchung-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Muhammara.jpg",
-  "out": "img/inl/muhammara-2.jpg",
+  "f": "Nguyen_lieu_banh_chung.jpg",
+  "out": "img/inl/banhchung-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Flag_of_Syria.svg",
-  "out": "img/flags/sy.png",
-  "mode": "flag"
- },
- {
-  "f": "Japanese_Osechi.jpg",
-  "out": "img/osechi.jpg",
+  "f": "Oliebollen_food.jpg",
+  "out": "img/oliebollen.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Hatsumode_@_Kanda_Myojin_Shrine_(11773779634).jpg",
-  "out": "img/hist/osechi.jpg",
+  "f": "Oliebollenkraam_(25338228028).jpg",
+  "out": "img/hist/oliebollen.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Kuromame_001.jpg",
-  "out": "img/inl/osechi-1.jpg",
+  "f": "Oliebollen.JPG",
+  "out": "img/inl/oliebollen-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Osechi_yoyaku.jpg",
-  "out": "img/inl/osechi-2.jpg",
+  "f": "Oudezijds_Voorburgwal_New_Year's_Eve_2017.jpg",
+  "out": "img/inl/oliebollen-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Vasilopita.jpg",
+  "out": "img/vasilopita.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "The_Christmas_Tree_in_the_area_of_Syntagma.jpg",
+  "out": "img/hist/vasilopita.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Vasilopita-2026.jpg",
+  "out": "img/inl/vasilopita-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Vasilopita_2020.JPG",
+  "out": "img/inl/vasilopita-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Салат_Оливье_03.jpg",
+  "out": "img/olivier.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "2010_New_Year_tree_in_Red_Square.jpg",
+  "out": "img/hist/olivier.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "New_Year_decorations_in_Moscow_2021_01.jpg",
+  "out": "img/inl/olivier-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Olivier_Russian_salad_made_to_the_Hermitage_restaurant_recipe.jpg",
+  "out": "img/inl/olivier-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Sabzi_polo.jpg",
+  "out": "img/sabzipolo.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Iranian_New_Year_Haft_Sin.jpg",
+  "out": "img/hist/sabzipolo.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Herbs_for_sabzi_polo.jpg",
+  "out": "img/inl/sabzipolo-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Nowruz_Goldfish_in_Tehran.jpg",
+  "out": "img/inl/sabzipolo-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
