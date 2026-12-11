@@ -1,198 +1,129 @@
 [
  {
-  "f": "Tteokguk.jpg",
-  "out": "img/tteokguk.jpg",
+  "f": "Ahjupannil_küpsev_seapraad,_selle_all_vormis_viinerid_ja_verivorstid.jpg",
+  "out": "img/verivorst.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Fireworks_of_Korean_New_year's_day_eve.jpg",
-  "out": "img/hist/tteokguk.jpg",
+  "f": "Christmas_Market_in_the_Town_Hall_Square.jpg",
+  "out": "img/hist/verivorst.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Garae-tteok.jpg",
-  "out": "img/inl/tteokguk-1.jpg",
+  "f": "Potis_keevad_hapukapsad_lihaga.jpg",
+  "out": "img/inl/verivorst-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Tteokguk_made_in_2018.jpeg",
-  "out": "img/inl/tteokguk-2.jpg",
+  "f": "Boudin3.jpg",
+  "out": "img/inl/verivorst-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Jiaozi_at_Xialinyuan_Dumplings_Restaurant,_Beijing_(20190528113622).jpg",
-  "out": "img/jiaozi.jpg",
+  "f": "Flag_of_Estonia.svg",
+  "out": "img/flags/ee.png",
+  "mode": "flag"
+ },
+ {
+  "f": "Грав_во_тава(тафче_гравче)_(3).jpg",
+  "out": "img/tavce.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Liulichang_East_St_during_Changdian_Temple_Fair_(20240210144753).jpg",
-  "out": "img/hist/jiaozi.jpg",
+  "f": "Skopje_OldBazaar.jpg",
+  "out": "img/hist/tavce.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Jiaozi_2.jpg",
-  "out": "img/inl/jiaozi-1.jpg",
+  "f": "Тавче_гравче_во_земјена_тава.jpg",
+  "out": "img/inl/tavce-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Chinese_New_Year_couplets_on_a_door_in_Beijing_(20220131125222).jpg",
-  "out": "img/inl/jiaozi-2.jpg",
+  "f": "Church_of_St._John_at_Kaneo_6.jpg",
+  "out": "img/inl/tavce-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Banh_chung_1.JPG",
-  "out": "img/banhchung.jpg",
+  "f": "Flag_of_North_Macedonia.svg",
+  "out": "img/flags/mk.png",
+  "mode": "flag"
+ },
+ {
+  "f": "Hainanese_chicken_rice.jpg",
+  "out": "img/chickenrice.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Hoa_đào.JPG",
-  "out": "img/hist/banhchung.jpg",
+  "f": "Maxwell_Food_Centre.jpg",
+  "out": "img/hist/chickenrice.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Banh_chung,_Tet_VinaKUL_2013.jpg",
-  "out": "img/inl/banhchung-1.jpg",
+  "f": "Maxwell_Food_Centre,_2024_(11).jpg",
+  "out": "img/inl/chickenrice-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Nguyen_lieu_banh_chung.jpg",
-  "out": "img/inl/banhchung-2.jpg",
+  "f": "Hainanese_Chicken_Rice_(3_sauces).jpg",
+  "out": "img/inl/chickenrice-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Oliebollen_food.jpg",
-  "out": "img/oliebollen.jpg",
+  "f": "Rice_and_Beans,_Stew_Chicken_and_Potato_Salad_-_Belize.jpg",
+  "out": "img/riceandbeans.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Oliebollenkraam_(25338228028).jpg",
-  "out": "img/hist/oliebollen.jpg",
+  "f": "Belize_City_harbour,_Belize.jpg",
+  "out": "img/hist/riceandbeans.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Oliebollen.JPG",
-  "out": "img/inl/oliebollen-1.jpg",
+  "f": "Recado_rojo.jpg",
+  "out": "img/inl/riceandbeans-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Oudezijds_Voorburgwal_New_Year's_Eve_2017.jpg",
-  "out": "img/inl/oliebollen-2.jpg",
+  "f": "Swan_House,_Belize_City,_Belize.jpg",
+  "out": "img/inl/riceandbeans-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Vasilopita.jpg",
-  "out": "img/vasilopita.jpg",
-  "mode": "square",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "The_Christmas_Tree_in_the_area_of_Syntagma.jpg",
-  "out": "img/hist/vasilopita.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Vasilopita-2026.jpg",
-  "out": "img/inl/vasilopita-1.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Vasilopita_2020.JPG",
-  "out": "img/inl/vasilopita-2.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Салат_Оливье_03.jpg",
-  "out": "img/olivier.jpg",
-  "mode": "square",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "2010_New_Year_tree_in_Red_Square.jpg",
-  "out": "img/hist/olivier.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "New_Year_decorations_in_Moscow_2021_01.jpg",
-  "out": "img/inl/olivier-1.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Olivier_Russian_salad_made_to_the_Hermitage_restaurant_recipe.jpg",
-  "out": "img/inl/olivier-2.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Sabzi_polo.jpg",
-  "out": "img/sabzipolo.jpg",
-  "mode": "square",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Iranian_New_Year_Haft_Sin.jpg",
-  "out": "img/hist/sabzipolo.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Herbs_for_sabzi_polo.jpg",
-  "out": "img/inl/sabzipolo-1.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Nowruz_Goldfish_in_Tehran.jpg",
-  "out": "img/inl/sabzipolo-2.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
+  "f": "Flag_of_Belize.svg",
+  "out": "img/flags/bz.png",
+  "mode": "flag"
  }
 ]
