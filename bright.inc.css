@@ -161,3 +161,6 @@ body.inner-side .snew a:hover b{color:var(--red)}
 }
 @media(min-width:1600px){body.inner-side .xhero{margin-left:0;margin-right:0;border-radius:6px;padding:clamp(28px,3vw,44px)}body.inner-side .xhero .in{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}}
 @media(min-width:1600px){body.inner-side .xhero .in{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}}
+/* 料理一覧ページ */
+body.listpage #fx,body.listpage header.hero h1,body.listpage header.hero .lead,body.listpage .upd,body.listpage main>section:not(#list):not(#today){display:none!important}
+body.listpage #list{padding-top:28px}

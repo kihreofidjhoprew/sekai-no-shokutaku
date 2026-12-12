@@ -116,7 +116,7 @@ ${jsonld(ld)}
 ${jsonld(crumbs)}
 </head>
 <body>
-<header><div class="wrap"><a class="logo" href="../index.html">${SITE}</a><nav><a href="../index.html#list">料理一覧</a><a href="../glossary.html">食材・スパイス辞典</a><a href="../index.html#today">今日の一皿</a><a href="../christmas.html">クリスマス特集</a><a href="../newyear.html">正月料理</a></nav></div></header>
+<header><div class="wrap"><a class="logo" href="../index.html">${SITE}</a><nav><a href="../list.html">料理一覧</a><a href="../glossary.html">食材・スパイス辞典</a><a href="../index.html#today">今日の一皿</a><a href="../christmas.html">クリスマス特集</a><a href="../newyear.html">正月料理</a></nav></div></header>
 <main class="wrap">
 <p class="crumb"><a href="../index.html">${SITE}</a> › <a href="../index.html#list">${esc(REG[d.r][0])}</a> › ${esc(d.n)}</p>
 <article>
@@ -238,7 +238,7 @@ const html=`<!DOCTYPE html>
 <link rel="stylesheet" href="dishes/dish.css">
 <style>table.cl{width:100%;border-collapse:collapse;font-size:14px}.cl th,.cl td{text-align:left;padding:8px 10px 8px 0;border-bottom:1px solid var(--line);vertical-align:top}.cl td:nth-child(3){overflow-wrap:anywhere}.cl img{border-radius:6px;object-fit:cover;display:block}.scroll{overflow-x:auto}</style>
 </head><body>
-<header><div class="wrap"><a class="logo" href="index.html">${SITE}</a><nav><a href="index.html#list">料理一覧</a></nav></div></header>
+<header><div class="wrap"><a class="logo" href="index.html">${SITE}</a><nav><a href="list.html">料理一覧</a></nav></div></header>
 <main class="wrap">
 <h1 style="font-size:clamp(28px,4vw,40px);margin:28px 0 12px">画像の著作権表示</h1>
 <p>このサイトの料理写真と、歴史・背景の写真は、Wikimedia Commonsで公開されている画像を、それぞれのライセンスの条件に従って使用しています。著作権は各作者に帰属します。サイトでの表示にあたり、切り抜きと縮小を行っています。</p>
@@ -304,7 +304,7 @@ ${fs.readFileSync(path.join(__dirname,'nav.inc.css'),'utf8')}
 .gtop{display:flex;gap:16px;align-items:center;margin-bottom:10px}.gimg{width:112px;height:112px;border-radius:12px;object-fit:cover;flex:none;display:block}.gti{flex:1}.gcr{font-size:11px;color:var(--mute);opacity:.75;margin:12px 0 0!important}.gcr a{color:inherit}.gimg{cursor:zoom-in;transition:transform .15s}.gimg:hover{transform:scale(1.04)}#zoom{border:0;border-radius:18px;padding:0;background:var(--bg);color:var(--ink);max-width:min(560px,94vw);width:100%;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.4)}#zoom::backdrop{background:rgba(0,0,0,.7)}#zoom img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;display:block}#zoom p{margin:0;padding:12px 18px 16px;display:flex;flex-direction:column;gap:4px}#zoom p b{font-size:18px}#zoom small{font-size:12px;color:var(--mute)}#zoom small a{color:inherit}.zx{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;font-size:24px;line-height:1;cursor:pointer}@media(max-width:500px){.gimg{width:76px;height:76px}.gtop{gap:12px}.gh h2{font-size:21px}}.none{color:var(--mute);padding:30px 0}@media(max-width:700px){.tools{position:static}.gcard{scroll-margin-top:16px}}
 </style>
 </head><body>
-<header><div class="wrap"><a class="logo" href="index.html">${SITE}</a><nav><a href="index.html#list">料理一覧</a><a href="glossary.html">食材・スパイス辞典</a><a href="christmas.html">クリスマス特集</a><a href="newyear.html">正月料理</a></nav></div></header>
+<header><div class="wrap"><a class="logo" href="index.html">${SITE}</a><nav><a href="list.html">料理一覧</a><a href="glossary.html">食材・スパイス辞典</a><a href="christmas.html">クリスマス特集</a><a href="newyear.html">正月料理</a></nav></div></header>
 <main class="wrap">
 <div class="ghero"><h1>食材・スパイス辞典</h1><p>レシピに出てくる、日本ではなじみの薄い食材やスパイス${GL.length}種を解説しています。どんな味や香りか、日本ではどこで手に入るか、手に入らないときに何で代用するか、そしてどの料理に使うかがわかります。</p></div>
 <div class="tools"><input id="q" type="search" placeholder="食材名・料理名・国名で探す(例:唐辛子、モロッコ)" aria-label="食材を検索"></div>
@@ -388,10 +388,21 @@ s=s.replace('</head>',()=>'<style>'+fs.readFileSync(path.join(__dirname,'bright.
 require('./sidepages.inc.js')({D,REG,fs,path,OUT});
 require('./xmas.inc.js')({D,FLG,SITE,BASE,abs,esc,jsonld,flagH,fs,path,OUT});
 require('./newyear.inc.js')({D,FLG,SITE,BASE,abs,esc,jsonld,flagH,fs,path,OUT});
+s=s.replace(/href="#list">料理一覧</g,'href="list.html">料理一覧<');
+{
+// 料理一覧だけのページ(list.html)
+let L=s.replace('<body>','<body class="listpage">');
+L=L.replace(/<title>[^<]*<\/title>/,()=>`<title>料理一覧(全${D.length}皿)|地域・国から探す世界の料理 - ${SITE}</title>`);
+L=L.replace(/<meta name="description" content="[^"]*">/,()=>`<meta name="description" content="アジア、中東、ヨーロッパ、アフリカ、アメリカ大陸、オセアニアの料理${D.length}皿を、地域と国から絞り込んで探せる一覧です。">`);
+L=L.replace(/<link rel="canonical" href="[^"]*">/,()=>`<link rel="canonical" href="${abs('list.html')}">`);
+L=L.replace(/<meta property="og:url" content="[^"]*">/,()=>`<meta property="og:url" content="${abs('list.html')}">`);
+L=L.replace(/href="#list"/g,'href="list.html"').replace(/href="#(area|genre|pick|rank|new|read|top)"/g,'href="index.html#$1"');
+fs.writeFileSync(path.join(OUT,'list.html'),L);
+}
 fs.writeFileSync(path.join(OUT,'index.html'),s);
 
 if(BASE){
-  const urls=['','christmas.html','newyear.html','glossary.html','credits.html',...D.map(d=>`dishes/${d.id}.html`)];
+  const urls=['','list.html','christmas.html','newyear.html','glossary.html','credits.html',...D.map(d=>`dishes/${d.id}.html`)];
   fs.writeFileSync(path.join(OUT,'sitemap.xml'),`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u=>{const dd=D.find(x=>u==='dishes/'+x.id+'.html');const lm=dd&&dd.ad?dd.ad:new Date().toISOString().slice(0,10);return`<url><loc>${abs(u)}</loc><lastmod>${lm}</lastmod></url>`}).join('\n')}\n</urlset>\n`);
   fs.writeFileSync(path.join(OUT,'robots.txt'),`User-agent: *\nAllow: /\nDisallow: /count.php\nDisallow: /rank.php\nSitemap: ${abs('sitemap.xml')}\n`);
 }

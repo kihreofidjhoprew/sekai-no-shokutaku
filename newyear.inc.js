@@ -48,7 +48,7 @@ ${jsonld(ld)}
 @media(max-width:700px){.xhero .in{grid-template-columns:1fr}.xhero .pics{grid-template-columns:repeat(4,1fr)}}
 </style>
 </head><body>
-<header><div class="wrap"><a class="logo" href="index.html">${SITE}</a><nav><a href="index.html#list">料理一覧</a><a href="glossary.html">食材・スパイス辞典</a><a href="christmas.html">クリスマス特集</a><a href="newyear.html">正月料理</a></nav></div></header>
+<header><div class="wrap"><a class="logo" href="index.html">${SITE}</a><nav><a href="list.html">料理一覧</a><a href="glossary.html">食材・スパイス辞典</a><a href="christmas.html">クリスマス特集</a><a href="newyear.html">正月料理</a></nav></div></header>
 <main class="wrap">
 <p class="crumb" style="font-size:13px;margin:14px 0"><a href="index.html">${SITE}</a> › 世界の正月料理</p>
 <section class="xhero"><div class="in"><div><span class="kick">年末年始の特集</span><h1>世界の正月料理</h1>
@@ -57,7 +57,7 @@ ${jsonld(ld)}
 <div class="pics">${['osechi','jiaozi','oliebollen','vasilopita'].map(id=>`<img src="img/${id}.jpg" alt="${esc(by[id].n)}" width="300" height="300">`).join('')}</div></div></section>
 <nav class="xnav" aria-label="特集の目次">${SEC.map(s=>`<a href="#${s[0]}">${s[1]}(${s[3].length})</a>`).join('')}</nav>
 ${SEC.map(s=>`<section class="xsec" id="${s[0]}"><h2>${s[1]}</h2><p>${s[2]}</p><div class="xg">${s[3].map(id=>card(by[id])).join('')}</div></section>`).join('\n')}
-<div class="xend"><b>ほかの国の料理も見る</b><p style="margin:6px 0 0">${D.length}皿の料理は、<a href="index.html#area">世界地図</a>や<a href="index.html#list">料理一覧</a>から探せます。</p></div>
+<div class="xend"><b>ほかの国の料理も見る</b><p style="margin:6px 0 0">${D.length}皿の料理は、<a href="index.html#area">世界地図</a>や<a href="list.html">料理一覧</a>から探せます。</p></div>
 </main>
 <footer><div class="wrap"><a href="index.html">${SITE}</a> | <a href="christmas.html">クリスマス特集</a> | <a href="newyear.html">世界の正月料理</a> | <a href="credits.html">画像の著作権表示</a></div></footer>
 <script src="dishes/side.js" defer></script>
