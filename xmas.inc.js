@@ -48,9 +48,9 @@ ${jsonld(ld)}
 @media(max-width:700px){.xhero .in{grid-template-columns:1fr}.xhero .pics{grid-template-columns:repeat(4,1fr)}}
 </style>
 </head><body>
-<header><div class="wrap"><a class="logo" href="index.html">${SITE}</a><nav><a href="list.html">料理一覧</a><a href="glossary.html">食材・スパイス辞典</a><a href="christmas.html">クリスマス特集</a><a href="newyear.html">正月料理</a></nav></div></header>
+<header><div class="wrap"><a class="logo" href="index.html">${SITE}</a><nav><a href="list.html">料理一覧</a><a href="features.html">特集</a><a href="glossary.html">食材・スパイス辞典</a><a href="christmas.html">クリスマス特集</a><a href="newyear.html">正月料理</a></nav></div></header>
 <main class="wrap">
-<p class="crumb" style="font-size:13px;margin:14px 0"><a href="index.html">${SITE}</a> › クリスマス特集</p>
+<p class="crumb" style="font-size:13px;margin:14px 0"><a href="index.html">${SITE}</a> › <a href="features.html">特集</a> › クリスマス特集</p>
 <section class="xhero"><div class="in"><div><span class="kick">12月の特集</span><h1>世界のクリスマス料理</h1>
 <p>12月になると、世界の台所はいつもと違う匂いになります。ドイツではシュトーレンを毎日ひと切れずつ食べ進め、ウクライナではイブの夜に甘い麦の粥から食事を始め、オーストラリアでは真夏の庭でパブロバを切り分けます。</p>
 <p>このサイトで紹介している料理の中から、クリスマスの食卓に並ぶ${ids.length}皿を集めました。</p></div>
