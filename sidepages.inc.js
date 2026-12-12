@@ -37,6 +37,12 @@ function place(){
 addEventListener('resize',place);
 if(window.ResizeObserver){var ro=new ResizeObserver(place);ro.observe(document.body);ro.observe(L);ro.observe(R)}
 place();
+// 食材・スパイス辞典では「分類から探す」を左メニューへ移し、本文を広く使う
+if(here==='glossary.html'){var ga=document.querySelector('.lay>aside.side'),lay=ga&&ga.parentNode,mq=matchMedia('(min-width:1600px)');
+ if(ga){var slot=document.createElement('div');slot.id='gside';var rg=L.querySelector('.sreg'),rh=rg&&rg.previousElementSibling;
+  function mv(){if(mq.matches){if(ga.parentNode!==slot){slot.appendChild(ga);L.appendChild(slot);lay.classList.add('nolside');if(rg){rg.style.display='none';rh.style.display='none'}}}
+   else if(ga.parentNode!==lay){lay.insertBefore(ga,lay.firstChild);lay.classList.remove('nolside');if(slot.parentNode)slot.parentNode.removeChild(slot);if(rg){rg.style.display='';rh.style.display=''}}place()}
+  mv();mq.addEventListener?mq.addEventListener('change',mv):mq.addListener(mv)}}
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
 })();`;
