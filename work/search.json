@@ -1,439 +1,2267 @@
 {
- "isombe-0": {
-  "q": "Kigali",
+ "placinta-0": {
+  "q": "Plăcintă Moldova",
   "c": [
    {
-    "f": "Green_Kigali.jpg",
-    "w": 1280,
-    "h": 852,
+    "f": "Plăcintă_w_witrynie_piekarni,_Kiszyniów_2024.jpg",
+    "w": 5712,
+    "h": 4284,
     "lic": "CC BY-SA 4.0",
-    "art": "Dushime rw",
-    "desc": "Taken by Plaisir Muzogeye, this picture shows the Kigali City, one of the greenest cities in Africa."
+    "art": "Stuhrchacz",
+    "desc": "Plăcintă with apples (left) and with pumpkin (right) at a stall in Chisinau"
    },
    {
-    "f": "Kigali_city.jpg",
-    "w": 3968,
-    "h": 2976,
+    "f": "Plăcinta_podana_w_restauracji.jpg",
+    "w": 4284,
+    "h": 5712,
     "lic": "CC BY-SA 4.0",
-    "art": "GATETE Pacifique",
-    "desc": "Transport"
+    "art": "Stuhrchacz",
+    "desc": "Plăcinta with cabbage and plăcinta with cheese and potatoes"
    },
    {
-    "f": "Kigali_night_life.jpg",
-    "w": 2048,
-    "h": 1280,
+    "f": "Plăcinta_Frățească.jpg",
+    "w": 3456,
+    "h": 2304,
     "lic": "CC BY-SA 4.0",
-    "art": "Cchrtian",
-    "desc": "Well if anyone asks where the best night life in the world is well check out this beautiful city in africa the capital city of Rwanda not only is it the cleanes"
+    "art": "Keksanda",
+    "desc": "The family symbol - sharing the traditional Romanian cheese pie."
    },
    {
-    "f": "Kigali_city_gorilla_monument.jpg",
-    "w": 3060,
-    "h": 4080,
-    "lic": "CC0",
-    "art": "Schlawgclart",
-    "desc": "Kigali city, gorilla monument"
-   },
-   {
-    "f": "Buildings_in_Kigali_CBD,_Rwanda_1.jpg",
-    "w": 4080,
-    "h": 3060,
-    "lic": "CC0",
-    "art": "Schlawgclart",
-    "desc": "Buildings in Kigali CBD"
-   },
-   {
-    "f": "My_city_kigali.jpg",
-    "w": 4928,
-    "h": 3264,
-    "lic": "CC BY-SA 4.0",
-    "art": "GATETE Pacifique",
-    "desc": "ni nawo munjyi utuwemo ni ngeri zose mu mikoro kandi uzwiho kuba ugira isuku muri africa"
-   },
-   {
-    "f": "Buildings_in_Kigali_CBD,_Rwanda_3.jpg",
-    "w": 4080,
-    "h": 3060,
-    "lic": "CC0",
-    "art": "Schlawgclart",
-    "desc": "Building in Kigali"
-   },
-   {
-    "f": "Building_in_Kigali,_Rwanda.jpg",
-    "w": 4080,
-    "h": 3060,
-    "lic": "CC0",
-    "art": "Schlawgclart",
-    "desc": "Building in Kigali"
-   },
-   {
-    "f": "Buildings_in_Kigali_CBD,_Rwanda.jpg",
-    "w": 4080,
-    "h": 3060,
-    "lic": "CC0",
-    "art": "Schlawgclart",
-    "desc": "Buildings in Kigali"
-   },
-   {
-    "f": "A_building_in_Kigali,_Rwanda.jpg",
-    "w": 3060,
-    "h": 4080,
-    "lic": "CC0",
-    "art": "Schlawgclart",
-    "desc": "A building in Kigali"
-   },
-   {
-    "f": "Buildings_in_Kigali_CBD,_Rwanda_2.jpg",
-    "w": 4080,
-    "h": 3060,
-    "lic": "CC0",
-    "art": "Schlawgclart",
-    "desc": "Buildings in Kigali CBD"
-   },
-   {
-    "f": "Kigali_convention_centre.jpg",
-    "w": 3060,
-    "h": 4080,
-    "lic": "CC0",
-    "art": "Schlawgclart",
-    "desc": "Kigali convention centre"
-   }
-  ]
- },
- "isombe-1": {
-  "q": "Kigali market",
-  "c": [
-   {
-    "f": "Kimironko_Market,_Kigali.jpg",
-    "w": 960,
-    "h": 1280,
-    "lic": "CC BY-SA 4.0",
-    "art": "Talley Beth Gale",
-    "desc": "This is an image of \"African people at work\" from"
-   },
-   {
-    "f": "השוק_המרכזי_קימירונקו_בקיגאלי_בירת_רואנדה_(15).jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 3.0",
-    "art": "Hanay",
-    "desc": "Kimironko Central Market in Kigali, the capital of Rwanda"
-   },
-   {
-    "f": "Kigali_Market_(02).jpg",
-    "w": 5984,
-    "h": 3376,
-    "lic": "CC BY-SA 4.0",
-    "art": "Zenith4237",
-    "desc": "A market in Kigali, Rwanda."
-   },
-   {
-    "f": "Kigali_Market_(03).jpg",
-    "w": 5984,
-    "h": 3376,
-    "lic": "CC BY-SA 4.0",
-    "art": "Zenith4237",
-    "desc": "A market in Kigali, Rwanda."
-   },
-   {
-    "f": "Bananas_@Kimironko_Market.jpg",
-    "w": 683,
-    "h": 1024,
-    "lic": "CC BY 2.0",
-    "art": "François Terrier",
-    "desc": "Bananen auf dem Kimironko-Markt in Kigali, Ruanda"
-   },
-   {
-    "f": "Kigali_Market.jpg",
-    "w": 5984,
-    "h": 3376,
-    "lic": "CC BY-SA 4.0",
-    "art": "Zenith4237",
-    "desc": "A market in Kigali, Rwanda."
-   },
-   {
-    "f": "Melons_and_mangos_sold_at_a_market_stall_in_Kigali.jpg",
-    "w": 4608,
-    "h": 3072,
-    "lic": "CC BY-SA 4.0",
-    "art": "Jenny Paul",
-    "desc": "Melones and mangos sold at a market stall in Kigali"
-   },
-   {
-    "f": "Kimironko_Maket.jpg",
-    "w": 683,
-    "h": 1024,
-    "lic": "CC BY 2.0",
-    "art": "François Terrier",
-    "desc": "Kimironko-Markt in Kigali, Ruanda"
-   },
-   {
-    "f": "A_typical_market_in_Kigali_1.jpg",
-    "w": 4608,
-    "h": 3072,
-    "lic": "CC BY-SA 4.0",
-    "art": "Jenny Paul",
-    "desc": "A typical market in Kigali"
-   },
-   {
-    "f": "Fruits_at_a_market_stall_in_Kigali.jpg",
+    "f": "Moldavian_fish_in_sauce.jpg",
     "w": 3072,
-    "h": 4608,
-    "lic": "CC BY-SA 4.0",
-    "art": "Jenny Paul",
-    "desc": "Fruits at a market stall in Kigali"
-   },
-   {
-    "f": "A_typical_market_stall_in_Kigali.jpg",
-    "w": 3072,
-    "h": 4608,
-    "lic": "CC BY-SA 4.0",
-    "art": "Jenny Paul",
-    "desc": "A typical market stall in Kigali"
-   },
-   {
-    "f": "Bananas_in_typical_market_in_Kigali.jpg",
-    "w": 3072,
-    "h": 4608,
-    "lic": "CC BY-SA 4.0",
-    "art": "Jenny Paul",
-    "desc": "A typical market in Kigali"
-   }
-  ]
- },
- "isombe-2": {
-  "q": "Rwanda hills tea",
-  "c": [
-   {
-    "f": "Tea_Hills_and_Blue_Skies.jpg",
-    "w": 3996,
-    "h": 2248,
-    "lic": "CC BY-SA 4.0",
-    "art": "Patricia K",
-    "desc": "Image of tea plantation in Rwanda"
-   },
-   {
-    "f": "Hills_with_terrace_and_tea_plantation.jpg",
-    "w": 5760,
-    "h": 3840,
-    "lic": "CC BY-SA 4.0",
-    "art": "Peace Batuma",
-    "desc": "Hills with terrace and tea plantation"
-   },
-   {
-    "f": "Hills_with_terrace_and_tea_plantations.jpg",
-    "w": 5760,
-    "h": 3840,
-    "lic": "CC BY-SA 4.0",
-    "art": "Peace Batuma",
-    "desc": "Hills with terrace and tea plantation"
-   },
-   {
-    "f": "Rwanda_,_Country_of_thousand_hill_in_Rutsiro.jpg",
-    "w": 4464,
-    "h": 2976,
-    "lic": "CC BY-SA 4.0",
-    "art": "Davyimage",
-    "desc": "Rwanda , Country of thousand hill in Rutsiro"
-   },
-   {
-    "f": "Tea_of_Rwanda.jpg",
-    "w": 1816,
-    "h": 1858,
-    "lic": "CC BY-SA 4.0",
-    "art": "Bosco96",
-    "desc": "Tea of Rwanda planted onto slope hills where rainfall is enough for better taste throughout the world."
-   },
-   {
-    "f": "Green_Hills_in_Rwanda.jpg",
-    "w": 640,
-    "h": 776,
-    "lic": "CC BY-SA 4.0",
-    "art": "Reneplee",
-    "desc": "Simply Rwandaful"
-   },
-   {
-    "f": "Hills_with_terrace.jpg",
-    "w": 5760,
-    "h": 3840,
-    "lic": "CC BY-SA 4.0",
-    "art": "Peace Batuma",
-    "desc": "Hills with terrace"
-   },
-   {
-    "f": "Nyiragikokora_Bigogwe.jpg",
-    "w": 4496,
-    "h": 3000,
+    "h": 4080,
     "lic": "CC BY 4.0",
-    "art": "Adygrafix250",
-    "desc": "In the lush, rolling hills, farmers cultivate the renowned Rwandan tea, a testament to their dedication and tradition"
+    "art": "MOs810",
+    "desc": "Ryba w sosie śmietanowym w lokalu La Placinta w Kiszyniowie."
    },
    {
-    "f": "Ibihe_byicyayi_03.jpg",
-    "w": 3840,
-    "h": 2160,
-    "lic": "CC BY-SA 4.0",
-    "art": "Aline rw",
-    "desc": "Rwanda tea climate"
+    "f": "EOD_partners_with_Allied_Forces_for_KFOR_26_Rotation_(5538775).jpg",
+    "w": 6720,
+    "h": 4480,
+    "lic": "Public domain",
+    "art": "U.S. Army 340PAD by Spc. Grant Ligon",
+    "desc": "U.S. Army 702nd Explosive Ordnance Disposal Staff Sgt. Matthew Eissler and Moldovan Sgt. Taras Dorin, EOD team member, observes and assists Moldovan Cpl. Placin"
    },
    {
-    "f": "Kitabi_-_Nyaruguru_hills.jpg",
-    "w": 3847,
-    "h": 2321,
-    "lic": "CC BY-SA 4.0",
-    "art": "Jnshuti",
-    "desc": "Nyamagabe landscapes"
-   },
-   {
-    "f": "Beauty_of_Bigogwe_farms.jpg",
-    "w": 4496,
-    "h": 3000,
-    "lic": "CC BY 4.0",
-    "art": "Adygrafix250",
-    "desc": "Beauty of Bigogwe farms"
+    "f": "EOD_partners_with_Allied_Forces_for_KFOR_26_Rotation_(5538785).jpg",
+    "w": 6720,
+    "h": 4480,
+    "lic": "Public domain",
+    "art": "U.S. Army photo by Spc. Grant Ligon",
+    "desc": "U.S. Army 702nd Explosive Ordnance Disposal Spc. George Purdy observes Moldovan EOD team member, Cpl. Placinta Valentin as he controls the PacBot 5-10 to pick u"
    }
   ]
  },
- "belize-0": {
-  "q": "Belize rice and beans stew chicken",
+ "placinta-1": {
+  "q": "Chișinău",
   "c": [
    {
-    "f": "Rice_and_Beans,_Stew_Chicken_and_Potato_Salad_-_Belize.jpg",
-    "w": 1824,
-    "h": 1368,
-    "lic": "CC BY 2.0",
-    "art": "satanoid from Austin, TX, USA",
-    "desc": ". Licensing This file is licensed under the Creative Commons Attribution 2.0 Generic license. You are free: to share – to copy, distribute and transmit the work"
-   }
-  ]
- },
- "belize-1": {
-  "q": "Belize City",
-  "c": [
-   {
-    "f": "Belize_City_harbour,_Belize.jpg",
-    "w": 1712,
-    "h": 1155,
-    "lic": "CC BY 2.0",
-    "art": "Jasmine Halki",
-    "desc": "Belize City, Belize"
-   },
-   {
-    "f": "Welcome_to_Belize_City,_Belize_-_Pirana_Joe.jpg",
+    "f": "Arch_of_Triumph,_Chisinau,_Republic_of_Moldova_(51160304626_cropped).jpg",
     "w": 1600,
-    "h": 1064,
-    "lic": "CC BY 2.0",
-    "art": "celeumo.BRAZIL",
-    "desc": "Belize City, Belize"
+    "h": 941,
+    "lic": "CC0",
+    "art": "Photobank MD from Chisinau, Moldova",
+    "desc": "Arch of Triumph, Chișinău, Republic of Moldova"
    },
    {
-    "f": "Belize_City,_Belize,_May_2007_Stadium.jpg",
-    "w": 1024,
-    "h": 748,
-    "lic": "CC BY-SA 2.0",
-    "art": "James Willamor",
-    "desc": "A sports complex in Belize City. Belizean-American Marion Jones, former Olympic track &amp; field gold medalist, funded the building of the sports complex until"
+    "f": "Chisinau_train_station.JPG",
+    "w": 778,
+    "h": 584,
+    "lic": "Public domain",
+    "art": "Brian Dell",
+    "desc": "Chisinau train station exterior"
    },
    {
-    "f": "Belize_City_1975_-_Ifrog.jpg",
-    "w": 5295,
-    "h": 4129,
+    "f": "Teatrul_Național_\"Mihai_Eminescu\",_Chisinau,_Republica_Moldova_Mihai_Eminescu_National_Theatre,_Chisinau,_Republic_of_Moldova_(50730297817).jpg",
+    "w": 5739,
+    "h": 3587,
+    "lic": "CC0",
+    "art": "Photobank MD from Chisinau, Moldova",
+    "desc": "\"Mihai Eminescu\" National Theater of Chișinău"
+   },
+   {
+    "f": "Chisinau_Railstation_2.JPG",
+    "w": 4320,
+    "h": 3240,
+    "lic": "CC BY-SA 3.0",
+    "art": "Simiprof",
+    "desc": "Chişinău-Bucureşti train"
+   },
+   {
+    "f": "Secretary_Blinken_Arrives_in_Chisinau_-_53755365115.jpg",
+    "w": 2302,
+    "h": 1535,
+    "lic": "Public domain",
+    "art": "U.S. Department of State",
+    "desc": "Secretary Antony J. Blinken arrives at Chisinau International Airport in Chisinau, Moldova, May 29, 2024. IOfficial State Department photo by Chuck Kennedy)"
+   },
+   {
+    "f": "Jewish_Cultural_Centre_Chisinau_1.jpg",
+    "w": 4656,
+    "h": 2620,
+    "lic": "CC0",
+    "art": "Duesseljan",
+    "desc": "The seat of the Jewish community of Moldova."
+   },
+   {
+    "f": "Chisinau_Railstation_1.JPG",
+    "w": 3240,
+    "h": 4320,
+    "lic": "CC BY-SA 3.0",
+    "art": "Simiprof",
+    "desc": "Chişinău railway station timetable"
+   },
+   {
+    "f": "Biblioteca_„Mihail_Lomonosov”_din_Chișinău.jpg",
+    "w": 2048,
+    "h": 1536,
     "lic": "CC BY-SA 4.0",
-    "art": "Per above. Please credit \"Family photos of Infrogmation\".",
-    "desc": "Belize City, 1975. Young Infrogmation on the street."
+    "art": "NataliaCiorba",
+    "desc": "Photograph of the “Mihail Lomonosov” Library building in Chișinău, Republic of Moldova Author: Natalia Ciorba"
    },
    {
-    "f": "Belize_City_Aerial_Shots.jpg",
+    "f": "Chisinau_Railway_Station_-_Moldova_(by_David_Stanley).jpg",
     "w": 1024,
     "h": 768,
+    "lic": "CC BY 2.0",
+    "art": "D-Stanley",
+    "desc": "The main railway station in Chisinau, Moldova, was originally built in 1871 when Bessarabia was part of Imperial Russia. It had to be reconstructed after World "
+   },
+   {
+    "f": "Secretary_Blinken_Arrives_in_Chisinau.jpg",
+    "w": 2304,
+    "h": 1537,
+    "lic": "Public domain",
+    "art": "U.S. Department of State",
+    "desc": "Secretary Antony J. Blinken is greeted by Deputy Prime Minister and Minister of Foreign Affairs Mihai Popsoi (center) and U.S. Ambassador to the Republic of Mol"
+   },
+   {
+    "f": "Ciuflea_Monastery,_Chișinău_(2).jpg",
+    "w": 2168,
+    "h": 3383,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pudelek",
+    "desc": "Ciuflea Monastery, Chișinău, Moldova"
+   },
+   {
+    "f": "Chisinau_lac_Valea_Morilor.jpg",
+    "w": 3605,
+    "h": 2704,
     "lic": "CC BY-SA 3.0",
-    "art": "Studentbz",
-    "desc": "Southeastern aerial view of Belize City"
-   },
-   {
-    "f": "Swan_House,_detail,_Belize_City,_Belize.jpg",
-    "w": 1183,
-    "h": 792,
-    "lic": "CC BY 2.0",
-    "art": "R Barraez D´Lucca",
-    "desc": "House, Belize City, Belize Photo scanned from my Travel Journal."
-   },
-   {
-    "f": "Belize_City_Street_1975.jpg",
-    "w": 5289,
-    "h": 4120,
-    "lic": "CC BY-SA 4.0",
-    "art": "Deceased parent of Infrogmation. Please credit \"Family photos of Infrogmation\".",
-    "desc": "Man walking street in Belize City 1975"
-   },
-   {
-    "f": "Swan_House,_Belize_City,_Belize.jpg",
-    "w": 1181,
-    "h": 782,
-    "lic": "CC BY 2.0",
-    "art": "R Barraez D´Lucca",
-    "desc": "House, Belize City, Belize Photo scanned from my Travel Journal."
-   },
-   {
-    "f": "Belize_City_July_2010_Central_Drug_Store_Cyclist.jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY 2.0",
-    "art": "Antti T. Nissinen",
-    "desc": "Belize City, Belize"
-   },
-   {
-    "f": "Barracks_Road_Beach_Belize_City_1975.jpg",
-    "w": 5295,
-    "h": 4134,
-    "lic": "CC BY-SA 4.0",
-    "art": "Deceased parent of Infrogmation. Please credit \"Family photos of Infrogmation\".",
-    "desc": "Belize City, 1975. Beach at Barracks Road, trash is dumped in the area."
-   },
-   {
-    "f": "Belize_City_1975_-_Pickwick_Tennis_Courts.jpg",
-    "w": 10595,
-    "h": 8280,
-    "lic": "CC BY-SA 4.0",
-    "art": "Per above. Please credit \"Family photos of Infrogmation\".",
-    "desc": "Belize City, 1975. Tennis court for Pickwick Country Club behind wooden fence on Barracks Road"
-   },
-   {
-    "f": "Another_church_-_Belize_City_2015.jpg",
-    "w": 5184,
-    "h": 3456,
-    "lic": "CC BY-SA 2.0",
-    "art": "ironypoisoning",
-    "desc": "Church in Belize City, Belize. Mom and I go on our winter cruise during the Christmas holiday. We visit Cozumel and Costa Maya in Mexico, Belize City, Belize, a"
+    "art": "Myrabella",
+    "desc": "Valea Morilor Lake in Chişinău, Moldova."
    }
   ]
  },
- "belize-2": {
-  "q": "Recado rojo",
+ "placinta-2": {
+  "q": "Moldova village house",
   "c": [
    {
-    "f": "Achiote_paste_ingredients.jpg",
-    "w": 1504,
-    "h": 1000,
-    "lic": "CC BY-SA 2.0",
-    "art": "Paul Goyette",
-    "desc": "The ingredients for achiote paste: ground annatto, oregano, ground cumin, ground cloves. (Recipe)"
+    "f": "Blue_painted_traditional_Moldovan_village_house_2024.jpeg",
+    "w": 1920,
+    "h": 2560,
+    "lic": "CC BY-SA 4.0",
+    "art": "Furkan Akkurt",
+    "desc": "Traditional blue painted house with decorative motifs in a Moldovan village, near a cave monastery."
    },
    {
-    "f": "Recado_rojo.jpg",
-    "w": 8000,
+    "f": "Casa_de_Cultură_din_sat._Sagaidac.jpg",
+    "w": 4000,
+    "h": 1848,
+    "lic": "CC0",
+    "art": "Vladikh",
+    "desc": "Casa de Cultură din sat. Sagaidac. Casa de cultură este amplasată lîngă primărie, fotografiată dinspre str. Sf. Nicolae"
+   },
+   {
+    "f": "Casa_de_Cultură_din_sat._Grigorievca.jpg",
+    "w": 4000,
+    "h": 2252,
+    "lic": "CC0",
+    "art": "Vladikh",
+    "desc": "Obiectiv fotografiat în cadrul „Bike-quest” (Wiki Loves Monuments 2024 în Moldova) casa de cultură se află lîngă parcul satului"
+   },
+   {
+    "f": "Casa_de_cultură_din_sat._Sadova.jpg",
+    "w": 4000,
+    "h": 2252,
+    "lic": "CC0",
+    "art": "Vladikh",
+    "desc": "Obiectiv fotografiat în cadrul „Bike-quest” (Wiki Loves Monuments 2024 în Moldova) clădirea se află lîngă primărie în poză e fațada principală a casei de cultur"
+   },
+   {
+    "f": "Casa_de_Cultură_din_sat._Ișnovăț.jpg",
+    "w": 4000,
+    "h": 2252,
+    "lic": "CC BY 4.0",
+    "art": "Vladikh",
+    "desc": "Obiectiv fotografiat în cadrul „Bike-quest” (Wiki Loves Monuments 2025 în Moldova) se află lîngă primărie și memorial"
+   },
+   {
+    "f": "Casa_de_Cultură_din_sat._Delacău.jpg",
+    "w": 4000,
+    "h": 2252,
+    "lic": "CC BY 4.0",
+    "art": "Vladikh",
+    "desc": "Obiectiv fotografiat în cadrul „Bike-quest” (Wiki Loves Monuments 2025 în Moldova) se află lîngă parcul satului, în imagine fațada centrală"
+   },
+   {
+    "f": "Casa_de_Cultură_din_sat._Căpriana.jpg",
+    "w": 4000,
+    "h": 2252,
+    "lic": "CC0",
+    "art": "Vladikh",
+    "desc": "Obiectiv fotografiat în cadrul „Bike-quest” (Wiki Loves Monuments 2024 în Moldova) fațada principală"
+   },
+   {
+    "f": "Casa_de_Cultură_din_sat._Cigîrleni.jpg",
+    "w": 4000,
+    "h": 1848,
+    "lic": "CC0",
+    "art": "Vladikh",
+    "desc": "Casa de Cultură din sat. Cigîrleni. Edificiul se află lîngă drumul L578, lîngă monumentul gloriei militare."
+   },
+   {
+    "f": "Casa_de_cultură_din_sat._Vorniceni.jpg",
+    "w": 4000,
+    "h": 2252,
+    "lic": "CC0",
+    "art": "Vladikh",
+    "desc": "Obiectiv fotografiat în cadrul „Bike-quest” (Wiki Loves Monuments 2024 în Moldova) fațada principală dinspre șosea"
+   },
+   {
+    "f": "Casa_de_Cultură_din_sat._Ciobanovca.jpg",
+    "w": 4000,
+    "h": 2252,
+    "lic": "CC0",
+    "art": "Vladikh",
+    "desc": "Obiectiv fotografiat în cadrul „Bike-quest” (Wiki Loves Monuments 2024 în Moldova) casa de cultură se află în fața monumentului eroilor de război și lîngă gimna"
+   },
+   {
+    "f": "Casa_de_cultură_din_sat._Dubăsarii_Vechi.jpg",
+    "w": 4000,
+    "h": 2252,
+    "lic": "CC BY 4.0",
+    "art": "Vladikh",
+    "desc": "Obiectiv fotografiat în cadrul „Bike-quest” (Wiki Loves Monuments 2025 în Moldova) în imagine fațada centrală situată în fața bisericii"
+   },
+   {
+    "f": "Casa_de_Cultură_din_sat._Hîrtopul_Mare.jpg",
+    "w": 4000,
+    "h": 2252,
+    "lic": "CC BY 4.0",
+    "art": "Vladikh",
+    "desc": "Obiectiv fotografiat în cadrul „Bike-quest” (Wiki Loves Monuments 2025 în Moldova) se află lîngă strada principală și în fața parcului"
+   }
+  ]
+ },
+ "placinta-3": {
+  "q": "Brânză cheese",
+  "c": [
+   {
+    "f": "Two_eggs_with_blue_cheese_on_a_plate.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "TudorTulok",
+    "desc": "Food cooked at Tudo'rs home. The picture was taken with iPhone X."
+   },
+   {
+    "f": "Beet_and_blue_cheese_salad_-_2021-11-20_-_Sarah_Stierch.jpg",
+    "w": 3570,
+    "h": 2784,
+    "lic": "CC BY 4.0",
+    "art": "Missvain",
+    "desc": "Beet and blue cheese salad at Taub Family Outpost, Sonoma, California."
+   },
+   {
+    "f": "Danish_Blue_cheese.jpg",
+    "w": 2704,
+    "h": 2120,
+    "lic": "CC BY-SA 3.0",
+    "art": "No machine-readable author provided. Brookie assumed (based on copyright claims)",
+    "desc": "Danish Blue cheese - picture by RN Marshman (c) - since been eaten! Yummy!"
+   },
+   {
+    "f": "Three_of_cheese_platters_in_the_world.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Geoffreyrabbit",
+    "desc": "Three different cheese platters is A grant of blue cheese, Edam cheeses and Parmesan cheese plates in semi buffet at Holiday Inn Hotel in Tsim Sha Tsui"
+   },
+   {
+    "f": "Four_cheese_plates_on_the_haven.jpg",
+    "w": 5184,
+    "h": 3888,
+    "lic": "CC BY-SA 4.0",
+    "art": "Peachyeung316",
+    "desc": "A Four cheese selections is Edam Cheese, Blue Cheese, Chedder Cheese and on cheese platter in The Haven on The Salisbury in Tsim Sha Tsui"
+   },
+   {
+    "f": "2015-01-25_Jersey_Blue_-_Städtchäsi_Lichtensteig_-_der_Schweizer_-_hu_-_7991.jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY-SA 4.0",
+    "art": "Hubertl",
+    "desc": "Blue cheese from raw milk of Jersey cattle, aged 5 to 8 weeks Origin Toggenburg, St. Gallen - Maître fromager affineur Willi Schmid, Städtlichäsi, Lichtensteig,"
+   },
+   {
+    "f": "Dorset_Blue_Vinney_cheese.jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "Public domain",
+    "art": "Jon Sullivan",
+    "desc": "Dorset Blue Vinny Cheese"
+   },
+   {
+    "f": "Blue_Cheese_and_Square_Cheese_on_the_chopping_board.jpg",
+    "w": 5184,
+    "h": 3888,
+    "lic": "CC BY-SA 4.0",
+    "art": "Peachyeung316",
+    "desc": "Blue Cheese and Square Cheese on the chopping board with a long knife at Deli-shop in The Peninsula Hotel at Tsim Sha Tsui, Hong Kong"
+   },
+   {
+    "f": "Blue_cheese_dressing.jpg",
+    "w": 1875,
+    "h": 1538,
+    "lic": "CC BY 2.0",
+    "art": "jules",
+    "desc": "One Pot Chicken served with brocolli and blue cheese dressing."
+   },
+   {
+    "f": "Brighton_Blue_cheese..JPG",
+    "w": 3240,
+    "h": 4320,
+    "lic": "CC BY-SA 3.0",
+    "art": "Zigzig20s",
+    "desc": "Brighton Blue cheese."
+   },
+   {
+    "f": "Blue_cheese_plates.jpg",
+    "w": 3000,
+    "h": 1996,
+    "lic": "CC BY 2.0",
+    "art": "Kimberly Vardeman",
+    "desc": "Blue cheese plates with fruit and biscuit in wedding"
+   },
+   {
+    "f": "Belper_Mürggel_B,_WikiCheese_Lausanne.jpg",
+    "w": 3504,
+    "h": 2662,
+    "lic": "CC BY-SA 4.0",
+    "art": "Yann Forget",
+    "desc": "Belper Mürggel (medium aged), a Swiss cheese. WikiCheese Lausanne."
+   }
+  ]
+ },
+ "judd-0": {
+  "q": "Judd mat Gaardebounen",
+  "c": [
+   {
+    "f": "Judd_mat_Gaardebounen.jpg",
+    "w": 2304,
+    "h": 1728,
+    "lic": "CC BY-SA 2.0",
+    "art": "UnorthodoxY",
+    "desc": "\"Judd mat Gaardebounen\" or Smoked Collar of Pork with Broad Beans, Luxembourg's national dish."
+   },
+   {
+    "f": "JuddMatGaardebounen_Beer.JPG",
+    "w": 2000,
+    "h": 3008,
+    "lic": "CC BY-SA 3.0",
+    "art": "Jpatokal",
+    "desc": "Judd mat Gaardebounen (smoked pork neck with stewed broad beans), the unofficial national dish of Luxembourg, served with local Diekirch beer. Prepared by and t"
+   }
+  ]
+ },
+ "judd-1": {
+  "q": "Luxembourg City Grund",
+  "c": [
+   {
+    "f": "Luxembourg_(LU),_Grund_und_Église_Saint-Jean_--_2023_--_8132.jpg",
+    "w": 6720,
+    "h": 3780,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dietmar Rabich",
+    "desc": "View of Grund district and Église Saint-Jean in Luxembourg City, Luxembourg"
+   },
+   {
+    "f": "Luxembourg_City_-_Grund_from_Corniche.jpg",
+    "w": 7309,
+    "h": 3722,
+    "lic": "CC BY-SA 4.0",
+    "art": "Cayambe",
+    "desc": "Luxembourg City: quarter of Grund as seen from the so-called 'Corniche."
+   },
+   {
+    "f": "Luxembourg_(LU),_Grund_und_Église_Saint-Jean_--_2023_--_8133.jpg",
+    "w": 6364,
+    "h": 4243,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dietmar Rabich",
+    "desc": "View of Grund district and Église Saint-Jean in Luxembourg City, Luxembourg"
+   },
+   {
+    "f": "Luxembourg_Grund_écluse.jpg",
+    "w": 3656,
+    "h": 2706,
+    "lic": "CC BY-SA 4.0",
+    "art": "Cayambe",
+    "desc": "Luxembourg City, river Alzette: restaured ruins of the lock on the left bank of the river Alzette."
+   },
+   {
+    "f": "Luxembourg_Grund_Plaetis.jpg",
+    "w": 7223,
+    "h": 4744,
+    "lic": "CC BY-SA 3.0",
+    "art": "Cayambe",
+    "desc": "Luxembourg City, quarter of Grund: rue Plaetis (at right), Corniche (upper left) and Bock promontory (background in the middle)."
+   },
+   {
+    "f": "Grund,_Luxembourg_(by_Pudelek).jpg",
+    "w": 2560,
+    "h": 1719,
+    "lic": "CC BY-SA 3.0",
+    "art": "Pudelek (Marcin Szala)",
+    "desc": "Grund, Luxembourg"
+   },
+   {
+    "f": "Corniche_–_Grund_–_Kirchberg_01.jpg",
+    "w": 8209,
+    "h": 4967,
+    "lic": "CC BY-SA 4.0",
+    "art": "Cayambe",
+    "desc": "Luxembourg City: the quarters of Grund (right), Ville Haute (left) and Kirchberg (middle) as seen from 'Corniche, rampart of the former fortress."
+   },
+   {
+    "f": "Luxembourg_Grund_Alzette_Pétrusse.jpg",
+    "w": 4256,
+    "h": 2832,
+    "lic": "CC BY-SA 3.0",
+    "art": "Cayambe",
+    "desc": "Luxembourg-Grund: where the Pétrusse flows into the Alzette."
+   },
+   {
+    "f": "Luxembourg_Grund_from_Verlorenkost_01.jpg",
+    "w": 4037,
+    "h": 2796,
+    "lic": "CC BY-SA 3.0",
+    "art": "Cayambe",
+    "desc": "Luxembourg-Grund seen from Verlorenkost, at mid-height of the path leading from Verlorenkost to Grund"
+   },
+   {
+    "f": "Luxembourg_Grund_rue_Plaetis_13.jpg",
+    "w": 4638,
+    "h": 6072,
+    "lic": "CC BY-SA 3.0",
+    "art": "Cayambe",
+    "desc": "Luxembourg City, quarter of Grund: rue Plaetis, with houses 11, 13 (pink facade), 15 and 17."
+   },
+   {
+    "f": "Luxembourg_(LU),_Église_Saint-Jean_--_2023_--_8147.jpg",
+    "w": 4480,
+    "h": 6720,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dietmar Rabich",
+    "desc": "Église Saint-Jean in Luxembourg City, Luxembourg"
+   },
+   {
+    "f": "Valley_of_Alzette_river_in_Luxembourg_City_03.jpg",
+    "w": 4780,
+    "h": 3187,
+    "lic": "CC BY-SA 4.0",
+    "art": "Krzysztof Golik",
+    "desc": "Valley of Alzette river in Luxembourg City, Luxembourg"
+   }
+  ]
+ },
+ "judd-2": {
+  "q": "Broad beans",
+  "c": [
+   {
+    "f": "Illustration_Vicia_faba1.jpg",
+    "w": 1476,
+    "h": 2354,
+    "lic": "Public domain",
+    "art": "",
+    "desc": ""
+   },
+   {
+    "f": "Vicia_faba_sl23.jpg",
+    "w": 3096,
+    "h": 4128,
+    "lic": "CC BY-SA 4.0",
+    "art": "Stefan.lefnaer",
+    "desc": "Inflorescence Taxonym: Vicia faba ss Fischer et al. EfÖLS 2008 ISBN 978-3-85474-187-9 Location: Lange Leite near Herzogbirbaum, district Korneuburg, Lower Austr"
+   },
+   {
+    "f": "Vicia_faba,_also_known_as_the_broad_bean,_fava_bean,_faba_bean,_field_bean,_bell_bean,_or_tic_bean.jpg",
+    "w": 4928,
+    "h": 3280,
+    "lic": "CC BY 2.0",
+    "art": "free photos Uploaded by Vinayaraj",
+    "desc": "Vicia faba, also known as the broad bean, fava bean, faba bean, field bean, bell bean, or tic bean"
+   },
+   {
+    "f": "Broad_Bean_(Vicia_faba)_seed_Germination.jpg",
+    "w": 960,
+    "h": 1280,
+    "lic": "CC BY 2.0",
+    "art": "Tess Watson from Edinburgh, Scotland, UK",
+    "desc": "Broad Bean seed Germination"
+   },
+   {
+    "f": "-2020-10-27_Young_Broad_bean_plant_(Vicia_faba),_Trimingham_(1).JPG",
+    "w": 3864,
+    "h": 5152,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you",
+    "desc": "Young broad bean plant (Vicia faba) in a vegetable patch within the village of Trimingham, Norfolk, England."
+   },
+   {
+    "f": "-2020-10-27_Young_Broad_bean_plant_(Vicia_faba),_Trimingham_(2).JPG",
+    "w": 3864,
+    "h": 5152,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you",
+    "desc": "Young broad bean plant (Vicia faba) in a vegetable patch within the village of Trimingham, Norfolk, England."
+   },
+   {
+    "f": "Dried_broad_beans.jpg",
+    "w": 3000,
+    "h": 3000,
+    "lic": "CC0",
+    "art": "Fumikas Sagisavas",
+    "desc": "Dried broad beans"
+   },
+   {
+    "f": "Vicia_faba_extrafloral_nectary.jpg",
+    "w": 1851,
+    "h": 1986,
+    "lic": "CC BY-SA 4.0",
+    "art": "Smartse",
+    "desc": "Lasius niger (black garden ant) attending an extrafloral nectary on Vicia faba (broad bean)"
+   },
+   {
+    "f": "Dicke_Bohne_(Vicia_faba)_junger_Bestand_am_7._Juni_in_der_Pfalz,_Josef_Schlaghecken.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Schlaghecken Josef",
+    "desc": "Broad beans (Vicia faba) young plants in the field."
+   },
+   {
+    "f": "Vicia_faba_plant_(001).jpg",
+    "w": 4912,
+    "h": 7360,
+    "lic": "CC BY-SA 3.0",
+    "art": "Rasbak",
+    "desc": "Field bean seedling"
+   },
+   {
+    "f": "Vicia_faba,_Santa_Coloma_de_Farners.jpg",
+    "w": 4160,
+    "h": 3120,
+    "lic": "CC BY-SA 4.0",
+    "art": "Josep Gesti",
+    "desc": "Vicia faba, Santa Coloma de Farners (Catalunya)"
+   },
+   {
+    "f": "Vicia_faba_kz01.jpg",
+    "w": 3432,
+    "h": 4577,
+    "lic": "CC BY-SA 4.0",
+    "art": "Krzysztof Ziarnek, Kenraiz",
+    "desc": "Vicia faba S from Constantina, Andalusia"
+   }
+  ]
+ },
+ "judd-3": {
+  "q": "Luxembourg Moselle vineyards",
+  "c": [
+   {
+    "f": "Luxembourg_Moselle_Vinyards_Machtum.JPG",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC0",
+    "art": "Ipigott",
+    "desc": "Vinyards in the Moselle Valley near Machtum, Luxembourg. Viewed from the German side of the river."
+   },
+   {
+    "f": "MOSELLE_VINEYARDS_in_Wellenstein.jpeg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 4.0",
+    "art": "Denise Hastert",
+    "desc": "MOSELLE VINEYARDS after the grape harvest"
+   },
+   {
+    "f": "Vineyards_in_Stadtbredimus_-_view_over_Moselle_River_2008.jpg",
+    "w": 1840,
+    "h": 1232,
+    "lic": "CC BY 3.0 pl",
+    "art": "Radosław Botev",
+    "desc": "Vineyards in Stadtbredimus - view over Moselle River, Luxembourg"
+   },
+   {
+    "f": "LUXEMBOURG's_VINEYARDS_at_the_Moselle.jpg",
+    "w": 4288,
+    "h": 2573,
+    "lic": "CC BY-SA 4.0",
+    "art": "Denise Hastert",
+    "desc": "LUXEMBOURG's VINEYARDS at the Moselle"
+   },
+   {
+    "f": "Luxembourg_Schengen_from_Markusberg_a.jpg",
+    "w": 4256,
+    "h": 2832,
+    "lic": "CC BY-SA 3.0",
+    "art": "Cayambe",
+    "desc": "Moselle valley at the tripoint Luxembourg (foreground) - Germany (left background) - France (right background), as seen from Markusberg at Schengen."
+   },
+   {
+    "f": "VINEYARDS_IN_WINTER,_LU.jpg",
+    "w": 4608,
+    "h": 2592,
+    "lic": "CC BY-SA 4.0",
+    "art": "Denise Hastert",
+    "desc": "vineyards at the Moselle in February"
+   },
+   {
+    "f": "Moselle_river_in_Machtum_(4).jpg",
+    "w": 1920,
+    "h": 1434,
+    "lic": "CC BY-SA 3.0",
+    "art": "Thomas Roessler",
+    "desc": "Blick von den Weinbergen auf den Fluss"
+   },
+   {
+    "f": "Vineyards_of_the_Mosel_valley.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 3.0 lu",
+    "art": "Nikilux",
+    "desc": "Mosel valley, vineyards"
+   },
+   {
+    "f": "Schengen_Autumn_in_the_Vineyards.jpg",
+    "w": 7350,
+    "h": 3813,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dr. Kerbusch",
+    "desc": "Schengen is a Luxembourg village that borders with France and Germany. The village is surrounded by beautiful vineyards. The grapes are mostly Elbling or Pinot."
+   },
+   {
+    "f": "\"PRINCESSE_MARIE_ASTRID\".jpg",
+    "w": 4176,
+    "h": 2351,
+    "lic": "CC BY-SA 4.0",
+    "art": "Denise Hastert",
+    "desc": "\"Princesse Marie Astrid\" upstream river Moselle, approaching Wormeldange"
+   },
+   {
+    "f": "MUSEL_AM_HIERSCHT.jpg",
+    "w": 4000,
+    "h": 2248,
+    "lic": "CC BY-SA 4.0",
+    "art": "Denise Hastert",
+    "desc": "Bléck op d'Musel vun der Wuermeldenger Koeppchen aus"
+   },
+   {
+    "f": "TAKANA_in_STADTBREDIMUS,_LU.jpg",
+    "w": 3721,
+    "h": 2095,
+    "lic": "CC BY-SA 4.0",
+    "art": "Denise Hastert",
+    "desc": "Cargo Ship TAKANA arriving in Stadtbredimus, upstream river Moselle, LU"
+   }
+  ]
+ },
+ "shuwa-0": {
+  "q": "Shuwa Oman",
+  "c": [
+   {
+    "f": "الشية_السودانية_02.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY 4.0",
+    "art": "RamboSD",
+    "desc": "تقطيع اللحوم قبل الطهي لوجبة الشية"
+   },
+   {
+    "f": "وجبة_الشواء_العماني.jpg",
+    "w": 857,
+    "h": 1280,
+    "lic": "CC BY-SA 4.0",
+    "art": "لطيفة النوفلية",
+    "desc": "طفل عماني يحمل بين يديه وجبة الغداء المعروفة بالشواء العماني والتي تُقدم في المناسبات والأعياد بشكل خاص"
+   },
+   {
+    "f": "Shuwa_bar.jpg",
+    "w": 1536,
+    "h": 2048,
+    "lic": "CC BY 2.0",
+    "art": "Masahiko OHKUBO",
+    "desc": "A stand with information about the Shuwa bar, where hearing people are able to talk with Deaf people in Japanese Sign Language"
+   },
+   {
+    "f": "Shuwa_Arab_Design.jpg",
+    "w": 3072,
+    "h": 4080,
+    "lic": "CC0",
+    "art": "M Bash Ne",
+    "desc": "It's a traditional material for shuwa Arab"
+   },
+   {
+    "f": "Mid._Shuwa_St.-Chengdu.jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "CC BY-SA 3.0",
+    "art": "Dingli35",
+    "desc": "Mid. Shuwa Str in Chengdu"
+   },
+   {
+    "f": "Shuwa_Arab_women_in_Bornu.png",
+    "w": 708,
+    "h": 984,
+    "lic": "CC0",
+    "art": "Denham, Dixon",
+    "desc": "Shuwa Arab women in Bornu 1826"
+   },
+   {
+    "f": "Shuwa_Arab_male_kids.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY 4.0",
+    "art": "Majalam",
+    "desc": "Shuwa Arab male kids"
+   },
+   {
+    "f": "Shuwa_Arab_male_kids_in_native_dress.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY 4.0",
+    "art": "Majalam",
+    "desc": "Shuwa Arab male kids in native dress"
+   },
+   {
+    "f": "Shuwa_Arab_men's_traditional_attire.jpg",
+    "w": 3456,
+    "h": 5184,
+    "lic": "CC BY 4.0",
+    "art": "Majalam",
+    "desc": "Shuwa Arab men's traditional attire"
+   },
+   {
+    "f": "Shuwa_Gaien_Residence_2011_Tokyo.JPG",
+    "w": 2278,
+    "h": 1709,
+    "lic": "CC BY-SA 3.0",
+    "art": "Harani0403",
+    "desc": "Shuwa Gaien Residence apartment building, Harajuku, Tokyo"
+   },
+   {
+    "f": "Shuwa_jinja_._In_Nagasaki,_KITLV_1402585.tiff",
+    "w": 3298,
+    "h": 2152,
+    "lic": "CC BY 4.0",
+    "art": "AnonymousUnknown author",
+    "desc": "Title: \\\"Shuwa jinja\\\". In NagasakiShelfmark: KITLV 1402585Subject (topical): TemplesSubject (geographic): JapanLanguage: No linguistic contentCountry: No place"
+   },
+   {
+    "f": "Shuwa_Hatagaya_Residence,_exterior_(April_2026).jpg",
+    "w": 5712,
+    "h": 4284,
+    "lic": "CC BY-SA 4.0",
+    "art": "BriefEdits",
+    "desc": "Q132173931"
+   }
+  ]
+ },
+ "shuwa-1": {
+  "q": "Nizwa souq",
+  "c": [
+   {
+    "f": "Nizwa,_souq,_porta_intagliata.jpg",
+    "w": 3412,
     "h": 6000,
     "lic": "CC BY-SA 4.0",
-    "art": "El Mono Español",
-    "desc": "Ingredientes para recado rojo sobre plato sobre hoja de plátano. En sentido horario: Cebolla, clavo de olor, semillas de cilantro, ajos, comino, pimientas gorda"
+    "art": "Francesco Bini",
+    "desc": "Old Nizwa"
    },
    {
-    "f": "Carne_al_pastor_(5200440643).jpg",
-    "w": 667,
-    "h": 1000,
+    "f": "Earthenware_of_Nizwa_Souq_III.jpg",
+    "w": 4624,
+    "h": 3468,
+    "lic": "CC BY-SA 4.0",
+    "art": "Taha Al-Hayali",
+    "desc": "The earthenware at Nizwa Souq exemplifies traditional pottery, showcasing regional craftsmanship with vibrant colors and intricate patterns."
+   },
+   {
+    "f": "Earthenware_of_Nizwa_Souq_I.jpg",
+    "w": 4624,
+    "h": 3468,
+    "lic": "CC BY-SA 4.0",
+    "art": "Taha Al-Hayali",
+    "desc": "Nizwa Souq's earthenware is a testament to traditional pottery, boasting intricate patterns that reflect cultural significance and generations of craftsmanship."
+   },
+   {
+    "f": "Earthenware_of_Nizwa_Souq_II.jpg",
+    "w": 4624,
+    "h": 3468,
+    "lic": "CC BY-SA 4.0",
+    "art": "Taha Al-Hayali",
+    "desc": "The earthenware found at Nizwa Souq can be described as exquisite examples of traditional pottery. Crafted with skill and precision, these pieces showcase the r"
+   },
+   {
+    "f": "Nizwa_souq_(8730535574).jpg",
+    "w": 4007,
+    "h": 2958,
     "lic": "CC BY 2.0",
-    "art": "Leslie Seaton from Seattle, WA, USA",
-    "desc": "Here's a pre-made version of the dish mentioned at the achiote paste slide."
+    "art": "Francisco Anzola",
+    "desc": "Nizwa souq"
+   },
+   {
+    "f": "Nizwa,_souq,_venditore_di_armi_tradizionali_e_pugnali_khanjar_01.jpg",
+    "w": 4096,
+    "h": 2304,
+    "lic": "CC BY-SA 4.0",
+    "art": "Francesco Bini",
+    "desc": "Old Nizwa"
+   },
+   {
+    "f": "Oman,_Nizwa,_Souq_(Basar).jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dr. Thomas Liptak",
+    "desc": "Oman: Nizwa: Souq"
+   },
+   {
+    "f": "Souq_Nizwa_-_panoramio.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY 3.0",
+    "art": "Paul IJpelaar",
+    "desc": "Souq Nizwa"
+   },
+   {
+    "f": "Nizwa,_souq,_venditore_di_armi_tradizionali_e_pugnali_khanjar_02.jpg",
+    "w": 4096,
+    "h": 2304,
+    "lic": "CC BY-SA 4.0",
+    "art": "Francesco Bini",
+    "desc": "Old Nizwa"
+   },
+   {
+    "f": "Nizwa,_souq,_venditore_di_armi_tradizionali_e_pugnali_khanjar_03.jpg",
+    "w": 4096,
+    "h": 2304,
+    "lic": "CC BY-SA 4.0",
+    "art": "Francesco Bini",
+    "desc": "Old Nizwa"
+   },
+   {
+    "f": "Nizwa_by_night_07.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Davide Mauro",
+    "desc": "Nizwa Souq"
+   },
+   {
+    "f": "Nizwa_by_night_06.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Davide Mauro",
+    "desc": "Nizwa Souq"
+   }
+  ]
+ },
+ "shuwa-2": {
+  "q": "Eid Oman",
+  "c": [
+   {
+    "f": "Oman_1981_Eid-al-Fitr_(8003309773).jpg",
+    "w": 2072,
+    "h": 2175,
+    "lic": "CC BY-SA 2.0",
+    "art": "Brian Harrington Spier from Shanghai, China",
+    "desc": "Eid-al-Fitr marks the end of Ramadan, the Islamic holy month of fasting. This celebratory mid-day 'Fadhl' was held in Salalah ( but not sure where ). Omani Sign"
+   },
+   {
+    "f": "Goat_waiting_for_Eid_while_sipping_juice_through_a_straw.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC0",
+    "art": "Yourusernamewillbepublic2",
+    "desc": "Goat waiting for Eid while sipping juice through a straw (Muscat Oman)"
+   },
+   {
+    "f": "Eid_Al_Adha_chores,_Nizwa,_Sultanate_of_Oman.jpg",
+    "w": 720,
+    "h": 1080,
+    "lic": "CC BY-SA 4.0",
+    "art": "Erfan.arafat",
+    "desc": "a young omani boy, pulling a calf at the local auction market"
+   },
+   {
+    "f": "Folk_dress_oman.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Babar.muscat",
+    "desc": "Eid celebrations"
+   },
+   {
+    "f": "Day_1,_11-45am_(6355513739).jpg",
+    "w": 2144,
+    "h": 1340,
+    "lic": "CC BY 2.0",
+    "art": "Peter Dowley from Dubai, United Arab Emirates",
+    "desc": "While we stopped here we talked with some Indian guys who were on their way back to Dubai from a Salalah roadtrip for Eid. They warned of some dramatic flooding"
+   },
+   {
+    "f": "CH-DSGN_The_Non-Conformists_exhibition_at_the_National_Museum_Oman_(2023).jpg",
+    "w": 5760,
+    "h": 3840,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pedja Hadži-Manović",
+    "desc": "Exhibition view of \"CH-DSGN / The Non-Conformists\" at the National Museum, Muscat, Oman. The exhibition presented works by Alfredo Häberli, Altherr/Weiss, Andre"
+   },
+   {
+    "f": "Kanzu_ya_Juma.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ham2022",
+    "desc": "A boy wearing Islamic attire known as Kanzu ya Juma in Kiswahili, Kanzu is a white attire that is worn with an Islamic Kofia mainly worn when going for prayers "
+   },
+   {
+    "f": "Fasti_Praenestini_Massimo_n1.jpg",
+    "w": 2400,
+    "h": 2150,
+    "lic": "CC BY 2.5",
+    "art": "",
+    "desc": "Fasti Praenestini, calendar of Verrius Flaccus. From Palestrina."
+   }
+  ]
+ },
+ "shuwa-3": {
+  "q": "Omani rice",
+  "c": [
+   {
+    "f": "Traditional_Omani_Food.jpg",
+    "w": 3216,
+    "h": 2136,
+    "lic": "CC BY 2.0",
+    "art": "Erkan Pinar",
+    "desc": "Omani food is heavily influenced by Indian cuisine, and is generally centered on richly-seasoned chicken, fish, and lamb, as well as rice."
+   },
+   {
+    "f": "US_Navy_081027-N-2456S-040_Machinist's_Mate_1st_Class_Rory_Rice_exercises_with_the_kettle_bell.jpg",
+    "w": 1500,
+    "h": 2100,
+    "lic": "Public domain",
+    "art": "U.S. Navy photo by Mass Communication Specialist 3rd Class John Suits",
+    "desc": "GULF OF OMAN (Oct. 27, 2008) Machinist's Mate 1st Class Rory Rice, from Detroit, Mich., exercises with the kettle bell in hangar bay three aboard the Nimitz-cla"
+   },
+   {
+    "f": "US_Navy_091123-N-8960W-008_viation_Structural_Mechanic_3rd_Class_Jessica_Rice_prepares_aircraft_parts_for_inspection.jpg",
+    "w": 2000,
+    "h": 3008,
+    "lic": "Public domain",
+    "art": "U.S. Navy photo by Mass Communication Specialist Seaman Apprentice Robert Winn",
+    "desc": "GULF OF OMAN (Nov. 23, 2009) Aviation Structural Mechanic 3rd Class Jessica Rice prepares aircraft parts for inspection aboard the aircraft carrier USS Nimitz ("
+   },
+   {
+    "f": "US_Navy_090816-N-3610L-016_Vice_Adm._William_Gortney,_Commander,_U.S._5th_Fleet,_left,_jokes_with_Ship's_Serviceman_Seaman_Ashley_Rice_aboard_the_aircraft_carrier_USS_Ronald_Reagan_(CVN_76).jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "Public domain",
+    "art": "U.S. Navy photo by Mass Communication Specialist 3rd Class Torrey W. Lee",
+    "desc": "GULF OF OMAN (Aug. 16, 2009) Vice Adm. William Gortney, Commander, U.S. 5th Fleet, left, jokes with Ship's Serviceman Seaman Ashley Rice aboard the aircraft car"
+   },
+   {
+    "f": "Oman_Export_Treemap.png",
+    "w": 854,
+    "h": 668,
+    "lic": "CC BY-SA 3.0",
+    "art": "R. Haussmann, Cesar Hidalgo, et.al. Creative Commons Attribution - Share Alike 3",
+    "desc": "Oman Export Treemap from MIT Harvard Economic Complexity Observatory"
+   }
+  ]
+ },
+ "conchfritters-0": {
+  "q": "Conch fritters",
+  "c": [
+   {
+    "f": "Conch_fritters_Mango_Festival_2011.jpg",
+    "w": 1241,
+    "h": 831,
+    "lic": "CC BY 2.0",
+    "art": "Bob B. Brown",
+    "desc": "Basket of Conch fritters, Mango Festival 2011"
+   },
+   {
+    "f": "Conch_fritters,_Key_West,_Florida.jpg",
+    "w": 2567,
+    "h": 3294,
+    "lic": "CC BY 2.0",
+    "art": "Sharon Hahn Darlin",
+    "desc": "Conch fritters, Key West, Florida - sidewalk poultry in background"
+   },
+   {
+    "f": "CONCH_FRITTER.jpg",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 2.0",
+    "art": "inazakira",
+    "desc": "Conch fritters at JACK'S SEAFOOD SHARK in Key West."
+   },
+   {
+    "f": "Conch_Salad.jpg",
+    "w": 2730,
+    "h": 4096,
+    "lic": "CC BY-SA 4.0",
+    "art": "Tjones242",
+    "desc": "Conch dishes are conch fritters in the background and conch salad foreground."
+   },
+   {
+    "f": "Conches_à_Key_West.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 2.0",
+    "art": "Guillaume Capron",
+    "desc": "Sorte d'acra au fruit de mer."
+   },
+   {
+    "f": "Bahama_breeze_conch_fritters.jpg",
+    "w": 1000,
+    "h": 666,
+    "lic": "CC BY 2.0",
+    "art": "Krista",
+    "desc": "Get the full scoop"
+   },
+   {
+    "f": "Conchfritter.jpg",
+    "w": 1080,
+    "h": 1080,
+    "lic": "CC0",
+    "art": "Bommerer",
+    "desc": "Conch shells prohibited"
+   },
+   {
+    "f": "Conchshell.jpg",
+    "w": 1080,
+    "h": 1080,
+    "lic": "CC0",
+    "art": "Bommerer",
+    "desc": "taking wild conch prohibited."
+   },
+   {
+    "f": "Strombus_gigas_(queen_conch)_2_(24466211606).jpg",
+    "w": 3215,
+    "h": 2446,
+    "lic": "CC BY 2.0",
+    "art": "James St. John",
+    "desc": "Strombus gigas Linnaeus, 1758 - queen conch (apical view) (public display, Bailey-Matthews Shell Museum, Sanibel Island, Florida, USA) This species is also know"
+   },
+   {
+    "f": "Strombus_gigas_(queen_conch)_1_(23864231344).jpg",
+    "w": 2734,
+    "h": 2708,
+    "lic": "CC BY 2.0",
+    "art": "James St. John",
+    "desc": "Strombus gigas Linnaeus, 1758 - queen conch (apertural view) (public display, Bailey-Matthews Shell Museum, Sanibel Island, Florida, USA) This species is also k"
+   },
+   {
+    "f": "Strombus_gigas_shell_(queen_conch)_(San_Salvador_Island,_Bahamas)_1_(15955706170).jpg",
+    "w": 3000,
+    "h": 2400,
+    "lic": "CC BY 2.0",
+    "art": "James St. John",
+    "desc": "Strombus gigas Linnaeus, 1758 - queen conch shell on shallow subtidal seafloor (aragonite sand substrate). (photo taken by Mark Peter) Gastropods are slug-like "
+   },
+   {
+    "f": "Alabama_Jack's_Restaurant_(44682192094).jpg",
+    "w": 2400,
+    "h": 1600,
+    "lic": "CC BY-SA 2.0",
+    "art": "formulanone from Huntsville, United States",
+    "desc": "Near the tollbooth for Card Sound Road. The fried conch fritters are good-and-greasy, made with a sweet batter."
+   }
+  ]
+ },
+ "conchfritters-1": {
+  "q": "Nassau Bahamas Potter's Cay",
+  "c": [
+   {
+    "f": "Bahamas_1989_(600)_New_Providence_Potter's_Cay,_Nassau_(25270653249).jpg",
+    "w": 6435,
+    "h": 4208,
+    "lic": "CC BY-SA 2.0",
+    "art": "Rüdiger Stehn from Kiel, Deutschland",
+    "desc": "Auf dem Mailboat \"M/V Nay Dean\" im Potter's Cay Dock (&lt;a href=\"https://de.wikipedia.org/wiki/Nassau_(Bahamas)\" rel=\"nofollow\"&gt;Nassau&lt;/a&gt;) , mit dem "
+   },
+   {
+    "f": "Bahamas_1989_(492)_New_Providence_Potter's_Cay,_Nassau_(24386245874).jpg",
+    "w": 6489,
+    "h": 4268,
+    "lic": "CC BY-SA 2.0",
+    "art": "Rüdiger Stehn from Kiel, Deutschland",
+    "desc": "Das Mailboat \"M/V Harley &amp; Charley\" im Potter's Cay Dock unter der Brücke zwischen &lt;a href=\"https://de.wikipedia.org/wiki/Nassau_(Bahamas)\" rel=\"nofollow"
+   },
+   {
+    "f": "Bahamas_1989_(320)_New_Providence_Potter's_Cay,_Nassau_(24146922312).jpg",
+    "w": 6431,
+    "h": 4236,
+    "lic": "CC BY-SA 2.0",
+    "art": "Rüdiger Stehn from Kiel, Deutschland",
+    "desc": "Die Mailboats im Potter's Cay Dock unter der Brücke zwischen &lt;a href=\"https://de.wikipedia.org/wiki/Nassau_(Bahamas)\" rel=\"nofollow\"&gt;Nassau&lt;/a&gt; (lin"
+   },
+   {
+    "f": "Bahamas_1989_(395)_New_Providence_Potter's_Cay,_Nassau_(24734243745).jpg",
+    "w": 6471,
+    "h": 4256,
+    "lic": "CC BY-SA 2.0",
+    "art": "Rüdiger Stehn from Kiel, Deutschland",
+    "desc": "Aussteigen vom Mailboat \"M/V Bahamas Daybreak III\" aus Eleuthera im Potter's Cay Dock (&lt;a href=\"https://de.wikipedia.org/wiki/Nassau_(Bahamas)\" rel=\"nofollow"
+   },
+   {
+    "f": "Bahamas_1989_(602)_New_Providence_Potter's_Cay,_Nassau_(25545408921).jpg",
+    "w": 6381,
+    "h": 4226,
+    "lic": "CC BY-SA 2.0",
+    "art": "Rüdiger Stehn from Kiel, Deutschland",
+    "desc": "Verladen eines Autos auf dem Mailboat \"M/V Nay Dean\" im Potter's Cay Dock (&lt;a href=\"https://de.wikipedia.org/wiki/Nassau_(Bahamas)\" rel=\"nofollow\"&gt;Nassau&"
+   },
+   {
+    "f": "Bahamas_1989_(394)_New_Providence_Potter's_Cay,_Nassau_(24107306483).jpg",
+    "w": 6453,
+    "h": 4232,
+    "lic": "CC BY-SA 2.0",
+    "art": "Rüdiger Stehn from Kiel, Deutschland",
+    "desc": "Das Mailboat \"M/V Bahamas Daybreak III\" aus Eleuthera geht längsseits im Potter's Cay Dock (&lt;a href=\"https://de.wikipedia.org/wiki/Nassau_(Bahamas)\" rel=\"nof"
+   },
+   {
+    "f": "Bahamas_1989_(599)_New_Providence_Potter's_Cay,_Nassau_(25342506190).jpg",
+    "w": 6444,
+    "h": 4245,
+    "lic": "CC BY-SA 2.0",
+    "art": "Rüdiger Stehn from Kiel, Deutschland",
+    "desc": "Auf dem Mailboat \"M/V Nay Dean\" im Potter's Cay Dock (&lt;a href=\"https://de.wikipedia.org/wiki/Nassau_(Bahamas)\" rel=\"nofollow\"&gt;Nassau&lt;/a&gt;) , mit dem "
+   },
+   {
+    "f": "Bahamas_1989_(601)_New_Providence_Potter's_Cay,_Nassau_(25011570973).jpg",
+    "w": 6461,
+    "h": 4241,
+    "lic": "CC BY-SA 2.0",
+    "art": "Rüdiger Stehn from Kiel, Deutschland",
+    "desc": "Potter's Cay Dock unter der Brücke zwischen &lt;a href=\"https://de.wikipedia.org/wiki/Nassau_(Bahamas)\" rel=\"nofollow\"&gt;Nassau&lt;/a&gt; und &lt;a href=\"https"
+   },
+   {
+    "f": "Bahamas_1988_(236)_New_Providence_Potter's_Cay,_Nassau_(24007974155).jpg",
+    "w": 6429,
+    "h": 4175,
+    "lic": "CC BY-SA 2.0",
+    "art": "Rüdiger Stehn from Kiel, Deutschland",
+    "desc": "An den Ständen mit Conchs auf dem Gemüse- und Fischmarkt auf Potter's Cay (&lt;a href=\"https://de.wikipedia.org/wiki/Nassau_(Bahamas)\" rel=\"nofollow\"&gt;Nassau&"
+   },
+   {
+    "f": "Bahamas_1988_(235)_New_Providence_Potter's_Cay,_Nassau_(23379671904).jpg",
+    "w": 6471,
+    "h": 4244,
+    "lic": "CC BY-SA 2.0",
+    "art": "Rüdiger Stehn from Kiel, Deutschland",
+    "desc": "Ein Fischstand auf dem Gemüse- und Fischmarkt am Fischerhafen auf Potter's Cay (&lt;a href=\"https://de.wikipedia.org/wiki/Nassau_(Bahamas)\" rel=\"nofollow\"&gt;Na"
+   },
+   {
+    "f": "Bahamas_1988_(231)_New_Providence_Potter's_Cay,_Nassau_(23892525122).jpg",
+    "w": 6453,
+    "h": 4246,
+    "lic": "CC BY-SA 2.0",
+    "art": "Rüdiger Stehn from Kiel, Deutschland",
+    "desc": "Einer der Stände mit den Conchs und Fischen auf dem Gemüse- und Fischmarkt auf Potter's Cay, &lt;a href=\"https://de.wikipedia.org/wiki/Nassau_(Bahamas)\" rel=\"no"
+   },
+   {
+    "f": "Bahamas_1988_(229)_New_Providence_Potter's_Cay,_Nassau_(23359682044).jpg",
+    "w": 6477,
+    "h": 4256,
+    "lic": "CC BY-SA 2.0",
+    "art": "Rüdiger Stehn from Kiel, Deutschland",
+    "desc": "Auf dem Gemüse- und Fischmarkt auf Potter's Cay, &lt;a href=\"https://de.wikipedia.org/wiki/Nassau_(Bahamas)\" rel=\"nofollow\"&gt;Nassau&lt;/a&gt;."
+   }
+  ]
+ },
+ "conchfritters-2": {
+  "q": "Queen conch shell",
+  "c": [
+   {
+    "f": "Queen_Conch_shell._Kilmaronock,_Military_Road,_West_Dunbartonshire.jpg",
+    "w": 4896,
+    "h": 2752,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rosser1954",
+    "desc": "Queen Conch shell. Kilmaronock, Military Road, West Dunbartonshire"
+   },
+   {
+    "f": "Queen_Conch_Shell_-_DPLA_-_6d662cdc4abca15490e3e5ab4d18612e.jpg",
+    "w": 2000,
+    "h": 1312,
+    "lic": "Public domain",
+    "art": "Department of the Interior. U.S. Fish and Wildlife Service. National Conservatio",
+    "desc": "Note: Some of the following information may have arrived from the agency cut off or incomplete. Alternative Title: Strombus gigas. Creator: Heilemann, Tami. Des"
+   },
+   {
+    "f": "Queen_conch_quary_and_shell_heap._Nassau_(38869939351).jpg",
+    "w": 1500,
+    "h": 1008,
+    "lic": "CC BY 2.0",
+    "art": "Dr Mary Gillham Archive Project",
+    "desc": "Nassau Conch fisheries and fish"
+   },
+   {
+    "f": "Nassau_-_conch_shells.jpg",
+    "w": 5704,
+    "h": 4024,
+    "lic": "CC BY 4.0",
+    "art": "P. Hughes",
+    "desc": "Conch shells, Nassau, Bahamas"
+   },
+   {
+    "f": "Strombus_gigas_shell_(queen_conch)_(San_Salvador_Island,_Bahamas)_1_(15955706170).jpg",
+    "w": 3000,
+    "h": 2400,
+    "lic": "CC BY 2.0",
+    "art": "James St. John",
+    "desc": "Strombus gigas Linnaeus, 1758 - queen conch shell on shallow subtidal seafloor (aragonite sand substrate). (photo taken by Mark Peter) Gastropods are slug-like "
+   },
+   {
+    "f": "Live_Queen_Conch,_Guantanamo.jpg",
+    "w": 752,
+    "h": 543,
+    "lic": "Public domain",
+    "art": "Unknown authorUnknown author",
+    "desc": "photo of living Lobatus gigas, the Queen Conch is a large, marine, gastropod mollusk. It has a spiral-shaped shell with a glossy pink or orange interior."
+   },
+   {
+    "f": "Queen_Conch_from_Cobblers_Reef.jpg",
+    "w": 800,
+    "h": 726,
+    "lic": "CC BY-SA 3.0",
+    "art": "Johnmartindavies",
+    "desc": "Not only is the shell of this Cobblers Reef Conch spectacular, but well prepared the meat is as tasty as a lobster."
+   },
+   {
+    "f": "Strombus_gigas_(queen_conch)_4_(49051596043).jpg",
+    "w": 2160,
+    "h": 2531,
+    "lic": "CC BY 2.0",
+    "art": "James St. John",
+    "desc": "Strombus gigas Linnaeus, 1758 - queen conch (abapertural view; ~9.0 centimeters across at its widest) This species is also known as Eustrombus gigas and Lobatus"
+   },
+   {
+    "f": "Old_queen_Conch_shells._Sanded_over._Little_San_Salvador._(38839906912).jpg",
+    "w": 1500,
+    "h": 977,
+    "lic": "CC BY 2.0",
+    "art": "Dr Mary Gillham Archive Project",
+    "desc": "Marine Life. Lagoon. Little San Salvador."
+   },
+   {
+    "f": "Strombus_gigas_(queen_conch)_3_(25058998465).jpg",
+    "w": 2278,
+    "h": 2743,
+    "lic": "CC BY 2.0",
+    "art": "James St. John",
+    "desc": "Strombus gigas Linnaeus, 1758 - queen conch (apertural view) (public display, Bailey-Matthews Shell Museum, Sanibel Island, Florida, USA) This species is also k"
+   },
+   {
+    "f": "Strombus_gigas_(queen_conch)_2_(24466211606).jpg",
+    "w": 3215,
+    "h": 2446,
+    "lic": "CC BY 2.0",
+    "art": "James St. John",
+    "desc": "Strombus gigas Linnaeus, 1758 - queen conch (apical view) (public display, Bailey-Matthews Shell Museum, Sanibel Island, Florida, USA) This species is also know"
+   },
+   {
+    "f": "Strombus_gigas_(queen_conch)_6_(49051596283).jpg",
+    "w": 2849,
+    "h": 2414,
+    "lic": "CC BY 2.0",
+    "art": "James St. John",
+    "desc": "Strombus gigas Linnaeus, 1758 - queen conch (apical view; ~9.2 centimeters across at its widest) This species is also known as Eustrombus gigas and Lobatus giga"
+   }
+  ]
+ },
+ "conchfritters-3": {
+  "q": "Arawak Cay Nassau",
+  "c": [
+   {
+    "f": "Arawak_Cay_2.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY 4.0",
+    "art": "LittleT889",
+    "desc": "Arawak Cay"
+   },
+   {
+    "f": "Arawak_Cay.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY 4.0",
+    "art": "LittleT889",
+    "desc": "Arawak Cay"
+   },
+   {
+    "f": "Bahamas_1988_(092)_New_Providence_Coral_World,_Nassau_(23473033666).jpg",
+    "w": 6368,
+    "h": 4140,
+    "lic": "CC BY-SA 2.0",
+    "art": "Rüdiger Stehn from Kiel, Deutschland",
+    "desc": "Blick vom Arawak Cay nach Silver Cay (auch Coral Island oder Crystal Cay genannt) mit dem Turm von Coral Island &lt;a href=\"https://de.wikipedia.org/wiki/Nassau"
+   },
+   {
+    "f": "Bahamas_1988_(089)_New_Providence_Coral_World,_Nassau_(22871087664).jpg",
+    "w": 6395,
+    "h": 4137,
+    "lic": "CC BY-SA 2.0",
+    "art": "Rüdiger Stehn from Kiel, Deutschland",
+    "desc": "Blick vom Cable Beach zur Arawak Cay und dahinter Silver Cay (auch Coral Island oder Crystal Cay genannt) mit der Turm von Coral World (später Crystal Cay Marin"
+   }
+  ]
+ },
+ "nanaimo-0": {
+  "q": "Nanaimo bar",
+  "c": [
+   {
+    "f": "Nanaimo_bar.JPG",
+    "w": 2592,
+    "h": 1952,
+    "lic": "CC BY 2.5",
+    "art": "Stephanie Spencer",
+    "desc": "Two nanaimo bars on a blue plate"
+   },
+   {
+    "f": "Nanaimo_bar_ingredients.png",
+    "w": 1485,
+    "h": 1856,
+    "lic": "CC BY-SA 4.0",
+    "art": "GeoO",
+    "desc": "Nanaimo bar ingredients. The visual was created on the basis of free images."
+   },
+   {
+    "f": "Nanaimo_Bars_-_flash.jpg",
+    "w": 1632,
+    "h": 1224,
+    "lic": "CC BY 2.0",
+    "art": "Sheri Terris",
+    "desc": "Nanaimo bars, with flash"
+   },
+   {
+    "f": "Nanaimo_Bar_close.jpg",
+    "w": 800,
+    "h": 800,
+    "lic": "CC BY 2.0",
+    "art": "Joy",
+    "desc": "Nanaimo Bar, closeup"
+   },
+   {
+    "f": "Nanaimo_bar_detail.jpg",
+    "w": 800,
+    "h": 800,
+    "lic": "CC BY 2.0",
+    "art": "Joy",
+    "desc": "Nanaimo bar detail."
+   },
+   {
+    "f": "Nanaimo_Bar,_unfinished.jpg",
+    "w": 2576,
+    "h": 1932,
+    "lic": "CC BY 2.0",
+    "art": "John Patrick Robichaud",
+    "desc": "Nanaimo Bar at Butler's Pantry, Toronto, Canada."
+   },
+   {
+    "f": "NanaimoS1370051.jpg",
+    "w": 2816,
+    "h": 1584,
+    "lic": "CC BY-SA 4.0",
+    "art": "Alex Lozupone",
+    "desc": "This picture was taken after cutting the bar from a larger tray, and before eating."
+   },
+   {
+    "f": "Nanaimo_Bars,_stacked.jpg",
+    "w": 3872,
+    "h": 2592,
+    "lic": "CC BY-SA 2.0",
+    "art": "Craig Dugas",
+    "desc": "Three nanaimo bars on a wood surface"
+   },
+   {
+    "f": "NanaimoS1370001.jpg",
+    "w": 2816,
+    "h": 1584,
+    "lic": "CC BY-SA 4.0",
+    "art": "Alex Lozupone",
+    "desc": "This tray had a few bars cut off to illustrate the inside."
+   },
+   {
+    "f": "Barres_nanaimo02.JPG",
+    "w": 3424,
+    "h": 2568,
+    "lic": "CC BY-SA 3.0",
+    "art": "Simon Villeneuve",
+    "desc": "Trois variétés de barres nainamo achetées sur Commercial Street, à Nanaimo."
+   },
+   {
+    "f": "Barres_nanaimo01.jpg",
+    "w": 2754,
+    "h": 2066,
+    "lic": "CC BY-SA 3.0",
+    "art": "Simon Villeneuve",
+    "desc": "Trois variétés de barres nainamo achetées sur Commercial Street, à Nanaimo."
+   },
+   {
+    "f": "CanadianCuisineSubset.png",
+    "w": 2000,
+    "h": 2828,
+    "lic": "CC BY-SA 3.0",
+    "art": "Schwartz_smoked_meat_montreal.JPG: chensiyuan Maple_syrup.jpg: Miguel Andrade Or",
+    "desc": "Montreal-style smoked meat, Maple syrup, Canadian back bacon, Butter tart, Nanaimo Bar, Poutine"
+   }
+  ]
+ },
+ "nanaimo-1": {
+  "q": "Nanaimo British Columbia harbour",
+  "c": [
+   {
+    "f": "Nanaimo_Harbour,_K_and_L_Docks_20240828_1.jpg",
+    "w": 7741,
+    "h": 5161,
+    "lic": "CC BY-SA 4.0",
+    "art": "DXR",
+    "desc": "Nanaimo Harbour, K and L Docks"
+   },
+   {
+    "f": "Nanaimo_Harbour,_D_and_E_Docks_20240828_1.jpg",
+    "w": 7737,
+    "h": 4836,
+    "lic": "CC BY-SA 4.0",
+    "art": "DXR",
+    "desc": "Nanaimo Harbour, D and E Docks"
+   },
+   {
+    "f": "Lighthouse_Bistro_&_Pub,_Nanaimo_Harbour,_north_view_20240828_2.jpg",
+    "w": 6784,
+    "h": 4846,
+    "lic": "CC BY-SA 4.0",
+    "art": "DXR",
+    "desc": "A north view of Lighthouse Bistro &amp; Pub, Nanaimo Harbour"
+   },
+   {
+    "f": "Lighthouse_Bistro_&_Pub,_Nanaimo_Harbour,_south_view_20240828_3.jpg",
+    "w": 4914,
+    "h": 6142,
+    "lic": "CC BY-SA 4.0",
+    "art": "DXR",
+    "desc": "A south view of Lighthouse Bistro &amp; Pub, Nanaimo Harbour"
+   },
+   {
+    "f": "Nanaimo_Harbour,_view_of_Harbourfront_Walkway_and_D_Dock_20240828_2.jpg",
+    "w": 7296,
+    "h": 4864,
+    "lic": "CC BY-SA 4.0",
+    "art": "DXR",
+    "desc": "Nanaimo Harbour, view of Harbourfront Walkway and D Dock"
+   },
+   {
+    "f": "Nanaimo_harbour_airport.jpg",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY-SA 3.0",
+    "art": "KenWalker kgw@lunar.ca",
+    "desc": "Nanaimo Harbour Water Airport, (IATA: ZNA, TC LID: CAC8), is located adjacent to Nanaimo, British Columbia, Canada."
+   },
+   {
+    "f": "View_of_Nanaimo_Harbor_showing_the_bastion_and_shipping_(HS85-10-18676).jpg",
+    "w": 2513,
+    "h": 1924,
+    "lic": "Public domain",
+    "art": "Howard King",
+    "desc": "View of Nanaimo Harbor showing the bastion and shipping."
+   },
+   {
+    "f": "Nanaimo_Skyline_2005.JPG",
+    "w": 2648,
+    "h": 1200,
+    "lic": "Public domain",
+    "art": "Braveheart",
+    "desc": "The skyline of Nanaimo, British Columbia. Mount Benson in the background."
+   },
+   {
+    "f": "Nanaimo_Harbour,_north_view_from_fishing_pier_20240828_1.jpg",
+    "w": 7505,
+    "h": 3753,
+    "lic": "CC BY-SA 4.0",
+    "art": "DXR",
+    "desc": "Nanaimo Harbour, north view from fishing pier"
+   },
+   {
+    "f": "Nanaimo_Harbour,_north_view_from_fishing_pier_20240828_2.jpg",
+    "w": 7932,
+    "h": 3966,
+    "lic": "CC BY-SA 4.0",
+    "art": "DXR",
+    "desc": "Nanaimo Harbour, north view from fishing pier"
+   },
+   {
+    "f": "Lighthouse_Bistro_&_Pub,_Nanaimo_Harbour,_west_view_20240828_1.jpg",
+    "w": 6173,
+    "h": 4938,
+    "lic": "CC BY-SA 4.0",
+    "art": "DXR",
+    "desc": "A west view of Lighthouse Bistro &amp; Pub, Nanaimo Harbour"
+   },
+   {
+    "f": "Nanaimo_Harbour,_view_of_F_and_E_Docks_20240828_1.jpg",
+    "w": 7690,
+    "h": 4806,
+    "lic": "CC BY-SA 4.0",
+    "art": "DXR",
+    "desc": "Nanaimo Harbour, view of F and E Docks"
+   }
+  ]
+ },
+ "nanaimo-2": {
+  "q": "Custard powder",
+  "c": [
+   {
+    "f": "Ad_for_Bird's_Custard_Powder_in_The_Sketch,_January_22,_1902.png",
+    "w": 958,
+    "h": 1349,
+    "lic": "Public domain",
+    "art": "",
+    "desc": "Ad for Bird's Custard Powder from The Sketch, Vol. XXXVII, No. 469, January 22, 1902, page X"
+   },
+   {
+    "f": "Cashewnut_poweder_custard_apple.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Patelaahil",
+    "desc": "Artificial custard apple sweet made with cashewnut powder and sugar syrup"
+   },
+   {
+    "f": "Cremacarsolina_z01.jpg",
+    "w": 800,
+    "h": 600,
+    "lic": "CC BY-SA 3.0",
+    "art": "zyance",
+    "desc": "Crema carsolina"
+   },
+   {
+    "f": "The_Sure_to_Rise_Cookery_Book_-_3rd_ed_-_p4b.png",
+    "w": 1517,
+    "h": 784,
+    "lic": "Public domain",
+    "art": "Thomas John Edmonds",
+    "desc": "The Sure to Rise Cookery Book - 3rd ed - p4b"
+   },
+   {
+    "f": "Packet,_food_product_(AM_2015.4.45-9).jpg",
+    "w": 3172,
+    "h": 3394,
+    "lic": "CC BY 4.0",
+    "art": "W. Gregg &amp; Company Limited",
+    "desc": "Greggs Instant Pudding - imitation vanilla rectangular cardboard package; unopened"
+   },
+   {
+    "f": "Packet,_food_product_(AM_2015.4.46-4).jpg",
+    "w": 3597,
+    "h": 1569,
+    "lic": "CC BY 4.0",
+    "art": "W. Gregg &amp; Company Limited",
+    "desc": "Greggs Instant Pudding - Imitation Raspberry rectangular cardboard package; unopened"
+   },
+   {
+    "f": "Birmingham_Market_Hall_interior_-_Scott_series_postcard_287.jpg",
+    "w": 1280,
+    "h": 807,
+    "lic": "Public domain",
+    "art": "AnonymousUnknown author",
+    "desc": "Birmingham Market Hall interior, on a postally unused \"Scott\" Series postcard, number 287. Note advertising for \"Birds Egg Powder\", and \"Bird's Custard Powder\"."
+   },
+   {
+    "f": "Packet,_food_product_(AM_2015.4.45-1).jpg",
+    "w": 2582,
+    "h": 2959,
+    "lic": "CC BY 4.0",
+    "art": "W. Gregg &amp; Company Limited",
+    "desc": "Greggs Instant Pudding - imitation vanilla rectangular cardboard package; unopened"
+   },
+   {
+    "f": "Packet,_food_product_(AM_2015.4.13-1).jpg",
+    "w": 2345,
+    "h": 2639,
+    "lic": "CC BY 4.0",
+    "art": "W. Gregg &amp; Company Limited",
+    "desc": "Gregg's Instant Pudding - Imitation Strawberry, 3 ozs rectangular cardboard package; unopened W.Gregg and Co. Ltd, 51 Forth St, Dunedin"
+   },
+   {
+    "f": "Packet,_food_product_(AM_2015.4.46-6).jpg",
+    "w": 1824,
+    "h": 4104,
+    "lic": "CC BY 4.0",
+    "art": "W. Gregg &amp; Company Limited",
+    "desc": "Greggs Instant Pudding - Imitation Raspberry rectangular cardboard package; unopened"
+   },
+   {
+    "f": "Packet,_food_product_(AM_2015.4.13-8).jpg",
+    "w": 2376,
+    "h": 2740,
+    "lic": "CC BY 4.0",
+    "art": "W. Gregg &amp; Company Limited",
+    "desc": "Gregg's Instant Pudding - Imitation Strawberry, 3 ozs rectangular cardboard package; unopened W.Gregg and Co. Ltd, 51 Forth St, Dunedin"
+   },
+   {
+    "f": "Birmingham_Market_Hall_interior_-_City_Series_postcard.jpg",
+    "w": 1479,
+    "h": 945,
+    "lic": "Public domain",
+    "art": "AnonymousUnknown author",
+    "desc": "Birmingham Market Hall interior - City Series postcard, ref. S.H.4469. Postally unused. Note adverts for \"Bird's Custard Powder\" and \"Bird's Lemonade\"."
+   }
+  ]
+ },
+ "nanaimo-3": {
+  "q": "Christmas cookies tray",
+  "c": [
+   {
+    "f": "Seven_sorts_of_cookies_green.png",
+    "w": 1604,
+    "h": 1600,
+    "lic": "CC BY-SA 4.0",
+    "art": "WhatamIdoing",
+    "desc": "Tray of Christmas cookies. Clockwise from center top: piped cookies (King Arthur Baking); sprinkle cookies; lemon Moravian cookies; holly-themed sugar cookies ("
+   },
+   {
+    "f": "Baked_sugar_cookies_on_tray_and_wire_rack.jpg",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 2.0",
+    "art": "YoAmes",
+    "desc": "Sugar cookies, baked"
+   },
+   {
+    "f": "Seven_sorts_of_cookies_red.png",
+    "w": 1602,
+    "h": 1602,
+    "lic": "CC BY-SA 4.0",
+    "art": "WhatamIdoing",
+    "desc": "Tray of Christmas cookies. Clockwise from center top: piped cookies (King Arthur Baking); sprinkle cookies; holly-themed sugar cookies (Washington Post); cut-ou"
+   },
+   {
+    "f": "Holiday_Cookie_Tray.jpg",
+    "w": 1156,
+    "h": 1600,
+    "lic": "CC BY-SA 3.0",
+    "art": "Gandydancer",
+    "desc": "Holiday cookie tray"
+   },
+   {
+    "f": "071221_cookies.JPG",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC BY-SA 3.0",
+    "art": "Luisfi",
+    "desc": "cookies: oatmeal and corn flakes, peanut butter and chocolate chip, and almond"
+   },
+   {
+    "f": "URInterfaithChapelRiverLevelRoomAfterChristmasEve2018MassCookies.jpg",
+    "w": 3036,
+    "h": 4048,
+    "lic": "CC BY-SA 4.0",
+    "art": "DanielPenfield",
+    "desc": "on the River Campus of the en:University of Rochester"
+   },
+   {
+    "f": "Cukroví_perníčky_Vánoce_2013.JPG",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 3.0",
+    "art": "autor fotografie: Marek Blahuš výtvarné zpracování perníčků: Jana Blahušová",
+    "desc": "Christmas gingerbread cookies decorated with royal icing (Czech Republic, 2013)"
+   },
+   {
+    "f": "DIY_Etagere.jpg",
+    "w": 2105,
+    "h": 1183,
+    "lic": "CC BY-SA 3.0",
+    "art": "Mirjam Schleider",
+    "desc": "Deko-Idee zu Weihnachten: Etagere für Weihnachtsgebäck"
+   },
+   {
+    "f": "Joulutorttuja_1_IMG_2131_C.JPG",
+    "w": 4098,
+    "h": 2732,
+    "lic": "CC BY-SA 3.0",
+    "art": "Anneli Salo",
+    "desc": "Baking Finnish Christmas pastries filled with prune marmalade."
+   },
+   {
+    "f": "Sandburg_Home_kitchen_at_Christmas_(8b3aeabe-6d13-4cd6-81fd-9b55059375b7).jpg",
+    "w": 3667,
+    "h": 2479,
+    "lic": "Public domain",
+    "art": "NPS Photo",
+    "desc": "Image of stove top with tray full of gingerbread and cookies. A table sits next to it with another cookie tray and tin, and a mixer. Counters and table tops in "
+   },
+   {
+    "f": "Дерев’яна_різьблена_форма_для_медяника_з_Вифлеємською_зіркою.jpg",
+    "w": 3845,
+    "h": 2344,
+    "lic": "CC BY 4.0",
+    "art": "Berser25",
+    "desc": "A wooden mold for medianyky (gingerbread) with a carving of Christmas Star"
+   },
+   {
+    "f": "Дерев’яна_форма_для_медяника_з_різьбленням_вершника.jpg",
+    "w": 3372,
+    "h": 2508,
+    "lic": "CC BY 4.0",
+    "art": "Berser25",
+    "desc": "A wooden mold for medianyky (gingerbread) with a carving of a horseman"
+   }
+  ]
+ },
+ "lupulu-0": {
+  "q": "Lu pulu Tonga",
+  "c": []
+ },
+ "lupulu-1": {
+  "q": "Nuku'alofa",
+  "c": [
+   {
+    "f": "Royal_Palace,_Nuku'alofa,_Nov_18.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Uhooep",
+    "desc": "Royal Palace, Nuku'alofa, Tonga"
+   },
+   {
+    "f": "Nuku'alofa_satellite_view.png",
+    "w": 5595,
+    "h": 3478,
+    "lic": "CC BY-SA 4.0",
+    "art": "Landsat 8 and UGS (NASA) - derivative work: Skimel",
+    "desc": "Satellite view of Nuku'alofa, capital of Tonga on Tongatapu island."
+   },
+   {
+    "f": "Nuku'alofa_Skyline.JPG",
+    "w": 2788,
+    "h": 1764,
+    "lic": "CC BY-SA 4.0",
+    "art": "Haanofonua",
+    "desc": "Nuku'alofa Skyline."
+   },
+   {
+    "f": "JS_Kirisame（DD-104）_anchored_at_Nuku'alofa_Port,_Kingdom_of_Tonga.jpg",
+    "w": 1200,
+    "h": 900,
+    "lic": "CC BY 4.0",
+    "art": "https://www.mod.go.jp/msdf/index.html 海上自衛隊",
+    "desc": "トンガ王国ヌクアロファ港に寄港中の護衛艦「きりさめ」"
+   },
+   {
+    "f": "The_Scence_In_And_Around_Nuku'alofa_=_ヌクアロファの風景_(36554961182).jpg",
+    "w": 4416,
+    "h": 3072,
+    "lic": "CC BY 2.0",
+    "art": "JIRCAS Library from Tsukuba, Japan",
+    "desc": "JIRCAS Photo Archive &lt;a href=\"https://www.jircas.go.jp/ja/database/photoarchive\" rel=\"nofollow\"&gt;www.jircas.go.jp/ja/database/photoarchive&lt;/a&gt; Author"
+   },
+   {
+    "f": "The_Scence_In_And_Around_Nuku'alofa_=_ヌクアロファの風景_(36585559101).jpg",
+    "w": 4416,
+    "h": 3072,
+    "lic": "CC BY 2.0",
+    "art": "JIRCAS Library from Tsukuba, Japan",
+    "desc": "JIRCAS Photo Archive &lt;a href=\"https://www.jircas.go.jp/ja/database/photoarchive\" rel=\"nofollow\"&gt;www.jircas.go.jp/ja/database/photoarchive&lt;/a&gt; Author"
+   },
+   {
+    "f": "The_Scence_In_And_Around_Nuku'alofa_=_ヌクアロファの風景_(36585558211).jpg",
+    "w": 4416,
+    "h": 3072,
+    "lic": "CC BY 2.0",
+    "art": "JIRCAS Library from Tsukuba, Japan",
+    "desc": "JIRCAS Photo Archive &lt;a href=\"https://www.jircas.go.jp/ja/database/photoarchive\" rel=\"nofollow\"&gt;www.jircas.go.jp/ja/database/photoarchive&lt;/a&gt; Author"
+   },
+   {
+    "f": "Main_Street_Nuku'alofa_-_panoramio.jpg",
+    "w": 2816,
+    "h": 2112,
+    "lic": "CC BY 3.0",
+    "art": "Peter Gill / UK",
+    "desc": "Main Street Nuku'alofa"
+   },
+   {
+    "f": "Downtown_Nuku'alofa.jpg",
+    "w": 2080,
+    "h": 1544,
+    "lic": "Public domain",
+    "art": "Pilgrim81",
+    "desc": "Downtown Nuku'alofa"
+   },
+   {
+    "f": "JS_Kirisame（DD-104）calling_at_Nuku'alofa_Port,_Kingdom_of_Tonga_(View_from_directly_above).jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY 4.0",
+    "art": "https://www.mod.go.jp/msdf/index.html 海上自衛隊",
+    "desc": "トンガ王国ヌクアロファ港に寄港中の護衛艦「きりさめ」（真上から見た様子）"
+   },
+   {
+    "f": "Tongan_Islands._Nukualofa_Nuku'alofa._King's_chapel_from_hill_behind._1911,_PH-NEG-2862_001.jpg",
+    "w": 7836,
+    "h": 5648,
+    "lic": "Public domain",
+    "art": "Henry Winkelmann",
+    "desc": "Photograph depicts a chapel, slightly elevated on a hill. The photograph is shot through a dense treeline, and the chapel is slightly obscured by a tree on the "
+   },
+   {
+    "f": "Tongan_Islands._Nukualofa_Nuku'alofa._King's_chapel_from_hill_behind._1911,_PH-NEG-2862_001_(cropped).jpg",
+    "w": 6269,
+    "h": 4518,
+    "lic": "Public domain",
+    "art": "Henry Winkelmann",
+    "desc": "Photograph depicts a chapel, slightly elevated on a hill. The photograph is shot through a dense treeline, and the chapel is slightly obscured by a tree on the "
+   }
+  ]
+ },
+ "lupulu-2": {
+  "q": "Taro leaves",
+  "c": [
+   {
+    "f": "Taro_leaf_underside,_backlit_by_sun_-_edit.jpg",
+    "w": 3072,
+    "h": 2238,
+    "lic": "CC BY-SA 3.0",
+    "art": "Taro_leaf_underside,_backlit_by_sun.jpg: Avenue Derivative work: Avenue (talk)",
+    "desc": "Underside of taro leaf (Colocasia esculenta), backlit by direct sunlight. Growing in a backyard in Auckland, New Zealand."
+   },
+   {
+    "f": "Stems_of_taro_leaves_ready_for_sale.jpg",
+    "w": 1872,
+    "h": 4160,
+    "lic": "CC BY-SA 4.0",
+    "art": "Chiring chandan",
+    "desc": "Stems of taro leaves ready for sale in Barpeta"
+   },
+   {
+    "f": "Water_in_taro_leaves_04.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nafiz6167",
+    "desc": "Water in taro leaves"
+   },
+   {
+    "f": "Water_in_taro_leaves_05.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nafiz6167",
+    "desc": "Water in taro leaves"
+   },
+   {
+    "f": "Water_in_taro_leaves_01.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nafiz6167",
+    "desc": "Water in taro leaves"
+   },
+   {
+    "f": "Water_in_taro_leaves_03.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nafiz6167",
+    "desc": "Water in taro leaves"
+   },
+   {
+    "f": "Water_in_taro_leaves_02.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nafiz6167",
+    "desc": "Water in taro leaves"
+   },
+   {
+    "f": "Tanaman_Daun_Talas_(Taro_Leaves).jpg",
+    "w": 2296,
+    "h": 2945,
+    "lic": "CC0",
+    "art": "Maknun Kafa",
+    "desc": "Taro leaves are rich in vitamins and minerals, a source of antioxidants for your health."
+   },
+   {
+    "f": "Taro_leaves.jpg",
+    "w": 2183,
+    "h": 4096,
+    "lic": "CC BY-SA 4.0",
+    "art": "Prathvi Acharya",
+    "desc": "Aids Digestive Health: Due to their high dietary fiber content, cooked taro leaves support a healthy gut microbiome, assist in maintaining regular bowel movemen"
+   },
+   {
+    "f": "Pathrado_(Steamed_Taro_leaves).jpg",
+    "w": 681,
+    "h": 1024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Radhikamprabhu82",
+    "desc": "Patrado is a Konkani &amp; Malvani dish from the konkan region. It’s made with Taro leaves stuffed with a coarse paste made of rice, lentils and spices. Patrado"
+   },
+   {
+    "f": "Giant_taro_(Alocasia_macrorhizos)_Philippines.jpg",
+    "w": 6936,
+    "h": 9248,
+    "lic": "CC BY-SA 4.0",
+    "art": "Daramlagon",
+    "desc": "Giant taro plant found in the Philippines."
+   },
+   {
+    "f": "Ghanaian_pepper_and_taro_leaves_(masterclass_dish).jpg",
+    "w": 1200,
+    "h": 1600,
+    "lic": "CC BY 2.0",
+    "art": "Annie Mole",
+    "desc": "Ghanaian pepper and taro leaves (Ghanaian masterclass dish)."
+   }
+  ]
+ },
+ "lupulu-3": {
+  "q": "Umu Tonga",
+  "c": [
+   {
+    "f": "Earth_oven_on_'Eua_island,_Tonga.jpg",
+    "w": 4066,
+    "h": 2689,
+    "lic": "CC BY 2.0",
+    "art": "JIRCAS Library",
+    "desc": "Traditional earth oven on 'Eua island, Tonga. JIRCAS Photo Archive (www.jircas.go.jp/ja/database/photoarchive) Author: Miyasige Tosikazu"
+   },
+   {
+    "f": "Fai_umu_puaka.JPG",
+    "w": 2816,
+    "h": 2112,
+    "lic": "CC BY-SA 4.0",
+    "art": "LOTOLIKU",
+    "desc": "puaka kau hamolua"
+   },
+   {
+    "f": "Fai_umu_puaka_(cropped).JPG",
+    "w": 862,
+    "h": 714,
+    "lic": "CC BY-SA 4.0",
+    "art": "LOTOLIKU",
+    "desc": "puaka kau hamolua"
+   },
+   {
+    "f": "The_Scenes_In_'eua_Island_=_エウア島の風景_(35889830094).jpg",
+    "w": 4416,
+    "h": 3072,
+    "lic": "CC BY 2.0",
+    "art": "JIRCAS Library from Tsukuba, Japan",
+    "desc": "JIRCAS Photo Archive &lt;a href=\"https://www.jircas.go.jp/ja/database/photoarchive\" rel=\"nofollow\"&gt;www.jircas.go.jp/ja/database/photoarchive&lt;/a&gt; Author"
+   },
+   {
+    "f": "The_Scenes_In_'eua_Island_=_エウア島の風景_(36724557415).jpg",
+    "w": 3072,
+    "h": 4416,
+    "lic": "CC BY 2.0",
+    "art": "JIRCAS Library from Tsukuba, Japan",
+    "desc": "JIRCAS Photo Archive &lt;a href=\"https://www.jircas.go.jp/ja/database/photoarchive\" rel=\"nofollow\"&gt;www.jircas.go.jp/ja/database/photoarchive&lt;/a&gt; Author"
+   },
+   {
+    "f": "The_Scenes_In_'eua_Island_=_エウア島の風景_(35889829784).jpg",
+    "w": 4416,
+    "h": 3072,
+    "lic": "CC BY 2.0",
+    "art": "JIRCAS Library from Tsukuba, Japan",
+    "desc": "JIRCAS Photo Archive &lt;a href=\"https://www.jircas.go.jp/ja/database/photoarchive\" rel=\"nofollow\"&gt;www.jircas.go.jp/ja/database/photoarchive&lt;/a&gt; Author"
+   },
+   {
+    "f": "The_Scenes_In_'eua_Island_=_エウア島の風景_(36554953182).jpg",
+    "w": 4416,
+    "h": 3072,
+    "lic": "CC BY 2.0",
+    "art": "JIRCAS Library from Tsukuba, Japan",
+    "desc": "JIRCAS Photo Archive &lt;a href=\"https://www.jircas.go.jp/ja/database/photoarchive\" rel=\"nofollow\"&gt;www.jircas.go.jp/ja/database/photoarchive&lt;/a&gt; Author"
+   },
+   {
+    "f": "The_Scenes_In_'eua_Island_=_エウア島の風景_(35889830524).jpg",
+    "w": 3072,
+    "h": 4416,
+    "lic": "CC BY 2.0",
+    "art": "JIRCAS Library from Tsukuba, Japan",
+    "desc": "JIRCAS Photo Archive &lt;a href=\"https://www.jircas.go.jp/ja/database/photoarchive\" rel=\"nofollow\"&gt;www.jircas.go.jp/ja/database/photoarchive&lt;/a&gt; Author"
+   },
+   {
+    "f": "Insaka.jpg",
+    "w": 4160,
+    "h": 3120,
+    "lic": "CC BY-SA 4.0",
+    "art": "Melissa M Haketa",
+    "desc": "Ụmụ nwoke na-akparịta banyere inwe ehi"
+   }
+  ]
+ },
+ "souvla-0": {
+  "q": "Souvla Cyprus",
+  "c": [
+   {
+    "f": "Souvla.jpg",
+    "w": 3872,
+    "h": 2592,
+    "lic": "CC BY 2.0",
+    "art": "George Groutas from Idalion, Cyprus",
+    "desc": "souvla after"
+   },
+   {
+    "f": "Spit-Roasted_Lamb_Heads_(Arnisia_Kefalakia_sti_Souvla).jpg",
+    "w": 1218,
+    "h": 914,
+    "lic": "CC BY-SA 4.0",
+    "art": "Tsatsos",
+    "desc": "A classic Greek rotisserie specialty featuring whole lamb heads slow-roasted over open coals until crispy and caramelized on the outside. Prized in traditional "
+   },
+   {
+    "f": "Easter_Feast_Souvla.jpg",
+    "w": 3872,
+    "h": 2592,
+    "lic": "CC BY 2.0",
+    "art": "Jorge-11",
+    "desc": "Easter Feast Souvla (Souvlaki)"
+   },
+   {
+    "f": "PA013341.JPG",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 4.0",
+    "art": "Silvio Huinchulef",
+    "desc": "Souvla - Greek or Cypriot grill to roast skewers of lamb, kid or chicken (souvlaki)"
+   }
+  ]
+ },
+ "souvla-1": {
+  "q": "Nicosia old town",
+  "c": [
+   {
+    "f": "Nicosia_old_town_walled_historic_city_Nicosia_Republic_of_Cyprus.jpg",
+    "w": 768,
+    "h": 1024,
+    "lic": "CC BY-SA 3.0",
+    "art": "London2012Cyprus",
+    "desc": "Nicosia old town walled historic city Nicosia Republic of Cyprus"
+   },
+   {
+    "f": "Buildings_Sutsu_Street_old_town_Nicosia_Republic_of_Cyprus.jpg",
+    "w": 900,
+    "h": 675,
+    "lic": "CC BY-SA 3.0",
+    "art": "Nicosia0p2",
+    "desc": "Buildings Sutsu Street old town Nicosia Republic of Cyprus"
+   },
+   {
+    "f": "Nicosia_Skyline_from_old_town.jpg",
+    "w": 4320,
+    "h": 3240,
+    "lic": "CC BY-SA 3.0",
+    "art": "Gab Pavlides",
+    "desc": "Skyline with Tower 25 from the old city"
+   },
+   {
+    "f": "Nikosia_old_town.jpg",
+    "w": 2038,
+    "h": 3058,
+    "lic": "CC0",
+    "art": "Alehladutska",
+    "desc": "Nikosia (Lefkosia) old town, street view"
+   },
+   {
+    "f": "Onasagorou_Street_Nicosia_old_town_Republic_of_Cyprus.jpg",
+    "w": 768,
+    "h": 1024,
+    "lic": "CC BY-SA 3.0",
+    "art": "London2012Cyprus",
+    "desc": "Onasagorou Street Nicosia old town Republic of Cyprus"
+   },
+   {
+    "f": "Skyscrapers_Nicosia_Republic_of_Cyprus_from_the_old_town.jpg",
+    "w": 776,
+    "h": 900,
+    "lic": "CC BY-SA 3.0",
+    "art": "UnderConstructionNicosia",
+    "desc": "Skyscrapers Nicosia Republic of Cyprus from the old town"
+   },
+   {
+    "f": "Izgled-Old_Door_Nicosia-1.jpg",
+    "w": 1536,
+    "h": 2048,
+    "lic": "CC BY-SA 4.0",
+    "art": "Молли",
+    "desc": "A door of old building within the bounds of the old town of Nicosia, Cyprus"
+   },
+   {
+    "f": "Izgled-Old_House_Nicosia-13.jpg",
+    "w": 1536,
+    "h": 2048,
+    "lic": "CC BY-SA 4.0",
+    "art": "Молли",
+    "desc": "Old building within the bounds of the old town of Nicosia, Cyprus"
+   },
+   {
+    "f": "Izgled-Old_House_Nicosia-6.jpg",
+    "w": 2033,
+    "h": 1525,
+    "lic": "CC BY-SA 4.0",
+    "art": "Молли",
+    "desc": "Old building within the bounds of the old town of Nicosia, Cyprus"
+   },
+   {
+    "f": "Izgled-Old_House_Nicosia-8.jpg",
+    "w": 1525,
+    "h": 2033,
+    "lic": "CC BY-SA 4.0",
+    "art": "Молли",
+    "desc": "Old building within the bounds of the old town of Nicosia, Cyprus"
+   },
+   {
+    "f": "Izgled-Old_House_Nicosia-9.jpg",
+    "w": 1536,
+    "h": 2048,
+    "lic": "CC BY-SA 4.0",
+    "art": "Молли",
+    "desc": "Old building within the bounds of the old town of Nicosia, Cyprus"
+   },
+   {
+    "f": "Izgled-Old_House_Nicosia-4.jpg",
+    "w": 1536,
+    "h": 2048,
+    "lic": "CC BY-SA 4.0",
+    "art": "Молли",
+    "desc": "Old building within the bounds of the old town of Nicosia, Cyprus"
+   }
+  ]
+ },
+ "souvla-2": {
+  "q": "Cyprus foukou grill",
+  "c": []
+ },
+ "souvla-3": {
+  "q": "Troodos village Cyprus",
+  "c": [
+   {
+    "f": "Replantation_of_old_mines_in_Amiantos_village_in_Troodos_Republic_of_Cyprus.jpg",
+    "w": 2162,
+    "h": 1554,
+    "lic": "CC BY-SA 3.0",
+    "art": "TroodosMountains",
+    "desc": "When the Amiantos asbestos mine closed the enormous workings were left as a blot on the landscape of the Troödos Mountains. There is now a habitat restoration p"
+   },
+   {
+    "f": "Commandaria_St._Nicholas.jpg",
+    "w": 600,
+    "h": 600,
+    "lic": "CC BY 2.0",
+    "art": "Greencolander",
+    "desc": "Commandaria St. Nicholas"
+   },
+   {
+    "f": "Cyprus._Troodos_Mountains-1977_(8434405027).jpg",
+    "w": 4029,
+    "h": 5765,
+    "lic": "CC BY-SA 2.0",
+    "art": "Brian Harrington Spier from Shanghai, China",
+    "desc": "Village houses on the uphill road to Troodos."
+   },
+   {
+    "f": "Road_parallel_to_Amiantos_village_towards_Troodos_Mountains_Republic_of_Cyprus.jpg",
+    "w": 2048,
+    "h": 2687,
+    "lic": "CC BY-SA 3.0",
+    "art": "TroodosMountains",
+    "desc": "Road parallel to Amiantos village, Troodos Mountains in west-central Cyprus."
+   },
+   {
+    "f": "04_Cyprus_landscape_-_Pedoulas_or_Pedhoulas_village_in_Cyprus_-_countryside_landscape_-_Zypern_Landschaft.jpg",
+    "w": 3012,
+    "h": 2008,
+    "lic": "CC BY 3.0",
+    "art": "Marek Ślusarczyk (Tupungato) Photo portfolio",
+    "desc": "Cyprus landscape - Pedoulas or Pedhoulas village in Cyprus. Rural landscape in Cyprus with Troodos Mountains mountain layers in background."
+   },
+   {
+    "f": "Troodos_Mountain_range_in_Lythrodontas_Cyprus.JPG",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY-SA 3.0",
+    "art": "Andreas2009",
+    "desc": "Troodos National Forest Park near Lythrodontas-Mathiatis villages - in the Troodos Mountains of west-central Cyprus. Mediterranean forests, woodlands, and scrub"
+   },
+   {
+    "f": "Cyprus._Lania_village-_1977_(8434460677).jpg",
+    "w": 6003,
+    "h": 3491,
+    "lic": "CC BY-SA 2.0",
+    "art": "Brian Harrington Spier from Shanghai, China",
+    "desc": "Lania is about 25 kilometres (16 mi) north of Lemesos (Limassol) on the road to the Troodos Mountains, and with an altitude of 575 metres (1,886 ft) from sea le"
+   },
+   {
+    "f": "Iglesia_del_Arcángel_Miguel,_Pedoulas,_Chipre,_2021-12-13,_DD_08-10_HDR.jpg",
+    "w": 6491,
+    "h": 3801,
+    "lic": "CC BY-SA 4.0",
+    "art": "Diego Delso",
+    "desc": "Church of Archangel Michael, Pedhoulas, Cyprus. Pedoulas, a small village with about 100 inhabitants, is known for its 12 churches, varying from a 15th-century "
+   },
+   {
+    "f": "Peristerona_village_and_river_in_the_Republic_of_Cyprus.jpg",
+    "w": 2150,
+    "h": 1198,
+    "lic": "CC BY-SA 3.0",
+    "art": "TroodosMountains",
+    "desc": "In Peristerona Greek and Turkish Cypirots were living peacefully and this can be shown by a mosque next to an orthodox church in the center of the village."
+   },
+   {
+    "f": "Kakopetria_village_and_Troodos_Mountains_in_the_background_Republic_of_Cyprus.jpg",
+    "w": 1725,
+    "h": 1498,
+    "lic": "CC BY-SA 3.0",
+    "art": "Petros3",
+    "desc": "View of Kakopetria village and Troodos Mountains in the background - Republic of Cyprus."
+   },
+   {
+    "f": "Commandaria_Mylos.jpg",
+    "w": 1000,
+    "h": 1237,
+    "lic": "Public domain",
+    "art": "Unknown early 1900s",
+    "desc": "Commandaria Mylos"
+   },
+   {
+    "f": "Commandaria_Saint_Barnabas.jpg",
+    "w": 1000,
+    "h": 730,
+    "lic": "Public domain",
+    "art": "Unknown 1930s",
+    "desc": "Commandaria Saint Barnabas"
    }
   ]
  }
