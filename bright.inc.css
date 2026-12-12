@@ -118,3 +118,15 @@ header.hero{padding-bottom:4px}.hero p.lead{margin-bottom:0}#area{padding-top:28
 .snew b{display:block;font-size:13px;line-height:1.35}.snew small{color:var(--mute);font-size:11.5px}
 .snew a:hover b{color:var(--red)}
 }
+@media(min-width:1680px){
+:root{--sw:min(270px,calc((100vw - 1240px)/2 - 34px))}
+.side-col{width:var(--sw)}
+#sidel{left:calc((100vw - 1240px)/2 - var(--sw) - 18px)}
+#sider{right:calc((100vw - 1240px)/2 - var(--sw) - 18px)}
+.lay.nolside{grid-template-columns:1fr}
+#sideTabs aside.side{position:static;padding:0;border:0;background:none;box-shadow:none;max-height:none;overflow:visible}
+#sideTabs .tabs>p,#sideTabs .tabs>.ttl{display:none}
+#sideTabs .nv{font-size:13.5px;padding:6px 6px;min-height:0}
+#sideTabs .nv img,#sideTabs .nv .ic{width:28px;height:28px}
+}
+@media(min-width:1680px){#sideTabs .nv[aria-pressed=true] small{background:rgba(255,255,255,.18);color:#fff;border-color:transparent}}
