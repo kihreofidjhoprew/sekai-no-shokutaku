@@ -48,7 +48,7 @@ ${jsonld(ld)}
 @media(max-width:700px){.xhero .in{grid-template-columns:1fr}.xhero .pics{grid-template-columns:repeat(4,1fr)}}
 </style>
 </head><body>
-<header><div class="wrap"><a class="logo" href="index.html">${SITE}</a><nav><a href="list.html">料理一覧</a><a href="features.html">特集</a><a href="glossary.html">食材・スパイス辞典</a><a href="christmas.html">クリスマス特集</a><a href="newyear.html">正月料理</a></nav></div></header>
+<header><div class="wrap"><a class="logo" href="index.html">${SITE}</a><nav><a href="list.html">料理一覧</a><a href="features.html">特集</a><a href="glossary.html">食材・スパイス辞典</a></nav></div></header>
 <main class="wrap">
 <p class="crumb" style="font-size:13px;margin:14px 0"><a href="index.html">${SITE}</a> › <a href="features.html">特集</a> › 世界の正月料理</p>
 <section class="xhero"><div class="in"><div><span class="kick">年末年始の特集</span><h1>世界の正月料理</h1>
