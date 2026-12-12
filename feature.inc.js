@@ -53,7 +53,7 @@ fx.addEventListener('focusin',()=>paused=true);fx.addEventListener('focusout',()
 track.addEventListener('touchstart',()=>{paused=true},{passive:true});track.addEventListener('touchend',()=>{setTimeout(()=>paused=false,4000)},{passive:true});
 addEventListener('resize',()=>go(cur,false));
 if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(()=>{if(document.hidden)return;[...track.children].forEach((el,i)=>{const s=S[i];if(!s||!s.alt)return;const im=el.querySelectorAll('.fp img');const n=im.length;let c=[...im].findIndex(x=>x.classList.contains('on'));im[c].classList.remove('on');c=(c+1)%n;im[c].classList.add('on');const cap=el.querySelector('.fcap');if(cap)cap.innerHTML=s.alt[c].n+'<small>'+s.alt[c].c+'</small>'})},4000);
-requestAnimationFrame(()=>go(0,false));
+requestAnimationFrame(()=>go(Math.min(1,S.length-1),false));
 if(!matchMedia('(prefers-reduced-motion:reduce)').matches)tick();
 }
 }
