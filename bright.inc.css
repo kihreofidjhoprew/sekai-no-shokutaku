@@ -130,3 +130,4 @@ header.hero{padding-bottom:4px}.hero p.lead{margin-bottom:0}#area{padding-top:28
 #sideTabs .nv img,#sideTabs .nv .ic{width:28px;height:28px}
 }
 @media(min-width:1680px){#sideTabs .nv[aria-pressed=true] small{background:rgba(255,255,255,.18);color:#fff;border-color:transparent}}
+.side-col{scrollbar-width:none;-ms-overflow-style:none}.side-col::-webkit-scrollbar{display:none;width:0;height:0}
