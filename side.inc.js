@@ -14,7 +14,7 @@ const ban=(h,id,t)=>`<a class="sban" href="${h}"><img src="img/${id}.jpg" alt=""
 R.innerHTML=`${XM?ban('christmas.html','stollen','世界のクリスマス料理'):''}${NY?ban('newyear.html','osechi','世界の正月料理'):''}
 <p class="sh2">新着の料理</p><ul class="snew">${newest.map(d=>`<li><a href="dishes/${d.id}.html"><img src="img/${d.id}.jpg" alt="" width="56" height="56" loading="lazy"><span><b>${d.n}</b><small>${d.c}</small></span></a></li>`).join('')}</ul>
 <p class="sh2">今日の一皿</p><ul class="snew">${(()=>{const d=D[Math.floor(Date.now()/864e5)%D.length];return `<li><a href="dishes/${d.id}.html"><img src="img/${d.id}.jpg" alt="" width="56" height="56" loading="lazy"><span><b>${d.n}</b><small>${d.c}</small></span></a></li>`})()}</ul>`;
-document.body.append(L,R);
+const RL=document.createElement('div');RL.className='side-rail';RL.id='raill';const RR=document.createElement('div');RR.className='side-rail';RR.id='railr';RL.append(L);RR.append(R);document.body.append(RL,RR);
 const aside=document.querySelector('#list .lay > aside.side'),lay=aside&&aside.parentNode,slot=document.getElementById('sideTabs');
 const mq=matchMedia('(min-width:1680px)');
 const moveTabs=()=>{if(!aside)return;if(mq.matches){if(aside.parentNode!==slot){slot.append(aside);lay.classList.add('nolside')}}else if(aside.parentNode!==lay){lay.prepend(aside);lay.classList.remove('nolside')}};
@@ -22,7 +22,14 @@ mq.addEventListener('change',moveTabs);moveTabs();
 const tb=document.getElementById('tabs');
 if(tb)tb.addEventListener('click',e=>{if(!mq.matches||!e.target.closest('.nv'))return;const l=document.getElementById('list');if(l.getBoundingClientRect().top>innerHeight*.5||l.getBoundingClientRect().bottom<0)setTimeout(()=>l.scrollIntoView({behavior:'smooth'}),50)});
 const fx=document.getElementById('fx');
-const place=()=>{const top=fx?Math.max(16,fx.getBoundingClientRect().bottom+16):16;L.style.top=R.style.top=top+'px';L.style.maxHeight=R.style.maxHeight=(innerHeight-top-16)+'px'};
-let tk=false;addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(()=>{place();tk=false})}},{passive:true});
-addEventListener('resize',place);place();
+const place=()=>{
+ const y0=fx?fx.getBoundingClientRect().bottom+scrollY+16:16;
+ const ft=document.querySelector('footer');const y1=(ft?ft.getBoundingClientRect().top+scrollY:document.documentElement.scrollHeight)-16;
+ for(const [rail,col] of [[RL,L],[RR,R]]){rail.style.top=y0+'px';rail.style.height=Math.max(0,y1-y0)+'px';
+  // 画面より高いときは、下端が見えるところで止まる(内側ではスクロールしない)
+  col.style.top=Math.min(16,innerHeight-col.offsetHeight-16)+'px'}
+};
+addEventListener('resize',place);
+if(window.ResizeObserver){const ro=new ResizeObserver(()=>place());ro.observe(document.body);ro.observe(L);ro.observe(R)}
+place();
 },0);

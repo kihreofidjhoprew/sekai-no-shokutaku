@@ -131,3 +131,11 @@ header.hero{padding-bottom:4px}.hero p.lead{margin-bottom:0}#area{padding-top:28
 }
 @media(min-width:1680px){#sideTabs .nv[aria-pressed=true] small{background:rgba(255,255,255,.18);color:#fff;border-color:transparent}}
 .side-col{scrollbar-width:none;-ms-overflow-style:none}.side-col::-webkit-scrollbar{display:none;width:0;height:0}
+/* 左右メニュー:ページと一緒に流れ、画面に収まらない分は下端で止まる(内側スクロールなし) */
+.side-rail{display:none}
+@media(min-width:1680px){
+.side-rail{display:block;position:absolute;width:var(--sw);z-index:4}
+#raill{left:calc((100vw - 1240px)/2 - var(--sw) - 18px)}
+#railr{right:calc((100vw - 1240px)/2 - var(--sw) - 18px)}
+.side-rail .side-col{position:sticky;left:auto!important;right:auto!important;width:100%;max-height:none!important;overflow:visible}
+}
