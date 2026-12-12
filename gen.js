@@ -1,3 +1,4 @@
+global.SV=Date.now().toString(36);
 // 静的サイト生成: node gen.js <出力先> [BASE_URL]
 const fs=require('fs'),path=require('path');
 const OUT=process.argv[2]||'out', BASE=(process.argv[3]||'').replace(/\/$/,'');
@@ -111,7 +112,7 @@ D.forEach((d,i)=>{
     {'@type':'ListItem',position:2,name:REG[d.r][0],...(BASE?{item:abs('#list')}:{})},
     {'@type':'ListItem',position:3,name:d.n}]};
   const html=`${head(title,desc,url,img)}
-<link rel="stylesheet" href="dish.css">
+<link rel="stylesheet" href="dish.css?v=${SV}">
 ${jsonld(ld)}
 ${jsonld(crumbs)}
 </head>
@@ -161,7 +162,7 @@ document.querySelectorAll('.sh-ig').forEach(b=>b.addEventListener('click',async 
   catch(e){prompt('このリンクをコピーして、インスタに貼り付けてください',url)}
 }));
 </script>
-<script src="side.js" defer></script>
+<script src="side.js?v=${SV}" defer></script>
 </body>
 </html>`;
   fs.writeFileSync(path.join(OUT,'dishes',`${d.id}.html`),html);
@@ -235,7 +236,7 @@ const html=`<!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>画像の著作権表示 - ${SITE}</title><meta name="description" content="${SITE}で使用している写真の作者、出典、ライセンスの一覧です。">
 <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="dishes/dish.css">
+<link rel="stylesheet" href="dishes/dish.css?v=${SV}">
 <style>table.cl{width:100%;border-collapse:collapse;font-size:14px}.cl th,.cl td{text-align:left;padding:8px 10px 8px 0;border-bottom:1px solid var(--line);vertical-align:top}.cl td:nth-child(3){overflow-wrap:anywhere}.cl img{border-radius:6px;object-fit:cover;display:block}.scroll{overflow-x:auto}</style>
 </head><body>
 <header><div class="wrap"><a class="logo" href="index.html">${SITE}</a><nav><a href="list.html">料理一覧</a></nav></div></header>
@@ -249,7 +250,7 @@ ${Object.keys(INL).length?`<section><h2>本文中の写真</h2><div class="scrol
 <section><h2>文章とレシピ</h2><p>料理の説明、歴史・背景、レシピの文章は、${SITE}が独自に作成したものです。</p></section>
 </main>
 <footer><div class="wrap"><a href="index.html">${SITE}</a></div></footer>
-<script src="dishes/side.js" defer></script>
+<script src="dishes/side.js?v=${SV}" defer></script>
 </body></html>`;
 fs.writeFileSync(path.join(OUT,'credits.html'),html);
 }
@@ -282,7 +283,7 @@ ${BASE?`<link rel="canonical" href="${abs('glossary.html')}">`:''}
 <meta property="og:type" content="website"><meta property="og:site_name" content="${SITE}"><meta property="og:title" content="${ttl2}"><meta property="og:description" content="${dsc2}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="dishes/dish.css">
+<link rel="stylesheet" href="dishes/dish.css?v=${SV}">
 ${jsonld(glLd)}
 <style>
 .ghero{padding:28px 0 8px}.ghero h1{font-size:clamp(32px,5vw,48px);margin:0 0 10px}
@@ -324,7 +325,7 @@ const z=document.getElementById('zoom'),zi=document.getElementById('zimg'),zc=do
 document.addEventListener('click',e=>{const im=e.target.closest('.gimg');if(im){const card=im.closest('.gcard');zi.src=im.src;zi.alt=im.alt;const cr=card.querySelector('.gcr');zc.innerHTML='<b>'+card.querySelector('h2').textContent+'</b>'+(cr?'<small>'+cr.innerHTML+'</small>':'');z.showModal();return}if(e.target===z||e.target.closest('.zx'))z.close()});
 }
 </script>
-<script src="dishes/side.js" defer></script>
+<script src="dishes/side.js?v=${SV}" defer></script>
 </body></html>`;
 fs.writeFileSync(path.join(OUT,'glossary.html'),html);
 }

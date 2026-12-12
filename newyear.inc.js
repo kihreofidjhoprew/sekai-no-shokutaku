@@ -23,7 +23,7 @@ ${BASE?`<link rel="canonical" href="${abs('newyear.html')}">`:''}
 <meta property="og:type" content="article"><meta property="og:site_name" content="${SITE}"><meta property="og:title" content="${ttl}"><meta property="og:description" content="${dsc}">${BASE?`<meta property="og:image" content="${abs('img/jiaozi.jpg')}">`:''}
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="dishes/dish.css">
+<link rel="stylesheet" href="dishes/dish.css?v=${SV}">
 ${jsonld(ld)}
 <style>
 .xhero{background:linear-gradient(90deg,rgba(18,12,8,.82) 0%,rgba(18,12,8,.62) 55%,rgba(18,12,8,.45) 100%),url(img/hist/jiaozi.jpg) center/cover #2b3a55;color:#f4eee4;margin:0 calc(50% - 50vw);padding:clamp(32px,5vw,64px) max(5vw,16px)}
@@ -60,7 +60,7 @@ ${SEC.map(s=>`<section class="xsec" id="${s[0]}"><h2>${s[1]}</h2><p>${s[2]}</p><
 <div class="xend"><b>ほかの国の料理も見る</b><p style="margin:6px 0 0">${D.length}皿の料理は、<a href="index.html#area">世界地図</a>や<a href="list.html">料理一覧</a>から探せます。</p></div>
 </main>
 <footer><div class="wrap"><a href="index.html">${SITE}</a> | <a href="christmas.html">クリスマス特集</a> | <a href="newyear.html">世界の正月料理</a> | <a href="credits.html">画像の著作権表示</a></div></footer>
-<script src="dishes/side.js" defer></script>
+<script src="dishes/side.js?v=${SV}" defer></script>
 </body></html>`;
 fs.writeFileSync(path.join(OUT,'newyear.html'),html);
 return ids;
