@@ -160,4 +160,4 @@ body.inner-side .snew b{display:block;font-size:13px;line-height:1.35}body.inner
 body.inner-side .snew a:hover b{color:var(--red)}
 }
 @media(min-width:1600px){body.inner-side .xhero{margin-left:0;margin-right:0;border-radius:6px;padding:clamp(28px,3vw,44px)}body.inner-side .xhero .in{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}}
-@media(min-width:1600px){body.inner-side .xhero .in{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}body.inner-side .xhero h1{font-size:40px}}
+@media(min-width:1600px){body.inner-side .xhero .in{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}}
