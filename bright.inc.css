@@ -164,3 +164,12 @@ body.inner-side .snew a:hover b{color:var(--red)}
 /* 料理一覧ページ */
 body.listpage #fx,body.listpage header.hero h1,body.listpage header.hero .lead,body.listpage .upd,body.listpage main>section:not(#list):not(#today){display:none!important}
 body.listpage #list{padding-top:28px}
+/* 料理ページの左メニュー:地域を写真つきで */
+body.inner-side #sidel .sreg li{border-top:1px solid var(--line)}
+body.inner-side #sidel .sreg li:first-child{border-top:0}
+body.inner-side #sidel .sreg a.rg{display:flex;align-items:center;gap:10px;padding:6px 4px;justify-content:flex-start}
+body.inner-side #sidel .rgi{width:36px;height:36px;border-radius:4px;object-fit:cover;flex:none;display:block}
+body.inner-side #sidel .rgall{display:flex;align-items:center;justify-content:center;font-size:24px;background:var(--peach)}
+body.inner-side #sidel a.rg b{flex:1;font-size:14px;font-weight:700}
+body.inner-side #sidel a.rg small{background:var(--peach);border:1px solid var(--line);border-radius:3px;padding:1px 6px;font-size:11.5px;font-weight:700;color:var(--ink)}
+body.inner-side #sidel .rga{width:7px;height:7px;border-right:2px solid var(--mute);border-bottom:2px solid var(--mute);transform:rotate(-45deg);margin:0 4px 0 2px;flex:none}
