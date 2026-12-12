@@ -1,116 +1,146 @@
 [
  {
-  "out": "img/draniki.jpg",
-  "f": "Potato_pancakes.jpg",
-  "lic": "CC BY-SA 2.0",
-  "art": "Photo made by Daniel Spils and uploaded to flickr.com"
+  "out": "img/placinta.jpg",
+  "f": "Plăcinta_podana_w_restauracji.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Stuhrchacz"
  },
  {
-  "out": "img/hist/draniki.jpg",
-  "f": "Мінск._Сквер_па_плошчы_Незалежнасці.jpg",
+  "out": "img/hist/placinta.jpg",
+  "f": "Arch_of_Triumph,_Chisinau,_Republic_of_Moldova_(51160304626_cropped).jpg",
+  "lic": "CC0",
+  "art": "Photobank MD from Chisinau, Moldova"
+ },
+ {
+  "out": "img/inl/placinta-1.jpg",
+  "f": "Blue_painted_traditional_Moldovan_village_house_2024.jpeg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Furkan Akkurt"
+ },
+ {
+  "out": "img/inl/placinta-2.jpg",
+  "f": "Plăcintă_w_witrynie_piekarni,_Kiszyniów_2024.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Stuhrchacz"
+ },
+ {
+  "out": "img/flags/md.png",
+  "f": "Flag_of_Moldova.svg",
+  "lic": "Public domain",
+  "art": "Gheorghe Vrabie"
+ },
+ {
+  "out": "img/souvla.jpg",
+  "f": "Souvla.jpg",
+  "lic": "CC BY 2.0",
+  "art": "George Groutas from Idalion, Cyprus"
+ },
+ {
+  "out": "img/hist/souvla.jpg",
+  "f": "Nicosia_Skyline_from_old_town.jpg",
   "lic": "CC BY-SA 3.0",
-  "art": "Zedlik"
+  "art": "Gab Pavlides"
  },
  {
-  "out": "img/inl/draniki-1.jpg",
-  "f": "2024.04.19_Potato_Pancakes_Belarusian_Draniki_Restaurants_of_Gostiny_Dwor_Nekhachevo.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Rabbi Mendl"
- },
- {
-  "out": "img/inl/draniki-2.jpg",
-  "f": "Frische,_selbstgemachte_Reibekuchen-8786.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Raimond Spekking"
- },
- {
-  "out": "img/flags/by.png",
-  "f": "Flag_of_Belarus.svg",
-  "lic": "Public domain",
-  "art": "Nikolai Gusev"
- },
- {
-  "out": "img/tavce.jpg",
-  "f": "Грав_во_тава(тафче_гравче)_(3).jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Oliver Manev"
- },
- {
-  "out": "img/hist/tavce.jpg",
-  "f": "Skopje_OldBazaar.jpg",
-  "lic": "Public domain",
-  "art": "Nikkyb"
- },
- {
-  "out": "img/inl/tavce-1.jpg",
-  "f": "Тавче_гравче_во_земјена_тава.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Ivanadukoska"
- },
- {
-  "out": "img/inl/tavce-2.jpg",
-  "f": "Church_of_St._John_at_Kaneo_6.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "kallerna"
- },
- {
-  "out": "img/flags/mk.png",
-  "f": "Flag_of_North_Macedonia.svg",
-  "lic": "Public domain",
-  "art": "User:SKopp, redrawn by User:Gabbe"
- },
- {
-  "out": "img/chickenrice.jpg",
-  "f": "Hainanese_chicken_rice.jpg",
-  "lic": "CC BY 4.0",
-  "art": "Misaochan"
- },
- {
-  "out": "img/hist/chickenrice.jpg",
-  "f": "Maxwell_Food_Centre.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Aaaatu"
- },
- {
-  "out": "img/inl/chickenrice-1.jpg",
-  "f": "Maxwell_Food_Centre,_2024_(11).jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Bahnfrend"
- },
- {
-  "out": "img/inl/chickenrice-2.jpg",
-  "f": "Hainanese_Chicken_Rice_(3_sauces).jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Zheng Zhou"
- },
- {
-  "out": "img/riceandbeans.jpg",
-  "f": "Rice_and_Beans,_Stew_Chicken_and_Potato_Salad_-_Belize.jpg",
+  "out": "img/inl/souvla-1.jpg",
+  "f": "Easter_Feast_Souvla.jpg",
   "lic": "CC BY 2.0",
-  "art": "satanoid from Austin, TX, USA"
+  "art": "Jorge-11"
  },
  {
-  "out": "img/hist/riceandbeans.jpg",
-  "f": "Belize_City_harbour,_Belize.jpg",
-  "lic": "CC BY 2.0",
-  "art": "Jasmine Halki"
+  "out": "img/inl/souvla-2.jpg",
+  "f": "04_Cyprus_landscape_-_Pedoulas_or_Pedhoulas_village_in_Cyprus_-_countryside_landscape_-_Zypern_Landschaft.jpg",
+  "lic": "CC BY 3.0",
+  "art": "Marek Ślusarczyk (Tupungato) Photo portfolio"
  },
  {
-  "out": "img/inl/riceandbeans-1.jpg",
-  "f": "Recado_rojo.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "El Mono Español"
- },
- {
-  "out": "img/inl/riceandbeans-2.jpg",
-  "f": "Swan_House,_Belize_City,_Belize.jpg",
-  "lic": "CC BY 2.0",
-  "art": "R Barraez D´Lucca"
- },
- {
-  "out": "img/flags/bz.png",
-  "f": "Flag_of_Belize.svg",
+  "out": "img/flags/cy.png",
+  "f": "Flag_of_Cyprus.svg",
   "lic": "Public domain",
-  "art": "Caleb Moore"
+  "art": "İsmet Güney, SVG by User:Vzb83~commonswiki"
+ },
+ {
+  "out": "img/harees.jpg",
+  "f": "Harees.JPG",
+  "lic": "CC0",
+  "art": "Miansari66"
+ },
+ {
+  "out": "img/hist/harees.jpg",
+  "f": "Souq_Waqif,_Doha,_Catar,_2013-08-05,_DD_107.JPG",
+  "lic": "CC BY-SA 3.0",
+  "art": "Diego Delso"
+ },
+ {
+  "out": "img/inl/harees-1.jpg",
+  "f": "Crowd_waiting_for_the_Ramadan_cannon_at_Souq_Waqif_in_Doha.jpg",
+  "lic": "CC BY-SA 2.0",
+  "art": "Michael Coghlan @ Flickr"
+ },
+ {
+  "out": "img/inl/harees-2.jpg",
+  "f": "Wheat_Grain.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Michele Castagnetti"
+ },
+ {
+  "out": "img/flags/qa.png",
+  "f": "Flag_of_Qatar.svg",
+  "lic": "Public domain",
+  "art": "See File history below for details."
+ },
+ {
+  "out": "img/conchfritters.jpg",
+  "f": "CONCH_FRITTER.jpg",
+  "lic": "CC BY-SA 2.0",
+  "art": "inazakira"
+ },
+ {
+  "out": "img/hist/conchfritters.jpg",
+  "f": "Bahamas_1989_(492)_New_Providence_Potter's_Cay,_Nassau_(24386245874).jpg",
+  "lic": "CC BY-SA 2.0",
+  "art": "Rüdiger Stehn from Kiel, Deutschland"
+ },
+ {
+  "out": "img/inl/conchfritters-1.jpg",
+  "f": "Strombus_gigas_shell_(queen_conch)_(San_Salvador_Island,_Bahamas)_1_(15955706170).jpg",
+  "lic": "CC BY 2.0",
+  "art": "James St. John"
+ },
+ {
+  "out": "img/inl/conchfritters-2.jpg",
+  "f": "Bahamas_1988_(231)_New_Providence_Potter's_Cay,_Nassau_(23892525122).jpg",
+  "lic": "CC BY-SA 2.0",
+  "art": "Rüdiger Stehn from Kiel, Deutschland"
+ },
+ {
+  "out": "img/flags/bs.png",
+  "f": "Flag_of_the_Bahamas.svg",
+  "lic": "Public domain",
+  "art": "Government of Bahamas"
+ },
+ {
+  "out": "img/nanaimo.jpg",
+  "f": "Nanaimo_Bars_-_flash.jpg",
+  "lic": "CC BY 2.0",
+  "art": "Sheri Terris"
+ },
+ {
+  "out": "img/hist/nanaimo.jpg",
+  "f": "Nanaimo_Harbour,_view_of_Harbourfront_Walkway_and_D_Dock_20240828_2.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "DXR"
+ },
+ {
+  "out": "img/inl/nanaimo-1.jpg",
+  "f": "View_of_Nanaimo_Harbor_showing_the_bastion_and_shipping_(HS85-10-18676).jpg",
+  "lic": "Public domain",
+  "art": "Howard King"
+ },
+ {
+  "out": "img/inl/nanaimo-2.jpg",
+  "f": "Seven_sorts_of_cookies_red.png",
+  "lic": "CC BY-SA 4.0",
+  "art": "WhatamIdoing"
  }
 ]
