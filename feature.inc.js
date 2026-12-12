@@ -25,6 +25,7 @@ const S=[
 ];
 if(NY&&by.jiaozi)S.unshift({k:'ny',tag:'年末年始の特集',d:by.osechi||by.jiaozi,t:'世界の正月料理',x:'おせち、韓国のトックク、中国の水餃子、オランダの揚げ菓子オリボーレン、ギリシャの硬貨入りケーキまで。新年に食べる15皿を集めました。',href:'newyear.html',btn:'特集を見る'});
 if(XM&&by.stollen)S.unshift({k:'xmas',tag:'12月の特集',d:by.stollen,t:'世界のクリスマス料理',x:'シュトーレンやパネットーネ、フィリピンのレチョン、ウクライナのクティアまで。クリスマスの食卓に並ぶ22皿を集めました。',href:'christmas.html',btn:'特集を見る'});
+{const pi=S.findIndex(s=>s.k==='pop');if(pi>0)S.unshift(S.splice(pi,1)[0]);}
 const pickIds=a=>a.map(id=>by[id]).filter(Boolean);
 const ALT={ny:pickIds(['osechi','jiaozi','tteokguk','banhchung','oliebollen','vasilopita','olivier','sabzipolo']),xmas:pickIds(['stollen','panettone','buchedenoel','lechon','kutia','pavlova','tamales']),hot:hot.slice(0,5),quick:quick.slice(0,5),map:pickIds(['plov','pho','tagine','margherita','tacos','asado','kokoda','falafel'])};
 for(const s of S)if(ALT[s.k]&&ALT[s.k].length>1)s.alt=ALT[s.k];
