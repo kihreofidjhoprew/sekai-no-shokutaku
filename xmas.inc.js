@@ -26,10 +26,10 @@ ${BASE?`<link rel="canonical" href="${abs('christmas.html')}">`:''}
 <link rel="stylesheet" href="dishes/dish.css">
 ${jsonld(ld)}
 <style>
-.xhero{background:#2f4a37;color:#f4eee4;margin:0 calc(50% - 50vw);padding:clamp(32px,5vw,64px) max(5vw,16px)}
+.xhero{background:linear-gradient(90deg,rgba(18,12,8,.82) 0%,rgba(18,12,8,.62) 55%,rgba(18,12,8,.45) 100%),url(img/hist/stollen.jpg) center/cover #2f4a37;color:#f4eee4;margin:0 calc(50% - 50vw);padding:clamp(32px,5vw,64px) max(5vw,16px)}
 .xhero .in{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
 .xhero .kick{display:inline-block;font-size:13px;font-weight:700;border:1px solid rgba(244,238,228,.6);border-radius:3px;padding:2px 10px;margin-bottom:12px}
-.xhero h1{color:#fff;font-size:clamp(30px,4.6vw,48px);margin:0 0 16px}
+.xhero h1{color:#fff;font-size:clamp(26px,3.4vw,46px);margin:0 0 16px;white-space:nowrap;text-shadow:0 2px 6px rgba(0,0,0,.4)}.xhero p{text-shadow:0 1px 3px rgba(0,0,0,.5)}
 .xhero p{margin:0 0 10px;line-height:1.9;max-width:34em}
 .xhero .pics{display:grid;grid-template-columns:1fr 1fr;gap:10px}.xhero .pics img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:4px;display:block}
 .xnav{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 8px}.xnav a{padding:6px 14px;border:1px solid var(--line);border-radius:3px;background:var(--card);text-decoration:none;font-weight:700;font-size:14px}
