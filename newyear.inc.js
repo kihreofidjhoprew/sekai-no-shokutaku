@@ -60,6 +60,7 @@ ${SEC.map(s=>`<section class="xsec" id="${s[0]}"><h2>${s[1]}</h2><p>${s[2]}</p><
 <div class="xend"><b>ほかの国の料理も見る</b><p style="margin:6px 0 0">${D.length}皿の料理は、<a href="index.html#area">世界地図</a>や<a href="index.html#list">料理一覧</a>から探せます。</p></div>
 </main>
 <footer><div class="wrap"><a href="index.html">${SITE}</a> | <a href="christmas.html">クリスマス特集</a> | <a href="newyear.html">世界の正月料理</a> | <a href="credits.html">画像の著作権表示</a></div></footer>
+<script src="dishes/side.js" defer></script>
 </body></html>`;
 fs.writeFileSync(path.join(OUT,'newyear.html'),html);
 return ids;

@@ -19,6 +19,7 @@ const aside=document.querySelector('#list .lay > aside.side'),lay=aside&&aside.p
 const mq=matchMedia('(min-width:1680px)');
 const moveTabs=()=>{if(!aside)return;if(mq.matches){if(aside.parentNode!==slot){slot.append(aside);lay.classList.add('nolside')}}else if(aside.parentNode!==lay){lay.prepend(aside);lay.classList.remove('nolside')}};
 mq.addEventListener('change',moveTabs);moveTabs();
+{const rq=new URLSearchParams(location.search).get('r');if(rq){const b=document.querySelector(`#tabs .nv.l1[data-v="${rq}"]`);if(b&&b.getAttribute('aria-pressed')!=='true'){b.click();setTimeout(()=>document.getElementById('list').scrollIntoView(),60)}}}
 const tb=document.getElementById('tabs');
 if(tb)tb.addEventListener('click',e=>{if(!mq.matches||!e.target.closest('.nv'))return;const l=document.getElementById('list');if(l.getBoundingClientRect().top>innerHeight*.5||l.getBoundingClientRect().bottom<0)setTimeout(()=>l.scrollIntoView({behavior:'smooth'}),50)});
 const fx=document.getElementById('fx');

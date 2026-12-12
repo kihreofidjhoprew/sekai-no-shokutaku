@@ -161,6 +161,7 @@ document.querySelectorAll('.sh-ig').forEach(b=>b.addEventListener('click',async 
   catch(e){prompt('このリンクをコピーして、インスタに貼り付けてください',url)}
 }));
 </script>
+<script src="side.js" defer></script>
 </body>
 </html>`;
   fs.writeFileSync(path.join(OUT,'dishes',`${d.id}.html`),html);
@@ -248,6 +249,7 @@ ${Object.keys(INL).length?`<section><h2>本文中の写真</h2><div class="scrol
 <section><h2>文章とレシピ</h2><p>料理の説明、歴史・背景、レシピの文章は、${SITE}が独自に作成したものです。</p></section>
 </main>
 <footer><div class="wrap"><a href="index.html">${SITE}</a></div></footer>
+<script src="dishes/side.js" defer></script>
 </body></html>`;
 fs.writeFileSync(path.join(OUT,'credits.html'),html);
 }
@@ -322,6 +324,7 @@ const z=document.getElementById('zoom'),zi=document.getElementById('zimg'),zc=do
 document.addEventListener('click',e=>{const im=e.target.closest('.gimg');if(im){const card=im.closest('.gcard');zi.src=im.src;zi.alt=im.alt;const cr=card.querySelector('.gcr');zc.innerHTML='<b>'+card.querySelector('h2').textContent+'</b>'+(cr?'<small>'+cr.innerHTML+'</small>':'');z.showModal();return}if(e.target===z||e.target.closest('.zx'))z.close()});
 }
 </script>
+<script src="dishes/side.js" defer></script>
 </body></html>`;
 fs.writeFileSync(path.join(OUT,'glossary.html'),html);
 }
@@ -382,6 +385,7 @@ if(s.split('renderTabs();render();renderToday();').length!==2)throw new Error('f
 s=s.replace('renderTabs();render();renderToday();',()=>fs.readFileSync(path.join(__dirname,'feature.inc.js'),'utf8')+'\n'+fs.readFileSync(path.join(__dirname,'side.inc.js'),'utf8')+'\nrenderTabs();render();renderToday();');
 s=s.replace('<a href="#area">地域</a>','<a href="christmas.html" class="xmas">クリスマス特集</a><a href="newyear.html" class="ny">正月料理</a><a href="#area">地域</a>');
 s=s.replace('</head>',()=>'<style>'+fs.readFileSync(path.join(__dirname,'bright.inc.css'),'utf8')+'</style>\n</head>');
+require('./sidepages.inc.js')({D,REG,fs,path,OUT});
 require('./xmas.inc.js')({D,FLG,SITE,BASE,abs,esc,jsonld,flagH,fs,path,OUT});
 require('./newyear.inc.js')({D,FLG,SITE,BASE,abs,esc,jsonld,flagH,fs,path,OUT});
 fs.writeFileSync(path.join(OUT,'index.html'),s);
