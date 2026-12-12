@@ -379,7 +379,7 @@ s=s.replace('</style>','.pager{text-align:center;margin:26px 0 8px}.pager[hidden
 if(!s.includes('<h1><span class="sub">'))throw new Error('h1 not found');
 s=s.replace('    <h1><span class="sub">',()=>'    <section class="fx" id="fx" aria-roledescription="カルーセル" aria-label="おすすめ"><div class="ftr"></div><button type="button" class="fnav fprev" aria-label="前へ">‹</button><button type="button" class="fnav fnext" aria-label="次へ">›</button><div class="fdots"></div></section>\n    <h1><span class="sub">');
 if(s.split('renderTabs();render();renderToday();').length!==2)throw new Error('feature anchor');
-s=s.replace('renderTabs();render();renderToday();',()=>fs.readFileSync(path.join(__dirname,'feature.inc.js'),'utf8')+'\nrenderTabs();render();renderToday();');
+s=s.replace('renderTabs();render();renderToday();',()=>fs.readFileSync(path.join(__dirname,'feature.inc.js'),'utf8')+'\n'+fs.readFileSync(path.join(__dirname,'side.inc.js'),'utf8')+'\nrenderTabs();render();renderToday();');
 s=s.replace('<a href="#area">地域</a>','<a href="christmas.html" class="xmas">クリスマス特集</a><a href="newyear.html" class="ny">正月料理</a><a href="#area">地域</a>');
 s=s.replace('</head>',()=>'<style>'+fs.readFileSync(path.join(__dirname,'bright.inc.css'),'utf8')+'</style>\n</head>');
 require('./xmas.inc.js')({D,FLG,SITE,BASE,abs,esc,jsonld,flagH,fs,path,OUT});
