@@ -372,7 +372,7 @@ R('<section class="band after-hero" id="list">',fs.readFileSync(path.join(__dirn
 R('    <p class="slcap" id="slcap"></p>','    <div class="kw" id="kw"><span>人気の食材</span>'+['ココナッツミルク','ライム','ヨーグルト','ひよこ豆','羊肉','クミン','パクチー','チーズ'].map(w=>`<button type="button">${w}</button>`).join('')+'</div>\n    <p class="slcap" id="slcap"></p>');
 R('<div class="links"><a href="#list">料理一覧</a><a href="glossary.html">食材・スパイス辞典</a><a href="#today">今日の一皿</a></div>','<div class="links"><a href="#area">地域</a><a href="#genre">ジャンル</a><a href="#pick">ランキング</a><a href="#list">料理一覧</a><a href="glossary.html">食材・スパイス辞典</a></div>');
 R('.steps{',fs.readFileSync(path.join(__dirname,'home.inc.css'),'utf8')+'.steps{');
-R('renderTabs();render();renderToday();',fs.readFileSync(path.join(__dirname,'home.inc.js'),'utf8').replace('__WM__',()=>fs.readFileSync(path.join(__dirname,'worldmap.json'),'utf8'))+'\nrenderTabs();render();renderToday();');
+R('renderTabs();render();renderToday();',fs.readFileSync(path.join(__dirname,'home.inc.js'),'utf8').replace('__WM__',()=>fs.readFileSync(path.join(__dirname,'worldmap.json'),'utf8')).replace('__EN__',()=>fs.readFileSync(path.join(__dirname,'endonyms.json'),'utf8'))+'\nrenderTabs();render();renderToday();');
 R("$('tdOpen').onclick=()=>open(td.id);","$('tdOpen').onclick=()=>{location.href='dishes/'+td.id+'.html'};");
 {const a="grid.innerHTML=L.length?L.map(",b="別の言葉で探してみてください。</div>`;";
 if(!s.includes(a)||!s.includes(b))throw new Error('list render not found');

@@ -29,7 +29,7 @@ header.hero{background:var(--peach);color:var(--ink)}
 h2{color:var(--ink)}
 .hh,.head2{border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:18px}
 /* ---- カード類:白地+細い線、控えめな角丸 ---- */
-.card,.rc,.bn,.nc,.gt,.wpanel,.side,.rk a,.story,.wpi,.sh,.gcard{background:var(--card);border:1px solid var(--line);border-radius:6px;box-shadow:none}
+.card,.rc,.bn,.nc,.gt,.wcard,.wlist,.side,.rk a,.story,.wpi,.sh,.gcard{background:var(--card);border:1px solid var(--line);border-radius:6px;box-shadow:none}
 .card:hover,.rc:hover,.bn:hover,.nc:hover,.gt:hover,.rk a:hover{transform:none;border-color:#c9b8a4}
 .card:hover h3,.rc:hover h3,.hc:hover h3{color:var(--red)}
 .card .pic,.hc img,.rc img,.nc img,.rk a>img,.ri,.wpi img,.story img,.today #tdPic{border-radius:4px}
@@ -90,9 +90,6 @@ header.hero{padding-bottom:4px}.hero p.lead{margin-bottom:0}#area{padding-top:28
 .fcap{position:absolute;right:10px;bottom:10px;font-size:12px;font-weight:700;color:#fff;background:rgba(30,20,14,.6);padding:3px 9px;border-radius:3px;z-index:1}
 .fcap small{font-weight:400;margin-left:8px;opacity:.85;font-size:11px}
 /* ---- 地図を大きく ---- */
-.wm{grid-template-columns:1fr}
-.wpanel{min-height:0}
-.wpl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr));gap:8px}
 @media(max-width:700px){.wmap{margin:0 calc(50% - 50vw);border-radius:0;border-left:0;border-right:0}}
 .fs-ny{background:#2b3a55}
 .hero nav .links a.ny{color:#2b3a55;border-bottom:0}
