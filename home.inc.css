@@ -98,3 +98,5 @@ header.band.hero{padding-top:10px}
 .wcard,.wlist{position:static;max-width:none;width:auto;box-shadow:none;margin-top:12px}
 .wlist{max-height:420px}
 }
+.wls>.wpi{flex:none;height:auto;min-height:0;align-items:flex-start}
+.wls>.wpi>span{min-width:0}
