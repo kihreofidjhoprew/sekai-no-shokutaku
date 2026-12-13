@@ -1,0 +1,315 @@
+# Pages CMS の設定(tools/pagescms.py が自動で作ります。直接書きかえないでください)
+media:
+  - name: images
+    label: 写真
+    input: articles/img
+    output: /articles/img
+    extensions: [jpg, jpeg, png, webp]
+    rename: safe
+
+content:
+  - name: articles
+    label: 特集記事
+    type: collection
+    path: articles
+    filename: "{year}-{month}-{day}-{hour}{minute}{second}.md"
+    fields:
+      - name: title
+        label: タイトル
+        type: string
+        required: true
+      - name: date
+        label: 公開日
+        type: date
+        required: true
+      - name: description
+        label: ひとこと紹介(特集一覧と検索結果に出ます)
+        type: text
+      - name: cover
+        label: 見出しの写真
+        description: 記事のいちばん上に大きく出ます。横長の写真がおすすめです。
+        type: image
+        options:
+          media: images
+      - name: dishes
+        label: 紹介する料理
+        description: 記事の最後に、選んだ料理へのリンクが並びます。
+        type: select
+        options:
+          multiple: true
+          placeholder: 料理を選ぶ
+          values:
+            - { value: osechi, label: "おせち料理(祝い肴三種)(日本)" }
+            - { value: tessa, label: "てっさ(ふぐ刺し)(日本(山口・大阪))" }
+            - { value: irishstew, label: "アイリッシュシチュー(アイルランド)" }
+            - { value: ackee, label: "アキーとソルトフィッシュ(ジャマイカ)" }
+            - { value: aguachile, label: "アグアチレ(メキシコ(シナロア))" }
+            - { value: asado, label: "アサード(アルゼンチン)" }
+            - { value: ashlanfu, label: "アシュラン・フー(キルギス(カラコル))" }
+            - { value: attieke, label: "アチェケ・ポワソン(コートジボワール)" }
+            - { value: khachapuri, label: "アチャルリ・ハチャプリ(ジョージア)" }
+            - { value: adobo, label: "アドボ(フィリピン)" }
+            - { value: ajiaco, label: "アヒアコ(コロンビア)" }
+            - { value: amiwo, label: "アミウォ(ベナン)" }
+            - { value: arepa, label: "アレパ(ベネズエラ・コロンビア)" }
+            - { value: alloco, label: "アロコ(コートジボワール)" }
+            - { value: anzac, label: "アンザック・ビスケット(オーストラリア・ニュージーランド)" }
+            - { value: anticuchos, label: "アンティクーチョ(ペルー)" }
+            - { value: ambuyat, label: "アンブヤット(ブルネイ)" }
+            - { value: iskender, label: "イスケンデル・ケバブ(トルコ)" }
+            - { value: isombe, label: "イソンベ(ルワンダ)" }
+            - { value: ifisashi, label: "イフィサシ(ザンビア)" }
+            - { value: injera, label: "インジェラとワット(エチオピア)" }
+            - { value: schnitzel, label: "ウィンナー・シュニッツェル(オーストリア)" }
+            - { value: ugali, label: "ウガリとスクマウィキ(ケニア)" }
+            - { value: egusi, label: "エグシスープ(ナイジェリア)" }
+            - { value: hopper, label: "エッグ・ホッパー(スリランカ)" }
+            - { value: emadatshi, label: "エマ・ダツィ(ブータン)" }
+            - { value: encebollado, label: "エンセボヤード(エクアドル)" }
+            - { value: empanada, label: "エンパナーダ(アルゼンチン)" }
+            - { value: oliebollen, label: "オリボーレン(オランダ)" }
+            - { value: olivier, label: "オリヴィエ・サラダ(ロシア)" }
+            - { value: khaosoi, label: "カオソーイ(タイ(北部))" }
+            - { value: khaomangai, label: "カオマンガイ(タイ)" }
+            - { value: cachupa, label: "カシューパ(カーボベルデ)" }
+            - { value: cassoulet, label: "カスレ(フランス)" }
+            - { value: kapana, label: "カパナ(ナミビア)" }
+            - { value: kabsa, label: "カブサ(サウジアラビア)" }
+            - { value: kabulipulao, label: "カブリ・パラウ(アフガニスタン)" }
+            - { value: currywurst, label: "カリーヴルスト(ドイツ(ベルリン))" }
+            - { value: carbonara, label: "カルボナーラ(イタリア)" }
+            - { value: karjalanpiirakka, label: "カルヤランピーラッカ(フィンランド(カレリア))" }
+            - { value: gallopinto, label: "ガジョ・ピント(コスタリカ)" }
+            - { value: gazpacho, label: "ガスパチョ(スペイン)" }
+            - { value: gumbo, label: "ガンボ(アメリカ(ルイジアナ))" }
+            - { value: kisra, label: "キスラ(スーダン)" }
+            - { value: kibbeh, label: "キッベ(レバノン)" }
+            - { value: couscous, label: "クスクス(アルジェリア・モロッコほか北アフリカ)" }
+            - { value: qutab, label: "クタブ(アゼルバイジャン)" }
+            - { value: kutia, label: "クティア(ウクライナ)" }
+            - { value: xmaspudding, label: "クリスマス・プディング(イギリス)" }
+            - { value: qurutob, label: "クルトブ(タジキスタン)" }
+            - { value: goulash, label: "グヤーシュ(ハンガリー)" }
+            - { value: griot, label: "グリオ(ハイチ)" }
+            - { value: kelewele, label: "ケレウェレ(ガーナ)" }
+            - { value: kasespatzle, label: "ケーゼシュペッツレ(ドイツ)" }
+            - { value: kokoda, label: "ココダ(フィジー)" }
+            - { value: gosari, label: "コサリナムル(韓国)" }
+            - { value: koshary, label: "コシャリ(エジプト)" }
+            - { value: conchfritters, label: "コンク・フリッター(バハマ)" }
+            - { value: sadza, label: "サザ(ジンバブエ)" }
+            - { value: satay, label: "サテ・アヤム(インドネシア)" }
+            - { value: sabzipolo, label: "サブズィ・ポロ・マーヒー(イラン)" }
+            - { value: samgyetang, label: "サムゲタン(韓国)" }
+            - { value: samsa, label: "サムサ(ウズベキスタン)" }
+            - { value: saltah, label: "サルタ(イエメン)" }
+            - { value: saltena, label: "サルテーニャ(ボリビア)" }
+            - { value: sarmale, label: "サルマーレ(ルーマニア)" }
+            - { value: chikwangue, label: "シクワング(コンゴ民主共和国・コンゴ共和国)" }
+            - { value: sinigang, label: "シニガン(フィリピン)" }
+            - { value: shakshuka, label: "シャクシューカ(チュニジア)" }
+            - { value: chakhchoukha, label: "シャフシューハ(アルジェリア)" }
+            - { value: stollen, label: "シュトーレン(ドイツ)" }
+            - { value: kottbullar, label: "ショットブラール(スウェーデン)" }
+            - { value: shorsheilish, label: "ショルシェ・イリシュ(バングラデシュ)" }
+            - { value: jiaozi, label: "ジャオズ(水餃子)(中国(華北))" }
+            - { value: jambalaya, label: "ジャンバラヤ(アメリカ(ルイジアナ))" }
+            - { value: jerk, label: "ジャークチキン(ジャマイカ)" }
+            - { value: jollof, label: "ジョロフライス(ナイジェリア)" }
+            - { value: brisket, label: "スモーク・ブリスケット(アメリカ(テキサス))" }
+            - { value: smorrebrod, label: "スモーブロー(デンマーク)" }
+            - { value: suya, label: "スヤ(ナイジェリア)" }
+            - { value: svickova, label: "スヴィチュコヴァー(チェコ)" }
+            - { value: souvla, label: "スーヴラ(キプロス)" }
+            - { value: seswaa, label: "セスワ(ボツワナ)" }
+            - { value: ceviche, label: "セビーチェ(ペルー)" }
+            - { value: sopaparaguaya, label: "ソパ・パラグアヤ(パラグアイ)" }
+            - { value: somtam, label: "ソムタム(タイ(イサーン))" }
+            - { value: tacos, label: "タコス・アル・パストール(メキシコ)" }
+            - { value: tagine, label: "タジン(モロッコ)" }
+            - { value: tavce, label: "タフチェ・グラフチェ(北マケドニア)" }
+            - { value: tahdig, label: "タフディーグ(イラン)" }
+            - { value: tamales, label: "タマレス(メキシコ)" }
+            - { value: tavekosi, label: "タヴェ・コシ(アルバニア)" }
+            - { value: doubles, label: "ダブルス(トリニダード・トバゴ)" }
+            - { value: damper, label: "ダンパー(オーストラリア)" }
+            - { value: thieboudienne, label: "チェブジェン(セネガル)" }
+            - { value: cevapi, label: "チェヴァピ(ボスニア・ヘルツェゴビナ)" }
+            - { value: chivito, label: "チビート(ウルグアイ)" }
+            - { value: chakalaka, label: "チャカラカ(南アフリカ)" }
+            - { value: chilicrab, label: "チリクラブ(シンガポール)" }
+            - { value: chiliconcarne, label: "チリ・コン・カルネ(アメリカ(テキサス州))" }
+            - { value: chilesennogada, label: "チレス・エン・ノガダ(メキシコ(プエブラ))" }
+            - { value: fondue, label: "チーズフォンデュ(スイス)" }
+            - { value: zigni, label: "ツィグニ(エリトリア)" }
+            - { value: cepelinai, label: "ツェペリナイ(リトアニア)" }
+            - { value: crnirizot, label: "ツルニ・リジョト(イカ墨のリゾット)(クロアチア)" }
+            - { value: tibs, label: "ティブス(エチオピア)" }
+            - { value: tourtiere, label: "トゥルティエール(カナダ(ケベック))" }
+            - { value: tteokguk, label: "トックク(韓国)" }
+            - { value: tteokbokki, label: "トッポッキ(韓国)" }
+            - { value: tomyum, label: "トムヤムクン(タイ)" }
+            - { value: tortilla, label: "トルティージャ・デ・パタタス(スペイン)" }
+            - { value: tresleches, label: "トレス・レチェス(ニカラグア)" }
+            - { value: to, label: "トー(ブルキナファソ)" }
+            - { value: domoda, label: "ドモダ(ガンビア)" }
+            - { value: draniki, label: "ドラニキ(ベラルーシ)" }
+            - { value: dhollpuri, label: "ドールプリ(モーリシャス)" }
+            - { value: nakjibokkeum, label: "ナクチポックム(韓国)" }
+            - { value: nasigoreng, label: "ナシゴレン(インドネシア)" }
+            - { value: nasilemak, label: "ナシレマ(マレーシア)" }
+            - { value: hotchicken, label: "ナッシュビル・ホットチキン(アメリカ(テネシー))" }
+            - { value: nanaimo, label: "ナナイモ・バー(カナダ)" }
+            - { value: nihari, label: "ニハリ(パキスタン)" }
+            - { value: nyamachoma, label: "ニャマ・チョマ(ケニア)" }
+            - { value: clamchowder, label: "ニューイングランド・クラムチャウダー(アメリカ)" }
+            - { value: laksa, label: "ニョニャ・ラクサ(マレーシア・シンガポール)" }
+            - { value: haggis, label: "ハギス(イギリス(スコットランド))" }
+            - { value: hallaca, label: "ハジャカ(ベネズエラ)" }
+            - { value: harira, label: "ハリラ(モロッコ)" }
+            - { value: harees, label: "ハリース(カタールほか湾岸諸国)" }
+            - { value: hangi, label: "ハンギ(ニュージーランド)" }
+            - { value: banhxeo, label: "バインセオ(ベトナム)" }
+            - { value: banhchung, label: "バインチュン(ベトナム)" }
+            - { value: bacalhau, label: "バカリャウ・ア・ブラース(ポルトガル)" }
+            - { value: bazeen, label: "バジーン(リビア)" }
+            - { value: buttertart, label: "バタータルト(カナダ)" }
+            - { value: butterchicken, label: "バターチキン(インド)" }
+            - { value: buffalowings, label: "バッファローウィング(アメリカ(ニューヨーク州))" }
+            - { value: banitsa, label: "バニツァ(ブルガリア)" }
+            - { value: bunnychow, label: "バニーチャウ(南アフリカ)" }
+            - { value: bariis, label: "バリース・イスクカリス(ソマリア)" }
+            - { value: baleada, label: "バレアダ(ホンジュラス)" }
+            - { value: bandejapaisa, label: "バンデハ・パイサ(コロンビア)" }
+            - { value: paella, label: "パエリア(スペイン)" }
+            - { value: pastizzi, label: "パスティッツィ(マルタ)" }
+            - { value: bastilla, label: "パスティーラ(モロッコ)" }
+            - { value: pastelchoclo, label: "パステル・デ・チョクロ(チリ)" }
+            - { value: tucupi, label: "パト・ノ・トゥクピ(ブラジル(パラー))" }
+            - { value: panettone, label: "パネットーネ(イタリア(ミラノ))" }
+            - { value: pavlova, label: "パブロバ(オーストラリア・ニュージーランド)" }
+            - { value: palusami, label: "パルサミ(サモア)" }
+            - { value: palmbutter, label: "パームバター・スープ(リベリア)" }
+            - { value: khinkali, label: "ヒンカリ(ジョージア)" }
+            - { value: bibimbap, label: "ビビンバ(韓国)" }
+            - { value: biryani, label: "ビリヤニ(インド(ハイデラバード))" }
+            - { value: pierogi, label: "ピエロギ(ポーランド)" }
+            - { value: margherita, label: "ピッツァ・マルゲリータ(イタリア)" }
+            - { value: piragi, label: "ピーラーギ(ラトビア)" }
+            - { value: falafel, label: "ファラフェル(エジプトほか中東各地)" }
+            - { value: amok, label: "フィッシュ・アモック(カンボジア)" }
+            - { value: fishchips, label: "フィッシュ・アンド・チップス(イギリス)" }
+            - { value: fishtacos, label: "フィッシュ・タコス(メキシコ(バハ・カリフォルニア))" }
+            - { value: cheesesteak, label: "フィリー・チーズステーキ(アメリカ(ペンシルベニア州))" }
+            - { value: feijoada, label: "フェイジョアーダ(ブラジル)" }
+            - { value: fesenjan, label: "フェセンジャン(イラン)" }
+            - { value: pho, label: "フォー(ベトナム)" }
+            - { value: fufu, label: "フフとライトスープ(ガーナ)" }
+            - { value: hummus, label: "フムス(レバノンほか中東各地)" }
+            - { value: frangopiri, label: "フランゴ・ピリピリ(モザンビーク)" }
+            - { value: fulmedames, label: "フール・メダンメス(エジプト)" }
+            - { value: bouillabaisse, label: "ブイヤベース(フランス)" }
+            - { value: buchedenoel, label: "ブッシュ・ド・ノエル(フランス)" }
+            - { value: brik, label: "ブリック(チュニジア)" }
+            - { value: halusky, label: "ブリンゾベー・ハルシュキ(スロバキア)" }
+            - { value: boerewors, label: "ブルボス(南アフリカ)" }
+            - { value: buncha, label: "ブンチャー(ベトナム)" }
+            - { value: pupusa, label: "ププサ(エルサルバドル)" }
+            - { value: placinta, label: "プラチンタ(モルドバ)" }
+            - { value: pljeskavica, label: "プリェスカヴィツァ(セルビア)" }
+            - { value: plokkfiskur, label: "プロックフィスクル(アイスランド)" }
+            - { value: plov, label: "プロフ(ウズベキスタン)" }
+            - { value: poutine, label: "プーティン(カナダ)" }
+            - { value: pouletdg, label: "プーレ・デージェー(カメルーン)" }
+            - { value: beshbarmak, label: "ベシュバルマク(カザフスタン)" }
+            - { value: peppersoup, label: "ペッパースープ(ナイジェリア)" }
+            - { value: pepperpot, label: "ペッパーポット(ガイアナ)" }
+            - { value: pepian, label: "ペピアン(グアテマラ)" }
+            - { value: pelmeni, label: "ペリメニ(ロシア)" }
+            - { value: khorkhog, label: "ホルホグ(モンゴル)" }
+            - { value: khorovats, label: "ホロヴァツ(アルメニア)" }
+            - { value: whitebait, label: "ホワイトベイト・フリッター(ニュージーランド)" }
+            - { value: bobotie, label: "ボボティー(南アフリカ)" }
+            - { value: borscht, label: "ボルシチ(ウクライナ)" }
+            - { value: buuz, label: "ボーズ(モンゴル)" }
+            - { value: stamppot, label: "ボーレンコール・スタンポット(オランダ)" }
+            - { value: bolobao, label: "ボーローバオ(パイナップルパン)(香港)" }
+            - { value: poke, label: "ポケ(アメリカ(ハワイ))" }
+            - { value: pozole, label: "ポソレ・ロホ(メキシコ)" }
+            - { value: potica, label: "ポティツァ(スロベニア)" }
+            - { value: poissoncru, label: "ポワソン・クリュ(フランス領ポリネシア(タヒチ))" }
+            - { value: pondu, label: "ポンドゥ(コンゴ民主共和国)" }
+            - { value: maqluba, label: "マクルーバ(パレスチナ・ヨルダンほか)" }
+            - { value: dosa, label: "マサラ・ドーサ(インド)" }
+            - { value: masgouf, label: "マスグーフ(イラク)" }
+            - { value: mashuni, label: "マス・フニ(モルディブ)" }
+            - { value: machboos, label: "マチブース(クウェート)" }
+            - { value: matoke, label: "マトケ(ウガンダ)" }
+            - { value: manakish, label: "マナキーシュ(レバノン)" }
+            - { value: mafe, label: "マフェ(マリ・セネガル)" }
+            - { value: malva, label: "マルバプディング(南アフリカ)" }
+            - { value: mangu, label: "マングー(ドミニカ共和国)" }
+            - { value: mansaf, label: "マンサフ(ヨルダン)" }
+            - { value: mandazi, label: "マンダジ(ケニア・タンザニア)" }
+            - { value: manti, label: "マントゥ(トルコ)" }
+            - { value: minchi, label: "ミンチ(マカオ)" }
+            - { value: meatpie, label: "ミートパイ(オーストラリア)" }
+            - { value: moambe, label: "ムアンバ・チキン(コンゴ民主共和国ほか)" }
+            - { value: moqueca, label: "ムケッカ・バイアーナ(ブラジル(バイーア))" }
+            - { value: moussaka, label: "ムサカ(ギリシャ)" }
+            - { value: musakhan, label: "ムサッハン(パレスチナ)" }
+            - { value: msemen, label: "ムセンメン(モロッコ)" }
+            - { value: muhammara, label: "ムハンマラ(シリア(アレッポ))" }
+            - { value: mumu, label: "ムームー(パプアニューギニア)" }
+            - { value: moulesfrites, label: "ムール・フリット(ベルギー)" }
+            - { value: menemen, label: "メネメン(トルコ)" }
+            - { value: melomakarona, label: "メロマカロナ(ギリシャ)" }
+            - { value: mohinga, label: "モヒンガー(ミャンマー)" }
+            - { value: mofongo, label: "モフォンゴ(プエルトリコ)" }
+            - { value: momo, label: "モモ(ネパール)" }
+            - { value: mole, label: "モレ・ポブラーノ(メキシコ(プエブラ))" }
+            - { value: molokhia, label: "モロヘイヤスープ(エジプト)" }
+            - { value: yassa, label: "ヤッサ・ポワソン(セネガル)" }
+            - { value: jansson, label: "ヤンソンの誘惑(スウェーデン)" }
+            - { value: riceandbeans, label: "ライス・アンド・ビーンズとシチューチキン(ベリーズ)" }
+            - { value: laing, label: "ライン(フィリピン(ビコール))" }
+            - { value: laulau, label: "ラウラウ(アメリカ(ハワイ))" }
+            - { value: laghman, label: "ラグマン(ウズベキスタン)" }
+            - { value: rajma, label: "ラジマ・チャワル(インド(北部))" }
+            - { value: laplap, label: "ラップラップ(バヌアツ)" }
+            - { value: lahmacun, label: "ラフマジュン(トルコ)" }
+            - { value: lablabi, label: "ラブラビ(チュニジア)" }
+            - { value: lamington, label: "ラミントン(オーストラリア)" }
+            - { value: ravitoto, label: "ラヴィトトゥ(マダガスカル)" }
+            - { value: larb, label: "ラープ(ラオス)" }
+            - { value: langos, label: "ラーンゴシュ(ハンガリー)" }
+            - { value: risotto, label: "リゾット・アッラ・ミラネーゼ(イタリア(ミラノ))" }
+            - { value: rhubarbcrumble, label: "ルバーブ・クランブル(イギリス)" }
+            - { value: rendang, label: "ルンダン(インドネシア)" }
+            - { value: lutefisk, label: "ルートフィスク(ノルウェー)" }
+            - { value: lechon, label: "レチョン(フィリピン)" }
+            - { value: rocoto, label: "ロコト・レジェーノ(ペルー(アレキパ))" }
+            - { value: locomoco, label: "ロコモコ(アメリカ(ハワイ))" }
+            - { value: ropavieja, label: "ロパ・ビエハ(キューバ)" }
+            - { value: lobio, label: "ロビオ(ジョージア)" }
+            - { value: romazava, label: "ロマザヴァ(マダガスカル)" }
+            - { value: lomosaltado, label: "ロモ・サルタード(ペルー)" }
+            - { value: rolex, label: "ロレックス(ウガンダ)" }
+            - { value: waakye, label: "ワチェ(ガーナ)" }
+            - { value: ndole, label: "ンドレ(カメルーン)" }
+            - { value: vasilopita, label: "ヴァシロピタ(ギリシャ)" }
+            - { value: vindaloo, label: "ヴィンダルー(インド(ゴア))" }
+            - { value: xiaolongbao, label: "小籠包(中国(上海))" }
+            - { value: chickenrice, label: "海南鶏飯(チキンライス)(シンガポール)" }
+            - { value: luroufan, label: "魯肉飯(ルーローファン)(台湾)" }
+            - { value: morilles, label: "鶏のヴァン・ジョーヌとモリーユ茸煮(フランス(ジュラ))" }
+            - { value: mapotofu, label: "麻婆豆腐(四川式)(中国(四川))" }
+      - name: draft
+        label: 下書き(オンのあいだはサイトに出ません)
+        type: boolean
+        default: false
+      - name: body
+        label: 本文
+        type: rich-text
+        options:
+          media: images

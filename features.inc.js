@@ -1,5 +1,5 @@
 // 特集をまとめたページ(features.html)を作る。gen.js から読み込む。
-module.exports=({D,SITE,BASE,abs,esc,jsonld,fs,path,OUT,XM_IDS,NY_IDS,GLN})=>{
+module.exports=({D,SITE,BASE,abs,esc,jsonld,fs,path,OUT,XM_IDS,NY_IDS,GLN,ART=[]})=>{
 const by=Object.fromEntries(D.map(d=>[d.id,d]));
 const pic=ids=>ids.filter(id=>by[id]).slice(0,4).map(id=>`<img src="img/${id}.jpg" alt="${esc(by[id].n)}" width="300" height="300" loading="lazy">`).join('');
 const BIG=[
@@ -45,6 +45,12 @@ ${jsonld(ld)}
 .ftc img{width:84px;height:84px;object-fit:cover;border-radius:4px;flex:none}
 .ftc b{display:block;font-size:16px;margin-bottom:4px}.ftc small{color:var(--mute);font-weight:700;margin-left:6px;white-space:nowrap}.ftc span{font-size:13.5px;line-height:1.7;color:var(--mute)}
 .ftc:hover{border-color:#c9b8a4}.ftc:hover b{color:var(--red)}
+.fta{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:16px}
+.ftac{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden;text-decoration:none;color:inherit}
+.ftac img,.ftac i{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:var(--peach)}
+.ftac span{display:flex;flex-direction:column;gap:4px;padding:12px 14px 14px}.ftac time{color:var(--mute);font-size:12px}
+.ftac b{font-size:17px;line-height:1.45}.ftac small{color:var(--mute);font-size:13.5px;line-height:1.7}
+.ftac:hover b{color:var(--red)}
 @media(max-width:760px){.ftb{grid-template-columns:1fr}.ftb .pics{grid-template-columns:repeat(4,1fr);order:-1}}
 </style>
 </head><body>
@@ -53,6 +59,7 @@ ${jsonld(ld)}
 <p class="crumb" style="font-size:13px;margin:14px 0"><a href="index.html">${SITE}</a> › 特集</p>
 <div class="fth"><h1>特集</h1><p>季節の行事やテーマごとに、世界の料理をまとめています。</p></div>
 ${BIG.map(b=>`<a class="ftb" href="${b.h}"><div class="tx" style="background-image:linear-gradient(90deg,rgba(18,12,8,.82),rgba(18,12,8,.6)),url(img/hist/${b.bg}.jpg);background-color:${b.col}"><span class="kick">${b.kick}</span><h2>${b.t}</h2><p>${b.p}</p><span class="go">${b.n}を見る →</span></div><div class="pics">${pic(b.pics)}</div></a>`).join('\n')}
+${ART.length?`<section class="fs2"><h2>特集記事</h2><div class="fta">${ART.map(a=>`<a class="ftac" href="${a.file}">${a.coverSrc?`<img src="${a.coverSrc}" alt="" loading="lazy">`:'<i></i>'}<span>${a.date?`<time>${a.date.replace(/-/g,'.')}</time>`:''}<b>${esc(a.title)}</b>${a.desc?`<small>${esc(a.desc)}</small>`:''}</span></a>`).join('')}</div></section>`:''}
 <section class="fs2"><h2>テーマから探す</h2><div class="ftg">${SMALL.map(s=>`<a class="ftc" href="${s[0]}"><img src="img/${s[1]}.jpg" alt="" width="84" height="84" loading="lazy"><div><b>${s[2]}${s[3]?`<small>${s[3]}</small>`:''}</b><span>${s[4]}</span></div></a>`).join('')}</div></section>
 </main>
 <footer><div class="wrap"><a href="index.html">${SITE}</a> | <a href="features.html">特集</a> | <a href="christmas.html">クリスマス特集</a> | <a href="newyear.html">世界の正月料理</a> | <a href="credits.html">画像の著作権表示</a></div></footer>

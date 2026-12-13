@@ -28,6 +28,7 @@ jobs:
       - name: 画像を WebP に変換して遅延読み込みを付ける
         run: |
           pip install -q pillow
+          python3 tools/artimg.py site
           python3 tools/webp.py site
 
       - name: さくらのサーバーへアップロード
