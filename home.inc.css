@@ -100,3 +100,15 @@ header.band.hero{padding-top:10px}
 }
 .wls>.wpi{flex:none;height:auto;min-height:0;align-items:flex-start}
 .wls>.wpi>span{min-width:0}
+/* 国名カードと料理リストの枠は透明にし、料理の項目だけ背景を残す */
+@media(min-width:901px){
+.wcard:not(.wce),.wlist{background:transparent!important;border:0!important;box-shadow:none!important}
+.wcard:not(.wce){padding:6px 8px}
+.wcard:not(.wce) .wcn b,.wcard:not(.wce) .wcn span,.wlh b,.wlh small{text-shadow:0 0 3px #fff,0 0 6px #fff,0 0 10px rgba(255,255,255,.9)}
+.wlh{border-bottom:0;padding:4px 4px 8px}
+.wls{padding:0 4px 4px}
+.wls>.wpi{background:var(--card);border:1px solid var(--line);box-shadow:0 2px 8px rgba(40,25,10,.12)}
+.wcard .wx{background:rgba(255,255,255,.75)}
+}
+.wcn span{font-size:clamp(20px,2vw,26px);color:var(--ink);font-weight:700;margin-top:4px;line-height:1.25}
+.wcn span{align-self:flex-start}
