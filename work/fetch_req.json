@@ -1,162 +1,134 @@
 [
  {
-  "f": "Plăcinta_podana_w_restauracji.jpg",
-  "out": "img/placinta.jpg",
+  "f": "Pyongyang_Naengmyeon_at_Beijing_Okryu_Restaurant.jpg",
+  "out": "img/naengmyeon.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Arch_of_Triumph,_Chisinau,_Republic_of_Moldova_(51160304626_cropped).jpg",
-  "out": "img/hist/placinta.jpg",
+  "f": "Ongryugwan-kumgangsan-branch.jpg",
+  "out": "img/hist/naengmyeon.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Blue_painted_traditional_Moldovan_village_house_2024.jpeg",
-  "out": "img/inl/placinta-1.jpg",
+  "f": "2016-10-16_Taedong_River_(Pyongyang)_01.jpg",
+  "out": "img/inl/naengmyeon-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Plăcintă_w_witrynie_piekarni,_Kiszyniów_2024.jpg",
-  "out": "img/inl/placinta-2.jpg",
+  "f": "Buckwheat_instant_noodles.jpg",
+  "out": "img/inl/naengmyeon-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Flag_of_Moldova.svg",
-  "out": "img/flags/md.png",
+  "f": "Flag_of_North_Korea.svg",
+  "out": "img/flags/kp.png",
   "mode": "flag"
  },
  {
-  "f": "Souvla.jpg",
-  "out": "img/souvla.jpg",
+  "f": "Bougna_traditionnel.jpg",
+  "out": "img/bougna.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Nicosia_Skyline_from_old_town.jpg",
-  "out": "img/hist/souvla.jpg",
+  "f": "Kanak_case.JPG",
+  "out": "img/hist/bougna.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Easter_Feast_Souvla.jpg",
-  "out": "img/inl/souvla-1.jpg",
+  "f": "Bougna,_New-Caledonia.jpg",
+  "out": "img/inl/bougna-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "04_Cyprus_landscape_-_Pedoulas_or_Pedhoulas_village_in_Cyprus_-_countryside_landscape_-_Zypern_Landschaft.jpg",
-  "out": "img/inl/souvla-2.jpg",
+  "f": "Tubers_of_yam_for_sale.jpg",
+  "out": "img/inl/bougna-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Flag_of_Cyprus.svg",
-  "out": "img/flags/cy.png",
+  "f": "Flag_of_New_Caledonia.svg",
+  "out": "img/flags/nc.png",
   "mode": "flag"
  },
  {
-  "f": "Harees.JPG",
-  "out": "img/harees.jpg",
+  "f": "Judd_mat_Gaardebounen.jpg",
+  "out": "img/judd.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Souq_Waqif,_Doha,_Catar,_2013-08-05,_DD_107.JPG",
-  "out": "img/hist/harees.jpg",
+  "f": "Luxembourg_(LU),_Grund_und_Église_Saint-Jean_--_2023_--_8132.jpg",
+  "out": "img/hist/judd.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Crowd_waiting_for_the_Ramadan_cannon_at_Souq_Waqif_in_Doha.jpg",
-  "out": "img/inl/harees-1.jpg",
+  "f": "Vicia_faba,_Santa_Coloma_de_Farners.jpg",
+  "out": "img/inl/judd-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Wheat_Grain.jpg",
-  "out": "img/inl/harees-2.jpg",
+  "f": "Luxembourg_Schengen_from_Markusberg_a.jpg",
+  "out": "img/inl/judd-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Flag_of_Qatar.svg",
-  "out": "img/flags/qa.png",
+  "f": "Flag_of_Luxembourg.svg",
+  "out": "img/flags/lu.png",
   "mode": "flag"
  },
  {
-  "f": "CONCH_FRITTER.jpg",
-  "out": "img/conchfritters.jpg",
+  "f": "Kama.jpg",
+  "out": "img/kama.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Bahamas_1989_(492)_New_Providence_Potter's_Cay,_Nassau_(24386245874).jpg",
-  "out": "img/hist/conchfritters.jpg",
+  "f": "Tallinn_old_town_Aug_2019_141.jpg",
+  "out": "img/hist/kama.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Strombus_gigas_shell_(queen_conch)_(San_Salvador_Island,_Bahamas)_1_(15955706170).jpg",
-  "out": "img/inl/conchfritters-1.jpg",
+  "f": "Old_farmhouse_on_Vilsandi.jpg",
+  "out": "img/inl/kama-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Bahamas_1988_(231)_New_Providence_Potter's_Cay,_Nassau_(23892525122).jpg",
-  "out": "img/inl/conchfritters-2.jpg",
+  "f": "Kefir_glass_london_feb_10.jpg",
+  "out": "img/inl/kama-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Flag_of_the_Bahamas.svg",
-  "out": "img/flags/bs.png",
+  "f": "Flag_of_Estonia.svg",
+  "out": "img/flags/ee.png",
   "mode": "flag"
- },
- {
-  "f": "Nanaimo_Bars_-_flash.jpg",
-  "out": "img/nanaimo.jpg",
-  "mode": "square",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Nanaimo_Harbour,_view_of_Harbourfront_Walkway_and_D_Dock_20240828_2.jpg",
-  "out": "img/hist/nanaimo.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "View_of_Nanaimo_Harbor_showing_the_bastion_and_shipping_(HS85-10-18676).jpg",
-  "out": "img/inl/nanaimo-1.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Seven_sorts_of_cookies_red.png",
-  "out": "img/inl/nanaimo-2.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
  }
 ]
