@@ -76,6 +76,7 @@ content:
             - { value: kapana, label: "カパナ(ナミビア)" }
             - { value: kabsa, label: "カブサ(サウジアラビア)" }
             - { value: kabulipulao, label: "カブリ・パラウ(アフガニスタン)" }
+            - { value: kama, label: "カマ(エストニア)" }
             - { value: currywurst, label: "カリーヴルスト(ドイツ(ベルリン))" }
             - { value: carbonara, label: "カルボナーラ(イタリア)" }
             - { value: karjalanpiirakka, label: "カルヤランピーラッカ(フィンランド(カレリア))" }
@@ -115,6 +116,7 @@ content:
             - { value: jiaozi, label: "ジャオズ(水餃子)(中国(華北))" }
             - { value: jambalaya, label: "ジャンバラヤ(アメリカ(ルイジアナ))" }
             - { value: jerk, label: "ジャークチキン(ジャマイカ)" }
+            - { value: judd, label: "ジュッド・マット・ガーデボウネン(ルクセンブルク)" }
             - { value: jollof, label: "ジョロフライス(ナイジェリア)" }
             - { value: brisket, label: "スモーク・ブリスケット(アメリカ(テキサス))" }
             - { value: smorrebrod, label: "スモーブロー(デンマーク)" }
@@ -214,6 +216,7 @@ content:
             - { value: halusky, label: "ブリンゾベー・ハルシュキ(スロバキア)" }
             - { value: boerewors, label: "ブルボス(南アフリカ)" }
             - { value: buncha, label: "ブンチャー(ベトナム)" }
+            - { value: bougna, label: "ブーニャ(ニューカレドニア)" }
             - { value: pupusa, label: "ププサ(エルサルバドル)" }
             - { value: placinta, label: "プラチンタ(モルドバ)" }
             - { value: pljeskavica, label: "プリェスカヴィツァ(セルビア)" }
@@ -300,6 +303,7 @@ content:
             - { value: vasilopita, label: "ヴァシロピタ(ギリシャ)" }
             - { value: vindaloo, label: "ヴィンダルー(インド(ゴア))" }
             - { value: xiaolongbao, label: "小籠包(中国(上海))" }
+            - { value: naengmyeon, label: "平壌冷麺(北朝鮮(平壌))" }
             - { value: chickenrice, label: "海南鶏飯(チキンライス)(シンガポール)" }
             - { value: luroufan, label: "魯肉飯(ルーローファン)(台湾)" }
             - { value: morilles, label: "鶏のヴァン・ジョーヌとモリーユ茸煮(フランス(ジュラ))" }
