@@ -1,146 +1,122 @@
 [
  {
-  "out": "img/placinta.jpg",
-  "f": "Plăcinta_podana_w_restauracji.jpg",
+  "out": "img/naengmyeon.jpg",
+  "f": "Pyongyang_Naengmyeon_at_Beijing_Okryu_Restaurant.jpg",
   "lic": "CC BY-SA 4.0",
-  "art": "Stuhrchacz"
+  "art": "TurnOnTheNight"
  },
  {
-  "out": "img/hist/placinta.jpg",
-  "f": "Arch_of_Triumph,_Chisinau,_Republic_of_Moldova_(51160304626_cropped).jpg",
-  "lic": "CC0",
-  "art": "Photobank MD from Chisinau, Moldova"
- },
- {
-  "out": "img/inl/placinta-1.jpg",
-  "f": "Blue_painted_traditional_Moldovan_village_house_2024.jpeg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Furkan Akkurt"
- },
- {
-  "out": "img/inl/placinta-2.jpg",
-  "f": "Plăcintă_w_witrynie_piekarni,_Kiszyniów_2024.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Stuhrchacz"
- },
- {
-  "out": "img/flags/md.png",
-  "f": "Flag_of_Moldova.svg",
+  "out": "img/hist/naengmyeon.jpg",
+  "f": "Ongryugwan-kumgangsan-branch.jpg",
   "lic": "Public domain",
-  "art": "Gheorghe Vrabie"
+  "art": "のりまき"
  },
  {
-  "out": "img/souvla.jpg",
-  "f": "Souvla.jpg",
-  "lic": "CC BY 2.0",
-  "art": "George Groutas from Idalion, Cyprus"
+  "out": "img/inl/naengmyeon-1.jpg",
+  "f": "2016-10-16_Taedong_River_(Pyongyang)_01.jpg",
+  "lic": "CC BY-SA 2.0",
+  "art": "Jan Bockaert"
  },
  {
-  "out": "img/hist/souvla.jpg",
-  "f": "Nicosia_Skyline_from_old_town.jpg",
+  "out": "img/inl/naengmyeon-2.jpg",
+  "f": "Buckwheat_instant_noodles.jpg",
+  "lic": "CC0",
+  "art": "Fumikas Sagisavas"
+ },
+ {
+  "out": "img/flags/kp.png",
+  "f": "Flag_of_North_Korea.svg",
+  "lic": "Public domain",
+  "art": "Original: Unknown author Vector: Zscout370"
+ },
+ {
+  "out": "img/bougna.jpg",
+  "f": "Bougna_traditionnel.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Florent Foissac"
+ },
+ {
+  "out": "img/hist/bougna.jpg",
+  "f": "Kanak_case.JPG",
+  "lic": "Public domain",
+  "art": "Bruno.menetrier at French Wikipedia"
+ },
+ {
+  "out": "img/inl/bougna-1.jpg",
+  "f": "Bougna,_New-Caledonia.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Axelyeti"
+ },
+ {
+  "out": "img/inl/bougna-2.jpg",
+  "f": "Tubers_of_yam_for_sale.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Ibn Dagara"
+ },
+ {
+  "out": "img/flags/nc.png",
+  "f": "Flag_of_New_Caledonia.svg",
+  "lic": "Public domain",
+  "art": "Superbenjamin and authors of indicated files."
+ },
+ {
+  "out": "img/judd.jpg",
+  "f": "Judd_mat_Gaardebounen.jpg",
+  "lic": "CC BY-SA 2.0",
+  "art": "UnorthodoxY"
+ },
+ {
+  "out": "img/hist/judd.jpg",
+  "f": "Luxembourg_(LU),_Grund_und_Église_Saint-Jean_--_2023_--_8132.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Dietmar Rabich"
+ },
+ {
+  "out": "img/inl/judd-1.jpg",
+  "f": "Vicia_faba,_Santa_Coloma_de_Farners.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Josep Gesti"
+ },
+ {
+  "out": "img/inl/judd-2.jpg",
+  "f": "Luxembourg_Schengen_from_Markusberg_a.jpg",
   "lic": "CC BY-SA 3.0",
-  "art": "Gab Pavlides"
+  "art": "Cayambe"
  },
  {
-  "out": "img/inl/souvla-1.jpg",
-  "f": "Easter_Feast_Souvla.jpg",
-  "lic": "CC BY 2.0",
-  "art": "Jorge-11"
+  "out": "img/flags/lu.png",
+  "f": "Flag_of_Luxembourg.svg",
+  "lic": "Public domain",
+  "art": "Drawn by User:SKopp"
  },
  {
-  "out": "img/inl/souvla-2.jpg",
-  "f": "04_Cyprus_landscape_-_Pedoulas_or_Pedhoulas_village_in_Cyprus_-_countryside_landscape_-_Zypern_Landschaft.jpg",
+  "out": "img/kama.jpg",
+  "f": "Kama.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "Mmh"
+ },
+ {
+  "out": "img/hist/kama.jpg",
+  "f": "Tallinn_old_town_Aug_2019_141.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Yamen"
+ },
+ {
+  "out": "img/inl/kama-1.jpg",
+  "f": "Old_farmhouse_on_Vilsandi.jpg",
   "lic": "CC BY 3.0",
-  "art": "Marek Ślusarczyk (Tupungato) Photo portfolio"
+  "art": "KalervoK"
  },
  {
-  "out": "img/flags/cy.png",
-  "f": "Flag_of_Cyprus.svg",
-  "lic": "Public domain",
-  "art": "İsmet Güney, SVG by User:Vzb83~commonswiki"
- },
- {
-  "out": "img/harees.jpg",
-  "f": "Harees.JPG",
-  "lic": "CC0",
-  "art": "Miansari66"
- },
- {
-  "out": "img/hist/harees.jpg",
-  "f": "Souq_Waqif,_Doha,_Catar,_2013-08-05,_DD_107.JPG",
-  "lic": "CC BY-SA 3.0",
-  "art": "Diego Delso"
- },
- {
-  "out": "img/inl/harees-1.jpg",
-  "f": "Crowd_waiting_for_the_Ramadan_cannon_at_Souq_Waqif_in_Doha.jpg",
+  "out": "img/inl/kama-2.jpg",
+  "f": "Kefir_glass_london_feb_10.jpg",
   "lic": "CC BY-SA 2.0",
-  "art": "Michael Coghlan @ Flickr"
+  "art": "secretlondon123"
  },
  {
-  "out": "img/inl/harees-2.jpg",
-  "f": "Wheat_Grain.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Michele Castagnetti"
- },
- {
-  "out": "img/flags/qa.png",
-  "f": "Flag_of_Qatar.svg",
+  "out": "img/flags/ee.png",
+  "f": "Flag_of_Estonia.svg",
   "lic": "Public domain",
-  "art": "See File history below for details."
- },
- {
-  "out": "img/conchfritters.jpg",
-  "f": "CONCH_FRITTER.jpg",
-  "lic": "CC BY-SA 2.0",
-  "art": "inazakira"
- },
- {
-  "out": "img/hist/conchfritters.jpg",
-  "f": "Bahamas_1989_(492)_New_Providence_Potter's_Cay,_Nassau_(24386245874).jpg",
-  "lic": "CC BY-SA 2.0",
-  "art": "Rüdiger Stehn from Kiel, Deutschland"
- },
- {
-  "out": "img/inl/conchfritters-1.jpg",
-  "f": "Strombus_gigas_shell_(queen_conch)_(San_Salvador_Island,_Bahamas)_1_(15955706170).jpg",
-  "lic": "CC BY 2.0",
-  "art": "James St. John"
- },
- {
-  "out": "img/inl/conchfritters-2.jpg",
-  "f": "Bahamas_1988_(231)_New_Providence_Potter's_Cay,_Nassau_(23892525122).jpg",
-  "lic": "CC BY-SA 2.0",
-  "art": "Rüdiger Stehn from Kiel, Deutschland"
- },
- {
-  "out": "img/flags/bs.png",
-  "f": "Flag_of_the_Bahamas.svg",
-  "lic": "Public domain",
-  "art": "Government of Bahamas"
- },
- {
-  "out": "img/nanaimo.jpg",
-  "f": "Nanaimo_Bars_-_flash.jpg",
-  "lic": "CC BY 2.0",
-  "art": "Sheri Terris"
- },
- {
-  "out": "img/hist/nanaimo.jpg",
-  "f": "Nanaimo_Harbour,_view_of_Harbourfront_Walkway_and_D_Dock_20240828_2.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "DXR"
- },
- {
-  "out": "img/inl/nanaimo-1.jpg",
-  "f": "View_of_Nanaimo_Harbor_showing_the_bastion_and_shipping_(HS85-10-18676).jpg",
-  "lic": "Public domain",
-  "art": "Howard King"
- },
- {
-  "out": "img/inl/nanaimo-2.jpg",
-  "f": "Seven_sorts_of_cookies_red.png",
-  "lic": "CC BY-SA 4.0",
-  "art": "WhatamIdoing"
+  "art": "Original: Unknown author Vector: SKopp, PeepP and ‍others"
  }
 ]
