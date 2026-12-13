@@ -112,3 +112,13 @@ header.band.hero{padding-top:10px}
 }
 .wcn span{font-size:clamp(20px,2vw,26px);color:var(--ink);font-weight:700;margin-top:4px;line-height:1.25}
 .wcn span{align-self:flex-start}
+/* 選択解除の×と「◯◯の料理」の見出しは出さない。右側は半透明の料理エリア */
+.wcard .wx{display:none!important}
+.wlh{display:none!important}
+@media(min-width:901px){
+.wlist{top:170px!important;bottom:14px;background:rgba(250,246,239,.35)!important;-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);border:1px solid rgba(255,255,255,.6)!important;border-radius:8px!important;padding-top:10px}
+.wls{padding:0 10px 10px}
+.wls>.wpi{background:rgba(250,246,239,.6)!important;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.7)!important;box-shadow:0 2px 8px rgba(40,25,10,.10)}
+.wls>.wpi b{color:var(--ink)}
+.wls>.wpi small,.wls>.wpi em{color:#4a3d32}
+}
