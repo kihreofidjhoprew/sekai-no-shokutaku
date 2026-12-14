@@ -1,134 +1,142 @@
 [
  {
-  "f": "Pyongyang_Naengmyeon_at_Beijing_Okryu_Restaurant.jpg",
-  "out": "img/naengmyeon.jpg",
+  "f": "Kraphao_mu_khai_dao.jpg",
+  "out": "img/krapao.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Ongryugwan-kumgangsan-branch.jpg",
-  "out": "img/hist/naengmyeon.jpg",
+  "f": "Bangkok_Street_Food.jpg",
+  "out": "img/hist/krapao.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "2016-10-16_Taedong_River_(Pyongyang)_01.jpg",
-  "out": "img/inl/naengmyeon-1.jpg",
+  "f": "Ocimum_tenuiflorum_(holy_basil,_tulsi),_flowering_plants_(SaatPilot).jpg",
+  "out": "img/inl/krapao-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Buckwheat_instant_noodles.jpg",
-  "out": "img/inl/naengmyeon-2.jpg",
+  "f": "ข้าวราดผัดกะเพราหมูไข่ดาว.jpg",
+  "out": "img/inl/krapao-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Flag_of_North_Korea.svg",
-  "out": "img/flags/kp.png",
-  "mode": "flag"
- },
- {
-  "f": "Bougna_traditionnel.jpg",
-  "out": "img/bougna.jpg",
+  "f": "Gambas_al_ajillo.jpg",
+  "out": "img/gambasajillo.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Kanak_case.JPG",
-  "out": "img/hist/bougna.jpg",
+  "f": "Madrid-Plaza_Mayor-Tapas_bar.jpg",
+  "out": "img/hist/gambasajillo.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Bougna,_New-Caledonia.jpg",
-  "out": "img/inl/bougna-1.jpg",
+  "f": "Cazuelilla_barro_Portillo_lou.jpg",
+  "out": "img/inl/gambasajillo-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Tubers_of_yam_for_sale.jpg",
-  "out": "img/inl/bougna-2.jpg",
+  "f": "Gambas_con_ajillo,_La_Mata,_La_Palma.jpg",
+  "out": "img/inl/gambasajillo-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Flag_of_New_Caledonia.svg",
-  "out": "img/flags/nc.png",
-  "mode": "flag"
- },
- {
-  "f": "Judd_mat_Gaardebounen.jpg",
-  "out": "img/judd.jpg",
+  "f": "Beef_Stroganoff-02_cropped.jpg",
+  "out": "img/stroganoff.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Luxembourg_(LU),_Grund_und_Église_Saint-Jean_--_2023_--_8132.jpg",
-  "out": "img/hist/judd.jpg",
+  "f": "Stroganov_Palace,_2006_(01).jpg",
+  "out": "img/hist/stroganoff.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Vicia_faba,_Santa_Coloma_de_Farners.jpg",
-  "out": "img/inl/judd-1.jpg",
+  "f": "Sour_Cream.jpg",
+  "out": "img/inl/stroganoff-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Luxembourg_Schengen_from_Markusberg_a.jpg",
-  "out": "img/inl/judd-2.jpg",
+  "f": "Beef_Stroganoff-03.jpg",
+  "out": "img/inl/stroganoff-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Flag_of_Luxembourg.svg",
-  "out": "img/flags/lu.png",
-  "mode": "flag"
- },
- {
-  "f": "Kama.jpg",
-  "out": "img/kama.jpg",
+  "f": "Quesadilla_de_flor_de_calabaza_con_quesillo.jpg",
+  "out": "img/quesadilla.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Tallinn_old_town_Aug_2019_141.jpg",
-  "out": "img/hist/kama.jpg",
+  "f": "Street_Food_Vendors_in_Mexico_City_(46733015744).jpg",
+  "out": "img/hist/quesadilla.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Old_farmhouse_on_Vilsandi.jpg",
-  "out": "img/inl/kama-1.jpg",
+  "f": "01_Queso_Mexicano_Oaxaca.jpg",
+  "out": "img/inl/quesadilla-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Kefir_glass_london_feb_10.jpg",
-  "out": "img/inl/kama-2.jpg",
+  "f": "Flor_de_calabaza_para_guizar.jpg",
+  "out": "img/inl/quesadilla-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Flag_of_Estonia.svg",
-  "out": "img/flags/ee.png",
-  "mode": "flag"
+  "f": "Samosas_and_pakoras_in_Jaipur,_India.jpg",
+  "out": "img/samosa.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Chandni_Chowk,_2008_(10).JPG",
+  "out": "img/hist/samosa.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Samosas_being_prepared_at_Nagpur.jpg",
+  "out": "img/inl/samosa-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Samosa_with_tea.jpg",
+  "out": "img/inl/samosa-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
  }
 ]
