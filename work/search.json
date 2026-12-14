@@ -1,10 +1,261 @@
 {
- "bmE-0": {
-  "q": "Banh mi sandwich",
+ "smF-0": {
+  "q": "Samosa",
   "c": []
  },
- "bmE-1": {
-  "q": "Bánh mì sandwich",
-  "c": []
+ "smF-1": {
+  "q": "Chandni Chowk",
+  "c": [
+   {
+    "f": "Chandni_Chowk_Area.jpg",
+    "w": 4284,
+    "h": 5712,
+    "lic": "CC0",
+    "art": "Pecha tenzin",
+    "desc": "Chandni Chowk Area"
+   },
+   {
+    "f": "Chandni_Chowk,_2008_(10).JPG",
+    "w": 3008,
+    "h": 2000,
+    "lic": "CC BY-SA 3.0",
+    "art": "Bahnfrend",
+    "desc": "Street scene in Chandni Chowk Road, Chandni Chowk, Delhi, India."
+   },
+   {
+    "f": "Chandni_Chowk_Temple_and_Red_Fort.jpg",
+    "w": 3888,
+    "h": 2592,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pallav.journo",
+    "desc": "Chandni Chowk Temple and Red Fort"
+   },
+   {
+    "f": "Chandni_Chowk_Map.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ravi Dwivedi",
+    "desc": "Chandni Chowk Map supported by wooden poles. Chandni Chowk is a place in Delhi, India."
+   },
+   {
+    "f": "Delhi,_Chandni_Chowk_(2108804336).jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 2.0",
+    "art": "juggadery",
+    "desc": "Delhi, Chandni Chowk the yellow building on the very left is State Bank of India (SBI) Chandni Chowk branch. indie 061"
+   },
+   {
+    "f": "Chandni_chowk_pune_(3).jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 3.0",
+    "art": "Tehniyatshaikh",
+    "desc": "Chandni chowk, Pune, India"
+   },
+   {
+    "f": "Chandni_Chowk_Elderly_People.jpg",
+    "w": 3888,
+    "h": 2592,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pallav.journo",
+    "desc": "Chandni Chowk Elderly People"
+   },
+   {
+    "f": "Chandni_chowk_pune_(1).jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 3.0",
+    "art": "Tehniyatshaikh",
+    "desc": "Chandni chowk, Pune, India"
+   },
+   {
+    "f": "Chandni_chowk_pune.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 3.0",
+    "art": "Tehniyatshaikh",
+    "desc": "Chandni chowk, Pune, India"
+   },
+   {
+    "f": "Chandni_Chowk_Garbage_Boy.jpg",
+    "w": 1091,
+    "h": 1636,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pallav.journo",
+    "desc": "Garbage picker boy in Chandni Chowk"
+   },
+   {
+    "f": "Chandni_chowk_pune_(2).jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 3.0",
+    "art": "Tehniyatshaikh",
+    "desc": "Chandni chowk, Pune, India"
+   },
+   {
+    "f": "Species_shop_in_Chandni_Chowk.jpg",
+    "w": 2464,
+    "h": 1632,
+    "lic": "CC BY-SA 4.0",
+    "art": "SimónK",
+    "desc": "Comercio de especias en Chandni Chowk, Dehli, India"
+   }
+  ]
+ },
+ "smF-2": {
+  "q": "Samosa frying street",
+  "c": [
+   {
+    "f": "Samosa_4.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Gaurav Dhwaj Khadka",
+    "desc": "Samosa."
+   },
+   {
+    "f": "Samosa_and_Fried_Whole_Chilli.PNG",
+    "w": 602,
+    "h": 606,
+    "lic": "CC BY-SA 4.0",
+    "art": "Soumya Mukherjee",
+    "desc": "Samosa, a staple pan-Indian snack served with fried chillies"
+   },
+   {
+    "f": "Local_Samosa_shop_in_Bihar.jpg",
+    "w": 3000,
+    "h": 3251,
+    "lic": "CC BY-SA 4.0",
+    "art": "Satyamazp",
+    "desc": "समोसा बेहद प्रसिद्ध भारतीय व्यंजन है, जो की पूरे भारत वर्ष में खाया जाता है, इसी क्रम में बिहार के किसी गांव में सड़क के किनारे इस ढाबे पर बुजुर्ग व्यक्ति द्वार"
+   },
+   {
+    "f": "Samosa_kadapa.jpg",
+    "w": 2084,
+    "h": 3198,
+    "lic": "CC BY-SA 4.0",
+    "art": "Vara Prasad Reddy Thallapalli",
+    "desc": "Samosa, a crispy and spicy deep fried snack that has an crisp and flaky outer layer made of maida and rich filling of mashed potato, peas and spices is a popula"
+   },
+   {
+    "f": "Samosa_Seller.jpg",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rrthakur22",
+    "desc": "A roadside shop selling fried eatables in Delhi."
+   },
+   {
+    "f": "Fried_Samosa.jpg",
+    "w": 3060,
+    "h": 4080,
+    "lic": "CC0",
+    "art": "Salma kyari",
+    "desc": "A picture of fried samosa"
+   },
+   {
+    "f": "Samosa_with_tea.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "KSweth",
+    "desc": "Samosa is a popular street food. It is a savory fried pastry filled with cooked potatoes, peas and onions. It is served hot with a spicy gravy."
+   },
+   {
+    "f": "Samosas_being_prepared_at_Nagpur.jpg",
+    "w": 1418,
+    "h": 1062,
+    "lic": "CC BY 3.0",
+    "art": "Ganesh Dhamodkar",
+    "desc": "Samosas being prepared at Nagpur."
+   },
+   {
+    "f": "Puris_being_deep_fried,_Varanasi.jpg",
+    "w": 1663,
+    "h": 1109,
+    "lic": "CC BY-SA 2.0",
+    "art": "Ben Snooks from Melbourne, Australia",
+    "desc": "Varanasi, India"
+   },
+   {
+    "f": "Samosas_and_pakoras_in_Jaipur,_India.jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "CC BY-SA 2.0",
+    "art": "Rishabh Mathur",
+    "desc": "Samosas are the triangular folded and sealed dough crepe-like food with stuffing inside. Once stuffed and sealed, they are fried to a golden brown crust. Pakora"
+   },
+   {
+    "f": "Indian_samosa.jpg",
+    "w": 1280,
+    "h": 853,
+    "lic": "CC BY-SA 4.0",
+    "art": "Amanthi Ganapathi",
+    "desc": "A samosa is baked for fried dish with a savoury filling. It is one of the most popular food in streets of India."
+   },
+   {
+    "f": "Samosa_snack.JPG",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rohanthakray",
+    "desc": "An evening snack to go with tea served hot with fried chilies saute with salt"
+   }
+  ]
+ },
+ "smF-3": {
+  "q": "Ajwain seeds",
+  "c": [
+   {
+    "f": "Vamu_chettu_(వాము).jpg",
+    "w": 3000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mukesh721",
+    "desc": "In English, Vamu refers to Ajwain seeds, also known as carom seeds or bishop's weed. It is a spice commonly used in South Asian cuisine, particularly in India. "
+   },
+   {
+    "f": "Hot_&_Salty_Puri.jpg",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sulabha prabhune",
+    "desc": "Hot &amp; Salty Puris spiced with jeera (cumin seeds) and owa (Ajwain seeds)"
+   },
+   {
+    "f": "Ajwaini_Fish_Tikka.jpg",
+    "w": 681,
+    "h": 952,
+    "lic": "CC BY-SA 4.0",
+    "art": "Msroshni905",
+    "desc": "Defining India-ness to the core, the Betki fish (Barramundi) is marinated in the core of Indian spices including ajwain (coram seeds), chili powder, cumin seeds"
+   },
+   {
+    "f": "Buttermilk_Rasam.jpg",
+    "w": 4520,
+    "h": 3168,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jamstechs",
+    "desc": "A hot rasam made with turmeric powder,butter milk,ajwain seeds"
+   },
+   {
+    "f": "Pajemadipule_Adye-_Home-_Mangalore,_Karnataka-_DSC_0001.jpg",
+    "w": 5961,
+    "h": 3974,
+    "lic": "CC BY-SA 4.0",
+    "art": "Vaidehi Pujary",
+    "desc": "Pajemadipule Adye and Nungel Thararayida Paladya (Rice Cake Rolls with Dried Coconut Curry) A traditional Tulunadu breakfast dish is Pajemadipela Adye, which li"
+   },
+   {
+    "f": "Name_of_the_Food_-_Belwa_Kachori_Breakfast_Thali._Location_-_My_House,_Jamshedpur._State_Name_-_Jharkhand._Serial_Number-_001.jpg",
+    "w": 2504,
+    "h": 2504,
+    "lic": "CC BY-SA 4.0",
+    "art": "Curcumaamada",
+    "desc": "Kachoris are fried unleavened breads of sorts made from kneaded flour that has sat for some time. These are a popular breakfast item in the whole of India, majo"
+   }
+  ]
  }
 }
