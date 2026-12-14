@@ -1,110 +1,207 @@
 {
- "kpC-0": {
-  "q": "Phat kaphrao",
-  "c": []
- },
- "bmC-0": {
-  "q": "Banh mi",
-  "c": []
- },
- "sgC-0": {
-  "q": "Beef Stroganoff",
+ "kpD-0": {
+  "q": "Pad kaprao",
   "c": [
    {
-    "f": "Beef_stroganoff_with_pasta.jpg",
-    "w": 2000,
-    "h": 1500,
-    "lic": "CC BY 2.0",
-    "art": "benketaro",
-    "desc": "This is an image of beef stroganoff with pasta."
-   },
-   {
-    "f": "Beef_Stroganoff-01.jpg",
-    "w": 1600,
-    "h": 1067,
-    "lic": "CC BY 2.0",
-    "art": "Pittaya Sroilong",
-    "desc": "Beef Stroganoff"
-   },
-   {
-    "f": "Beef_Stroganoff-02_cropped.jpg",
-    "w": 1268,
-    "h": 955,
-    "lic": "CC BY 2.0",
-    "art": "Pittaya Sroilong (original file) ; cropped and retouched by Off-shell",
-    "desc": "Beef Stroganoff"
-   },
-   {
-    "f": "Beef_Stroganoff_russian_themed_dinner.jpg",
-    "w": 3607,
-    "h": 2536,
-    "lic": "CC BY 2.0",
-    "art": "Theresa Power",
-    "desc": "Russian themed dinner by @ChefJKennedy for @BonnieStern's book club: Braise and roast of J.K beef stroganoff"
-   },
-   {
-    "f": "Hamburger_Helper_Beef_Stroganoff.jpg",
-    "w": 3904,
-    "h": 2727,
+    "f": "Basil_fried_crispy_pork_with_rice_-_Chiang_Mai_-_2017-07-11_(002).jpg",
+    "w": 4032,
+    "h": 3024,
     "lic": "CC0",
-    "art": "Di (they-them)",
-    "desc": "Hamburger Helper beef stroganoff"
+    "art": "Iudexvivorum",
+    "desc": "Basil fried crispy pork with rice (ข้าวกะเพราหมูกรอบ) as sold in Chiang Mai, Thailand."
    },
    {
-    "f": "Beef_Stroganoff_ingredients.png",
-    "w": 1485,
-    "h": 1788,
-    "lic": "CC BY-SA 4.0",
-    "art": "GeoO",
-    "desc": "Beef Stroganoff ingredients. The visual was created on the basis of free images."
+    "f": "Kraphao_mu_khai_dao.jpg",
+    "w": 1920,
+    "h": 1920,
+    "lic": "CC BY-SA 3.0",
+    "art": "Takeaway",
+    "desc": "Kraphao mu khai dao (Thai script: กะเพราหมูไข่ดาว) is basil-fried minced pork served with a fried egg and steamed rice. The green bits on top of the egg yolk ar"
    },
    {
-    "f": "Estrogonofe_de_rins.jpg",
-    "w": 3120,
-    "h": 4160,
-    "lic": "CC BY-SA 4.0",
-    "art": "Eugenio Hansen, OFS",
-    "desc": "Beef Stroganoff of kidneys"
+    "f": "Kao_Rad_Pad_Kra-pao_-_Unithai_2023-07-08.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC0",
+    "art": "Andy Li",
+    "desc": "Description on menu: \"Your selection of minced chicken or pork [pork chosen here] stir-fried with fresh chillies, onions, bell peppers and basil leaves served w"
    },
    {
-    "f": "俄式牛仔柳意大利粉.jpg",
+    "f": "Dinner_at_Unithai_2023-08-17.jpg",
     "w": 3024,
     "h": 4032,
     "lic": "CC0",
     "art": "Andy Li",
-    "desc": "Beef Stroganoff Spaghetti"
+    "desc": "Items and their descriptions on menu: top: Kao Rad Pad Kra-pao (with chicken) - \"Your selection of minced chicken or pork stir-fried with fresh chillies, onions"
    },
    {
-    "f": "Beef_Stroganoff_01.jpg",
-    "w": 3591,
-    "h": 2356,
-    "lic": "CC BY 2.0",
-    "art": "Key West Wedding Photography",
-    "desc": "Beef Stroganoff"
+    "f": "集美苑餐厅的打抛饭.jpg",
+    "w": 3571,
+    "h": 2679,
+    "lic": "CC BY-SA 4.0",
+    "art": "向史公哲曰",
+    "desc": "​这是我前去厦门理工学院位于旺角大学城商业街的食堂集美苑餐厅点的一份打抛饭"
    },
    {
-    "f": "Beef_Stroganoff_03.jpg",
-    "w": 3631,
-    "h": 2750,
-    "lic": "CC BY 2.0",
-    "art": "Key West Wedding Photography",
-    "desc": "Beef Stroganoff"
+    "f": "ข้าวราดผัดกะเพราหมูไข่ดาว.jpg",
+    "w": 4896,
+    "h": 3264,
+    "lic": "CC BY 4.0",
+    "art": "Vee Satayamas",
+    "desc": "Rice with Pad Ka-prao Moo and a Fried egg"
    },
    {
-    "f": "Beef_Stroganoff_04.jpg",
-    "w": 3863,
-    "h": 2673,
-    "lic": "CC BY 2.0",
-    "art": "Key West Wedding Photography",
-    "desc": "Beef Stroganoff"
+    "f": "Gai_Pad_Grapow_with_rice_-_Ghin_Khao_AUD10.90_(3973729228).jpg",
+    "w": 2048,
+    "h": 1370,
+    "lic": "CC BY-SA 2.0",
+    "art": "Alpha from Melbourne, Australia",
+    "desc": "Gai Pad Grapow, stir fry of chicken with basil and chilli, is a pretty classic Thai dish. Ghin Khao's version was full of sweet soy, crisp vegetables and lean s"
    },
    {
-    "f": "Beef_Stroganoff-03.jpg",
-    "w": 1280,
-    "h": 960,
+    "f": "Stir_fry_with_chilli_&_basil_(Pad_Krapow)_with_chicken_and_rice_-_Thai_Dish_2026-11-24.jpg",
+    "w": 8160,
+    "h": 6144,
+    "lic": "CC0",
+    "art": "Andy Li",
+    "desc": "Description on menu: \"Thai popular fried dish, hot and spicy with chilli, garlic and basil.\""
+   },
+   {
+    "f": "Pad_bai_kra_pao_(with_pork)_&_Peek_gai_yad_sai_-_Pailin_Thai_Restaurant_2026-07-03.jpg",
+    "w": 8160,
+    "h": 6144,
+    "lic": "CC0",
+    "art": "Andy Li",
+    "desc": "Dishes and their descriptions on the menu: top: Pad bai kra pao - \"Typical spicy Thai stir-fry made with Garlic, fresh chillies, onion, red and green peppers, h"
+   },
+   {
+    "f": "Kao_Rad_Pad_Kra-pao_with_chicken_and_fried_egg_-_Unithai_2025-07-30.jpg",
+    "w": 8160,
+    "h": 6144,
+    "lic": "CC0",
+    "art": "Andy Li",
+    "desc": "Description on menu: \"Your selection of minced chicken or pork stir-fried with fresh chillies, onions, bell peppers and basil leaves served with steamed rice. A"
+   },
+   {
+    "f": "Ka-phrao_mu_(basil_fried_pork)_with_rice_&_egg,_Bangkok,_2019-03-31_(2).jpg",
+    "w": 3792,
+    "h": 2268,
+    "lic": "CC0",
+    "art": "Bitterschoko",
+    "desc": "A typical plate of ka-phrao mu (กะเพราหมู), a dish of pork (here mixed pork, including sliced pork, minced pork, and crispy pork) stir-fried with holy basil, se"
+   },
+   {
+    "f": "Daging_Pad_Kra_Pao.jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mdsheth1986",
+    "desc": "Pad Kra Pao , dibuat dari daging cincang ditumis bersama cili api, bawang, daun selasih."
+   }
+  ]
+ },
+ "bmD-0": {
+  "q": "Bánh mì",
+  "c": []
+ },
+ "sgD-0": {
+  "q": "Stroganov Palace",
+  "c": [
+   {
+    "f": "Stroganov_Palace,_2006_(01).jpg",
+    "w": 2896,
+    "h": 1980,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bahnfrend",
+    "desc": "Stroganov Palace"
+   },
+   {
+    "f": "Stroganov_Palace,_2006_(02).jpg",
+    "w": 2908,
+    "h": 1938,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bahnfrend",
+    "desc": "Stroganov Palace"
+   },
+   {
+    "f": "Строгановский_дворец_(2).jpg",
+    "w": 3050,
+    "h": 1501,
+    "lic": "CC BY-SA 1.0",
+    "art": "George Shuklin (talk)",
+    "desc": "The Stroganov Palace in St. Petersburg, Russia"
+   },
+   {
+    "f": "Stroganov_Palace-.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 4.0",
+    "art": "Yair Haklai",
+    "desc": "Stroganov Palace"
+   },
+   {
+    "f": "Stroganov_Palace_01.JPG",
+    "w": 2816,
+    "h": 2112,
+    "lic": "CC BY-SA 3.0",
+    "art": "Корзун Андрей (Kor!An)",
+    "desc": "Saint Petersburg. Stroganov Palace."
+   },
+   {
+    "f": "Stroganov_palace_and_Police_bridge.jpg",
+    "w": 1920,
+    "h": 1427,
+    "lic": "Public domain",
+    "art": "Каррик Василий (Вильям) Андреевич",
+    "desc": "Фасад Строгановского дворца на Невском проспекте"
+   },
+   {
+    "f": "Stroganov_Palace_(21145919435).jpg",
+    "w": 5520,
+    "h": 3680,
     "lic": "CC BY 2.0",
-    "art": "V 2",
-    "desc": "Stroganoff Ingredients: 2 pounds beef stew meat, cut into 1-inch pieces 1 large (1 cup) onion, chopped 2 tablespoons French Dip Concentrated Au Jus Sauce* 1 tea"
+    "art": "Jorge Láscar from Melbourne, Australia",
+    "desc": "The Stroganov Palace (Строгановский дворец) is a Late Baroque palace at the intersection of the Moika River and Nevsky Prospect in St. Petersburg, Russia. The p"
+   },
+   {
+    "f": "Stroganov_Palace_(21120254776).jpg",
+    "w": 5520,
+    "h": 3680,
+    "lic": "CC BY 2.0",
+    "art": "Jorge Láscar from Melbourne, Australia",
+    "desc": "The Stroganov Palace (Строгановский дворец) is a Late Baroque palace at the intersection of the Moika River and Nevsky Prospect in St. Petersburg, Russia. The p"
+   },
+   {
+    "f": "Saint_Petersburg_Stroganov_Palace_IMG_6912_1280.jpg",
+    "w": 1707,
+    "h": 1280,
+    "lic": "CC BY-SA 3.0",
+    "art": "Alexxx1979",
+    "desc": "Saint Petersburg. Stroganov Palace"
+   },
+   {
+    "f": "RR5111-0060R_100-летие_Русского_музея.png",
+    "w": 1040,
+    "h": 1040,
+    "lic": "Public domain",
+    "art": "Central Bank of Russia",
+    "desc": "Commemorative coin - 100 th Anniversary of the Russian Museum"
+   },
+   {
+    "f": "Stroganov_Palace_at_night_01.jpg",
+    "w": 2816,
+    "h": 1644,
+    "lic": "CC BY-SA 4.0",
+    "art": "Andrey Korzun",
+    "desc": "Saint Petersburg. Stroganov Palace at night."
+   },
+   {
+    "f": "At_Stroganov_Palace_(15688208104).jpg",
+    "w": 4320,
+    "h": 3240,
+    "lic": "CC BY-SA 2.0",
+    "art": "Pavel Kirillov from St.Petersburg, Russia",
+    "desc": "Outside Russia this aristocratic family is best known for Beef Stroganoff."
    }
   ]
  }
