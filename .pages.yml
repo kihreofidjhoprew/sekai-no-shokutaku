@@ -82,6 +82,7 @@ content:
             - { value: karjalanpiirakka, label: "カルヤランピーラッカ(フィンランド(カレリア))" }
             - { value: gallopinto, label: "ガジョ・ピント(コスタリカ)" }
             - { value: gazpacho, label: "ガスパチョ(スペイン)" }
+            - { value: gambasajillo, label: "ガンバス・アル・アヒージョ(スペイン)" }
             - { value: gumbo, label: "ガンボ(アメリカ(ルイジアナ))" }
             - { value: kisra, label: "キスラ(スーダン)" }
             - { value: kibbeh, label: "キッベ(レバノン)" }
@@ -92,6 +93,7 @@ content:
             - { value: qurutob, label: "クルトブ(タジキスタン)" }
             - { value: goulash, label: "グヤーシュ(ハンガリー)" }
             - { value: griot, label: "グリオ(ハイチ)" }
+            - { value: quesadilla, label: "ケサディーヤ(メキシコ)" }
             - { value: kelewele, label: "ケレウェレ(ガーナ)" }
             - { value: kasespatzle, label: "ケーゼシュペッツレ(ドイツ)" }
             - { value: kokoda, label: "ココダ(フィジー)" }
@@ -103,6 +105,7 @@ content:
             - { value: sabzipolo, label: "サブズィ・ポロ・マーヒー(イラン)" }
             - { value: samgyetang, label: "サムゲタン(韓国)" }
             - { value: samsa, label: "サムサ(ウズベキスタン)" }
+            - { value: samosa, label: "サモサ(インド)" }
             - { value: saltah, label: "サルタ(イエメン)" }
             - { value: saltena, label: "サルテーニャ(ボリビア)" }
             - { value: sarmale, label: "サルマーレ(ルーマニア)" }
@@ -187,6 +190,7 @@ content:
             - { value: pastizzi, label: "パスティッツィ(マルタ)" }
             - { value: bastilla, label: "パスティーラ(モロッコ)" }
             - { value: pastelchoclo, label: "パステル・デ・チョクロ(チリ)" }
+            - { value: krapao, label: "パッ・カプラオ(ガパオライス)(タイ)" }
             - { value: tucupi, label: "パト・ノ・トゥクピ(ブラジル(パラー))" }
             - { value: panettone, label: "パネットーネ(イタリア(ミラノ))" }
             - { value: pavlova, label: "パブロバ(オーストラリア・ニュージーランド)" }
@@ -195,6 +199,7 @@ content:
             - { value: khinkali, label: "ヒンカリ(ジョージア)" }
             - { value: bibimbap, label: "ビビンバ(韓国)" }
             - { value: biryani, label: "ビリヤニ(インド(ハイデラバード))" }
+            - { value: stroganoff, label: "ビーフストロガノフ(ロシア)" }
             - { value: pierogi, label: "ピエロギ(ポーランド)" }
             - { value: margherita, label: "ピッツァ・マルゲリータ(イタリア)" }
             - { value: piragi, label: "ピーラーギ(ラトビア)" }
