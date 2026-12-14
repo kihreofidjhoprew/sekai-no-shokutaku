@@ -1,252 +1,111 @@
 {
- "kpB-0": {
+ "kpC-0": {
   "q": "Phat kaphrao",
   "c": []
  },
- "kpB-1": {
-  "q": "Bangkok street food",
+ "bmC-0": {
+  "q": "Banh mi",
+  "c": []
+ },
+ "sgC-0": {
+  "q": "Beef Stroganoff",
   "c": [
    {
-    "f": "Bangkok_Street_Food.jpg",
-    "w": 6784,
-    "h": 4525,
+    "f": "Beef_stroganoff_with_pasta.jpg",
+    "w": 2000,
+    "h": 1500,
     "lic": "CC BY 2.0",
-    "art": "Radek Kucharski",
-    "desc": "Bangkok`s Chinatown"
+    "art": "benketaro",
+    "desc": "This is an image of beef stroganoff with pasta."
    },
    {
-    "f": "Bangkok_street_food_vendor.jpg",
-    "w": 2592,
-    "h": 1944,
-    "lic": "Public domain",
-    "art": "David",
-    "desc": "Street food in Bangkok, Thailand."
+    "f": "Beef_Stroganoff-01.jpg",
+    "w": 1600,
+    "h": 1067,
+    "lic": "CC BY 2.0",
+    "art": "Pittaya Sroilong",
+    "desc": "Beef Stroganoff"
    },
    {
-    "f": "Baby_octopuses_street_food_Bangkok.jpg",
+    "f": "Beef_Stroganoff-02_cropped.jpg",
+    "w": 1268,
+    "h": 955,
+    "lic": "CC BY 2.0",
+    "art": "Pittaya Sroilong (original file) ; cropped and retouched by Off-shell",
+    "desc": "Beef Stroganoff"
+   },
+   {
+    "f": "Beef_Stroganoff_russian_themed_dinner.jpg",
+    "w": 3607,
+    "h": 2536,
+    "lic": "CC BY 2.0",
+    "art": "Theresa Power",
+    "desc": "Russian themed dinner by @ChefJKennedy for @BonnieStern's book club: Braise and roast of J.K beef stroganoff"
+   },
+   {
+    "f": "Hamburger_Helper_Beef_Stroganoff.jpg",
+    "w": 3904,
+    "h": 2727,
+    "lic": "CC0",
+    "art": "Di (they-them)",
+    "desc": "Hamburger Helper beef stroganoff"
+   },
+   {
+    "f": "Beef_Stroganoff_ingredients.png",
+    "w": 1485,
+    "h": 1788,
+    "lic": "CC BY-SA 4.0",
+    "art": "GeoO",
+    "desc": "Beef Stroganoff ingredients. The visual was created on the basis of free images."
+   },
+   {
+    "f": "Estrogonofe_de_rins.jpg",
+    "w": 3120,
+    "h": 4160,
+    "lic": "CC BY-SA 4.0",
+    "art": "Eugenio Hansen, OFS",
+    "desc": "Beef Stroganoff of kidneys"
+   },
+   {
+    "f": "俄式牛仔柳意大利粉.jpg",
     "w": 3024,
     "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Gzzz",
-    "desc": "Small octopuses on a street food market in Bangkok (Thailand)"
+    "lic": "CC0",
+    "art": "Andy Li",
+    "desc": "Beef Stroganoff Spaghetti"
    },
    {
-    "f": "Bangkok_Thailand_Street_Food_Seller.JPG",
-    "w": 2304,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "Alex Kovacheva",
-    "desc": "Street food seller in Bangkok, Thailand."
-   },
-   {
-    "f": "Bangkok_street_food_stall_(20076134614).jpg",
-    "w": 1000,
-    "h": 1333,
+    "f": "Beef_Stroganoff_01.jpg",
+    "w": 3591,
+    "h": 2356,
     "lic": "CC BY 2.0",
-    "art": "Vee Satayamas from Bangkok, Thailand",
-    "desc": "Bangkok street food stall"
+    "art": "Key West Wedding Photography",
+    "desc": "Beef Stroganoff"
    },
    {
-    "f": "Street_food,_Bangkok_Bicycle_Tour.jpg",
-    "w": 2592,
-    "h": 1458,
+    "f": "Beef_Stroganoff_03.jpg",
+    "w": 3631,
+    "h": 2750,
     "lic": "CC BY 2.0",
-    "art": "David McKelvey from Brisbane, Australia",
-    "desc": "Street food stall in Bangkok's oldtown visited during a themed bicycle tour through the Thai capital."
+    "art": "Key West Wedding Photography",
+    "desc": "Beef Stroganoff"
    },
    {
-    "f": "A_man_prepares_food_in_a_market_in_Bangkok,_Thailand.jpg",
-    "w": 4000,
-    "h": 6000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Raulrdzarias",
-    "desc": "A man prepares food in a crowded market in the city of Bangkok, Thailand."
+    "f": "Beef_Stroganoff_04.jpg",
+    "w": 3863,
+    "h": 2673,
+    "lic": "CC BY 2.0",
+    "art": "Key West Wedding Photography",
+    "desc": "Beef Stroganoff"
    },
    {
-    "f": "Scene_at_Street_Food_Stall_-_Bangkok_-_Thailand_(34695418445).jpg",
-    "w": 2736,
-    "h": 3648,
-    "lic": "CC BY-SA 2.0",
-    "art": "Adam Jones from Kelowna, BC, Canada",
-    "desc": "Scene at Street Food Stall - Bangkok - Thailand"
-   },
-   {
-    "f": "Street_Food_Dinner_Bangkok_(80298455).jpeg",
-    "w": 2048,
-    "h": 1250,
-    "lic": "CC BY 3.0",
-    "art": "Gerrit Phil Baumann",
-    "desc": "500px provided description: Street food alley Sukhumvit 38 in Bangkok --- You want to connect? www.facebook.com/TheUrbanElephant [#Street food ,#Thai Street Foo"
-   },
-   {
-    "f": "Insect_food_stall.JPG",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY-SA 3.0",
-    "art": "User:Takoradee",
-    "desc": "Common insect food stall in Bangkok, Thailand. Counter-clockwise, from the back-left to the front - locusts, bamboo-worms, moth chrysalis, crickets, scorpions, "
-   },
-   {
-    "f": "Street_food_vendor,_rainy_afternoon,_Soi_Cowboy,_Bangkok_(44473846425).jpg",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC BY-SA 2.0",
-    "art": "Blemished Paradise",
-    "desc": "Afternoon outside opening hours of the gogo bars."
-   },
-   {
-    "f": "Sleeping_street_food_vendor_in_Bangkok.jpg",
-    "w": 4449,
-    "h": 3119,
-    "lic": "CC BY-SA 4.0",
-    "art": "Krzysztof Golik",
-    "desc": "Sleeping street food vendor somewhere in Bangkok, Thailand"
+    "f": "Beef_Stroganoff-03.jpg",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC BY 2.0",
+    "art": "V 2",
+    "desc": "Stroganoff Ingredients: 2 pounds beef stew meat, cut into 1-inch pieces 1 large (1 cup) onion, chopped 2 tablespoons French Dip Concentrated Au Jus Sauce* 1 tea"
    }
   ]
- },
- "kpB-2": {
-  "q": "Ocimum tenuiflorum",
-  "c": [
-   {
-    "f": "Ocimum_tenuiflorum_3_09_2012.JPG",
-    "w": 1656,
-    "h": 2947,
-    "lic": "CC BY-SA 3.0",
-    "art": "Joydeep",
-    "desc": "Ocimum tenuiflorum flower."
-   },
-   {
-    "f": "Holy_Basil_edit2.jpg",
-    "w": 1173,
-    "h": 1711,
-    "lic": "CC BY-SA 2.5",
-    "art": "Muhammad Mahdi Karim",
-    "desc": "Ocimum tenuiflorum, Holy Basil flowers"
-   },
-   {
-    "f": "Tulsi-flower.JPG",
-    "w": 3000,
-    "h": 4000,
-    "lic": "CC BY 3.0",
-    "art": "Vaikoovery",
-    "desc": "Tulsi Flower"
-   },
-   {
-    "f": "Thulasi2.jpg",
-    "w": 3008,
-    "h": 2000,
-    "lic": "CC BY-SA 2.5",
-    "art": "Challiyan at Malayalam Wikipedia",
-    "desc": "Thulasi"
-   },
-   {
-    "f": "Ocimum_tenuiflorum_24_08_2012.JPG",
-    "w": 1863,
-    "h": 2485,
-    "lic": "CC BY-SA 3.0",
-    "art": "Joydeep",
-    "desc": "Ocimum tenuiflorum flower"
-   },
-   {
-    "f": "Ocimum_tenuiflorum_5725.jpg",
-    "w": 3008,
-    "h": 2000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Vengolis",
-    "desc": "Ocimum tenuiflorum"
-   },
-   {
-    "f": "Tulsi_or_tulasi_plant_(Ocimum_tenuiflorum)_in_West_Bengal.jpg",
-    "w": 4160,
-    "h": 3120,
-    "lic": "CC BY-SA 4.0",
-    "art": "Billjones94",
-    "desc": "Tulsi or tulasi plant (Ocimum tenuiflorum) in West Bengal, India. Photo taken on June 9, 2022."
-   },
-   {
-    "f": "Holy_Basil_(Ocimum_tenuiflorum)_plant_captured_at_night.jpg",
-    "w": 2308,
-    "h": 3748,
-    "lic": "CC BY-SA 4.0",
-    "art": "Billjones94",
-    "desc": "Holy Basil (Ocimum tenuiflorum) plant captured at night. Photo taken in May 2022."
-   },
-   {
-    "f": "Ocimum_tenuiflorum_of_salem.jpg",
-    "w": 1054,
-    "h": 719,
-    "lic": "CC BY-SA 4.0",
-    "art": "Susmetha Sakthivel",
-    "desc": "Ocimum tenuiflorum of salem"
-   },
-   {
-    "f": "Ocimum_tenuiflorum_(holy_basil,_tulsi),_flowering_plants_(SaatPilot).jpg",
-    "w": 3000,
-    "h": 2254,
-    "lic": "CC BY 4.0",
-    "art": "Steffen Bauer SaatPilot",
-    "desc": "Ocimum tenuiflorum (syn. Ocimum sanctum), holy basil or tulsi, is an aromatic herb of the mint family native to the Indian subcontinent, with fragrant green lea"
-   },
-   {
-    "f": "Ocimum_tenuiflorum_(holy_basil,_tulsi),_seeds_(SaatPilot).jpg",
-    "w": 2251,
-    "h": 3000,
-    "lic": "CC BY 4.0",
-    "art": "Steffen Bauer SaatPilot",
-    "desc": "Ocimum tenuiflorum (syn. Ocimum sanctum), holy basil or tulsi, is an aromatic herb of the mint family native to the Indian subcontinent, with fragrant green lea"
-   },
-   {
-    "f": "Ocimum_tenuiflorum_(holy_basil,_tulsi),_leaves_and_flower_spikes_(SaatPilot).jpg",
-    "w": 3000,
-    "h": 3000,
-    "lic": "CC BY 4.0",
-    "art": "Steffen Bauer SaatPilot",
-    "desc": "Ocimum tenuiflorum (syn. Ocimum sanctum), holy basil or tulsi, is an aromatic herb of the mint family native to the Indian subcontinent, with fragrant green lea"
-   }
-  ]
- },
- "bmB-0": {
-  "q": "Bánh mì thịt",
-  "c": []
- },
- "bmB-1": {
-  "q": "Bánh mì Việt Nam",
-  "c": []
- },
- "bmB-2": {
-  "q": "Vietnamese sandwich",
-  "c": []
- },
- "pirB-0": {
-  "q": "Pirozhki",
-  "c": []
- },
- "pirB-1": {
-  "q": "Russian pirozhki bakery",
-  "c": []
- },
- "pirB-2": {
-  "q": "Moscow market",
-  "c": []
- },
- "pirB-3": {
-  "q": "Пирожки",
-  "c": []
- },
- "sgB-0": {
-  "q": "Beef Stroganov",
-  "c": []
- },
- "sgB-1": {
-  "q": "Говядина по-строгановски",
-  "c": []
- },
- "sgB-2": {
-  "q": "Nevsky Prospect",
-  "c": []
- },
- "sgB-3": {
-  "q": "Stroganov Palace",
-  "c": []
  }
 }
