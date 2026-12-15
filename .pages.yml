@@ -80,12 +80,14 @@ content:
             - { value: currywurst, label: "カリーヴルスト(ドイツ(ベルリン))" }
             - { value: carbonara, label: "カルボナーラ(イタリア)" }
             - { value: karjalanpiirakka, label: "カルヤランピーラッカ(フィンランド(カレリア))" }
+            - { value: calulu, label: "カルル(サントメ・プリンシペ)" }
             - { value: gallopinto, label: "ガジョ・ピント(コスタリカ)" }
             - { value: gazpacho, label: "ガスパチョ(スペイン)" }
             - { value: gambasajillo, label: "ガンバス・アル・アヒージョ(スペイン)" }
             - { value: gumbo, label: "ガンボ(アメリカ(ルイジアナ))" }
             - { value: kisra, label: "キスラ(スーダン)" }
             - { value: kibbeh, label: "キッベ(レバノン)" }
+            - { value: kilishi, label: "キリシ(ニジェール)" }
             - { value: couscous, label: "クスクス(アルジェリア・モロッコほか北アフリカ)" }
             - { value: qutab, label: "クタブ(アゼルバイジャン)" }
             - { value: kutia, label: "クティア(ウクライナ)" }
@@ -111,8 +113,10 @@ content:
             - { value: sarmale, label: "サルマーレ(ルーマニア)" }
             - { value: chikwangue, label: "シクワング(コンゴ民主共和国・コンゴ共和国)" }
             - { value: sinigang, label: "シニガン(フィリピン)" }
+            - { value: nsima, label: "シマとンディウォ(マラウイ)" }
             - { value: shakshuka, label: "シャクシューカ(チュニジア)" }
             - { value: chakhchoukha, label: "シャフシューハ(アルジェリア)" }
+            - { value: sharkchutney, label: "シャーク・チャツネ(セーシェル)" }
             - { value: stollen, label: "シュトーレン(ドイツ)" }
             - { value: kottbullar, label: "ショットブラール(スウェーデン)" }
             - { value: shorsheilish, label: "ショルシェ・イリシュ(バングラデシュ)" }
@@ -193,6 +197,7 @@ content:
             - { value: krapao, label: "パッ・カプラオ(ガパオライス)(タイ)" }
             - { value: tucupi, label: "パト・ノ・トゥクピ(ブラジル(パラー))" }
             - { value: panettone, label: "パネットーネ(イタリア(ミラノ))" }
+            - { value: papa, label: "パパとモロホ(レソト)" }
             - { value: pavlova, label: "パブロバ(オーストラリア・ニュージーランド)" }
             - { value: palusami, label: "パルサミ(サモア)" }
             - { value: palmbutter, label: "パームバター・スープ(リベリア)" }
@@ -245,6 +250,7 @@ content:
             - { value: poke, label: "ポケ(アメリカ(ハワイ))" }
             - { value: pozole, label: "ポソレ・ロホ(メキシコ)" }
             - { value: potica, label: "ポティツァ(スロベニア)" }
+            - { value: potatoleaf, label: "ポテトリーフ・シチュー(シエラレオネ)" }
             - { value: poissoncru, label: "ポワソン・クリュ(フランス領ポリネシア(タヒチ))" }
             - { value: pondu, label: "ポンドゥ(コンゴ民主共和国)" }
             - { value: maqluba, label: "マクルーバ(パレスチナ・ヨルダンほか)" }
@@ -263,6 +269,7 @@ content:
             - { value: minchi, label: "ミンチ(マカオ)" }
             - { value: meatpie, label: "ミートパイ(オーストラリア)" }
             - { value: moambe, label: "ムアンバ・チキン(コンゴ民主共和国ほか)" }
+            - { value: moambadegalinha, label: "ムアンバ・デ・ガリーニャ(アンゴラ)" }
             - { value: moqueca, label: "ムケッカ・バイアーナ(ブラジル(バイーア))" }
             - { value: moussaka, label: "ムサカ(ギリシャ)" }
             - { value: musakhan, label: "ムサッハン(パレスチナ)" }
@@ -292,6 +299,7 @@ content:
             - { value: larb, label: "ラープ(ラオス)" }
             - { value: langos, label: "ラーンゴシュ(ハンガリー)" }
             - { value: risotto, label: "リゾット・アッラ・ミラネーゼ(イタリア(ミラノ))" }
+            - { value: rizgras, label: "リ・グラ(ギニア)" }
             - { value: rhubarbcrumble, label: "ルバーブ・クランブル(イギリス)" }
             - { value: rendang, label: "ルンダン(インドネシア)" }
             - { value: lutefisk, label: "ルートフィスク(ノルウェー)" }
