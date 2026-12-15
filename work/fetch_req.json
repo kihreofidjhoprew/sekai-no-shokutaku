@@ -1,266 +1,142 @@
 [
  {
-  "f": "Moamba_traditional_dish_in_Luanda.JPG",
-  "out": "img/moambadegalinha.jpg",
+  "f": "2021_roast_turkey.jpg",
+  "out": "img/roastturkey.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Roque_Santeiro_Market_in_1989.jpg",
-  "out": "img/hist/moambadegalinha.jpg",
+  "f": "Sunday_Roast_Turkey_Dinner_Great_Easton_Essex_darker.jpg",
+  "out": "img/hist/roastturkey.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Photo_de_foufou_pour_le_concours_de_photos_wiki_loves_Africa_2025_en_Angola.jpg",
-  "out": "img/inl/moambadegalinha-1.jpg",
+  "f": "Cranberry_Sauce_(3617909597).jpg",
+  "out": "img/inl/roastturkey-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Mufete_-_traditional_food_of_Angola.jpg",
-  "out": "img/inl/moambadegalinha-2.jpg",
+  "f": "Carved_Roasted_Turkey.jpg",
+  "out": "img/inl/roastturkey-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Flag_of_Angola.svg",
-  "out": "img/flags/ao.png",
-  "mode": "flag"
- },
- {
-  "f": "Calulu.jpg",
-  "out": "img/calulu.jpg",
+  "f": "Mince_pies_on_a_plate.jpg",
+  "out": "img/mincepie.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Sao_Tome_Market_2_(16061562620).jpg",
-  "out": "img/hist/calulu.jpg",
+  "f": "Heinz_Mincemeat_ad_1923_mdp.39015020918861-seq_832.jpg",
+  "out": "img/hist/mincepie.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Sao_Tome_Market_Fish_(15626526584).jpg",
-  "out": "img/inl/calulu-1.jpg",
+  "f": "Mincemeat_from_Flickr_user_Stuart_Caie.jpg",
+  "out": "img/inl/mincepie-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Sao_Tome_Market_15_(16248944025).jpg",
-  "out": "img/inl/calulu-2.jpg",
+  "f": "Making_Mince_pies_-_tarts_in_baking_tray.jpg",
+  "out": "img/inl/mincepie-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Flag_of_Sao_Tome_and_Principe.svg",
-  "out": "img/flags/st.png",
-  "mode": "flag"
- },
- {
-  "f": "Dijo_tsa_Basotho.jpg",
-  "out": "img/papa.jpg",
+  "f": "Lebkuchen-pile.jpg",
+  "out": "img/lebkuchen.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Women_working_in_Lesotho.jpg",
-  "out": "img/hist/papa.jpg",
+  "f": "Christkindlesmarkt_Nürnberg_Fleischbrücke.jpg",
+  "out": "img/hist/lebkuchen.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Motoho.jpg",
-  "out": "img/inl/papa-1.jpg",
+  "f": "Nuernberger_Lebkuchen_3183857869_0f3f7bcbe3.jpg",
+  "out": "img/inl/lebkuchen-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Mielies.jpg",
-  "out": "img/inl/papa-2.jpg",
+  "f": "Lebkuchen_in_Deutschland_2H1A2014WI.jpg",
+  "out": "img/inl/lebkuchen-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Flag_of_Lesotho.svg",
-  "out": "img/flags/ls.png",
-  "mode": "flag"
- },
- {
-  "f": "Food_in_Malawi_-_chicken_-_green_plate_-_Jan_2018.jpg",
-  "out": "img/nsima.jpg",
+  "f": "Turrón_de_Alicante_(Casa_Mira).jpg",
+  "out": "img/turron.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Edible_insects_in_Malawi_20210402_by_K.Bangala.jpg",
-  "out": "img/hist/nsima.jpg",
+  "f": "Xixona_poble.jpg",
+  "out": "img/hist/turron.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Nsima_-_on_a_plate_-_Malawi_-_Jan_2018_.jpg",
-  "out": "img/inl/nsima-1.jpg",
+  "f": "Torró_de_Xixona.jpg",
+  "out": "img/inl/turron-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Fish_and_chips,_the_Malawian_way.jpg",
-  "out": "img/inl/nsima-2.jpg",
+  "f": "Tourons.jpg",
+  "out": "img/inl/turron-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Flag_of_Malawi.svg",
-  "out": "img/flags/mw.png",
-  "mode": "flag"
- },
- {
-  "f": "Rice_and_Potato_Leaves.jpg",
-  "out": "img/potatoleaf.jpg",
+  "f": "Barszcz_z_uszkami_-_2023.03.28.jpg",
+  "out": "img/barszcz.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Market_stall.jpg",
-  "out": "img/hist/potatoleaf.jpg",
+  "f": "Wigilia_potrawy_554.jpg",
+  "out": "img/hist/barszcz.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Ripe_Plantain_Chips.jpg",
-  "out": "img/inl/potatoleaf-1.jpg",
+  "f": "Uszka_-_2024.02.25.jpg",
+  "out": "img/inl/barszcz-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Boiled_Beef.jpg",
-  "out": "img/inl/potatoleaf-2.jpg",
+  "f": "Wigilia_Poznan_rolmopsy.jpg",
+  "out": "img/inl/barszcz-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
- },
- {
-  "f": "Flag_of_Sierra_Leone.svg",
-  "out": "img/flags/sl.png",
-  "mode": "flag"
- },
- {
-  "f": "\"Kilishi\".JPG",
-  "out": "img/kilishi.jpg",
-  "mode": "square",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Kilishi_heaven.jpg",
-  "out": "img/hist/kilishi.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Kilishi.JPG",
-  "out": "img/inl/kilishi-1.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Camel_Kilishi_Maiduguri.jpg",
-  "out": "img/inl/kilishi-2.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Flag_of_Niger.svg",
-  "out": "img/flags/ne.png",
-  "mode": "flag"
- },
- {
-  "f": "Du_riz_gras_à_la_guineenne.JPG",
-  "out": "img/rizgras.jpg",
-  "mode": "square",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Fouta_Djallon_(14625360573).jpg",
-  "out": "img/hist/rizgras.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Au_marché_avocat_et_condiments.jpg",
-  "out": "img/inl/rizgras-1.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Woman_and_peanut_preparation.jpg",
-  "out": "img/inl/rizgras-2.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Flag_of_Guinea.svg",
-  "out": "img/flags/gn.png",
-  "mode": "flag"
- },
- {
-  "f": "SeychellesSharkChutney.JPG",
-  "out": "img/sharkchutney.jpg",
-  "mode": "square",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Marché_de_fruits_et_légumes_à_Victoria.jpg",
-  "out": "img/hist/sharkchutney.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Sachets_de_curry_et_colombo_dans_l'île_de_Mahé.jpg",
-  "out": "img/inl/sharkchutney-1.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Poissons_grillés_au_Bazar_Labrin_chaque_mercredi_soir_à_Beau_Vallon_sur_l'île_de_Mahé.jpg",
-  "out": "img/inl/sharkchutney-2.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Flag_of_Seychelles.svg",
-  "out": "img/flags/sc.png",
-  "mode": "flag"
  }
 ]
