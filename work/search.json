@@ -1,1029 +1,745 @@
 {
- "ao1-0": {
-  "q": "Muamba de galinha",
+ "st1-0": {
+  "q": "Calulu",
   "c": []
  },
- "ao1-1": {
-  "q": "Angolan food",
+ "st1-1": {
+  "q": "São Tomé food",
+  "c": []
+ },
+ "st1-2": {
+  "q": "Sao Tome and Principe cuisine",
+  "c": []
+ },
+ "sl1-0": {
+  "q": "Cassava leaf stew",
+  "c": []
+ },
+ "sl1-1": {
+  "q": "Sierra Leone food",
   "c": [
    {
-    "f": "Arroz_e_saca_para_wiki_love_Africa_2025.jpg",
-    "w": 1440,
-    "h": 3200,
-    "lic": "CC0",
-    "art": "Azulinha v",
-    "desc": "Arroz e saca mais coxa ,tirada para o concurso de wiki love Africa 2025 em Angola"
-   },
-   {
-    "f": "Mufete_-_traditional_food_of_Angola.jpg",
-    "w": 684,
-    "h": 684,
+    "f": "Lamb_and_Rice.jpg",
+    "w": 3264,
+    "h": 2448,
     "lic": "CC BY-SA 4.0",
-    "art": "Jk-1987",
+    "art": "Salone titi",
     "desc": "This is an image of food from"
    },
    {
-    "f": "Photo_de_foufou_pour_le_concours_de_photos_wiki_loves_Africa_2025_en_Angola.jpg",
-    "w": 3120,
-    "h": 4160,
-    "lic": "CC0",
-    "art": "Pangou Stephane",
-    "desc": "Photo de foufou pour le concours de photos wiki loves Africa 2025 en Angola"
+    "f": "Bored_stones-National_Museum_of_Sierra_Leone_(1).jpg",
+    "w": 3396,
+    "h": 2591,
+    "lic": "CC BY-SA 2.0",
+    "art": "John Atherton",
+    "desc": "Photo taken in 1968 at the Sierra Leone Museum, Freetown. Scale in centimetres. From ethnographic analogy, these were probably used locally as digging stick wei"
    },
    {
-    "f": "Aroz_com_peixe_e_sacafolha_com_wiki_loves_Africa_em_angola_2025.jpg",
-    "w": 2448,
-    "h": 3264,
-    "lic": "CC0",
-    "art": "Jubaby Muanda",
-    "desc": "Aroz com peixe e sacafolha com"
+    "f": "Mothers_celebrate_breastfeeding_week_in_Sierra_Leone_(6189456718).jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "Public domain",
+    "art": "USAID Africa Bureau",
+    "desc": "On August 4th, 2011, Sierra Leone’s Ministry of Health and Sanitation celebrated this year’s World Breastfeeding Week and its themes of communication and youth "
    },
    {
-    "f": "Les_courgettes_pour_le_concours_de_photos_wiki_loves_Africa_2025_en_Angola.jpg",
-    "w": 618,
-    "h": 720,
-    "lic": "CC0",
-    "art": "Pangou Stephane",
-    "desc": "Les courgettes pour le concours de photos wiki loves Africa 2025 en Angola"
-   },
-   {
-    "f": "Pigments_écrasé_pour_le_concours_de_photos_wiki_loves_Africa_2025_en_Angola.jpg",
-    "w": 3120,
-    "h": 4160,
-    "lic": "CC0",
-    "art": "Pangou Stephane",
-    "desc": "Pigments écrasé pour le concours de photos wiki loves Africa 2025 en Angola"
-   },
-   {
-    "f": "Banane_grillé_pour_le_concours_de_photos_wiki_loves_Africa_2025_en_Angola.jpg",
-    "w": 540,
-    "h": 720,
-    "lic": "CC0",
-    "art": "Pangou Stephane",
-    "desc": "Banane grillé pour le concours de photos"
-   },
-   {
-    "f": "Les_safous_plus_le_poisson_salé_pour_le_concours_de_photos_wiki_loves_Africa_2025_en_Angola.jpg",
-    "w": 632,
-    "h": 720,
-    "lic": "CC0",
-    "art": "Pangou Stephane",
-    "desc": "Les safous plus le poisson salé pour le concours de photos wiki loves Africa 2025 en Angola"
-   },
-   {
-    "f": "Sauce_pour_le_concours_de_photos_wiki_loves_Africa_2025_en_Angola.jpg",
-    "w": 557,
-    "h": 720,
-    "lic": "CC0",
-    "art": "Pangou Stephane",
-    "desc": "Sauce pour le concours de photos wiki loves Africa 2025 en Angola"
-   },
-   {
-    "f": "Fast_food_on_the_way.jpg",
-    "w": 2768,
-    "h": 1953,
+    "f": "Food_Distribution_for_an_ebola_affected_family_John_Obey_Sierra_Leone.jpg",
+    "w": 5184,
+    "h": 2916,
     "lic": "CC BY-SA 4.0",
-    "art": "Giulia.corradini",
-    "desc": "This is an image of \"African people at work\" from"
+    "art": "User:JuliaBroska",
+    "desc": "Food packets that are distributed to families that are affected of ebola in the village of John Obey in Sierra Leone 2014"
    },
    {
-    "f": "Les_safous_pour_le_concours_de_photos_wiki_loves_Africa_2025_en_Angola.jpg",
-    "w": 640,
-    "h": 625,
-    "lic": "CC0",
-    "art": "Pangou Stephane",
-    "desc": "Les safous pour le concours de photos wiki loves Africa 2025 en Angola"
+    "f": "Market_stall.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Salone titi",
+    "desc": "This is an image of food from"
    },
    {
-    "f": "Bouillon_de_crabe_pour_le_concours_de_photos_wiki_loves_Africa_2025_en_Angola.jpg",
-    "w": 577,
-    "h": 720,
-    "lic": "CC0",
-    "art": "Pangou Stephane",
-    "desc": "Bouillon de crabe pour le concours de photos wiki loves Africa 2025 en Angola"
+    "f": "SierraLeone_Hofstra_326.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sjoerd Hofstra",
+    "desc": "The leader of the religious ceremony making the ceremonial food."
+   },
+   {
+    "f": "SierraLeone_Hofstra_248.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sjoerd Hofstra",
+    "desc": "Two men, one being the leader of the religious ceremony dividing the ceremonial food."
+   },
+   {
+    "f": "Boiled_Beef.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Salone titi",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "A_French_sailor_carrying_fresh_pineapples_on_board_the_submarine_depot_ship_HMS_MERCATOR_at_Freetown,_Sierra_Leone,_August_1943._A18857.jpg",
+    "w": 2480,
+    "h": 1706,
+    "lic": "Public domain",
+    "art": "Royal Navy official photographer",
+    "desc": "A French sailor carrying fresh pineapples on board the submarine depot ship HMS MERCATOR at Freetown, Sierra Leone, August 1943. A French submariner rating carr"
+   },
+   {
+    "f": "Dinner_is_served.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Salone titi",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Oils.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Salone titi",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "SierraLeone_Hofstra_366.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sjoerd Hofstra",
+    "desc": "The leader of the religious ceremony dividing the ceremonial food."
    }
   ]
  },
- "ao1-2": {
-  "q": "Funge",
+ "sl1-2": {
+  "q": "Sierra Leonean cuisine",
   "c": [
    {
-    "f": "Moamba_traditional_dish_in_Luanda.JPG",
-    "w": 1280,
-    "h": 960,
-    "lic": "CC BY-SA 3.0",
-    "art": "Rui Gabriel Correia",
-    "desc": "Moamba de galinha, traditional dish of Luanda - palm oil, chicken, cassava flour porridge, okra, plantains, wild spinach"
-   },
-   {
-    "f": "Funge.jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY 3.0",
-    "art": "Adriao",
-    "desc": "Funge, a typical side dish from Angola."
-   },
-   {
-    "f": "Calulu.jpg",
-    "w": 3208,
-    "h": 2323,
-    "lic": "CC BY 3.0",
-    "art": "elingunnur",
-    "desc": "Fish calulu, a typical dish from Angola and São Tomé e Príncipe."
-   },
-   {
-    "f": "Calulu_de_carne_seca.JPG",
-    "w": 1278,
-    "h": 792,
+    "f": "Lamb_and_Rice.jpg",
+    "w": 3264,
+    "h": 2448,
     "lic": "CC BY-SA 4.0",
-    "art": "Jrobal0",
-    "desc": "Carne seca e quiabos cozinhados em óleo de palma e funje de milho"
+    "art": "Salone titi",
+    "desc": "This is an image of food from"
    },
    {
-    "f": "Fuba_e_fumbua.jpg",
-    "w": 2448,
-    "h": 3264,
-    "lic": "CC0",
-    "art": "Maryleine",
-    "desc": "É uma mesa com pratos como arroz, feijão, saka saka, funge de milho, coxa com molho de amendoim e fumbu."
+    "f": "Market_stall.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Salone titi",
+    "desc": "This is an image of food from"
    },
    {
-    "f": "Onsa_hilceco_bidia-azala.jpg",
-    "w": 911,
-    "h": 1402,
-    "lic": "Public domain",
-    "art": "Joan Tartas",
-    "desc": "Onsa hilceco bidia-azala"
+    "f": "Ebeh.jpg",
+    "w": 4877,
+    "h": 3292,
+    "lic": "CC BY-SA 4.0",
+    "art": "Salone titi",
+    "desc": "This is an image of food from"
    },
    {
-    "f": "Edible_fungi_in_basket_2026_G01.jpg",
+    "f": "Dinner_is_served.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Salone titi",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Lunch_at_Tessa's.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Salone titi",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Oils.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Salone titi",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Rice_and_Potato_Leaves.jpg",
+    "w": 5771,
+    "h": 2698,
+    "lic": "CC BY-SA 4.0",
+    "art": "Salone titi",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Overripe.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Salone titi",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Boiled_beans.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Salone titi",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Milk_in_a_bag.jpg",
+    "w": 2861,
+    "h": 4881,
+    "lic": "CC BY-SA 4.0",
+    "art": "Salone titi",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Hard_cakes.jpg",
+    "w": 5356,
+    "h": 3950,
+    "lic": "CC BY-SA 4.0",
+    "art": "Salone titi",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Ripe_Plantain_Chips.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Salone titi",
+    "desc": "This is an image of food from"
+   }
+  ]
+ },
+ "tg1-0": {
+  "q": "Togo food",
+  "c": [
+   {
+    "f": "Sauce_tomate_au_Togo_03.jpg",
+    "w": 1000,
+    "h": 750,
+    "lic": "CC BY-SA 4.0",
+    "art": "Akouete",
+    "desc": "Sauce tomate au Togo"
+   },
+   {
+    "f": "Plat_de_riz_au_Togo_25.jpg",
+    "w": 1080,
+    "h": 1920,
+    "lic": "CC BY-SA 4.0",
+    "art": "Akouete",
+    "desc": "Plat de riz au Togo"
+   },
+   {
+    "f": "Plat_de_riz_au_Togo_01.jpg",
     "w": 4000,
-    "h": 4000,
-    "lic": "CC BY 4.0",
-    "art": "George Chernilevsky",
-    "desc": "Russula vesca (cleared and without a cap skin) in a basket. Trophies of a mushroom hunt. Ukraine, Vinnytsia rajon."
-   },
-   {
-    "f": "Edible_fungi_in_basket_2012_G1.jpg",
-    "w": 4540,
-    "h": 3400,
-    "lic": "Public domain",
-    "art": "George Chernilevsky",
-    "desc": "Picked edible fungi in basket. Cep (Boletus edulis, Boletus reticulatus), and Iodine bolete (Boletus impolitus). Trophies of a mushroom hunt. Ukraine."
-   },
-   {
-    "f": "Edible_fungi_in_basket_2022_G5.jpg",
-    "w": 4400,
-    "h": 4000,
-    "lic": "CC BY 4.0",
-    "art": "George Chernilevsky",
-    "desc": "Wood blewits (Collybia nuda, Lepista nuda, Clitocybe nuda). Picked edible fungi in basket. Trophies of a mushroom hunt. Ukraine, Vinnytsia rajon."
-   },
-   {
-    "f": "Edible_fungi_in_basket_2025_G2.jpg",
-    "w": 4800,
-    "h": 4000,
-    "lic": "CC BY 4.0",
-    "art": "George Chernilevsky",
-    "desc": "Orange milkcap or false saffron milkcap (Lactarius deterrimus) in basket. Ukraine, Vinnytsia Oblast, Khmilnyk Raion."
-   },
-   {
-    "f": "Luku-Street-September-2023.jpg",
-    "w": 3672,
-    "h": 4896,
+    "h": 3000,
     "lic": "CC BY-SA 4.0",
-    "art": "Velirand",
-    "desc": "Luku Street in Tallinn, Estonia"
+    "art": "Akouete",
+    "desc": "Plat de riz au Togo"
    },
    {
-    "f": "Green_Fungi_Log_Singanally_Coorg_Nov24_A7CR_04866-90_zsp.jpg",
-    "w": 8908,
-    "h": 4029,
-    "lic": "CC BY-SA 4.0",
-    "art": "Timothy A. Gonsalves",
-    "desc": "Yellow green fungi (tentative: Trametes sp.) on log, growing around silver oak leaves. Large fungi about 7.5 cm (3 in) across. Green colour may be due to algal "
-   }
-  ]
- },
- "dj1-0": {
-  "q": "Skoudehkaris",
-  "c": []
- },
- "dj1-1": {
-  "q": "Djibouti food",
-  "c": [
-   {
-    "f": "Best_food_djibouti_01.jpg",
-    "w": 960,
-    "h": 720,
-    "lic": "CC BY-SA 4.0",
-    "art": "Melting Pot",
-    "desc": "If you are passing in Djibouti,Africa try some live crab at La Mer Rouge restaurant."
-   },
-   {
-    "f": "Best_food_djibouti_08.jpg",
-    "w": 720,
-    "h": 960,
-    "lic": "CC BY-SA 4.0",
-    "art": "Melting Pot",
-    "desc": "If you are passing in Djibouti,Africa try some live crab at La Mer Rouge restaurant."
-   },
-   {
-    "f": "Local_Seafood_in_Djibouti_at_La_Mer_Rouge_restaurant.jpg",
-    "w": 720,
-    "h": 960,
-    "lic": "CC BY-SA 4.0",
-    "art": "Nomadedj",
-    "desc": "Local Seafood in Djibouti at La Mer Rouge restaurant"
-   },
-   {
-    "f": "Camel_skewer_melting_Pot_01.jpg",
-    "w": 1555,
-    "h": 1600,
-    "lic": "CC BY-SA 4.0",
-    "art": "Nomadedj",
-    "desc": "Traditional camel Meat at Melting Pot Restaurant Djibouti"
-   },
-   {
-    "f": "USAID_Deputy_Administrator_Steinberg_Reviews_U.S._Food_Aid_in_Djibouti_(2).jpg",
-    "w": 1664,
-    "h": 2496,
-    "lic": "Public domain",
-    "art": "U.S. Department of State from United States",
-    "desc": "U.S. Agency for International Development (USAID) Deputy Administrator Donald K. Steinberg, left, reviews U.S. food aid in Djibouti, Republic of Djibouti, on Ju"
-   },
-   {
-    "f": "Noodle_La_mer_Rouge_Restaurant_Djibouti.jpg",
-    "w": 774,
-    "h": 1032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Nomadedj",
-    "desc": "Hand Made Ramen at La Mer Rouge Restaurant Djibouti"
-   },
-   {
-    "f": "Best_Fish_in_Djibouti.jpg",
-    "w": 720,
-    "h": 960,
-    "lic": "CC BY-SA 4.0",
-    "art": "Melting Pot",
-    "desc": "If you are passing in Djibouti,Africa try some fresh fish at La Mer Rouge restaurant."
-   },
-   {
-    "f": "USAID_Deputy_Administrator_Steinberg_and_Assistant_Secretary_Carson_Review_U.S._Food_Aid_in_Djibouti_(2).jpg",
-    "w": 1664,
-    "h": 2496,
-    "lic": "Public domain",
-    "art": "U.S. Department of State from United States",
-    "desc": "U.S. Agency for International Development (USAID) Deputy Administrator Donald K. Steinberg, left, and Assistant Secretary of State for African Affairs Johnnie C"
-   },
-   {
-    "f": "USAID_Deputy_Administrator_Steinberg_and_Assistant_Secretary_Carson_Review_U.S._Food_Aid_in_Djibouti_(3).jpg",
-    "w": 2496,
-    "h": 1664,
-    "lic": "Public domain",
-    "art": "U.S. Department of State from United States",
-    "desc": "U.S. Agency for International Development (USAID) Deputy Administrator Donald K. Steinberg, second from left, and Assistant Secretary of State for African Affai"
-   },
-   {
-    "f": "Figure_2-_Examples_of_Assets_Created_through_U.S.-Funded_Title_II_World_Food_Program_Food-for-Assets_Activities_in_Ethiopia_and_Djibouti_(21430478153).jpg",
-    "w": 2250,
-    "h": 1973,
-    "lic": "Public domain",
-    "art": "U.S. Government Accountability Office from Washington, DC, United States",
-    "desc": "This image is excerpted from a U.S. GAO report: www.gao.gov/products/GAO-15-732 INTERNATIONAL FOOD ASSISTANCE: USAID Should Systematically Assess the Effectiven"
-   },
-   {
-    "f": "USAID_Deputy_Administrator_Steinberg_Reviews_U.S._Food_Aid_in_Djibouti.jpg",
-    "w": 2496,
-    "h": 1664,
-    "lic": "Public domain",
-    "art": "U.S. Department of State from United States",
-    "desc": "U.S. Agency for International Development (USAID) Deputy Administrator Donald K. Steinberg, left, reviews U.S. food aid in Djibouti, Republic of Djibouti, on Ju"
-   },
-   {
-    "f": "AFRICOM_Commander_Visits_Djibouti_for_Thanksgiving_(8776766).jpg",
-    "w": 3861,
-    "h": 2758,
-    "lic": "Public domain",
-    "art": "Tech. Sgt. George Keck",
-    "desc": "U.S. Marine Corps Gen. Michael E. Langley, Commander of U.S. Africa Command, serves up food for the service members and foreign partners at Camp Lemonnier on No"
-   }
-  ]
- },
- "dj1-2": {
-  "q": "Djiboutian cuisine",
-  "c": [
-   {
-    "f": "Local_Seafood_in_Djibouti_at_La_Mer_Rouge_restaurant.jpg",
-    "w": 720,
-    "h": 960,
-    "lic": "CC BY-SA 4.0",
-    "art": "Nomadedj",
-    "desc": "Local Seafood in Djibouti at La Mer Rouge restaurant"
-   },
-   {
-    "f": "Noodle_La_mer_Rouge_Restaurant_Djibouti.jpg",
-    "w": 774,
-    "h": 1032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Nomadedj",
-    "desc": "Hand Made Ramen at La Mer Rouge Restaurant Djibouti"
-   },
-   {
-    "f": "Best_Fish_in_Djibouti.jpg",
-    "w": 720,
-    "h": 960,
-    "lic": "CC BY-SA 4.0",
-    "art": "Melting Pot",
-    "desc": "If you are passing in Djibouti,Africa try some fresh fish at La Mer Rouge restaurant."
-   },
-   {
-    "f": "Camel_skewer_melting_Pot_01.jpg",
-    "w": 1555,
-    "h": 1600,
-    "lic": "CC BY-SA 4.0",
-    "art": "Nomadedj",
-    "desc": "Traditional camel Meat at Melting Pot Restaurant Djibouti"
-   },
-   {
-    "f": "Somalicamelmeat.jpg",
-    "w": 2592,
-    "h": 1936,
-    "lic": "CC BY 2.0",
-    "art": "Richard Faulder",
-    "desc": "A Somali camel meat dish."
-   },
-   {
-    "f": "Halwo_003.jpg",
-    "w": 1632,
-    "h": 1224,
-    "lic": "CC BY-SA 3.0",
-    "art": "Middayexpress",
-    "desc": "Somali halwo (halva) confection."
-   },
-   {
-    "f": "Culinary_exchange,_Arta,_Djibouti,_March_2011_(5536448911).jpg",
-    "w": 1050,
-    "h": 1500,
-    "lic": "CC BY 2.0",
-    "art": "US Army Africa from Vicenza, Italy",
-    "desc": "Arta Culinary School student Eissa Ahmed Gnnan cuts lemons during the culinary exchange in Arta, Djibouti, March 12, 2011. Photo by U.S. Air Force Master Sgt. D"
-   },
-   {
-    "f": "Culinary_exchange,_Arta,_Djibouti,_March_2011_(5536449009).jpg",
-    "w": 1590,
-    "h": 900,
-    "lic": "CC BY 2.0",
-    "art": "US Army Africa from Vicenza, Italy",
-    "desc": "U.S. Navy Petty Officer 1st Class Christopher Radcliffe (left) speaks to students while he preparing an inexpensive American family recipe for Arta Culinary Sch"
-   },
-   {
-    "f": "Culinary_exchange,_Arta,_Djibouti,_March_2011_(5537026630).jpg",
-    "w": 1050,
-    "h": 1500,
-    "lic": "CC BY 2.0",
-    "art": "US Army Africa from Vicenza, Italy",
-    "desc": "Arta Culinary School student Deke Ahmed washes dishes after the exchange of homemade recipes March 12, 2011, in Arta, Djibouti. Photo by U.S. Air Force Master S"
-   },
-   {
-    "f": "Culinary_exchange,_Arta,_Djibouti,_March_2011_(5537026520).jpg",
-    "w": 1650,
-    "h": 1050,
-    "lic": "CC BY 2.0",
-    "art": "US Army Africa from Vicenza, Italy",
-    "desc": "Arta Culinary School student Eissa Ahmed Gnnan hands out a dish of chicken and rice March 12, 2011. Photo by U.S. Air Force Master Sgt. Dawn Price Beginning Mar"
-   },
-   {
-    "f": "Culinary_exchange,_Arta,_Djibouti,_March_2011_(5537026916).jpg",
-    "w": 1050,
-    "h": 1500,
-    "lic": "CC BY 2.0",
-    "art": "US Army Africa from Vicenza, Italy",
-    "desc": "U.S. Navy Petty Officer 2nd Class Sasha Hutchinson (right), and Deke Ahmed, Arta Culnary School student, break garlic for a meal prepared by the Community Actio"
-   }
-  ]
- },
- "ga1-0": {
-  "q": "Poulet nyembwe",
-  "c": [
-   {
-    "f": "Chicken_moambe_with_French_fries_(14792587921).jpg",
-    "w": 4928,
-    "h": 3264,
-    "lic": "CC BY 2.0",
-    "art": "Fan Majie 範瑪姐",
-    "desc": "Chicken Moambe with French fries"
-   },
-   {
-    "f": "Poulet_à_la_moambe.JPG",
-    "w": 3456,
-    "h": 2304,
-    "lic": "CC BY-SA 4.0",
-    "art": "Brigade Piron",
-    "desc": "A dish of Poulet à la moambe (Chicken with Moambe sauce), considered the national dish of the Democratic Republic of the Congo, served with rice and Saka Saka ("
-   },
-   {
-    "f": "Muamba.jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY 3.0",
-    "art": "Adriao",
-    "desc": "Muamba, a typical dish from Angola (photographed in Lisbon, Portugal)."
-   },
-   {
-    "f": "Moamba_traditional_dish_in_Luanda.JPG",
-    "w": 1280,
-    "h": 960,
-    "lic": "CC BY-SA 3.0",
-    "art": "Rui Gabriel Correia",
-    "desc": "Moamba de galinha, traditional dish of Luanda - palm oil, chicken, cassava flour porridge, okra, plantains, wild spinach"
-   },
-   {
-    "f": "Plat_de_Nyembwe.jpg",
-    "w": 1016,
-    "h": 762,
-    "lic": "CC BY-SA 4.0",
-    "art": "Mabiala serge",
-    "desc": "This is an image with the theme \"Farm to Plate\" from:"
-   },
-   {
-    "f": "Moambe_-_noix_de_palme_sauce_with_chicken.jpg",
-    "w": 904,
-    "h": 720,
-    "lic": "CC BY-SA 4.0",
-    "art": "T.K. Naliaka",
-    "desc": "Moambe sauce, here covering chicken, popular across central Africa. Crushing cooked, fresh pulp from the fruits of the oil palm, Elaeis guineensis and adding wa"
-   }
-  ]
- },
- "ga1-1": {
-  "q": "Gabon cuisine",
-  "c": [
-   {
-    "f": "Produit_agricole_du_Gabon_38.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kani Beat",
-    "desc": "This is an image with the theme \"Farm to Plate\" from:"
-   },
-   {
-    "f": "Plat_de_beignets.jpg",
-    "w": 4160,
-    "h": 3120,
-    "lic": "CC BY 4.0",
-    "art": "Estrella230",
-    "desc": "Banane frite"
-   },
-   {
-    "f": "Boite_sardines_à_l'oseille.jpg",
-    "w": 960,
-    "h": 1280,
-    "lic": "CC BY 4.0",
-    "art": "Estrella230",
-    "desc": "Plat gabonais cuisiné par Madame Gredge"
-   },
-   {
-    "f": "Sauce_gombo_aux_crabes_avec_poisson.jpg",
-    "w": 1280,
-    "h": 960,
-    "lic": "CC BY 4.0",
-    "art": "Estrella230",
-    "desc": "Plat africain"
-   },
-   {
-    "f": "Plat_de_pâtes_d'arachide_à_l'épinard.jpg",
-    "w": 3120,
-    "h": 4160,
-    "lic": "CC BY 4.0",
-    "art": "Estrella230",
-    "desc": "Plat africain"
-   },
-   {
-    "f": "Purée_de_tubercules.jpg",
-    "w": 3456,
-    "h": 4608,
-    "lic": "CC BY-SA 4.0",
-    "art": "DiHM",
-    "desc": "Tubercules dans une marmite"
-   },
-   {
-    "f": "Plat_de_Tsaka_avec_tubercules.jpg",
-    "w": 3456,
-    "h": 4608,
-    "lic": "CC BY-SA 4.0",
-    "art": "DiHM",
-    "desc": "Plat de nourriture"
-   },
-   {
-    "f": "Viande_de_brousse.jpg",
-    "w": 3456,
-    "h": 4608,
-    "lic": "CC BY-SA 4.0",
-    "art": "DiHM",
-    "desc": "This is an image with the theme \"Farm to Plate\" from:"
-   },
-   {
-    "f": "Bouille_de_maïs.jpg",
-    "w": 4160,
-    "h": 3120,
-    "lic": "CC BY-SA 4.0",
-    "art": "Estrella230",
-    "desc": "This is an image with the theme \"Farm to Plate\" from:"
-   },
-   {
-    "f": "Plat_de_feuilles_de_manioc.jpg",
-    "w": 4160,
-    "h": 3120,
-    "lic": "CC BY-SA 4.0",
-    "art": "Estrella230",
-    "desc": "This is an image with the theme \"Farm to Plate\" from:"
-   },
-   {
-    "f": "Plat_d'aubergines_vert.jpg",
-    "w": 3456,
-    "h": 4608,
-    "lic": "CC BY-SA 4.0",
-    "art": "DiHM",
-    "desc": "This is an image with the theme \"Farm to Plate\" from:"
-   },
-   {
-    "f": "Plat_d'aubergines.jpg",
-    "w": 750,
-    "h": 1000,
-    "lic": "CC BY-SA 4.0",
-    "art": "DiHM",
-    "desc": "This is an image with the theme \"Farm to Plate\" from:"
-   }
-  ]
- },
- "ga1-2": {
-  "q": "Food of Gabon",
-  "c": [
-   {
-    "f": "Boite_sardines_à_l'oseille.jpg",
-    "w": 960,
-    "h": 1280,
-    "lic": "CC BY 4.0",
-    "art": "Estrella230",
-    "desc": "Plat gabonais cuisiné par Madame Gredge"
-   },
-   {
-    "f": "Produit_agricole_du_Gabon_38.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kani Beat",
-    "desc": "This is an image with the theme \"Farm to Plate\" from:"
-   },
-   {
-    "f": "Village_Kitchen_(31385994687).jpg",
-    "w": 1024,
-    "h": 768,
-    "lic": "CC BY 2.0",
-    "art": "David Stanley from Nanaimo, Canada",
-    "desc": "Residents of a small village near the Tsam Tsam Ecotourism Site in Gabon, Central Africa, prepare meals in this primitive kitchen."
-   },
-   {
-    "f": "La_femme_au_travail_(restaurant_a_ciel_ouvert).jpg",
-    "w": 4752,
-    "h": 3168,
-    "lic": "CC BY-SA 4.0",
-    "art": "TARIK ESNOW",
-    "desc": "This is an image of \"African people at work\" from"
-   },
-   {
-    "f": "La_femme_au_travail_(restaurant_à_ciel_ouvert).jpg",
-    "w": 3168,
-    "h": 4752,
-    "lic": "CC BY-SA 4.0",
-    "art": "TARIK ESNOW",
-    "desc": "This is an image of \"African people at work\" from"
-   },
-   {
-    "f": "Egyptian_food_Koshary.jpg",
-    "w": 3031,
-    "h": 2101,
-    "lic": "CC BY-SA 4.0",
-    "art": "Dina Said",
-    "desc": "This is an image of food from"
-   },
-   {
-    "f": "Food_court_at_Libreville_Beach.JPG",
-    "w": 4320,
-    "h": 3240,
-    "lic": "CC BY-SA 4.0",
-    "art": "Vinod Narbar",
-    "desc": "This is an image of Cultural Fashion or Adornment from"
-   },
-   {
-    "f": "Plat_de_beignets.jpg",
-    "w": 4160,
-    "h": 3120,
-    "lic": "CC BY 4.0",
-    "art": "Estrella230",
-    "desc": "Banane frite"
-   },
-   {
-    "f": "Sauce_gombo_aux_crabes_avec_poisson.jpg",
-    "w": 1280,
-    "h": 960,
-    "lic": "CC BY 4.0",
-    "art": "Estrella230",
-    "desc": "Plat africain"
-   },
-   {
-    "f": "Moambe_-_noix_de_palme_sauce_with_chicken.jpg",
-    "w": 904,
-    "h": 720,
-    "lic": "CC BY-SA 4.0",
-    "art": "T.K. Naliaka",
-    "desc": "Moambe sauce, here covering chicken, popular across central Africa. Crushing cooked, fresh pulp from the fruits of the oil palm, Elaeis guineensis and adding wa"
-   },
-   {
-    "f": "Purée_de_tubercules.jpg",
-    "w": 3456,
-    "h": 4608,
-    "lic": "CC BY-SA 4.0",
-    "art": "DiHM",
-    "desc": "Tubercules dans une marmite"
-   },
-   {
-    "f": "Plat_de_pâtes_d'arachide_à_l'épinard.jpg",
-    "w": 3120,
-    "h": 4160,
-    "lic": "CC BY 4.0",
-    "art": "Estrella230",
-    "desc": "Plat africain"
-   }
-  ]
- },
- "ls1-0": {
-  "q": "Lesotho food",
-  "c": [
-   {
-    "f": "Severe_Snowstorm_in_Lesotho_(10001).jpg",
-    "w": 8808,
-    "h": 5388,
-    "lic": "Public domain",
-    "art": "Image by Jesse Allen, based on data from the MODIS Rapid Response Team, NASA-GSF",
-    "desc": "Some snow isn't an unexpected occurrence in the mountainous terrain of the small country of Lesotho, a small, roughly circular country located between Free Stat"
-   },
-   {
-    "f": "Severe_Snowstorm_in_Lesotho_(10003).jpg",
-    "w": 10836,
-    "h": 9324,
-    "lic": "Public domain",
-    "art": "Image by Jesse Allen, based on data from the MODIS Rapid Response Team, NASA-GSF",
-    "desc": "Some snow isn't an unexpected occurrence in the mountainous terrain of the small country of Lesotho, a small, roughly circular country located between Free Stat"
-   },
-   {
-    "f": "Motoho.jpg",
+    "f": "Plat_de_riz_au_Togo_03.jpg",
     "w": 3000,
     "h": 4000,
-    "lic": "CC0",
-    "art": "Sekwankwetla",
-    "desc": "Motoho wa mabele ka lebese"
+    "lic": "CC BY-SA 4.0",
+    "art": "Akouete",
+    "desc": "Plat de riz au Togo"
    },
    {
-    "f": "Lesotho_treemap.png",
-    "w": 1106,
-    "h": 864,
+    "f": "Plat_de_riz_au_Togo_21.jpg",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC BY-SA 4.0",
+    "art": "Akouete",
+    "desc": "Plat de riz au Togo"
+   },
+   {
+    "f": "Plat_de_foufou_(Togo)_04.jpg",
+    "w": 960,
+    "h": 1280,
+    "lic": "CC BY-SA 4.0",
+    "art": "Akouete",
+    "desc": "Plat de foufou (Togo)"
+   },
+   {
+    "f": "Plat_de_foufou_(Togo)_06.jpg",
+    "w": 720,
+    "h": 889,
+    "lic": "CC BY-SA 4.0",
+    "art": "Akouete",
+    "desc": "Plat de foufou (Togo)"
+   },
+   {
+    "f": "Plat_de_riz_au_Togo_14.jpg",
+    "w": 1134,
+    "h": 2016,
+    "lic": "CC BY-SA 4.0",
+    "art": "Akouete",
+    "desc": "Plat de riz au Togo"
+   },
+   {
+    "f": "Plat_de_riz_au_Togo_27.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Akouete",
+    "desc": "Plat de riz au Togo"
+   },
+   {
+    "f": "Plat_de_foufou_(Togo)_03.jpg",
+    "w": 2976,
+    "h": 3968,
+    "lic": "CC BY-SA 4.0",
+    "art": "Akouete",
+    "desc": "Plat de foufou (Togo)"
+   },
+   {
+    "f": "Plat_d'igname_au_Togo_04.jpg",
+    "w": 3000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Akouete",
+    "desc": "Plat d'igname au Togo"
+   },
+   {
+    "f": "Plat_d'igname_au_Togo_01.jpg",
+    "w": 3000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Akouete",
+    "desc": "Plat d'igname au Togo"
+   }
+  ]
+ },
+ "tg1-1": {
+  "q": "Togolese cuisine",
+  "c": []
+ },
+ "tg1-2": {
+  "q": "Akoumé",
+  "c": []
+ },
+ "ne1-0": {
+  "q": "Kilishi",
+  "c": [
+   {
+    "f": "Camel_Kilishi_Maiduguri.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "DonCamillo",
+    "desc": "Camel kilishi from Maiduguri, Nigeria, June 2017."
+   },
+   {
+    "f": "Kilishi.JPG",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "Fanny Schertzer",
+    "desc": "Two pieces of kilishi in a plate."
+   },
+   {
+    "f": "\"Kilishi\".JPG",
+    "w": 3680,
+    "h": 2760,
+    "lic": "CC BY-SA 3.0",
+    "art": "Abubakar M. Ahmad",
+    "desc": "Kilishi is made from sliced and dried beef, coated with peanut paste \"Labu\" in Hausa."
+   },
+   {
+    "f": "Hassy's_Kilishi_stand_at_Chong_Dovetail_2024_09.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kambai Akau",
+    "desc": "Hassy's Kilishi stand at Chong Dovetail 2024"
+   },
+   {
+    "f": "Fifi's_Kilishi_spot_at_Chong_Dovetail_2024_01.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kambai Akau",
+    "desc": "Fifi's Kilishi spot at Chong Dovetail 2024"
+   },
+   {
+    "f": "Hassy's_Kilishi_stand_at_Chong_Dovetail_2024_06.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kambai Akau",
+    "desc": "Hassy's Kilishi stand at Chong Dovetail 2024"
+   },
+   {
+    "f": "Hassy's_Kilishi_stand_at_Chong_Dovetail_2024_10.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kambai Akau",
+    "desc": "Hassy's Kilishi stand at Chong Dovetail 2024"
+   },
+   {
+    "f": "Hassy's_Kilishi_stand_at_Chong_Dovetail_2024_07.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kambai Akau",
+    "desc": "Hassy's Kilishi stand at Chong Dovetail 2024"
+   },
+   {
+    "f": "Kilishi_heaven.jpg",
+    "w": 1932,
+    "h": 2032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Akinrinade Habeeb omobolaji",
+    "desc": "This is an image of \"African people at work\" from"
+   },
+   {
+    "f": "Hassy's_Kilishi_stand_at_Chong_Dovetail_2024_11.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kambai Akau",
+    "desc": "Hassy's Kilishi stand at Chong Dovetail 2024"
+   },
+   {
+    "f": "Kilishi_1.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "DonCamillo",
+    "desc": "Label on a pack of kilishi, Nigeria, June 2017."
+   },
+   {
+    "f": "Beef_Jerky_in_space.jpg",
+    "w": 2493,
+    "h": 2008,
+    "lic": "Public domain",
+    "art": "NASA",
+    "desc": "Beef Jerky brand jerky on the International Space Station with Earth visible out the big window. Carried to ISS aboard STS-118, Endeavour Space Shuttle flight."
+   }
+  ]
+ },
+ "ne1-1": {
+  "q": "Niger food",
+  "c": []
+ },
+ "ne1-2": {
+  "q": "Nigerien cuisine",
+  "c": [
+   {
+    "f": "Grillade_de_tête_de_bœuf_26.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adamou Labo Abdoul Aziz",
+    "desc": "Processus de préparation de tête et pattes de bœuf pour faire le malkou un excellent plat africain"
+   },
+   {
+    "f": "Calebasse.png",
+    "w": 2113,
+    "h": 1545,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mahamane Sani",
+    "desc": "Calebasse c'est un instrument culturel chez les peulhs. Elle est utilisée pour mettre le lait ou pour faire de la decoration."
+   },
+   {
+    "f": "Akouchi.png",
+    "w": 2848,
+    "h": 2136,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mahamane Sani",
+    "desc": "Il est utilisé pour mettre le repas ou pour faire de la decoration et les depiler ."
+   },
+   {
+    "f": "Grillade_de_tête_de_bœuf_21.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adamou Labo Abdoul Aziz",
+    "desc": "Processus de préparation de tête et pattes de bœuf pour faire le malkou un excellent plat africain"
+   },
+   {
+    "f": "Grillade_de_tête_de_bœuf_20.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adamou Labo Abdoul Aziz",
+    "desc": "Processus de préparation de tête et pattes de bœuf pour faire le malkou un excellent plat africain"
+   },
+   {
+    "f": "Grillade_de_tête_de_bœuf_14.jpg",
+    "w": 1512,
+    "h": 2016,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adamou Labo Abdoul Aziz",
+    "desc": "Processus de préparation de tête et pattes de bœuf pour faire le malkou un excellent plat africain"
+   },
+   {
+    "f": "Grillade_de_tête_de_bœuf_07.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adamou Labo Abdoul Aziz",
+    "desc": "Processus de préparation de tête et pattes de bœuf pour faire le malkou un excellent plat africain"
+   },
+   {
+    "f": "Grillade_de_tête_de_bœuf_19.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adamou Labo Abdoul Aziz",
+    "desc": "Processus de préparation de tête et pattes de bœuf pour faire le malkou un excellent plat africain"
+   },
+   {
+    "f": "Grillade_de_tête_de_bœuf_10.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adamou Labo Abdoul Aziz",
+    "desc": "Processus de préparation de tête et pattes de bœuf pour faire le malkou un excellent plat africain"
+   },
+   {
+    "f": "Grillade_de_tête_de_bœuf_11.jpg",
+    "w": 1512,
+    "h": 2016,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adamou Labo Abdoul Aziz",
+    "desc": "Processus de préparation de tête et pattes de bœuf pour faire le malkou un excellent plat africain"
+   },
+   {
+    "f": "Grillade_de_tête_de_bœuf_08.jpg",
+    "w": 1512,
+    "h": 2016,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adamou Labo Abdoul Aziz",
+    "desc": "Processus de préparation de tête et pattes de bœuf pour faire le malkou un excellent plat africain"
+   },
+   {
+    "f": "Grillade_de_tête_de_bœuf_02.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adamou Labo Abdoul Aziz",
+    "desc": "Processus de préparation de tête et pattes de bœuf pour faire le malkou un excellent plat africain"
+   }
+  ]
+ },
+ "td1-0": {
+  "q": "Chad food",
+  "c": [
+   {
+    "f": "Chad_2019_Yao_near_lac_Fitri_food_DSC4801.jpg",
+    "w": 4675,
+    "h": 3936,
+    "lic": "CC BY-SA 4.0",
+    "art": "Gerhard Holub",
+    "desc": "meal at Yao market, near lake Fitri, Chad"
+   },
+   {
+    "f": "Chad_2019_Yao_near_lac_Fitri_millet_DSC4727.jpg",
+    "w": 3971,
+    "h": 3154,
+    "lic": "CC BY-SA 4.0",
+    "art": "Gerhard Holub",
+    "desc": "vending of millet at Yao market, near lake Fitri, Chad"
+   },
+   {
+    "f": "Chad_delicacy.jpg",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 4.0",
+    "art": "Keithk",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Chad_Finchum_Bristol_2018.jpg",
+    "w": 1080,
+    "h": 1522,
+    "lic": "CC BY-SA 2.0",
+    "art": "Zach Catanzareti",
+    "desc": "Chad Finchum at Bristol Motor Speedway in 2018"
+   },
+   {
+    "f": "20171204_LakeChadBasin_FoodInsecurity_Dec2017.png",
+    "w": 1123,
+    "h": 794,
+    "lic": "Public domain",
+    "art": "ERCC - Emergency Response Coordination Centre",
+    "desc": "Lake Chad Basin Crisis – Food and Nutrition insecurity – December 2017"
+   },
+   {
+    "f": "Foreign_Secretary_David_Lammy_meets_Sudanese_refugees_in_Chad_in_the_border_town_of_Adre_on_24_January_2025_-_15.jpg",
+    "w": 4608,
+    "h": 3072,
+    "lic": "CC BY 2.0",
+    "art": "Foreign, Commonwealth &amp; Development Office",
+    "desc": "24 January 2025, Adre, Chad. Sudanese refugees who have fled the conflict in Sudan register for food aid in neighbouring Chad. Since the conflict in Sudan broke"
+   },
+   {
+    "f": "Lake_Chad_(MODIS_2018-06-07).jpg",
+    "w": 2223,
+    "h": 1723,
+    "lic": "Public domain",
+    "art": "Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC",
+    "desc": "Lake Chad, located in west-central Africa, was once one of the largest bodies of fresh water on the continent. The waters supported a thriving community through"
+   },
+   {
+    "f": "Foreign_Secretary_David_Lammy_meets_Sudanese_refugees_in_Chad_in_the_border_town_of_Adre_on_24_January_2025_-_13.jpg",
+    "w": 4608,
+    "h": 3072,
+    "lic": "CC BY 2.0",
+    "art": "Foreign, Commonwealth &amp; Development Office",
+    "desc": "24 January 2025, Adre, Chad. Sudanese refugees who have fled the conflict in Sudan register for food aid in neighbouring Chad. Since the conflict in Sudan broke"
+   },
+   {
+    "f": "Foreign_Secretary_David_Lammy_meets_Sudanese_refugees_in_Chad_in_the_border_town_of_Adre_on_24_January_2025_-_14.jpg",
+    "w": 4608,
+    "h": 3072,
+    "lic": "CC BY 2.0",
+    "art": "Foreign, Commonwealth &amp; Development Office",
+    "desc": "24 January 2025, Adre, Chad. Sudanese refugees who have fled the conflict in Sudan register for food aid in neighbouring Chad. Since the conflict in Sudan broke"
+   },
+   {
+    "f": "Lake_Chad_(MODIS_2024-03-03).jpg",
+    "w": 1235,
+    "h": 930,
+    "lic": "Public domain",
+    "art": "MODIS Land Rapid Response Team, NASA GSFC",
+    "desc": "Lake Chad was once one of Africa’s largest freshwater lakes, spanning an area roughly the size of North America’s present-day Lake Erie. With a warming climate,"
+   },
+   {
+    "f": "Foreign_Secretary_David_Lammy_meets_Sudanese_refugees_in_Chad_in_the_border_town_of_Adre_on_24_January_2025_-_10.jpg",
+    "w": 4151,
+    "h": 2767,
+    "lic": "CC BY 2.0",
+    "art": "Foreign, Commonwealth &amp; Development Office",
+    "desc": "24 January 2025, Adre, Chad. Foreign Secretary David Lammy talks to the country director of the World Food Programme at the Chad-Sudan border crossing near the "
+   },
+   {
+    "f": "Plat_dessert.jpg",
+    "w": 5152,
+    "h": 3864,
+    "lic": "CC BY-SA 4.0",
+    "art": "YACOUB DOUNGOUS",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   }
+  ]
+ },
+ "td1-1": {
+  "q": "Chadian cuisine",
+  "c": []
+ },
+ "td1-2": {
+  "q": "Boule Chad",
+  "c": []
+ },
+ "km1-0": {
+  "q": "Comoros food",
+  "c": [
+   {
+    "f": "Pilaf_with_chicken.jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC BY-SA 3.0",
+    "art": "Юкатан",
+    "desc": "Pilaf with chicken"
+   },
+   {
+    "f": "Tree_map_export_2009_Comoros.jpeg",
+    "w": 1107,
+    "h": 865,
     "lic": "CC BY-SA 3.0",
     "art": "R Haussmann, Cesar Hidalgo, et. al.",
     "desc": "Export Trading Treemap. From MIT/Harvard Atlas of Economic Complexity"
    },
    {
-    "f": "Preparing_peaches_to_be_canned.jpg",
-    "w": 2048,
-    "h": 1365,
-    "lic": "CC BY-SA 4.0",
-    "art": "UnderscoreKT",
-    "desc": "This is an image with the theme \"Home + Habitat in Africa\" from:"
-   },
-   {
-    "f": "Mannete_Ramaili,_Minister_of_Tourism,_Environment_and_Culture_of_the_Kingdom_of_Lesotho_(6960295608).jpg",
-    "w": 2882,
-    "h": 2089,
-    "lic": "CC BY-SA 2.0",
-    "art": "UNCTAD",
-    "desc": "Honourable Mannete Ramaili, Minister of Tourism, Environment and Culture of the Kingdom of Lesotho"
-   },
-   {
-    "f": "Mannete_Ramaili_(cropped).jpg",
-    "w": 803,
-    "h": 787,
-    "lic": "CC BY-SA 2.0",
-    "art": "UNCTAD",
-    "desc": "Honourable Mannete Ramaili, Minister of Tourism, Environment and Culture of the Kingdom of Lesotho"
-   },
-   {
-    "f": "Women_working_in_Lesotho.jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 4.0",
-    "art": "Bokangsepinare",
-    "desc": "This is an image of \"African people at work\" from"
-   },
-   {
-    "f": "Ground_Baked_Potatoes.jpg",
-    "w": 4160,
-    "h": 3120,
-    "lic": "CC BY-SA 4.0",
-    "art": "Sheane Moji",
-    "desc": "We put on a significant enough fire using wood and just put the potatoes directly in the fire till they produce a rich yet burned smell which tells us when they"
-   },
-   {
-    "f": "How_we_cook_in_Lesotho.jpg",
+    "f": "22022000-GSFA_(22).jpg",
     "w": 640,
-    "h": 960,
+    "h": 624,
     "lic": "CC BY-SA 4.0",
-    "art": "Carrieannegie",
+    "art": "Willerhawk",
     "desc": "This is an image of \"African people at work\" from"
    },
    {
-    "f": "Mielies.jpg",
-    "w": 960,
-    "h": 640,
+    "f": "Pez_payaso_de_Madagascar_(Amphiprion_latifasciatus),_Nosy_Sakatia,_Madagascar,_2025-09-18,_DD_34.jpg",
+    "w": 5753,
+    "h": 3835,
     "lic": "CC BY-SA 4.0",
-    "art": "Carrieannegie",
-    "desc": "This is an image of \"African people at work\" from"
+    "art": "Diego Delso",
+    "desc": "Madagascar anemonefish (Amphiprion latifasciatus), Nosy Sakatia, Madagascar. It's is found only in Madagascar and the Comoro Islands in the western Indian Ocean"
    },
    {
-    "f": "People_at_work-4446.jpg",
-    "w": 1020,
-    "h": 680,
-    "lic": "CC BY-SA 4.0",
-    "art": "BananaHatahata",
-    "desc": "This is an image of \"African people at work\" from"
-   }
-  ]
- },
- "ls1-1": {
-  "q": "Papa moroho",
-  "c": []
- },
- "ls1-2": {
-  "q": "Basotho food",
-  "c": [
-   {
-    "f": "Basotho_men_and_women_working.jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 4.0",
-    "art": "Bokangsepinare",
-    "desc": "Basotho male and female cooks just before they deliver food to their customers"
-   },
-   {
-    "f": "Dijo_tsa_Basotho.jpg",
-    "w": 1280,
-    "h": 960,
-    "lic": "CC0",
-    "art": "Sekwankwetla",
-    "desc": "Papa, nama le salate"
-   },
-   {
-    "f": "Ground_Baked_Potatoes.jpg",
-    "w": 4160,
-    "h": 3120,
-    "lic": "CC BY-SA 4.0",
-    "art": "Sheane Moji",
-    "desc": "We put on a significant enough fire using wood and just put the potatoes directly in the fire till they produce a rich yet burned smell which tells us when they"
-   },
-   {
-    "f": "Bogobe_le_thelele.jpg",
-    "w": 3000,
-    "h": 4000,
-    "lic": "CC BY 4.0",
-    "art": "Dkmtn.zap",
-    "desc": "One of the indigenous food for Northern Sotho"
-   },
-   {
-    "f": "Water_buckets.jpg",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY-SA 4.0",
-    "art": "Moeketsi Mothebe",
-    "desc": "This is an image from"
-   }
-  ]
- },
- "mw1-0": {
-  "q": "Nsima",
-  "c": [
-   {
-    "f": "Ugali_and_cabbage.jpg",
-    "w": 2183,
-    "h": 1912,
+    "f": "Cuisine_de_l'archipel_des_Comores_par_la_Brigade_de_Mayotte_aux_Grandes_Tables_de_la_Friche_(Marseille)_(53000746104).jpg",
+    "w": 7677,
+    "h": 5166,
     "lic": "CC BY 2.0",
-    "art": "Mark Skipper",
-    "desc": "Uglai and cabbage. Ugali (also sometimes called sima or posho) is a cornmeal product and a staple starch component of many African meals, especially in Southern"
+    "art": "Jean-Pierre Dalbéra",
+    "desc": "Sisygambis reçoit les étudiantes et étudiants du Centre Universitaire de Formation et de Recherche (CUFR) de Mayotte en résidence à la \"Friche la Belle de Mai\" "
    },
    {
-    "f": "Ugali_Posho.jpg",
-    "w": 3984,
-    "h": 2656,
-    "lic": "CC0",
-    "art": "safaritravelplus",
-    "desc": "Known as Ugali in Kenya and as posho in Uganda"
-   },
-   {
-    "f": "Ugali_with_beef_and_sauce.JPG",
-    "w": 2592,
-    "h": 1944,
-    "lic": "CC BY-SA 3.0",
-    "art": "Chen Hualin",
-    "desc": "Ugali with beef and sauce, This photo has been taken by Mr.Chen Hualin in a bar inside the University of Dar es Salaam."
-   },
-   {
-    "f": "Ugali_random.jpg",
-    "w": 540,
-    "h": 720,
+    "f": "Fish_section_in_Comoros_market.jpg",
+    "w": 4928,
+    "h": 3264,
     "lic": "CC BY-SA 4.0",
-    "art": "Thznguya",
-    "desc": "This is an image of food from"
+    "art": "Rokaso",
+    "desc": "Fish section in Volo Volo market"
    },
    {
-    "f": "A_plate_of_Ugali_with_fish_and_vegetables.jpg",
-    "w": 960,
-    "h": 720,
-    "lic": "CC BY-SA 3.0",
-    "art": "Amakobe",
-    "desc": "Ugali with fish and vegetables"
+    "f": "P20230520AS-1263_(53029709699).jpg",
+    "w": 3000,
+    "h": 2000,
+    "lic": "Public domain",
+    "art": "The White House",
+    "desc": "President Joe Biden greets President of Comoros Azalea Assoumani and another attendee at a G7 Summit session on Food, Health, Development and Gender with G7 lea"
    },
    {
-    "f": "Ugali,_beef_and_vegetables.jpg",
-    "w": 1000,
-    "h": 562,
-    "lic": "CC BY-SA 4.0",
-    "art": "Mcokakafr",
-    "desc": "This is an image of food from"
+    "f": "P20230520AS-1250_(53030021858).jpg",
+    "w": 3000,
+    "h": 2000,
+    "lic": "Public domain",
+    "art": "The White House",
+    "desc": "President Joe Biden shakes hands with President of Comoros Azalea Assoumani at a G7 Summit session on Food, Health, Development and Gender with G7 leaders and i"
    },
    {
-    "f": "Kenyan_Ugali_with_spinach.jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 4.0",
-    "art": "Manshoti",
-    "desc": "This is an image of food from"
-   },
-   {
-    "f": "Ugali_na_Sukumawiki.JPG",
-    "w": 3648,
-    "h": 2736,
-    "lic": "CC BY-SA 4.0",
-    "art": "Bukulu Steven",
-    "desc": "This is an image of food from"
-   },
-   {
-    "f": "Ugali_wa_nasi_na_mboga_mboga.JPG",
-    "w": 4320,
-    "h": 3240,
-    "lic": "CC BY-SA 4.0",
-    "art": "FelicityFeinman",
-    "desc": "This is an image of food from"
-   },
-   {
-    "f": "Ugali_and_Samaki_with_some_side_of_Sukumawiki.jpg",
-    "w": 3973,
-    "h": 2481,
-    "lic": "CC BY-SA 4.0",
-    "art": "Mvuli-Girl",
-    "desc": "This is an image of food from"
-   },
-   {
-    "f": "Tanzania_Food_Ugali_and_Mlenda.jpg",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY-SA 4.0",
-    "art": "MWANI",
-    "desc": "No or incorrect country code indicated in the {{Wiki Loves Africa 2019 country}} template"
-   },
-   {
-    "f": "Ugali_&_Samaki.jpg",
-    "w": 2448,
-    "h": 2448,
-    "lic": "CC BY-SA 4.0",
-    "art": "RVRikhye",
-    "desc": "This is an image of food from"
-   }
-  ]
- },
- "mw1-1": {
-  "q": "Malawi food",
-  "c": []
- },
- "mw1-2": {
-  "q": "Malawian cuisine",
-  "c": [
-   {
-    "f": "Assorted_Malawian_food,_Blantyre.jpg",
-    "w": 1920,
-    "h": 2560,
-    "lic": "CC BY-SA 4.0",
-    "art": "Michaelphoya",
-    "desc": "This is an image of food from"
-   },
-   {
-    "f": "Edible_insects_in_Malawi_20210402_by_K.Bangala.jpg",
-    "w": 4608,
+    "f": "After_Comfort_Comes_Effort.jpg",
+    "w": 5184,
     "h": 3456,
     "lic": "CC BY-SA 4.0",
-    "art": "Khumbo Bangala",
-    "desc": "This is an image with the theme \"Health and Wellness in Africa\" from:"
+    "art": "Félicia Joëlle ADDEA",
+    "desc": "This is an image of \"African people at work\" from"
    },
    {
-    "f": "Chef_cooking_fish_from_Lake_Malawi.jpg",
-    "w": 3144,
-    "h": 4192,
-    "lic": "CC BY-SA 4.0",
-    "art": "AmyAbroad",
-    "desc": "This is an image with the theme \"Farm to Plate\" from:"
-   },
-   {
-    "f": "Food_in_Malawi_-_chicken_-_green_plate_-_Jan_2018.jpg",
-    "w": 1279,
-    "h": 720,
-    "lic": "CC BY 3.0",
-    "art": "nesnad",
-    "desc": "Malawian food"
-   },
-   {
-    "f": "Nsima_-_on_a_plate_-_Malawi_-_Jan_2018_.jpg",
-    "w": 831,
-    "h": 1108,
-    "lic": "CC BY 3.0",
-    "art": "nesnad",
-    "desc": "Nsima"
-   },
-   {
-    "f": "Food_Help_Malawi_Africa.jpeg",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY 2.0",
-    "art": "khym54",
-    "desc": "Children of the Nations Feeding Program near Lilongwe, Malawi"
-   },
-   {
-    "f": "Fish_and_chips,_the_Malawian_way.jpg",
-    "w": 2560,
-    "h": 1920,
-    "lic": "CC BY-SA 4.0",
-    "art": "Michaelphoya",
-    "desc": "This is an image of food from"
-   },
-   {
-    "f": "Assorted_food_from_Malawi,_Nyambadwe,_Blantyre.jpg",
-    "w": 1920,
-    "h": 2560,
-    "lic": "CC BY-SA 4.0",
-    "art": "Michaelphoya",
-    "desc": "This is an image of food from"
-   },
-   {
-    "f": "Malawi_-_Monkey_Bay_Aug_01_2018_02-45_PM.jpeg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY 4.0",
-    "art": "Nesnad",
-    "desc": "ナリホットソース、マラウイ湖国立公園のモンキーベイにて(Nali hot sauce, Lake Malawi Monkey Bay)"
-   },
-   {
-    "f": "Mangoes_and_Cucumbers,_Malawi.jpg",
-    "w": 2560,
-    "h": 1920,
-    "lic": "CC BY-SA 4.0",
-    "art": "Michaelphoya",
-    "desc": "This is an image of food from"
-   },
-   {
-    "f": "Friends_at_Chikondi_Malawi_eating_nsima,_ndiwo_and_masamba.jpg",
-    "w": 4284,
-    "h": 3022,
+    "f": "Nile_Crocodile_(3453104567).jpg",
+    "w": 1733,
+    "h": 1145,
     "lic": "CC BY-SA 2.0",
-    "art": "Lars Plougmann",
-    "desc": "Friends at Chikondi Malawi eating nsima, ndiwo and masamba."
+    "art": "Leonora (Ellie) Enking",
+    "desc": "Kaleta Reserve, Amboasary Sud, Madagascar. These crocodiles were living in an enclosed lagoon at the Kaleta Reserve. From Wikipedia - The Nile Crocodile (Crocod"
    },
    {
-    "f": "Peeled_tamarind_seedpods_(Bwemba),_Blantyre_market,_Malawi.jpg",
-    "w": 1920,
-    "h": 2560,
-    "lic": "CC BY-SA 4.0",
-    "art": "Michaelphoya",
-    "desc": "This is an image of food from"
+    "f": "Comoros_Export_Treemap.jpg",
+    "w": 1105,
+    "h": 863,
+    "lic": "CC BY-SA 3.0",
+    "art": "R Haussman, Cesar Hidalgo, et. al. Creative Commons Attribution-Share alike 3.0 ",
+    "desc": "Comoros Export Treemap from MIT Harvard Economic Observatory"
    }
   ]
  },
- "mr1-0": {
-  "q": "Mauritanian cuisine",
+ "km1-1": {
+  "q": "Comorian cuisine",
   "c": []
  },
- "mr1-1": {
-  "q": "Mauritania food",
-  "c": []
- },
- "mr1-2": {
-  "q": "Mauritanian tea",
+ "km1-2": {
+  "q": "Langouste à la vanille",
   "c": []
  }
 }
