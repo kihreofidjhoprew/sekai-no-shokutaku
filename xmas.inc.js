@@ -2,11 +2,13 @@
 module.exports=({D,FLG,SITE,BASE,abs,esc,jsonld,flagH,fs,path,OUT})=>{
 const SEC=[
  ['sweets','クリスマスのお菓子','12月に入ると少しずつ切り分けるパン菓子や、炎をともして運ぶプディング。国ごとに「これがないと始まらない」一品があります。',
-  ['stollen','panettone','buchedenoel','xmaspudding','melomakarona','pavlova','tresleches']],
+  ['stollen','panettone','buchedenoel','xmaspudding','mincepie','lebkuchen','turron','melomakarona','pavlova','tresleches']],
  ['eve','ヨーロッパのイブの食卓','東ヨーロッパや北欧では、イブの夜に肉を控えて魚や穀物の料理を並べる家庭が多くあります。寒い国の、静かで温かい夕食です。',
-  ['kutia','pierogi','sarmale','banitsa','jansson','lutefisk','smorrebrod','crnirizot']],
- ['world','海の向こうのクリスマス','南半球では真夏、フィリピンでは9月から始まるクリスマス。豚の丸焼きや、家族総出で包むちまきのような料理もあります。',
-  ['lechon','tamales','hallaca','tourtiere','pepperpot','sopaparaguaya','vindaloo']]
+  ['barszcz','kutia','pierogi','sarmale','banitsa','jansson','lutefisk','smorrebrod','crnirizot']],
+ ['feast','25日のごちそう','クリスマス当日は家族が集まり、大きな焼きものを囲みます。イギリスなら丸ごとの七面鳥、フィリピンなら豚の丸焼きが主役です。',
+  ['roastturkey','lechon']],
+ ['world','海の向こうのクリスマス','南半球では真夏のクリスマス。家族総出で包むちまきのような料理や、寒い冬に食べるミートパイもあります。',
+  ['tamales','hallaca','tourtiere','pepperpot','sopaparaguaya','vindaloo']]
 ];
 const by=Object.fromEntries(D.map(d=>[d.id,d]));
 for(const s of SEC)for(const id of s[3])if(!by[id])throw new Error('xmas: no dish '+id);

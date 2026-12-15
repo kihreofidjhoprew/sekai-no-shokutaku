@@ -155,6 +155,7 @@ content:
             - { value: crnirizot, label: "ツルニ・リジョト(イカ墨のリゾット)(クロアチア)" }
             - { value: tibs, label: "ティブス(エチオピア)" }
             - { value: tourtiere, label: "トゥルティエール(カナダ(ケベック))" }
+            - { value: turron, label: "トゥロン(スペイン)" }
             - { value: tteokguk, label: "トックク(韓国)" }
             - { value: tteokbokki, label: "トッポッキ(韓国)" }
             - { value: tomyum, label: "トムヤムクン(タイ)" }
@@ -188,6 +189,7 @@ content:
             - { value: banitsa, label: "バニツァ(ブルガリア)" }
             - { value: bunnychow, label: "バニーチャウ(南アフリカ)" }
             - { value: bariis, label: "バリース・イスクカリス(ソマリア)" }
+            - { value: barszcz, label: "バルシチ・ヴィギリーニ(ポーランド)" }
             - { value: baleada, label: "バレアダ(ホンジュラス)" }
             - { value: bandejapaisa, label: "バンデハ・パイサ(コロンビア)" }
             - { value: paella, label: "パエリア(スペイン)" }
@@ -266,6 +268,7 @@ content:
             - { value: mansaf, label: "マンサフ(ヨルダン)" }
             - { value: mandazi, label: "マンダジ(ケニア・タンザニア)" }
             - { value: manti, label: "マントゥ(トルコ)" }
+            - { value: mincepie, label: "ミンスパイ(イギリス)" }
             - { value: minchi, label: "ミンチ(マカオ)" }
             - { value: meatpie, label: "ミートパイ(オーストラリア)" }
             - { value: moambe, label: "ムアンバ・チキン(コンゴ民主共和国ほか)" }
@@ -304,6 +307,7 @@ content:
             - { value: rendang, label: "ルンダン(インドネシア)" }
             - { value: lutefisk, label: "ルートフィスク(ノルウェー)" }
             - { value: lechon, label: "レチョン(フィリピン)" }
+            - { value: lebkuchen, label: "レープクーヘン(ドイツ)" }
             - { value: rocoto, label: "ロコト・レジェーノ(ペルー(アレキパ))" }
             - { value: locomoco, label: "ロコモコ(アメリカ(ハワイ))" }
             - { value: ropavieja, label: "ロパ・ビエハ(キューバ)" }
@@ -311,6 +315,7 @@ content:
             - { value: romazava, label: "ロマザヴァ(マダガスカル)" }
             - { value: lomosaltado, label: "ロモ・サルタード(ペルー)" }
             - { value: rolex, label: "ロレックス(ウガンダ)" }
+            - { value: roastturkey, label: "ローストターキー(イギリス)" }
             - { value: waakye, label: "ワチェ(ガーナ)" }
             - { value: ndole, label: "ンドレ(カメルーン)" }
             - { value: vasilopita, label: "ヴァシロピタ(ギリシャ)" }
