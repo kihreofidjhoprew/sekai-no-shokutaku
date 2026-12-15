@@ -83,6 +83,7 @@ content:
             - { value: calulu, label: "カルル(サントメ・プリンシペ)" }
             - { value: gallopinto, label: "ガジョ・ピント(コスタリカ)" }
             - { value: gazpacho, label: "ガスパチョ(スペイン)" }
+            - { value: galette, label: "ガレット・ブルトンヌ(フランス)" }
             - { value: gambasajillo, label: "ガンバス・アル・アヒージョ(スペイン)" }
             - { value: gumbo, label: "ガンボ(アメリカ(ルイジアナ))" }
             - { value: kisra, label: "キスラ(スーダン)" }
@@ -181,6 +182,7 @@ content:
             - { value: hangi, label: "ハンギ(ニュージーランド)" }
             - { value: banhxeo, label: "バインセオ(ベトナム)" }
             - { value: banhchung, label: "バインチュン(ベトナム)" }
+            - { value: banhmi, label: "バインミー(ベトナム)" }
             - { value: bacalhau, label: "バカリャウ・ア・ブラース(ポルトガル)" }
             - { value: bazeen, label: "バジーン(リビア)" }
             - { value: buttertart, label: "バタータルト(カナダ)" }
@@ -210,6 +212,7 @@ content:
             - { value: pierogi, label: "ピエロギ(ポーランド)" }
             - { value: margherita, label: "ピッツァ・マルゲリータ(イタリア)" }
             - { value: piragi, label: "ピーラーギ(ラトビア)" }
+            - { value: fattoush, label: "ファットゥーシュ(レバノン)" }
             - { value: falafel, label: "ファラフェル(エジプトほか中東各地)" }
             - { value: amok, label: "フィッシュ・アモック(カンボジア)" }
             - { value: fishchips, label: "フィッシュ・アンド・チップス(イギリス)" }
@@ -292,6 +295,7 @@ content:
             - { value: riceandbeans, label: "ライス・アンド・ビーンズとシチューチキン(ベリーズ)" }
             - { value: laing, label: "ライン(フィリピン(ビコール))" }
             - { value: laulau, label: "ラウラウ(アメリカ(ハワイ))" }
+            - { value: raclette, label: "ラクレット(スイス)" }
             - { value: laghman, label: "ラグマン(ウズベキスタン)" }
             - { value: rajma, label: "ラジマ・チャワル(インド(北部))" }
             - { value: laplap, label: "ラップラップ(バヌアツ)" }
@@ -308,6 +312,7 @@ content:
             - { value: lutefisk, label: "ルートフィスク(ノルウェー)" }
             - { value: lechon, label: "レチョン(フィリピン)" }
             - { value: lebkuchen, label: "レープクーヘン(ドイツ)" }
+            - { value: locro, label: "ロクロ(アルゼンチン)" }
             - { value: rocoto, label: "ロコト・レジェーノ(ペルー(アレキパ))" }
             - { value: locomoco, label: "ロコモコ(アメリカ(ハワイ))" }
             - { value: ropavieja, label: "ロパ・ビエハ(キューバ)" }
