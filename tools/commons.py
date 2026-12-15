@@ -46,7 +46,18 @@ def search():
                  "gsrnamespace": "6", "gsrlimit": "30", "gsrsearch": query + " filetype:bitmap",
                  "prop": "imageinfo", "iiprop": "size|extmetadata|url", "iiurlwidth": "240",
                  "iiextmetadatafilter": "LicenseShortName|Artist|ImageDescription"}
-            pages = json.loads(get(API + "?" + urllib.parse.urlencode(q))).get("query", {}).get("pages", [])
+            pages, cont = {}, {}
+            for _ in range(6):
+                r = json.loads(get(API + "?" + urllib.parse.urlencode({**q, **cont})))
+                for pg in r.get("query", {}).get("pages", []):
+                    cur = pages.setdefault(pg["pageid"], pg)
+                    if pg.get("imageinfo") and not cur.get("imageinfo"):
+                        cur["imageinfo"] = pg["imageinfo"]
+                c = r.get("continue", {})
+                if "iicontinue" not in c:
+                    break
+                cont = dict(c)
+            pages = list(pages.values())
             pages.sort(key=lambda p: p.get("index", 99))
             cands = []
             for p in pages:
