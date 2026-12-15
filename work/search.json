@@ -1,659 +1,65 @@
 {
- "st1-0": {
-  "q": "Calulu",
-  "c": []
- },
- "st1-1": {
-  "q": "São Tomé food",
-  "c": []
- },
- "st1-2": {
-  "q": "Sao Tome and Principe cuisine",
-  "c": []
- },
- "sl1-0": {
-  "q": "Cassava leaf stew",
-  "c": []
- },
- "sl1-1": {
-  "q": "Sierra Leone food",
+ "sz1-0": {
+  "q": "Eswatini food",
   "c": [
    {
-    "f": "Lamb_and_Rice.jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 4.0",
-    "art": "Salone titi",
-    "desc": "This is an image of food from"
+    "f": "De_kok_aan_het_werk,_maispuree_(pap)_op_het_menu_vanavond_(6336544806).jpg",
+    "w": 768,
+    "h": 1024,
+    "lic": "CC BY 2.0",
+    "art": "Martijn.Munneke from Netherlands",
+    "desc": "De kok aan het werk, maispuree (pap) op het menu vanavond Swaziland"
    },
    {
-    "f": "Bored_stones-National_Museum_of_Sierra_Leone_(1).jpg",
-    "w": 3396,
-    "h": 2591,
-    "lic": "CC BY-SA 2.0",
-    "art": "John Atherton",
-    "desc": "Photo taken in 1968 at the Sierra Leone Museum, Freetown. Scale in centimetres. From ethnographic analogy, these were probably used locally as digging stick wei"
-   },
-   {
-    "f": "Mothers_celebrate_breastfeeding_week_in_Sierra_Leone_(6189456718).jpg",
-    "w": 4288,
-    "h": 2848,
-    "lic": "Public domain",
-    "art": "USAID Africa Bureau",
-    "desc": "On August 4th, 2011, Sierra Leone’s Ministry of Health and Sanitation celebrated this year’s World Breastfeeding Week and its themes of communication and youth "
-   },
-   {
-    "f": "Food_Distribution_for_an_ebola_affected_family_John_Obey_Sierra_Leone.jpg",
-    "w": 5184,
-    "h": 2916,
-    "lic": "CC BY-SA 4.0",
-    "art": "User:JuliaBroska",
-    "desc": "Food packets that are distributed to families that are affected of ebola in the village of John Obey in Sierra Leone 2014"
-   },
-   {
-    "f": "Market_stall.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Salone titi",
-    "desc": "This is an image of food from"
-   },
-   {
-    "f": "SierraLeone_Hofstra_326.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Sjoerd Hofstra",
-    "desc": "The leader of the religious ceremony making the ceremonial food."
-   },
-   {
-    "f": "SierraLeone_Hofstra_248.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Sjoerd Hofstra",
-    "desc": "Two men, one being the leader of the religious ceremony dividing the ceremonial food."
-   },
-   {
-    "f": "Boiled_Beef.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Salone titi",
-    "desc": "This is an image of food from"
-   },
-   {
-    "f": "A_French_sailor_carrying_fresh_pineapples_on_board_the_submarine_depot_ship_HMS_MERCATOR_at_Freetown,_Sierra_Leone,_August_1943._A18857.jpg",
-    "w": 2480,
-    "h": 1706,
-    "lic": "Public domain",
-    "art": "Royal Navy official photographer",
-    "desc": "A French sailor carrying fresh pineapples on board the submarine depot ship HMS MERCATOR at Freetown, Sierra Leone, August 1943. A French submariner rating carr"
-   },
-   {
-    "f": "Dinner_is_served.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Salone titi",
-    "desc": "This is an image of food from"
-   },
-   {
-    "f": "Oils.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Salone titi",
-    "desc": "This is an image of food from"
-   },
-   {
-    "f": "SierraLeone_Hofstra_366.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Sjoerd Hofstra",
-    "desc": "The leader of the religious ceremony dividing the ceremonial food."
-   }
-  ]
- },
- "sl1-2": {
-  "q": "Sierra Leonean cuisine",
-  "c": [
-   {
-    "f": "Lamb_and_Rice.jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 4.0",
-    "art": "Salone titi",
-    "desc": "This is an image of food from"
-   },
-   {
-    "f": "Market_stall.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Salone titi",
-    "desc": "This is an image of food from"
-   },
-   {
-    "f": "Ebeh.jpg",
-    "w": 4877,
-    "h": 3292,
-    "lic": "CC BY-SA 4.0",
-    "art": "Salone titi",
-    "desc": "This is an image of food from"
-   },
-   {
-    "f": "Dinner_is_served.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Salone titi",
-    "desc": "This is an image of food from"
-   },
-   {
-    "f": "Lunch_at_Tessa's.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Salone titi",
-    "desc": "This is an image of food from"
-   },
-   {
-    "f": "Oils.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Salone titi",
-    "desc": "This is an image of food from"
-   },
-   {
-    "f": "Rice_and_Potato_Leaves.jpg",
-    "w": 5771,
-    "h": 2698,
-    "lic": "CC BY-SA 4.0",
-    "art": "Salone titi",
-    "desc": "This is an image of food from"
-   },
-   {
-    "f": "Overripe.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Salone titi",
-    "desc": "This is an image of food from"
-   },
-   {
-    "f": "Boiled_beans.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Salone titi",
-    "desc": "This is an image of food from"
-   },
-   {
-    "f": "Milk_in_a_bag.jpg",
-    "w": 2861,
-    "h": 4881,
-    "lic": "CC BY-SA 4.0",
-    "art": "Salone titi",
-    "desc": "This is an image of food from"
-   },
-   {
-    "f": "Hard_cakes.jpg",
-    "w": 5356,
-    "h": 3950,
-    "lic": "CC BY-SA 4.0",
-    "art": "Salone titi",
-    "desc": "This is an image of food from"
-   },
-   {
-    "f": "Ripe_Plantain_Chips.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Salone titi",
-    "desc": "This is an image of food from"
-   }
-  ]
- },
- "tg1-0": {
-  "q": "Togo food",
-  "c": [
-   {
-    "f": "Sauce_tomate_au_Togo_03.jpg",
-    "w": 1000,
-    "h": 750,
-    "lic": "CC BY-SA 4.0",
-    "art": "Akouete",
-    "desc": "Sauce tomate au Togo"
-   },
-   {
-    "f": "Plat_de_riz_au_Togo_25.jpg",
-    "w": 1080,
-    "h": 1920,
-    "lic": "CC BY-SA 4.0",
-    "art": "Akouete",
-    "desc": "Plat de riz au Togo"
-   },
-   {
-    "f": "Plat_de_riz_au_Togo_01.jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Akouete",
-    "desc": "Plat de riz au Togo"
-   },
-   {
-    "f": "Plat_de_riz_au_Togo_03.jpg",
-    "w": 3000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Akouete",
-    "desc": "Plat de riz au Togo"
-   },
-   {
-    "f": "Plat_de_riz_au_Togo_21.jpg",
-    "w": 1280,
-    "h": 960,
-    "lic": "CC BY-SA 4.0",
-    "art": "Akouete",
-    "desc": "Plat de riz au Togo"
-   },
-   {
-    "f": "Plat_de_foufou_(Togo)_04.jpg",
-    "w": 960,
-    "h": 1280,
-    "lic": "CC BY-SA 4.0",
-    "art": "Akouete",
-    "desc": "Plat de foufou (Togo)"
-   },
-   {
-    "f": "Plat_de_foufou_(Togo)_06.jpg",
-    "w": 720,
-    "h": 889,
-    "lic": "CC BY-SA 4.0",
-    "art": "Akouete",
-    "desc": "Plat de foufou (Togo)"
-   },
-   {
-    "f": "Plat_de_riz_au_Togo_14.jpg",
-    "w": 1134,
-    "h": 2016,
-    "lic": "CC BY-SA 4.0",
-    "art": "Akouete",
-    "desc": "Plat de riz au Togo"
-   },
-   {
-    "f": "Plat_de_riz_au_Togo_27.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Akouete",
-    "desc": "Plat de riz au Togo"
-   },
-   {
-    "f": "Plat_de_foufou_(Togo)_03.jpg",
-    "w": 2976,
-    "h": 3968,
-    "lic": "CC BY-SA 4.0",
-    "art": "Akouete",
-    "desc": "Plat de foufou (Togo)"
-   },
-   {
-    "f": "Plat_d'igname_au_Togo_04.jpg",
-    "w": 3000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Akouete",
-    "desc": "Plat d'igname au Togo"
-   },
-   {
-    "f": "Plat_d'igname_au_Togo_01.jpg",
-    "w": 3000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Akouete",
-    "desc": "Plat d'igname au Togo"
-   }
-  ]
- },
- "tg1-1": {
-  "q": "Togolese cuisine",
-  "c": []
- },
- "tg1-2": {
-  "q": "Akoumé",
-  "c": []
- },
- "ne1-0": {
-  "q": "Kilishi",
-  "c": [
-   {
-    "f": "Camel_Kilishi_Maiduguri.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "DonCamillo",
-    "desc": "Camel kilishi from Maiduguri, Nigeria, June 2017."
-   },
-   {
-    "f": "Kilishi.JPG",
-    "w": 2448,
-    "h": 3264,
-    "lic": "CC BY-SA 4.0",
-    "art": "Fanny Schertzer",
-    "desc": "Two pieces of kilishi in a plate."
-   },
-   {
-    "f": "\"Kilishi\".JPG",
-    "w": 3680,
-    "h": 2760,
-    "lic": "CC BY-SA 3.0",
-    "art": "Abubakar M. Ahmad",
-    "desc": "Kilishi is made from sliced and dried beef, coated with peanut paste \"Labu\" in Hausa."
-   },
-   {
-    "f": "Hassy's_Kilishi_stand_at_Chong_Dovetail_2024_09.jpg",
-    "w": 5184,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kambai Akau",
-    "desc": "Hassy's Kilishi stand at Chong Dovetail 2024"
-   },
-   {
-    "f": "Fifi's_Kilishi_spot_at_Chong_Dovetail_2024_01.jpg",
-    "w": 5184,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kambai Akau",
-    "desc": "Fifi's Kilishi spot at Chong Dovetail 2024"
-   },
-   {
-    "f": "Hassy's_Kilishi_stand_at_Chong_Dovetail_2024_06.jpg",
-    "w": 5184,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kambai Akau",
-    "desc": "Hassy's Kilishi stand at Chong Dovetail 2024"
-   },
-   {
-    "f": "Hassy's_Kilishi_stand_at_Chong_Dovetail_2024_10.jpg",
-    "w": 5184,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kambai Akau",
-    "desc": "Hassy's Kilishi stand at Chong Dovetail 2024"
-   },
-   {
-    "f": "Hassy's_Kilishi_stand_at_Chong_Dovetail_2024_07.jpg",
-    "w": 5184,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kambai Akau",
-    "desc": "Hassy's Kilishi stand at Chong Dovetail 2024"
-   },
-   {
-    "f": "Kilishi_heaven.jpg",
-    "w": 1932,
-    "h": 2032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Akinrinade Habeeb omobolaji",
-    "desc": "This is an image of \"African people at work\" from"
-   },
-   {
-    "f": "Hassy's_Kilishi_stand_at_Chong_Dovetail_2024_11.jpg",
-    "w": 5184,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kambai Akau",
-    "desc": "Hassy's Kilishi stand at Chong Dovetail 2024"
-   },
-   {
-    "f": "Kilishi_1.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "DonCamillo",
-    "desc": "Label on a pack of kilishi, Nigeria, June 2017."
-   },
-   {
-    "f": "Beef_Jerky_in_space.jpg",
-    "w": 2493,
-    "h": 2008,
-    "lic": "Public domain",
-    "art": "NASA",
-    "desc": "Beef Jerky brand jerky on the International Space Station with Earth visible out the big window. Carried to ISS aboard STS-118, Endeavour Space Shuttle flight."
-   }
-  ]
- },
- "ne1-1": {
-  "q": "Niger food",
-  "c": []
- },
- "ne1-2": {
-  "q": "Nigerien cuisine",
-  "c": [
-   {
-    "f": "Grillade_de_tête_de_bœuf_26.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Adamou Labo Abdoul Aziz",
-    "desc": "Processus de préparation de tête et pattes de bœuf pour faire le malkou un excellent plat africain"
-   },
-   {
-    "f": "Calebasse.png",
-    "w": 2113,
-    "h": 1545,
-    "lic": "CC BY-SA 4.0",
-    "art": "Mahamane Sani",
-    "desc": "Calebasse c'est un instrument culturel chez les peulhs. Elle est utilisée pour mettre le lait ou pour faire de la decoration."
-   },
-   {
-    "f": "Akouchi.png",
-    "w": 2848,
-    "h": 2136,
-    "lic": "CC BY-SA 4.0",
-    "art": "Mahamane Sani",
-    "desc": "Il est utilisé pour mettre le repas ou pour faire de la decoration et les depiler ."
-   },
-   {
-    "f": "Grillade_de_tête_de_bœuf_21.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Adamou Labo Abdoul Aziz",
-    "desc": "Processus de préparation de tête et pattes de bœuf pour faire le malkou un excellent plat africain"
-   },
-   {
-    "f": "Grillade_de_tête_de_bœuf_20.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Adamou Labo Abdoul Aziz",
-    "desc": "Processus de préparation de tête et pattes de bœuf pour faire le malkou un excellent plat africain"
-   },
-   {
-    "f": "Grillade_de_tête_de_bœuf_14.jpg",
-    "w": 1512,
-    "h": 2016,
-    "lic": "CC BY-SA 4.0",
-    "art": "Adamou Labo Abdoul Aziz",
-    "desc": "Processus de préparation de tête et pattes de bœuf pour faire le malkou un excellent plat africain"
-   },
-   {
-    "f": "Grillade_de_tête_de_bœuf_07.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Adamou Labo Abdoul Aziz",
-    "desc": "Processus de préparation de tête et pattes de bœuf pour faire le malkou un excellent plat africain"
-   },
-   {
-    "f": "Grillade_de_tête_de_bœuf_19.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Adamou Labo Abdoul Aziz",
-    "desc": "Processus de préparation de tête et pattes de bœuf pour faire le malkou un excellent plat africain"
-   },
-   {
-    "f": "Grillade_de_tête_de_bœuf_10.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Adamou Labo Abdoul Aziz",
-    "desc": "Processus de préparation de tête et pattes de bœuf pour faire le malkou un excellent plat africain"
-   },
-   {
-    "f": "Grillade_de_tête_de_bœuf_11.jpg",
-    "w": 1512,
-    "h": 2016,
-    "lic": "CC BY-SA 4.0",
-    "art": "Adamou Labo Abdoul Aziz",
-    "desc": "Processus de préparation de tête et pattes de bœuf pour faire le malkou un excellent plat africain"
-   },
-   {
-    "f": "Grillade_de_tête_de_bœuf_08.jpg",
-    "w": 1512,
-    "h": 2016,
-    "lic": "CC BY-SA 4.0",
-    "art": "Adamou Labo Abdoul Aziz",
-    "desc": "Processus de préparation de tête et pattes de bœuf pour faire le malkou un excellent plat africain"
-   },
-   {
-    "f": "Grillade_de_tête_de_bœuf_02.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Adamou Labo Abdoul Aziz",
-    "desc": "Processus de préparation de tête et pattes de bœuf pour faire le malkou un excellent plat africain"
-   }
-  ]
- },
- "td1-0": {
-  "q": "Chad food",
-  "c": [
-   {
-    "f": "Chad_2019_Yao_near_lac_Fitri_food_DSC4801.jpg",
-    "w": 4675,
-    "h": 3936,
-    "lic": "CC BY-SA 4.0",
-    "art": "Gerhard Holub",
-    "desc": "meal at Yao market, near lake Fitri, Chad"
-   },
-   {
-    "f": "Chad_2019_Yao_near_lac_Fitri_millet_DSC4727.jpg",
-    "w": 3971,
-    "h": 3154,
-    "lic": "CC BY-SA 4.0",
-    "art": "Gerhard Holub",
-    "desc": "vending of millet at Yao market, near lake Fitri, Chad"
-   },
-   {
-    "f": "Chad_delicacy.jpg",
+    "f": "Swazi_B&B_(7045519601)_(10).jpg",
     "w": 2592,
     "h": 1944,
-    "lic": "CC BY-SA 4.0",
-    "art": "Keithk",
-    "desc": "This is an image of food from"
-   },
-   {
-    "f": "Chad_Finchum_Bristol_2018.jpg",
-    "w": 1080,
-    "h": 1522,
     "lic": "CC BY-SA 2.0",
-    "art": "Zach Catanzareti",
-    "desc": "Chad Finchum at Bristol Motor Speedway in 2018"
+    "art": "thomas",
+    "desc": "Swazi B&amp;B"
    },
    {
-    "f": "20171204_LakeChadBasin_FoodInsecurity_Dec2017.png",
-    "w": 1123,
-    "h": 794,
-    "lic": "Public domain",
-    "art": "ERCC - Emergency Response Coordination Centre",
-    "desc": "Lake Chad Basin Crisis – Food and Nutrition insecurity – December 2017"
-   },
-   {
-    "f": "Foreign_Secretary_David_Lammy_meets_Sudanese_refugees_in_Chad_in_the_border_town_of_Adre_on_24_January_2025_-_15.jpg",
-    "w": 4608,
-    "h": 3072,
+    "f": "Signing_CPF_Eswatini_(08010651).jpg",
+    "w": 6000,
+    "h": 4000,
     "lic": "CC BY 2.0",
-    "art": "Foreign, Commonwealth &amp; Development Office",
-    "desc": "24 January 2025, Adre, Chad. Sudanese refugees who have fled the conflict in Sudan register for food aid in neighbouring Chad. Since the conflict in Sudan broke"
+    "art": "IAEA Imagebank",
+    "desc": "Senator Thulisile Dladla, Minister of Foreign Affairs and International Cooperation of the Kingdom of Eswatini, and Dazhu Yang, IAEA Deputy Director General and"
    },
    {
-    "f": "Lake_Chad_(MODIS_2018-06-07).jpg",
-    "w": 2223,
-    "h": 1723,
-    "lic": "Public domain",
-    "art": "Jeff Schmaltz, MODIS Land Rapid Response Team, NASA GSFC",
-    "desc": "Lake Chad, located in west-central Africa, was once one of the largest bodies of fresh water on the continent. The waters supported a thriving community through"
-   },
-   {
-    "f": "Foreign_Secretary_David_Lammy_meets_Sudanese_refugees_in_Chad_in_the_border_town_of_Adre_on_24_January_2025_-_13.jpg",
-    "w": 4608,
-    "h": 3072,
+    "f": "Signing_CPF_Eswatini_(08010653)_(32859170767).jpg",
+    "w": 6000,
+    "h": 4000,
     "lic": "CC BY 2.0",
-    "art": "Foreign, Commonwealth &amp; Development Office",
-    "desc": "24 January 2025, Adre, Chad. Sudanese refugees who have fled the conflict in Sudan register for food aid in neighbouring Chad. Since the conflict in Sudan broke"
+    "art": "IAEA Imagebank",
+    "desc": "Senator Thulisile Dladla, Minister of Foreign Affairs and International Cooperation of the Kingdom of Eswatini, and Dazhu Yang, IAEA Deputy Director General and"
    },
    {
-    "f": "Foreign_Secretary_David_Lammy_meets_Sudanese_refugees_in_Chad_in_the_border_town_of_Adre_on_24_January_2025_-_14.jpg",
-    "w": 4608,
-    "h": 3072,
+    "f": "Signing_CPF_Eswatini_(08010652).jpg",
+    "w": 6000,
+    "h": 4000,
     "lic": "CC BY 2.0",
-    "art": "Foreign, Commonwealth &amp; Development Office",
-    "desc": "24 January 2025, Adre, Chad. Sudanese refugees who have fled the conflict in Sudan register for food aid in neighbouring Chad. Since the conflict in Sudan broke"
+    "art": "IAEA Imagebank",
+    "desc": "Senator Thulisile Dladla, Minister of Foreign Affairs and International Cooperation of the Kingdom of Eswatini, and Dazhu Yang, IAEA Deputy Director General and"
    },
    {
-    "f": "Lake_Chad_(MODIS_2024-03-03).jpg",
-    "w": 1235,
-    "h": 930,
-    "lic": "Public domain",
-    "art": "MODIS Land Rapid Response Team, NASA GSFC",
-    "desc": "Lake Chad was once one of Africa’s largest freshwater lakes, spanning an area roughly the size of North America’s present-day Lake Erie. With a warming climate,"
-   },
-   {
-    "f": "Foreign_Secretary_David_Lammy_meets_Sudanese_refugees_in_Chad_in_the_border_town_of_Adre_on_24_January_2025_-_10.jpg",
-    "w": 4151,
-    "h": 2767,
+    "f": "Signing_CPF_Eswatini_(08010654).jpg",
+    "w": 6000,
+    "h": 4000,
     "lic": "CC BY 2.0",
-    "art": "Foreign, Commonwealth &amp; Development Office",
-    "desc": "24 January 2025, Adre, Chad. Foreign Secretary David Lammy talks to the country director of the World Food Programme at the Chad-Sudan border crossing near the "
+    "art": "IAEA Imagebank",
+    "desc": "Senator Thulisile Dladla, Minister of Foreign Affairs and International Cooperation of the Kingdom of Eswatini, and Dazhu Yang, IAEA Deputy Director General and"
    },
    {
-    "f": "Plat_dessert.jpg",
-    "w": 5152,
-    "h": 3864,
-    "lic": "CC BY-SA 4.0",
-    "art": "YACOUB DOUNGOUS",
-    "desc": "This is an image with the theme \"Farm to Plate\" from:"
-   }
-  ]
- },
- "td1-1": {
-  "q": "Chadian cuisine",
-  "c": []
- },
- "td1-2": {
-  "q": "Boule Chad",
-  "c": []
- },
- "km1-0": {
-  "q": "Comoros food",
-  "c": [
-   {
-    "f": "Pilaf_with_chicken.jpg",
-    "w": 1024,
-    "h": 768,
-    "lic": "CC BY-SA 3.0",
-    "art": "Юкатан",
-    "desc": "Pilaf with chicken"
+    "f": "Signing_CPF_Eswatini_(08010655)_(32859170497).jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY 2.0",
+    "art": "IAEA Imagebank",
+    "desc": "Senator Thulisile Dladla, Minister of Foreign Affairs and International Cooperation of the Kingdom of Eswatini, and Dazhu Yang, IAEA Deputy Director General and"
    },
    {
-    "f": "Tree_map_export_2009_Comoros.jpeg",
+    "f": "Swaziland_treemap.png",
     "w": 1107,
     "h": 865,
     "lic": "CC BY-SA 3.0",
@@ -661,85 +67,1149 @@
     "desc": "Export Trading Treemap. From MIT/Harvard Atlas of Economic Complexity"
    },
    {
-    "f": "22022000-GSFA_(22).jpg",
-    "w": 640,
-    "h": 624,
-    "lic": "CC BY-SA 4.0",
-    "art": "Willerhawk",
-    "desc": "This is an image of \"African people at work\" from"
+    "f": "05.04_總統出席史王國宴暨觀賞劇場文化表演及煙火.jpg",
+    "w": 3000,
+    "h": 1652,
+    "lic": "CC BY 4.0",
+    "art": "Taiwan Presidential Office",
+    "desc": "President Lai attends a state banquet hosted by His Majesty King Mswati III of Eswatini, then watches cultural performances and a fireworks display on 3 May 202"
    },
    {
-    "f": "Pez_payaso_de_Madagascar_(Amphiprion_latifasciatus),_Nosy_Sakatia,_Madagascar,_2025-09-18,_DD_34.jpg",
-    "w": 5753,
-    "h": 3835,
+    "f": "Swaziland-_la_cuisine_du_Shaman_Zoulou_(_ZULU_SHAMAN.jpg",
+    "w": 1613,
+    "h": 1209,
     "lic": "CC BY-SA 4.0",
-    "art": "Diego Delso",
-    "desc": "Madagascar anemonefish (Amphiprion latifasciatus), Nosy Sakatia, Madagascar. It's is found only in Madagascar and the Comoro Islands in the western Indian Ocean"
+    "art": "PIERRE ANDRE LECLERCQ",
+    "desc": "This is an image of food from"
    },
    {
-    "f": "Cuisine_de_l'archipel_des_Comores_par_la_Brigade_de_Mayotte_aux_Grandes_Tables_de_la_Friche_(Marseille)_(53000746104).jpg",
-    "w": 7677,
-    "h": 5166,
+    "f": "Flickr_-_DVIDSHUB_-_MEDFLAG_'09.jpg",
+    "w": 2136,
+    "h": 3216,
     "lic": "CC BY 2.0",
-    "art": "Jean-Pierre Dalbéra",
-    "desc": "Sisygambis reçoit les étudiantes et étudiants du Centre Universitaire de Formation et de Recherche (CUFR) de Mayotte en résidence à la \"Friche la Belle de Mai\" "
+    "art": "DVIDSHUB",
+    "desc": "Marine Cpl. David Johnson, MEDFLAG 09 participant and 8th Communications Battalion field radio operator, spends time with children from the Emmanuel Khayalethu "
    },
    {
-    "f": "Fish_section_in_Comoros_market.jpg",
-    "w": 4928,
-    "h": 3264,
-    "lic": "CC BY-SA 4.0",
-    "art": "Rokaso",
-    "desc": "Fish section in Volo Volo market"
-   },
-   {
-    "f": "P20230520AS-1263_(53029709699).jpg",
-    "w": 3000,
-    "h": 2000,
-    "lic": "Public domain",
-    "art": "The White House",
-    "desc": "President Joe Biden greets President of Comoros Azalea Assoumani and another attendee at a G7 Summit session on Food, Health, Development and Gender with G7 lea"
-   },
-   {
-    "f": "P20230520AS-1250_(53030021858).jpg",
-    "w": 3000,
-    "h": 2000,
-    "lic": "Public domain",
-    "art": "The White House",
-    "desc": "President Joe Biden shakes hands with President of Comoros Azalea Assoumani at a G7 Summit session on Food, Health, Development and Gender with G7 leaders and i"
-   },
-   {
-    "f": "After_Comfort_Comes_Effort.jpg",
-    "w": 5184,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "Félicia Joëlle ADDEA",
-    "desc": "This is an image of \"African people at work\" from"
-   },
-   {
-    "f": "Nile_Crocodile_(3453104567).jpg",
-    "w": 1733,
-    "h": 1145,
-    "lic": "CC BY-SA 2.0",
-    "art": "Leonora (Ellie) Enking",
-    "desc": "Kaleta Reserve, Amboasary Sud, Madagascar. These crocodiles were living in an enclosed lagoon at the Kaleta Reserve. From Wikipedia - The Nile Crocodile (Crocod"
-   },
-   {
-    "f": "Comoros_Export_Treemap.jpg",
-    "w": 1105,
-    "h": 863,
+    "f": "BiltongUKDried.jpg",
+    "w": 1989,
+    "h": 1595,
     "lic": "CC BY-SA 3.0",
-    "art": "R Haussman, Cesar Hidalgo, et. al. Creative Commons Attribution-Share alike 3.0 ",
-    "desc": "Comoros Export Treemap from MIT Harvard Economic Observatory"
+    "art": "Jamsta at English Wikipedia",
+    "desc": "Author: Jamsta Summary Homemade biltong, based on a modified South African recipe. Made using: apple cider vinegar, ground coriander, table salt, ground black p"
    }
   ]
  },
- "km1-1": {
-  "q": "Comorian cuisine",
+ "sz1-1": {
+  "q": "Swaziland food",
   "c": []
  },
- "km1-2": {
-  "q": "Langouste à la vanille",
+ "sz1-2": {
+  "q": "Sishwala",
   "c": []
+ },
+ "gn1-0": {
+  "q": "Guinea food Conakry",
+  "c": [
+   {
+    "f": "Cassava_Seller.jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kalilyoula",
+    "desc": "Woman sells Cassava"
+   }
+  ]
+ },
+ "gn1-1": {
+  "q": "Guinean cuisine",
+  "c": [
+   {
+    "f": "Du_riz_gras_à_la_guineenne.JPG",
+    "w": 1984,
+    "h": 1488,
+    "lic": "CC BY-SA 4.0",
+    "art": "Lamahks88",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Refogado_com_mariscos_Frescos_e_Secos,_\"Frutos_do_mar\".jpg",
+    "w": 784,
+    "h": 1408,
+    "lic": "CC0",
+    "art": "Laércia Valeriana Insali",
+    "desc": "Um prato típico da gastronomia tradicional guineense, acompanhado com Malagueta misturado palha de cebola e Candja ( Quiabo)."
+   },
+   {
+    "f": "Outils_de_cuisine_traditionnelle.jpg",
+    "w": 2016,
+    "h": 4480,
+    "lic": "CC BY-SA 4.0",
+    "art": "Fatimafodesylla",
+    "desc": "Les outils pour préparer et bien faire la cuisine en Guinée"
+   },
+   {
+    "f": "Caldo_Branco-_Comida_da_Guiné-Bissau.jpg",
+    "w": 2319,
+    "h": 2962,
+    "lic": "CC0",
+    "art": "Laércia Valeriana Insali",
+    "desc": "Um dos pratos mais servido no dia a dia dos guineenses. Pode ser com peixe Fumado ou Fresco."
+   },
+   {
+    "f": "Des_produits_pour_la_cuisine.jpg",
+    "w": 3200,
+    "h": 2400,
+    "lic": "CC BY-SA 4.0",
+    "art": "Abdoulrahamane 99MDS Barry",
+    "desc": "This is an image with the theme \"Health and Wellness in Africa\" from:"
+   },
+   {
+    "f": "Cuisine_Of_Guinea_Pig_=_クウイ料理.jpg",
+    "w": 4416,
+    "h": 3072,
+    "lic": "CC BY 2.0",
+    "art": "JIRCAS",
+    "desc": "JIRCAS Photo Archive www.jircas.go.jp/ja/database/photoarchive Author: Ishiki Koshun 伊敷弘俊 (TARC) Date: 1991.01.05 Description: 味は鶏に似ていた。肥育期間が短くねずみ算式に増殖するため、家畜とし"
+   },
+   {
+    "f": "Lakiri_kossan_5.jpg",
+    "w": 4608,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "M keita1321",
+    "desc": "cuisine guinéenne propre à la communauté peulh"
+   },
+   {
+    "f": "Au_marché_avocat_et_condiments.jpg",
+    "w": 1440,
+    "h": 958,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sanoussydiall",
+    "desc": "Pia haakoodjè"
+   },
+   {
+    "f": "Des_feilles_de_Tiabrouni.jpg",
+    "w": 3120,
+    "h": 2480,
+    "lic": "CC BY-SA 4.0",
+    "art": "Abdoulrahamane 99MDS Barry",
+    "desc": "This is an image with the theme \"Health and Wellness in Africa\" from:"
+   },
+   {
+    "f": "Woman_and_peanut_preparation.jpg",
+    "w": 4608,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Marta Gazzurelli",
+    "desc": "This is an image of \"African people at work\" from"
+   },
+   {
+    "f": "Maïs_grillé_au_fouta_djallon.jpg",
+    "w": 1152,
+    "h": 1440,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sanoussydiall",
+    "desc": "Kaaba dioudhādhè"
+   },
+   {
+    "f": "Un_plat_de_tori_au_fouta_djallon.jpg",
+    "w": 720,
+    "h": 960,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sanoussydiall",
+    "desc": "Neminordhoun toori"
+   }
+  ]
+ },
+ "gn1-2": {
+  "q": "Fouta Djallon",
+  "c": [
+   {
+    "f": "Fouta_Djallon_(14582291826).jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 2.0",
+    "art": "Maarten van der Bent",
+    "desc": "Fouta Djallon"
+   },
+   {
+    "f": "Fouta_Djallon_(14604722652).jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 2.0",
+    "art": "Maarten van der Bent",
+    "desc": "Fouta Djallon"
+   },
+   {
+    "f": "Fouta_Djallon_(14604732032).jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 2.0",
+    "art": "Maarten van der Bent",
+    "desc": "Fouta Djallon"
+   },
+   {
+    "f": "Fouta_Djallon_(14625317933).jpg",
+    "w": 3201,
+    "h": 2365,
+    "lic": "CC BY-SA 2.0",
+    "art": "Maarten van der Bent",
+    "desc": "Fouta Djallon"
+   },
+   {
+    "f": "Fouta_Djallon_(14418710108).jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 2.0",
+    "art": "Maarten van der Bent",
+    "desc": "Fouta Djallon"
+   },
+   {
+    "f": "Fouta_Djallon_(14602051921).jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 2.0",
+    "art": "Maarten van der Bent",
+    "desc": "Fouta Djallon"
+   },
+   {
+    "f": "Fouta_Djallon_(14625360573).jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 2.0",
+    "art": "Maarten van der Bent",
+    "desc": "Fouta Djallon"
+   },
+   {
+    "f": "Fouta_Djallon_(14418743529).jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 2.0",
+    "art": "Maarten van der Bent",
+    "desc": "Fouta Djallon"
+   },
+   {
+    "f": "Fouta_Djallon_(14418748049).jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 2.0",
+    "art": "Maarten van der Bent",
+    "desc": "Fouta Djallon"
+   },
+   {
+    "f": "Fouta_Djallon_(14605320285).jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 2.0",
+    "art": "Maarten van der Bent",
+    "desc": "Fouta Djallon"
+   },
+   {
+    "f": "Fouta_Djallon_(14582293626).jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 2.0",
+    "art": "Maarten van der Bent",
+    "desc": "Fouta Djallon"
+   },
+   {
+    "f": "Fouta_Djallon_(14418668140).jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 2.0",
+    "art": "Maarten van der Bent",
+    "desc": "Fouta Djallon"
+   }
+  ]
+ },
+ "ss1-0": {
+  "q": "South Sudan food",
+  "c": [
+   {
+    "f": "Campamento_de_ganado_de_la_tribu_Mundari,_Terekeka,_Sudán_del_Sur,_2024-01-28,_DD_29.jpg",
+    "w": 7852,
+    "h": 5235,
+    "lic": "CC BY-SA 4.0",
+    "art": "Diego Delso",
+    "desc": "Mundari kid representing the horns with his hands sitting on a pile of burnt cow dung and surrounded by Watusi cows in a temporary cattle camp in Terekeka, Sout"
+   },
+   {
+    "f": "South_Sudan_ESA401173.jpg",
+    "w": 6743,
+    "h": 5547,
+    "lic": "CC BY-SA 3.0 igo",
+    "art": "European Space Agency",
+    "desc": "The Copernicus Sentinel-2B satellite takes us over South Sudan. Having gained independence from Sudan in July 2011, South Sudan is the youngest country in the w"
+   },
+   {
+    "f": "Local_Akop_food_south_Sudan.jpg",
+    "w": 3520,
+    "h": 1980,
+    "lic": "CC0",
+    "art": "Eawisdom",
+    "desc": "this food is mostly loved by the Dinka, Nuer and Shilluk"
+   },
+   {
+    "f": "Campamento_de_ganado_de_la_tribu_Mundari,_Terekeka,_Sudán_del_Sur,_2024-01-29,_DD_242.jpg",
+    "w": 4823,
+    "h": 6951,
+    "lic": "CC BY-SA 4.0",
+    "art": "Diego Delso",
+    "desc": "Mundari man polishing the horns of one of his Watusi cows using a mixture of cow urine and ash as a ritualistic and protective practice in a temporary cattle ca"
+   },
+   {
+    "f": "Nyamor_Nwat,_Lankien,_South_Sudan_(16715638768).jpg",
+    "w": 4551,
+    "h": 3034,
+    "lic": "CC BY 2.0",
+    "art": "Oxfam East Africa",
+    "desc": "By mid-morning, the sun is already searing as Nyamor Nwat, 40, kneels over a grinding stone, its top side smoothened from the countless down-strokes she has mad"
+   },
+   {
+    "f": "Rat,_a_cultural_food_for_the_kuku_people_of_south_sudan.webp",
+    "w": 1600,
+    "h": 1115,
+    "lic": "CC0",
+    "art": "John Lokosang",
+    "desc": "Cultural food for the kuku people"
+   },
+   {
+    "f": "Kuay_Makuach,_farmer,_Lankien,_South_Sudan_(16902070032).jpg",
+    "w": 3870,
+    "h": 2580,
+    "lic": "CC BY 2.0",
+    "art": "Oxfam East Africa",
+    "desc": "Food insecurity is on the rise in Lankien, northern Jonglei due to conflict. Farmer Kuay Makuach describes how it has impacted him: \"We have some food left from"
+   },
+   {
+    "f": "Dule_mondire_Kakwa_traditional_termites_dish_South_Sudan.jpg",
+    "w": 635,
+    "h": 900,
+    "lic": "CC0",
+    "art": "Oliversamson1",
+    "desc": "This is an image with the theme \"Rites and Rituals\" from:"
+   },
+   {
+    "f": "South_Sudan_ESA401173.tiff",
+    "w": 6743,
+    "h": 5547,
+    "lic": "CC BY-SA 3.0 igo",
+    "art": "European Space Agency",
+    "desc": "The Copernicus Sentinel-2B satellite takes us over South Sudan. Having gained independence from Sudan in July 2011, South Sudan is the youngest country in the w"
+   },
+   {
+    "f": "Kimotong,_Sudán_del_Sur,_2024-01-23,_DD_30.jpg",
+    "w": 5792,
+    "h": 5792,
+    "lic": "CC BY-SA 4.0",
+    "art": "Diego Delso",
+    "desc": "Water with acorn boiling in a pot, Kimotong, South Sudan"
+   },
+   {
+    "f": "South_Sudan_-_Displacement_snapshot_as_of_March_2017.png",
+    "w": 2000,
+    "h": 1545,
+    "lic": "Public domain",
+    "art": "Humanitarian Information Unit, U.S. Department of State",
+    "desc": "Ongoing conflict and insecurity in South Sudan has forced an estimated 3.5 million South Sudanese to be displaced. Close to 1.9 million are internally displaced"
+   },
+   {
+    "f": "Men_mingles_food_for_South_Sudan_refugees_that_are_seeking_safe_haven_at_Imvepi_settlement_in_Arua_district._PHOTO_BY_FELIX_WAROM_OKELLO.jpg",
+    "w": 2048,
+    "h": 1423,
+    "lic": "CC BY-SA 4.0",
+    "art": "Okello warom",
+    "desc": "This is an image of \"African people at work\" from"
+   }
+  ]
+ },
+ "ss1-1": {
+  "q": "Kisra bread",
+  "c": [
+   {
+    "f": "Kisra_maker.jpeg",
+    "w": 1080,
+    "h": 720,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mohamed Elfatih Hamadien",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "كسره.jpg",
+    "w": 780,
+    "h": 1040,
+    "lic": "CC BY-SA 4.0",
+    "art": "Fatima exceptional",
+    "desc": "الكسرة من الاكلات ا لمحلية السودانية الجميلة"
+   },
+   {
+    "f": "الكسره.jpg",
+    "w": 6120,
+    "h": 8160,
+    "lic": "CC0",
+    "art": "شيراز شوشو",
+    "desc": "كسرة في. صاج الكسرة"
+   },
+   {
+    "f": "خبز_كسرة_الشعير،_تونس_2014.jpg",
+    "w": 3591,
+    "h": 2921,
+    "lic": "CC BY-SA 4.0",
+    "art": "Habib M’henni",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "صينة_غداء_سوداني.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC0",
+    "art": "شيراز شوشو",
+    "desc": "تحتوي الصينة علي ملاح البامية وابو ريقية وملاح دمعه وصلطةخضار ورز وكسرة"
+   },
+   {
+    "f": "الكسرة_السودانية.jpg",
+    "w": 720,
+    "h": 1280,
+    "lic": "CC0",
+    "art": "Ghada Elajb",
+    "desc": "الكسرة السودانية"
+   },
+   {
+    "f": "Kissraa.jpg",
+    "w": 4237,
+    "h": 2794,
+    "lic": "CC BY-SA 4.0",
+    "art": "Evon2023",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Taq-i_Kisra,_Baghdad,_1920s.png",
+    "w": 951,
+    "h": 658,
+    "lic": "Public domain",
+    "art": "Unknown authorUnknown author",
+    "desc": "Taq-i Kisra, Baghdad, c1920s"
+   },
+   {
+    "f": "Taq-i_Kisra,_Baghdad,_1963.jpg",
+    "w": 1650,
+    "h": 1650,
+    "lic": "Public domain",
+    "art": "لطيف العاني (Latif al-Ani)",
+    "desc": "Taq-i Kisra, Baghdad, 1963"
+   },
+   {
+    "f": "الكسرة_السودانية_وسلطة_وملاح_أم_رقيقة.jpg",
+    "w": 1080,
+    "h": 1920,
+    "lic": "CC0",
+    "art": "Ghada Elajb",
+    "desc": "الكسرة السودانية وسلطة وملاح أم رقيقة"
+   },
+   {
+    "f": "قرقريبة.jpg",
+    "w": 2322,
+    "h": 4128,
+    "lic": "CC0",
+    "art": "Pearlbleu",
+    "desc": "القرقريبة هي أداة تستخدم في عواسة الكسرة أو إعداد الكسرة التقليدية السودانية، تصنع من قطع بلاستيكية أو خشبية تقطع قطع مستطيلة بحيث يتم من خلالها توزيع العجين عل"
+   },
+   {
+    "f": "كسرة_سودانية.jpg",
+    "w": 3468,
+    "h": 4624,
+    "lic": "CC0",
+    "art": "Marwa Siddig Aljally Altaueb",
+    "desc": "كسرة سودانية"
+   }
+  ]
+ },
+ "ss1-2": {
+  "q": "Juba market",
+  "c": [
+   {
+    "f": "Market_sellers_inside_UN_House_IDP_camp,_Juba,_South_Sudan_(12317200115).jpg",
+    "w": 2592,
+    "h": 1728,
+    "lic": "CC BY 2.0",
+    "art": "Oxfam East Africa",
+    "desc": "Small business is thriving inside UN House, Juba. Market stalls and restaurants line the makeshift streets of the camp, where residents can find everything from"
+   },
+   {
+    "f": "Market_sellers_inside_UN_House_IDP_camp,_Juba,_South_Sudan_(12317390973).jpg",
+    "w": 2119,
+    "h": 1413,
+    "lic": "CC BY 2.0",
+    "art": "Oxfam East Africa",
+    "desc": "Small business is thriving inside UN House, Juba. Market stalls and restaurants line the makeshift streets of the camp, where residents can find everything from"
+   },
+   {
+    "f": "Juba_sudan.jpg",
+    "w": 3008,
+    "h": 2000,
+    "lic": "Public domain",
+    "art": "Jonathan Lundqvist",
+    "desc": "Market in Juba in Southern Sudan, Juba."
+   },
+   {
+    "f": "Charging_mobile_phones_and_light_bulbs_is_a_business_inside_UN_House,_Juba_(12317290513).jpg",
+    "w": 2592,
+    "h": 1728,
+    "lic": "CC BY 2.0",
+    "art": "Oxfam East Africa",
+    "desc": "Small business is thriving inside UN House, Juba. Market stalls and restaurants line the makeshift streets of the camp, where residents can find everything from"
+   },
+   {
+    "f": "Restaurants_have_also_flourished_UN_House,_Juba,_South_Sudan_(12317190095).jpg",
+    "w": 2237,
+    "h": 1491,
+    "lic": "CC BY 2.0",
+    "art": "Oxfam East Africa",
+    "desc": "Small business is thriving inside UN House, Juba. Market stalls and restaurants line the makeshift streets of the camp, where residents can find everything from"
+   },
+   {
+    "f": "Muhumed_watching_his_cattle_drink_water_at_a_in_Dhobley_(11400244664).jpg",
+    "w": 1500,
+    "h": 2560,
+    "lic": "CC BY 2.0",
+    "art": "Oxfam East Africa",
+    "desc": "Muhumed Moalin Garane Muhumed is a 57 year old pastoralist. He has lived in Dhobley in Lower Juba with his wife and twelve children for over 20 years. “The poor"
+   },
+   {
+    "f": "MG_1103a_(12986816835).jpg",
+    "w": 5323,
+    "h": 3549,
+    "lic": "CC BY 2.0",
+    "art": "Oxfam East Africa",
+    "desc": "South Sudan, Juba, February 2014. IDPâs is South Sudan find a safe shelter at the UN compound in Juba, the UN House IDP Camp. Context: Mary and her sister Marth"
+   },
+   {
+    "f": "MG_1054a_(12986818405).jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY 2.0",
+    "art": "Oxfam East Africa",
+    "desc": "South Sudan, Juba, February 2014. IDPâs is South Sudan find a safe shelter at the UN compound in Juba, the UN House IDP Camp. Context: Mary and her sister Marth"
+   },
+   {
+    "f": "Ebyan_Iftin_rests_after_filling_her_jerry_cans_with_water_at_a_borehole_in_Dhobley_(11400292076).jpg",
+    "w": 1656,
+    "h": 2556,
+    "lic": "CC BY 2.0",
+    "art": "Oxfam East Africa",
+    "desc": "Ebyan is 25 years old and an IDP in Dhobley. She moved from Harbole town with her husband and seven children after violence broke out in 2013. “This year has be"
+   },
+   {
+    "f": "Beautiful_green_grass_in_the_under_constructing_market.jpg",
+    "w": 672,
+    "h": 1494,
+    "lic": "CC BY-SA 4.0",
+    "art": "REMINGTON TRB took this photo with my spark 4 camera in Juba South Sudan Gudele ",
+    "desc": "This is an image with the theme \"Home + Habitat in Africa\" from:"
+   },
+   {
+    "f": "Photo_taken_by_Rahul_Ingle,_May_2012_(7205560492).jpg",
+    "w": 4320,
+    "h": 3240,
+    "lic": "CC BY 2.0",
+    "art": "SuSanA Secretariat",
+    "desc": "Photo taken by Rahul Ingle, May 2012"
+   },
+   {
+    "f": "Photo_taken_by_Rahul_Ingle,_May_2012_(7205562950).jpg",
+    "w": 4320,
+    "h": 3240,
+    "lic": "CC BY 2.0",
+    "art": "SuSanA Secretariat",
+    "desc": "Photo taken by Rahul Ingle, May 2012"
+   }
+  ]
+ },
+ "sc1-0": {
+  "q": "Seychelles food",
+  "c": [
+   {
+    "f": "Stamp_of_Seychelles_-_1983_-_Colnect_742627_-_Food_Processing_Plant.jpeg",
+    "w": 1015,
+    "h": 685,
+    "lic": "Public domain",
+    "art": "Post of Seychelles",
+    "desc": "Stamp"
+   },
+   {
+    "f": "Stamp_of_Seychelles_-_Zil_Eloigne_Sesel_-_1989_-_Colnect_633787_-_Cooking.jpeg",
+    "w": 1024,
+    "h": 649,
+    "lic": "Public domain",
+    "art": "Post of Seychelles - Zil Eloigne Sesel",
+    "desc": "Stamp"
+   },
+   {
+    "f": "Fish_market_Seychelles_1.jpg",
+    "w": 2188,
+    "h": 1156,
+    "lic": "Public domain",
+    "art": "Photography by Dino Sassi - Marcel Fayon, Photo Eden LTD",
+    "desc": "Housewives buying fish, Seychelles"
+   },
+   {
+    "f": "Avocados_in_Seychelles.jpg",
+    "w": 4752,
+    "h": 3168,
+    "lic": "CC BY 2.0",
+    "art": "flowcomm",
+    "desc": "Avocados in Seychelles"
+   },
+   {
+    "f": "Cutting_coconuts_Seychelles.jpg",
+    "w": 1615,
+    "h": 1703,
+    "lic": "Public domain",
+    "art": "Photography by Dino Sassi - Marcel Fayon, Photo Eden LTD",
+    "desc": "Cutting open young coconuts for drinking, Seychelles"
+   },
+   {
+    "f": "Coconut_parfait_Seychelles.jpg",
+    "w": 640,
+    "h": 640,
+    "lic": "CC BY 4.0",
+    "art": "Seychelles Nation",
+    "desc": "The coconut parfait -- a locally made ice-cream prepared in a half-cut coconut as dessert."
+   },
+   {
+    "f": "SeychellesSharkChutney.JPG",
+    "w": 3840,
+    "h": 2160,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ian Taylor",
+    "desc": "Meal served in Mahé, Seychelles on October 20, 2010, consisting of shark chutney, lentils, and shredded green papaya on rice."
+   },
+   {
+    "f": "Jus_de_fruits,_sodas_et_bières_des_Seychelles.jpg",
+    "w": 3888,
+    "h": 2592,
+    "lic": "CC BY-SA 2.0",
+    "art": "Marco Zanferrari",
+    "desc": "Jus de fruits, sodas et bières des Seychelles"
+   },
+   {
+    "f": "Petit_déjeuner_aux_Seychelles.jpg",
+    "w": 3888,
+    "h": 2592,
+    "lic": "CC BY-SA 2.0",
+    "art": "Adrian Scottow",
+    "desc": "Petit déjeuner aux Seychelles : vin mousseux, jus de fruits, thé et café"
+   },
+   {
+    "f": "Market_scene_Seychelles.jpg",
+    "w": 2178,
+    "h": 1585,
+    "lic": "Public domain",
+    "art": "Photography by Dino Sassi - Marcel Fayon, Photo Eden LTD",
+    "desc": "Market scene on the Seychelles"
+   },
+   {
+    "f": "Market_central_de_la_Rivière_Anglaise_à_Victoria.jpg",
+    "w": 600,
+    "h": 800,
+    "lic": "CC BY 2.0",
+    "art": "reibai",
+    "desc": "Fruits au marché central de la Rivière Anglaise à Victoria"
+   },
+   {
+    "f": "Tea_factory_au_Morne_Blanc_dans_l'île_de_Mahé.jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC BY 2.0",
+    "art": "David Stanley",
+    "desc": "Tea factory au Morne Blanc dans l'île de Mahé"
+   }
+  ]
+ },
+ "sc1-1": {
+  "q": "Seychellois cuisine",
+  "c": [
+   {
+    "f": "Cutting_coconuts_Seychelles.jpg",
+    "w": 1615,
+    "h": 1703,
+    "lic": "Public domain",
+    "art": "Photography by Dino Sassi - Marcel Fayon, Photo Eden LTD",
+    "desc": "Cutting open young coconuts for drinking, Seychelles"
+   },
+   {
+    "f": "Coconut_parfait_Seychelles.jpg",
+    "w": 640,
+    "h": 640,
+    "lic": "CC BY 4.0",
+    "art": "Seychelles Nation",
+    "desc": "The coconut parfait -- a locally made ice-cream prepared in a half-cut coconut as dessert."
+   },
+   {
+    "f": "SeychellesSharkChutney.JPG",
+    "w": 3840,
+    "h": 2160,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ian Taylor",
+    "desc": "Meal served in Mahé, Seychelles on October 20, 2010, consisting of shark chutney, lentils, and shredded green papaya on rice."
+   },
+   {
+    "f": "Jus_de_fruits,_sodas_et_bières_des_Seychelles.jpg",
+    "w": 3888,
+    "h": 2592,
+    "lic": "CC BY-SA 2.0",
+    "art": "Marco Zanferrari",
+    "desc": "Jus de fruits, sodas et bières des Seychelles"
+   },
+   {
+    "f": "Petit_déjeuner_aux_Seychelles.jpg",
+    "w": 3888,
+    "h": 2592,
+    "lic": "CC BY-SA 2.0",
+    "art": "Adrian Scottow",
+    "desc": "Petit déjeuner aux Seychelles : vin mousseux, jus de fruits, thé et café"
+   },
+   {
+    "f": "Market_central_de_la_Rivière_Anglaise_à_Victoria.jpg",
+    "w": 600,
+    "h": 800,
+    "lic": "CC BY 2.0",
+    "art": "reibai",
+    "desc": "Fruits au marché central de la Rivière Anglaise à Victoria"
+   },
+   {
+    "f": "Tea_factory_au_Morne_Blanc_dans_l'île_de_Mahé.jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC BY 2.0",
+    "art": "David Stanley",
+    "desc": "Tea factory au Morne Blanc dans l'île de Mahé"
+   },
+   {
+    "f": "Marché_de_fruits_et_légumes_à_Victoria.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY 2.0",
+    "art": "Fabio Achilli",
+    "desc": "Marché de fruits et légumes à Victoria"
+   },
+   {
+    "f": "Poissons_grillés_au_Bazar_Labrin_chaque_mercredi_soir_à_Beau_Vallon_sur_l'île_de_Mahé.jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC BY 2.0",
+    "art": "David Stanley",
+    "desc": "Poissons grillés au Bazar Labrin chaque mercredi soir à Beau Vallon sur l'île de Mahé"
+   },
+   {
+    "f": "Préparation_du_bourgeois.jpg",
+    "w": 800,
+    "h": 600,
+    "lic": "CC BY 2.0",
+    "art": "Thomas Gee",
+    "desc": "Préparation du bourgeois"
+   },
+   {
+    "f": "Épices_sur_le_marché_de_Mahé.jpg",
+    "w": 800,
+    "h": 600,
+    "lic": "CC BY-SA 2.0",
+    "art": "Remy Amouroux",
+    "desc": "Épices sur le marché de Mahé"
+   },
+   {
+    "f": "Sachets_de_curry_et_colombo_dans_l'île_de_Mahé.jpg",
+    "w": 3888,
+    "h": 2592,
+    "lic": "CC BY-SA 2.0",
+    "art": "Marco Zanferrari",
+    "desc": "Sachets de curry et de colombo dans l'île de Mahé"
+   }
+  ]
+ },
+ "sc1-2": {
+  "q": "Victoria Seychelles market",
+  "c": []
+ },
+ "st2-0": {
+  "q": "São Tomé",
+  "c": [
+   {
+    "f": "São_Tomé_malachite_kingfisher_(Corythornis_cristatus_thomensis).jpg",
+    "w": 2485,
+    "h": 3216,
+    "lic": "CC BY-SA 4.0",
+    "art": "Charles J. Sharp",
+    "desc": "São Tomé malachite kingfisher (Corythornis cristatus thomensis), São Tomé island, São Tomé and Príncipe"
+   },
+   {
+    "f": "São_Tomé_skink_(Trachylepis_thomensis).jpg",
+    "w": 5106,
+    "h": 2553,
+    "lic": "CC BY-SA 4.0",
+    "art": "Charles J. Sharp",
+    "desc": "São Tomé skink (Trachylepis thomensis), São Tomé island, São Tomé and Príncipe"
+   },
+   {
+    "f": "São_Tomé_skink_(Trachylepis_thomensis)_head.jpg",
+    "w": 3020,
+    "h": 2013,
+    "lic": "CC BY-SA 4.0",
+    "art": "Charles J. Sharp",
+    "desc": "São Tomé skink (Trachylepis thomensis), São Tomé island, São Tomé and Príncipe."
+   },
+   {
+    "f": "São_Tomé_thrush_(Turdus_olivaceofuscus).jpg",
+    "w": 2339,
+    "h": 2339,
+    "lic": "CC BY-SA 4.0",
+    "art": "Charles J. Sharp",
+    "desc": "São Tomé thrush (Turdus olivaceofuscus), São Tomé island, São Tomé and Príncipe"
+   },
+   {
+    "f": "São_Tomé_sunbird_(Anabathmis_newtonii)_female.jpg",
+    "w": 2777,
+    "h": 2777,
+    "lic": "CC BY-SA 4.0",
+    "art": "Charles J. Sharp",
+    "desc": "São Tomé sunbird (Anabathmis newtonii) female, São Tomé island, São Tomé and Príncipe"
+   },
+   {
+    "f": "São_Tomé_prinia_(Prinia_molleri).jpg",
+    "w": 1337,
+    "h": 2003,
+    "lic": "CC BY-SA 4.0",
+    "art": "Charles J. Sharp",
+    "desc": "São Tomé prinia (Prinia molleri), São Tomé island, São Tomé and Príncipe"
+   },
+   {
+    "f": "São_Tomé_sunbird_(Anabathmis_newtonii)_male.jpg",
+    "w": 2427,
+    "h": 1620,
+    "lic": "CC BY-SA 4.0",
+    "art": "Charles J. Sharp",
+    "desc": "São Tomé sunbird (Anabathmis newtonii) male, São Tomé island, São Tomé and Príncipe"
+   },
+   {
+    "f": "São_Tomé_paradise_flycatcher_(Terpsiphone_atrochalybeia)_female.jpg",
+    "w": 2912,
+    "h": 2912,
+    "lic": "CC BY-SA 4.0",
+    "art": "Charles J. Sharp",
+    "desc": "São Tomé paradise flycatcher (Terpsiphone atrochalybeia) female, São Tomé island, São Tomé and Príncipe"
+   },
+   {
+    "f": "São_Tomé_bronze-naped_pigeon_(Columba_malherbii)_male.jpg",
+    "w": 2116,
+    "h": 2116,
+    "lic": "CC BY-SA 4.0",
+    "art": "Charles J. Sharp",
+    "desc": "São Tomé bronze-naped pigeon (Columba malherbii) male, São Tomé island, São Tomé and Príncipe"
+   },
+   {
+    "f": "Alyssa_K._Barry_São_Tomé,_Sao_Tomé_and_Principe.jpg",
+    "w": 2202,
+    "h": 3330,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kalyss",
+    "desc": "This is an image with the theme \"Home + Habitat in Africa\" from:"
+   },
+   {
+    "f": "Alyssa_K._Barry_Roça_Agua_e_Sé,_São_Tomé,_Sao_Tomé_and_Principe.jpg",
+    "w": 3392,
+    "h": 3392,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kalyss",
+    "desc": "This is an image with the theme \"Home + Habitat in Africa\" from:"
+   },
+   {
+    "f": "Tchiloli_à_São_Tomé_(10).jpg",
+    "w": 3648,
+    "h": 5472,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ji-Elle",
+    "desc": "This image was uploaded as part of Wiki Loves Africa 2019 photographic contest."
+   }
+  ]
+ },
+ "st2-1": {
+  "q": "Sao Tome market",
+  "c": [
+   {
+    "f": "Sao_Tome_Market_Computer_Cafe_(16063091877).jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY 2.0",
+    "art": "Chuck Moravec",
+    "desc": "Sao Tome Market Computer Cafe"
+   },
+   {
+    "f": "Sao_Tome_Market_13_(16062805369).jpg",
+    "w": 3115,
+    "h": 3000,
+    "lic": "CC BY 2.0",
+    "art": "Chuck Moravec",
+    "desc": "Sao Tome Market 13"
+   },
+   {
+    "f": "Sao_Tome_Market_12_(16248106572).jpg",
+    "w": 3000,
+    "h": 4000,
+    "lic": "CC BY 2.0",
+    "art": "Chuck Moravec",
+    "desc": "Sao Tome Market 12"
+   },
+   {
+    "f": "Sao_Tome_Market_2_(16061562620).jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY 2.0",
+    "art": "Chuck Moravec",
+    "desc": "Sao Tome Market 2"
+   },
+   {
+    "f": "Sao_Tome_Market_15_(16248944025).jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY 2.0",
+    "art": "Chuck Moravec",
+    "desc": "Sao Tome Market 15"
+   },
+   {
+    "f": "Sao_Tome_Market_16_(16248943655).jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY 2.0",
+    "art": "Chuck Moravec",
+    "desc": "Sao Tome Market 16"
+   },
+   {
+    "f": "Sao_Tome_Market_5_(16061409308).jpg",
+    "w": 3019,
+    "h": 2550,
+    "lic": "CC BY 2.0",
+    "art": "Chuck Moravec",
+    "desc": "Sao Tome Market 5"
+   },
+   {
+    "f": "Sao_Tome_Market_1_(16223037316).jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY 2.0",
+    "art": "Chuck Moravec",
+    "desc": "Sao Tome Market 1"
+   },
+   {
+    "f": "Sao_Tome_Market_14_(15626527994).jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY 2.0",
+    "art": "Chuck Moravec",
+    "desc": "Sao Tome Market 14"
+   },
+   {
+    "f": "Sao_Tome_Market_4_(16248948315).jpg",
+    "w": 3000,
+    "h": 4000,
+    "lic": "CC BY 2.0",
+    "art": "Chuck Moravec",
+    "desc": "Sao Tome Market 4"
+   },
+   {
+    "f": "Sao_Tome_Market_Fish_(15626526584).jpg",
+    "w": 3000,
+    "h": 4000,
+    "lic": "CC BY 2.0",
+    "art": "Chuck Moravec",
+    "desc": "Sao Tome Market Fish"
+   },
+   {
+    "f": "Sao_Tome_Market_9_(16061560370).jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY 2.0",
+    "art": "Chuck Moravec",
+    "desc": "Sao Tome Market 9"
+   }
+  ]
+ },
+ "st2-2": {
+  "q": "Palm oil Africa",
+  "c": []
+ },
+ "ao2-0": {
+  "q": "Luanda",
+  "c": []
+ },
+ "ao2-1": {
+  "q": "Luanda market",
+  "c": [
+   {
+    "f": "Roque_Santeiro_Market_in_1989.jpg",
+    "w": 2457,
+    "h": 1591,
+    "lic": "Public domain",
+    "art": "Peter Honey",
+    "desc": "Baltimore Sun article on Luanda"
+   },
+   {
+    "f": "Road_into_luanda.JPG",
+    "w": 1600,
+    "h": 1200,
+    "lic": "Public domain",
+    "art": "No machine-readable author provided. Wallmart95a assumed (based on copyright cla",
+    "desc": "Picture snapped of an 'informal market' near a communal refuse dump along the road from Bengo province into Luanda; taken April 2005. Author is also the photogr"
+   },
+   {
+    "f": "Street_fruit.jpg",
+    "w": 1328,
+    "h": 747,
+    "lic": "CC BY-SA 4.0",
+    "art": "brunOliveira",
+    "desc": "This is an image of \"African people at work\" from"
+   },
+   {
+    "f": "AMH-6761-NA_Bird's_eye_view_of_the_city_of_Loanda.jpg",
+    "w": 2400,
+    "h": 1702,
+    "lic": "Public domain",
+    "art": "Johannes Vingboons",
+    "desc": "Title in the Leupe catalogue (NA): Plattegrond van San Paolo de Loanda. Bird's eye view of the city of Loanda. D: Stadt Loanda S: Pauli. Remarks: the chart form"
+   },
+   {
+    "f": "Muslim_woman.jpg",
+    "w": 5760,
+    "h": 3840,
+    "lic": "CC BY-SA 4.0",
+    "art": "Luanda Bauma Primo",
+    "desc": "A woman comes from the market with purchased foods and other commodities."
+   },
+   {
+    "f": "A_pregnant_woman.jpg",
+    "w": 5760,
+    "h": 3840,
+    "lic": "CC BY-SA 4.0",
+    "art": "Luanda Bauma Primo",
+    "desc": "It's sugarcane season. Here at the Dzaleka refugee camp everyone loves sugarcane. This women bought the sugarcane at the local market to chewing it home."
+   },
+   {
+    "f": "USDA_Deputy_Secretary_Xochitl_Torres_Small_met_with_select_representatives_from_participating_U.S._agribusinesses_in_Angola_on_February_28,_2024_-_11.jpg",
+    "w": 5863,
+    "h": 4121,
+    "lic": "Public domain",
+    "art": "USDAgov",
+    "desc": "USDA Deputy Secretary Xochitl Torres Small tours the Newaco Grupo SA cold storage facility on Wednesday, February 28, 2024, in Luanda, Angola. It is one of the "
+   },
+   {
+    "f": "USDA_Deputy_Secretary_Xochitl_Torres_Small_met_with_select_representatives_from_participating_U.S._agribusinesses_in_Angola_on_February_28,_2024_-_12.jpg",
+    "w": 5648,
+    "h": 3620,
+    "lic": "Public domain",
+    "art": "USDAgov",
+    "desc": "The U.S. delegation tours the Newaco Grupo SA cold storage facility on Wednesday, February 28, 2024, in Luanda, Angola. It is one of the largest wholesale froze"
+   }
+  ]
+ },
+ "ao2-2": {
+  "q": "Okra",
+  "c": [
+   {
+    "f": "Quiabo.jpg",
+    "w": 3468,
+    "h": 2601,
+    "lic": "CC0",
+    "art": "ArionStar",
+    "desc": "Okra fruits for sale at the Municipal Market of Colatina."
+   },
+   {
+    "f": "Okra_(Abelmoschus_esculentus)_Feb_2019._DSC_0060_01.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "ADARSHluck",
+    "desc": "Okra (Abelmoschus esculentus) blooming in the kitchen garden, Lucknow, UP, India, Feb 2019. DSC 0060 01"
+   },
+   {
+    "f": "Abelmoschus_esculentus_MHNT.BOT.2024.31.22.jpg",
+    "w": 4488,
+    "h": 2362,
+    "lic": "CC BY-SA 4.0",
+    "art": "Roger Culos",
+    "desc": "Abelmoschus esculentus, Okra, seeds"
+   },
+   {
+    "f": "20260317_Abelmoschus_esculentus.jpg",
+    "w": 5020,
+    "h": 4016,
+    "lic": "CC BY 4.0",
+    "art": "Flocci Nivis",
+    "desc": "Okra flower (Abelmoschus esculentus) in a Greenhouse in the Botanischer Garten München-Nymphenburg, Germany."
+   },
+   {
+    "f": "Abelmoschus_esculentus_in_Margarita_Island.jpg",
+    "w": 1943,
+    "h": 3295,
+    "lic": "CC0",
+    "art": "Wilfredo Rodríguez (Wilfredor)",
+    "desc": "Abelmoschus esculentus (okra) in Margarita Island, Venezuela"
+   },
+   {
+    "f": "Abelmoschus_esculentus_Okra.jpg",
+    "w": 2848,
+    "h": 4288,
+    "lic": "CC BY-SA 4.0",
+    "art": "Prof Ranga Sai",
+    "desc": "Abelmoschus esculentus is commonly called as Okra. It is Cultivated in tropical, subtropical, and warm temperate regions around the world"
+   },
+   {
+    "f": "Hong_Kong_Okra_Aug_25_2012.JPG",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 3.0",
+    "art": "Earth100",
+    "desc": "Earth100's Okra Plant, growing in Hong Kong, on August 25, 2012"
+   },
+   {
+    "f": "Abelmoschus_esculentus_'Clemson_Spineless'_(okra),_seeds_(SaatPilot).jpg",
+    "w": 1178,
+    "h": 1570,
+    "lic": "CC BY 4.0",
+    "art": "Steffen Bauer SaatPilot",
+    "desc": "‘Clemson Spineless’ is a widely grown okra cultivar, Abelmoschus esculentus, an annual mallow raised for its tender, ridged green pods and also for its pale, cr"
+   },
+   {
+    "f": "Okra_(Abelmoschus_esculentus)_Inside.jpg",
+    "w": 3518,
+    "h": 7009,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dinkun Chen",
+    "desc": "Okra (Abelmoschus esculentus) Inside"
+   },
+   {
+    "f": "Okra_(Abelmoschus_esculentus)_(2).jpg",
+    "w": 7807,
+    "h": 2669,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dinkun Chen",
+    "desc": "Okra (Abelmoschus esculentus)"
+   },
+   {
+    "f": "Abelmoschus_esculentus_'Clemson_Spineless'_(okra),_flowering_plant_(SaatPilot).jpg",
+    "w": 1254,
+    "h": 1254,
+    "lic": "CC BY 4.0",
+    "art": "Steffen Bauer SaatPilot",
+    "desc": "‘Clemson Spineless’ is a widely grown okra cultivar, Abelmoschus esculentus, an annual mallow raised for its tender, ridged green pods and also for its pale, cr"
+   },
+   {
+    "f": "Abelmoschus_esculentus_(1).jpg",
+    "w": 2736,
+    "h": 3648,
+    "lic": "CC BY 2.0",
+    "art": "Kristine Paulus from New York, United States",
+    "desc": "Swindler Cove Park"
+   }
+  ]
  }
 }
