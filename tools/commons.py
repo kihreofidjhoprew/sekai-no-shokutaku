@@ -47,8 +47,18 @@ def search():
                  "prop": "imageinfo", "iiprop": "size|extmetadata|url", "iiurlwidth": "240",
                  "iiextmetadatafilter": "LicenseShortName|Artist|ImageDescription"}
             pages, cont = {}, {}
-            for _ in range(6):
+            tries = 0
+            for _ in range(12):
                 r = json.loads(get(API + "?" + urllib.parse.urlencode({**q, **cont})))
+                if r.get("error", {}).get("code") == "cirrussearch-too-busy-error":
+                    tries += 1
+                    if tries <= 3:
+                        time.sleep(8 * tries); continue
+                    # 検索が混んでいるときは同名のカテゴリから探す
+                    q = {k: v for k, v in q.items() if not k.startswith("gsr")}
+                    q.update({"generator": "categorymembers", "gcmtitle": "Category:" + query,
+                              "gcmtype": "file", "gcmlimit": "30"})
+                    tries = -99; continue
                 for pg in r.get("query", {}).get("pages", []):
                     cur = pages.setdefault(pg["pageid"], pg)
                     if pg.get("imageinfo") and not cur.get("imageinfo"):
