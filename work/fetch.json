@@ -1,242 +1,122 @@
 [
  {
-  "out": "img/moambadegalinha.jpg",
-  "f": "Moamba_traditional_dish_in_Luanda.JPG",
-  "lic": "CC BY-SA 3.0",
-  "art": "Rui Gabriel Correia"
- },
- {
-  "out": "img/hist/moambadegalinha.jpg",
-  "f": "Roque_Santeiro_Market_in_1989.jpg",
-  "lic": "Public domain",
-  "art": "Peter Honey"
- },
- {
-  "out": "img/inl/moambadegalinha-1.jpg",
-  "f": "Photo_de_foufou_pour_le_concours_de_photos_wiki_loves_Africa_2025_en_Angola.jpg",
-  "lic": "CC0",
-  "art": "Pangou Stephane"
- },
- {
-  "out": "img/inl/moambadegalinha-2.jpg",
-  "f": "Mufete_-_traditional_food_of_Angola.jpg",
+  "out": "img/roastturkey.jpg",
+  "f": "2021_roast_turkey.jpg",
   "lic": "CC BY-SA 4.0",
-  "art": "Jk-1987"
+  "art": "Mark Miller"
  },
  {
-  "out": "img/flags/ao.png",
-  "f": "Flag_of_Angola.svg",
-  "lic": "Public domain",
-  "art": "Original: Henrique de Carvalho Santos Vector: SKopp"
- },
- {
-  "out": "img/calulu.jpg",
-  "f": "Calulu.jpg",
-  "lic": "CC BY 3.0",
-  "art": "elingunnur"
- },
- {
-  "out": "img/hist/calulu.jpg",
-  "f": "Sao_Tome_Market_2_(16061562620).jpg",
-  "lic": "CC BY 2.0",
-  "art": "Chuck Moravec"
- },
- {
-  "out": "img/inl/calulu-1.jpg",
-  "f": "Sao_Tome_Market_Fish_(15626526584).jpg",
-  "lic": "CC BY 2.0",
-  "art": "Chuck Moravec"
- },
- {
-  "out": "img/inl/calulu-2.jpg",
-  "f": "Sao_Tome_Market_15_(16248944025).jpg",
-  "lic": "CC BY 2.0",
-  "art": "Chuck Moravec"
- },
- {
-  "out": "img/flags/st.png",
-  "f": "Flag_of_Sao_Tome_and_Principe.svg",
-  "lic": "Public domain",
-  "art": "See File history below for details."
- },
- {
-  "out": "img/papa.jpg",
-  "f": "Dijo_tsa_Basotho.jpg",
-  "lic": "CC0",
-  "art": "Sekwankwetla"
- },
- {
-  "out": "img/hist/papa.jpg",
-  "f": "Women_working_in_Lesotho.jpg",
+  "out": "img/hist/roastturkey.jpg",
+  "f": "Sunday_Roast_Turkey_Dinner_Great_Easton_Essex_darker.jpg",
   "lic": "CC BY-SA 4.0",
-  "art": "Bokangsepinare"
+  "art": "Acabashi"
  },
  {
-  "out": "img/inl/papa-1.jpg",
-  "f": "Motoho.jpg",
-  "lic": "CC0",
-  "art": "Sekwankwetla"
- },
- {
-  "out": "img/inl/papa-2.jpg",
-  "f": "Mielies.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Carrieannegie"
- },
- {
-  "out": "img/flags/ls.png",
-  "f": "Flag_of_Lesotho.svg",
-  "lic": "Public domain",
-  "art": "See File history below for details."
- },
- {
-  "out": "img/nsima.jpg",
-  "f": "Food_in_Malawi_-_chicken_-_green_plate_-_Jan_2018.jpg",
-  "lic": "CC BY 3.0",
-  "art": "nesnad"
- },
- {
-  "out": "img/hist/nsima.jpg",
-  "f": "Edible_insects_in_Malawi_20210402_by_K.Bangala.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Khumbo Bangala"
- },
- {
-  "out": "img/inl/nsima-1.jpg",
-  "f": "Nsima_-_on_a_plate_-_Malawi_-_Jan_2018_.jpg",
-  "lic": "CC BY 3.0",
-  "art": "nesnad"
- },
- {
-  "out": "img/inl/nsima-2.jpg",
-  "f": "Fish_and_chips,_the_Malawian_way.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Michaelphoya"
- },
- {
-  "out": "img/flags/mw.png",
-  "f": "Flag_of_Malawi.svg",
-  "lic": "Public domain",
-  "art": "Original: Unknown author Vector: Achim1999"
- },
- {
-  "out": "img/potatoleaf.jpg",
-  "f": "Rice_and_Potato_Leaves.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Salone titi"
- },
- {
-  "out": "img/hist/potatoleaf.jpg",
-  "f": "Market_stall.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Salone titi"
- },
- {
-  "out": "img/inl/potatoleaf-1.jpg",
-  "f": "Ripe_Plantain_Chips.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Salone titi"
- },
- {
-  "out": "img/inl/potatoleaf-2.jpg",
-  "f": "Boiled_Beef.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Salone titi"
- },
- {
-  "out": "img/flags/sl.png",
-  "f": "Flag_of_Sierra_Leone.svg",
-  "lic": "Public domain",
-  "art": "Zscout370"
- },
- {
-  "out": "img/kilishi.jpg",
-  "f": "\"Kilishi\".JPG",
-  "lic": "CC BY-SA 3.0",
-  "art": "Abubakar M. Ahmad"
- },
- {
-  "out": "img/hist/kilishi.jpg",
-  "f": "Kilishi_heaven.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Akinrinade Habeeb omobolaji"
- },
- {
-  "out": "img/inl/kilishi-1.jpg",
-  "f": "Kilishi.JPG",
-  "lic": "CC BY-SA 4.0",
-  "art": "Fanny Schertzer"
- },
- {
-  "out": "img/inl/kilishi-2.jpg",
-  "f": "Camel_Kilishi_Maiduguri.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "DonCamillo"
- },
- {
-  "out": "img/flags/ne.png",
-  "f": "Flag_of_Niger.svg",
-  "lic": "Public domain",
-  "art": "Made by: Philippe Verdy User:verdy_p, see also fr:Utilisateur:verdy_p."
- },
- {
-  "out": "img/rizgras.jpg",
-  "f": "Du_riz_gras_à_la_guineenne.JPG",
-  "lic": "CC BY-SA 4.0",
-  "art": "Lamahks88"
- },
- {
-  "out": "img/hist/rizgras.jpg",
-  "f": "Fouta_Djallon_(14625360573).jpg",
+  "out": "img/inl/roastturkey-1.jpg",
+  "f": "Cranberry_Sauce_(3617909597).jpg",
   "lic": "CC BY-SA 2.0",
-  "art": "Maarten van der Bent"
+  "art": "Veganbaking.net from USA"
  },
  {
-  "out": "img/inl/rizgras-1.jpg",
-  "f": "Au_marché_avocat_et_condiments.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Sanoussydiall"
- },
- {
-  "out": "img/inl/rizgras-2.jpg",
-  "f": "Woman_and_peanut_preparation.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Marta Gazzurelli"
- },
- {
-  "out": "img/flags/gn.png",
-  "f": "Flag_of_Guinea.svg",
-  "lic": "Public domain",
-  "art": ""
- },
- {
-  "out": "img/sharkchutney.jpg",
-  "f": "SeychellesSharkChutney.JPG",
-  "lic": "CC BY-SA 3.0",
-  "art": "Ian Taylor"
- },
- {
-  "out": "img/hist/sharkchutney.jpg",
-  "f": "Marché_de_fruits_et_légumes_à_Victoria.jpg",
+  "out": "img/inl/roastturkey-2.jpg",
+  "f": "Carved_Roasted_Turkey.jpg",
   "lic": "CC BY 2.0",
-  "art": "Fabio Achilli"
+  "art": "Kimberly Vardeman"
  },
  {
-  "out": "img/inl/sharkchutney-1.jpg",
-  "f": "Sachets_de_curry_et_colombo_dans_l'île_de_Mahé.jpg",
+  "out": "img/mincepie.jpg",
+  "f": "Mince_pies_on_a_plate.jpg",
+  "lic": "CC BY 3.0",
+  "art": "christmasstockimages.com"
+ },
+ {
+  "out": "img/hist/mincepie.jpg",
+  "f": "Heinz_Mincemeat_ad_1923_mdp.39015020918861-seq_832.jpg",
+  "lic": "Public domain",
+  "art": "HJ Heinz Co."
+ },
+ {
+  "out": "img/inl/mincepie-1.jpg",
+  "f": "Mincemeat_from_Flickr_user_Stuart_Caie.jpg",
+  "lic": "CC BY 2.0",
+  "art": "Stuart Caie"
+ },
+ {
+  "out": "img/inl/mincepie-2.jpg",
+  "f": "Making_Mince_pies_-_tarts_in_baking_tray.jpg",
+  "lic": "CC BY 2.0",
+  "art": "Beck"
+ },
+ {
+  "out": "img/lebkuchen.jpg",
+  "f": "Lebkuchen-pile.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Cnbrb"
+ },
+ {
+  "out": "img/hist/lebkuchen.jpg",
+  "f": "Christkindlesmarkt_Nürnberg_Fleischbrücke.jpg",
+  "lic": "CC BY-SA 2.5",
+  "art": "Max Schrader"
+ },
+ {
+  "out": "img/inl/lebkuchen-1.jpg",
+  "f": "Nuernberger_Lebkuchen_3183857869_0f3f7bcbe3.jpg",
   "lic": "CC BY-SA 2.0",
-  "art": "Marco Zanferrari"
+  "art": "https://www.flickr.com/photos/charley1965/"
  },
  {
-  "out": "img/inl/sharkchutney-2.jpg",
-  "f": "Poissons_grillés_au_Bazar_Labrin_chaque_mercredi_soir_à_Beau_Vallon_sur_l'île_de_Mahé.jpg",
-  "lic": "CC BY 2.0",
-  "art": "David Stanley"
+  "out": "img/inl/lebkuchen-2.jpg",
+  "f": "Lebkuchen_in_Deutschland_2H1A2014WI.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Kora27"
  },
  {
-  "out": "img/flags/sc.png",
-  "f": "Flag_of_Seychelles.svg",
+  "out": "img/turron.jpg",
+  "f": "Turrón_de_Alicante_(Casa_Mira).jpg",
+  "lic": "CC BY 3.0",
+  "art": "Tamorlan"
+ },
+ {
+  "out": "img/hist/turron.jpg",
+  "f": "Xixona_poble.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "Lluket24"
+ },
+ {
+  "out": "img/inl/turron-1.jpg",
+  "f": "Torró_de_Xixona.jpg",
   "lic": "Public domain",
-  "art": "User:Vxb83"
+  "art": "Slastic"
+ },
+ {
+  "out": "img/inl/turron-2.jpg",
+  "f": "Tourons.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Thomon"
+ },
+ {
+  "out": "img/barszcz.jpg",
+  "f": "Barszcz_z_uszkami_-_2023.03.28.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Aw58"
+ },
+ {
+  "out": "img/hist/barszcz.jpg",
+  "f": "Wigilia_potrawy_554.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "Przykuta"
+ },
+ {
+  "out": "img/inl/barszcz-1.jpg",
+  "f": "Uszka_-_2024.02.25.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Aw58"
+ },
+ {
+  "out": "img/inl/barszcz-2.jpg",
+  "f": "Wigilia_Poznan_rolmopsy.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "MOs810"
  }
 ]
