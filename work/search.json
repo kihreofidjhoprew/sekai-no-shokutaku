@@ -1,261 +1,1029 @@
 {
- "smF-0": {
-  "q": "Samosa",
+ "ao1-0": {
+  "q": "Muamba de galinha",
   "c": []
  },
- "smF-1": {
-  "q": "Chandni Chowk",
+ "ao1-1": {
+  "q": "Angolan food",
   "c": [
    {
-    "f": "Chandni_Chowk_Area.jpg",
-    "w": 4284,
-    "h": 5712,
+    "f": "Arroz_e_saca_para_wiki_love_Africa_2025.jpg",
+    "w": 1440,
+    "h": 3200,
     "lic": "CC0",
-    "art": "Pecha tenzin",
-    "desc": "Chandni Chowk Area"
+    "art": "Azulinha v",
+    "desc": "Arroz e saca mais coxa ,tirada para o concurso de wiki love Africa 2025 em Angola"
    },
    {
-    "f": "Chandni_Chowk,_2008_(10).JPG",
-    "w": 3008,
-    "h": 2000,
-    "lic": "CC BY-SA 3.0",
-    "art": "Bahnfrend",
-    "desc": "Street scene in Chandni Chowk Road, Chandni Chowk, Delhi, India."
-   },
-   {
-    "f": "Chandni_Chowk_Temple_and_Red_Fort.jpg",
-    "w": 3888,
-    "h": 2592,
+    "f": "Mufete_-_traditional_food_of_Angola.jpg",
+    "w": 684,
+    "h": 684,
     "lic": "CC BY-SA 4.0",
-    "art": "Pallav.journo",
-    "desc": "Chandni Chowk Temple and Red Fort"
+    "art": "Jk-1987",
+    "desc": "This is an image of food from"
    },
    {
-    "f": "Chandni_Chowk_Map.jpg",
-    "w": 4608,
-    "h": 3456,
+    "f": "Photo_de_foufou_pour_le_concours_de_photos_wiki_loves_Africa_2025_en_Angola.jpg",
+    "w": 3120,
+    "h": 4160,
+    "lic": "CC0",
+    "art": "Pangou Stephane",
+    "desc": "Photo de foufou pour le concours de photos wiki loves Africa 2025 en Angola"
+   },
+   {
+    "f": "Aroz_com_peixe_e_sacafolha_com_wiki_loves_Africa_em_angola_2025.jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC0",
+    "art": "Jubaby Muanda",
+    "desc": "Aroz com peixe e sacafolha com"
+   },
+   {
+    "f": "Les_courgettes_pour_le_concours_de_photos_wiki_loves_Africa_2025_en_Angola.jpg",
+    "w": 618,
+    "h": 720,
+    "lic": "CC0",
+    "art": "Pangou Stephane",
+    "desc": "Les courgettes pour le concours de photos wiki loves Africa 2025 en Angola"
+   },
+   {
+    "f": "Pigments_écrasé_pour_le_concours_de_photos_wiki_loves_Africa_2025_en_Angola.jpg",
+    "w": 3120,
+    "h": 4160,
+    "lic": "CC0",
+    "art": "Pangou Stephane",
+    "desc": "Pigments écrasé pour le concours de photos wiki loves Africa 2025 en Angola"
+   },
+   {
+    "f": "Banane_grillé_pour_le_concours_de_photos_wiki_loves_Africa_2025_en_Angola.jpg",
+    "w": 540,
+    "h": 720,
+    "lic": "CC0",
+    "art": "Pangou Stephane",
+    "desc": "Banane grillé pour le concours de photos"
+   },
+   {
+    "f": "Les_safous_plus_le_poisson_salé_pour_le_concours_de_photos_wiki_loves_Africa_2025_en_Angola.jpg",
+    "w": 632,
+    "h": 720,
+    "lic": "CC0",
+    "art": "Pangou Stephane",
+    "desc": "Les safous plus le poisson salé pour le concours de photos wiki loves Africa 2025 en Angola"
+   },
+   {
+    "f": "Sauce_pour_le_concours_de_photos_wiki_loves_Africa_2025_en_Angola.jpg",
+    "w": 557,
+    "h": 720,
+    "lic": "CC0",
+    "art": "Pangou Stephane",
+    "desc": "Sauce pour le concours de photos wiki loves Africa 2025 en Angola"
+   },
+   {
+    "f": "Fast_food_on_the_way.jpg",
+    "w": 2768,
+    "h": 1953,
     "lic": "CC BY-SA 4.0",
-    "art": "Ravi Dwivedi",
-    "desc": "Chandni Chowk Map supported by wooden poles. Chandni Chowk is a place in Delhi, India."
+    "art": "Giulia.corradini",
+    "desc": "This is an image of \"African people at work\" from"
    },
    {
-    "f": "Delhi,_Chandni_Chowk_(2108804336).jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY-SA 2.0",
-    "art": "juggadery",
-    "desc": "Delhi, Chandni Chowk the yellow building on the very left is State Bank of India (SBI) Chandni Chowk branch. indie 061"
+    "f": "Les_safous_pour_le_concours_de_photos_wiki_loves_Africa_2025_en_Angola.jpg",
+    "w": 640,
+    "h": 625,
+    "lic": "CC0",
+    "art": "Pangou Stephane",
+    "desc": "Les safous pour le concours de photos wiki loves Africa 2025 en Angola"
    },
    {
-    "f": "Chandni_chowk_pune_(3).jpg",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY-SA 3.0",
-    "art": "Tehniyatshaikh",
-    "desc": "Chandni chowk, Pune, India"
-   },
-   {
-    "f": "Chandni_Chowk_Elderly_People.jpg",
-    "w": 3888,
-    "h": 2592,
-    "lic": "CC BY-SA 4.0",
-    "art": "Pallav.journo",
-    "desc": "Chandni Chowk Elderly People"
-   },
-   {
-    "f": "Chandni_chowk_pune_(1).jpg",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY-SA 3.0",
-    "art": "Tehniyatshaikh",
-    "desc": "Chandni chowk, Pune, India"
-   },
-   {
-    "f": "Chandni_chowk_pune.jpg",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY-SA 3.0",
-    "art": "Tehniyatshaikh",
-    "desc": "Chandni chowk, Pune, India"
-   },
-   {
-    "f": "Chandni_Chowk_Garbage_Boy.jpg",
-    "w": 1091,
-    "h": 1636,
-    "lic": "CC BY-SA 4.0",
-    "art": "Pallav.journo",
-    "desc": "Garbage picker boy in Chandni Chowk"
-   },
-   {
-    "f": "Chandni_chowk_pune_(2).jpg",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY-SA 3.0",
-    "art": "Tehniyatshaikh",
-    "desc": "Chandni chowk, Pune, India"
-   },
-   {
-    "f": "Species_shop_in_Chandni_Chowk.jpg",
-    "w": 2464,
-    "h": 1632,
-    "lic": "CC BY-SA 4.0",
-    "art": "SimónK",
-    "desc": "Comercio de especias en Chandni Chowk, Dehli, India"
+    "f": "Bouillon_de_crabe_pour_le_concours_de_photos_wiki_loves_Africa_2025_en_Angola.jpg",
+    "w": 577,
+    "h": 720,
+    "lic": "CC0",
+    "art": "Pangou Stephane",
+    "desc": "Bouillon de crabe pour le concours de photos wiki loves Africa 2025 en Angola"
    }
   ]
  },
- "smF-2": {
-  "q": "Samosa frying street",
+ "ao1-2": {
+  "q": "Funge",
   "c": [
    {
-    "f": "Samosa_4.jpg",
+    "f": "Moamba_traditional_dish_in_Luanda.JPG",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC BY-SA 3.0",
+    "art": "Rui Gabriel Correia",
+    "desc": "Moamba de galinha, traditional dish of Luanda - palm oil, chicken, cassava flour porridge, okra, plantains, wild spinach"
+   },
+   {
+    "f": "Funge.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY 3.0",
+    "art": "Adriao",
+    "desc": "Funge, a typical side dish from Angola."
+   },
+   {
+    "f": "Calulu.jpg",
+    "w": 3208,
+    "h": 2323,
+    "lic": "CC BY 3.0",
+    "art": "elingunnur",
+    "desc": "Fish calulu, a typical dish from Angola and São Tomé e Príncipe."
+   },
+   {
+    "f": "Calulu_de_carne_seca.JPG",
+    "w": 1278,
+    "h": 792,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jrobal0",
+    "desc": "Carne seca e quiabos cozinhados em óleo de palma e funje de milho"
+   },
+   {
+    "f": "Fuba_e_fumbua.jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC0",
+    "art": "Maryleine",
+    "desc": "É uma mesa com pratos como arroz, feijão, saka saka, funge de milho, coxa com molho de amendoim e fumbu."
+   },
+   {
+    "f": "Onsa_hilceco_bidia-azala.jpg",
+    "w": 911,
+    "h": 1402,
+    "lic": "Public domain",
+    "art": "Joan Tartas",
+    "desc": "Onsa hilceco bidia-azala"
+   },
+   {
+    "f": "Edible_fungi_in_basket_2026_G01.jpg",
+    "w": 4000,
+    "h": 4000,
+    "lic": "CC BY 4.0",
+    "art": "George Chernilevsky",
+    "desc": "Russula vesca (cleared and without a cap skin) in a basket. Trophies of a mushroom hunt. Ukraine, Vinnytsia rajon."
+   },
+   {
+    "f": "Edible_fungi_in_basket_2012_G1.jpg",
+    "w": 4540,
+    "h": 3400,
+    "lic": "Public domain",
+    "art": "George Chernilevsky",
+    "desc": "Picked edible fungi in basket. Cep (Boletus edulis, Boletus reticulatus), and Iodine bolete (Boletus impolitus). Trophies of a mushroom hunt. Ukraine."
+   },
+   {
+    "f": "Edible_fungi_in_basket_2022_G5.jpg",
+    "w": 4400,
+    "h": 4000,
+    "lic": "CC BY 4.0",
+    "art": "George Chernilevsky",
+    "desc": "Wood blewits (Collybia nuda, Lepista nuda, Clitocybe nuda). Picked edible fungi in basket. Trophies of a mushroom hunt. Ukraine, Vinnytsia rajon."
+   },
+   {
+    "f": "Edible_fungi_in_basket_2025_G2.jpg",
+    "w": 4800,
+    "h": 4000,
+    "lic": "CC BY 4.0",
+    "art": "George Chernilevsky",
+    "desc": "Orange milkcap or false saffron milkcap (Lactarius deterrimus) in basket. Ukraine, Vinnytsia Oblast, Khmilnyk Raion."
+   },
+   {
+    "f": "Luku-Street-September-2023.jpg",
+    "w": 3672,
+    "h": 4896,
+    "lic": "CC BY-SA 4.0",
+    "art": "Velirand",
+    "desc": "Luku Street in Tallinn, Estonia"
+   },
+   {
+    "f": "Green_Fungi_Log_Singanally_Coorg_Nov24_A7CR_04866-90_zsp.jpg",
+    "w": 8908,
+    "h": 4029,
+    "lic": "CC BY-SA 4.0",
+    "art": "Timothy A. Gonsalves",
+    "desc": "Yellow green fungi (tentative: Trametes sp.) on log, growing around silver oak leaves. Large fungi about 7.5 cm (3 in) across. Green colour may be due to algal "
+   }
+  ]
+ },
+ "dj1-0": {
+  "q": "Skoudehkaris",
+  "c": []
+ },
+ "dj1-1": {
+  "q": "Djibouti food",
+  "c": [
+   {
+    "f": "Best_food_djibouti_01.jpg",
+    "w": 960,
+    "h": 720,
+    "lic": "CC BY-SA 4.0",
+    "art": "Melting Pot",
+    "desc": "If you are passing in Djibouti,Africa try some live crab at La Mer Rouge restaurant."
+   },
+   {
+    "f": "Best_food_djibouti_08.jpg",
+    "w": 720,
+    "h": 960,
+    "lic": "CC BY-SA 4.0",
+    "art": "Melting Pot",
+    "desc": "If you are passing in Djibouti,Africa try some live crab at La Mer Rouge restaurant."
+   },
+   {
+    "f": "Local_Seafood_in_Djibouti_at_La_Mer_Rouge_restaurant.jpg",
+    "w": 720,
+    "h": 960,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nomadedj",
+    "desc": "Local Seafood in Djibouti at La Mer Rouge restaurant"
+   },
+   {
+    "f": "Camel_skewer_melting_Pot_01.jpg",
+    "w": 1555,
+    "h": 1600,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nomadedj",
+    "desc": "Traditional camel Meat at Melting Pot Restaurant Djibouti"
+   },
+   {
+    "f": "USAID_Deputy_Administrator_Steinberg_Reviews_U.S._Food_Aid_in_Djibouti_(2).jpg",
+    "w": 1664,
+    "h": 2496,
+    "lic": "Public domain",
+    "art": "U.S. Department of State from United States",
+    "desc": "U.S. Agency for International Development (USAID) Deputy Administrator Donald K. Steinberg, left, reviews U.S. food aid in Djibouti, Republic of Djibouti, on Ju"
+   },
+   {
+    "f": "Noodle_La_mer_Rouge_Restaurant_Djibouti.jpg",
+    "w": 774,
+    "h": 1032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nomadedj",
+    "desc": "Hand Made Ramen at La Mer Rouge Restaurant Djibouti"
+   },
+   {
+    "f": "Best_Fish_in_Djibouti.jpg",
+    "w": 720,
+    "h": 960,
+    "lic": "CC BY-SA 4.0",
+    "art": "Melting Pot",
+    "desc": "If you are passing in Djibouti,Africa try some fresh fish at La Mer Rouge restaurant."
+   },
+   {
+    "f": "USAID_Deputy_Administrator_Steinberg_and_Assistant_Secretary_Carson_Review_U.S._Food_Aid_in_Djibouti_(2).jpg",
+    "w": 1664,
+    "h": 2496,
+    "lic": "Public domain",
+    "art": "U.S. Department of State from United States",
+    "desc": "U.S. Agency for International Development (USAID) Deputy Administrator Donald K. Steinberg, left, and Assistant Secretary of State for African Affairs Johnnie C"
+   },
+   {
+    "f": "USAID_Deputy_Administrator_Steinberg_and_Assistant_Secretary_Carson_Review_U.S._Food_Aid_in_Djibouti_(3).jpg",
+    "w": 2496,
+    "h": 1664,
+    "lic": "Public domain",
+    "art": "U.S. Department of State from United States",
+    "desc": "U.S. Agency for International Development (USAID) Deputy Administrator Donald K. Steinberg, second from left, and Assistant Secretary of State for African Affai"
+   },
+   {
+    "f": "Figure_2-_Examples_of_Assets_Created_through_U.S.-Funded_Title_II_World_Food_Program_Food-for-Assets_Activities_in_Ethiopia_and_Djibouti_(21430478153).jpg",
+    "w": 2250,
+    "h": 1973,
+    "lic": "Public domain",
+    "art": "U.S. Government Accountability Office from Washington, DC, United States",
+    "desc": "This image is excerpted from a U.S. GAO report: www.gao.gov/products/GAO-15-732 INTERNATIONAL FOOD ASSISTANCE: USAID Should Systematically Assess the Effectiven"
+   },
+   {
+    "f": "USAID_Deputy_Administrator_Steinberg_Reviews_U.S._Food_Aid_in_Djibouti.jpg",
+    "w": 2496,
+    "h": 1664,
+    "lic": "Public domain",
+    "art": "U.S. Department of State from United States",
+    "desc": "U.S. Agency for International Development (USAID) Deputy Administrator Donald K. Steinberg, left, reviews U.S. food aid in Djibouti, Republic of Djibouti, on Ju"
+   },
+   {
+    "f": "AFRICOM_Commander_Visits_Djibouti_for_Thanksgiving_(8776766).jpg",
+    "w": 3861,
+    "h": 2758,
+    "lic": "Public domain",
+    "art": "Tech. Sgt. George Keck",
+    "desc": "U.S. Marine Corps Gen. Michael E. Langley, Commander of U.S. Africa Command, serves up food for the service members and foreign partners at Camp Lemonnier on No"
+   }
+  ]
+ },
+ "dj1-2": {
+  "q": "Djiboutian cuisine",
+  "c": [
+   {
+    "f": "Local_Seafood_in_Djibouti_at_La_Mer_Rouge_restaurant.jpg",
+    "w": 720,
+    "h": 960,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nomadedj",
+    "desc": "Local Seafood in Djibouti at La Mer Rouge restaurant"
+   },
+   {
+    "f": "Noodle_La_mer_Rouge_Restaurant_Djibouti.jpg",
+    "w": 774,
+    "h": 1032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nomadedj",
+    "desc": "Hand Made Ramen at La Mer Rouge Restaurant Djibouti"
+   },
+   {
+    "f": "Best_Fish_in_Djibouti.jpg",
+    "w": 720,
+    "h": 960,
+    "lic": "CC BY-SA 4.0",
+    "art": "Melting Pot",
+    "desc": "If you are passing in Djibouti,Africa try some fresh fish at La Mer Rouge restaurant."
+   },
+   {
+    "f": "Camel_skewer_melting_Pot_01.jpg",
+    "w": 1555,
+    "h": 1600,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nomadedj",
+    "desc": "Traditional camel Meat at Melting Pot Restaurant Djibouti"
+   },
+   {
+    "f": "Somalicamelmeat.jpg",
+    "w": 2592,
+    "h": 1936,
+    "lic": "CC BY 2.0",
+    "art": "Richard Faulder",
+    "desc": "A Somali camel meat dish."
+   },
+   {
+    "f": "Halwo_003.jpg",
+    "w": 1632,
+    "h": 1224,
+    "lic": "CC BY-SA 3.0",
+    "art": "Middayexpress",
+    "desc": "Somali halwo (halva) confection."
+   },
+   {
+    "f": "Culinary_exchange,_Arta,_Djibouti,_March_2011_(5536448911).jpg",
+    "w": 1050,
+    "h": 1500,
+    "lic": "CC BY 2.0",
+    "art": "US Army Africa from Vicenza, Italy",
+    "desc": "Arta Culinary School student Eissa Ahmed Gnnan cuts lemons during the culinary exchange in Arta, Djibouti, March 12, 2011. Photo by U.S. Air Force Master Sgt. D"
+   },
+   {
+    "f": "Culinary_exchange,_Arta,_Djibouti,_March_2011_(5536449009).jpg",
+    "w": 1590,
+    "h": 900,
+    "lic": "CC BY 2.0",
+    "art": "US Army Africa from Vicenza, Italy",
+    "desc": "U.S. Navy Petty Officer 1st Class Christopher Radcliffe (left) speaks to students while he preparing an inexpensive American family recipe for Arta Culinary Sch"
+   },
+   {
+    "f": "Culinary_exchange,_Arta,_Djibouti,_March_2011_(5537026630).jpg",
+    "w": 1050,
+    "h": 1500,
+    "lic": "CC BY 2.0",
+    "art": "US Army Africa from Vicenza, Italy",
+    "desc": "Arta Culinary School student Deke Ahmed washes dishes after the exchange of homemade recipes March 12, 2011, in Arta, Djibouti. Photo by U.S. Air Force Master S"
+   },
+   {
+    "f": "Culinary_exchange,_Arta,_Djibouti,_March_2011_(5537026520).jpg",
+    "w": 1650,
+    "h": 1050,
+    "lic": "CC BY 2.0",
+    "art": "US Army Africa from Vicenza, Italy",
+    "desc": "Arta Culinary School student Eissa Ahmed Gnnan hands out a dish of chicken and rice March 12, 2011. Photo by U.S. Air Force Master Sgt. Dawn Price Beginning Mar"
+   },
+   {
+    "f": "Culinary_exchange,_Arta,_Djibouti,_March_2011_(5537026916).jpg",
+    "w": 1050,
+    "h": 1500,
+    "lic": "CC BY 2.0",
+    "art": "US Army Africa from Vicenza, Italy",
+    "desc": "U.S. Navy Petty Officer 2nd Class Sasha Hutchinson (right), and Deke Ahmed, Arta Culnary School student, break garlic for a meal prepared by the Community Actio"
+   }
+  ]
+ },
+ "ga1-0": {
+  "q": "Poulet nyembwe",
+  "c": [
+   {
+    "f": "Chicken_moambe_with_French_fries_(14792587921).jpg",
+    "w": 4928,
+    "h": 3264,
+    "lic": "CC BY 2.0",
+    "art": "Fan Majie 範瑪姐",
+    "desc": "Chicken Moambe with French fries"
+   },
+   {
+    "f": "Poulet_à_la_moambe.JPG",
+    "w": 3456,
+    "h": 2304,
+    "lic": "CC BY-SA 4.0",
+    "art": "Brigade Piron",
+    "desc": "A dish of Poulet à la moambe (Chicken with Moambe sauce), considered the national dish of the Democratic Republic of the Congo, served with rice and Saka Saka ("
+   },
+   {
+    "f": "Muamba.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY 3.0",
+    "art": "Adriao",
+    "desc": "Muamba, a typical dish from Angola (photographed in Lisbon, Portugal)."
+   },
+   {
+    "f": "Moamba_traditional_dish_in_Luanda.JPG",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC BY-SA 3.0",
+    "art": "Rui Gabriel Correia",
+    "desc": "Moamba de galinha, traditional dish of Luanda - palm oil, chicken, cassava flour porridge, okra, plantains, wild spinach"
+   },
+   {
+    "f": "Plat_de_Nyembwe.jpg",
+    "w": 1016,
+    "h": 762,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mabiala serge",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Moambe_-_noix_de_palme_sauce_with_chicken.jpg",
+    "w": 904,
+    "h": 720,
+    "lic": "CC BY-SA 4.0",
+    "art": "T.K. Naliaka",
+    "desc": "Moambe sauce, here covering chicken, popular across central Africa. Crushing cooked, fresh pulp from the fruits of the oil palm, Elaeis guineensis and adding wa"
+   }
+  ]
+ },
+ "ga1-1": {
+  "q": "Gabon cuisine",
+  "c": [
+   {
+    "f": "Produit_agricole_du_Gabon_38.jpg",
     "w": 3024,
     "h": 4032,
     "lic": "CC BY-SA 4.0",
-    "art": "Gaurav Dhwaj Khadka",
-    "desc": "Samosa."
+    "art": "Kani Beat",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
    },
    {
-    "f": "Samosa_and_Fried_Whole_Chilli.PNG",
-    "w": 602,
-    "h": 606,
-    "lic": "CC BY-SA 4.0",
-    "art": "Soumya Mukherjee",
-    "desc": "Samosa, a staple pan-Indian snack served with fried chillies"
+    "f": "Plat_de_beignets.jpg",
+    "w": 4160,
+    "h": 3120,
+    "lic": "CC BY 4.0",
+    "art": "Estrella230",
+    "desc": "Banane frite"
    },
    {
-    "f": "Local_Samosa_shop_in_Bihar.jpg",
-    "w": 3000,
-    "h": 3251,
-    "lic": "CC BY-SA 4.0",
-    "art": "Satyamazp",
-    "desc": "समोसा बेहद प्रसिद्ध भारतीय व्यंजन है, जो की पूरे भारत वर्ष में खाया जाता है, इसी क्रम में बिहार के किसी गांव में सड़क के किनारे इस ढाबे पर बुजुर्ग व्यक्ति द्वार"
+    "f": "Boite_sardines_à_l'oseille.jpg",
+    "w": 960,
+    "h": 1280,
+    "lic": "CC BY 4.0",
+    "art": "Estrella230",
+    "desc": "Plat gabonais cuisiné par Madame Gredge"
    },
    {
-    "f": "Samosa_kadapa.jpg",
-    "w": 2084,
-    "h": 3198,
-    "lic": "CC BY-SA 4.0",
-    "art": "Vara Prasad Reddy Thallapalli",
-    "desc": "Samosa, a crispy and spicy deep fried snack that has an crisp and flaky outer layer made of maida and rich filling of mashed potato, peas and spices is a popula"
-   },
-   {
-    "f": "Samosa_Seller.jpg",
-    "w": 2592,
-    "h": 1944,
-    "lic": "CC BY-SA 4.0",
-    "art": "Rrthakur22",
-    "desc": "A roadside shop selling fried eatables in Delhi."
-   },
-   {
-    "f": "Fried_Samosa.jpg",
-    "w": 3060,
-    "h": 4080,
-    "lic": "CC0",
-    "art": "Salma kyari",
-    "desc": "A picture of fried samosa"
-   },
-   {
-    "f": "Samosa_with_tea.jpg",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "KSweth",
-    "desc": "Samosa is a popular street food. It is a savory fried pastry filled with cooked potatoes, peas and onions. It is served hot with a spicy gravy."
-   },
-   {
-    "f": "Samosas_being_prepared_at_Nagpur.jpg",
-    "w": 1418,
-    "h": 1062,
-    "lic": "CC BY 3.0",
-    "art": "Ganesh Dhamodkar",
-    "desc": "Samosas being prepared at Nagpur."
-   },
-   {
-    "f": "Puris_being_deep_fried,_Varanasi.jpg",
-    "w": 1663,
-    "h": 1109,
-    "lic": "CC BY-SA 2.0",
-    "art": "Ben Snooks from Melbourne, Australia",
-    "desc": "Varanasi, India"
-   },
-   {
-    "f": "Samosas_and_pakoras_in_Jaipur,_India.jpg",
-    "w": 4288,
-    "h": 2848,
-    "lic": "CC BY-SA 2.0",
-    "art": "Rishabh Mathur",
-    "desc": "Samosas are the triangular folded and sealed dough crepe-like food with stuffing inside. Once stuffed and sealed, they are fried to a golden brown crust. Pakora"
-   },
-   {
-    "f": "Indian_samosa.jpg",
-    "w": 1280,
-    "h": 853,
-    "lic": "CC BY-SA 4.0",
-    "art": "Amanthi Ganapathi",
-    "desc": "A samosa is baked for fried dish with a savoury filling. It is one of the most popular food in streets of India."
-   },
-   {
-    "f": "Samosa_snack.JPG",
+    "f": "Sauce_gombo_aux_crabes_avec_poisson.jpg",
     "w": 1280,
     "h": 960,
+    "lic": "CC BY 4.0",
+    "art": "Estrella230",
+    "desc": "Plat africain"
+   },
+   {
+    "f": "Plat_de_pâtes_d'arachide_à_l'épinard.jpg",
+    "w": 3120,
+    "h": 4160,
+    "lic": "CC BY 4.0",
+    "art": "Estrella230",
+    "desc": "Plat africain"
+   },
+   {
+    "f": "Purée_de_tubercules.jpg",
+    "w": 3456,
+    "h": 4608,
     "lic": "CC BY-SA 4.0",
-    "art": "Rohanthakray",
-    "desc": "An evening snack to go with tea served hot with fried chilies saute with salt"
+    "art": "DiHM",
+    "desc": "Tubercules dans une marmite"
+   },
+   {
+    "f": "Plat_de_Tsaka_avec_tubercules.jpg",
+    "w": 3456,
+    "h": 4608,
+    "lic": "CC BY-SA 4.0",
+    "art": "DiHM",
+    "desc": "Plat de nourriture"
+   },
+   {
+    "f": "Viande_de_brousse.jpg",
+    "w": 3456,
+    "h": 4608,
+    "lic": "CC BY-SA 4.0",
+    "art": "DiHM",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Bouille_de_maïs.jpg",
+    "w": 4160,
+    "h": 3120,
+    "lic": "CC BY-SA 4.0",
+    "art": "Estrella230",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Plat_de_feuilles_de_manioc.jpg",
+    "w": 4160,
+    "h": 3120,
+    "lic": "CC BY-SA 4.0",
+    "art": "Estrella230",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Plat_d'aubergines_vert.jpg",
+    "w": 3456,
+    "h": 4608,
+    "lic": "CC BY-SA 4.0",
+    "art": "DiHM",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Plat_d'aubergines.jpg",
+    "w": 750,
+    "h": 1000,
+    "lic": "CC BY-SA 4.0",
+    "art": "DiHM",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
    }
   ]
  },
- "smF-3": {
-  "q": "Ajwain seeds",
+ "ga1-2": {
+  "q": "Food of Gabon",
   "c": [
    {
-    "f": "Vamu_chettu_(వాము).jpg",
-    "w": 3000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Mukesh721",
-    "desc": "In English, Vamu refers to Ajwain seeds, also known as carom seeds or bishop's weed. It is a spice commonly used in South Asian cuisine, particularly in India. "
+    "f": "Boite_sardines_à_l'oseille.jpg",
+    "w": 960,
+    "h": 1280,
+    "lic": "CC BY 4.0",
+    "art": "Estrella230",
+    "desc": "Plat gabonais cuisiné par Madame Gredge"
    },
    {
-    "f": "Hot_&_Salty_Puri.jpg",
-    "w": 2592,
-    "h": 1944,
+    "f": "Produit_agricole_du_Gabon_38.jpg",
+    "w": 3024,
+    "h": 4032,
     "lic": "CC BY-SA 4.0",
-    "art": "Sulabha prabhune",
-    "desc": "Hot &amp; Salty Puris spiced with jeera (cumin seeds) and owa (Ajwain seeds)"
+    "art": "Kani Beat",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
    },
    {
-    "f": "Ajwaini_Fish_Tikka.jpg",
-    "w": 681,
-    "h": 952,
-    "lic": "CC BY-SA 4.0",
-    "art": "Msroshni905",
-    "desc": "Defining India-ness to the core, the Betki fish (Barramundi) is marinated in the core of Indian spices including ajwain (coram seeds), chili powder, cumin seeds"
+    "f": "Village_Kitchen_(31385994687).jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC BY 2.0",
+    "art": "David Stanley from Nanaimo, Canada",
+    "desc": "Residents of a small village near the Tsam Tsam Ecotourism Site in Gabon, Central Africa, prepare meals in this primitive kitchen."
    },
    {
-    "f": "Buttermilk_Rasam.jpg",
-    "w": 4520,
+    "f": "La_femme_au_travail_(restaurant_a_ciel_ouvert).jpg",
+    "w": 4752,
     "h": 3168,
     "lic": "CC BY-SA 4.0",
-    "art": "Jamstechs",
-    "desc": "A hot rasam made with turmeric powder,butter milk,ajwain seeds"
+    "art": "TARIK ESNOW",
+    "desc": "This is an image of \"African people at work\" from"
    },
    {
-    "f": "Pajemadipule_Adye-_Home-_Mangalore,_Karnataka-_DSC_0001.jpg",
-    "w": 5961,
-    "h": 3974,
+    "f": "La_femme_au_travail_(restaurant_à_ciel_ouvert).jpg",
+    "w": 3168,
+    "h": 4752,
     "lic": "CC BY-SA 4.0",
-    "art": "Vaidehi Pujary",
-    "desc": "Pajemadipule Adye and Nungel Thararayida Paladya (Rice Cake Rolls with Dried Coconut Curry) A traditional Tulunadu breakfast dish is Pajemadipela Adye, which li"
+    "art": "TARIK ESNOW",
+    "desc": "This is an image of \"African people at work\" from"
    },
    {
-    "f": "Name_of_the_Food_-_Belwa_Kachori_Breakfast_Thali._Location_-_My_House,_Jamshedpur._State_Name_-_Jharkhand._Serial_Number-_001.jpg",
-    "w": 2504,
-    "h": 2504,
+    "f": "Egyptian_food_Koshary.jpg",
+    "w": 3031,
+    "h": 2101,
     "lic": "CC BY-SA 4.0",
-    "art": "Curcumaamada",
-    "desc": "Kachoris are fried unleavened breads of sorts made from kneaded flour that has sat for some time. These are a popular breakfast item in the whole of India, majo"
+    "art": "Dina Said",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Food_court_at_Libreville_Beach.JPG",
+    "w": 4320,
+    "h": 3240,
+    "lic": "CC BY-SA 4.0",
+    "art": "Vinod Narbar",
+    "desc": "This is an image of Cultural Fashion or Adornment from"
+   },
+   {
+    "f": "Plat_de_beignets.jpg",
+    "w": 4160,
+    "h": 3120,
+    "lic": "CC BY 4.0",
+    "art": "Estrella230",
+    "desc": "Banane frite"
+   },
+   {
+    "f": "Sauce_gombo_aux_crabes_avec_poisson.jpg",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC BY 4.0",
+    "art": "Estrella230",
+    "desc": "Plat africain"
+   },
+   {
+    "f": "Moambe_-_noix_de_palme_sauce_with_chicken.jpg",
+    "w": 904,
+    "h": 720,
+    "lic": "CC BY-SA 4.0",
+    "art": "T.K. Naliaka",
+    "desc": "Moambe sauce, here covering chicken, popular across central Africa. Crushing cooked, fresh pulp from the fruits of the oil palm, Elaeis guineensis and adding wa"
+   },
+   {
+    "f": "Purée_de_tubercules.jpg",
+    "w": 3456,
+    "h": 4608,
+    "lic": "CC BY-SA 4.0",
+    "art": "DiHM",
+    "desc": "Tubercules dans une marmite"
+   },
+   {
+    "f": "Plat_de_pâtes_d'arachide_à_l'épinard.jpg",
+    "w": 3120,
+    "h": 4160,
+    "lic": "CC BY 4.0",
+    "art": "Estrella230",
+    "desc": "Plat africain"
    }
   ]
+ },
+ "ls1-0": {
+  "q": "Lesotho food",
+  "c": [
+   {
+    "f": "Severe_Snowstorm_in_Lesotho_(10001).jpg",
+    "w": 8808,
+    "h": 5388,
+    "lic": "Public domain",
+    "art": "Image by Jesse Allen, based on data from the MODIS Rapid Response Team, NASA-GSF",
+    "desc": "Some snow isn't an unexpected occurrence in the mountainous terrain of the small country of Lesotho, a small, roughly circular country located between Free Stat"
+   },
+   {
+    "f": "Severe_Snowstorm_in_Lesotho_(10003).jpg",
+    "w": 10836,
+    "h": 9324,
+    "lic": "Public domain",
+    "art": "Image by Jesse Allen, based on data from the MODIS Rapid Response Team, NASA-GSF",
+    "desc": "Some snow isn't an unexpected occurrence in the mountainous terrain of the small country of Lesotho, a small, roughly circular country located between Free Stat"
+   },
+   {
+    "f": "Motoho.jpg",
+    "w": 3000,
+    "h": 4000,
+    "lic": "CC0",
+    "art": "Sekwankwetla",
+    "desc": "Motoho wa mabele ka lebese"
+   },
+   {
+    "f": "Lesotho_treemap.png",
+    "w": 1106,
+    "h": 864,
+    "lic": "CC BY-SA 3.0",
+    "art": "R Haussmann, Cesar Hidalgo, et. al.",
+    "desc": "Export Trading Treemap. From MIT/Harvard Atlas of Economic Complexity"
+   },
+   {
+    "f": "Preparing_peaches_to_be_canned.jpg",
+    "w": 2048,
+    "h": 1365,
+    "lic": "CC BY-SA 4.0",
+    "art": "UnderscoreKT",
+    "desc": "This is an image with the theme \"Home + Habitat in Africa\" from:"
+   },
+   {
+    "f": "Mannete_Ramaili,_Minister_of_Tourism,_Environment_and_Culture_of_the_Kingdom_of_Lesotho_(6960295608).jpg",
+    "w": 2882,
+    "h": 2089,
+    "lic": "CC BY-SA 2.0",
+    "art": "UNCTAD",
+    "desc": "Honourable Mannete Ramaili, Minister of Tourism, Environment and Culture of the Kingdom of Lesotho"
+   },
+   {
+    "f": "Mannete_Ramaili_(cropped).jpg",
+    "w": 803,
+    "h": 787,
+    "lic": "CC BY-SA 2.0",
+    "art": "UNCTAD",
+    "desc": "Honourable Mannete Ramaili, Minister of Tourism, Environment and Culture of the Kingdom of Lesotho"
+   },
+   {
+    "f": "Women_working_in_Lesotho.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bokangsepinare",
+    "desc": "This is an image of \"African people at work\" from"
+   },
+   {
+    "f": "Ground_Baked_Potatoes.jpg",
+    "w": 4160,
+    "h": 3120,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sheane Moji",
+    "desc": "We put on a significant enough fire using wood and just put the potatoes directly in the fire till they produce a rich yet burned smell which tells us when they"
+   },
+   {
+    "f": "How_we_cook_in_Lesotho.jpg",
+    "w": 640,
+    "h": 960,
+    "lic": "CC BY-SA 4.0",
+    "art": "Carrieannegie",
+    "desc": "This is an image of \"African people at work\" from"
+   },
+   {
+    "f": "Mielies.jpg",
+    "w": 960,
+    "h": 640,
+    "lic": "CC BY-SA 4.0",
+    "art": "Carrieannegie",
+    "desc": "This is an image of \"African people at work\" from"
+   },
+   {
+    "f": "People_at_work-4446.jpg",
+    "w": 1020,
+    "h": 680,
+    "lic": "CC BY-SA 4.0",
+    "art": "BananaHatahata",
+    "desc": "This is an image of \"African people at work\" from"
+   }
+  ]
+ },
+ "ls1-1": {
+  "q": "Papa moroho",
+  "c": []
+ },
+ "ls1-2": {
+  "q": "Basotho food",
+  "c": [
+   {
+    "f": "Basotho_men_and_women_working.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bokangsepinare",
+    "desc": "Basotho male and female cooks just before they deliver food to their customers"
+   },
+   {
+    "f": "Dijo_tsa_Basotho.jpg",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC0",
+    "art": "Sekwankwetla",
+    "desc": "Papa, nama le salate"
+   },
+   {
+    "f": "Ground_Baked_Potatoes.jpg",
+    "w": 4160,
+    "h": 3120,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sheane Moji",
+    "desc": "We put on a significant enough fire using wood and just put the potatoes directly in the fire till they produce a rich yet burned smell which tells us when they"
+   },
+   {
+    "f": "Bogobe_le_thelele.jpg",
+    "w": 3000,
+    "h": 4000,
+    "lic": "CC BY 4.0",
+    "art": "Dkmtn.zap",
+    "desc": "One of the indigenous food for Northern Sotho"
+   },
+   {
+    "f": "Water_buckets.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 4.0",
+    "art": "Moeketsi Mothebe",
+    "desc": "This is an image from"
+   }
+  ]
+ },
+ "mw1-0": {
+  "q": "Nsima",
+  "c": [
+   {
+    "f": "Ugali_and_cabbage.jpg",
+    "w": 2183,
+    "h": 1912,
+    "lic": "CC BY 2.0",
+    "art": "Mark Skipper",
+    "desc": "Uglai and cabbage. Ugali (also sometimes called sima or posho) is a cornmeal product and a staple starch component of many African meals, especially in Southern"
+   },
+   {
+    "f": "Ugali_Posho.jpg",
+    "w": 3984,
+    "h": 2656,
+    "lic": "CC0",
+    "art": "safaritravelplus",
+    "desc": "Known as Ugali in Kenya and as posho in Uganda"
+   },
+   {
+    "f": "Ugali_with_beef_and_sauce.JPG",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 3.0",
+    "art": "Chen Hualin",
+    "desc": "Ugali with beef and sauce, This photo has been taken by Mr.Chen Hualin in a bar inside the University of Dar es Salaam."
+   },
+   {
+    "f": "Ugali_random.jpg",
+    "w": 540,
+    "h": 720,
+    "lic": "CC BY-SA 4.0",
+    "art": "Thznguya",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "A_plate_of_Ugali_with_fish_and_vegetables.jpg",
+    "w": 960,
+    "h": 720,
+    "lic": "CC BY-SA 3.0",
+    "art": "Amakobe",
+    "desc": "Ugali with fish and vegetables"
+   },
+   {
+    "f": "Ugali,_beef_and_vegetables.jpg",
+    "w": 1000,
+    "h": 562,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mcokakafr",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Kenyan_Ugali_with_spinach.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Manshoti",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Ugali_na_Sukumawiki.JPG",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bukulu Steven",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Ugali_wa_nasi_na_mboga_mboga.JPG",
+    "w": 4320,
+    "h": 3240,
+    "lic": "CC BY-SA 4.0",
+    "art": "FelicityFeinman",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Ugali_and_Samaki_with_some_side_of_Sukumawiki.jpg",
+    "w": 3973,
+    "h": 2481,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mvuli-Girl",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Tanzania_Food_Ugali_and_Mlenda.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 4.0",
+    "art": "MWANI",
+    "desc": "No or incorrect country code indicated in the {{Wiki Loves Africa 2019 country}} template"
+   },
+   {
+    "f": "Ugali_&_Samaki.jpg",
+    "w": 2448,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "RVRikhye",
+    "desc": "This is an image of food from"
+   }
+  ]
+ },
+ "mw1-1": {
+  "q": "Malawi food",
+  "c": []
+ },
+ "mw1-2": {
+  "q": "Malawian cuisine",
+  "c": [
+   {
+    "f": "Assorted_Malawian_food,_Blantyre.jpg",
+    "w": 1920,
+    "h": 2560,
+    "lic": "CC BY-SA 4.0",
+    "art": "Michaelphoya",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Edible_insects_in_Malawi_20210402_by_K.Bangala.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Khumbo Bangala",
+    "desc": "This is an image with the theme \"Health and Wellness in Africa\" from:"
+   },
+   {
+    "f": "Chef_cooking_fish_from_Lake_Malawi.jpg",
+    "w": 3144,
+    "h": 4192,
+    "lic": "CC BY-SA 4.0",
+    "art": "AmyAbroad",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Food_in_Malawi_-_chicken_-_green_plate_-_Jan_2018.jpg",
+    "w": 1279,
+    "h": 720,
+    "lic": "CC BY 3.0",
+    "art": "nesnad",
+    "desc": "Malawian food"
+   },
+   {
+    "f": "Nsima_-_on_a_plate_-_Malawi_-_Jan_2018_.jpg",
+    "w": 831,
+    "h": 1108,
+    "lic": "CC BY 3.0",
+    "art": "nesnad",
+    "desc": "Nsima"
+   },
+   {
+    "f": "Food_Help_Malawi_Africa.jpeg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY 2.0",
+    "art": "khym54",
+    "desc": "Children of the Nations Feeding Program near Lilongwe, Malawi"
+   },
+   {
+    "f": "Fish_and_chips,_the_Malawian_way.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 4.0",
+    "art": "Michaelphoya",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Assorted_food_from_Malawi,_Nyambadwe,_Blantyre.jpg",
+    "w": 1920,
+    "h": 2560,
+    "lic": "CC BY-SA 4.0",
+    "art": "Michaelphoya",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Malawi_-_Monkey_Bay_Aug_01_2018_02-45_PM.jpeg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY 4.0",
+    "art": "Nesnad",
+    "desc": "ナリホットソース、マラウイ湖国立公園のモンキーベイにて(Nali hot sauce, Lake Malawi Monkey Bay)"
+   },
+   {
+    "f": "Mangoes_and_Cucumbers,_Malawi.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 4.0",
+    "art": "Michaelphoya",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Friends_at_Chikondi_Malawi_eating_nsima,_ndiwo_and_masamba.jpg",
+    "w": 4284,
+    "h": 3022,
+    "lic": "CC BY-SA 2.0",
+    "art": "Lars Plougmann",
+    "desc": "Friends at Chikondi Malawi eating nsima, ndiwo and masamba."
+   },
+   {
+    "f": "Peeled_tamarind_seedpods_(Bwemba),_Blantyre_market,_Malawi.jpg",
+    "w": 1920,
+    "h": 2560,
+    "lic": "CC BY-SA 4.0",
+    "art": "Michaelphoya",
+    "desc": "This is an image of food from"
+   }
+  ]
+ },
+ "mr1-0": {
+  "q": "Mauritanian cuisine",
+  "c": []
+ },
+ "mr1-1": {
+  "q": "Mauritania food",
+  "c": []
+ },
+ "mr1-2": {
+  "q": "Mauritanian tea",
+  "c": []
  }
 }
