@@ -53,6 +53,8 @@ def search():
                     cur = pages.setdefault(pg["pageid"], pg)
                     if pg.get("imageinfo") and not cur.get("imageinfo"):
                         cur["imageinfo"] = pg["imageinfo"]
+                if not r.get("query"):
+                    print("DEBUG", query, json.dumps({k: r[k] for k in r if k != "query"}, ensure_ascii=False)[:400])
                 c = r.get("continue", {})
                 if "iicontinue" not in c:
                     break
