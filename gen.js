@@ -181,10 +181,10 @@ const R=(a,b)=>{if(!s.includes(a))throw new Error('missing: '+a.slice(0,60));s=s
  s=s.replace('<span class="sub">～52皿～</span>','<span class="sub">～全'+D.length+'皿～</span>');
 }
 
-const ttl=`${SITE}|世界の料理${D.length}皿の本格レシピと歴史を写真で紹介`;
-const dsc=`フォー、パエリア、ビリヤニ、インジェラ、モレ・ポブラーノまで。アジア・中東・ヨーロッパ・アフリカ・アメリカ大陸・オセアニアの料理${D.length}皿を、材料と分量つきの本格レシピ、作り方、歴史と背景とともに写真で紹介する料理図鑑です。`;
-const itemList={'@context':'https://schema.org','@type':'ItemList',name:`世界の料理${D.length}皿`,itemListElement:D.map((d,k)=>({'@type':'ListItem',position:k+1,name:d.n,...(BASE?{url:abs(`dishes/${d.id}.html`)}:{})}))};
-const site={'@context':'https://schema.org','@type':'WebSite',name:SITE,inLanguage:'ja',description:dsc,...(BASE?{url:abs('')}:{})};
+const ttl=`${SITE}|世界の料理の本格レシピと歴史を写真で紹介`;
+const dsc=`フォー、パエリア、ビリヤニ、インジェラ、モレ・ポブラーノまで。アジア・中東・ヨーロッパ・アフリカ・アメリカ大陸・オセアニアの料理を、材料と分量つきの本格レシピ、作り方、歴史と背景とともに写真で紹介する料理図鑑です。`;
+const itemList={'@context':'https://schema.org','@type':'ItemList',name:'世界の料理',itemListElement:D.map((d,k)=>({'@type':'ListItem',position:k+1,name:d.n,...(BASE?{url:abs(`dishes/${d.id}.html`)}:{})}))};
+const site={'@context':'https://schema.org','@type':'WebSite',name:SITE,alternateName:['Tabisuru Kitchen','tabisurukitchen.com'],inLanguage:'ja',description:dsc,...(BASE?{url:abs('')}:{})};
 R('<title>旅するキッチン</title>',`<title>${ttl}</title>
 <meta name="description" content="${dsc}">
 ${BASE?`<link rel="canonical" href="${abs('')}">`:''}
@@ -395,8 +395,8 @@ s=s.replace(/href="#list">料理一覧</g,'href="list.html">料理一覧<');
 {
 // 料理一覧だけのページ(list.html)
 let L=s.replace('<body>','<body class="listpage">');
-L=L.replace(/<title>[^<]*<\/title>/,()=>`<title>料理一覧(全${D.length}皿)|地域・国から探す世界の料理 - ${SITE}</title>`);
-L=L.replace(/<meta name="description" content="[^"]*">/,()=>`<meta name="description" content="アジア、中東、ヨーロッパ、アフリカ、アメリカ大陸、オセアニアの料理${D.length}皿を、地域と国から絞り込んで探せる一覧です。">`);
+L=L.replace(/<title>[^<]*<\/title>/,()=>`<title>料理一覧|地域・国から探す世界の料理 - ${SITE}</title>`);
+L=L.replace(/<meta name="description" content="[^"]*">/,()=>`<meta name="description" content="アジア、中東、ヨーロッパ、アフリカ、アメリカ大陸、オセアニアの料理を、地域と国から絞り込んで探せる一覧です。">`);
 L=L.replace(/<link rel="canonical" href="[^"]*">/,()=>`<link rel="canonical" href="${abs('list.html')}">`);
 L=L.replace(/<meta property="og:url" content="[^"]*">/,()=>`<meta property="og:url" content="${abs('list.html')}">`);
 L=L.replace(/href="#list"/g,'href="list.html"').replace(/href="#(area|genre|pick|rank|new|read|top)"/g,'href="index.html#$1"');
