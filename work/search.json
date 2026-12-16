@@ -1,1048 +1,232 @@
 {
- "tkha2-0": {
-  "q": "Khachapuri",
+ "traj2-0": {
+  "q": "Rajma",
   "c": [
    {
-    "f": "Khachapuri_in_Guangzhou.jpg",
-    "w": 3072,
-    "h": 4080,
+    "f": "Red_Speckled_Kidney_Beans.jpg",
+    "w": 5440,
+    "h": 3627,
     "lic": "CC BY-SA 4.0",
-    "art": "Allervous",
-    "desc": "Georgian tranditional food Khachapuri sold in Guangzhou"
+    "art": "Sanjay Acharya",
+    "desc": "Picture of Speckled Kidney Beans. This is also known as Chitra Rajma (Picturesque Kidney Beans) and is grown on the foothills of the Himalayas."
    },
    {
-    "f": "Old_Tbilisi,_Georgian_khachapuri,_Georgia.jpg",
-    "w": 4912,
-    "h": 3264,
-    "lic": "CC BY 4.0",
-    "art": "Vyacheslav Argenberg",
-    "desc": "Khachapuri, a traditional Georgian dish of cheese-filled bread. Old Tbilisi, Georgia."
-   },
-   {
-    "f": "2019-07-17_Khachapuri_(Adjaruli)_served_at_Georgian_Restaurant_in_Kyiv.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Maksym Kozlenko",
-    "desc": "Khachapuri (Adjaruli) served at Georgian Restaurant in Kyiv"
-   },
-   {
-    "f": "Khachapuri_Mingrelian.jpg",
-    "w": 4624,
-    "h": 3472,
-    "lic": "CC BY-SA 4.0",
-    "art": "Francesc Fort",
-    "desc": "Khachapuri estil Mingrelian - Batumi València"
-   },
-   {
-    "f": "Tbilisi,_Khachapuri_and_khinkali,_Georgian_traditional_food,_Georgia.jpg",
-    "w": 4912,
-    "h": 3264,
-    "lic": "CC BY 4.0",
-    "art": "Vyacheslav Argenberg",
-    "desc": "Khachapuri and khinkali. Georgian traditional food. Tbilisi, Georgia."
-   },
-   {
-    "f": "Batumi_-_Khachapuri_desfet.jpg",
-    "w": 4624,
-    "h": 3472,
-    "lic": "CC BY-SA 4.0",
-    "art": "Francesc Fort",
-    "desc": "Plat tradicional georgià"
-   },
-   {
-    "f": "Khachapuri_Mingrelià.jpg",
-    "w": 4624,
-    "h": 3472,
-    "lic": "CC BY-SA 4.0",
-    "art": "Francesc Fort",
-    "desc": "Khachapuri estil Mingrelian - Batumi València"
-   },
-   {
-    "f": "Khachapuri_estil_Mingrelian.jpg",
-    "w": 4624,
-    "h": 3472,
-    "lic": "CC BY-SA 4.0",
-    "art": "Francesc Fort",
-    "desc": "Khachapuri estil Mingrelian - Batumi València"
-   },
-   {
-    "f": "Batumi_-_Khachapuri_amb_ou.jpg",
-    "w": 4624,
-    "h": 3472,
-    "lic": "CC BY-SA 4.0",
-    "art": "Francesc Fort",
-    "desc": "Plat tradicional georgià"
-   },
-   {
-    "f": "Khachapuri_estil_Mingrelià.jpg",
-    "w": 3472,
-    "h": 4624,
-    "lic": "CC BY-SA 4.0",
-    "art": "Francesc Fort",
-    "desc": "Khachapuri estil Mingrelian - Batumi València"
-   },
-   {
-    "f": "Adjarian_Khachapuri.jpg",
-    "w": 3000,
-    "h": 3028,
-    "lic": "CC BY-SA 4.0",
-    "art": "Helen Owl",
-    "desc": "Traditional Georgian food"
-   },
-   {
-    "f": "Achma_Khachapuri_(Georgia)_in_Nueva_Andalucia,_Marbella_(48781918238).jpg",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC BY 2.0",
-    "art": "Jelger Groeneveld",
-    "desc": "Achma Khachapuri"
-   }
-  ]
- },
- "tkha2-1": {
-  "q": "Adjaruli khachapuri",
-  "c": [
-   {
-    "f": "Khachapuri_Adjaruli_with_egg_and_butter_2016.jpg",
-    "w": 3000,
-    "h": 2000,
-    "lic": "CC BY 4.0",
-    "art": "Eugene Krasnaok",
-    "desc": "Adjarian khachapuri is a traditional dish from the Adjara region of Georgia. It consists of a baked bread shaped like a boat and filled with melted cheese. Befo"
-   },
-   {
-    "f": "Adjaruli_Khachapuri_(48).jpg",
-    "w": 5616,
-    "h": 3744,
-    "lic": "CC BY-SA 2.0",
-    "art": "Fiqria Goginashvili",
-    "desc": "IMG_2853"
-   },
-   {
-    "f": "2019-07-17_Khachapuri_(Adjaruli)_served_at_Georgian_Restaurant_in_Kyiv.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Maksym Kozlenko",
-    "desc": "Khachapuri (Adjaruli) served at Georgian Restaurant in Kyiv"
-   },
-   {
-    "f": "Adjaruli_Khachapuri,_Moscow.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 2.0",
-    "art": "salvagekat",
-    "desc": "Adjaruli Khachapuri in Georgian restaurant of Moscow"
-   },
-   {
-    "f": "Adjaruli_Khachapuri,_Restaurant_Aragvi.jpg",
-    "w": 5184,
-    "h": 3456,
-    "lic": "CC BY-SA 2.0",
-    "art": "Sandra C from Canada",
-    "desc": "Aragvi 832 Sheppard Ave W, Toronto"
-   },
-   {
-    "f": "Adjaruli_Khachapuri_(1).jpg",
-    "w": 2576,
-    "h": 1932,
-    "lic": "CC BY 2.0",
-    "art": "rugbyxm",
-    "desc": "Adjaruli Khachapuri"
-   },
-   {
-    "f": "Adjaruli_khachapuri.jpg",
-    "w": 2576,
-    "h": 1932,
-    "lic": "CC BY 2.0",
-    "art": "rugbyxm",
-    "desc": "Adjaruli Khachapuri. Ingredients: Bread, butter, cheese, egg."
-   },
-   {
-    "f": "Adjaruli_Khachapuri.jpg",
-    "w": 1149,
-    "h": 970,
-    "lic": "CC BY-SA 2.5",
-    "art": "Themightyquill",
-    "desc": "Adjaruli Khachapuri, a georgian bread filled with cheese and eggs"
-   },
-   {
-    "f": "Adjaruli_IMG_20210519_183101035.jpg",
-    "w": 3072,
-    "h": 4096,
-    "lic": "CC BY 4.0",
-    "art": "Alex Lozupone",
-    "desc": "This is a \"cheese boat\" aka adjaruli khatchapuri, purchased from a Georgian restaurant in Midwood, Brooklyn."
-   },
-   {
-    "f": "Khachapuri_in_Georgia.jpg",
-    "w": 1536,
-    "h": 2048,
-    "lic": "CC BY-SA 4.0",
-    "art": "Julia Kado",
-    "desc": "khachapuri in Georgia"
-   },
-   {
-    "f": "Making_of_Adjarian_Khachapuri_(2).jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 2.0",
-    "art": "Aleksandr Zykov",
-    "desc": "Making of Adjarian Khachapuri"
-   },
-   {
-    "f": "Adjarian_khachapuri.jpg",
-    "w": 1695,
-    "h": 1501,
-    "lic": "CC BY-SA 4.0",
-    "art": "Eka Samkharadze",
-    "desc": "აჭარული ხაჭაპური"
-   }
-  ]
- },
- "tkha2-2": {
-  "q": "Sulguni",
-  "c": [
-   {
-    "f": "Discs-of-sulguni-cheese.jpg",
-    "w": 4288,
-    "h": 3216,
-    "lic": "CC BY 3.0",
-    "art": "Georgian Recipes at Georgia About",
-    "desc": "Sulguni or suluguni, Georgian cheese"
-   },
-   {
-    "f": "Sulguni_slice.JPG",
-    "w": 4896,
-    "h": 3488,
-    "lic": "CC BY-SA 3.0",
-    "art": "Jonathan Cardy",
-    "desc": "Sulguni is a Georgian cheese"
-   },
-   {
-    "f": "Sulguni_(unsmoked).JPG",
-    "w": 4896,
-    "h": 3672,
-    "lic": "CC BY-SA 3.0",
-    "art": "Jonathan Cardy",
-    "desc": "Sulguni is a Georgian cheese"
-   },
-   {
-    "f": "Sulguni_Georgian_cheese.jpg",
-    "w": 1836,
-    "h": 1734,
-    "lic": "CC BY-SA 2.0",
-    "art": "Jon Gudorf Photography",
-    "desc": "Sulguni Georgian cheese"
-   },
-   {
-    "f": "Сыр_Хинкал.jpg",
-    "w": 4309,
-    "h": 2499,
-    "lic": "CC BY-SA 4.0",
-    "art": "Pannet",
-    "desc": "Сыр \"Хинкал\": сыр сулугуни фаршированный творогом и чесноком"
-   },
-   {
-    "f": "Sulguni.jpg",
-    "w": 1000,
-    "h": 667,
-    "lic": "CC BY 2.0",
-    "art": "Leslie Seaton from Seattle, WA, USA",
-    "desc": "Here's Wikipedia's description of this Georgian cheese: \"Pickled Georgian cheese from the Samegrelo region. It has a sour, moderately salty flavor, a dimpled te"
-   },
-   {
-    "f": "Nadugi_with_mint_wrapped_in_sulguni.jpg",
-    "w": 1291,
-    "h": 943,
-    "lic": "CC BY 3.0",
-    "art": "Georgian Recipes at Georgia About",
-    "desc": "Georgian fresh cheese nadugi with mint wrapped in sulguni cheese"
-   },
-   {
-    "f": "Nadugi_wrapped_in_sulguni.JPG",
-    "w": 3936,
-    "h": 3056,
-    "lic": "CC BY-SA 3.0",
-    "art": "Jonathan Cardy",
-    "desc": "Nadugi is a Georgian milk curd cheese"
-   },
-   {
-    "f": "Копчение_сыра_Сулугуни..JPG",
-    "w": 4608,
-    "h": 3072,
-    "lic": "CC BY-SA 4.0",
-    "art": "GvozdevN",
-    "desc": "Копчение сыра Сулугуни в домашней коптильне. Село Орулу. Сванетия. Грузия."
-   },
-   {
-    "f": "SULUGUNI.jpg",
-    "w": 4288,
-    "h": 2848,
-    "lic": "CC BY-SA 4.0",
-    "art": "ALL IS PROPERTY OF NATIONWIDE DAIRY INC.",
-    "desc": "TRADITIONAL SULUGUNI CHEESE"
-   },
-   {
-    "f": "Antivirus_Shawarma_in_Moscow.jpg",
-    "w": 4495,
-    "h": 2997,
-    "lic": "CC BY-SA 3.0",
-    "art": "Stolbovsky",
-    "desc": "Маркетинговый ход в шаурмечной — антивирусная шаурма (Москва, июнь 2020, пандемия COVID-19)."
-   },
-   {
-    "f": "Гуцульський_сир_на_полонині_в_Карпатах.jpg",
-    "w": 4080,
-    "h": 3060,
-    "lic": "CC BY-SA 4.0",
-    "art": "Марися Лебідь",
-    "desc": "Сир на полонині в Карпатах (молодий і сулугуні)"
-   }
-  ]
- },
- "ttes2-0": {
-  "q": "Shimonoseki fish market",
-  "c": [
-   {
-    "f": "Karato_Fish_Market,_Shimonoseki_-_Jun_24,_2023.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 2.0",
-    "art": "bryan...",
-    "desc": "Karato Fish Market, Shimonoseki, Yamaguchi prerefecture, Japan"
-   },
-   {
-    "f": "Shimonoseki_Aquarium_and_Karato_Pier_near_Karato_Fish_Market_at_dusk.jpg",
-    "w": 3931,
-    "h": 2948,
-    "lic": "CC BY-SA 4.0",
-    "art": "そらみみ",
-    "desc": "唐戸市場付近より望む唐戸桟橋と海響館"
-   },
-   {
-    "f": "141122_Karato_Fish_Market_Shimonoseki_Yamaguchi_pref_Japan01s3.jpg",
+    "f": "Chitra_Rajma.jpg",
     "w": 6000,
     "h": 4000,
-    "lic": "CC BY 2.5",
-    "art": "663highland",
-    "desc": "Karato Fish Market in Shimonoseki, Yamaguchi prefecture, Japan."
-   },
-   {
-    "f": "View_from_2nd_floor_of_Karato_Market_(Shimonoseki_Aquarium).JPG",
-    "w": 3264,
-    "h": 2448,
     "lic": "CC BY-SA 4.0",
-    "art": "そらみみ (Soramimi)",
-    "desc": "唐戸市場の2階より望む景色(海響館・あるかぽーと方面)"
+    "art": "Sanjay Acharya",
+    "desc": "Picture of Speckled Kidney Beans. This is also known as Chitra Rajma (Picturesque Kidney Beans) and is grown on the foothills of the Himalayas."
    },
    {
-    "f": "Shimonoseki_Aquarium_and_Karato_Pier_near_Karato_Fish_Market_at_dusk_2.jpg",
-    "w": 4032,
-    "h": 3024,
+    "f": "Rajma_Chawal_Thali.jpg",
+    "w": 2592,
+    "h": 4608,
     "lic": "CC BY-SA 4.0",
-    "art": "そらみみ",
-    "desc": "唐戸市場付近より望む唐戸桟橋と海響館"
+    "art": "Medhi jyoti",
+    "desc": "Rajma Chawal with raita, banana fritters and mint chatni is an Indian Thali which is widely popular in Northern part of India."
    },
    {
-    "f": "View_from_2nd_floor_of_Karato_Market_(Shimonoseki_Port).JPG",
-    "w": 3264,
-    "h": 2448,
+    "f": "Rajma_for_sale_at_Kargil_Market,_Ladakh,2.jpg",
+    "w": 3060,
+    "h": 4080,
     "lic": "CC BY-SA 4.0",
-    "art": "そらみみ (Soramimi)",
-    "desc": "唐戸市場の2階より望む景色(あるかぽーと方面)"
+    "art": "Rajani Gairshail",
+    "desc": "This photograph shows a local variety of rajma for sale at Kargil Market in the Kargil district of Ladakh, India. This traditional variety is closely associated"
    },
    {
-    "f": "Shimonoseki_20230501_143359.jpg",
-    "w": 4608,
-    "h": 2592,
+    "f": "Rajma_for_sale_at_Kargil_Market,_Ladakh,1.jpg",
+    "w": 3060,
+    "h": 4080,
     "lic": "CC BY-SA 4.0",
-    "art": "Ka23 13",
-    "desc": "Beam string structure (BSS) used for the roof of Karato Fish Market in Shimonoseki City, Japan."
+    "art": "Rajani Gairshail",
+    "desc": "This photograph shows a local variety of rajma for sale at Kargil Market in the Kargil district of Ladakh, India. This traditional variety is closely associated"
    },
    {
-    "f": "View_from_2nd_floor_of_Karato_Market_(Kammon_Strait).JPG",
-    "w": 3264,
-    "h": 2448,
+    "f": "Rajma_Chawal_by_Rama_Bhave.jpg",
+    "w": 3348,
+    "h": 3807,
     "lic": "CC BY-SA 4.0",
-    "art": "そらみみ (Soramimi)",
-    "desc": "唐戸市場の2階より望む景色(関門海峡・外浜町防波堤灯台方面)"
+    "art": "Shreya151994",
+    "desc": "Rajma Chawal"
    },
    {
-    "f": "View_of_Karato_Market_and_Kammon_Strait_from_Kameyama_Hachiman_Shrine.JPG",
-    "w": 3264,
-    "h": 2448,
+    "f": "Rajmamasala.jpg",
+    "w": 1451,
+    "h": 1451,
     "lic": "CC BY-SA 4.0",
-    "art": "そらみみ (Soramimi)",
-    "desc": "亀山八幡宮境内より望む唐戸市場と関門海峡"
+    "art": "Monali.mishra",
+    "desc": "Indian curry"
    },
    {
-    "f": "View_from_2nd_floor_of_Karato_Market_(Kammon_Strait)_2.JPG",
-    "w": 3264,
-    "h": 2448,
+    "f": "Kidney_beans_2.jpg",
+    "w": 1522,
+    "h": 1366,
     "lic": "CC BY-SA 4.0",
-    "art": "そらみみ (Soramimi)",
-    "desc": "唐戸市場の2階より望む景色(関門海峡・彦島方面)"
+    "art": "Tiia Monto",
+    "desc": "Kidney beans."
    },
    {
-    "f": "View_from_2nd_floor_of_Karato_Market_(Kammonkyo_Bridge).JPG",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 4.0",
-    "art": "そらみみ (Soramimi)",
-    "desc": "唐戸市場の2階より望む景色(関門橋方面)"
-   },
-   {
-    "f": "View_from_2nd_floor_of_Karato_Market_(Mojiko_Retro_Area).JPG",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 4.0",
-    "art": "そらみみ (Soramimi)",
-    "desc": "唐戸市場の2階より望む景色(門司港レトロ方面)"
-   }
-  ]
- },
- "ttes2-1": {
-  "q": "Takifugu rubripes",
-  "c": [
-   {
-    "f": "Takifugu_rubripes_Kamo_aquarium2.jpg",
-    "w": 3837,
-    "h": 1454,
-    "lic": "CC BY-SA 4.0",
-    "art": "Totti",
-    "desc": "Takifugu at Kamo aquarium"
-   },
-   {
-    "f": "Takifugu_rubripes_AQUAS.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Totti",
-    "desc": "ja:トラフグ。ja:島根県立しまね海洋館飼育展示個体。"
-   },
-   {
-    "f": "Takifugu_rubripes_Kaikyokan1.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Totti",
-    "desc": "ja:トラフグ。ja:下関市立しものせき水族館飼育展示個体。"
-   },
-   {
-    "f": "Takifugu_rubripes_Kaikyokan2.jpg",
-    "w": 4032,
-    "h": 1623,
-    "lic": "CC BY-SA 4.0",
-    "art": "Totti",
-    "desc": "ja:トラフグ。ja:下関市立しものせき水族館飼育展示個体。"
-   },
-   {
-    "f": "Takifugu_rubripes_Kaikyokan.jpg",
-    "w": 3851,
-    "h": 2166,
-    "lic": "CC BY-SA 4.0",
-    "art": "Totti",
-    "desc": "トラフグ。下関市立しものせき水族館 飼育展示個体。"
-   },
-   {
-    "f": "Takifugu_rubripes_juvenile_2.jpg",
-    "w": 1917,
-    "h": 1438,
-    "lic": "CC BY-SA 4.0",
-    "art": "Totti",
-    "desc": "トラフグの幼魚。葛西臨海水族園飼育展示個体。"
-   },
-   {
-    "f": "Takifugu_rubripes_juvenile_1.jpg",
-    "w": 1767,
-    "h": 1325,
-    "lic": "CC BY-SA 4.0",
-    "art": "Totti",
-    "desc": "トラフグの幼魚。葛西臨海水族園飼育展示個体。"
-   },
-   {
-    "f": "Takifugu_rubripes_Kamo_aquarium1.jpg",
-    "w": 3860,
-    "h": 1447,
-    "lic": "CC BY-SA 4.0",
-    "art": "Totti",
-    "desc": "ja:トラフグ。ja:鶴岡市立加茂水族館飼育個体。"
-   },
-   {
-    "f": "Takifugu_rubripes_by_OpenCage.jpg",
-    "w": 2737,
-    "h": 2736,
-    "lic": "CC BY-SA 2.5",
-    "art": "",
-    "desc": ""
-   },
-   {
-    "f": "Naturalis_Biodiversity_Center_-_RMNH.ART.320-Rhinobatos_schlegelii-Lagocephalus_inermis-Sphyrna_zygaena-Takifugu_xanthopterus-Takifugu_rubripes-indet.-Yūshi_Ishizaki-_Cock_Blomhoff_Collection_-pencil_drawing-water_colour.jpg",
-    "w": 1365,
-    "h": 1920,
-    "lic": "Public domain",
-    "art": "Ishizaki Yūshi",
-    "desc": "Rhinobatos schlegelii - Lagocephalus inermis - Sphyma zygaena - Takifugu xanthopterus - Takifugu rubripes - indet."
-   },
-   {
-    "f": "Naturalis_Biodiversity_Center_-_RMNH.ART.530_-_Takifugu_rubripes_-_Yūshi_Ishizaki_-_Cock_Blomhoff_Collection_-_pencil_drawing_-_water_colour.jpg",
-    "w": 1920,
-    "h": 1440,
-    "lic": "Public domain",
-    "art": "Ishizaki Yūshi",
-    "desc": "Takifugu rubripes"
-   },
-   {
-    "f": "Japanese_pufferfish_diving_into_the_sand.jpg",
-    "w": 4608,
-    "h": 2592,
-    "lic": "CC BY-SA 4.0",
-    "art": "要塞騎士",
-    "desc": "砂に潜るトラフグ。山口県下関市の「海響館」（下関市立しものせき水族館）にて撮影。"
-   }
-  ]
- },
- "ttes2-2": {
-  "q": "Fugu sashimi",
-  "c": [
-   {
-    "f": "Thin_sliced_fugu_sashimi_plate.jpg",
-    "w": 2432,
-    "h": 4320,
-    "lic": "CC BY-SA 4.0",
-    "art": "Maria-Yamaguchi",
-    "desc": "Fugu (pufferfish) is a winter delicacy in Yamaguchi. Fugu sashimi is one of the representative dishes of Yamaguchi Prefecture's winter cuisine."
-   },
-   {
-    "f": "Fugu_sashimi_(32738795990).jpg",
-    "w": 5739,
-    "h": 3826,
+    "f": "Rajma_Red_Kidney_Bean_dish_India.jpg",
+    "w": 3618,
+    "h": 2607,
     "lic": "CC BY 2.0",
-    "art": "Raita Futo from Tokyo, Japan",
-    "desc": "フグの刺身"
+    "art": "Scott Veg",
+    "desc": "Beans and pulses are ingredients to a large number of staple dishes in India. They are vegetarian source of protein. All sorts of beans are soaked for 6-24 hour"
    },
    {
-    "f": "Fugu-no-Sashimi(Totafugu).JPG",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 3.0",
-    "art": "Qwert1234",
-    "desc": "Sashimi of Torafugu"
+    "f": "Rajma_Masala_(32081557778).jpg",
+    "w": 1395,
+    "h": 933,
+    "lic": "CC BY-SA 2.0",
+    "art": "Gaurav Nemade",
+    "desc": "Kidney beans cooked in a spicy onion tomato masala in a thick gravy with aromatic Indian spices"
    },
    {
-    "f": "Fugu_Sashi_Feb_07_2020_07-08PM.jpeg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY 4.0",
-    "art": "Nesnad",
-    "desc": "ふぐ刺し (blowfish sashimi)"
+    "f": "Kinnauri_Rajma.jpg",
+    "w": 2136,
+    "h": 4624,
+    "lic": "CC BY-SA 4.0",
+    "art": "Aniketalam",
+    "desc": "There are various varities of kidney beans (rajma) grown in Kinnaur district of HP. This is the Chhitra variety. The harvested crop is spread out to dry in the "
    },
    {
-    "f": "Shigeru_Ishiba_with_Yoshimasa_Hayashi_February_2025.jpg",
-    "w": 1967,
-    "h": 1312,
-    "lic": "CC BY 4.0",
-    "art": "Prime Minister's Office of Japan 日本国内閣総理大臣",
-    "desc": "Shigeru Ishiba enjoying fugu sashimi from Shimonoseki with Yoshimasa Hayashi in February 2025."
-   },
-   {
-    "f": "Yoshimasa_Hayashi_in_2025.jpg",
-    "w": 738,
-    "h": 720,
-    "lic": "CC BY 4.0",
-    "art": "Prime Minister's Office of Japan 日本国内閣総理大臣",
-    "desc": "Shigeru Ishiba enjoying fugu sashimi from Shimonoseki with Yoshimasa Hayashi in February 2025."
+    "f": "Kidney_bean_Fajitas.jpg",
+    "w": 3200,
+    "h": 2368,
+    "lic": "CC BY-SA 4.0",
+    "art": "Shreya13jain",
+    "desc": "popular vegetarian mexican dish"
    }
   ]
  },
- "tbun2-0": {
-  "q": "Hanoi street food",
+ "traj2-1": {
+  "q": "Rajma chawal",
   "c": [
    {
-    "f": "Street_Food_vendors_Soft_crab_Hanoi_Vietnam.jpg",
+    "f": "Rajma_Chawal_Thali.jpg",
+    "w": 2592,
+    "h": 4608,
+    "lic": "CC BY-SA 4.0",
+    "art": "Medhi jyoti",
+    "desc": "Rajma Chawal with raita, banana fritters and mint chatni is an Indian Thali which is widely popular in Northern part of India."
+   },
+   {
+    "f": "Rajma_Chawal_by_Rama_Bhave.jpg",
+    "w": 3348,
+    "h": 3807,
+    "lic": "CC BY-SA 4.0",
+    "art": "Shreya151994",
+    "desc": "Rajma Chawal"
+   },
+   {
+    "f": "Rajma_Chawal_Rajma_Rice.jpg",
+    "w": 3552,
+    "h": 2000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sayanilive",
+    "desc": "Pan India favourite, Rajma Chawal. This one is from the hilly areas of Jammu."
+   },
+   {
+    "f": "Rajma_Chawal_from_India.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Barthateslisa",
+    "desc": "Rajma Chawal(Red beans and rice) from India."
+   },
+   {
+    "f": "Rajma_Chawal_from_India(1).jpg",
+    "w": 4160,
+    "h": 3120,
+    "lic": "CC BY-SA 4.0",
+    "art": "Barthateslisa",
+    "desc": "Rajma Chawal(Red beans and rice) from India."
+   },
+   {
+    "f": "Rajma_Chawal,_from_India.jpg",
+    "w": 2326,
+    "h": 2422,
+    "lic": "CC BY-SA 4.0",
+    "art": "Barthateslisa",
+    "desc": "Rajma Chawal, Rajma served with boiled rice from India."
+   },
+   {
+    "f": "Rajma,_kidney_beans,_served_with_chawal,_rice.jpg",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY 2.0",
+    "art": "rovingI",
+    "desc": "Beans Recipe here Salad: sliced onion, tomato &amp; chopped green chili &amp; corriander leaves with salt, lime juice and chaat masala (dry mango powder)"
+   },
+   {
+    "f": "Caption_Simple,_Soulful_Kashmiri_Rajma_Chawal.jpg",
     "w": 1200,
     "h": 1600,
-    "lic": "CC BY-SA 2.0",
-    "art": "Célestine M.C. Leroy",
-    "desc": "Street Food vendor, Soft crab, Hanoi, Vietnam Photo taken by: Célestine M.C. Leroy from \"Way of the Eating\" https://wayoftheeating.wordpress.com"
+    "lic": "CC BY-SA 4.0",
+    "art": "Jrsvb",
+    "desc": "Kashmiri Rajma chawal is a traditional comfort food proving that every delicious curry doesn't require onion and garlic. Rajma is soaked overnight and slowly co"
    },
    {
-    "f": "Hanoi_Street_Food_(95655835).jpeg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY 3.0",
-    "art": "Surya Santoso",
-    "desc": "500px provided description: Hanoi Street Food [#Street ,#Vietnam ,#Hanoi]"
-   },
-   {
-    "f": "Street_food_-_Hanoi_(15657896380).jpg",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC BY 2.0",
-    "art": "Esin Üstün from Istanbul, Turkey",
-    "desc": "Street food - Hanoi"
-   },
-   {
-    "f": "Hanoi_beer_and_fried_noodles_in_Vietnam_in_a_street_food_cafe.jpg",
+    "f": "Rajma_Chawal.JPG",
     "w": 3072,
-    "h": 4096,
-    "lic": "CC BY-SA 3.0",
-    "art": "FrogsLegs71",
-    "desc": "Hanoi beer and fried noodles in Vietnam in a street food cafe"
+    "h": 2304,
+    "lic": "CC BY-SA 4.0",
+    "art": "Hartej.hundal",
+    "desc": "A dal made of kidney beans served jeera rice(preferably Baasmati variety). Its prominent in North India and the hilly tribal areas of Eastern India as well."
    },
    {
-    "f": "Street_food_preparation_in_Hanoi_(49356318418).jpg",
+    "f": "Rajma_Chawal_North_India.jpg",
     "w": 3024,
     "h": 4032,
-    "lic": "CC BY 2.0",
-    "art": "Martin Lewison from Forest Hills, NY, U.S.A.",
-    "desc": "Kitchen in Hanoi, Vietnam"
+    "lic": "CC BY-SA 4.0",
+    "art": "Vaishalichandola04",
+    "desc": "Rajma (kidney beans) and Chawal (cooked rice) with a tingling dip/chutney made out of onion and tomato is a mouth watering dish of India specifically northern I"
    },
    {
-    "f": "Street_food_preparation_in_Hanoi_(49356964137).jpg",
-    "w": 3024,
+    "f": "Rajma_Chawal.jpg",
+    "w": 1960,
     "h": 4032,
-    "lic": "CC BY 2.0",
-    "art": "Martin Lewison from Forest Hills, NY, U.S.A.",
-    "desc": "Kitchen in Hanoi, Vietnam"
-   },
-   {
-    "f": "Street_Food_-_Hanoi_-_Vietnam_(15852884012)_(cropped).jpg",
-    "w": 1949,
-    "h": 2590,
-    "lic": "CC BY 2.0",
-    "art": "Esin Üstün from Istanbul, Turkey",
-    "desc": "Street Food - Hanoi - Vietnam"
-   },
-   {
-    "f": "Street_Food_-_Hanoi_-_Vietnam_(15852884012).jpg",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC BY 2.0",
-    "art": "Esin Üstün from Istanbul, Turkey",
-    "desc": "Street Food - Hanoi - Vietnam"
-   },
-   {
-    "f": "Hanoi_Vietnam_Street-vendors-in-Hanoi-03.jpg",
-    "w": 4272,
-    "h": 2848,
-    "lic": "CC BY-SA 3.0",
-    "art": "CEphoto, Uwe Aranas",
-    "desc": "Hanoi, Vietnam: A lady with her food stall. She is selling snails."
-   },
-   {
-    "f": "Hanoi_Vietnam_Street-vendors-in-Hanoi-04.jpg",
-    "w": 4272,
-    "h": 2848,
-    "lic": "CC BY-SA 3.0",
-    "art": "CEphoto, Uwe Aranas",
-    "desc": "Hanoi, Vietnam: A lady, selling pineapple."
-   },
-   {
-    "f": "Hanoi_Food_Tour_(49370676916).jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY 2.0",
-    "art": "Martin Lewison from Forest Hills, NY, U.S.A.",
-    "desc": "Hanoi Food Tour"
-   },
-   {
-    "f": "Street_food_in_Hanoi.jpg",
-    "w": 3962,
-    "h": 2818,
-    "lic": "CC BY-SA 4.0",
-    "art": "Christophe95",
-    "desc": "Street food in Hanoi."
-   }
-  ]
- },
- "tbun2-1": {
-  "q": "Bun cha Hanoi",
-  "c": [
-   {
-    "f": "Bun_cha_Hanoi.jpg",
-    "w": 4624,
-    "h": 2604,
-    "lic": "CC BY-SA 4.0",
-    "art": "Weetjesman",
-    "desc": "Bun cha with side dishes"
-   },
-   {
-    "f": "Bun-cha-hanoi.jpg",
-    "w": 5184,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "Valentin Orange",
-    "desc": "Un plat de bún chả à Hanoï"
-   },
-   {
-    "f": "Bún_chả_with_chili_peppers_and_fresh_garlic.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kiraface",
-    "desc": "Photo showing a plate of rice noodles, a bowl of fresh chili peppers, a bowl of fresh chopped garlic, and a bowl of Bún chả at Bun Cha Ta Hanoi"
-   },
-   {
-    "f": "Bun_cha_hanoi.jpg",
-    "w": 3008,
-    "h": 2000,
-    "lic": "CC BY-SA 2.0",
-    "art": "stu_spivack",
-    "desc": "Is this a real dish or just something they made up? Is it called \"bun cha hanoi?\" It's pork sausage and pork with vermicelli"
-   },
-   {
-    "f": "Bún_chả_Vietnamese_food.jpg",
-    "w": 3008,
-    "h": 2000,
-    "lic": "CC BY 2.0",
-    "art": "stuart_spivack",
-    "desc": "bun cha hanoi Vietnamese Bún chả food"
-   },
-   {
-    "f": "Bún_chả_Thụy_Khuê.jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 4.0",
-    "art": "Viethavvh",
-    "desc": "Bún chả Thụy Khuê (Thuy Khue street, Ba Dinh district, Hanoi, Vietnam)"
-   },
-   {
-    "f": "President_Barack_Obama_with_Anthony_Bourdain_at_Bún_cha_Huong_Lien_Restaurant_in_Hanoi,_Vietnam.jpg",
-    "w": 1024,
-    "h": 682,
-    "lic": "Public domain",
-    "art": "Series: Presidential Photographs, 1/20/2009 - 1/20/2017 Collection: Records of t",
-    "desc": "President Barack Obama participates in an interview with Anthony Bourdain during dinner at Bún cha Huong Lien restaurant in Hanoi, Vietnam, May 23, 2016."
-   },
-   {
-    "f": "Tuấn_Bún_Chả_tết_2014.JPG",
-    "w": 3648,
-    "h": 2736,
-    "lic": "CC BY-SA 3.0",
-    "art": "Tuấn Bún Chả",
-    "desc": "Tuấn Bún Chả tại vườn Đào Nhật Tân 2014.4"
-   },
-   {
-    "f": "Bún_chả_gia_truyền,_2_Kim_Mã_Thượng,_Hà_Nội_001.JPG",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 4.0",
-    "art": "Phan Minh Tuấn",
-    "desc": "Hà Nội, Việt Nam."
-   },
-   {
-    "f": "Pelecanus_philippensis_map-big.jpg",
-    "w": 940,
-    "h": 840,
-    "lic": "Public domain",
-    "art": "Користувач:Shao",
-    "desc": "Pelecanus philippensis map-big.jpg: Розповсюдження сірого пелікана"
-   }
-  ]
- },
- "thop2-0": {
-  "q": "Hoppers Sri Lanka",
-  "c": [
-   {
-    "f": "Paalappam.JPG",
-    "w": 1392,
-    "h": 1152,
     "lic": "CC BY 3.0",
-    "art": "Jomesh at Malayalam Wikipedia",
-    "desc": "ഒരു കേരളീയ വിഭവമായ പാലപ്പം"
+    "art": "Ash7786",
+    "desc": "Indian food"
    },
    {
-    "f": "Appam_(hoppers)_from_Kerala,_India.jpg",
-    "w": 2592,
-    "h": 1944,
-    "lic": "CC BY-SA 3.0",
-    "art": "Ranjithsiji",
-    "desc": "Appam (hoppers) from Kerala, India"
-   },
-   {
-    "f": "Appam_by_Connie_Ma.jpg",
-    "w": 4272,
-    "h": 2848,
-    "lic": "CC BY-SA 2.0",
-    "art": "Connie Ma from United States of America",
-    "desc": "Appam in Kerala"
-   },
-   {
-    "f": "Appam_01.jpg",
-    "w": 3000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ganesh Mohan T",
-    "desc": "Appam from Kerala."
-   },
-   {
-    "f": "Appam_with_egg.jpg",
-    "w": 1490,
-    "h": 1446,
+    "f": "Rajma..JPG",
+    "w": 2816,
+    "h": 2112,
     "lic": "CC0",
-    "art": "Northwalker",
-    "desc": "Appam with egg cooked in middle"
-   },
-   {
-    "f": "Appam_-_அப்பம்.jpg",
-    "w": 1080,
-    "h": 1080,
-    "lic": "CC BY-SA 4.0",
-    "art": "VinPrasad",
-    "desc": "Appam is a thin pancake originating from southern India. It is made with fermented rice batter and coconut milk, traditionally cooked in an appachatti, a deep p"
-   },
-   {
-    "f": "Appam_and_Beef.jpg",
-    "w": 2560,
-    "h": 1920,
-    "lic": "CC BY-SA 4.0",
-    "art": "Dr. Chinchu C.",
-    "desc": "Pathiri and Beef from Kerala India"
-   },
-   {
-    "f": "Appam_(9188698747).jpg",
-    "w": 3648,
-    "h": 2736,
-    "lic": "CC BY-SA 2.0",
-    "art": "Devika",
-    "desc": "Kerala beckons. Appam is a soft, spongy, rice-flour dosa, that's thick in the centre and thins out towards the edges."
-   },
-   {
-    "f": "Appam_and_beaf.jpg",
-    "w": 2838,
-    "h": 2819,
-    "lic": "CC BY-SA 4.0",
-    "art": "Im ak 99",
-    "desc": "Kidilum restaurant"
-   },
-   {
-    "f": "Appam_nd_erachi.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Im ak 99",
-    "desc": "Kidilum Restaurant Bangalore"
-   },
-   {
-    "f": "Appam_-_Kerala.jpg",
-    "w": 1536,
-    "h": 2048,
-    "lic": "CC BY-SA 2.0",
-    "art": "Ramesh NG",
-    "desc": "appam from Kerala."
-   },
-   {
-    "f": "Appam_(Kerala_dish).jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY-SA 4.0",
-    "art": "Asif Saleh",
-    "desc": "Appam is South Indian style staple dish"
+    "art": "Miansari66",
+    "desc": "Rajma , Red Kidney Beans Curry of Narth India, Punjab,"
    }
   ]
  },
- "thop2-1": {
-  "q": "Egg hopper",
+ "traj2-2": {
+  "q": "Red kidney beans cooking",
   "c": [
    {
-    "f": "Egg_Hopper_-_The_Coconut_Island_2025-10-05.jpg",
-    "w": 8160,
-    "h": 6144,
-    "lic": "CC0",
-    "art": "Andy Li",
-    "desc": "Description of \"Hoppers\" on the menu: \"A traditional savoury all day dining bowl-shaped pancake served with traditional condiments\""
+    "f": "Red_beans_cooking_in_a_pot,_New_Orleans.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 2.0",
+    "art": "Infrogmation of New Orleans",
+    "desc": "Happy Monday - Red beans cooking in a pot, New Orleans"
    },
    {
-    "f": "Sri_Lanka-Egg_hoppers.jpg",
-    "w": 4320,
-    "h": 3240,
-    "lic": "CC BY-SA 3.0",
-    "art": "Ji-Elle",
-    "desc": "Sri Lanka : egg hoppers"
-   },
-   {
-    "f": "Egg_hoppers_sri_Lanka.jpg",
-    "w": 4160,
-    "h": 2336,
-    "lic": "CC BY-SA 3.0",
-    "art": "Z thomas",
-    "desc": "Egg hopper in Sri Lanka"
-   },
-   {
-    "f": "Grass_hopper_eggs,Hutan_Bukit_Pelindung8.jpg",
+    "f": "Scones,_red_beans,_and_kettle_on_the_range.jpg",
     "w": 5184,
     "h": 3888,
     "lic": "CC BY-SA 4.0",
-    "art": "Amsyar2428",
-    "desc": "Grass hopper eggs on leaves"
+    "art": "Infrogmation",
+    "desc": "Fresh baked chocolate-chip scones out of the oven, while Monday pot of red beans slow cooks on the back burner."
    },
    {
-    "f": "Sri_Kanka_egg_hoppers.jpg",
-    "w": 2000,
-    "h": 1500,
-    "lic": "CC BY-SA 4.0",
-    "art": "Dan arndt",
-    "desc": "බිත්තර ආප්ප"
-   },
-   {
-    "f": "Abandoned_coal_hopper_cars.jpg",
-    "w": 2848,
-    "h": 2136,
-    "lic": "CC BY-SA 2.0",
-    "art": "Peter Van den Bossche from Mechelen, Belgium",
-    "desc": "Coal hoppers are there, loaded with egg coals, but the tracks are not connected anymore to the mainline and all these cars are actually decommissioned. This pla"
-   },
-   {
-    "f": "Wildlife_biologist_Eddie_Owen_with_U.S._Fish_and_Wildlife_Service_prepares_to_insert_the_egg_into_the_cliffside_nest_at_Hopper_Mountain_National_Wildlife_Refuge_(25608004874).jpg",
-    "w": 4000,
-    "h": 2248,
-    "lic": "Public domain",
-    "art": "Pacific Southwest Region USFWS from Sacramento, US",
-    "desc": "April 2, 2016. Photo by USFWS."
-   },
-   {
-    "f": "Wildlife_biologist_Eddie_Owens_with_U.S._Fish_and_Wildlife_Service_prepares_to_insert_the_egg_into_the_cliffside_nest_at_Hopper_Mountain_National_Wildlife_Refuge_(26186858966).jpg",
-    "w": 4000,
-    "h": 2248,
-    "lic": "Public domain",
-    "art": "Pacific Southwest Region USFWS from Sacramento, US",
-    "desc": "April 2, 2016. Photo by USFWS."
-   },
-   {
-    "f": "Hoppers_at_house_of_dosas.jpg",
-    "w": 2816,
-    "h": 2112,
+    "f": "Rajma.jpg",
+    "w": 1280,
+    "h": 960,
     "lic": "CC BY 2.0",
-    "art": "Paul Joseph from vancouver, bc, canada",
-    "desc": "hoppers at house of dosas: fermented lentil flour combined with appams (don't know how to describe them), one of which includes a fried egg on top. the idea is "
-   },
-   {
-    "f": "Egg_in_incubation_(25866661580).jpg",
-    "w": 5312,
-    "h": 2988,
-    "lic": "Public domain",
-    "art": "Pacific Southwest Region USFWS from Sacramento, US",
-    "desc": "The egg that hatched at Hopper Mountain National Wildlife Refuge this April was produced as part of the captive breeding program at Los Angeles Zoo. The incubat"
-   },
-   {
-    "f": "Toms_Canyon_Condor_Inspects_Egg_(52081535745).png",
-    "w": 1083,
-    "h": 624,
-    "lic": "Public domain",
-    "art": "USFWS Pacific Southwest Region",
-    "desc": "The California Condors nesting in Toms Canyon (located in Hopper Mountain National Wildlife Refuge) are about to hatch! In this image, the adult female stands u"
-   },
-   {
-    "f": "Toms_Canyon_Condor_Inspects_Egg_(52081279839).png",
-    "w": 1199,
-    "h": 602,
-    "lic": "Public domain",
-    "art": "USFWS Pacific Southwest Region",
-    "desc": "The California Condors nesting in Toms Canyon (located in Hopper Mountain National Wildlife Refuge) are about to hatch! In this image, the adult female stands u"
-   }
-  ]
- },
- "thop2-2": {
-  "q": "Appam",
-  "c": [
-   {
-    "f": "Paalappam.JPG",
-    "w": 1392,
-    "h": 1152,
-    "lic": "CC BY 3.0",
-    "art": "Jomesh at Malayalam Wikipedia",
-    "desc": "ഒരു കേരളീയ വിഭവമായ പാലപ്പം"
-   },
-   {
-    "f": "Appam_01.jpg",
-    "w": 3000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ganesh Mohan T",
-    "desc": "Appam from Kerala."
-   },
-   {
-    "f": "Appam_(hoppers)_from_Kerala,_India.jpg",
-    "w": 2592,
-    "h": 1944,
-    "lic": "CC BY-SA 3.0",
-    "art": "Ranjithsiji",
-    "desc": "Appam (hoppers) from Kerala, India"
-   },
-   {
-    "f": "Therali_Appam-snacks-kollam-kerala-vijayanrajapuram_02.jpg",
-    "w": 4624,
-    "h": 3468,
-    "lic": "CC BY-SA 4.0",
-    "art": "Vijayanrajapuram",
-    "desc": "Therali Appam- Theraliyappam-or Kumbil Appam of Kerala"
-   },
-   {
-    "f": "Appam_and_Egg_curry.jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY-SA 4.0",
-    "art": "Dr. Chinchu C.",
-    "desc": "Appam and Egg curry (അപ്പവും മുട്ടക്കറിയും) is a popular breakfast combination in Kerala"
-   },
-   {
-    "f": "Appam_-_அப்பம்.jpg",
-    "w": 1080,
-    "h": 1080,
-    "lic": "CC BY-SA 4.0",
-    "art": "VinPrasad",
-    "desc": "Appam is a thin pancake originating from southern India. It is made with fermented rice batter and coconut milk, traditionally cooked in an appachatti, a deep p"
-   },
-   {
-    "f": "Therali_Appam-snacks-kollam-kerala-vijayanrajapuram_01.jpg",
-    "w": 4624,
-    "h": 3468,
-    "lic": "CC BY-SA 4.0",
-    "art": "Vijayanrajapuram",
-    "desc": "Therali Appam- Theraliyappam-or Kumbil Appam of Kerala"
-   },
-   {
-    "f": "Appam_curry_from_Kerala_01.jpg",
-    "w": 3000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ganesh Mohan T",
-    "desc": "Appam and curry from Kerala"
-   },
-   {
-    "f": "Therali_Appam-snacks-kollam-kerala-vijayanrajapuram_03.jpg",
-    "w": 4624,
-    "h": 3468,
-    "lic": "CC BY-SA 4.0",
-    "art": "Vijayanrajapuram",
-    "desc": "Therali Appam- Theraliyappam-or Kumbil Appam of Kerala"
-   },
-   {
-    "f": "Appam_by_Connie_Ma.jpg",
-    "w": 4272,
-    "h": 2848,
-    "lic": "CC BY-SA 2.0",
-    "art": "Connie Ma from United States of America",
-    "desc": "Appam in Kerala"
-   },
-   {
-    "f": "Appam_with_egg.jpg",
-    "w": 1490,
-    "h": 1446,
-    "lic": "CC0",
-    "art": "Northwalker",
-    "desc": "Appam with egg cooked in middle"
-   },
-   {
-    "f": "Appam_and_Beef.jpg",
-    "w": 2560,
-    "h": 1920,
-    "lic": "CC BY-SA 4.0",
-    "art": "Dr. Chinchu C.",
-    "desc": "Pathiri and Beef from Kerala India"
+    "art": "rovingI",
+    "desc": "Ingredients Uncooked red kidney beans=====================1 tea cup full (soaked overnight) Onion======================================1 (medium size) Tomato==="
    }
   ]
  }
