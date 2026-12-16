@@ -183,3 +183,6 @@ body.inner-side #gside .nv img,body.inner-side #gside .nv .ic{width:32px;height:
 body.inner-side #gside .nv small{font-size:11px;padding:1px 6px}
 body.inner-side #gside .nvg{margin-left:10px}
 body.inner-side #gside .nv.l2,body.inner-side #gside .nv.l3{font-size:13px;min-height:36px;padding-left:10px}
+.tale h3.tt,#dBg h3.tt{font-size:18px;line-height:1.45;margin:26px 0 8px;padding:2px 0 2px 12px;border-left:4px solid var(--red);color:var(--ink)}
+.tale h3.tt:first-child,#dBg h3.tt:first-child{margin-top:0}
+.tale h3.tt+p,#dBg h3.tt+p{font-weight:400;font-size:inherit}

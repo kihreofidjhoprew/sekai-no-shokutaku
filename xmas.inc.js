@@ -13,7 +13,7 @@ const SEC=[
 const by=Object.fromEntries(D.map(d=>[d.id,d]));
 for(const s of SEC)for(const id of s[3])if(!by[id])throw new Error('xmas: no dish '+id);
 const ids=SEC.flatMap(s=>s[3]);
-const line=d=>{const ss=d.bg.replace(/\n/g,'').split('。').filter(s=>s.length>=16);const t=ss.find(x=>x.includes('クリスマス'))||ss.find(x=>/イブ|待降節|聖夜/.test(x))||ss[0];return t+'。'};
+const line=d=>{const ss=d.bg.replace(/^## .+$/gm,'').replace(/\n/g,'').split('。').filter(s=>s.length>=16);const t=ss.find(x=>x.includes('クリスマス'))||ss.find(x=>/イブ|待降節|聖夜/.test(x))||ss[0];return t+'。'};
 const card=d=>`<a class="xc" href="dishes/${d.id}.html"><img src="img/${d.id}.jpg" alt="${esc(d.n)}の写真" width="600" height="600" loading="lazy"><div class="xt"><span class="xco">${flagH(d.id)}${esc(d.c)}</span><h3>${esc(d.n)}</h3><p class="xd">${esc(d.d)}</p><p class="xl">${esc(line(d))}</p><span class="xb">作り方を見る →</span></div></a>`;
 const ttl=`世界のクリスマス料理${ids.length}選|お菓子・イブの食卓・南半球のクリスマス - ${SITE}`;
 const dsc=`シュトーレン、パネットーネ、ブッシュ・ド・ノエルから、ウクライナのクティア、フィリピンのレチョン、ベネズエラのハジャカまで。世界のクリスマスの食卓に並ぶ${ids.length}皿を、作り方と背景つきで紹介します。`;
