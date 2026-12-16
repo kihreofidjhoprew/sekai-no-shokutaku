@@ -147,6 +147,7 @@ content:
             - { value: cevapi, label: "チェヴァピ(ボスニア・ヘルツェゴビナ)" }
             - { value: chivito, label: "チビート(ウルグアイ)" }
             - { value: chakalaka, label: "チャカラカ(南アフリカ)" }
+            - { value: japchae, label: "チャプチェ(韓国)" }
             - { value: chilicrab, label: "チリクラブ(シンガポール)" }
             - { value: chiliconcarne, label: "チリ・コン・カルネ(アメリカ(テキサス州))" }
             - { value: chilesennogada, label: "チレス・エン・ノガダ(メキシコ(プエブラ))" }
@@ -211,6 +212,7 @@ content:
             - { value: stroganoff, label: "ビーフストロガノフ(ロシア)" }
             - { value: pierogi, label: "ピエロギ(ポーランド)" }
             - { value: margherita, label: "ピッツァ・マルゲリータ(イタリア)" }
+            - { value: pirozhki, label: "ピロシキ(ロシア)" }
             - { value: piragi, label: "ピーラーギ(ラトビア)" }
             - { value: fattoush, label: "ファットゥーシュ(レバノン)" }
             - { value: falafel, label: "ファラフェル(エジプトほか中東各地)" }
@@ -297,6 +299,7 @@ content:
             - { value: laulau, label: "ラウラウ(アメリカ(ハワイ))" }
             - { value: raclette, label: "ラクレット(スイス)" }
             - { value: laghman, label: "ラグマン(ウズベキスタン)" }
+            - { value: lasagne, label: "ラザーニャ(ボローニャ風)(イタリア(ボローニャ))" }
             - { value: rajma, label: "ラジマ・チャワル(インド(北部))" }
             - { value: laplap, label: "ラップラップ(バヌアツ)" }
             - { value: lahmacun, label: "ラフマジュン(トルコ)" }
