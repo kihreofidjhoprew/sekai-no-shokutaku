@@ -131,7 +131,7 @@ ${jsonld(crumbs)}
 <ul class="facts"><li>${esc(d.sv)}</li><li>調理 ${esc(d.tm)}</li>${d.s||d.p?`<li class="chili">${spice(d.s)}${tox(d)}</li>`:''}<li class="pv" id="pv" data-id="${d.id}" hidden></li></ul>
 </div>
 </div>
-<section class="hist"><h2>${esc(d.n)}の歴史と背景</h2><div class="story">${H[d.id]&&HAS('hist',d.id+'.jpg')?`<figure><img src="${DU('hist/'+d.id+'.jpg')}" alt="${esc(H[d.id].cap)}" width="960" height="540" loading="lazy"><figcaption>${esc(H[d.id].cap)}</figcaption></figure>`:''}<div class="tale">${d.bg.split(/\n\n/).map((t,k)=>bgP(t)+inlFig(d.id,k+1,'../')).join('')}</div></div></section>
+<section class="hist"><h2>${esc(d.n)}の歴史と背景</h2><div class="story">${H[d.id]&&HAS('hist',d.id+'.jpg')?`<figure><img src="${DU('hist/'+d.id+'.jpg')}" alt="${esc(H[d.id].cap)}" width="960" height="540" loading="lazy"><figcaption>${esc(H[d.id].cap)}</figcaption></figure>`:''}<div class="tale">${d.bg.split(/\n\n/).map((t,k)=>/^## /.test(t)?inlFig(d.id,k+1,'../')+bgP(t):bgP(t)+inlFig(d.id,k+1,'../')).join('')}</div></div></section>
 ${d.p&&d.pw?`<aside class="toxw" role="note"><b>☠️ 毒に注意</b><p>${esc(d.pw)}</p></aside>`:''}
 <div class="cols">
 <section><h2>材料(${esc(d.sv)})</h2><table class="ing">${ingRows}</table></section>
@@ -262,7 +262,7 @@ R("$('tdBg').textContent=td.bg;","$('tdBg').textContent=td.bg.split(/\\n\\n/)[0]
 R('.steps{','#dBg p{margin:0 0 .9em;line-height:1.9}#dBg p:first-child{font-weight:700;font-size:17px}#dBg p:last-child{margin:0}\n.steps{');
 {const IN={};for(const [k,v] of Object.entries(INL))if(HAS('inl',k+'.jpg'))IN[k]=v;
 R("$('dBg').innerHTML=d.bg.split(/\\n\\n/).map(t=>'<p>'+esc(t)+'</p>').join('');","$('dBg').innerHTML=d.bg.split(/\\n\\n/).map((t,k)=>'<p>'+esc(t)+'</p>'+inF(d.id,k+1)).join('');");
-R("$('dBg').innerHTML=d.bg.split(/\\n\\n/).map((t,k)=>'<p>'+esc(t)+'</p>'+inF(d.id,k+1)).join('');","$('dBg').innerHTML=d.bg.split(/\\n\\n/).map((t,k)=>{const m=t.match(/^## (.+)\\n([\\s\\S]*)$/);return (m?'<h3 class=\"tt\">'+esc(m[1])+'</h3><p>'+esc(m[2])+'</p>':'<p>'+esc(t)+'</p>')+inF(d.id,k+1)}).join('');");
+R("$('dBg').innerHTML=d.bg.split(/\\n\\n/).map((t,k)=>'<p>'+esc(t)+'</p>'+inF(d.id,k+1)).join('');","$('dBg').innerHTML=d.bg.split(/\\n\\n/).map((t,k)=>{const m=t.match(/^## (.+)\\n([\\s\\S]*)$/);return m?inF(d.id,k+1)+'<h3 class=\"tt\">'+esc(m[1])+'</h3><p>'+esc(m[2])+'</p>':'<p>'+esc(t)+'</p>'+inF(d.id,k+1)}).join('');");
 R("const setH=","const IN={};\nconst inF=(id,k)=>{const x=IN[id+'-'+k];if(!x)return'';return'<figure class=\"hfig\"><img src=\"img/inl/'+id+'-'+k+'.jpg\" alt=\"'+esc(x.cap)+'\" loading=\"lazy\"><figcaption>'+esc(x.cap)+'</figcaption></figure>'};\nconst setH=");
 R('#dBg p{','#dBg .hfig{margin:4px 0 16px}#dBg p{');}
 R('<div class="links"><a href="#list">料理一覧</a>','<div class="links"><a href="#list">料理一覧</a><a href="glossary.html">食材・スパイス辞典</a>');
