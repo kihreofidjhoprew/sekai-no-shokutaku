@@ -1,375 +1,932 @@
 {
- "vhotc-0": {
-  "q": "Nashville hot chicken",
+ "jpA-0": {
+  "q": "Japchae",
   "c": [
    {
-    "f": "Princes_hot_chicken.jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY-SA 2.0",
-    "art": "Sean Russell from Knoxville, TN, USA",
-    "desc": "Nashville-style hot chicken with traditional accompaniments"
+    "f": "Fried_Noodles_for_making_Japchae.JPG",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ibrahim Husain Meraj",
+    "desc": "Fried Noodles for making Japchae by Afifa Afrin"
    },
    {
-    "f": "Nashville_Hot_Chicken_Drumsticks.jpg",
-    "w": 4729,
-    "h": 3180,
-    "lic": "CC BY-SA 4.0",
-    "art": "Myspiritanimalisamanatee",
-    "desc": "Nashville-style hot chicken with a double serving of Ma's Mac and cheese. Hot Chicken Takeover drumsticks served in the infamous Hot heat-level spice."
+    "f": "Fried_Ingredient_for_making_Japchae_01.JPG",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ibrahim Husain Meraj",
+    "desc": "Fried Ingredient for making Japchae by Afifa Afrin"
    },
    {
-    "f": "Hot_chicken_out_of_the_fryer_(2547763369).jpg",
-    "w": 3008,
-    "h": 2000,
-    "lic": "CC BY 2.0",
-    "art": "Southern Foodways Alliance/Amy C. Evans",
-    "desc": "A piece of hot chicken on a stick is removed from the fryer at Bolton's Spicy Chicken &amp; Fish in Nashville, Tennessee."
+    "f": "Fried_Ingredient_for_making_Japchae_02.JPG",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ibrahim Husain Meraj",
+    "desc": "Fried Ingredient for making Japchae by Afifa Afrin"
    },
    {
-    "f": "Hot_Chicken_Takeover.JPG",
-    "w": 4896,
-    "h": 3264,
-    "lic": "CC BY-SA 4.0",
-    "art": "North Market",
-    "desc": "Hot Chicken takeover has become a local sensation. What started out as a pop-up in the East Columbus neighborhood of Old Towne East is now a full service restau"
+    "f": "Fried_Ingredient_for_making_Japchae_03.JPG",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ibrahim Husain Meraj",
+    "desc": "Fried Ingredient for making Japchae by Afifa Afrin"
    },
    {
-    "f": "Boltons_Spicy_Chicken_and_Fish_truck.jpg",
-    "w": 3008,
-    "h": 2000,
-    "lic": "CC BY 2.0",
-    "art": "Photo by Amy C Evans, Southern Foodways Alliance oral historian",
-    "desc": "Bolton's Spicy Chicken &amp; Fish - Nashville, TN @ the Franklin Food &amp; Spirits Festival - Franklin, TN"
+    "f": "Homemade_Japchae.JPG",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ibrahim Husain Meraj",
+    "desc": "Homemade Japchae by Afifa Afrin"
    },
    {
-    "f": "Half-chicken_(dark_meat)_at_Hattie_B's_with_side_of_baked_beans_and_mac_&_cheese.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Gatorfan252525",
-    "desc": "Half-chicken (dark meat) at Hattie B's with side of baked beans and mac &amp; cheese"
+    "f": "Homemade_Japchae_02.JPG",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ibrahim Husain Meraj",
+    "desc": "Homemade Japchae by Afifa Afrin"
    },
    {
-    "f": "Hot_Chicken_Flavor_Ramen_after_boiling.jpg",
-    "w": 1080,
-    "h": 1440,
-    "lic": "CC BY-SA 4.0",
-    "art": "金色黎明",
-    "desc": "​煮过的火鸡面"
+    "f": "Homemade_Japchae_03.JPG",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ibrahim Husain Meraj",
+    "desc": "Homemade Japchae by Afifa Afrin"
    },
    {
-    "f": "Dave's_Hot_Chicken_Anaheim,_CA.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Gzagona",
-    "desc": "Dave's Hot Chicken location on Katella Avenue in Anaheim, California."
+    "f": "Frying_Mushroom_for_preparing_Japchae_in_Home_01.JPG",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ibrahim Husain Meraj",
+    "desc": "Frying Mushroom for preparing Japchae in Home"
    },
    {
-    "f": "Daves_Hot_Chicken_LA_Koreatown.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Gzagona",
-    "desc": "Dave's Hot Chicken location at Wilshire Boulevard &amp; Irolo Street in Koreatown, Los Angeles, CA at night. October 2022."
+    "f": "Frying_Mushroom_for_preparing_Japchae_in_Home_02.JPG",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ibrahim Husain Meraj",
+    "desc": "Frying Mushroom for preparing Japchae in Home"
    },
    {
-    "f": "Chicken_slider_combo_from_Dave's_Hot_Chicken.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Gzagona",
-    "desc": "2 slider combo from a Dave's Hot Chicken location in Koreatown, Los Angeles, CA."
+    "f": "Homemade_Japchae,_Dhaka_01.jpg",
+    "w": 4000,
+    "h": 2248,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ibrahim Husain Meraj",
+    "desc": "Homemade Japchae, Dhaka"
    },
    {
-    "f": "Nashville_starbird_hot.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "ProtoWiki10013",
-    "desc": "Chicken Sandwich at Starbird"
+    "f": "Homemade_Japchae,_Dhaka_02.jpg",
+    "w": 4000,
+    "h": 2248,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ibrahim Husain Meraj",
+    "desc": "Homemade Japchae, Dhaka"
    },
    {
-    "f": "Hangry_Joe's_Hot_Chicken_&_Wnigs,_Landsdowne_Center.jpg",
-    "w": 8160,
-    "h": 6120,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ser Amantio di Nicolao",
-    "desc": "Kingstowne, Virginia"
+    "f": "Homemade_Japchae,_Dhaka_03.jpg",
+    "w": 4000,
+    "h": 2248,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ibrahim Husain Meraj",
+    "desc": "Homemade Japchae, Dhaka"
    }
   ]
  },
- "vhotc-1": {
-  "q": "Prince's Hot Chicken",
+ "jpA-1": {
+  "q": "Gyeongbokgung",
   "c": [
    {
-    "f": "Princes_hot_chicken.jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY-SA 2.0",
-    "art": "Sean Russell from Knoxville, TN, USA",
-    "desc": "Nashville-style hot chicken with traditional accompaniments"
+    "f": "Gyeonghoeru_(Royal_Banquet_Hall)_at_Gyeongbokgung_Palace,_Seoul.jpg",
+    "w": 6425,
+    "h": 4283,
+    "lic": "CC BY-SA 4.0",
+    "art": "Frank Schulenburg",
+    "desc": "Royal Banquet Hall Gyeonghoeru (경회루) at Gyeongbokgung Palace (경복궁), Seoul"
    },
    {
-    "f": "LZ_Chinese_restaurant_in_Eugene,_Oregon.jpg",
-    "w": 2420,
-    "h": 1736,
+    "f": "Front_view_of_Jibokjae_Hall_under_blue_sky_at_Gyeongbokgung_Palace_in_Seoul.jpg",
+    "w": 6476,
+    "h": 2590,
+    "lic": "CC BY-SA 4.0",
+    "art": "Basile Morin",
+    "desc": "Front view of Jibokjae Hall under blue sky at Gyeongbokgung Palace in Seoul, South Korea."
+   },
+   {
+    "f": "Finely_painted_wooden_ceiling_of_Jibokjae_Hall_seen_from_below_at_Gyeongbokgung_Palace_in_Seoul.jpg",
+    "w": 5980,
+    "h": 3781,
+    "lic": "CC BY-SA 4.0",
+    "art": "Basile Morin",
+    "desc": "Finely painted wooden ceiling of Jibokjae Hall seen from below at Gyeongbokgung Palace in Seoul, South Korea."
+   },
+   {
+    "f": "Water_reflection_of_Hyangwonjeong_Pavilion_at_Gyeongbokgung_Palace_in_Seoul.jpg",
+    "w": 3851,
+    "h": 5777,
+    "lic": "CC BY-SA 4.0",
+    "art": "Basile Morin",
+    "desc": "Pond water reflection of Hyangwonjeong Pavilion at Gyeongbokgung Palace with blue sky, in Seoul, South Korea. This unusual hexagon-shaped structure is estimated"
+   },
+   {
+    "f": "Front_view_of_the_tower_of_Jibokjae_Hall_under_blue_sky_at_Gyeongbokgung_Palace_in_Seoul.jpg",
+    "w": 5023,
+    "h": 3951,
+    "lic": "CC BY-SA 4.0",
+    "art": "Basile Morin",
+    "desc": "Front view of the hexagonal tower of Jibokjae Hall under blue sky at Gyeongbokgung Palace in Seoul, South Korea."
+   },
+   {
+    "f": "Gyeongbok_Palace_경복궁_(3119193250).jpg",
+    "w": 3039,
+    "h": 2014,
+    "lic": "CC BY 2.0",
+    "art": "Honza Soukup from Czech Republic",
+    "desc": "Gyeongbok Palace 경복궁"
+   },
+   {
+    "f": "Visitors_inside_Gyeongbokgung_Palace.jpg",
+    "w": 2560,
+    "h": 1536,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pauloleong2002",
+    "desc": "Gyeongbokgung Palace, in South Korea, was the main royal palace of the Joseon dynasty."
+   },
+   {
+    "f": "Front_view_of_the_Imperial_Throne_Hall_Geunjeongjeon_at_Gyeongbokgung_Palace_with_blue_sky_in_Seoul.jpg",
+    "w": 6402,
+    "h": 3601,
+    "lic": "CC BY-SA 4.0",
+    "art": "Basile Morin",
+    "desc": "Front view of the Imperial Throne Hall Geunjeongjeon, at Gyeongbokgung Palace, with blue sky in Seoul, South Korea."
+   },
+   {
+    "f": "Gyeongbokgung_Mar_2025_131.jpg",
+    "w": 4080,
+    "h": 3060,
+    "lic": "CC BY-SA 4.0",
+    "art": "Epicgenius",
+    "desc": "The Gyeongbokgung palace complex in Seoul, photographed in March 2025"
+   },
+   {
+    "f": "Gyeongbokgung_Mar_2025_41.jpg",
+    "w": 4080,
+    "h": 3060,
+    "lic": "CC BY-SA 4.0",
+    "art": "Epicgenius",
+    "desc": "The Gyeongbokgung palace complex in Seoul, photographed in March 2025"
+   },
+   {
+    "f": "Gyeongbokgung_Mar_2025_84.jpg",
+    "w": 4080,
+    "h": 3060,
+    "lic": "CC BY-SA 4.0",
+    "art": "Epicgenius",
+    "desc": "The Gyeongbokgung palace complex in Seoul, photographed in March 2025"
+   },
+   {
+    "f": "Gyeongbokgung_Mar_2025_130.jpg",
+    "w": 3060,
+    "h": 4080,
+    "lic": "CC BY-SA 4.0",
+    "art": "Epicgenius",
+    "desc": "The Gyeongbokgung palace complex in Seoul, photographed in March 2025"
+   }
+  ]
+ },
+ "jpA-2": {
+  "q": "Dangmyeon",
+  "c": [
+   {
+    "f": "Dangmyeon.jpg",
+    "w": 2000,
+    "h": 1331,
+    "lic": "CC BY-SA 2.0 kr",
+    "art": "국립국어원",
+    "desc": "Dangmyeon (cellophane noodles)"
+   },
+   {
+    "f": "Korean_Sweet_Potato_Noodles.jpg",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 3.0",
+    "art": "Stilfehler",
+    "desc": "Korean noodles, made of sweet potato starch, uncooked"
+   },
+   {
+    "f": "Sweet_potato_noodles.jpg",
+    "w": 3000,
+    "h": 3000,
+    "lic": "CC BY 2.0",
+    "art": "François Nguyen",
+    "desc": "Sweet potato noodles"
+   },
+   {
+    "f": "Fish_sweet_potato_noodles_soup_in_home.jpg",
+    "w": 5184,
+    "h": 3888,
+    "lic": "CC BY-SA 4.0",
+    "art": "Peachyeung316",
+    "desc": "A Fish sweet potato noodles soup in home"
+   },
+   {
+    "f": "Instant_sweet_potato_noodles_Chengdu_Sichuan.jpg",
+    "w": 800,
+    "h": 600,
     "lic": "CC BY 2.0",
     "art": "Prince Roy",
-    "desc": "Really disappointing-at least the kung pao chicken from the lunch menu-not authentic, sweet sauce, etc-Americanized Chinese. They have hot pot on the menu and C"
+    "desc": "Nouilles de patate douce instantannées, Chengdu (Sichuan)"
    },
    {
-    "f": "Mind_of_a_Chef_Season_2_with_Sean_Brock_-_Episode_1.jpg",
-    "w": 1920,
-    "h": 1080,
-    "lic": "CC BY 2.0",
-    "art": "Breville USA",
-    "desc": "Hot Chicken at Princes in Nashville, TN is an experience I will never forget. It was the first day of filming and after Sean ate an “Extra Hot” for camera, I de"
+    "f": "Sweet_Potato_Noodle_Stir-Fried_with_Pork.jpg",
+    "w": 800,
+    "h": 600,
+    "lic": "CC BY-SA 2.0",
+    "art": "Alpha",
+    "desc": "​肉丝炒粉皮"
    },
    {
-    "f": "The_Negro's_Superstition_in_The_Sun_of_New_York_City,_New_York_on_October_1,_1899.jpg",
-    "w": 820,
-    "h": 2427,
-    "lic": "Public domain",
-    "art": "Unknown authorUnknown author",
-    "desc": "The Negro's Superstition in The Sun of New York City, New York on October 1, 1899"
+    "f": "Cooked_dangmyeon.jpg",
+    "w": 1024,
+    "h": 576,
+    "lic": "CC BY 4.0",
+    "art": "토리랑",
+    "desc": "Cooked dangmyeon (cellophane noodles)"
+   },
+   {
+    "f": "Sweet_potato_vermicelli_round_slices_(6).jpg",
+    "w": 3000,
+    "h": 3000,
+    "lic": "CC0",
+    "art": "Fumikas Sagisavas",
+    "desc": "Sweet potato vermicelli round slices"
+   },
+   {
+    "f": "A_bowl_of_Sweet_Potato_Noodles.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Peachyeung316",
+    "desc": "A bowl of Chinese Sweet Potato Noodles"
+   },
+   {
+    "f": "Canna_noodles_(Canna_edulis).JPG",
+    "w": 4592,
+    "h": 3056,
+    "lic": "CC BY-SA 3.0",
+    "art": "Michael Hermann",
+    "desc": "Transparent noodles made from canna rhizome starch. Locality: Na Ri District, North Vietnam."
+   },
+   {
+    "f": "Sweet_potato_wide_noodles.jpg",
+    "w": 3000,
+    "h": 3000,
+    "lic": "CC0",
+    "art": "Fumikas Sagisavas",
+    "desc": "Sweet potato wide noodles 🍜"
+   },
+   {
+    "f": "Sweet_potato_vermicelli_(1).jpg",
+    "w": 3000,
+    "h": 3000,
+    "lic": "CC0",
+    "art": "Fumikas Sagisavas",
+    "desc": "Sweet potato vermicelli"
    }
   ]
  },
- "vhotc-2": {
-  "q": "Hot chicken festival Nashville",
+ "jpA-3": {
+  "q": "Korean royal court cuisine",
   "c": [
    {
-    "f": "Boltons_Spicy_Chicken_and_Fish_truck.jpg",
-    "w": 3008,
-    "h": 2000,
-    "lic": "CC BY 2.0",
-    "art": "Photo by Amy C Evans, Southern Foodways Alliance oral historian",
-    "desc": "Bolton's Spicy Chicken &amp; Fish - Nashville, TN @ the Franklin Food &amp; Spirits Festival - Franklin, TN"
-   },
-   {
-    "f": "Hot_fish_with_bread_and_pickles.jpg",
-    "w": 3008,
-    "h": 2000,
-    "lic": "CC BY 2.0",
-    "art": "Southern Foodways Alliance",
-    "desc": "A hot fish sandwich from Bolton's Spicy Chicken &amp; Fish (Nashville, TN) at the Franklin Food &amp; Spirits Festival in Franklin, Tennessee. Taken May 31, 200"
-   }
-  ]
- },
- "vkabs-0": {
-  "q": "Mandi rice",
-  "c": []
- },
- "vkabs-1": {
-  "q": "Machboos",
-  "c": [
-   {
-    "f": "Kabsa.jpg",
+    "f": "Korea-Dae_Jang_Geum_Theme_Park-Surasang-02.jpg",
     "w": 1280,
     "h": 960,
-    "lic": "Public domain",
-    "art": "Basel15 at en.wikipedia",
-    "desc": "Kabsa"
-   },
-   {
-    "f": "Kabsa_ingredients.png",
-    "w": 1485,
-    "h": 1788,
-    "lic": "CC BY-SA 4.0",
-    "art": "GeoO",
-    "desc": "Kabsa ingredients. The visual was created on the basis of free images."
-   },
-   {
-    "f": "Kabsa_(6486384335).jpg",
-    "w": 4608,
-    "h": 3072,
     "lic": "CC BY 2.0",
-    "art": "Sammy Six",
-    "desc": "Kabsa"
+    "art": "travelmate2021 from 台灣（中華民國）",
+    "desc": "photo by ??????"
    },
    {
-    "f": "Kabsa_1.JPG",
-    "w": 2816,
-    "h": 2112,
-    "lic": "CC0",
-    "art": "Miansari66",
-    "desc": "Kabsa is a National Dish of Saudi Arabia"
+    "f": "Korea-Dae_Jang_Geum_Theme_Park-Royal_court_cuisine_models-01.jpg",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC BY 2.0",
+    "art": "travelmate2021 from 台灣（中華民國）",
+    "desc": "Dae Jang Geum Theme Park-Royal court cuisine models"
    },
    {
-    "f": "Kabsa_2.JPG",
-    "w": 4320,
-    "h": 3240,
+    "f": "Korean_royal_court_cuisine-Sinseollo-Casserole-02.jpg",
+    "w": 4752,
+    "h": 3168,
     "lic": "CC BY-SA 3.0",
-    "art": "Dr. Bernd Gross",
-    "desc": "Arabic chicken dishes"
+    "art": "by World to Table at Flickr",
+    "desc": "Foundation Day Celebration at Korean Ambassador's House on October 6, 2009."
    },
    {
-    "f": "Kabsa_3.JPG",
-    "w": 4320,
-    "h": 3240,
+    "f": "Korean_royal_court_cuisine-Sinseollo-Casserole-01.jpg",
+    "w": 2944,
+    "h": 2208,
     "lic": "CC BY-SA 3.0",
-    "art": "Dr. Bernd Gross",
-    "desc": "Arabic chicken dishes"
+    "art": "by World to Table at Flickr",
+    "desc": "en:Sinseollo, Korean royal casserole."
    },
    {
-    "f": "Kabsa_001.jpg",
-    "w": 4048,
-    "h": 3036,
-    "lic": "CC BY-SA 3.0",
-    "art": "Vengolis",
-    "desc": "wild tobaco"
+    "f": "Korea-Dae_Jang_Geum_Theme_Park-Surasang-01.jpg",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC BY 2.0",
+    "art": "travelmate2021 from 台灣（中華民國）",
+    "desc": "Dae Jang Geum Theme Park"
    },
    {
-    "f": "Kabsa_3.jpg",
-    "w": 3911,
-    "h": 2630,
-    "lic": "CC BY-SA 3.0",
-    "art": "Vengolis",
-    "desc": "wild tobaco"
+    "f": "Korea-Gyeongbokgung-07.jpg",
+    "w": 2496,
+    "h": 1664,
+    "lic": "CC BY 2.0",
+    "art": "by elle_rigby",
+    "desc": "Gyeongbokgung Palace, Seoul, South Korea"
    },
    {
-    "f": "Machboos.JPG",
-    "w": 2816,
-    "h": 2112,
-    "lic": "CC0",
-    "art": "Miansari66",
-    "desc": "Machboos/ Machbus / Makboos مكبوس, Dish popular in Kuwait,Bahrain ,UAE and Qatar,"
+    "f": "Korea.royal.cuisine-Sinseollo-01.jpg",
+    "w": 1600,
+    "h": 1376,
+    "lic": "CC BY-SA 2.0",
+    "art": "by adifromusa",
+    "desc": "A variety of sinseollo, Korean royal court cuisine"
    },
    {
-    "f": "كبسة_بالمكسرات.jpg",
-    "w": 3648,
-    "h": 1744,
-    "lic": "CC BY-SA 4.0",
-    "art": "منال شحادة",
-    "desc": "كبسة على الطريقة اللبنانية"
+    "f": "KOCIS_Korea_President_Park_Arirang_Concert_01_(10552588115).jpg",
+    "w": 2000,
+    "h": 1194,
+    "lic": "CC BY-SA 2.0",
+    "art": "Korea.net / Korean Culture and Information Service (Jeon Han)",
+    "desc": "Ariang-themed concert at the Nokjiwon Garden of Cheong Wa Dae President Park Geun-hye(left) and Korean royal court cuisine specialist Han Bok-ryeo look around t"
    },
    {
-    "f": "Kabseh.jpg",
-    "w": 4128,
-    "h": 2322,
-    "lic": "CC BY-SA 4.0",
-    "art": "براء",
-    "desc": "تبين الصورة طبق كبسة مع قطعة دجاج وهي من المأكولات العربية الشهيرة"
+    "f": "KOCIS_Korea_President_Park_Arirang_Concert_02_(10552588925).jpg",
+    "w": 2000,
+    "h": 1183,
+    "lic": "CC BY-SA 2.0",
+    "art": "Korea.net / Korean Culture and Information Service (Jeon Han)",
+    "desc": "Ariang-themed concert at the Nokjiwon Garden of Cheong Wa Dae President Park Geun-hye(left) and Korean royal court cuisine specialist Han Bok-ryeo look around t"
    },
    {
-    "f": "Machboos_(cropped).JPG",
-    "w": 1838,
-    "h": 1838,
-    "lic": "CC0",
-    "art": "Miansari66",
-    "desc": "Machboos/ Machbus / Makboos مكبوس, Dish popular in Kuwait,Bahrain ,UAE and Qatar,"
+    "f": "KOCIS_Korea_President_Park_Arirang_Concert_03_(10552652154).jpg",
+    "w": 2000,
+    "h": 1184,
+    "lic": "CC BY-SA 2.0",
+    "art": "Korea.net / Korean Culture and Information Service (Jeon Han)",
+    "desc": "Ariang-themed concert at the Nokjiwon Garden of Cheong Wa Dae President Park Geun-hye(left) and Korean royal court cuisine specialist Han Bok-ryeo look around t"
    }
   ]
  },
- "vadob-0": {
-  "q": "Adobo Philippines",
-  "c": [
-   {
-    "f": "Chicken_adobo.jpg",
-    "w": 3072,
-    "h": 2304,
-    "lic": "CC BY 2.0",
-    "art": "dbgg1979 on flickr",
-    "desc": "Chicken adobo."
-   },
-   {
-    "f": "Chicken_Adobo_with_Coconut_Milk.jpg",
-    "w": 1200,
-    "h": 1200,
-    "lic": "CC BY-SA 4.0",
-    "art": "Khayri R.R. Woulfe",
-    "desc": "Chicken Adobo with Coconut Milk (Adobong Manok sa Gata) Adding coconut milk to the traditional Philippine chicken adobo adds creaminess to the dish and neutrali"
-   },
-   {
-    "f": "Pork_Adobo_with_Sinangag.jpg",
-    "w": 5184,
-    "h": 3456,
-    "lic": "CC BY 2.0",
-    "art": "pulaw",
-    "desc": "Served with garlic fried rice and atsara"
-   },
-   {
-    "f": "Pork_adobo,_menudo,_and_rice_in_a_takeout_container_at_Taste_of_the_Philippines_(15869).jpg",
-    "w": 6120,
-    "h": 8160,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ser Amantio di Nicolao",
-    "desc": "Hybla Valley, Virginia"
-   },
-   {
-    "f": "Adobo_Filipino_sa_'gata'.jpg",
-    "w": 4088,
-    "h": 2298,
-    "lic": "CC BY-SA 3.0",
-    "art": "Dandy1022",
-    "desc": "Adobo Filipino with gata Chicken Adobo in Coconut Milk (Adobong Manok sa Gata) A slightly different adobo dish with coconut milk was added to the original recip"
-   },
-   {
-    "f": "Pork_Adobo_-_11618429074.jpg",
-    "w": 5184,
-    "h": 3456,
-    "lic": "CC BY 2.0",
-    "art": "pulaw",
-    "desc": "Served with garlic fried rice and atsara"
-   },
-   {
-    "f": "Pork_adobo,_menudo,_and_rice_in_a_takeout_container_at_Taste_of_the_Philippines.jpg",
-    "w": 6120,
-    "h": 8160,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ser Amantio di Nicolao",
-    "desc": "Hybla Valley, Virginia"
-   },
-   {
-    "f": "Chicken_adobo_(Philippines).jpg",
-    "w": 3053,
-    "h": 2037,
-    "lic": "CC BY 2.0",
-    "art": "Arnold Gatilao",
-    "desc": "Chicken adobo (Philippines)"
-   },
-   {
-    "f": "Chicken_adobo_(Philippines)_2.jpg",
-    "w": 3588,
-    "h": 2691,
-    "lic": "CC BY 2.0",
-    "art": "jeffreyw",
-    "desc": "Chicken adobo (Philippines)"
-   },
-   {
-    "f": "Adobong_hipon_(Shrimp_adobo,_Philippines).jpg",
-    "w": 612,
-    "h": 612,
-    "lic": "CC BY 2.0",
-    "art": "Debbie Tingzon",
-    "desc": "Adobong hipon (Shrimp adobo, Philippines)"
-   },
-   {
-    "f": "Adobong_talong_or_Eggplant_adobo_(Philippines).jpg",
-    "w": 4032,
-    "h": 2268,
-    "lic": "CC0",
-    "art": "Obsidian Soul",
-    "desc": "Adobong talong or Eggplant adobo (Philippines)"
-   },
-   {
-    "f": "Pork_adobo_2_(Philippines).jpg",
-    "w": 3053,
-    "h": 2037,
-    "lic": "CC BY 2.0",
-    "art": "Arnold Gatilao",
-    "desc": "Pork adobo"
-   }
-  ]
- },
- "vadob-1": {
-  "q": "Pork adobo",
+ "jpA-4": {
+  "q": "Japchae banchan",
   "c": []
  },
- "vnihr-0": {
-  "q": "Burns Road Karachi",
+ "prA-0": {
+  "q": "Pirozhki",
+  "c": [
+   {
+    "f": "Пирожки_03.jpg",
+    "w": 4736,
+    "h": 4753,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pannet",
+    "desc": "Пирожки"
+   },
+   {
+    "f": "Pierogi_01.jpg",
+    "w": 960,
+    "h": 1241,
+    "lic": "CC BY 4.0",
+    "art": "File:Pierogi 07-01.JPG: Piotrus File:Pierogarnia Stary Młyn9.jpg: Kinga1989 deri",
+    "desc": "Pierogi: top – boiled in water, bottom – oven-baked"
+   },
+   {
+    "f": "Pierogi,_Gniezno,_Polonia3.jpg",
+    "w": 3359,
+    "h": 2235,
+    "lic": "CC BY-SA 3.0",
+    "art": "Diego Delso",
+    "desc": "Pierogi, Gniezno, Poland"
+   },
+   {
+    "f": "Pirozhki_in_the_shape_of_flowers.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC0",
+    "art": "Roozitaa",
+    "desc": "پیراشکی به شکل گل"
+   },
+   {
+    "f": "Pierogi_02b.jpg",
+    "w": 960,
+    "h": 1140,
+    "lic": "CC BY 4.0",
+    "art": "File:Cheese, potato, and onion pierogi.jpg: Mike Peel File:Pierogarnia Stary Mły",
+    "desc": "Pierogi: top – boiled in water, bottom – oven-baked"
+   },
+   {
+    "f": "Pierogi_02a.jpg",
+    "w": 960,
+    "h": 1250,
+    "lic": "CC BY 4.0",
+    "art": "File:Cheese, potato, and onion pierogi.jpg: Mike Peel File:Pierogarnia Stary Mły",
+    "desc": "Pierogi: top – boiled in water, bottom – oven-baked"
+   },
+   {
+    "f": "Polish_pierogi_in_a_dish.jpg",
+    "w": 1278,
+    "h": 958,
+    "lic": "CC BY-SA 4.0",
+    "art": "Piotrus",
+    "desc": "Pierogi"
+   },
+   {
+    "f": "Pirozhki_made_by_Rocket_in_Sonoma_-_Sarah_Stierch.jpg",
+    "w": 720,
+    "h": 960,
+    "lic": "CC BY 4.0",
+    "art": "Missvain",
+    "desc": "Pirozhki made by Rocket in Sonoma, California"
+   },
+   {
+    "f": "Pierogi_a_València_(1).jpg",
+    "w": 4541,
+    "h": 1742,
+    "lic": "CC BY-SA 4.0",
+    "art": "Francesc Fort",
+    "desc": "Pierogi farcits de creïlla i formatge al restaurant \"U Polek\" de la ciutat de València."
+   },
+   {
+    "f": "Pierogi_a_València_(2).jpg",
+    "w": 3456,
+    "h": 4608,
+    "lic": "CC BY-SA 4.0",
+    "art": "Francesc Fort",
+    "desc": "Pierogi farcits de creïlla i formatge al restaurant \"U Polek\" de la ciutat de València."
+   },
+   {
+    "f": "Essen_russische_Speisen_02_(RaBoe).jpg",
+    "w": 800,
+    "h": 600,
+    "lic": "CC BY-SA 3.0",
+    "art": "© Ra Boe / Wikipedia",
+    "desc": "Essen"
+   },
+   {
+    "f": "Piroshki.JPG",
+    "w": 3680,
+    "h": 2592,
+    "lic": "CC BY 3.0",
+    "art": "Evilmonkey0013 at English Wikipedia",
+    "desc": "Pirozhki (plural of Pirozhok) are a traditional Russian and Ukrainian baked or fried pastry. These are made with meat, rice, onion and mushroom stuffing and yea"
+   }
+  ]
+ },
+ "prA-1": {
+  "q": "Pirozhki fried",
+  "c": [
+   {
+    "f": "Пирожки_03.jpg",
+    "w": 4736,
+    "h": 4753,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pannet",
+    "desc": "Пирожки"
+   },
+   {
+    "f": "Pirozhki_in_the_shape_of_flowers.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC0",
+    "art": "Roozitaa",
+    "desc": "پیراشکی به شکل گل"
+   },
+   {
+    "f": "Homemade_pirozhki.JPG",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 3.0",
+    "art": "Рыцарь поля",
+    "desc": "Russian home-fried pirozhki (русские пирожки домашней жарки)"
+   },
+   {
+    "f": "Piroshki.JPG",
+    "w": 3680,
+    "h": 2592,
+    "lic": "CC BY 3.0",
+    "art": "Evilmonkey0013 at English Wikipedia",
+    "desc": "Pirozhki (plural of Pirozhok) are a traditional Russian and Ukrainian baked or fried pastry. These are made with meat, rice, onion and mushroom stuffing and yea"
+   },
+   {
+    "f": "Pirozhki_made_by_Rocket_in_Sonoma_-_Sarah_Stierch.jpg",
+    "w": 720,
+    "h": 960,
+    "lic": "CC BY 4.0",
+    "art": "Missvain",
+    "desc": "Pirozhki made by Rocket in Sonoma, California"
+   },
+   {
+    "f": "Essen_russische_Speisen_02_(RaBoe).jpg",
+    "w": 800,
+    "h": 600,
+    "lic": "CC BY-SA 3.0",
+    "art": "© Ra Boe / Wikipedia",
+    "desc": "Essen"
+   },
+   {
+    "f": "Пирожки_01.jpg",
+    "w": 4596,
+    "h": 3046,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pannet",
+    "desc": "Пирожки"
+   },
+   {
+    "f": "Пирошки.jpg",
+    "w": 720,
+    "h": 960,
+    "lic": "CC BY-SA 4.0",
+    "art": "Тиверополник",
+    "desc": "Пирошки"
+   },
+   {
+    "f": "Пирожки_02.jpg",
+    "w": 4928,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pannet",
+    "desc": "Пирожки"
+   },
+   {
+    "f": "Pirozhki.jpg",
+    "w": 1494,
+    "h": 1457,
+    "lic": "CC BY-SA 3.0",
+    "art": "Miha Ulanov",
+    "desc": "Пирожки/Russian pirozhki"
+   },
+   {
+    "f": "Пиріжки_Вроцлав_2019_01.jpg",
+    "w": 4160,
+    "h": 3120,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nickispeaki",
+    "desc": "Пиріжки із капустою у Вроцлаві"
+   },
+   {
+    "f": "Essen_russische_Speisen_03_(RaBoe).jpg",
+    "w": 800,
+    "h": 600,
+    "lic": "CC BY-SA 3.0",
+    "art": "© Ra Boe / Wikipedia",
+    "desc": "Essen"
+   }
+  ]
+ },
+ "prA-2": {
+  "q": "Moscow street food kiosk",
+  "c": []
+ },
+ "prA-3": {
+  "q": "Russian bakery pirozhki",
+  "c": []
+ },
+ "lsA-0": {
+  "q": "Lasagne alla bolognese",
+  "c": [
+   {
+    "f": "Lasagna_bolognese.jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sambawamba",
+    "desc": "la lasagna bolognese composta da 7 sfoglie verdi di pasta all'uovo, ragù, besciamella e parmigiano-reggiano"
+   },
+   {
+    "f": "Lasagna_bolognese1.jpg",
+    "w": 4272,
+    "h": 2848,
+    "lic": "CC BY-SA 4.0",
+    "art": "Schellenberg",
+    "desc": "lasagna alla bolognese"
+   }
+  ]
+ },
+ "lsA-1": {
+  "q": "Lasagne verdi",
+  "c": [
+   {
+    "f": "Meaty_Lasagna_8of8_(8736299782).jpg",
+    "w": 1024,
+    "h": 658,
+    "lic": "CC BY 2.0",
+    "art": "Breville USA",
+    "desc": "Meaty Lasagna 8of8"
+   },
+   {
+    "f": "Lasagne_verdi_romagnole_2.jpg",
+    "w": 1280,
+    "h": 875,
+    "lic": "CC BY-SA 4.0",
+    "art": "GastRomagna",
+    "desc": "Portion of green lasagna"
+   },
+   {
+    "f": "Lasagne_verdi_romagnole.jpg",
+    "w": 3191,
+    "h": 2393,
+    "lic": "CC BY-SA 4.0",
+    "art": "GastRomagna",
+    "desc": "A portion of green lasagna"
+   },
+   {
+    "f": "Lasagna_Classico.jpg",
+    "w": 801,
+    "h": 615,
+    "lic": "CC BY-SA 3.0",
+    "art": "Thoseguys26",
+    "desc": "Classic Lasagna!"
+   },
+   {
+    "f": "Lasagna_-3_Lasagna_(936739921).jpg",
+    "w": 2304,
+    "h": 3072,
+    "lic": "CC BY 2.0",
+    "art": "Francis Bijl from Groningen, Netherlands",
+    "desc": "Put it in the oven for a while. And there you have it...delicious lasagna."
+   },
+   {
+    "f": "Flickr_-_cyclonebill_-_Salat_og_lasagne_med_laks,_spinat_og_kydderurtepastaplader.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 2.0",
+    "art": "cyclonebill",
+    "desc": "Lasagne verdi made of salmon and spinach, and a sallad"
+   },
+   {
+    "f": "Lasagna_(1).jpg",
+    "w": 1600,
+    "h": 1301,
+    "lic": "CC BY 2.0",
+    "art": "jeffreyw",
+    "desc": "Mmm...better the next day lasagna."
+   },
+   {
+    "f": "Lasagna_food.jpg",
+    "w": 1000,
+    "h": 750,
+    "lic": "Public domain",
+    "art": "Jon Sullivan",
+    "desc": "Image title: Lasagna food Image from Public domain images website, http://www.public-domain-image.com/full-image/food-and-drink-public-domain-images-pictures/la"
+   },
+   {
+    "f": "Lasagna_1.jpg",
+    "w": 904,
+    "h": 1007,
+    "lic": "CC BY-SA 4.0",
+    "art": "Emna Mizouni",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Lasagna_plate.jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ipuigso",
+    "desc": "More lasagna!! Yeah"
+   },
+   {
+    "f": "Lasagna_Karachi.jpg",
+    "w": 1940,
+    "h": 1552,
+    "lic": "CC0",
+    "art": "Miansari66",
+    "desc": "لزانیہ"
+   },
+   {
+    "f": "Spicy_sausage_and_spinach_lasagna,_January_2007.jpg",
+    "w": 2800,
+    "h": 1861,
+    "lic": "CC BY-SA 2.0",
+    "art": "beccapie",
+    "desc": "Spicy sausage and spinach lasagna."
+   }
+  ]
+ },
+ "lsA-2": {
+  "q": "Bologna Piazza Maggiore",
+  "c": [
+   {
+    "f": "Bologna_-_Piazza_Maggiore_from_Palazzo_Comunale.jpg",
+    "w": 6771,
+    "h": 3689,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ingo Mehling",
+    "desc": "Bologna - Piazza Maggiore from Palazzo Comunale"
+   },
+   {
+    "f": "Piazza_Maggiore_--_Bologna_--.jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "CC BY-SA 4.0",
+    "art": "Vanni Lazzari",
+    "desc": "piazza Maggiore"
+   },
+   {
+    "f": "Bologna_-_Piazza_Maggiore_-_202109271358.jpg",
+    "w": 2736,
+    "h": 3648,
+    "lic": "CC BY-SA 4.0",
+    "art": "Michelapernice",
+    "desc": "Bologna - Piazza Maggiore palazzo Re Enzo"
+   },
+   {
+    "f": "Bologna_-_Piazza_Maggiore_-_202109271356.jpg",
+    "w": 2736,
+    "h": 3648,
+    "lic": "CC BY-SA 4.0",
+    "art": "Michelapernice",
+    "desc": "Bologna - Piazza Maggiore"
+   },
+   {
+    "f": "Piazza_Maggiore_Bologna_DSCN9588.jpg",
+    "w": 4000,
+    "h": 2250,
+    "lic": "CC BY-SA 4.0",
+    "art": "Lorenzo Gaudenzi",
+    "desc": "Piazza Maggiore"
+   },
+   {
+    "f": "UdSH_Piazza_Maggiore_-_Bologna_-.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Vanni Lazzari",
+    "desc": "Piazza Maggiore"
+   },
+   {
+    "f": "FnMBK_Piazza_Maggiore_-_Bologna_-.jpg",
+    "w": 11600,
+    "h": 7733,
+    "lic": "CC BY-SA 4.0",
+    "art": "Vanni Lazzari",
+    "desc": "Piazza Maggiore"
+   },
+   {
+    "f": "Piazza_Maggiore.._Bologna.jpg",
+    "w": 3497,
+    "h": 1274,
+    "lic": "CC BY-SA 4.0",
+    "art": "Maretta Angelini",
+    "desc": "piazza Maggiore"
+   },
+   {
+    "f": "Piazza_maggiore_bologna.jpg",
+    "w": 5662,
+    "h": 3780,
+    "lic": "CC BY-SA 4.0",
+    "art": "Fiorry",
+    "desc": "piazza Maggiore"
+   },
+   {
+    "f": "Náměstí_Piazza_Maggiore_(Bologna).jpg",
+    "w": 2736,
+    "h": 1824,
+    "lic": "CC0",
+    "art": "Vlach Pavel",
+    "desc": "Piazza Maggiore Bologna"
+   },
+   {
+    "f": "Bologna_-_Piazza_Maggiore_-_2023-09-13_12-29-34_001.JPG",
+    "w": 4496,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "AnetaMalinowska",
+    "desc": "Piazza Maggiore"
+   },
+   {
+    "f": "JtNUAT_Piazza_Maggiore_-_Bologna.jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "CC BY-SA 4.0",
+    "art": "Vanni Lazzari",
+    "desc": "Piazza Maggiore"
+   }
+  ]
+ },
+ "lsA-3": {
+  "q": "Palazzo della Mercanzia Bologna",
+  "c": [
+   {
+    "f": "Bologna,_Palazzo_della_Mercanzia_(3).jpg",
+    "w": 5459,
+    "h": 3982,
+    "lic": "CC BY-SA 4.0",
+    "art": "Armin Kleiner",
+    "desc": "Bologna, Palazzo della Mercanzia at Piazza della Mercanzia"
+   },
+   {
+    "f": "Bologna,_Palazzo_della_Mercanzia_(2).jpg",
+    "w": 4808,
+    "h": 3850,
+    "lic": "CC BY-SA 4.0",
+    "art": "Armin Kleiner",
+    "desc": "Bologna, Palazzo della Mercanzia at Piazza della Mercanzia"
+   },
+   {
+    "f": "Bologna,_Palazzo_della_Mercanzia_(1).jpg",
+    "w": 3493,
+    "h": 5988,
+    "lic": "CC BY-SA 4.0",
+    "art": "Armin Kleiner",
+    "desc": "Bologna, Palazzo della Mercanzia at Via Castiglione"
+   },
+   {
+    "f": "Palazzo_della_Mercanzia,_Bologna,_2012.jpg",
+    "w": 1280,
+    "h": 857,
+    "lic": "CC BY-SA 2.0",
+    "art": "Maria Firsova",
+    "desc": "Palazzo della Mercanzia di Bologna (anche detto Loggia dei Mercanti o Palazzo del Carrobbio) e piazza della Mercanzia."
+   },
+   {
+    "f": "Palazzo_della_Mercanzia,_Bologna_(26077936243).jpg",
+    "w": 3456,
+    "h": 4608,
+    "lic": "CC BY 2.0",
+    "art": "Dimitris Kamaras from Athens, Greece",
+    "desc": "Seat of the Chamber of Commerce, Industry, Agriculture and Crafts, Palazzo della Mercanzia has governed trading and business activities of Bologna since the lat"
+   },
+   {
+    "f": "Bologna_palazzo_della_Mercanzia_xilografia.jpg",
+    "w": 1400,
+    "h": 2128,
+    "lic": "Public domain",
+    "art": "Franz Robert Richard Brendámour",
+    "desc": "Bologna: palazzo della Mercanzia o Foro dei Mercanti, prima della restaurazione (xilografia di Richard Brend'amour)."
+   },
+   {
+    "f": "Bologna,_Palazzo_della_Mercanzia_visto_dalla_Torre_degli_Asinelli.jpg",
+    "w": 3968,
+    "h": 2976,
+    "lic": "CC BY-SA 4.0",
+    "art": "Palickap",
+    "desc": "Bologna, Italy."
+   },
+   {
+    "f": "Bologna_-_Palazzo_della_Mercanzia_(43633926841).jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY 2.0",
+    "art": "Fred Romero from Paris, France",
+    "desc": "Galvani - Piazza della Mercanzia Commerce Palace. &lt;a href=\"https://www.bolognawelcome.com/en/home/discover/places/architecture-and-monuments/historical-build"
+   },
+   {
+    "f": "Bologna,_Palazzo_della_Mercanzia.jpg",
+    "w": 2976,
+    "h": 3968,
+    "lic": "CC BY-SA 4.0",
+    "art": "Palickap",
+    "desc": "Bologna, Italy."
+   },
+   {
+    "f": "\"Palazzo_della_Mercanzia\"_(1384)_at_Bologna_(28614836911).jpg",
+    "w": 3729,
+    "h": 4396,
+    "lic": "Public domain",
+    "art": "Carlo Raso from Naples, Italy",
+    "desc": "\"Palazzo della Mercanzia\" (1384) at Bologna"
+   },
+   {
+    "f": "Palazzo_della_Mercanzia_(BO)_04.jpg",
+    "w": 3968,
+    "h": 2976,
+    "lic": "CC0",
+    "art": "SIG SG 510",
+    "desc": "Palazzo della Mercanzia a Bologna"
+   },
+   {
+    "f": "Bologna,_Plzo_della_Mercanzia.jpg",
+    "w": 5204,
+    "h": 3907,
+    "lic": "CC BY-SA 4.0",
+    "art": "Armin Kleiner",
+    "desc": "Bologna, Palazzo della Mercanzia on Piazza della Mercanzia"
+   }
+  ]
+ },
+ "lsA-4": {
+  "q": "Lasagne sheets fresh pasta",
   "c": []
  }
 }
