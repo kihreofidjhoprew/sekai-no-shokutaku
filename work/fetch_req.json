@@ -1,140 +1,28 @@
 [
  {
-  "f": "Banh_Mi,_Eden_Center.jpg",
-  "out": "img/banhmi.jpg",
-  "mode": "square",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Bánh-mì_-_Phương-thảo.jpg",
-  "out": "img/hist/banhmi.jpg",
+  "f": "Dresdner_Christstollen_(Gebäck)_2H1A8810WI.jpg",
+  "out": "img/inl/stollen-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Banh_mi_-_vietnamese_bread_-_(cut_out_from_flickr5607479129).jpg",
-  "out": "img/inl/banhmi-1.jpg",
+  "f": "Großes_Dresdner_Stollenmesser_Nachbildung_2011.JPG",
+  "out": "img/inl/stollen-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Hội_An,_Ancient_Town,_2020-01_CN-06.jpg",
-  "out": "img/inl/banhmi-2.jpg",
+  "f": "Papa_Innocenzo_VIII,_di_Cristofano_dell'Altissimo,_1552-68_-FG.jpg",
+  "out": "img/inl/stollen-3.jpg",
   "mode": "wide",
   "fx": 0.5,
-  "fy": 0.5
+  "fy": 0.3
  },
  {
-  "f": "Galette_de_sarrasin_complète_bretonne.jpg",
-  "out": "img/galette.jpg",
-  "mode": "square",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "0_Crêperie_An_Diskuiz_à_Quimper.JPG",
-  "out": "img/hist/galette.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Fagopyrum_esculentum_kz14.jpg",
-  "out": "img/inl/galette-1.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Galette_complète_in_Annecy,_France_-_20130714.jpg",
-  "out": "img/inl/galette-2.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Raclette_20040817_140816.jpg",
-  "out": "img/raclette.jpg",
-  "mode": "square",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Panorama_of_Sion,_Switzerland_from_the_north-west,_with_Tourbillon_Castle_and_Valère_Basilica_(2022)_edited.jpg",
-  "out": "img/hist/raclette.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Raclette_009.jpg",
-  "out": "img/inl/raclette-1.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Raclette-Grill_mit_Zutaten.jpg",
-  "out": "img/inl/raclette-2.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Locro_argentino,_plato_tradicional.jpg",
-  "out": "img/locro.jpg",
-  "mode": "square",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Acto_del_25_de_mayo_de_2015_en_Trelew,_Argentina_25.JPG",
-  "out": "img/hist/locro.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Olla_de_locro_argentino.jpg",
-  "out": "img/inl/locro-1.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Locro_argentino,_2011.jpg",
-  "out": "img/inl/locro-2.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Fattoush.JPG",
-  "out": "img/fattoush.jpg",
-  "mode": "square",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Souk_Ayass_at_Beirut_-_1970.jpg",
-  "out": "img/hist/fattoush.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Wiki_loves_folklore_2025_in_Hamburg_17_04_28_727000.jpeg",
-  "out": "img/inl/fattoush-1.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "وجبة_مع_الاحبة.jpg",
-  "out": "img/inl/fattoush-2.jpg",
+  "f": "Dresdner_Stollen.jpg",
+  "out": "img/inl/stollen-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
