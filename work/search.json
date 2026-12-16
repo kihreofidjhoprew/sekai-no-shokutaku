@@ -1,212 +1,619 @@
 {
- "stD-0": {
-  "q": "Stollen",
+ "tbiry-0": {
+  "q": "Dum biryani pot",
   "c": [
    {
-    "f": "Stollen-Dresdner_Christstollen.jpg",
-    "w": 2560,
-    "h": 1920,
-    "lic": "Public domain",
-    "art": "Gürgi",
-    "desc": "Stollen-Dresdner Christstollen"
-   },
-   {
-    "f": "Stollen_in_the_making.jpg",
-    "w": 3456,
-    "h": 4608,
-    "lic": "CC BY-SA 4.0",
-    "art": "SWT666",
-    "desc": "Four stollen ready for the oven"
-   },
-   {
-    "f": "Stollen_im_Backofen.JPG",
-    "w": 4896,
-    "h": 3672,
-    "lic": "CC BY-SA 3.0",
-    "art": "ChristianSW",
-    "desc": "Stollen im Backofen"
-   },
-   {
-    "f": "Stollen_tradicional,_pan_dulce_alemán_de_Navidad_hecho_en_Capioví,_Misiones,_Argentina.jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 3.0",
-    "art": "Horacio Cambeiro",
-    "desc": "Vista de un Stollen tradicional (pan dulce navideño de origen alemán) elaborado de forma artesanal en la localidad de Capioví, provincia de Misiones. La pieza p"
-   },
-   {
-    "f": "Stollen_tradicional,_pan_dulce_alemán_de_Navidad_hecho_en_Capioví,_Misiones,_Argentina_(vista_superior).jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 3.0",
-    "art": "Horacio Cambeiro",
-    "desc": "Vista superior en perspectiva de un Stollen tradicional (pan dulce navideño de origen alemán) de forma rectangular alargada, elaborado de manera artesanal en la"
-   },
-   {
-    "f": "Ilmenau_Wohngebiet_Am_Stollen.JPG",
-    "w": 3370,
-    "h": 2247,
-    "lic": "CC BY-SA 3.0",
-    "art": "DIBI2010",
-    "desc": "Germany, Thuringia, Ilmenau, quarter \"Am Stollen\", view from street \"Sturmheide\" to the quarter and the tower building (Stollenhochhaus)"
-   },
-   {
-    "f": "Stollen_2015_xy1.JPG",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 4.0",
-    "art": "PeterBraun74",
-    "desc": "Altes Haus in Stollen"
-   },
-   {
-    "f": "Stollen_2015_xy2.JPG",
+    "f": "Hyderabadi_vegetarian_dum_biryani_served_in_a_black_clay_handi_pot_with_serving_spoons_in_a_restaurant_in_India.jpg",
     "w": 3000,
     "h": 4000,
     "lic": "CC BY-SA 4.0",
-    "art": "PeterBraun74",
-    "desc": "Altes Haus in Stollen"
+    "art": "Dev Jadiya",
+    "desc": "Black earthen handi pot filled with saffron-hued vegetarian dum biryani and metal serving spoons beside a plated portion and a water bottle on a restaurant tabl"
    },
    {
-    "f": "Grube_Wilhelmine_2.jpg",
+    "f": "Lucknowi_Mutton_Matka_Dum_Biriyani.jpg",
+    "w": 4624,
+    "h": 2604,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kalesh",
+    "desc": "Lucknowi style Mutton Dum Biriyani cooked in a clay pot"
+   },
+   {
+    "f": "Hyderabadi_Biryani_2.jpg",
     "w": 2048,
     "h": 1536,
     "lic": "CC BY-SA 3.0",
-    "art": "Presse03",
-    "desc": "ehem. Kupfergrube \"Wilhelmine\" in Sommerkahl bei Aschaffenburg, Deutschland - neuer Stollenmund"
+    "art": "User:Hyderabadi biryani",
+    "desc": "Hyderabadi Biryani The authentic Hyderabadi Biryani made of Kachi Akhni means Raw meet Marinated with Traditional Spices, Yoghurt, Fried Onions and Half boiled "
    },
    {
-    "f": "Uranbergwerk_Weißenstadt_2016_xy4.jpg",
-    "w": 4000,
-    "h": 3000,
+    "f": "Kalyani_Biriyani.jpg",
+    "w": 5184,
+    "h": 3003,
     "lic": "CC BY-SA 4.0",
-    "art": "PeterBraun74",
-    "desc": "Außengelände Uranbergwerk Weißenstadt"
-   },
-   {
-    "f": "Stollen_with_candied_fruits.jpg",
-    "w": 2304,
-    "h": 2304,
-    "lic": "CC BY 2.0",
-    "art": "Whitney",
-    "desc": "Stollen with candied fruits"
-   },
-   {
-    "f": "Schwimmhalle_Am_Stollen,_Ilmenau.jpg",
-    "w": 3072,
-    "h": 2304,
-    "lic": "CC BY-SA 4.0",
-    "art": "Giorno2",
-    "desc": "Naĝejo Am Stollen, Ilmenau"
+    "art": "Clickzvkd",
+    "desc": "Kalyani biryani Kalyani biryani is a typical biryani from Hyderabad.[20] Also known as the 'poor man's Hyderabadi biryani, the Kalyani biryani is always made fr"
    }
   ]
  },
- "stD-1": {
-  "q": "Christstollen",
+ "tbiry-1": {
+  "q": "Hyderabadi biryani",
   "c": [
    {
-    "f": "Stollen-Dresdner_Christstollen.jpg",
-    "w": 2560,
-    "h": 1920,
-    "lic": "Public domain",
-    "art": "Gürgi",
-    "desc": "Stollen-Dresdner Christstollen"
-   },
-   {
-    "f": "Dresdner_Stollen.jpg",
-    "w": 1900,
-    "h": 1343,
+    "f": "Chicken_Hyderabadi_Biryani.JPG",
+    "w": 4288,
+    "h": 2848,
     "lic": "CC BY-SA 4.0",
-    "art": "RalfUllrich",
-    "desc": "Dresdner Stollen im edlen Geschenkkarton mit dem Motiv (Dresden Zwinger). Unser Christstollen ist mit Bestnoten ausgezeichnet und verspricht Qualität auf höchst"
+    "art": "Dheerajk88",
+    "desc": "{Wiki Loves Food 2015"
    },
    {
-    "f": "Stollen_in_the_making.jpg",
-    "w": 3456,
-    "h": 4608,
+    "f": "Hyderabadi_egg_biryani.jpg",
+    "w": 4032,
+    "h": 3024,
     "lic": "CC BY-SA 4.0",
-    "art": "SWT666",
-    "desc": "Four stollen ready for the oven"
+    "art": "Ravi Dwivedi",
+    "desc": "Hyderabadi egg biryani served with mirchi ka salan, raita and salad. This biryani is from the famous Paradise Biryani restaurant of Hyderabad."
    },
    {
-    "f": "Kerststol_met_amandelspijs.jpg",
-    "w": 2154,
-    "h": 2448,
-    "lic": "CC BY-SA 3.0",
-    "art": "Rasbak",
-    "desc": "Kerststol met amandelspijs"
-   },
-   {
-    "f": "Stollen_im_Backofen.JPG",
-    "w": 4896,
-    "h": 3672,
-    "lic": "CC BY-SA 3.0",
-    "art": "ChristianSW",
-    "desc": "Stollen im Backofen"
-   },
-   {
-    "f": "Stollen_tradicional,_pan_dulce_alemán_de_Navidad_hecho_en_Capioví,_Misiones,_Argentina.jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 3.0",
-    "art": "Horacio Cambeiro",
-    "desc": "Vista de un Stollen tradicional (pan dulce navideño de origen alemán) elaborado de forma artesanal en la localidad de Capioví, provincia de Misiones. La pieza p"
-   },
-   {
-    "f": "Stollen_tradicional,_pan_dulce_alemán_de_Navidad_hecho_en_Capioví,_Misiones,_Argentina_(vista_superior).jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 3.0",
-    "art": "Horacio Cambeiro",
-    "desc": "Vista superior en perspectiva de un Stollen tradicional (pan dulce navideño de origen alemán) de forma rectangular alargada, elaborado de manera artesanal en la"
-   },
-   {
-    "f": "Dresdner_Mandelstollen_2_141228_AW.jpg",
-    "w": 3863,
-    "h": 2855,
-    "lic": "CC BY-SA 4.0",
-    "art": "Alice Wiegand",
-    "desc": "Dresdner Mandelstollen (Konditorei Maaß)"
-   },
-   {
-    "f": "Flüsterstollen.jpg",
-    "w": 4392,
-    "h": 2305,
-    "lic": "CC BY-SA 4.0",
-    "art": "Andreas Lippold",
-    "desc": "Ein Flüsterstollen ist ein Rosinenstollen mit besonders vielen Rosinen. Der Name ist seit über 100 Jahren in Sachsen gebräuchlich."
-   },
-   {
-    "f": "Stollen_with_candied_fruits.jpg",
-    "w": 2304,
-    "h": 2304,
+    "f": "Prawn_Biryani,_Hyderabad.jpg",
+    "w": 1021,
+    "h": 681,
     "lic": "CC BY 2.0",
-    "art": "Whitney",
-    "desc": "Stollen with candied fruits"
+    "art": "Abhinaba Basu",
+    "desc": "Prawn Biryani, Hyderabad, India"
    },
    {
-    "f": "Stollen-w.jpg",
-    "w": 3456,
-    "h": 2304,
-    "lic": "CC BY-SA 3.0",
-    "art": "Cornischong at lb.wikipedia",
-    "desc": "Stollen."
-   },
-   {
-    "f": "Dresdner_Christstollen_(Gebäck)_2H1A8810WI.jpg",
-    "w": 5295,
-    "h": 3595,
+    "f": "\"Hyderabadi_Dum_Biryani\".jpg",
+    "w": 4032,
+    "h": 2592,
     "lic": "CC BY-SA 4.0",
-    "art": "Kora27",
-    "desc": "Dresdner Christstollen (Gebäck). Weihnachtstradition aus Sachsen."
+    "art": "Mahi Tatavarty",
+    "desc": "Hyderabadi Dum Biryani, a popular type of biryani"
+   },
+   {
+    "f": "Hyderabadi_Biryani_2.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 3.0",
+    "art": "User:Hyderabadi biryani",
+    "desc": "Hyderabadi Biryani The authentic Hyderabadi Biryani made of Kachi Akhni means Raw meet Marinated with Traditional Spices, Yoghurt, Fried Onions and Half boiled "
+   },
+   {
+    "f": "Hyderabadi_biryani_(406687573).jpg",
+    "w": 959,
+    "h": 1442,
+    "lic": "CC BY-SA 2.0",
+    "art": "Karan Verma from New Delhi, India",
+    "desc": "Hyderabadi Biryani"
+   },
+   {
+    "f": "Hyderabadi_Biryani_Home_made.png",
+    "w": 610,
+    "h": 604,
+    "lic": "CC BY-SA 4.0",
+    "art": "Syed Aiyaz Uddin",
+    "desc": "Hyderabad Fish Mandi, one of the famous dish in the old city available throughout hyderabd"
+   },
+   {
+    "f": "Hyderabadi_Biryani.jpg",
+    "w": 1365,
+    "h": 2048,
+    "lic": "CC BY-SA 2.0",
+    "art": "jennn",
+    "desc": "The city of Hyderabad is known throughout India for its Biryani - rice with meat (traditionally mutton) and various spices. This was taken at Paradise; - appare"
+   },
+   {
+    "f": "Hyderabadi_Chicken_Biryani.jpg",
+    "w": 3888,
+    "h": 2592,
+    "lic": "CC BY 2.0",
+    "art": "Garrett Ziegler from New York, United States",
+    "desc": "Hyderabadi Chicken Biryani"
+   },
+   {
+    "f": "Hyderabadi_Biryani_with_Raita,_Mirchi_Ka_Salan_and_Salad.JPG",
+    "w": 4288,
+    "h": 3070,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sumit Surai",
+    "desc": "Hyderabadi Biryani with Raita, Mirchi Ka Salan and Salad at Khawab restaurant, Calcutta (Kolkata)"
+   },
+   {
+    "f": "HOME-MADE_HYDERABADI_BIRYANI_SILIGURI,WEST_BENGAL.jpg",
+    "w": 868,
+    "h": 720,
+    "lic": "CC BY-SA 4.0",
+    "art": "Moumita das21",
+    "desc": "HOME-MADE HYDERABADI BIRYANI"
+   },
+   {
+    "f": "Hyderabadi_biryani_from_Kabab_palace_restaurant_Zirani_Bangladesh.jpg",
+    "w": 3472,
+    "h": 4624,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sm faysal",
+    "desc": "Hyderabadi biryani from Kabab palace restaurant Zirani Bangladesh"
    }
   ]
  },
- "stD-2": {
-  "q": "Stollenfest Dresden",
+ "tbiry-2": {
+  "q": "Biryani handi sealed dough",
   "c": []
  },
- "stD-3": {
-  "q": "Category:Dresdner Stollenfest",
+ "tbunc-0": {
+  "q": "Bun cha Huong Lien",
+  "c": [
+   {
+    "f": "President_Barack_Obama_with_Anthony_Bourdain_at_Bún_cha_Huong_Lien_Restaurant_in_Hanoi,_Vietnam.jpg",
+    "w": 1024,
+    "h": 682,
+    "lic": "Public domain",
+    "art": "Series: Presidential Photographs, 1/20/2009 - 1/20/2017 Collection: Records of t",
+    "desc": "President Barack Obama participates in an interview with Anthony Bourdain during dinner at Bún cha Huong Lien restaurant in Hanoi, Vietnam, May 23, 2016."
+   }
+  ]
+ },
+ "tbunc-1": {
+  "q": "Nem cua be",
+  "c": [
+   {
+    "f": "Nem_cua_bể_Hà_Nội_tại_Nguyễn_Sơn,_Tân_Phú,_tháng_9_năm_2018_(3).jpg",
+    "w": 3120,
+    "h": 3371,
+    "lic": "Public domain",
+    "art": "Phương Huy (thảo luận)",
+    "desc": "Nem cua bể Hà Nội tại Nguyễn Sơn, Tân Phú, tháng 9 năm 2018"
+   },
+   {
+    "f": "Nem_cua_bể_Hà_Nội_tại_Nguyễn_Sơn,_Tân_Phú,_tháng_9_năm_2018_(2).jpg",
+    "w": 3120,
+    "h": 3283,
+    "lic": "Public domain",
+    "art": "Phương Huy (thảo luận)",
+    "desc": "Nem cua bể Hà Nội tại Nguyễn Sơn, Tân Phú, tháng 9 năm 2018"
+   },
+   {
+    "f": "Nem_cua_bể_Hà_Nội_tại_Nguyễn_Sơn,_Tân_Phú,_tháng_9_năm_2018_(1).jpg",
+    "w": 3120,
+    "h": 3502,
+    "lic": "Public domain",
+    "art": "Phương Huy (thảo luận)",
+    "desc": "Nem cua bể Hà Nội tại Nguyễn Sơn, Tân Phú, tháng 9 năm 2018"
+   },
+   {
+    "f": "Cửa_hàng_nệm_giá_kho.jpg",
+    "w": 5472,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nguyentiennemgiakho",
+    "desc": "1 chi nhánh của chuổi hệ thống bán lẻ nệm giá kho"
+   },
+   {
+    "f": "Nem_cuaHải_Phòng_(tháng_7_năm_2018)_(1).jpg",
+    "w": 3366,
+    "h": 2322,
+    "lic": "CC BY-SA 4.0",
+    "art": "Phương Huy",
+    "desc": "Cuisine of Vietnam"
+   },
+   {
+    "f": "Nem_chua_nuong.JPG",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 3.0",
+    "art": "Rungbachduong at Vietnamese Wikipedia",
+    "desc": "Grilled pork meatballs Hang Bong style, a specialty of Hanoi."
+   },
+   {
+    "f": "Lễ_hội_ẩm_thực_Cửa_Việt_th4n2023_đặc_sản_nem_đóng_gói.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Phương Huy",
+    "desc": "Culinary Festival 2023 in Quang Tri"
+   },
+   {
+    "f": "Lễ_hội_ẩm_thực_Cửa_Việt_th4n2023_đặc_sản_chả_giò_nem_rán_(3).jpg",
+    "w": 3024,
+    "h": 3655,
+    "lic": "CC BY-SA 4.0",
+    "art": "Phương Huy",
+    "desc": "Culinary Festival 2023 in Quang Tri"
+   },
+   {
+    "f": "Mẹt_nem_nướng_Nha_Trang.jpg",
+    "w": 960,
+    "h": 960,
+    "lic": "CC BY-SA 4.0",
+    "art": "Letruongan1122",
+    "desc": "1 đặc sản của Nha Trang - Nem nướng Nha Trang"
+   },
+   {
+    "f": "Lễ_hội_ẩm_thực_Cửa_Việt_th4n2023_đặc_sản_chả_giò_nem_rán_(2).jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Phương Huy",
+    "desc": "Culinary Festival 2023 in Quang Tri"
+   },
+   {
+    "f": "Nội_thất_ken_bán_nệm_cao_su_rèm_cửa_hà_phương.jpg",
+    "w": 1280,
+    "h": 600,
+    "lic": "CC BY-SA 4.0",
+    "art": "noi that ken",
+    "desc": "✅ Nội Thất Ken ✅ Nệm cao su✅ Rèm cửa Hà Phương ✅ Nệm cao su non thắng lợi✅ màn cửa ✅ Thiết kế Nội Thất✅ Các sản phẩm giá tốt nhắt ✅Bảo hành dài hạn✅Freeship Tại"
+   },
+   {
+    "f": "Lễ_hội_ẩm_thực_Cửa_Việt_th4n2023_đặc_sản_chả_giò_nem_rán_(1).jpg",
+    "w": 3024,
+    "h": 3904,
+    "lic": "CC BY-SA 4.0",
+    "art": "Phương Huy",
+    "desc": "Culinary Festival 2023 in Quang Tri"
+   }
+  ]
+ },
+ "tbunc-2": {
+  "q": "Hanoi street food plastic stools",
   "c": []
+ },
+ "tbunc-3": {
+  "q": "Hanoi sidewalk eatery",
+  "c": []
+ },
+ "trajm-0": {
+  "q": "Bhaderwah",
+  "c": [
+   {
+    "f": "Bhaderwah_Valley_2.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sumbria.vikramaditya",
+    "desc": "Bhaderwah Valley, near Bhaderwah in District Doda, J&amp;K, India during summers of 2021."
+   },
+   {
+    "f": "Bhaderwah_Valley_1.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sumbria.vikramaditya",
+    "desc": "Bhaderwah Valley, near Bhaderwah in District Doda, J&amp;K, India during summers of 2021."
+   },
+   {
+    "f": "Bhadarwah.jpg",
+    "w": 4320,
+    "h": 3240,
+    "lic": "CC BY-SA 4.0",
+    "art": "KaranKapoor1314",
+    "desc": "Bhadarwah - A town in Doda district of Jammu division in Jammu &amp; Kashmir"
+   },
+   {
+    "f": "Jai_Valley_Bhaderwah_2.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sumbria.vikramaditya",
+    "desc": "Jai Tourist Spot, Jai Valley, near Bhaderwah, District Doda, J&amp;K, India"
+   },
+   {
+    "f": "Jai_Valley_Bhaderwah_1.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sumbria.vikramaditya",
+    "desc": "Jai Tourist Spot, Jai Valley, near Bhaderwah, District Doda, J&amp;K, India"
+   },
+   {
+    "f": "Mt._Sonbain_Ashapati,_Bhaderwah.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sumbria.vikramaditya",
+    "desc": "Mt. Sonbain Ashapati, near Bhaderwah, District Doda, J&amp;K, India. The photo is clicked from Tourist spot Gurdanda located on Bhaderwah-Basohli Road. The heig"
+   },
+   {
+    "f": "NATURE_BHADERWAH.jpg",
+    "w": 1125,
+    "h": 1150,
+    "lic": "CC0",
+    "art": "Celebindiaworld",
+    "desc": "Bhaderwah unexplored paradise"
+   },
+   {
+    "f": "Bhadarwah_(crop).jpg",
+    "w": 4319,
+    "h": 1838,
+    "lic": "CC BY-SA 4.0",
+    "art": "KaranKapoor1314",
+    "desc": "Bhadarwah - A town in Doda district of Jammu division in Jammu &amp; Kashmir"
+   },
+   {
+    "f": "A_Hidden_Waterfall.jpg",
+    "w": 4000,
+    "h": 6000,
+    "lic": "CC BY-SA 3.0",
+    "art": "Rajairfanwani",
+    "desc": "A hidden Waterfall located in Donai Bhalla Bhaderwah"
+   },
+   {
+    "f": "Painting_of_Raja_Nag_Pal_II_of_Bhaderwah_with_his_queen_Rani_Kuntla_of_Kishtwar.jpg",
+    "w": 786,
+    "h": 1032,
+    "lic": "Public domain",
+    "art": "Unknown artist",
+    "desc": "Painting of Raja Nag Pal II of Bhaderwah with his queen Rani Kuntla of Kishtwar. Name spelling: Alt. spelt Bhadrawah/Bhaderwah/Bhadarwah/Bhadarkashi Raja NAG PA"
+   },
+   {
+    "f": "Jai_Ghati-_bhaderwah-jammu-jammu_and_kashmir.jpg",
+    "w": 1960,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pranav.jain25",
+    "desc": "Jai Ghati is one of the valleys in Gandoh tehsil (near Baderwah), Jammu and Kashmir, India."
+   },
+   {
+    "f": "Dutt_family’s_sacrifice_-_for_the_protection_of_religion.jpg",
+    "w": 768,
+    "h": 1024,
+    "lic": "CC BY-SA 4.0",
+    "art": "",
+    "desc": ""
+   }
+  ]
+ },
+ "trajm-1": {
+  "q": "Kidney beans soaking",
+  "c": [
+   {
+    "f": "Effects_of_water_soaking_pretreatment_on_antinutritional_metabolites_and_antioxidant_nutrient_accumulation_in_four-colored_kidney_beans_under_microwave_treatment.png",
+    "w": 3247,
+    "h": 2841,
+    "lic": "CC BY 4.0",
+    "art": "Yu, S.; Zhang, Y.; Zhang, Y.; Zhang, C.; Liu, X.; Wang, Y.; Meng, F.; Yu, L. Wat",
+    "desc": "Effects of water soaking pretreatment on antinutritional metabolites and antioxidant nutrient accumulation in four-colored kidney beans under microwave treatmen"
+   }
+  ]
+ },
+ "trajm-2": {
+  "q": "Pressure cooker India kitchen",
+  "c": []
+ },
+ "thopp-0": {
+  "q": "Hopper pan Sri Lanka",
+  "c": []
+ },
+ "thopp-1": {
+  "q": "Appam stew Kerala",
+  "c": [
+   {
+    "f": "GKN_Appam_Veg_Stew_DSC_1292.JPG",
+    "w": 1944,
+    "h": 2592,
+    "lic": "CC BY-SA 2.5 in",
+    "art": "Pranchiyettan",
+    "desc": "This media file is uploaded with Malayalam loves Wikimedia event - 3."
+   },
+   {
+    "f": "Appam_with_red_chutney-Mangalore-Karnataka-DSC002.jpg",
+    "w": 2987,
+    "h": 3632,
+    "lic": "CC BY-SA 4.0",
+    "art": "Yakshitha",
+    "desc": "Appam (also known as “palappam”) are tasty, lacy and fluffy pancakes or hoppers from the Kerala cuisine that are made from ground, fermented rice and coconut ba"
+   },
+   {
+    "f": "Aapam-Stew.jpg",
+    "w": 1688,
+    "h": 1359,
+    "lic": "CC BY-SA 4.0",
+    "art": "Triv.rao",
+    "desc": "Aapam and stew, heavenly combination of Kerala Food"
+   }
+  ]
+ },
+ "thopp-2": {
+  "q": "String hoppers",
+  "c": [
+   {
+    "f": "Idiyappam.jpg",
+    "w": 1376,
+    "h": 1032,
+    "lic": "CC BY-SA 3.0",
+    "art": "Sundar",
+    "desc": "w:Idiyappam; See also: Image:IdiyappamMaking.ogg"
+   },
+   {
+    "f": "Idiyappam_02.jpg",
+    "w": 3472,
+    "h": 4640,
+    "lic": "CC BY-SA 4.0",
+    "art": "Vis M",
+    "desc": "Idiyappam/ Noolputtu"
+   },
+   {
+    "f": "Idiyappam_in_plate_1.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 2.0",
+    "art": "Ramesh NG",
+    "desc": "Idiyappam (or string hoppers) is a culinary specialty in Tamilnadu, Kerala and Coastal areas of Karnataka(Specially in Dakshina Kannada district and Udupi Distr"
+   },
+   {
+    "f": "Idiyappam_-_Kerala.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 2.0",
+    "art": "Ramesh NG",
+    "desc": "Idiyappam (or string hoppers) is a culinary specialty in Tamilnadu, Kerala and Coastal areas of Karnataka(Specially in Dakshina Kannada district and Udupi Distr"
+   },
+   {
+    "f": "Idiyappam_with_Egg_Masala_Curry.jpg",
+    "w": 3960,
+    "h": 3060,
+    "lic": "CC BY-SA 4.0",
+    "art": "Viewfinder18",
+    "desc": "Idiyappam is a really popular dish enjoyed by all the Kerala people. It is made from rice flour. The flour is first made into a dough by mixing with hot water a"
+   },
+   {
+    "f": "Idiyappam_with_Egg_masala_curry.jpg",
+    "w": 4320,
+    "h": 3240,
+    "lic": "CC BY-SA 4.0",
+    "art": "Viewfinder18",
+    "desc": "Idiyappam is a really popular dish enjoyed by all the Kerala people. It is made from rice flour. The flour is first made into a dough by mixing with hot water a"
+   },
+   {
+    "f": "Idiyappam_aka_Noolappam_Kerala_DSC_1146.jpg",
+    "w": 5008,
+    "h": 3712,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ranjithsiji",
+    "desc": "Idiyappam aka Noolappam Kerala"
+   },
+   {
+    "f": "Idiyappam_and_curry_in_Green_leaf_plate.jpg",
+    "w": 4368,
+    "h": 2912,
+    "lic": "CC BY-SA 2.0",
+    "art": "Charles Haynes",
+    "desc": "Idiyappam and curry in Green leaf plate"
+   },
+   {
+    "f": "Idiyappam_with_Kadala(Chick_pea)_curry.jpg",
+    "w": 4208,
+    "h": 2368,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ashilkrishnan",
+    "desc": "This consists of rice flour pressed into noodle form and then steamed Usually served with Kadala(Chick pea), egg, fish or meat curry Served mainly as breakfast "
+   },
+   {
+    "f": "Wheat_Idiyappam_-_traditional_and_healthy_diet.jpg",
+    "w": 1080,
+    "h": 1080,
+    "lic": "CC BY-SA 4.0",
+    "art": "Krishmarch17",
+    "desc": "Idiyappam (Tamil: இடியாப்பம், Malayalam: ഇടിയപ്പം), also known as string hopper, nool puttu (Tamil: நூல்புட்டு, Malayalam: നൂൽപ്പുട്ട്), or noolappam ( Tamil: ந"
+   },
+   {
+    "f": "Idiyappams.jpg",
+    "w": 1536,
+    "h": 1440,
+    "lic": "Public domain",
+    "art": "Jomy Jos Pullokaran",
+    "desc": "Idiyappams from Thrissur"
+   },
+   {
+    "f": "Idiyappam(Rice_noodles_with_coconut_milk).jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Yakshitha",
+    "desc": "Idiyappam dish is prepared mostly in southern part of India. This is prepared using boiled rice where boiled rice flour is steamed turned into cylinder shaped b"
+   }
+  ]
+ },
+ "thopp-3": {
+  "q": "Toddy tapper",
+  "c": [
+   {
+    "f": "Bandji_(palm_wine)_at_the_market.jpg",
+    "w": 1594,
+    "h": 2482,
+    "lic": "CC BY-SA 4.0",
+    "art": "PGskot",
+    "desc": "Small village market, south of Burkina Faso"
+   },
+   {
+    "f": "Palm_Wine_in_Its_Traditional_Pot.jpg",
+    "w": 640,
+    "h": 640,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kwabenabaop",
+    "desc": "This is an image with the theme \"Health and Wellness in Africa\" from:"
+   },
+   {
+    "f": "Fresh_Palm_Wine.jpg",
+    "w": 858,
+    "h": 645,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bukky658",
+    "desc": "This is an image with the theme \"Health and Wellness in Africa\" from:"
+   },
+   {
+    "f": "Refreshing_palm_wine.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY 2.0",
+    "art": "Nick Hobgood Peace Corps Zaire",
+    "desc": "Drinking palm wine from a calabash. &lt;a href=\"http://maps.google.com/maps/ms?hl=en&amp;ie=UTF8&amp;msa=0&amp;msid=113991153450162689648.0004572b17bf4e382d638&"
+   },
+   {
+    "f": "Palm_Wine_Tapper_in_the_process_of_tapping_palm_wine.png",
+    "w": 1920,
+    "h": 1080,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nkwafilms",
+    "desc": "This is an image with the theme \"Africa Creates\" from: Nigeria"
+   },
+   {
+    "f": "Toddy_tapper_(India).jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 3.0",
+    "art": "Visdaviva",
+    "desc": "A person who taps toddy, who belongs to a particular caste."
+   },
+   {
+    "f": "Freshly_tapped_palm_wine_from_Barako_Kingdom_,_Rivers_state_,_Nigeria.jpg",
+    "w": 721,
+    "h": 1280,
+    "lic": "CC BY-SA 4.0",
+    "art": "Iwai-Dialax",
+    "desc": "This is an image with the theme \"Rites and Rituals\" from:"
+   },
+   {
+    "f": "Palm_wine_bottle_on_palm.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC0",
+    "art": "ordercrazy",
+    "desc": "Bottle on palm for getting palm wine in Mtangani, Kenya near Malindi town"
+   },
+   {
+    "f": "Palm_wine_in_tamilnadu.jpg",
+    "w": 1920,
+    "h": 1920,
+    "lic": "CC0",
+    "art": "DHIVAGAR VENNILA",
+    "desc": "Natural dring"
+   },
+   {
+    "f": "Palm_wine_in_a_local_jar.jpg",
+    "w": 3024,
+    "h": 3269,
+    "lic": "CC BY 4.0",
+    "art": "Iwai-Dialax",
+    "desc": "Palm wine in a jar"
+   },
+   {
+    "f": "Palm_wine_for_sale.jpg",
+    "w": 1920,
+    "h": 2560,
+    "lic": "CC BY-SA 4.0",
+    "art": "Lord Ajax 001",
+    "desc": "Picture of palm wine for sale"
+   },
+   {
+    "f": "Palm_wine_and_the_seller.jpg",
+    "w": 1920,
+    "h": 2560,
+    "lic": "CC BY-SA 4.0",
+    "art": "Lord Ajax 001",
+    "desc": "Picture of palm wine and the seller"
+   }
+  ]
  }
 }
