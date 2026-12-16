@@ -187,3 +187,5 @@ body.inner-side #gside .nv.l2,body.inner-side #gside .nv.l3{font-size:13px;min-h
 .tale h3.tt:first-child,#dBg h3.tt:first-child{margin-top:0}
 .tale h3.tt+p,#dBg h3.tt+p{font-weight:400;font-size:inherit}
 .tale .inl+h3.tt{margin-top:0}
+.tale h3.tt+.inl,#dBg h3.tt+.hfig{margin-top:10px}
+.tale .inl+p{margin-top:0}
