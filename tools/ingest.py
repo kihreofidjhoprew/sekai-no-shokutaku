@@ -41,7 +41,12 @@ for fp in files:
     elif x['sb'] not in SUBS[x['r']]:E.append(f"sbは {SUBS[x['r']]} のどれか")
     if not x['g'] or any(g not in GEN for g in x['g']):E.append(f'gは {GEN} から1つ以上')
     if x['s'] not in (0,1,2,3):E.append('sは0〜3')
-    if len(x['bg'].split('\n\n'))!=3:E.append('bgは空行区切りで3段落')
+    P=x['bg'].split('\n\n');T=all(re.match(r'^## .+\n.+',q,re.S) for q in P)
+    if T and len(P)!=4:E.append('見出しつきのbgは「## 見出し」で始まる4段落')
+    if not T and (len(P)!=3 or any(q.startswith('## ') for q in P)):E.append('bgは「## 見出し」つき4段落(新形式)か、見出しなし3段落')
+    NI=4 if T else 2
+    for k in range(3,NI+1):
+        if not isinstance(x.get(f'inl{k}'),dict):E.append(f'見出しつき4段落には inl{k} の写真が必要')
     if len(x['h'])<4:E.append('作り方hは4手順以上')
     if not any(isinstance(r,list) and len(r)==2 for r in x['ing']):E.append('ingに[材料名,分量]がない')
     for c,n in x['flags']:
@@ -50,16 +55,16 @@ for fp in files:
         cr=x.get('flagcred',{}).get(c)
         if cr and not cr.get('own'):E+=cred_ok(cr,f'flagcred.{c}')
     E+=cred_ok(x['photo'],'photo')
-    for k in ('hist','inl1','inl2'):
+    for k in ['hist']+[f'inl{n}' for n in range(1,NI+1) if isinstance(x.get(f'inl{n}'),dict)]:
         E+=cred_ok(x[k],k)
         if not isinstance(x[k].get('cap'),str) or not x[k]['cap']:E.append(f'{k}: cap(写真の説明)がない')
-    for p,s in [(f'img/{i}.jpg',(600,600)),(f'img/hist/{i}.jpg',(960,540)),(f'img/inl/{i}-1.jpg',(960,540)),(f'img/inl/{i}-2.jpg',(960,540))]:
+    for p,s in [(f'img/{i}.jpg',(600,600)),(f'img/hist/{i}.jpg',(960,540))]+[(f'img/inl/{i}-{n}.jpg',(960,540)) for n in range(1,NI+1)]:
         m=img_ok(p,s)
         if m:E.append(m)
-    used=[x[k]['f'] for k in ('photo','hist','inl1','inl2')]
+    used=[x[k]['f'] for k in ['photo','hist']+[f'inl{n}' for n in range(1,NI+1)] if isinstance(x.get(k),dict)]
     if x.get('x') and len(x['x'])>100:E.append('Xの投稿文 x は100字以内')
     if x.get('p') and not (isinstance(x.get('pw'),str) and len(x['pw'])>=30):E.append('毒のある料理(p)には注意書き pw(30字以上)が必要')
-    if len(set(used))<4:E.append('同じ写真を2回使っている')
+    if len(set(used))<len(used):E.append('同じ写真を2回使っている')
     if E:errs+=[f'{fp}: '+e for e in E];continue
     ids.add(i);names.add(x['n']);new.append(x)
 if errs:
@@ -75,10 +80,11 @@ for x in new:
     data['D'].append(d)
     data['CR'].append({'id':i,**{k:x['photo'][k] for k in ('f','lic','art')}})
     H[i]={k:x['hist'][k] for k in ('cap','f','lic','art')}
-    I[f'{i}-1']={k:x['inl1'][k] for k in ('cap','f','lic','art')};I[f'{i}-2']={k:x['inl2'][k] for k in ('cap','f','lic','art')}
+    for n in range(1,5):
+        if isinstance(x.get(f'inl{n}'),dict):I[f'{i}-{n}']={k:x[f'inl{n}'][k] for k in ('cap','f','lic','art')}
     F[i]=x['flags']
     for c,cr in x.get('flagcred',{}).items():FC[c]=cr
-    for p in [f'{i}.jpg',f'hist/{i}.jpg',f'inl/{i}-1.jpg',f'inl/{i}-2.jpg']+[f'flags/{c}.png' for c,_ in x['flags']]:MAN.add(p)
+    for p in [f'{i}.jpg',f'hist/{i}.jpg']+[f'inl/{i}-{n}.jpg' for n in range(1,5) if isinstance(x.get(f'inl{n}'),dict)]+[f'flags/{c}.png' for c,_ in x['flags']]:MAN.add(p)
 json.dump(data,open('data.json','w'),ensure_ascii=False);json.dump(H,open('hist.json','w'),ensure_ascii=False);json.dump(I,open('inl.json','w'),ensure_ascii=False)
 json.dump(F,open('flags2.json','w'),ensure_ascii=False);json.dump(FC,open('flagcred.json','w'),ensure_ascii=False);json.dump(sorted(MAN),open('imgs.json','w'))
 json.dump([x['id'] for x in new],open('last-added.json','w'))
