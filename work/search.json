@@ -1,559 +1,892 @@
 {
- "ubris-0": {
-  "q": "Franklin Barbecue",
+ "ukisr-0": {
+  "q": "Sorghum field Sudan",
   "c": [
    {
-    "f": "Franklin_Barbecue_-_Austin.jpg",
-    "w": 4318,
-    "h": 2478,
-    "lic": "CC BY 2.0",
-    "art": "Carlos Pacheco from Toronto, Canada",
-    "desc": "Crazy lineups at Frankin's BBQ in Austin"
-   },
-   {
-    "f": "Franklin_Barbecue_Austin_About_to_Open.jpg",
-    "w": 3200,
-    "h": 1800,
+    "f": "الموسم_الزراعي_في_ولاية_النيل_الابيض_خريف_2024_محصول_الذرة_13.jpg",
+    "w": 3000,
+    "h": 2000,
     "lic": "CC BY 4.0",
-    "art": "Larry D. Moore",
-    "desc": "Franklin Barbecue on 11th Street in Austin, Texas, United States about to open for lunch. The line is always like this."
+    "art": "RamboSD",
+    "desc": "الموسم الزراعي في ولاية النيل الابيض خريف 2024 محصول الذرة في احدى قرى مدينة عسلاية"
    },
    {
-    "f": "Aaron_Franklin_2019_Texas_Book_Festival.jpg",
-    "w": 1208,
-    "h": 1813,
+    "f": "Khartoum,_Sudan_ESA350422.jpg",
+    "w": 1920,
+    "h": 1920,
+    "lic": "CC BY-SA 3.0 igo",
+    "art": "European Space Agency",
+    "desc": "This false-colour image of south Khartoum in Sudan was one of the first from Sentinel-2A on 28 June, five days after it arrived in orbit. The scene lies just so"
+   },
+   {
+    "f": "Khartoum,_Sudan_ESA350422.tiff",
+    "w": 5118,
+    "h": 5118,
+    "lic": "CC BY-SA 3.0 igo",
+    "art": "European Space Agency",
+    "desc": "This false-colour image of south Khartoum in Sudan was one of the first from Sentinel-2A on 28 June, five days after it arrived in orbit. The scene lies just so"
+   },
+   {
+    "f": "Photograph_of_Sudan_Grass_-_NARA_-_2128702.jpg",
+    "w": 1142,
+    "h": 876,
+    "lic": "Public domain",
+    "art": "Unknown authorUnknown author or not provided",
+    "desc": "Scope and content: Original caption: Sundan grass in block 6 of sec. 2, Beal Nursery with fish fertilizer. Fish applied in the fall of 1939."
+   },
+   {
+    "f": "الموسم_الزراعي_في_ولاية_النيل_الابيض_خريف_2024_محصول_الذرة_14.jpg",
+    "w": 3000,
+    "h": 2000,
     "lic": "CC BY 4.0",
-    "art": "Larry D. Moore",
-    "desc": "Pitmaster and chef Aaron Franklin at the 2019 Texas Book Festival in Austin, Texas, United States."
+    "art": "RamboSD",
+    "desc": "الموسم الزراعي في ولاية النيل الابيض خريف 2024 محصول الذرة في احدى قرى مدينة عسلاية"
    },
    {
-    "f": "STREET_BARBECUE-.jpg",
-    "w": 3184,
-    "h": 2274,
-    "lic": "CC BY-SA 4.0",
-    "art": "Franklin Mutumba",
-    "desc": "This is an image with the theme \"Health and Wellness in Africa\" from:"
+    "f": "المهندس_كمال_يتفقد_المحصول_في_ولاية_النيل_الابيض_منطقة_عسلاية_خريف_2024_06.jpg",
+    "w": 3000,
+    "h": 2000,
+    "lic": "CC BY 4.0",
+    "art": "RamboSD",
+    "desc": "الموسم الزراعي 2024 محصول الذرة"
    },
    {
-    "f": "Barbecue_in_Texas_(2647300392).jpg",
-    "w": 2000,
-    "h": 3008,
-    "lic": "CC BY 2.0",
-    "art": "Steve Snodgrass from Shreveport, USA",
-    "desc": "Smithsonian Folklife Festival Scholar and curator John W. Franklin of the National Museum of African American History &amp; Culture emcees a barbecue session du"
+    "f": "المهندس_كمال_يتفقد_المحصول_في_ولاية_النيل_الابيض_منطقة_عسلاية_خريف_2024_03.jpg",
+    "w": 3000,
+    "h": 2000,
+    "lic": "CC BY 4.0",
+    "art": "RamboSD",
+    "desc": "الموسم الزراعي 2024 محصول الذرة"
    },
    {
-    "f": "Royal_Barbecue_kitchen_-_DPLA_-_325b0930485d6333100279a248a3dd94.jpg",
-    "w": 838,
-    "h": 960,
-    "lic": "Public domain",
-    "art": "",
-    "desc": "Photograph of Glenn Mullins (left), Vivian Mullins, and a child in the Royal Barbecue restaurant kitchen. Glenn is Vivian's nephew."
+    "f": "الموسم_الزراعي_في_ولاية_النيل_الابيض_خريف_2024_محصول_الذرة_10.jpg",
+    "w": 3000,
+    "h": 2000,
+    "lic": "CC BY 4.0",
+    "art": "RamboSD",
+    "desc": "الموسم الزراعي في ولاية النيل الابيض خريف 2024 محصول الذرة في احدى قرى مدينة عسلاية"
    },
    {
-    "f": "Royal_Barbecue_kitchen_-_DPLA_-_c0d918274a121df076a9a6f08325b223.jpg",
-    "w": 863,
-    "h": 1850,
-    "lic": "Public domain",
-    "art": "",
-    "desc": "Photograph of Glenn Mullins (left) and Vivian Mullins in the Royal Barbecue restaurant kitchen. Glenn is VIvian's nephew."
+    "f": "LPCC-978-Camp_de_sorgo_herbaci.jpg",
+    "w": 1758,
+    "h": 1126,
+    "lic": "CC BY-SA 3.0",
+    "art": "Miquel Pujol Palol and Jordi Comas",
+    "desc": "Sorghum field (Sudan grass). Albons (Spain), 24 July 2001."
    },
    {
-    "f": "Matsonia_Barbecue_restaurant,_photograph_-_DPLA_-_35a06f4f08bc3ee10846da2d21fd537b.jpg",
-    "w": 4042,
-    "h": 2730,
-    "lic": "Public domain",
-    "art": "",
-    "desc": "Photograph of the Matsonia Barbecue restaurant, owned by George Matson."
+    "f": "LPCC-920-Camp_de_sorgo.jpg",
+    "w": 1760,
+    "h": 1122,
+    "lic": "CC BY-SA 3.0",
+    "art": "Miquel Pujol Palol",
+    "desc": "Sorghum field for grain production, where one plant -for fodder, Sudan grass- highlights. Vila-sacra (Spain), 4 August 1979."
    },
    {
-    "f": "Photograph_of_Chancellor_Charles_Wesley_Flint_with_dean_of_the_College_of_Forestry_Franklin_F._Moon_(1922).png",
-    "w": 2014,
-    "h": 1413,
-    "lic": "Public domain",
-    "art": "Syracuse University Portrait Collection, University Archives.",
-    "desc": "Photograph of Chancellor Charles Wesley Flint with wood-chopping contest winner Austin C. Bilby and dean of the College of Forestry Franklin F. Moon at the annu"
+    "f": "LPCC-921-Sorgos_per_a_gra_entre_sorgos_per_a_farratge.jpg",
+    "w": 1754,
+    "h": 1129,
+    "lic": "CC BY-SA 3.0",
+    "art": "Miquel Pujol Palol",
+    "desc": "Sorghum for grain, smaller, between two sorghums for fodder, hybrids of sorghum for fodder from Sudan grass. Torre Marimon (Spain), August 1988."
    },
    {
-    "f": "Police_Barbecue_June_6,_1910_-_DPLA_-_bc1bfb5c7ff3bde66bf6ea2cdbb61df4.jpg",
-    "w": 3928,
-    "h": 2796,
-    "lic": "Public domain",
-    "art": "",
-    "desc": "Police and \"meat on the hoof\" headed for a barbecue at the Driving Park Race Track, June 6, 1910."
-   },
-   {
-    "f": "Duck_Inn_Barbecue_Meats,_circa_1930s_-_Pines,_Indiana_(49467185013).jpg",
-    "w": 1600,
-    "h": 996,
-    "lic": "CC BY 2.0",
-    "art": "Steve Shook from Moscow, Idaho, USA",
-    "desc": "\"Where We Stop for Lunch and Rest, 22 Miles East of Broadway, Gary, 4 Miles West of Franklin St., Michigan City, on Dunes Highway, Route 12.\" Date: Circa 1930s "
-   },
-   {
-    "f": "Police_En_Route_to_Driving_Park_Barbecue,_June_6,_1910_-_DPLA_-_85f42179fb639aa006a2f8d124a1ca97.jpg",
-    "w": 4029,
-    "h": 2683,
-    "lic": "Public domain",
-    "art": "",
-    "desc": "Special Police Barbecue streetcar passes the intersection of Long and High Streets"
+    "f": "LPCC-980-Vaques_pasturant.jpg",
+    "w": 1740,
+    "h": 1122,
+    "lic": "CC BY-SA 3.0",
+    "art": "Miquel Pujol Palol and Jordi Comas",
+    "desc": "Cattle pasturing in a sorghum field (Sudan grass). Hungary, 19 September 2000."
    }
   ]
  },
- "ubris-1": {
-  "q": "Brisket smoke ring",
+ "ukisr-1": {
+  "q": "Khartoum Ramadan",
   "c": [
    {
-    "f": "Smoked_Brisket_with_smoke_ring.jpg",
+    "f": "Ramadan_Siadah_Sanhory_mosque.JPG",
+    "w": 2724,
+    "h": 3876,
+    "lic": "CC BY-SA 4.0",
+    "art": "ASIM",
+    "desc": "Ramadan Siadah Sanhory mosque in Manshiya - Khartoum - Sudan"
+   },
+   {
+    "f": "Ramadan_Siadah_Sanhory_mosque1.JPG",
+    "w": 4126,
+    "h": 3094,
+    "lic": "CC BY-SA 4.0",
+    "art": "ASIM",
+    "desc": "Ramadan Siadah Sanhory mosque in Manshiya - Khartoum - Sudan"
+   },
+   {
+    "f": "Ramadan_Siadah_Sanhory_mosque2.JPG",
+    "w": 4036,
+    "h": 2970,
+    "lic": "CC BY-SA 4.0",
+    "art": "ASIM",
+    "desc": "Ramadan Siadah Sanhory mosque in Manshiya - Khartoum - Sudan"
+   },
+   {
+    "f": "Ramadan_Siadah_Sanhory_mosque3.JPG",
+    "w": 4044,
+    "h": 2982,
+    "lic": "CC BY-SA 4.0",
+    "art": "ASIM",
+    "desc": "Ramadan Siadah Sanhory mosque in Manshiya - Khartoum - Sudan"
+   },
+   {
+    "f": "Tarawih_prayers_in_Ramadan_Siadah_Sanhory_mosque.JPG",
+    "w": 4128,
+    "h": 3096,
+    "lic": "CC BY-SA 4.0",
+    "art": "ASIM",
+    "desc": "Tarawih prayers in Ramadan Siadah Sanhory mosque in Almanshiya - Khartoum - Sudan"
+   },
+   {
+    "f": "Khartoum_Dervishes.jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "CC BY-SA 2.0",
+    "art": "Mark Fischer",
+    "desc": "Some of the \"whirling dervishes\" at the Al Nil (or Al Neel) mosque in the Omdurman area, just outside the Sudanese capital of Khartoum. The dervishes practice t"
+   },
+   {
+    "f": "Siadah_Sanhory_mosque3.JPG",
+    "w": 4128,
+    "h": 3096,
+    "lic": "CC BY-SA 4.0",
+    "art": "ASIM",
+    "desc": "Ramadan Siadah Sanhory mosque in Manshyh - Khartoum - Sudan"
+   },
+   {
+    "f": "Shahid_mosque_Algomah_prayers_in_Ramadan.JPG",
+    "w": 3922,
+    "h": 2800,
+    "lic": "CC BY-SA 4.0",
+    "art": "ASIM",
+    "desc": "Shahid mosque Algomah prayers in Ramadan - Khartoum - Sudan"
+   },
+   {
+    "f": "Siadah_Sanhory_mosque.JPG",
+    "w": 4038,
+    "h": 2972,
+    "lic": "CC BY-SA 4.0",
+    "art": "ASIM",
+    "desc": "Ramadan Siadah Sanhory mosque in Manshyh - Khartoum - Sudan"
+   },
+   {
+    "f": "Siadah_Sanhory_mosque1.JPG",
+    "w": 4128,
+    "h": 3096,
+    "lic": "CC BY-SA 4.0",
+    "art": "ASIM",
+    "desc": "Ramadan Siadah Sanhory mosque in Manshyh - Khartoum - Sudan"
+   },
+   {
+    "f": "Shahid_mosque_Algomah_prayers_in_Ramadan3.JPG",
+    "w": 4128,
+    "h": 3096,
+    "lic": "CC BY-SA 4.0",
+    "art": "ASIM",
+    "desc": "Shahid mosque Algomah prayers in Ramadan - Khartoum - - Sudan"
+   },
+   {
+    "f": "Shahid_mosque_Algomah_prayers_in_Ramadan1.JPG",
+    "w": 4128,
+    "h": 3096,
+    "lic": "CC BY-SA 4.0",
+    "art": "ASIM",
+    "desc": "Shahid mosque Algomah prayers in Ramadan - Khartoum - Sudan"
+   }
+  ]
+ },
+ "ukisr-2": {
+  "q": "Sudan community kitchen",
+  "c": [
+   {
+    "f": "Community_kitchens_1.jpg",
     "w": 4032,
     "h": 3024,
     "lic": "CC BY-SA 4.0",
-    "art": "Johnsparks75",
-    "desc": "This image shows a perfectly smoked brisket with smoke ring."
+    "art": "Shaaiixx",
+    "desc": "Community aid kitchens during the war in sudan has served food to millions of people"
    },
    {
-    "f": "Smoke_Ring.jpg",
-    "w": 1024,
-    "h": 680,
+    "f": "Community_kitchens.jpg",
+    "w": 3024,
+    "h": 4032,
     "lic": "CC BY-SA 4.0",
-    "art": "mc",
-    "desc": "Smoke ring on brisket"
+    "art": "Shaaiixx",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Inbound8382474292038105443.jpg",
+    "w": 3072,
+    "h": 4080,
+    "lic": "CC0",
+    "art": "Walid amasipp",
+    "desc": "In Sudan, especially during times of conflict, takayas (plural of “takya”) have played a vital humanitarian role. Historically rooted in Islamic and Ottoman tra"
+   },
+   {
+    "f": "Dax_Shepard_&_Kristen_Bell_-_DSC_0079_(7821273278).jpg",
+    "w": 4928,
+    "h": 3264,
+    "lic": "CC BY-SA 2.0",
+    "art": "Red Carpet Report on Mingle Media TV from Culver City, USA",
+    "desc": "Mingle Media TV and Red Carpet Report host, Erin White, were invited to cover the taping of the Vh1 Blue Carpet for the 2012 Do Something Awards held in Santa M"
+   },
+   {
+    "f": "Mise_Cave._A_cultural_site_site_found_near_Sipi_Falls_in_Kapchorwa,_Uganda._11.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY 4.0",
+    "art": "Kalamyaaron",
+    "desc": "Mise cave has its name derived from the word \"Miste\" which is a Kupsabiny word that means quench. The cave is named after a small waterfall that flows in the ar"
+   },
+   {
+    "f": "Mise_Cave._A_cultural_site_site_found_near_Sipi_Falls_in_Kapchorwa,_Uganda._26.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY 4.0",
+    "art": "Kalamyaaron",
+    "desc": "Mise cave has its name derived from the word \"Miste\" which is a Kupsabiny word that means quench. The cave is named after a small waterfall that flows in the ar"
+   },
+   {
+    "f": "Mise_Cave._A_cultural_site_site_found_near_Sipi_Falls_in_Kapchorwa,_Uganda._37.jpg",
+    "w": 3000,
+    "h": 4000,
+    "lic": "CC BY 4.0",
+    "art": "Kalamyaaron",
+    "desc": "Mise cave has its name derived from the word \"Miste\" which is a Kupsabiny word that means quench. The cave is named after a small waterfall that flows in the ar"
+   },
+   {
+    "f": "Mise_Cave._A_cultural_site_site_found_near_Sipi_Falls_in_Kapchorwa,_Uganda._07.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY 4.0",
+    "art": "Kalamyaaron",
+    "desc": "Mise cave has its name derived from the word \"Miste\" which is a Kupsabiny word that means quench. The cave is named after a small waterfall that flows in the ar"
+   },
+   {
+    "f": "Mise_Cave._A_cultural_site_site_found_near_Sipi_Falls_in_Kapchorwa,_Uganda._21.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY 4.0",
+    "art": "Kalamyaaron",
+    "desc": "Mise cave has its name derived from the word \"Miste\" which is a Kupsabiny word that means quench. The cave is named after a small waterfall that flows in the ar"
+   },
+   {
+    "f": "Mise_Cave._A_cultural_site_site_found_near_Sipi_Falls_in_Kapchorwa,_Uganda._04.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY 4.0",
+    "art": "Kalamyaaron",
+    "desc": "Mise cave has its name derived from the word \"Miste\" which is a Kupsabiny word that means quench. The cave is named after a small waterfall that flows in the ar"
+   },
+   {
+    "f": "Mise_Cave._A_cultural_site_site_found_near_Sipi_Falls_in_Kapchorwa,_Uganda._32.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY 4.0",
+    "art": "Kalamyaaron",
+    "desc": "Mise cave has its name derived from the word \"Miste\" which is a Kupsabiny word that means quench. The cave is named after a small waterfall that flows in the ar"
+   },
+   {
+    "f": "Mise_Cave._A_cultural_site_site_found_near_Sipi_Falls_in_Kapchorwa,_Uganda._19.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY 4.0",
+    "art": "Kalamyaaron",
+    "desc": "Mise cave has its name derived from the word \"Miste\" which is a Kupsabiny word that means quench. The cave is named after a small waterfall that flows in the ar"
    }
   ]
  },
- "ufeij-0": {
-  "q": "Feijoada completa",
+ "unihr-0": {
+  "q": "Nihari",
   "c": [
    {
-    "f": "Feijoada_à_brasileira_-02.jpg",
-    "w": 1080,
-    "h": 923,
+    "f": "Nalli_Nihari.JPG",
+    "w": 2816,
+    "h": 2112,
+    "lic": "Public domain",
+    "art": "Miansari66",
+    "desc": "Nalli Nihari is another version of Nihari cooked with bones filled with marrow i.e. dasti bones or arm bones of goat or lamb"
+   },
+   {
+    "f": "Bhong_Ka_Gosht.JPG",
+    "w": 2816,
+    "h": 2112,
+    "lic": "Public domain",
+    "art": "Miansari66",
+    "desc": "It is used in Nihari making, Bong Ka Gosht"
+   },
+   {
+    "f": "Nihari_&_Halwa_Puri_-_Breakfast_of_every_Lahori.jpg",
+    "w": 800,
+    "h": 569,
     "lic": "CC BY-SA 4.0",
-    "art": "Bradleyzm",
-    "desc": "Feijoada à brasileira"
+    "art": "Robin Crusoe",
+    "desc": "Nihari &amp; Halwa Puri - Breakfast of every Lahori"
    },
    {
-    "f": "Feijoada_(Brazilian_dish),_São_Luís,_Maranhão.jpg",
-    "w": 4608,
-    "h": 2592,
+    "f": "Beef_Nihari_Meat.JPG",
+    "w": 4896,
+    "h": 3672,
     "lic": "CC0",
-    "art": "Ridiculopathy",
-    "desc": "Feijoada (Brazilian dish), São Luís, Maranhão. This was BR$17 I think.... (€2.91)"
+    "art": "Miansari66",
+    "desc": "Shin Meat Beef, Nihari Ka Gosht, Bhong Ka Gosht , بونگ کا گوشت، نہاری کا گوشت"
    },
    {
-    "f": "Feijoada_completa.jpg",
-    "w": 3539,
-    "h": 2295,
+    "f": "Beef_Nihari.JPG",
+    "w": 4896,
+    "h": 3672,
+    "lic": "CC0",
+    "art": "Miansari66",
+    "desc": "گائے کے گوشت کی نہاری"
+   },
+   {
+    "f": "Gosht_Paya_Nihari.jpg",
+    "w": 5184,
+    "h": 3184,
+    "lic": "CC BY-SA 4.0",
+    "art": "Foodaholix",
+    "desc": "Hooves of lamb cooked in its own juice for extended period of time to form the rich broth Nihari."
+   },
+   {
+    "f": "Nihari,_kabab_and_tandoori_roti.jpg",
+    "w": 750,
+    "h": 600,
+    "lic": "CC BY-SA 4.0",
+    "art": "Syedandy",
+    "desc": "delhi nihari, shami kabab and tandoori roti"
+   },
+   {
+    "f": "Murgh_Nihari.JPG",
+    "w": 4896,
+    "h": 3672,
+    "lic": "CC0",
+    "art": "Miansari66",
+    "desc": "Chicken Nihari with Nihari salad and Tandoori Naan"
+   },
+   {
+    "f": "Kofta_Nihari.jpg",
+    "w": 4601,
+    "h": 3192,
+    "lic": "CC0",
+    "art": "Miansari66",
+    "desc": "Kofta and Nihari are two different dishes, but these are infused to a great new taste"
+   },
+   {
+    "f": "Nihari_with_ruti.jpg",
+    "w": 3521,
+    "h": 2336,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ferdous",
+    "desc": "nihari with ruti"
+   },
+   {
+    "f": "Nihari_and_roti.jpg",
+    "w": 4160,
+    "h": 2336,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ferdous",
+    "desc": "nihari and roti"
+   },
+   {
+    "f": "Nalli_nihaari.jpg",
+    "w": 3000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Realanant 1995",
+    "desc": "Nihaari is the best thing you can have in winters. Dariyangaj is the best place for Nihaari."
+   }
+  ]
+ },
+ "unihr-1": {
+  "q": "Nihari pot",
+  "c": []
+ },
+ "utaco-0": {
+  "q": "El Tizoncito",
+  "c": [
+   {
+    "f": "El_Tizoncito_1.jpg",
+    "w": 3648,
+    "h": 5472,
     "lic": "CC BY 2.0",
-    "art": "Andre Rebeiro",
-    "desc": "Feijoada served in Curitiba, Brazil"
+    "art": "City Foodsters",
+    "desc": "Condesa, Mexico City."
    },
    {
-    "f": "Feijoada_con_arroz_blanco_en_restaurante_de_Argentina.jpg",
+    "f": "El_Tizoncito_2.jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY 2.0",
+    "art": "City Foodsters",
+    "desc": "Condesa, Mexico City."
+   }
+  ]
+ },
+ "utaco-1": {
+  "q": "Tacos al pastor",
+  "c": [
+   {
+    "f": "(El_Flaco)_Al_Pastor_Tacos.jpg",
+    "w": 4104,
+    "h": 2736,
+    "lic": "CC BY 2.0",
+    "art": "City Foodsters",
+    "desc": "Various Food Spots, Puerto Vallarta, MX Date Visited: November 27 - 30, 2014 City Foodsters Facebook | Twitter | Instagram"
+   },
+   {
+    "f": "001_Tacos_de_carnitas,_carne_asada_y_al_pastor.jpg",
+    "w": 4799,
+    "h": 3600,
+    "lic": "CC BY-SA 2.0",
+    "art": "Larry Miller",
+    "desc": "Carnitas, carne asada and al pastor. Tino's is a food truck in Roseburg. Sits at a Shell Station on Garden Valley Blvd. The carnitas was especially good. Tinos "
+   },
+   {
+    "f": "Tacos_2.jpg",
+    "w": 4160,
+    "h": 2340,
+    "lic": "CC BY-SA 3.0",
+    "art": "Popo le Chien",
+    "desc": "tacos with pork meat (al pastor), one of the best tacos in Cancun, Mexico"
+   },
+   {
+    "f": "Tacos_al_pastor,_taco_de_panza.jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC BY 2.0",
+    "art": "T.Tseng",
+    "desc": "Big Star, Chicago"
+   },
+   {
+    "f": "Tacos_al_pastor.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY 2.0",
+    "art": "T.Tseng",
+    "desc": "Tacos al pastor at Leo's Taco Truck, Los Angeles, California"
+   },
+   {
+    "f": "Tacos_al_pastor_prepa_1.jpg",
+    "w": 3000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Li.Cheu",
+    "desc": "Tacos de pastor en los chinelos"
+   },
+   {
+    "f": "Tacos_al_pastor_y_arabes.jpg",
+    "w": 3016,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Koffermejia",
+    "desc": "En puebla"
+   },
+   {
+    "f": "Tacos_al_Pastor_and_Champurrado_from_a_Taco_Truck_in_Los_Angeles.jpg",
+    "w": 2268,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Natecation",
+    "desc": "Tacos al Pastor and Champurrado from a Taco Truck in Los Angeles"
+   },
+   {
+    "f": "Al_pastor_tacos_-_4644239166.jpg",
+    "w": 1944,
+    "h": 2592,
+    "lic": "CC BY 2.0",
+    "art": "manda_wong",
+    "desc": "Mi Pueblo, East Palo Alto, CA"
+   },
+   {
+    "f": "Al_pastor_tacos_(34965815632).jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY 2.0",
+    "art": "T.Tseng",
+    "desc": "Antojitos La Chiapaneca, Tulum, Quintana Roo, Mexico."
+   },
+   {
+    "f": "Al_pastor_tacos_from_Las_Diablitas_food_truck_-_July_2022_-_Sarah_Stierch.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY 4.0",
+    "art": "Missvain",
+    "desc": "Al pastor tacos from Las Diablitas food truck in Sonoma, California."
+   },
+   {
+    "f": "Tacos_-_al_pastor,_pollo_and_a_sunkist.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 2.0",
+    "art": "Paul Bailey",
+    "desc": "Tacos al pastor, pollo and a sunkist"
+   }
+  ]
+ },
+ "uadob-0": {
+  "q": "Chicken adobo",
+  "c": [
+   {
+    "f": "Chicken_adobo.jpg",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY 2.0",
+    "art": "dbgg1979 on flickr",
+    "desc": "Chicken adobo."
+   },
+   {
+    "f": "Chicken_Adobo_with_Coconut_Milk.jpg",
+    "w": 1200,
+    "h": 1200,
+    "lic": "CC BY-SA 4.0",
+    "art": "Khayri R.R. Woulfe",
+    "desc": "Chicken Adobo with Coconut Milk (Adobong Manok sa Gata) Adding coconut milk to the traditional Philippine chicken adobo adds creaminess to the dish and neutrali"
+   },
+   {
+    "f": "Adobo_Filipino_sa_'gata'.jpg",
+    "w": 4088,
+    "h": 2298,
+    "lic": "CC BY-SA 3.0",
+    "art": "Dandy1022",
+    "desc": "Adobo Filipino with gata Chicken Adobo in Coconut Milk (Adobong Manok sa Gata) A slightly different adobo dish with coconut milk was added to the original recip"
+   },
+   {
+    "f": "Lomo_en_adobo-2009.jpg",
+    "w": 3888,
+    "h": 2592,
+    "lic": "CC BY 3.0",
+    "art": "Tamorlan",
+    "desc": "Lomo en adobo"
+   },
+   {
+    "f": "Chicken_adobo_with_potato.jpg",
+    "w": 3720,
+    "h": 2480,
+    "lic": "CC BY-SA 4.0",
+    "art": "Irvin Parco Sto. Tomas",
+    "desc": "Chicken adobo with potato"
+   },
+   {
+    "f": "Chicken_Adobo_with_Potatoes.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kabu Sawsaw",
+    "desc": "Chicken adobo with potatoes and boiled egg."
+   },
+   {
+    "f": "Chicken_adobo_meal_20231025.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ian Lopez (Ianlopez1115)",
+    "desc": "Closeup of a dish consisting of chicken adobo, hard boiled egg and a cup of rice served at a Bacolod Chicken Inasal branch in Pasig City, Metro Manila."
+   },
+   {
+    "f": "Filipino_Chicken_Adobo_with_rice.jpg",
+    "w": 1649,
+    "h": 1498,
+    "lic": "CC BY-SA 3.0",
+    "art": "Obsidian Soul",
+    "desc": "Filipino chicken adobo with rice."
+   },
+   {
+    "f": "Filipino_Chicken_Adobo_with_rice_2.jpg",
+    "w": 1317,
+    "h": 1170,
+    "lic": "CC BY-SA 3.0",
+    "art": "Obsidian Soul",
+    "desc": "Filipino chicken adobo with rice."
+   },
+   {
+    "f": "Filipino_Chicken_Adobo_1.jpg",
+    "w": 1200,
+    "h": 1031,
+    "lic": "CC BY-SA 3.0",
+    "art": "Obsidian Soul",
+    "desc": "Filipino chicken adobo."
+   },
+   {
+    "f": "Homemade_chicken_adobo_3.JPG",
     "w": 4000,
     "h": 3000,
     "lic": "CC BY-SA 3.0",
-    "art": "Horacio Cambeiro",
-    "desc": "Vista en perspectiva diagonal y plano medio de dos bandejas rectangulares de acero inoxidable dispuestas de forma contigua en una línea de buffet libre. El cont"
+    "art": "BrokenSphere",
+    "desc": "Homemade chicken adobo"
    },
    {
-    "f": "Ingredientes_de_feijoada_en_un_buffet_de_tenedor_libre.jpg",
+    "f": "Chicken_adobo_(Philippines).jpg",
+    "w": 3053,
+    "h": 2037,
+    "lic": "CC BY 2.0",
+    "art": "Arnold Gatilao",
+    "desc": "Chicken adobo (Philippines)"
+   }
+  ]
+ },
+ "uadob-1": {
+  "q": "Adobong puti",
+  "c": []
+ },
+ "uanza-0": {
+  "q": "Anzac biscuits",
+  "c": [
+   {
+    "f": "ANZAC_biscuits_(14_April_2006).jpg",
+    "w": 2304,
+    "h": 1712,
+    "lic": "CC BY-SA 2.5",
+    "art": "me (w:User:pfctdayelise)",
+    "desc": "Freshly baked ANZAC biscuits. Note that these were made without dessicated coconut, which is a traditional ingredient."
+   },
+   {
+    "f": "Biscuits_Anzac,_Les_Célespains,_Vichy.jpg",
+    "w": 3021,
+    "h": 3129,
+    "lic": "CC BY-SA 4.0",
+    "art": "TCY",
+    "desc": "Biscuits Anzac à la boulangerie Les Célespains à Vichy"
+   },
+   {
+    "f": "Biscuit_Anzac,_boulangerie_Les_Célespains,_Vichy.jpg",
+    "w": 3029,
+    "h": 2329,
+    "lic": "CC BY-SA 4.0",
+    "art": "TCY",
+    "desc": "Biscuit Anzac de la boulangerie Les Célespains de Vichy"
+   },
+   {
+    "f": "Single_ANZAC_biscuit.jpg",
+    "w": 2304,
+    "h": 1712,
+    "lic": "CC BY-SA 2.5",
+    "art": "me (w:User:pfctdayelise)",
+    "desc": "A single freshly cooked ANZAC biscuit sitting on my kitchen table. Not for long, though :). Note that it was made without coconut which is a traditional ingredi"
+   },
+   {
+    "f": "ANZAC_(13971789791).jpg",
+    "w": 2861,
+    "h": 3687,
+    "lic": "CC BY-SA 2.0",
+    "art": "Archives New Zealand from New Zealand",
+    "desc": "The term ANZAC was used for the first time on 8 December 1914. The word ANZAC is part of the culture and heritage of New Zealand and Australia. People talk abou"
+   },
+   {
+    "f": "Sevenlayerbars.jpg",
     "w": 4000,
-    "h": 2832,
-    "lic": "CC BY-SA 3.0",
-    "art": "Horacio Cambeiro",
-    "desc": "Fotografía en plano cenital que muestra en detalle dos recipientes de acero inoxidable en el sector de comidas calientes de Matías Churrasquería, en Puerto Rico"
-   },
-   {
-    "f": "Feijoada_ingredients.png",
-    "w": 1755,
-    "h": 2194,
-    "lic": "CC BY-SA 4.0",
-    "art": "GeoO",
-    "desc": "Feijoada ingredients. The visual was created on the basis of free images."
-   },
-   {
-    "f": "Feijoada_no_Japão.jpg",
-    "w": 1440,
-    "h": 1080,
-    "lic": "CC BY 2.0",
-    "art": "Yutaka Seki",
-    "desc": "Would you like some? Almoço de Natal/Aniversário - Feijoada! Agora so preciso de uma soneca."
-   },
-   {
-    "f": "Feijoada_à_brasileira_-.jpg",
-    "w": 1070,
-    "h": 838,
-    "lic": "CC BY-SA 4.0",
-    "art": "Bradleyzm",
-    "desc": "feijoada à brasileira"
-   },
-   {
-    "f": "Feijoada_(4808711154).jpg",
-    "w": 2256,
-    "h": 1496,
-    "lic": "CC BY 2.0",
-    "art": "Yusuke Kawasaki from Tokyo, Japan",
-    "desc": "Porção de Feijoada"
-   },
-   {
-    "f": "Feijoada_família.jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY 2.0",
-    "art": "Jofre Carneiro",
-    "desc": "Feijoada de diumenge en família"
-   },
-   {
-    "f": "Feijoada_vegana.jpg",
-    "w": 2560,
-    "h": 1920,
-    "lic": "CC BY-SA 3.0",
-    "art": "NMaia",
-    "desc": "Prato de feijoada vegana"
-   },
-   {
-    "f": "Feijoada_à_brasileira_1.jpg",
-    "w": 3213,
-    "h": 2268,
-    "lic": "CC BY-SA 4.0",
-    "art": "Melsj",
-    "desc": "Feijoada à brasileira (Brazilian bean stew)"
-   }
-  ]
- },
- "ufeij-1": {
-  "q": "Oizumi Gunma Brazilian",
-  "c": [
-   {
-    "f": "Brazilian_Plaza_in_Oizumi.JPG",
-    "w": 2048,
-    "h": 1536,
-    "lic": "Public domain",
-    "art": "Abasaa",
-    "desc": "Brazilian Plaza in Oizumi"
-   },
-   {
-    "f": "Japanese_Brazilian_Center_Educational_Institute_in_Oizumi.JPG",
-    "w": 2048,
-    "h": 1536,
-    "lic": "Public domain",
-    "art": "Abasaa",
-    "desc": "Instituto Educacional Centro Nippo-Brasileiro de Oizumi (\"Japanese Brazilian Center Educational Institute in Oizumi\")"
-   }
-  ]
- },
- "uhotc-0": {
-  "q": "Prince's Hot Chicken Shack",
-  "c": []
- },
- "uhotc-1": {
-  "q": "Hattie B's Hot Chicken",
-  "c": [
-   {
-    "f": "Half-chicken_(dark_meat)_at_Hattie_B's_with_side_of_baked_beans_and_mac_&_cheese.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Gatorfan252525",
-    "desc": "Half-chicken (dark meat) at Hattie B's with side of baked beans and mac &amp; cheese"
-   }
-  ]
- },
- "ujerk-0": {
-  "q": "Accompong",
-  "c": [
-   {
-    "f": "Accompong,_Jamaica,_early_20th_century_(imp-cswc-GB-237-CSWC47-LS12-015).jpg",
-    "w": 4880,
-    "h": 4886,
-    "lic": "Public domain",
-    "art": "Unknown authorUnknown author",
-    "desc": "Accompong, Jamaica, early 20th century Photograph of the town of Accompong in Jamaica. The image shows a cluster of thatched houses scattered on a hillside.; Ac"
-   },
-   {
-    "f": "Accompong_Maroon_Festival_IMG_6766.jpg",
-    "w": 1008,
-    "h": 672,
-    "lic": "CC BY-SA 4.0",
-    "art": "Audrey Dreygo Headley",
-    "desc": "On January 6 each year, the Accompong Maroons celebrate the anniversary of the signing of the 1739 peace treaty with the British."
-   },
-   {
-    "f": "Accompong-flag.png",
-    "w": 1280,
-    "h": 763,
-    "lic": "CC BY 3.0",
-    "art": "Ferron Williams",
-    "desc": "Flag of Accompong"
-   },
-   {
-    "f": "State-of-Accompong-Flag.png",
-    "w": 1100,
-    "h": 670,
-    "lic": "CC BY 3.0",
-    "art": "Chief Richard Currie",
-    "desc": "Flag of the sovereign State of Accompong."
-   },
-   {
-    "f": "Accompong_Maroon_Festival_-_Jerk_Pork.jpg",
-    "w": 1008,
-    "h": 672,
-    "lic": "CC BY-SA 4.0",
-    "art": "Audrey Dreygo Headley",
-    "desc": "Accompong Maroon Festival - Jerk Pork"
-   },
-   {
-    "f": "Maroon_Accompong.jpg",
-    "w": 1008,
-    "h": 672,
-    "lic": "CC BY-SA 4.0",
-    "art": "Audrey Dreygo Headley",
-    "desc": "On January 6 each year, the Accompong Maroons celebrate the anniversary of the signing of the 1739 peace treaty with the British."
-   },
-   {
-    "f": "Accompong_Maroon_Festival_-_Jerk_Pork_Lady.jpg",
-    "w": 1008,
-    "h": 672,
-    "lic": "CC BY-SA 4.0",
-    "art": "Audrey Dreygo Headley",
-    "desc": "Accompong_Maroon_Festival - Jerk Pork Lady IMG 6888"
-   },
-   {
-    "f": "Hon.Colonel_Ferron_Williams_Accompong_President.JPG",
-    "w": 6016,
     "h": 4000,
     "lic": "CC BY-SA 4.0",
-    "art": "Maroon Master",
-    "desc": "Picture of Accompong Maroon Colonel Ferron Williams"
-   },
-   {
-    "f": "Image_of_Timothy_Elisha_McPherson_Jr.jpg",
-    "w": 6016,
-    "h": 4000,
-    "lic": "CC BY-SA 3.0",
-    "art": "Maroon Master",
-    "desc": "Official Public Image of Timothy Elisha McPherson Jr."
+    "art": "Mcavoybickford",
+    "desc": "A pan of seven-layer bars (Santa snacks), with containers of chocolate-peanut butter cookies and ANZAC biscuits slightly visible in the background. The seven-la"
    }
   ]
  },
- "ujerk-1": {
-  "q": "Jerk chicken drum grill",
+ "uanza-1": {
+  "q": "Anzac Cove Gallipoli",
   "c": [
    {
-    "f": "Karnelval_der_kulturen_vier_steeldrums_zwei_bediener_22.05.2010_17-02-27.jpg",
-    "w": 4063,
-    "h": 2708,
-    "lic": "CC BY-SA 3.0",
-    "art": "Dirk Ingo Franke",
-    "desc": "Jerked chicken made at Karneval der Kulturen, Berlin 2010"
-   }
-  ]
- },
- "ujerk-2": {
-  "q": "Boston Bay Jamaica",
-  "c": [
-   {
-    "f": "Jamaica_Plain_station_postcard_(2).jpg",
-    "w": 1106,
-    "h": 705,
+    "f": "Landing_of_Australian_troops_at_ANZAC_Cove,_25_April_1915_slnsw.jpg",
+    "w": 4344,
+    "h": 2625,
     "lic": "Public domain",
-    "art": "Unknown authorUnknown author",
-    "desc": "Early divided back postcard of Jamaica Plain station"
+    "art": "Published by Brookes",
+    "desc": "The landing of Australian troops (4th Battalion) at ANZAC Cove, Gallipoli, Turkey, 25 April 1915, from vintage gelatin silver print, on postcard published by Br"
    },
    {
-    "f": "Jamaica_Plain_station_postcard_(3).jpg",
-    "w": 1510,
-    "h": 974,
-    "lic": "Public domain",
-    "art": "Unknown authorUnknown author",
-    "desc": "Divided back postcard of Jamaica Plain station, postmarked 1914"
+    "f": "Gallipoli_ANZAC_Cove_3.JPG",
+    "w": 2500,
+    "h": 1667,
+    "lic": "CC BY-SA 4.0",
+    "art": "Julian Nyča",
+    "desc": "In der ANZAC-Bucht auf der Halbinsel Gallipoli, Schauplatz der Schlacht von Gallipoli im Ersten Weltkrieg."
    },
    {
-    "f": "2009_English_High_School_Boston_4207359985.jpg",
-    "w": 1529,
-    "h": 1146,
+    "f": "View_of_Anzac_Cove_-_Gallipoli_Peninsula_-_Dardanelles_-_Turkey_-_01_(5734713946).jpg",
+    "w": 3456,
+    "h": 2304,
+    "lic": "CC BY-SA 2.0",
+    "art": "Adam Jones from Kelowna, BC, Canada",
+    "desc": "View of Anzac Cove - Gallipoli Peninsula - Dardanelles - Turkey - 01"
+   },
+   {
+    "f": "Military_supplies_piled_up_on_Anzac_Cove,_Gallipoli,_May_1915.jpg",
+    "w": 3321,
+    "h": 2548,
+    "lic": "Public domain",
+    "art": "National Library NZ on The Commons",
+    "desc": "Military supplies piled up on Anzac Cove, Gallipoli, May 1915"
+   },
+   {
+    "f": "Anzac_Cove,_Gallipoli_(9705613075).jpg",
+    "w": 2935,
+    "h": 2172,
     "lic": "CC BY 2.0",
-    "art": "Chris Hartman from Boston, Massachusetts, United States",
-    "desc": "In this view looking northeast from the New Washington Street Overpass in the Boston neighborhood of Jamaica Plain, the setting sun reflects off of the glass fa"
+    "art": "State Library of South Australia from Australia",
+    "desc": "Anzac Cove, Gallipoli, showing an encampment with tents surrounded by sandbags, and several soldiers. The photograph caption reads 'Anzac Cove. 4th Aust. Field "
    },
    {
-    "f": "The_English_pilot._(cartographic_material)_-_The_fourth_book._Describing_The_West-India_navigation,_from_Hudson's_Bay_to_the_River_Amazones._Particularly_delineating_The_Sea_Coasts,_Capes,_Headlands,_(14593597498).jpg",
-    "w": 8488,
-    "h": 4552,
-    "lic": "Public domain",
-    "art": "Thornton, John, 1641-1708; Fisher, William, fl. 1669-1691; Adams, John, 1735-182",
-    "desc": "Identifier: englishpilotcart00thor (find matches) Title: The English pilot. (cartographic material) : The fourth book. Describing The West-India navigation, fro"
+    "f": "Gallipoli_ANZAC_Cove_1.JPG",
+    "w": 2500,
+    "h": 1667,
+    "lic": "CC BY-SA 4.0",
+    "art": "Julian Nyča",
+    "desc": "In der ANZAC-Bucht auf der Halbinsel Gallipoli, Schauplatz der Schlacht von Gallipoli im Ersten Weltkrieg."
    },
    {
-    "f": "Boston_Harbour,_crop_of_Les_principales_forteresses,_ports_etc.jpg",
-    "w": 2052,
-    "h": 1946,
-    "lic": "Public domain",
-    "art": "http://maps.bpl.org",
-    "desc": "Zoom into this map at maps.bpl.org. Publisher: Cóvens et Mortier Date: 1745 Location: Annapolis Royal (N.S.), Antigua, Barbados, Bermuda Islands, Boston Harbor "
-   },
-   {
-    "f": "The_English_pilot._(cartographic_material)_-_The_fourth_book._Describing_The_West-India_navigation,_from_Hudson's_Bay_to_the_River_Amazones._Particularly_delineating_The_Sea_Coasts,_Capes,_Headlands,_(14777787084).jpg",
-    "w": 5408,
-    "h": 4336,
-    "lic": "Public domain",
-    "art": "Thornton, John, 1641-1708; Fisher, William, fl. 1669-1691; Adams, John, 1735-182",
-    "desc": "Identifier: englishpilotcart00thor (find matches) Title: The English pilot. (cartographic material) : The fourth book. Describing The West-India navigation, fro"
-   },
-   {
-    "f": "The_English_pilot._(cartographic_material)_-_The_fourth_book._Describing_The_West-India_navigation,_from_Hudson's_Bay_to_the_River_Amazones._Particularly_delineating_The_Sea_Coasts,_Capes,_Headlands,_(14593257648).jpg",
-    "w": 5230,
-    "h": 4310,
-    "lic": "Public domain",
-    "art": "Thornton, John, 1641-1708; Fisher, William, fl. 1669-1691; Adams, John, 1735-182",
-    "desc": "Identifier: englishpilotcart00thor (find matches) Title: The English pilot. (cartographic material) : The fourth book. Describing The West-India navigation, fro"
-   },
-   {
-    "f": "The_English_pilot._(cartographic_material)_-_The_fourth_book._Describing_The_West-India_navigation,_from_Hudson's_Bay_to_the_River_Amazones._Particularly_delineating_The_Sea_Coasts,_Capes,_Headlands,_(14780240045).jpg",
-    "w": 3278,
-    "h": 3358,
-    "lic": "Public domain",
-    "art": "Thornton, John, 1641-1708; Fisher, William, fl. 1669-1691; Adams, John, 1735-182",
-    "desc": "Identifier: englishpilotcart00thor (find matches) Title: The English pilot. (cartographic material) : The fourth book. Describing The West-India navigation, fro"
-   },
-   {
-    "f": "Bay_of_S._Iago_in_Cuba,_crop_of_Les_principales_forteresses,_ports_etc.jpg",
-    "w": 1060,
-    "h": 1162,
-    "lic": "Public domain",
-    "art": "http://maps.bpl.org",
-    "desc": "Zoom into this map at maps.bpl.org. Publisher: Cóvens et Mortier Date: 1745 Location: Annapolis Royal (N.S.), Antigua, Barbados, Bermuda Islands, Boston Harbor "
-   },
-   {
-    "f": "Chart_of_Boston_Harbor_and_the_surrounding_area_(IA_dr_chart-of-boston-harbor-and-the-surrounding-area-10278000).jpg",
-    "w": 25616,
-    "h": 18098,
-    "lic": "Public domain",
-    "art": "Des Barres, Joseph F. W. (Joseph Frederick Wallet), 1722-1824",
-    "desc": "Zoomable full resolution image available at davidrumsey.com.This image 10278.000 is a part of image group 10278.000.\"De Barres' remarkable chart of Boston Harbo"
-   },
-   {
-    "f": "Postcard_of_Peter_Bent_Brigham_Hospital_and_streetcar.jpg",
+    "f": "ANZAC_Cove,_Gallipoli.jpg",
     "w": 1600,
-    "h": 1037,
+    "h": 1200,
     "lic": "Public domain",
-    "art": "Unknown authorUnknown author",
-    "desc": "White border postcard of Peter Bent Brigham Hospital in Boston. A streetcar on the Jamaica Plain Carhouse–Park Street line is in the foreground."
+    "art": "Adam Carr at English Wikipedia",
+    "desc": "Anzac Cove, Gallipoli Peninsula, Turkey Photo taken by en:User:Adam Carr, May 2002"
    },
    {
-    "f": "Port_Antonio_-_crop_of_Les_principales_forteresses,_ports_&c._de_lAmérique_septentrionale_(4071869633).jpg",
-    "w": 2069,
-    "h": 2133,
-    "lic": "CC BY 2.0",
-    "art": "http://maps.bpl.org",
-    "desc": "Zoom into this map at maps.bpl.org. Publisher: Cóvens et Mortier Date: 1745 Location: Annapolis Royal (N.S.), Antigua, Barbados, Bermuda Islands, Boston Harbor "
+    "f": "Gallipoli_ANZAC_Cove_2.JPG",
+    "w": 2500,
+    "h": 1667,
+    "lic": "CC BY-SA 4.0",
+    "art": "Julian Nyča",
+    "desc": "In der ANZAC-Bucht auf der Halbinsel Gallipoli, Schauplatz der Schlacht von Gallipoli im Ersten Weltkrieg."
+   },
+   {
+    "f": "Gallipoli_ANZAC_Cove_Sphinx_1.JPG",
+    "w": 2500,
+    "h": 1667,
+    "lic": "CC BY-SA 4.0",
+    "art": "Julian Nyča",
+    "desc": "Die sogenannte \"Sphinx\" in der ANZAC-Bucht auf der Halbinsel Gallipoli, Schauplatz der Schlacht von Gallipoli im Ersten Weltkrieg."
+   },
+   {
+    "f": "Gallipoli_ANZAC_Cove_Sphinx_2.JPG",
+    "w": 2500,
+    "h": 1667,
+    "lic": "CC BY-SA 4.0",
+    "art": "Julian Nyča",
+    "desc": "Die \"Sphinx\" in der ANZAC-Bucht auf der Halbinsel Gallipoli, Schauplatz der Schlacht von Gallipoli im Ersten Weltkrieg."
+   },
+   {
+    "f": "View_of_Anzac_Cove_-_Gallipoli_Peninsula_-_Dardanelles_-_Turkey_-_02_(5734716728).jpg",
+    "w": 3456,
+    "h": 2304,
+    "lic": "CC BY-SA 2.0",
+    "art": "Adam Jones from Kelowna, BC, Canada",
+    "desc": "View of Anzac Cove - Gallipoli Peninsula - Dardanelles - Turkey - 02"
+   },
+   {
+    "f": "Anzac_Cove_1915.jpg",
+    "w": 2439,
+    "h": 1646,
+    "lic": "Public domain",
+    "art": "GrahamBould",
+    "desc": "New Zealand soldiers at Anzac Cove 1915. This photograph is one of a set of 14 given to me by my grandmother. My grandfather, who was wounded at Gallipoli, obta"
    }
   ]
  },
- "ukabs-0": {
-  "q": "Kabsa",
+ "uanza-2": {
+  "q": "Anzac Day dawn service",
   "c": [
    {
-    "f": "Kabsa.jpg",
-    "w": 1280,
-    "h": 960,
-    "lic": "Public domain",
-    "art": "Basel15 at en.wikipedia",
-    "desc": "Kabsa"
-   },
-   {
-    "f": "Kabsa_ingredients.png",
-    "w": 1485,
-    "h": 1788,
+    "f": "2026_ANZAC_Day_Dawn_Service_at_North_Terrace,_Adelaide_(DSCF4791).jpg",
+    "w": 7489,
+    "h": 4993,
     "lic": "CC BY-SA 4.0",
-    "art": "GeoO",
-    "desc": "Kabsa ingredients. The visual was created on the basis of free images."
+    "art": "Yu Chu Chin",
+    "desc": "2026 ANZAC Day Dawn Service at North Terrace, Adelaide."
    },
    {
-    "f": "Kabsa_(6486384335).jpg",
-    "w": 4608,
-    "h": 3072,
-    "lic": "CC BY 2.0",
-    "art": "Sammy Six",
-    "desc": "Kabsa"
-   },
-   {
-    "f": "Kabsa_1.JPG",
-    "w": 2816,
-    "h": 2112,
-    "lic": "CC0",
-    "art": "Miansari66",
-    "desc": "Kabsa is a National Dish of Saudi Arabia"
-   },
-   {
-    "f": "Kabsa_2.JPG",
-    "w": 4320,
-    "h": 3240,
-    "lic": "CC BY-SA 3.0",
-    "art": "Dr. Bernd Gross",
-    "desc": "Arabic chicken dishes"
-   },
-   {
-    "f": "Kabsa_3.JPG",
-    "w": 4320,
-    "h": 3240,
-    "lic": "CC BY-SA 3.0",
-    "art": "Dr. Bernd Gross",
-    "desc": "Arabic chicken dishes"
-   },
-   {
-    "f": "Kabsa_001.jpg",
-    "w": 4048,
-    "h": 3036,
-    "lic": "CC BY-SA 3.0",
-    "art": "Vengolis",
-    "desc": "wild tobaco"
-   },
-   {
-    "f": "Kabsa_3.jpg",
-    "w": 3911,
-    "h": 2630,
-    "lic": "CC BY-SA 3.0",
-    "art": "Vengolis",
-    "desc": "wild tobaco"
-   },
-   {
-    "f": "Machboos.JPG",
-    "w": 2816,
-    "h": 2112,
-    "lic": "CC0",
-    "art": "Miansari66",
-    "desc": "Machboos/ Machbus / Makboos مكبوس, Dish popular in Kuwait,Bahrain ,UAE and Qatar,"
-   },
-   {
-    "f": "Chicken_kabsa_December_13_2026_Makati_Shangri-La,_Manila_Hotel_foods_08.jpg",
-    "w": 4071,
-    "h": 3008,
-    "lic": "CC BY 4.0",
-    "art": "P1898",
-    "desc": "Chicken kabsa"
-   },
-   {
-    "f": "Kabsa_Iraqi_preparing.jpg",
-    "w": 3024,
-    "h": 3536,
+    "f": "Ashton_Hurn_at_the_2026_ANZAC_Day_Dawn_Service_at_the_National_War_Memorial,_Adelaide_(028A2308).jpg",
+    "w": 4046,
+    "h": 6068,
     "lic": "CC BY-SA 4.0",
-    "art": "Smr iron",
-    "desc": "Kabsa Iraqi preparing"
+    "art": "Yu Chu Chin",
+    "desc": "Ashton Hurn at the 2026 ANZAC Day Dawn Service at the National War Memorial, Adelaide."
    },
    {
-    "f": "كبسة_بالمكسرات.jpg",
-    "w": 3648,
-    "h": 1744,
+    "f": "Chris_Picton_at_the_2026_ANZAC_Day_Dawn_Service_at_the_National_War_Memorial,_Adelaide_(028A2333).jpg",
+    "w": 4027,
+    "h": 6041,
     "lic": "CC BY-SA 4.0",
-    "art": "منال شحادة",
-    "desc": "كبسة على الطريقة اللبنانية"
+    "art": "Yu Chu Chin",
+    "desc": "Chris Picton at the 2026 ANZAC Day Dawn Service at the National War Memorial, Adelaide."
+   },
+   {
+    "f": "Frances_Adamson_at_the_2026_ANZAC_Day_march_at_the_National_War_Memorial,_Adelaide_(028A2504).jpg",
+    "w": 4241,
+    "h": 6361,
+    "lic": "CC BY-SA 4.0",
+    "art": "Yu Chu Chin",
+    "desc": "Frances Adamson at the 2026 ANZAC Day Dawn Service at the National War Memorial, Adelaide."
+   },
+   {
+    "f": "John_Jarrett_at_the_2026_ANZAC_Day_march_at_the_National_War_Memorial,_Adelaide_(028A2424).jpg",
+    "w": 4640,
+    "h": 6960,
+    "lic": "CC BY-SA 4.0",
+    "art": "Yu Chu Chin",
+    "desc": "John Jarrett at the 2026 ANZAC Day Dawn Service at the National War Memorial, Adelaide."
+   },
+   {
+    "f": "Steve_Georganas_at_the_2026_ANZAC_Day_Dawn_Service_at_the_National_War_Memorial,_Adelaide_(028A2294).jpg",
+    "w": 3932,
+    "h": 5898,
+    "lic": "CC BY-SA 4.0",
+    "art": "Yu Chu Chin",
+    "desc": "Steve Georganas at the 2026 ANZAC Day Dawn Service at the National War Memorial, Adelaide."
+   },
+   {
+    "f": "David_Hurley_at_the_2026_ANZAC_Day_Dawn_Service_at_the_National_War_Memorial,_Adelaide_(028A2261).jpg",
+    "w": 4180,
+    "h": 6277,
+    "lic": "CC BY-SA 4.0",
+    "art": "Yu Chu Chin",
+    "desc": "David Hurley at the 2026 ANZAC Day Dawn Service at the National War Memorial, Adelaide."
+   },
+   {
+    "f": "Peter_Goers_at_the_2026_ANZAC_Day_Dawn_Service_at_the_National_War_Memorial,_Adelaide_(028A2320).jpg",
+    "w": 3925,
+    "h": 5888,
+    "lic": "CC BY-SA 4.0",
+    "art": "Yu Chu Chin",
+    "desc": "Peter Goers at the 2026 ANZAC Day Dawn Service at the National War Memorial, Adelaide."
+   },
+   {
+    "f": "Frances_Adamson_at_the_2026_ANZAC_Day_Dawn_Service_at_the_National_War_Memorial,_Adelaide_(028A2277).jpg",
+    "w": 4253,
+    "h": 6379,
+    "lic": "CC BY-SA 4.0",
+    "art": "Yu Chu Chin",
+    "desc": "Frances Adamson at the 2026 ANZAC Day Dawn Service at the National War Memorial, Adelaide."
+   },
+   {
+    "f": "Peter_Malinauskas_at_the_2026_ANZAC_Day_Dawn_Service_at_the_National_War_Memorial,_Adelaide_(028A2218).jpg",
+    "w": 3650,
+    "h": 5475,
+    "lic": "CC BY-SA 4.0",
+    "art": "Yu Chu Chin",
+    "desc": "Peter Malinauskas at the 2026 ANZAC Day Dawn Service at the National War Memorial, Adelaide."
+   },
+   {
+    "f": "Peter_Malinauskas_at_the_2026_ANZAC_Day_Dawn_Service_at_the_National_War_Memorial,_Adelaide_(028A2226).jpg",
+    "w": 4640,
+    "h": 6960,
+    "lic": "CC BY-SA 4.0",
+    "art": "Yu Chu Chin",
+    "desc": "Peter Malinauskas at the 2026 ANZAC Day Dawn Service at the National War Memorial, Adelaide."
+   },
+   {
+    "f": "David_Hurley_at_the_2026_ANZAC_Day_Dawn_Service_at_the_National_War_Memorial,_Adelaide_(028A2256).jpg",
+    "w": 4016,
+    "h": 6030,
+    "lic": "CC BY-SA 4.0",
+    "art": "Yu Chu Chin",
+    "desc": "David Hurley at the 2026 ANZAC Day Dawn Service at the National War Memorial, Adelaide."
    }
   ]
- },
- "ukabs-1": {
-  "q": "Mandi Yemeni food",
-  "c": []
  }
 }
