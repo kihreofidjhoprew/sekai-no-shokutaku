@@ -1,317 +1,227 @@
 {
- "ftQ-0": {
-  "q": "Fattoush",
+ "stA-0": {
+  "q": "Christstollen angeschnitten",
   "c": [
    {
-    "f": "Fattoush_mixed-salad.jpg",
-    "w": 788,
-    "h": 560,
-    "lic": "CC BY-SA 3.0",
-    "art": "Arousing Appetites",
-    "desc": "Fattoush salad mixed with leafy greens"
-   },
-   {
-    "f": "Fattoush.JPG",
-    "w": 2048,
-    "h": 1536,
-    "lic": "Public domain",
-    "art": "",
-    "desc": "Fattoush dish (فتوش)"
-   },
-   {
-    "f": "Fattoush_1.JPG",
-    "w": 2816,
-    "h": 2112,
-    "lic": "CC0",
-    "art": "Miansari66",
-    "desc": "Fattoush, Fatoosh, Fatoush"
-   },
-   {
-    "f": "Fattoush_Ingredients.JPG",
-    "w": 2816,
-    "h": 2112,
-    "lic": "CC0",
-    "art": "Miansari66",
-    "desc": "Fattoush"
-   },
-   {
-    "f": "Wiki_loves_folklore_2025_in_Hamburg_17_04_28_727000.jpeg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY-SA 4.0",
-    "art": "Darafsh",
-    "desc": "Fattoush"
-   },
-   {
-    "f": "Wiki_loves_folklore_2025_in_Hamburg_17_05_03_115000.jpeg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Darafsh",
-    "desc": "Fattoush"
-   },
-   {
-    "f": "Grilled_Chicken_Fattoush_Salad.jpg",
-    "w": 2033,
-    "h": 3060,
-    "lic": "CC BY 2.0",
-    "art": "TheCulinaryGeek",
-    "desc": "This photo is from my book 101 Chicken recipes availabe at culinarygeek.net/101.html"
-   },
-   {
-    "f": "وجبة_مع_الاحبة.jpg",
-    "w": 3648,
-    "h": 2736,
-    "lic": "CC BY-SA 4.0",
-    "art": "Rahill 1485",
-    "desc": "The picture shows a family together to eat a traditional meal from a traditional Lebanese restaurant outside its home country and the hummus is clearly shown in"
-   },
-   {
-    "f": "Grand_assortiment_de_nourriture_libanaise_(Lyon,_2017).jpg",
-    "w": 2827,
-    "h": 3009,
-    "lic": "CC0",
-    "art": "Benoît Prieur",
-    "desc": "Assortment of libanese food here served in a libanese restaurant at Lyon."
-   },
-   {
-    "f": "Fattoush_2.JPG",
-    "w": 2816,
-    "h": 2112,
-    "lic": "CC0",
-    "art": "Miansari66",
-    "desc": "Fattoush"
-   },
-   {
-    "f": "Fattoush_Portulaca_oleracea.jpg",
-    "w": 1255,
-    "h": 941,
-    "lic": "CC BY-SA 4.0",
-    "art": "Sakateka",
-    "desc": "Салат фаттуш з портулаком городнім"
-   },
-   {
-    "f": "فتوش_فلسطيني.jpg",
-    "w": 900,
-    "h": 1072,
-    "lic": "CC BY-SA 4.0",
-    "art": "Osps7",
-    "desc": "طبق فتوش فلسطيني, ويظهر في الصورة بعض الأطباق الأخرى مثل سلطة الخيار واللبن المشهورة في فلسطين وطبق معكرونة"
+    "f": "Rosinen-Christstollen_angeschnitten.jpg",
+    "w": 658,
+    "h": 544,
+    "lic": "CC BY-SA 2.5",
+    "art": "knusperj",
+    "desc": "angeschnittener Christstollen"
    }
   ]
  },
- "ftQ-1": {
-  "q": "Sumac spice",
+ "stA-1": {
+  "q": "Stollen sliced",
   "c": [
    {
-    "f": "Yma_Sumac_in_Italy.jpg",
-    "w": 1037,
-    "h": 1200,
-    "lic": "Public domain",
-    "art": "Foto Brosio",
-    "desc": "Peruvian-American soprano Yma Sumac in Italy for a tour"
-   },
-   {
-    "f": "Manti,_sumac_and_mentha.jpg",
+    "f": "Sliced_stollen_on_a_plate.jpg",
     "w": 2560,
     "h": 1920,
-    "lic": "CC BY-SA 4.0",
-    "art": "E4024",
-    "desc": "Turkish mantı plate, with condiments: Sumak (sumac) and nane (mentha)."
+    "lic": "CC BY-SA 2.0",
+    "art": "stu_spivack",
+    "desc": "Sliced stollen on a plate"
    },
    {
-    "f": "Staghorn_Sumac_7784.jpg",
-    "w": 3072,
-    "h": 4608,
+    "f": "Stollen_hk.jpg",
+    "w": 4000,
+    "h": 3000,
     "lic": "CC BY-SA 4.0",
-    "art": "Chris Light",
-    "desc": "Staghorn Sumac (Rhus typhina) at Spicer Lake Nature Preserve."
+    "art": "SUBARUsti2020hk",
+    "desc": "german christmas cake"
    },
    {
-    "f": "Hamo_sumac.jpg",
+    "f": "Kulmbacher_Bratwurststollen.jpg",
     "w": 4032,
     "h": 3024,
-    "lic": "CC0",
-    "art": "さえぼー",
-    "desc": "Daggertooth pike conger with sumac on top, La Bottegaia, Ginza, Tokyo"
-   },
-   {
-    "f": "Roasted_carrots_with_spiced_labneh,_sumac,_and_mint_-_Cambridge,_MA.jpg",
-    "w": 2048,
-    "h": 2048,
-    "lic": "CC0",
-    "art": "Daderot",
-    "desc": "Roasted carrots with spiced labneh, sumac, and mint - Cambridge, Massachusetts, USA."
-   },
-   {
-    "f": "Sumac_plant.jpg",
-    "w": 6000,
-    "h": 4000,
     "lic": "CC BY-SA 4.0",
-    "art": "Jad Issa",
-    "desc": "Sumac plant grows in the wild in Kaitouly, Jezzine, South Lebanon, Lebanon. (altitude ~850m) When the fruits of this plant ripen (dark red color,) they are coll"
-   },
-   {
-    "f": "Yma_Sumac_(cropped).jpg",
-    "w": 1760,
-    "h": 2498,
-    "lic": "CC BY 2.0",
-    "art": "antoniadaix",
-    "desc": "Yma Sumac probably at 1956"
-   },
-   {
-    "f": "Andree_Sumac_Ibels.jpg",
-    "w": 4700,
-    "h": 6045,
-    "lic": "Public domain",
-    "art": "Henri Gabriel Ibels",
-    "desc": "... Champ de foire... Andrée Sumac dans ses boniments"
-   },
-   {
-    "f": "Danny_Kaye_and_Yma_Sumac_(1954).jpg",
-    "w": 652,
-    "h": 1228,
-    "lic": "CC0",
-    "art": "Library of Congress",
-    "desc": "Red carpet movie"
-   },
-   {
-    "f": "Tree_009_sumac_fruit.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Cossey25",
-    "desc": "Staghorn Sumac Rhus typhina fruit summer"
-   },
-   {
-    "f": "Tree_009_sumac_bark.jpg",
-    "w": 600,
-    "h": 800,
-    "lic": "CC BY-SA 4.0",
-    "art": "Cossey25",
-    "desc": "Staghorn Sumac Rhus typhina bark"
-   },
-   {
-    "f": "Sumac_Berries_at_Volo_Bog.jpg",
-    "w": 3000,
-    "h": 4000,
-    "lic": "CC BY-SA 3.0",
-    "art": "M. Readey",
-    "desc": "Fruiting sumac bush (Rhus sp.) at Volo bog. The plant is in the same family as the cashew."
+    "art": "Benreis",
+    "desc": "The Kulmbacher Bratwurststollen is about twice the size of a normal roll. The elongated roll is sprinkled with aniseed and goes particularly well with Kulmbach "
    }
   ]
  },
- "ftQ-2": {
-  "q": "Beirut souk",
+ "stA-2": {
+  "q": "Marzipanstollen",
   "c": [
    {
-    "f": "Beirut_Souk_Noureyih_1966.jpg",
-    "w": 540,
-    "h": 960,
-    "lic": "Public domain",
-    "art": "Unknown photographer",
-    "desc": "بيروت سوق النورية ١٩٦٦"
-   },
-   {
-    "f": "Souk_Ayass_at_Beirut_-_1970.jpg",
-    "w": 1023,
-    "h": 669,
-    "lic": "Public domain",
-    "art": "Unknown authorUnknown author",
-    "desc": "Souk Ayass at Beirut - 1970"
-   },
-   {
-    "f": "Fakhry_Bey_steps_in_Beirut_Souks.jpg",
-    "w": 2583,
-    "h": 1933,
-    "lic": "CC BY-SA 4.0",
-    "art": "Olivier Vidal",
-    "desc": "steps and plaza in Beirut Souks, an ancient shopping area rebuilt around 2010"
-   },
-   {
-    "f": "Beirut_Gold_Souk_and_jewelery_1970.jpg",
-    "w": 960,
-    "h": 879,
-    "lic": "Public domain",
-    "art": "Unknown authorUnknown author",
-    "desc": "الصورة تبيّن امرأة تود أن تشتري من سوق الذهب والجوهرجية، بيروت 1970"
-   },
-   {
-    "f": "Beirut_Souks.jpg",
-    "w": 1024,
-    "h": 683,
+    "f": "Mini_Marzipan_Stollen_(Detail).jpg",
+    "w": 1097,
+    "h": 776,
     "lic": "CC BY 2.0",
-    "art": "n.karim",
-    "desc": "Beirut Souks, Lebanon"
-   },
+    "art": "Rene MT",
+    "desc": "Mini Marzipan Stollen"
+   }
+  ]
+ },
+ "stB-0": {
+  "q": "Dresdner Stollenfest",
+  "c": [
    {
-    "f": "Gravitational+Waves-+BSF2014-+Photo-Ondes-Gravitationnelles2--Marie-Rouzaut-1920w.jpg",
-    "w": 1920,
-    "h": 1280,
-    "lic": "CC BY 4.0",
-    "art": "https://www.beirutspringfestival.org/",
-    "desc": "Gravitational Waves by Compagnie Retouramont during the 6th Beirut Spring Festival at Ajami Square, Beirut Souks, 3 June 2014. The outdoor work combined vertica"
-   },
-   {
-    "f": "Beirut_South_Souks.png",
-    "w": 1428,
-    "h": 1504,
-    "lic": "Public domain",
-    "art": "Eli+",
-    "desc": "Street grid of the Beirut Souks"
-   },
-   {
-    "f": "Beirut_Souks_Downtown.jpg",
-    "w": 1024,
-    "h": 546,
-    "lic": "Public domain",
-    "art": "me",
-    "desc": "Beirut souks in the city center"
-   },
-   {
-    "f": "L'Orient_Building_Majidieh_Beirut_panoramio.jpg",
+    "f": "Großes_Dresdner_Stollenmesser_Nachbildung_2011.JPG",
     "w": 2592,
     "h": 1944,
     "lic": "CC BY 3.0",
-    "art": "ansam61@hotmail.com",
-    "desc": "The last old building of souks of Majidiyeh, Beyrouth"
+    "art": "Paulae",
+    "desc": "Die Nachbildung des großes Dresdner Stollenmessers beim Dresdner Stollenfest 2011"
    },
    {
-    "f": "Abandonded_L'Orient-building_in_downtown_Beirut,_Lebanon.jpg",
-    "w": 5259,
-    "h": 3506,
-    "lic": "CC BY-SA 4.0",
-    "art": "Choinowski",
-    "desc": "Abandonded L'Orient-building in downtown Beirut, Lebanon in April 2018. It stands between the Beirut Souks department store designed by Zaha Hadid Architects (s"
-   },
-   {
-    "f": "Beirut_Central_District_Collage.jpg",
-    "w": 768,
-    "h": 1024,
-    "lic": "CC BY-SA 3.0",
-    "art": "Brian Dell Bdell555 James Gallagher A.K.Khalifeh Bertil Videt Yoniw",
-    "desc": "Beirut Central District Collage"
-   },
-   {
-    "f": "Beirut_Souks1.jpg",
-    "w": 800,
-    "h": 600,
-    "lic": "CC BY-SA 3.0",
-    "art": "A.K.Khalifeh",
-    "desc": "beirut souks shopping district"
+    "f": "Dresdner_Stollenfest_2016.jpg",
+    "w": 1441,
+    "h": 1105,
+    "lic": "CC0",
+    "art": "TM™",
+    "desc": "Dresdner Stollenfest 2016. Eine Trachtengruppe beim Festumzug."
    }
   ]
  },
- "ftQ-3": {
-  "q": "Fattoush salad Lebanon",
+ "stB-1": {
+  "q": "Riesenstollen Dresden",
+  "c": []
+ },
+ "stB-2": {
+  "q": "Stollenmädchen",
+  "c": []
+ },
+ "stC-0": {
+  "q": "Pope Innocent VIII",
   "c": [
    {
-    "f": "وجبة_مع_الاحبة.jpg",
-    "w": 3648,
-    "h": 2736,
+    "f": "Papa_Innocenzo_VIII,_di_Cristofano_dell'Altissimo,_1552-68_-FG.jpg",
+    "w": 1335,
+    "h": 1665,
+    "lic": "CC0",
+    "art": "Fabrizio Garrisi",
+    "desc": "Papa Innocenzo VIII, di Cristofano dell'Altissimo, 1552-68. Galleria degli Uffizi, Firenze. Serie Gioviana. Inv. n. 2988."
+   },
+   {
+    "f": "Innocent_VIII_1492.JPG",
+    "w": 3552,
+    "h": 4557,
+    "lic": "Public domain",
+    "art": "UnknownUnknown",
+    "desc": "Pope Innocent VIII (Giovanni Battista Cybo (or Cibo)(1432 – July 25, 1492) Pope from 1484-1492"
+   },
+   {
+    "f": "Fresco_of_Pope_Innocent_VIII_Handing_over_a_Banner_to_Niccolò_Orsini_by_Girolamo_Romanino.jpg",
+    "w": 3149,
+    "h": 2158,
     "lic": "CC BY-SA 4.0",
-    "art": "Rahill 1485",
-    "desc": "The picture shows a family together to eat a traditional meal from a traditional Lebanese restaurant outside its home country and the hummus is clearly shown in"
+    "art": "Yair-haklai",
+    "desc": "Fresco of Pope Innocent VIII Handing over a Banner to Niccolò Orsini by Girolamo Romanino, ca. 1508-1509"
+   },
+   {
+    "f": "Breve_Innocenzo_VIII_a_Egidio_de_Schiazzis_1484.jpg",
+    "w": 4724,
+    "h": 3053,
+    "lic": "CC BY-SA 4.0",
+    "art": "Archivio Parrocchia Santa Maria Assunta",
+    "desc": "Pergamena che attesta una Breve di papa Innocenzo VIII a Egidio de Schiazzis, canonico di S. Maria in Trastevere"
+   },
+   {
+    "f": "Lettera_Innocenzo_VIII_per_vescovi_Alatri_e_Catanzaro_e_priore_Collegiata_San_Severino_1484.jpg",
+    "w": 3266,
+    "h": 2253,
+    "lic": "CC BY-SA 4.0",
+    "art": "Archivio Parrocchia Santa Maria Assunta",
+    "desc": "Pergamena che attesta una lettera di papa Innocenzo VIII ai vescovi di Alatri e Catanzaro e al priore della Collegiata di San Severino"
+   },
+   {
+    "f": "Summers_Malleus.jpg",
+    "w": 1456,
+    "h": 1029,
+    "lic": "Public domain",
+    "art": "Montague Summers (1880 – 1948)",
+    "desc": "Frontispiece and title page of the _Malleus Maleficarum_ (1486), translated into English by Montague Summers and published in 1928 by John Rodker"
+   },
+   {
+    "f": "Portrait_of_Pope_Innocent_VII_painted_1500_-_1549.jpg",
+    "w": 1041,
+    "h": 1314,
+    "lic": "Public domain",
+    "art": "1500-1549",
+    "desc": "\"The painting comes from the collection of portraits of illustrious men gathered by Paolo Giovio in the Borgovico Museum and came to the Civic Museums as a lega"
+   },
+   {
+    "f": "Portrait_of_Pope_Innocent_VII_painted_1500_-_1549._Giovio_Collection.jpg",
+    "w": 2257,
+    "h": 2896,
+    "lic": "Public domain",
+    "art": "Collected by Giovio, Paolo, 1483-1552",
+    "desc": "Pope Innocentius, Giovio Collection"
+   },
+   {
+    "f": "Attributed_to_Niccolò_Fiorentino,_Innocent_VIII_(Giovanni_Battista_Cibò,_1432-1492),_Pope_1484_(obverse),_c._1480-1486,_NGA_44794.jpg",
+    "w": 3723,
+    "h": 3723,
+    "lic": "CC0",
+    "art": "Attributed to Niccolò Fiorentino",
+    "desc": ""
+   },
+   {
+    "f": "Innocentius_VIII._Innocenzo_VIII,_papa._Cybo_Giovanni_Battista.jpg",
+    "w": 3486,
+    "h": 4726,
+    "lic": "CC0",
+    "art": "Oleografia Panigati e Meneghini Milano",
+    "desc": "Cromolitografia in L. Tripepi, Ritratti e biografie dei romani pontefici: da S. Pietro a Leone 13, Roma, Vaglimigli Davide, 1879."
+   },
+   {
+    "f": "Innocentius_VIII._Innocenzo_VIII.jpg",
+    "w": 2690,
+    "h": 3737,
+    "lic": "CC0",
+    "art": "Giovanni Battista de'Cavalieri",
+    "desc": "Calcografia in Giovanni Battista Cavalieri, Pontificum Romanorum effigies, Roma, Basa Domenico\\Zanetti Francesco, 1580."
+   },
+   {
+    "f": "A_fragment_of_a_Medieval_lead_alloy_Papal_bulla_of_Pope_Innocent_(AD1130-1492)._(FindID_271193).jpg",
+    "w": 2000,
+    "h": 1812,
+    "lic": "CC BY-SA 2.0",
+    "art": "Museum of London, Kate Sumnall, 2009-12-17 12:44:05",
+    "desc": "A fragment of a Medieval lead alloy Papal bulla of Pope Innocent (AD1130-1492). The obverse depicts the head of St Peter to the right and St Paul to the left; o"
+   }
+  ]
+ },
+ "stC-1": {
+  "q": "Dresdner Christstollen Siegel",
+  "c": []
+ },
+ "stC-2": {
+  "q": "Westpaket",
+  "c": [
+   {
+    "f": "Merkblatt_Büro_für_gesamtdeutsche_Hilfe_Oktober_1962.jpg",
+    "w": 4575,
+    "h": 6690,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sachmet 63",
+    "desc": "Mit diesem Merkblatt hatten Menschen in der Bundesrepublik eine wichtige Information zur Hand, welche Geschenke sie zu ihren Verwandten in der DDR schicken konn"
+   },
+   {
+    "f": "Hamburg-zollmuseum13.JPG",
+    "w": 1944,
+    "h": 2592,
+    "lic": "CC BY-SA 3.0",
+    "art": "Zboralski",
+    "desc": "Hamburg, Speicherstadt, Deutsches Zollmuseum, Zolldokumente aus der DDR"
+   },
+   {
+    "f": "Bundesarchiv_Bild_183-15142-0005,_Leipzig,_Postamt_N_18,_Paketentladung.jpg",
+    "w": 549,
+    "h": 785,
+    "lic": "CC BY-SA 3.0 de",
+    "art": "Illner",
+    "desc": "For documentary purposes the German Federal Archive often retained the original image captions, which may be erroneous, biased, obsolete or politically extreme."
+   },
+   {
+    "f": "Die_Kassierer-8.jpg",
+    "w": 1753,
+    "h": 2629,
+    "lic": "CC BY-SA 3.0",
+    "art": "Henry Laurisch",
+    "desc": "Die Kassierer performing at With Full Force Festival 2013"
    }
   ]
  }
