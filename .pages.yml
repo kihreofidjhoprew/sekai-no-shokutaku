@@ -112,6 +112,7 @@ content:
             - { value: saltah, label: "サルタ(イエメン)" }
             - { value: saltena, label: "サルテーニャ(ボリビア)" }
             - { value: sarmale, label: "サルマーレ(ルーマニア)" }
+            - { value: sarimsakkebap, label: "サルムサクル・ケバブ(にんにくのケバブ)(トルコ(ガズィアンテプ))" }
             - { value: chikwangue, label: "シクワング(コンゴ民主共和国・コンゴ共和国)" }
             - { value: sinigang, label: "シニガン(フィリピン)" }
             - { value: nsima, label: "シマとンディウォ(マラウイ)" }
