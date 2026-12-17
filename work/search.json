@@ -1,2001 +1,1539 @@
 {
- "fcR-0": {
-  "q": "Tommyfield Market Oldham",
+ "chA-0": {
+  "q": "Churros con chocolate",
   "c": [
    {
-    "f": "Tommyfield_Market,_Oldham_-_geograph.org.uk_-_4212463.jpg",
-    "w": 2500,
-    "h": 1595,
-    "lic": "CC BY-SA 2.0",
-    "art": "michael ely",
-    "desc": "Tommyfield Market, Oldham"
-   },
-   {
-    "f": "Oldham,_Tommyfield_Market_Hall_-_geograph.org.uk_-_6073574.jpg",
-    "w": 1024,
-    "h": 683,
-    "lic": "CC BY-SA 2.0",
-    "art": "David Dixon",
-    "desc": "Oldham, Tommyfield Market Hall"
-   },
-   {
-    "f": "Tommyfield_Market_Hall,_Oldham_-_geograph.org.uk_-_6073575.jpg",
-    "w": 1024,
-    "h": 576,
-    "lic": "CC BY-SA 2.0",
-    "art": "David Dixon",
-    "desc": "Tommyfield Market Hall, Oldham"
-   },
-   {
-    "f": "Oldham_Market_Hall.jpg",
-    "w": 1023,
-    "h": 676,
-    "lic": "Public domain",
-    "art": "Narniauk at English Wikipedia",
-    "desc": "Tommyfield Market Hall, in Oldham, Greater Manchester, England."
-   },
-   {
-    "f": "Oldham_market_pies.jpg",
-    "w": 4080,
-    "h": 3060,
-    "lic": "CC0",
-    "art": "Rathfelder",
-    "desc": "counter of a meat stall"
-   },
-   {
-    "f": "Oldham_market_2025.jpg",
-    "w": 3060,
-    "h": 4080,
-    "lic": "CC0",
-    "art": "Rathfelder",
-    "desc": "Broad view of the stalls"
-   },
-   {
-    "f": "Oldham_market_fish_and_chips.jpg",
-    "w": 3060,
-    "h": 4080,
-    "lic": "CC0",
-    "art": "Rathfelder",
-    "desc": "Fish and chip shop"
-   },
-   {
-    "f": "Oldham_market_empty_stalls_2025.jpg",
-    "w": 4080,
-    "h": 3060,
-    "lic": "CC0",
-    "art": "Rathfelder",
-    "desc": "Empty stalls"
-   },
-   {
-    "f": "Entrance_to_the_covered_market_hall_-_geograph.org.uk_-_4212471.jpg",
-    "w": 4000,
-    "h": 1594,
-    "lic": "CC BY-SA 2.0",
-    "art": "michael ely",
-    "desc": "Entrance to the covered market hall"
-   },
-   {
-    "f": "Meat_and_potato_pie.jpg",
-    "w": 4080,
-    "h": 3060,
-    "lic": "CC0",
-    "art": "Rathfelder",
-    "desc": "Oldham market lunch 2025"
-   },
-   {
-    "f": "First_GM_37385_-_MX58DWU_(8015963872).jpg",
-    "w": 4320,
-    "h": 3240,
-    "lic": "CC BY 2.0",
-    "art": "Firing up the quattro.... from Manchester, UK",
-    "desc": "Wright Eclipse Gemini-bodied Volvo B9TL Seen parked opposite Tommyfield Market on St Mary's Way, Oldham on Saturday 8th September"
-   }
-  ]
- },
- "fcR-1": {
-  "q": "Winston Churchill 1941 portrait",
-  "c": [
-   {
-    "f": "Sir_Winston_Churchill_-_19086236948.jpg",
-    "w": 3052,
-    "h": 3884,
-    "lic": "Public domain",
-    "art": "",
-    "desc": "Karsh called this picture \"The Roaring Lion\" at the Wayback Machine"
-   },
-   {
-    "f": "Winston_Churchill_cph.3a49758_(cropped).jpg",
-    "w": 846,
-    "h": 1128,
-    "lic": "Public domain",
-    "art": "J. Russell and Sons",
-    "desc": "Sir Winston Churchill, Prime Minister of the United Kingdom"
-   },
-   {
-    "f": "Winston_Churchill_LCCN2006687122.jpg",
-    "w": 1246,
-    "h": 1536,
-    "lic": "Public domain",
-    "art": "J. Russell and Sons",
-    "desc": "Portrait of Winston Churchill (1874–1965)"
-   },
-   {
-    "f": "Winston-Churchill-by-John-Lavery-(1916).jpg",
-    "w": 1765,
-    "h": 1982,
-    "lic": "Public domain",
-    "art": "John Lavery",
-    "desc": "Painting of Winston Churchill (1874–1965), Wearing a French Poilu's Steel Helmet by John Lavery (1856–1941). c.1916"
-   },
-   {
-    "f": "Winston_Churchill_cph.3b13157.jpg",
-    "w": 1224,
-    "h": 1509,
-    "lic": "Public domain",
-    "art": "Walter Stoneman",
-    "desc": "Sir en:Winston Churchill, Prime Minister of the United Kingdom"
-   },
-   {
-    "f": "Winston_Churchill_cph.3a49758.jpg",
-    "w": 1185,
-    "h": 1461,
-    "lic": "Public domain",
-    "art": "Walter Stoneman",
-    "desc": "Sir Winston Churchill, Prime Minister of the United Kingdom"
-   },
-   {
-    "f": "Winston_Churchill_cph.3b12010.jpg",
-    "w": 1186,
-    "h": 1479,
-    "lic": "Public domain",
-    "art": "Walter Stoneman",
-    "desc": "Sir Winston Churchill, Prime Minister of the United Kingdom"
-   },
-   {
-    "f": "Winston_Churchill_close-up_(cropped).jpg",
-    "w": 656,
-    "h": 1025,
-    "lic": "Public domain",
-    "art": "J. Russell and Sons",
-    "desc": "Sir Winston Churchill, Prime Minister of the United Kingdom"
-   },
-   {
-    "f": "Winston_Churchill_LCCN2006687122.tif",
-    "w": 1246,
-    "h": 1536,
-    "lic": "Public domain",
-    "art": "J. Russell and Sons",
-    "desc": "Portrait of Winston Churchill (1874–1965)"
-   },
-   {
-    "f": "Sir_Winston_Churchill_souriant.jpg",
-    "w": 600,
-    "h": 798,
-    "lic": "CC BY 2.0",
-    "art": "BiblioArchives / LibraryArchives",
-    "desc": "Title / Titre : Sir Winston Churchill smiling / Sir Winston Churchill souriant Creator(s) / Créateur(s) : Yousuf Karsh Date(s) : December 30, 1941 / 30 décembre"
-   },
-   {
-    "f": "Winston_Churchill_LCCN2006687122_(cropped).jpg",
-    "w": 1182,
-    "h": 1455,
-    "lic": "Public domain",
-    "art": "J. Russell and Sons",
-    "desc": "Portrait of Winston Churchill (1874–1965)"
-   },
-   {
-    "f": "Winston_Churchill_(1874-1965),_Wearing_a_French_Poilu's_Steel_Helmet_(38519130306).jpg",
-    "w": 1061,
-    "h": 1280,
-    "lic": "Public domain",
-    "art": "John Lavery",
-    "desc": ""
-   }
-  ]
- },
- "fcR-2": {
-  "q": "Salmon Lane Limehouse",
-  "c": [
-   {
-    "f": "Limehouse_Salmon_Lane_cycle_station_-_geograph.org.uk_-_6122361.jpg",
-    "w": 1024,
-    "h": 768,
-    "lic": "CC BY-SA 2.0",
-    "art": "Robin Webster",
-    "desc": "Limehouse Salmon Lane cycle station"
-   },
-   {
-    "f": "Duke_of_York,_Limehouse,_E14.jpg",
-    "w": 3776,
-    "h": 2520,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ewan Munro",
-    "desc": "A long time ago this building was a pub, now it's a home. Address: 2 Salmon Lane. Links: London Pubology"
-   },
-   {
-    "f": "Prince_Regent,_Limehouse,_E14.jpg",
-    "w": 2566,
-    "h": 3422,
-    "lic": "CC BY-SA 2.0",
-    "art": "Ewan-M",
-    "desc": "Locals' pub it looks like. Nice old tiling. (Close-up of pub sign on building.) Address: 81 Salmon Lane (formerly Salmons Lane). Owner: Taylor Walker (former). "
-   },
-   {
-    "f": "Royal_Navy,_Limehouse,_E14.jpg",
-    "w": 3276,
-    "h": 2184,
-    "lic": "CC BY-SA 2.0",
-    "art": "Ewan-M",
-    "desc": "Now residential, but formerly a pub. (View from the side.) Address: 53 Salmon Lane. Owner: Belhaven (former); Watney Combe Reid (former). Links: London Pubology"
-   },
-   {
-    "f": "Royal_Navy,_Limehouse,_E14_-_2009-01-25.jpg",
-    "w": 2848,
-    "h": 2136,
-    "lic": "CC BY-SA 2.0",
-    "art": "Ewan-M",
-    "desc": "Now residential, but formerly a pub. (More recent, better photo of it.) Address: 53 Salmon Lane. Owner: Belhaven (former); Watney Combe Reid (former). Links: Lo"
-   },
-   {
-    "f": "Crows_Nest,_Limehouse,_E14_(3319537830).jpg",
-    "w": 2848,
-    "h": 2136,
-    "lic": "CC BY-SA 2.0",
-    "art": "Ewan Munro from London, UK",
-    "desc": "A former pub, long since closed and now residential. Address: 14 Salmon Lane. Links: Dead Pubs (history)"
-   },
-   {
-    "f": "Rose_and_Crown,_Limehouse,_E14.jpg",
-    "w": 2211,
-    "h": 2948,
-    "lic": "CC BY-SA 2.0",
-    "art": "Ewan-M",
-    "desc": "A former pub, since closed. Address: 79 Salmon Lane (formerly Salmons Lane). Links: London Pubology"
-   }
-  ]
- },
- "fcR-3": {
-  "q": "Alfred Hitchcock 1955",
-  "c": [
-   {
-    "f": "Photo_Grace_Kelly_and_Cary_Grant_in_a_scene_from_To_Catch_a_Thief,_a_1955_film_directed_by_Alfred_Hitchcock_1955_-_Touring_Club_Italiano_04_0819.jpg",
-    "w": 2029,
-    "h": 1550,
-    "lic": "CC BY-SA 4.0",
+    "f": "Chocolate_con_churros_en_La_Giralda.jpg",
+    "w": 1500,
+    "h": 610,
+    "lic": "CC BY-SA 2.5",
     "art": "Unknown authorUnknown author",
-    "desc": "Grace Kelly and Cary Grant in a scene from To Catch a Thief, a 1955 film directed by Alfred Hitchcock."
+    "desc": "Chocolate con churros en la confitería La Giralda"
    },
    {
-    "f": "Alfred_Hitchcock_1955.jpg",
-    "w": 861,
-    "h": 986,
-    "lic": "Public domain",
-    "art": "CBS Television",
-    "desc": "Photo of Alfred Hitchcock on the set of his new television program, Alfred Hitchcock Presents."
+    "f": "Chocolate_con_churros_de_lazo.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY 2.0",
+    "art": "LWY from Pasadena, USA",
+    "desc": "Chocolate a la taza con churros de lazo, en Madrid."
    },
    {
-    "f": "Alfred_Hitchcock_(1955).JPG",
-    "w": 637,
-    "h": 958,
-    "lic": "Public domain",
-    "art": "CBS Television",
-    "desc": "Photo of Alfred Hitchcock on the set of his new television program, Alfred Hitchcock Presents."
-   },
-   {
-    "f": "1955_Screenplay_for_the_American_romantic_thriller_film_directed_by_Alfred_Hitchcock_To_catch_a_Thief,_held_in_the_hand_of_Cary_Grant_in_Bristol.jpg",
-    "w": 4000,
-    "h": 2252,
-    "lic": "CC BY-SA 4.0",
-    "art": "Bernd Schwabe",
-    "desc": "1955 screenplay for the American romantic thriller film directed by Alfred Hitchcock To catch a Thief, held in the hand of the figure of Cary Grant in Millenniu"
-   },
-   {
-    "f": "Hitchcock,_Alfred_02.jpg",
-    "w": 808,
-    "h": 973,
-    "lic": "Public domain",
-    "art": "Ante Brkan",
-    "desc": "Studio publicity photo of Alfred Hitchcock."
-   },
-   {
-    "f": "Hitchcock_Grant_Still.jpg",
-    "w": 1199,
-    "h": 1270,
-    "lic": "Public domain",
-    "art": "Paramount Pictures",
-    "desc": "Photo of Alfred Hitchcock &amp; Cary Grant taken for film To Catch a Thief (1955). See also film still. No copyright notice."
-   },
-   {
-    "f": "The_Trouble_with_Harry.jpg",
-    "w": 900,
-    "h": 1373,
-    "lic": "Public domain",
-    "art": "Copyrighted by Paramount Pictures. Artists(s) not known.",
-    "desc": "Theatrical poster for the film The Trouble with Harry (1955)."
-   },
-   {
-    "f": "Japanese-edition-of-Alfred-Hitchcocks-Mystery-Magazine-1959-August-3.jpg",
-    "w": 3632,
-    "h": 2214,
-    "lic": "Public domain",
-    "art": "宝石社",
-    "desc": "1955年12月、アルフレッド・ヒッチコックは『ハリーの災難』の宣伝のため初来日した。江戸川乱歩、淀川長治、双葉十三郎、植草甚一らと。"
-   },
-   {
-    "f": "To_Catch_a_Thief3.jpg",
-    "w": 1024,
-    "h": 576,
-    "lic": "Public domain",
-    "art": "Trailer screenshot",
-    "desc": "Screenshot of Grace Kelly and Cary Grant from the trailer of the film w:en:To Catch a Thief (film)"
-   },
-   {
-    "f": "Japanese-edition-of-Alfred-Hitchcocks-Mystery-Magazine-1959-September-7.jpg",
-    "w": 2545,
-    "h": 3693,
-    "lic": "Public domain",
-    "art": "光文社",
-    "desc": "The advertisement of \"The Crossing of Antarctica: The Commonwealth Transantarctic Expedition, 1955–1958\""
-   },
-   {
-    "f": "To_Catch_a_Thief.jpg",
-    "w": 988,
-    "h": 1500,
-    "lic": "Public domain",
-    "art": "Copyrighted by Paramount Pictures, Inc.. Artists(s) not known.",
-    "desc": "Theatrical poster for the film To Catch a Thief"
-   },
-   {
-    "f": "Shirley_MacLaine18.JPG",
-    "w": 2492,
-    "h": 3696,
-    "lic": "CC BY 3.0",
-    "art": "Roland Godefroy",
-    "desc": "L'actrice américaine Shirley MacLaine au Festival du cinéma américain de Deauville (Normandie, France) en septembre 1987."
-   }
-  ]
- },
- "fcR-4": {
-  "q": "Fish and chips shop",
-  "c": [
-   {
-    "f": "Peter's_Fish_and_Chips_shop_in_Cockatoo.jpg",
+    "f": "Chocolate_con_churros_20180604_094957.jpg",
     "w": 4032,
     "h": 2268,
     "lic": "CC BY-SA 2.0",
-    "art": "Philip Mallis",
-    "desc": "Peter's Fish and Chips shop in Cockatoo"
+    "art": "Jorge Castro Ruso",
+    "desc": "Chocolate con churros."
    },
    {
-    "f": "Fish_and_chip_shop,_Rye.jpg",
+    "f": "Churros_con_chocolate_Mexico_(32539051653).jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY-SA 2.0",
+    "art": "mike from New York, NY, US",
+    "desc": "Churros con chocolate, en México."
+   },
+   {
+    "f": "Chocolate-con-churros.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "Public domain",
+    "art": "No machine-readable author provided. Thierry Caro assumed (based on copyright cl",
+    "desc": "Photo d'une tasse de chocolat chaud accompagnée de churros."
+   },
+   {
+    "f": "Churros_el_hatillo.JPG",
+    "w": 3072,
+    "h": 2304,
+    "lic": "Public domain",
+    "art": "Enano275 at English Wikipedia",
+    "desc": "Churros with chocolate in en:El Hatillo Municipality."
+   },
+   {
+    "f": "Chocolate_con_churros_(27343655726).jpg",
+    "w": 3063,
+    "h": 2446,
+    "lic": "CC BY 2.0",
+    "art": "Joy",
+    "desc": "Chocolate con churros"
+   },
+   {
+    "f": "Churros_con_chocolate_-_currystrumpet.jpg",
+    "w": 640,
+    "h": 918,
+    "lic": "CC BY-SA 2.0",
+    "art": "currystrumpet from Amsterdam, The Netherlands",
+    "desc": "Churros con chocolate en un establecimiento de Granada (Andalucía, España)."
+   },
+   {
+    "f": "Patagonia_Churros_and_Hot_Chocolate_(25545054993).jpg",
     "w": 3264,
     "h": 2448,
-    "lic": "CC BY-SA 2.0",
-    "art": "Philip Mallis",
-    "desc": "Fish and chip shop, Rye"
+    "lic": "CC BY 2.0",
+    "art": "Irwandy Mazwir",
+    "desc": "Patagonia Churros and Hot Chocolate"
    },
    {
-    "f": "Sign_on_front_of_shop_window_at_Hull_Road_Fish_and_Chips,_Mooroolbark.jpg",
-    "w": 3807,
-    "h": 2855,
-    "lic": "CC BY-SA 2.0",
-    "art": "Philip Mallis",
-    "desc": "Sign on front of shop window at Hull Road Fish and Chips, Mooroolbark"
-   },
-   {
-    "f": "Watsonia_Fish_&_Chips_shop.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 2.0",
-    "art": "Philip Mallis",
-    "desc": "Watsonia Fish &amp; Chips shop"
-   },
-   {
-    "f": "Old_fish_and_chip_shop_signs_on_front_of_former_fish_and_chip_shop_on_Pakington_Street_in_Chilwell,_Geelong.jpg",
-    "w": 3988,
-    "h": 3002,
-    "lic": "CC BY-SA 4.0",
-    "art": "Philip Mallis",
-    "desc": "Old fish and chip shop signs on front of former fish and chip shop on Pakington Street in Chilwell, Geelong"
-   },
-   {
-    "f": "Fish_for_sale_inside_fish_and_chip_and_seafood_shop,_Cairns.jpg",
-    "w": 4032,
-    "h": 2268,
-    "lic": "CC BY-SA 2.0",
-    "art": "Philip Mallis",
-    "desc": "Fish for sale inside fish and chip and seafood shop, Cairns"
-   },
-   {
-    "f": "Interior_of_fish_and_chip_and_seafood_shop,_Cairns.jpg",
-    "w": 4032,
-    "h": 2268,
-    "lic": "CC BY-SA 2.0",
-    "art": "Philip Mallis",
-    "desc": "Interior of fish and chip and seafood shop, Cairns"
-   },
-   {
-    "f": "Hull_Road_Fish_and_Chips,_Mooroolbark.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 2.0",
-    "art": "Philip Mallis",
-    "desc": "Hull Road Fish and Chips, Mooroolbark"
-   },
-   {
-    "f": "Altona_Bay_Fish_&_Chips_shop_at_Somers_Parade_Shops_in_Altona,_Melbourne.jpg",
-    "w": 1024,
-    "h": 771,
-    "lic": "CC BY-SA 4.0",
-    "art": "Philip Mallis",
-    "desc": "Altona Bay Fish &amp; Chips shop at Somers Parade Shops in Altona, Melbourne"
-   },
-   {
-    "f": "Interior_of_Southern_Seas_Fish_and_Chip_Shop_in_Chelsea,_Melbourne.jpg",
-    "w": 3030,
-    "h": 4025,
-    "lic": "CC BY-SA 4.0",
-    "art": "Philip Mallis",
-    "desc": "Interior of Southern Seas Fish and Chip Shop in Chelsea, Melbourne"
-   },
-   {
-    "f": "RIVERSIDE_FISH_AND_CHIPS_KINLOCHLEVEN_SCOTLAND_SEP_2013_(9702381245).jpg",
-    "w": 4460,
-    "h": 2832,
-    "lic": "CC BY-SA 2.0",
-    "art": "calflier001",
-    "desc": "RIVERSIDE FISH AND CHIPS KINLOCHLEVEN SCOTLAND SEP 2013"
-   },
-   {
-    "f": "'Seven_Seas'_Fish_and_Chip_shop_on_Wembley_Avenue,_Yarraville.jpg",
-    "w": 5184,
-    "h": 3456,
-    "lic": "CC BY-SA 2.0",
-    "art": "Philip Mallis",
-    "desc": "'Seven Seas' Fish and Chip shop on Wembley Avenue, Yarraville"
-   }
-  ]
- },
- "fcR-5": {
-  "q": "Fish and chips newspaper",
-  "c": [
-   {
-    "f": "1973_-_Arthur_Treachers_Fish_&_Chips_-_12_May_MC_-_Allentown_PA.jpg",
-    "w": 2809,
-    "h": 2045,
-    "lic": "Public domain",
-    "art": "self scanned",
-    "desc": "Arthur Treachers Fish &amp; Chips"
-   },
-   {
-    "f": "Fish_and_chip_dinner.jpg",
-    "w": 5312,
-    "h": 2988,
-    "lic": "CC BY-SA 4.0",
-    "art": "Aerokorngal",
-    "desc": "Nothing like good comfort food for our inaugural dinner last year in London. Great accent too bringing it out on the paper with newspaper style print!"
-   },
-   {
-    "f": "Chips_in_newspaper_cone.jpg",
-    "w": 3000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Anke Klitzing",
-    "desc": "Chips (French Fries) in newspaper cone, Dublin, Ireland, 2021. A newspaper cone or newspaper wrapping is a tradition way to serve chips, or fish and chips, in I"
-   },
-   {
-    "f": "Noosa_-_Barramundi_and_chips.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "GameBoy2936",
-    "desc": "Barramundi and chips served at a restaurant in Noosaville."
-   },
-   {
-    "f": "Helix,_v.1,_no.6,_Jun._23,_1967_-_DPLA_-_961d05f5a48a886514e066f36ac49228_(page_10).jpg",
-    "w": 4686,
-    "h": 7102,
-    "lic": "Public domain",
-    "art": "Dorpat, Paul",
-    "desc": "Cover: 'U.S. Invaded' parody"
-   }
-  ]
- },
- "drR-0": {
-  "q": "Potato harvest Belarus",
-  "c": []
- },
- "drR-1": {
-  "q": "Potato grater",
-  "c": [
-   {
-    "f": "Kartoffelreibe.jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 3.0",
-    "art": "Hutschi",
-    "desc": "Potato grater with potato"
-   },
-   {
-    "f": "Spezielles_Küchensieb_oder_vielleicht_eine_Reibe.jpg",
-    "w": 3896,
-    "h": 1528,
-    "lic": "CC BY-SA 4.0",
-    "art": "Theoprakt",
-    "desc": "Eine Kartoffelreibe aus Draht, zum händischen zerreiben von rohen Kartoffeln für Kartoffelpuffer. Sie ähnelt vom Aufbau her den Maler-Abrollsieben aus Draht, is"
-   },
-   {
-    "f": "Pikat5.JPG",
-    "w": 2592,
-    "h": 1944,
-    "lic": "CC BY-SA 3.0",
-    "art": "Rderksen at nl.wikipedia",
-    "desc": "Aardappels raspen"
-   },
-   {
-    "f": "Küchenreibe_02_(fcm).jpg",
-    "w": 2752,
-    "h": 2150,
-    "lic": "CC BY-SA 3.0",
-    "art": "Frank C. Müller",
-    "desc": "Bildinhalt: Küchenreibe mit Kartoffel in Edelstahlschüssel vor grauem Hintergrund. Aufnahmeort: Baden-Baden, Deutschland Aufnahmetag: 2010-02-27 Fotograf: Frank"
-   }
-  ]
- },
- "drR-2": {
-  "q": "Machanka",
-  "c": [
-   {
-    "f": "Machanka.jpg",
-    "w": 3456,
+    "f": "Churros_con_chocolate_Barcelona.jpg",
+    "w": 3888,
     "h": 2592,
-    "lic": "CC BY-SA 3.0",
-    "art": "Kagor",
-    "desc": "uk:Мачанка. Страва з домашнього uk:сиру та сметани"
+    "lic": "CC BY 2.0",
+    "art": "tahaji",
+    "desc": "Tomando unos churros con chocolate, en Barcelona."
+   },
+   {
+    "f": "Churros_con_Chocolate_en_San_Sebastián.jpg",
+    "w": 3504,
+    "h": 2336,
+    "lic": "CC BY 2.0",
+    "art": "Tim Lucas from Sydney, Australia",
+    "desc": "Crispy churros with thick, not-too-sweet chocolate. San Sebastian (Spain)"
+   },
+   {
+    "f": "Churros_met_Chocoladesaus.jpg",
+    "w": 1920,
+    "h": 1280,
+    "lic": "CC BY-SA 4.0",
+    "art": "Christ.boogaerts",
+    "desc": "Dessert: Churros met Chocoladesaus"
    }
   ]
  },
- "drR-3": {
-  "q": "Draniki",
+ "chA-1": {
+  "q": "Chocolatería San Ginés",
   "c": [
    {
-    "f": "Potato_pancakes.jpg",
+    "f": "Crowds_queue_to_enter_Chocolatería_San_Ginés._Taken_December_1990.jpg",
+    "w": 800,
+    "h": 1121,
+    "lic": "CC0",
+    "art": "Zillahintay",
+    "desc": "Crowds queue to enter Chocolatería San Ginés"
+   },
+   {
+    "f": "Crowds_queue_to_enter_Madrid’s_iconic_Chocolatería_San_Ginés,_a_landmark_café_since_1894._Taken_December_1990.jpg",
+    "w": 1142,
+    "h": 1600,
+    "lic": "CC BY-SA 4.0",
+    "art": "Girlwholovessunset",
+    "desc": "Crowds queue to enter Madrid’s iconic Chocolatería San Ginés"
+   },
+   {
+    "f": "Madrid_-_Chocolatería_San_Ginés_5.jpg",
+    "w": 1506,
+    "h": 1895,
+    "lic": "CC0",
+    "art": "Zarateman",
+    "desc": "Madrid - Chocolatería San Ginés"
+   },
+   {
+    "f": "Chocolatería_San_Ginés_(10512648395).jpg",
+    "w": 4000,
+    "h": 2248,
+    "lic": "CC BY-SA 2.0",
+    "art": "WeI-chieh Chiu from Taipei, Taiwan",
+    "desc": "Chocolatería San Ginés"
+   },
+   {
+    "f": "Madrid_-_Chocolatería_San_Ginés_2.JPG",
+    "w": 1536,
+    "h": 2048,
+    "lic": "CC0",
+    "art": "Zarateman",
+    "desc": "Madrid - Chocolatería San Ginés"
+   },
+   {
+    "f": "Madrid_-_Chocolatería_San_Ginés_4.JPG",
+    "w": 1536,
+    "h": 2048,
+    "lic": "CC0",
+    "art": "Zarateman",
+    "desc": "Madrid - Chocolatería San Ginés"
+   },
+   {
+    "f": "Madrid_-_Chocolatería_San_Ginés_3.JPG",
+    "w": 1536,
+    "h": 2048,
+    "lic": "CC0",
+    "art": "Zarateman",
+    "desc": "Madrid - Chocolatería San Ginés"
+   },
+   {
+    "f": "Madrid_-_Chocolatería_San_Ginés_1.JPG",
+    "w": 1536,
+    "h": 2048,
+    "lic": "CC0",
+    "art": "Zarateman",
+    "desc": "Madrid - Chocolatería San Ginés"
+   },
+   {
+    "f": "At_San_Gines_again._One_of_the_oldest_chocolate_con_churros_in_Madrid_(18761909709).jpg",
+    "w": 640,
+    "h": 640,
+    "lic": "CC BY-SA 2.0",
+    "art": "Ash Chuan from London, United Kingdom",
+    "desc": "At San Gines again. One of the oldest chocolate con churros in #mad #food #churros"
+   },
+   {
+    "f": "The_Chocolatería_San_Ginés_in_Madrid,_Spain.JPG",
+    "w": 3456,
+    "h": 4608,
+    "lic": "CC BY-SA 4.0",
+    "art": "David Adam Kess",
+    "desc": "Inside the Chocolatería San Ginés in Madrid, Spain '"
+   },
+   {
+    "f": "Madrid_-_Chocolatería_San_Ginés_(36031401886).jpg",
+    "w": 3456,
+    "h": 5184,
+    "lic": "CC BY 2.0",
+    "art": "Fred Romero from Paris, France",
+    "desc": "Sol | Pasadizo San Ginés Chocolatería San Ginés."
+   },
+   {
+    "f": "Chocolatería_San_Ginés_-_Churros_in_Madrid_(52108735568).jpg",
+    "w": 4648,
+    "h": 3486,
+    "lic": "CC BY 2.0",
+    "art": "ajay_suresh",
+    "desc": "Madrid, Spain"
+   }
+  ]
+ },
+ "chA-2": {
+  "q": "Churra sheep",
+  "c": [
+   {
+    "f": "Churra_ewes_and_lambs_in_Segovia.jpg",
+    "w": 1024,
+    "h": 685,
+    "lic": "CC BY 2.0",
+    "art": "Fernando García from Madrid, España",
+    "desc": "Churra ewes and lambs in the Spanish province of Segovia."
+   },
+   {
+    "f": "Churra_sheep.jpg",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY-SA 4.0",
+    "art": "Abbas cucaniensis",
+    "desc": "Churra sheep from Dehesa de Espinosilla, Palencia, Spain."
+   },
+   {
+    "f": "Churra_sheep_-_Genetic_mutation_exchange_resultant_anomaly_birth.jpg",
+    "w": 16320,
+    "h": 12240,
+    "lic": "CC BY-SA 4.0",
+    "art": "ToprakM",
+    "desc": "Churra sheep - Genetic mutation exchange resultant anomaly birth"
+   },
+   {
+    "f": "Churra_sheep_2_-_Genetic_mutation_exchange_resultant_anomaly_birth.jpg",
+    "w": 16320,
+    "h": 12240,
+    "lic": "CC BY-SA 4.0",
+    "art": "ToprakM",
+    "desc": "Churra sheep - Genetic mutation exchange resultant anomaly birth"
+   },
+   {
+    "f": "Sementales_raza_churra.jpg",
+    "w": 1147,
+    "h": 735,
+    "lic": "CC BY 3.0",
+    "art": "Churroteo",
+    "desc": "Dos sementales de raza churra en una pradera"
+   },
+   {
+    "f": "Lechazos_raza_churra.jpg",
+    "w": 1153,
+    "h": 782,
+    "lic": "CC BY 3.0",
+    "art": "",
+    "desc": ""
+   },
+   {
+    "f": "Churra_Tensina.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 3.0",
+    "art": "",
+    "desc": ""
+   },
+   {
+    "f": "Ovejas_churras_en_Burgos.jpg",
+    "w": 960,
+    "h": 720,
+    "lic": "CC BY-SA 4.0",
+    "art": "Lademandamanda",
+    "desc": "Ovejas churras en Barbadillo de Herreros"
+   },
+   {
+    "f": "Ovejas_raza_churra.jpg",
+    "w": 1792,
+    "h": 1200,
+    "lic": "CC BY-SA 3.0",
+    "art": "",
+    "desc": ""
+   },
+   {
+    "f": "Ovejas_Churras_en_la_Sierra_de_la_Demanda.jpg",
+    "w": 2048,
+    "h": 1232,
+    "lic": "CC BY-SA 4.0",
+    "art": "Lademandamanda",
+    "desc": "Ovejas en Barbadillo de Herreros-Sierra de la Demanda"
+   },
+   {
+    "f": "Teruel_black-eyed_sheep,_Spain.jpg",
+    "w": 12000,
+    "h": 8000,
+    "lic": "CC0",
+    "art": "Joselodos",
+    "desc": "Teruel black-eyed sheep, Spain"
+   },
+   {
+    "f": "Churra_Algarvia_(53587414875).jpg",
+    "w": 3281,
+    "h": 1845,
+    "lic": "CC0",
+    "art": "Johan Schepers from Netherlands",
+    "desc": "A couple Churra Algarvia sheeps Een stel Churra Algarvia schapen. Ze zijn voornamelijk te vinden in de regio Faro."
+   }
+  ]
+ },
+ "chA-3": {
+  "q": "Youtiao",
+  "c": [
+   {
+    "f": "Youtiao_from_Oakland,_CA_(1).jpg",
+    "w": 1440,
+    "h": 2560,
+    "lic": "CC BY-SA 4.0",
+    "art": "NeoBatfreak",
+    "desc": "Pieces of Youtiao at a dinder in Oakland's Chinatown"
+   },
+   {
+    "f": "Youtiao.jpg",
+    "w": 6048,
+    "h": 4032,
+    "lic": "CC0",
+    "art": "Popo le Chien",
+    "desc": "Chinese Youtiao, a type of fried dough commonly found in Northern China."
+   },
+   {
+    "f": "Youtiao_(85837).jpg",
+    "w": 7349,
+    "h": 4542,
+    "lic": "CC BY-SA 4.0",
+    "art": "SarKaLay စာကလေး",
+    "desc": "Youtiao မုန့်စိမ်းချောင်း ၊ အီကြာကွေး"
+   },
+   {
+    "f": "Youtiao_and_a_tea_egg_at_Xixinlitun_Breakfast_(20220324073733).jpg",
+    "w": 4032,
+    "h": 2688,
+    "lic": "CC BY-SA 4.0",
+    "art": "N509FZ",
+    "desc": "CNY 2.00 for a serving of Youtiao (actually two), and another 2.00 for an egg."
+   },
+   {
+    "f": "Youtiao,_Doufunao_and_tea_egg_at_Xixinlitun_Breakfast_(20220324073746).jpg",
+    "w": 4032,
+    "h": 2688,
+    "lic": "CC BY-SA 4.0",
+    "art": "N509FZ",
+    "desc": "CNY 7.50 altogether: Youtiao 2.00, Doufunao 3.50, tea egg 2.00."
+   },
+   {
+    "f": "Doujiang_and_youtiao_Taipei.jpg",
+    "w": 1164,
+    "h": 776,
+    "lic": "CC BY-SA 4.0",
+    "art": "KQuhen",
+    "desc": "Doujiang and youtiao from Fu Hang Soy Milk in Taipei, Taiwan"
+   },
+   {
+    "f": "Youtiao_from_Oakland,_CA_(2).jpg",
+    "w": 1440,
+    "h": 2560,
+    "lic": "CC BY-SA 4.0",
+    "art": "NeoBatfreak",
+    "desc": "Pieces of Youtiao at a dinder in Oakland's Chinatown"
+   },
+   {
+    "f": "Youtiao_2012_Changhua_Lantern_Festival.JPG",
     "w": 2560,
     "h": 1920,
-    "lic": "CC BY-SA 2.0",
-    "art": "Photo made by Daniel Spils and uploaded to flickr.com",
-    "desc": "Potato pancakes."
-   },
-   {
-    "f": "Draniki-spb.jpg",
-    "w": 2048,
-    "h": 1152,
-    "lic": "CC BY-SA 4.0",
-    "art": "Messir",
-    "desc": "Драники в Торговом Центре \"Пик\" на Сенной (Санкт-Петербург)"
-   },
-   {
-    "f": "Belorussian_national_potato_meal_\"draniki\"_and_a_cup_of_drink..JPG",
-    "w": 1600,
-    "h": 1200,
     "lic": "CC BY-SA 3.0",
-    "art": "Александр Корчик",
-    "desc": "Обед в кафе в Минске."
+    "art": "金肅",
+    "desc": "​油條與杏仁茶"
    },
    {
-    "f": "Frische,_selbstgemachte_Reibekuchen-8786.jpg",
-    "w": 3663,
+    "f": "Eating_Youtiao_at_Macao.jpg",
+    "w": 3456,
+    "h": 4608,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pauloleong2002",
+    "desc": "By folk culture, Youtiao is created against Song Dynasty official Qin Hui, who is said to have orchestrated the plot to frame the general Yue Fei, an icon of pa"
+   },
+   {
+    "f": "VM_5119_Gaoqiao_Township_breakfast_youtiao_stall.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 3.0",
+    "art": "User:Vmenkov",
+    "desc": "A breakfast stand in the main street of of Gaoqiao Township, Xingshan County, Hubei."
+   },
+   {
+    "f": "အီကြာကွေး.jpg",
+    "w": 5847,
+    "h": 5199,
+    "lic": "CC BY-SA 4.0",
+    "art": "SarKaLay စာကလေး",
+    "desc": "Youtiao /အီကြာကွေး / ဂျုံဖြင့်ပြုလုပ်သည်။"
+   },
+   {
+    "f": "Cakwe_BuChe.jpg",
+    "w": 8000,
+    "h": 6000,
+    "lic": "CC BY-SA 4.0",
+    "art": "AingBC",
+    "desc": "Cakwe"
+   }
+  ]
+ },
+ "chA-4": {
+  "q": "Churrería",
+  "c": [
+   {
+    "f": "Churrería_El_Moro_2025_01.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "ProtoplasmaKid",
+    "desc": "People lining up to enter Churrería El Moro on Eje Central, Mexico City, Mexico."
+   },
+   {
+    "f": "Churrería_El_Moro_2025_02.jpg",
+    "w": 4000,
+    "h": 6000,
+    "lic": "CC BY-SA 4.0",
+    "art": "ProtoplasmaKid",
+    "desc": "Cooks at Churrería El Moro, Mexico City, Mexico."
+   },
+   {
+    "f": "Churrería_El_Moro_2025_03.jpg",
+    "w": 4000,
+    "h": 6000,
+    "lic": "CC BY-SA 4.0",
+    "art": "ProtoplasmaKid",
+    "desc": "Cook cuts meat al pastor to make tortas at Churrería El Moro, Mexico City, Mexico."
+   },
+   {
+    "f": "Churrería_El_Moro_entrance,_Centro,_Eje_Central,_December_2025.jpg",
+    "w": 3180,
+    "h": 2875,
+    "lic": "CC BY-SA 4.0",
+    "art": "Keizers",
+    "desc": "Churrería El Moro entrance, Centro, Eje Central, December 2025"
+   },
+   {
+    "f": "Churrería_La_Unión_(Mr._Churro).jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Daniel Capilla",
+    "desc": "Churrería La Unión (Mr. Churro), churrería-chocolatería-cafetería en el número 4 de la calle Eduardo R. España, Málaga, España."
+   },
+   {
+    "f": "Exterior,_Churrería_El_Moro,_Av._México,_Hipódromo,_Condesa,_Nov._2026_(6).jpg",
+    "w": 3213,
+    "h": 5712,
+    "lic": "CC BY-SA 4.0",
+    "art": "Keizers",
+    "desc": "Exterior, Churrería El Moro, Av. México, Hipódromo, Condesa, Nov. 2026 (1)"
+   },
+   {
+    "f": "Churrería_El_Moro,_Av._México,_Hipódromo,_Condesa,_Nov._2026_(1).jpg",
+    "w": 4883,
     "h": 2747,
     "lic": "CC BY-SA 4.0",
-    "art": "Raimond Spekking",
-    "desc": "Fresh potato pancakes"
+    "art": "Keizers",
+    "desc": "Churrería El Moro, Av. México, Hipódromo, Condesa, Nov. 2026 (1)"
    },
    {
-    "f": "2023.02.01_Draniki_with_Guliash_in_Cafe_Vasilki_in_Minsk_Belarus.jpg",
-    "w": 4032,
-    "h": 3024,
+    "f": "Churrería_El_Moro,_Av._México,_Hipódromo,_Condesa,_Nov._2026_(5).jpg",
+    "w": 5712,
+    "h": 3213,
     "lic": "CC BY-SA 4.0",
-    "art": "Dina Panayotis",
-    "desc": "Драники с говяжьим гуляшом в кафе \"Васильки\" в Минске. Начало февраля 2023 года."
+    "art": "Keizers",
+    "desc": "Churrería El Moro, Av. México, Hipódromo, Condesa, Nov. 2026 (1)"
    },
    {
-    "f": "2024.04.19_Potato_Pancakes_Belarusian_Draniki_Restaurants_of_Gostiny_Dwor_Nekhachevo.jpg",
-    "w": 3843,
-    "h": 2882,
-    "lic": "CC BY-SA 4.0",
-    "art": "Rabbi Mendl",
-    "desc": "Драники в ресторане \"Гостиного двора\" в Нехачево, Ивацевичский район, Брестская область"
-   },
-   {
-    "f": "Potato_pancakes_with_meat_filling-3.jpg",
+    "f": "Churrería_El_Moro_2.jpg",
     "w": 5472,
     "h": 3648,
-    "lic": "CC BY-SA 4.0",
-    "art": "Eugene Zelenko",
-    "desc": "Potato pancakes with meat filling. Thanks, Olga!"
-   },
-   {
-    "f": "Potato_pancakes_with_meat_filling-1.jpg",
-    "w": 5472,
-    "h": 3648,
-    "lic": "CC BY-SA 4.0",
-    "art": "Eugene Zelenko",
-    "desc": "Potato pancakes with meat filling. Thanks, Olga!"
-   },
-   {
-    "f": "Potato_pancakes_with_meat_filling-2.jpg",
-    "w": 5472,
-    "h": 3648,
-    "lic": "CC BY-SA 4.0",
-    "art": "Eugene Zelenko",
-    "desc": "Potato pancakes with meat filling. Thanks, Olga!"
-   },
-   {
-    "f": "Potato_pancakes_with_meat_filling-4.jpg",
-    "w": 5472,
-    "h": 3648,
-    "lic": "CC BY-SA 4.0",
-    "art": "Eugene Zelenko",
-    "desc": "Potato pancakes with meat filling. Thanks, Olga!"
-   },
-   {
-    "f": "The_meal_in_Belorussian_cafe_in_Vitebsk..JPG",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY-SA 3.0",
-    "art": "Александр Корчик",
-    "desc": "Обед в кафе в Витебске."
-   },
-   {
-    "f": "Тертюхи_з_сметаною.png",
-    "w": 805,
-    "h": 629,
-    "lic": "CC BY-SA 4.0",
-    "art": "Любмир",
-    "desc": "Деруни або тертюхи — з тертої картоплі, яєць і борошна, які традиційно смажать на сковороді з використанням рослинної олії. До дерунів зазвичай додають трохи ци"
-   }
-  ]
- },
- "drR-4": {
-  "q": "Boxty",
-  "c": [
-   {
-    "f": "Boxty_triangle.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC0",
-    "art": "さえぼー",
-    "desc": "A slice of boxty served as part of Irish breakfast at Bewley's Grafton Street"
-   },
-   {
-    "f": "BoxtyDumplings.jpg",
-    "w": 3006,
-    "h": 2530,
-    "lic": "CC0",
-    "art": "さえぼー",
-    "desc": "Boxty dumplings, corned beef, and vegetables at Gallagher's Boxty House, Dublin"
-   },
-   {
-    "f": "Irish_Breakfast_with_boxty.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC0",
-    "art": "さえぼー",
-    "desc": "Irish breakfast at Bewley's Grafton Street"
-   },
-   {
-    "f": "Boxty2.jpg",
-    "w": 2992,
-    "h": 2456,
-    "lic": "CC0",
-    "art": "さえぼー",
-    "desc": "A boxty pancake with apple and ice cream at Gallagher's Boxty House, Dublin"
-   },
-   {
-    "f": "Boxty_with_beef_and_squash.jpg",
-    "w": 2152,
-    "h": 1888,
-    "lic": "CC BY 3.0",
-    "art": "Original uploaded by DavidBailey (Transfered by Diádoco)",
-    "desc": "A photograph showing a bastardised version of the Irish dish boxty, prepared with beef and squash."
-   },
-   {
-    "f": "Ansolas_boxty.jpg",
-    "w": 2965,
-    "h": 2319,
-    "lic": "CC0",
-    "art": "さえぼー",
-    "desc": "Boxsty served in An Solas, Tokyo"
-   },
-   {
-    "f": "Ansolas_boxty_2.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC0",
-    "art": "さえぼー",
-    "desc": "Boxsty served in An Solas, Tokyo"
-   }
-  ]
- },
- "phR-0": {
-  "q": "Nam Định",
-  "c": [
-   {
-    "f": "Nam_Định_1924.jpg",
-    "w": 7441,
-    "h": 4768,
-    "lic": "Public domain",
-    "art": "Service du cadastre / Service géographique de l'Indochine",
-    "desc": "Nam Định in 1924"
-   },
-   {
-    "f": "Nhà_thờ_Lớn_thành_phố_Nam_Định.jpg",
-    "w": 2858,
-    "h": 3930,
-    "lic": "CC BY-SA 4.0",
-    "art": "TaiwaneseWaveVN",
-    "desc": "Nam Dinh's Nha tho Lon, at 16 Hai Ba Trung Street, Nam Dinh City, Nam Dinh Province, Vietnam."
-   },
-   {
-    "f": "Khách_sạn_Nam_Cường_Nam_Định_(Nam_Cuong_Nam_Dinh_Hotel,_Vietnam).jpg",
-    "w": 4027,
-    "h": 3244,
-    "lic": "CC BY-SA 4.0",
-    "art": "TaiwaneseWaveVN",
-    "desc": "Khách sạn Nam Cường Nam Định, tên cũ là khách sạn Nacimex - Nam Định. Đây là tòa tháp cao nhất Nam Định tính đến thời điểm hiện tại (năm 2018). Ảnh chụp góc qua"
-   },
-   {
-    "f": "Khách_sạn_Nam_Cường_Nam_Định_(Nam_Cuong_Nam_Dinh_Hotel,_Vietnam)_001.jpg",
-    "w": 3456,
-    "h": 4608,
-    "lic": "CC BY-SA 4.0",
-    "art": "TaiwaneseWaveVN",
-    "desc": "Khách sạn Nam Cường Nam Định, tên cũ là khách sạn Nacimex - Nam Định.Địa chỉ: Lô 24, đại lộ Đông A, khu đô thị mới Hòa Vượng, thành phố Nam Định, tỉnh Nam Định."
-   },
-   {
-    "f": "Khách_sạn_Nam_Cường_Nam_Định_(Nam_Cuong_Nam_Dinh_Hotel,_Vietnam)_(01).jpg",
-    "w": 3456,
-    "h": 4608,
-    "lic": "CC BY-SA 4.0",
-    "art": "TaiwaneseWaveVN",
-    "desc": "Khách sạn Nam Cường Nam Định, tên cũ là khách sạn Nacimex - Nam Định. Đây là tòa tháp cao nhất Nam Định tính đến thời điểm hiện tại (năm 2018). Ảnh chụp góc qua"
-   },
-   {
-    "f": "Khách_sạn_Nam_Cường_Nam_Định_(Nam_Cuong_Nam_Dinh_Hotel,_Vietnam)_004.jpg",
-    "w": 3456,
-    "h": 4608,
-    "lic": "CC BY-SA 4.0",
-    "art": "TaiwaneseWaveVN",
-    "desc": "Khách sạn Nam Cường Nam Định, tên cũ là khách sạn Nacimex - Nam Định.Địa chỉ: Lô 24, đại lộ Đông A, khu đô thị mới Hòa Vượng, thành phố Nam Định, tỉnh Nam Định."
-   },
-   {
-    "f": "Khách_sạn_Nam_Cường_Nam_Định_(Nam_Cuong_Nam_Dinh_Hotel,_Vietnam)_003.jpg",
-    "w": 2516,
-    "h": 3291,
-    "lic": "CC BY-SA 4.0",
-    "art": "TaiwaneseWaveVN",
-    "desc": "Khách sạn Nam Cường Nam Định, tên cũ là khách sạn Nacimex - Nam Định.Địa chỉ: Lô 24, đại lộ Đông A, khu đô thị mới Hòa Vượng, thành phố Nam Định, tỉnh Nam Định."
-   },
-   {
-    "f": "Khách_sạn_Nam_Cường_Nam_Định_(Nam_Cuong_Nam_Dinh_Hotel,_Vietnam)_002.jpg",
-    "w": 3408,
-    "h": 4505,
-    "lic": "CC BY-SA 4.0",
-    "art": "TaiwaneseWaveVN",
-    "desc": "Khách sạn Nam Cường Nam Định, tên cũ là khách sạn Nacimex - Nam Định.Địa chỉ: Lô 24, đại lộ Đông A, khu đô thị mới Hòa Vượng, thành phố Nam Định, tỉnh Nam Định."
-   },
-   {
-    "f": "Cửa_Đông_Nam_Định_Plaza.jpg",
-    "w": 3456,
-    "h": 4608,
-    "lic": "CC BY-SA 4.0",
-    "art": "TaiwaneseWaveVN",
-    "desc": "Cua Dong Nam Dinh Plaza, at 158 Tran Hung Dao Road, Nam Dinh City, Nam Dinh Province, Vietnam."
-   },
-   {
-    "f": "Nhà_văn_hóa_3-2_tỉnh_Nam_Định_(Nam_Dinh_3-2_Culture_House)_(02).jpg",
-    "w": 3922,
-    "h": 2240,
-    "lic": "CC BY-SA 4.0",
-    "art": "TaiwaneseWaveVN",
-    "desc": "Nam Dinh 3-2 Culture House, at 155 Nguyen Du Road, Nam Dinh City, Nam Dinh Province, Vietnam."
-   },
-   {
-    "f": "Đại_lý_Hyundai_Nam_Định_(02).jpg",
-    "w": 2144,
-    "h": 1411,
-    "lic": "CC BY-SA 4.0",
-    "art": "TaiwaneseWaveVN",
-    "desc": "Nam Dinh Hyundai showroom, at 9A Dong A Boulevard, Nam Dinh City, Nam Dinh Province, Vietnam."
-   },
-   {
-    "f": "220_Trần_Hưng_Đạo,_thành_phố_Nam_Định,_tỉnh_Nam_Định_(1).jpg",
-    "w": 3456,
-    "h": 4608,
-    "lic": "CC BY-SA 4.0",
-    "art": "I Love Triệu Đà",
-    "desc": "Ngôi nhà cũ mang phong cách Pháp ở số 220 đường Trần Hưng Đạo, thành phố Nam Định, tỉnh Nam Định.Xây dựng vào thời Pháp thuộc, tức giai đoạn Nguyễn mạt (cuối th"
-   }
-  ]
- },
- "phR-1": {
-  "q": "Phở gà",
-  "c": [
-   {
-    "f": "Phở_gà_and_Vietnamese_Sprill_Roll_Taipei.jpg",
-    "w": 4080,
-    "h": 3072,
-    "lic": "CC BY-SA 4.0",
-    "art": "Allervous",
-    "desc": "​阿麗越南河粉的越式雞肉米粉與粉卷"
-   },
-   {
-    "f": "Vietnamese_Pho.jpg",
-    "w": 3015,
-    "h": 3016,
-    "lic": "CC BY-SA 4.0",
-    "art": "Nowforever",
-    "desc": "Vietnamese chicken soup (Pho)"
-   },
-   {
-    "f": "Vietnamská_kuřecí_polévka_“phở_gà“_se_širokými_rýžovými_nudlemi_02.JPG",
-    "w": 1600,
-    "h": 1065,
-    "lic": "CC BY-SA 4.0",
-    "art": "Horakvlado",
-    "desc": "Vietnamese chicken soup \"phở gà\" with wide rice noodles \"bánh phở\"."
-   },
-   {
-    "f": "Vietnamská_kuřecí_polévka_“phở_gà“_se_širokými_rýžovými_nudlemi_01.JPG",
-    "w": 1600,
-    "h": 1065,
-    "lic": "CC BY-SA 4.0",
-    "art": "Horakvlado",
-    "desc": "Vietnamese chicken soup \"phở gà\" with wide rice noodles \"bánh phở\"."
-   },
-   {
-    "f": "Homemade_\"Phở_gà\"_by_A.jpeg",
-    "w": 3024,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "李媖子",
-    "desc": "Phở gà tự nấu, dùng để tặng WikiLove"
-   },
-   {
-    "f": "Pho_ga_(noodle_soup_with_chicken),_Hanoi_(6945821707).jpg",
-    "w": 2448,
-    "h": 1380,
     "lic": "CC BY 2.0",
-    "art": "David McKelvey from Brisbane, Australia",
-    "desc": "Phở or pho is a Vietnamese noodle soup consisting of broth, rice noodles called bánh phở, a few herbs, and meat, primarily made with either beef or chicken. Phở"
+    "art": "City Foodsters",
+    "desc": "Centro Histórico, Mexico City."
    },
    {
-    "f": "Món_ăn_Đông_Hà,_Tết_2022_(phở_Lý_Quốc_sư_ở_công_viên_Cọ_Dầu)_(2).jpg",
-    "w": 3024,
-    "h": 3555,
+    "f": "Churrería_in_Roldán,_Torre-Pacheco.jpg",
+    "w": 5269,
+    "h": 4224,
+    "lic": "CC BY 4.0",
+    "art": "Anidae",
+    "desc": "Churrería in Roldán, Torre-Pacheco, Murcia, Spain"
+   },
+   {
+    "f": "Churrería_El_Moro,_Av._México,_Hipódromo,_Condesa,_Nov._2026_(3).jpg",
+    "w": 4993,
+    "h": 2809,
     "lic": "CC BY-SA 4.0",
-    "art": "Phương Huy",
-    "desc": "Cuisine of Vietnam"
+    "art": "Keizers",
+    "desc": "Churrería El Moro, Av. México, Hipódromo, Condesa, Nov. 2026 (1)"
    },
    {
-    "f": "Chicken_Pho,_Pho_21,_Montparnasse,_Paris_001.jpg",
+    "f": "Churrería_El_Moro,_Av._México,_Hipódromo,_Condesa,_Nov._2026_(2).jpg",
+    "w": 3433,
+    "h": 5287,
+    "lic": "CC BY-SA 4.0",
+    "art": "Keizers",
+    "desc": "Churrería El Moro, Av. México, Hipódromo, Condesa, Nov. 2026 (1)"
+   }
+  ]
+ },
+ "chA-5": {
+  "q": "Puerta del Sol New Year",
+  "c": [
+   {
+    "f": "Víspera_Nochevieja_Sol.jpg",
+    "w": 3008,
+    "h": 2000,
+    "lic": "CC BY 2.0",
+    "art": "Tinou Bao from San Francisco, USA",
+    "desc": "New Year´s Eve Eve (December 30) in Puerto del Sol. Was crazy. Never seen such a big pre-party before."
+   },
+   {
+    "f": "Puertadelsolmadridnight.JPG",
+    "w": 2304,
+    "h": 3072,
+    "lic": "Public domain",
+    "art": "Byeonggwan",
+    "desc": "Spanish street view of Madrid near Puerta del Sol. After the fiesta nochevieja of Spain."
+   },
+   {
+    "f": "Nochevieja_puertadelsol_2006.jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC BY 2.0",
+    "art": "JP Puerta",
+    "desc": "Nochevieja en la Puerta del Sol de Madrid (España), año 2006."
+   },
+   {
+    "f": "1926-01-01,_La_Nación,_Esperando_al_año_nuevo,_Pío.jpg",
+    "w": 2177,
+    "h": 1869,
+    "lic": "Public domain",
+    "art": "José Pío Alonso",
+    "desc": "Esperando al año nuevo. Aspecto que ofrecía anoche la Puerta del Sol; el ruido no se oye; pero palabra de honor que era tremendo. Fot. Pío."
+   },
+   {
+    "f": "Spain-32_-_Casa_de_Correos_(2218072087).jpg",
+    "w": 6765,
+    "h": 4581,
+    "lic": "CC BY-SA 2.0",
+    "art": "Dennis G. Jarvis",
+    "desc": "Puerta del Sol has the famous clock all Spaniards turn their eyes to on New Year’s Eve. The clock tower perches on a building called the “Casa de Correos”, the "
+   },
+   {
+    "f": "Reloj_Madrid_new_year.pav.jpg",
+    "w": 713,
+    "h": 809,
+    "lic": "CC BY-SA 3.0",
+    "art": "Pavlemadrid commons",
+    "desc": "Reloj nacional de España in Puerta del Sol, Madrid"
+   },
+   {
+    "f": "Big_Ben_-_London_-_photo_picture_image_photography_(9583590881).jpg",
+    "w": 1905,
+    "h": 4942,
+    "lic": "CC BY 2.0",
+    "art": "Grand Parc - Bordeaux, France from France",
+    "desc": "Big Ben est le surnom de la grande cloche de 13,5 tonnes installée dans la Tour de l'Horloge (Clock Tower) du Palais de Westminster, le siège du parlement brita"
+   },
+   {
+    "f": "Dan_Flavin,_Untitled_(to_Don_Judd,_Colorist)_1–5_(1987),_Tate_Modern,_London,_UK.jpg",
+    "w": 4947,
+    "h": 3298,
+    "lic": "CC BY 2.0",
+    "art": "Grand Parc—Bordeaux, France from France",
+    "desc": "Dan Flavin, Untitled (to Don Judd, Colorist) 1–5 (1987), from the collection of the Tate Modern, London, England, United Kingdom: https://www.tate.org.uk/art/ar"
+   }
+  ]
+ },
+ "naA-0": {
+  "q": "Pastel de nata",
+  "c": [
+   {
+    "f": "Funchal_(Madeira,_Portugal),_Rua_Dr._Fernão_de_Ornelas,_Nata_7_-_Fernão_Ornelas_--_2025_--_1205.jpg",
+    "w": 6720,
+    "h": 4480,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dietmar Rabich",
+    "desc": "Display case with “Pastel de Nata” in a shop, Funchal, Madeira, Portugal"
+   },
+   {
+    "f": "Pastel_de_nata_septembre_2015.jpg",
+    "w": 3200,
+    "h": 2133,
+    "lic": "CC BY-SA 3.0",
+    "art": "Photo Claude TRUONG-NGOC",
+    "desc": "Pastel de nata"
+   },
+   {
+    "f": "Pastel_de_nata_(18616473070).jpg",
+    "w": 3200,
+    "h": 2133,
+    "lic": "CC BY 2.0",
+    "art": "fw42 from Germany",
+    "desc": "Portuguese egg tart pastry"
+   },
+   {
+    "f": "Pastel_de_nata_-_Nazare_2021.jpg",
+    "w": 4640,
+    "h": 3472,
+    "lic": "CC BY-SA 3.0",
+    "art": "Addshore",
+    "desc": "Pastel de nata - Nazare 2021"
+   },
+   {
+    "f": "Portogallo_-_pastel_de_nata_2_-_Artigiano_in_Fiera_2023.jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY 4.0",
+    "art": "Saggittarius A",
+    "desc": "Pastel de nata tra i padiglioni portoghesi all'Artigiano in Fiera del 2023."
+   },
+   {
+    "f": "Portogallo_-_pastel_de_nata_1_-_Artigiano_in_Fiera_2023.jpg",
+    "w": 2736,
+    "h": 3648,
+    "lic": "CC BY 4.0",
+    "art": "Saggittarius A",
+    "desc": "Pastel de nata tra i padiglioni portoghesi all'Artigiano in Fiera del 2023."
+   },
+   {
+    "f": "Pastel_de_Nata_-_Cornish_Bakery,_Lewes_2026-07-03.jpg",
+    "w": 8160,
+    "h": 6144,
+    "lic": "CC0",
+    "art": "Andy Li",
+    "desc": "Pastel de Nata"
+   },
+   {
+    "f": "Pastel_de_Nata_\"custard_tart\"_-_Latina_2023-12-18.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC0",
+    "art": "Andy Li",
+    "desc": "Pastel de Nata \"custard tart\" - Latina"
+   },
+   {
+    "f": "Pastel_de_Nata_-_Casa_Ferreira_2024-11-28.jpg",
+    "w": 6144,
+    "h": 8160,
+    "lic": "CC0",
+    "art": "Andy Li",
+    "desc": "Pastel de Nata - Egg custard tart"
+   },
+   {
+    "f": "Pastel_de_nata,_Vila_do_conde,_2022.jpg",
+    "w": 4640,
+    "h": 3472,
+    "lic": "CC BY-SA 3.0",
+    "art": "Addshore",
+    "desc": "Pastel de nata, Vila do conde, 2022"
+   },
+   {
+    "f": "Pastel_de_Nata_and_Latte_macchiato_-_Bussing_2024-12-03.jpg",
+    "w": 8160,
+    "h": 6144,
+    "lic": "CC0",
+    "art": "Andy Li",
+    "desc": "Pastel de Nata and Latte macchiato"
+   },
+   {
+    "f": "Pastel_de_Nata_portugais.jpg",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC BY-SA 4.0",
+    "art": "Thomon",
+    "desc": "Pastel de nata portugais dans une boulangerie-pâtisserie parisienne."
+   }
+  ]
+ },
+ "naA-1": {
+  "q": "Pastéis de Belém",
+  "c": [
+   {
+    "f": "Pastéis_de_Belém工房風景.jpg",
+    "w": 3840,
+    "h": 2160,
+    "lic": "CC BY-SA 4.0",
+    "art": "OJ-JP",
+    "desc": "Pastéis de Belém工房風景"
+   },
+   {
+    "f": "Pastéis_de_Nata_Pastéis_de_Belém_(3780458944).jpg",
+    "w": 1280,
+    "h": 849,
+    "lic": "CC BY 2.0",
+    "art": "Yusuke Kawasaki from Tokyo, Japan",
+    "desc": "Pastéis de Nata / Pastéis de Belém"
+   },
+   {
+    "f": "Pastéis_de_Belém_-13.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY 2.0",
+    "art": "claralieu",
+    "desc": "Pastéis de Belém"
+   },
+   {
+    "f": "Pastéis_de_Belém_(8917204903).jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY 2.0",
+    "art": "Jon Kristian Bernhardsen",
+    "desc": "Pastéis de Belém"
+   },
+   {
+    "f": "Takeout_•_Original_Pastéis_de_Belém_(1837)_(50660175068).jpg",
+    "w": 4887,
+    "h": 3386,
+    "lic": "CC BY 2.0",
+    "art": "Sonse",
+    "desc": "Lisbon, Portugal Next to Mosteiro dos Jerónimos was a sugar cane refinery with to a small general store. As a result of the 1820 liberal revolution, all convent"
+   },
+   {
+    "f": "Pastéis_de_Belém_-1.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY 2.0",
+    "art": "claralieu",
+    "desc": "Pastéis de Belém"
+   },
+   {
+    "f": "Pastéis_de_Belém_-5.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY 2.0",
+    "art": "claralieu",
+    "desc": "Pastéis de Belém"
+   },
+   {
+    "f": "Pastéis_de_Belém_-16.jpg",
+    "w": 4920,
+    "h": 4000,
+    "lic": "CC BY 2.0",
+    "art": "claralieu",
+    "desc": "Pastéis de Belém"
+   },
+   {
+    "f": "Pastéis_de_Belém_-24.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY 2.0",
+    "art": "claralieu",
+    "desc": "Pastéis de Belém"
+   },
+   {
+    "f": "Pastéis_de_Belém_-12.jpg",
+    "w": 5580,
+    "h": 3712,
+    "lic": "CC BY 2.0",
+    "art": "claralieu",
+    "desc": "Pastéis de Belém"
+   },
+   {
+    "f": "Pastéis_de_Belém_-20.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY 2.0",
+    "art": "claralieu",
+    "desc": "Pastéis de Belém"
+   },
+   {
+    "f": "Pastéis_de_Belém_-11.jpg",
+    "w": 6000,
+    "h": 3688,
+    "lic": "CC BY 2.0",
+    "art": "claralieu",
+    "desc": "Pastéis de Belém"
+   }
+  ]
+ },
+ "naA-2": {
+  "q": "Jerónimos Monastery",
+  "c": [
+   {
+    "f": "Cloister_of_the_Jerónimos_Monastery_in_Belém,_Lisbon,_20250604_1313_9204.jpg",
+    "w": 3848,
+    "h": 5763,
+    "lic": "CC BY 4.0",
+    "art": "Jakub Hałun",
+    "desc": "Cloister of the Jerónimos Monastery in Belém, Lisbon"
+   },
+   {
+    "f": "Cloister_of_the_Jerónimos_Monastery_in_Belém,_Lisbon,_20250604_1316_9216.jpg",
+    "w": 3262,
+    "h": 4911,
+    "lic": "CC BY 4.0",
+    "art": "Jakub Hałun",
+    "desc": "Cloister of the Jerónimos Monastery in Belém, Lisbon"
+   },
+   {
+    "f": "Jerónimos_Monastery_in_Belém_-_Lisbon_-_Portugal_-_04.jpg",
+    "w": 4082,
+    "h": 6192,
+    "lic": "CC BY-SA 4.0",
+    "art": "NorbertNagel",
+    "desc": "Jerónimos Monastery in Belém - Lisbon - Portugal"
+   },
+   {
+    "f": "Jerónimos_Monastery_in_Belém_-_Lisbon_-_Portugal_-_05.jpg",
+    "w": 4128,
+    "h": 6192,
+    "lic": "CC BY-SA 4.0",
+    "art": "NorbertNagel",
+    "desc": "Jerónimos Monastery in Belém - Lisbon - Portugal"
+   },
+   {
+    "f": "Jerónimos_Monastery_in_Belém_-_Lisbon_-_Portugal_-_01.jpg",
+    "w": 6057,
+    "h": 4010,
+    "lic": "CC BY-SA 4.0",
+    "art": "NorbertNagel",
+    "desc": "Church of Saint Mary of Bethlehem, Jerónimos Monastery in Belém, Lisbon, Portugal."
+   },
+   {
+    "f": "Jerónimos_Monastery_in_Belém_-_Lisbon_-_Portugal_-_03.jpg",
+    "w": 4128,
+    "h": 6192,
+    "lic": "CC BY-SA 4.0",
+    "art": "NorbertNagel",
+    "desc": "Jerónimos Monastery in Belém - Lisbon - Portugal"
+   },
+   {
+    "f": "Jerónimos_Monastery_in_Belém,_Lisbon,_20250604_1340_9252.jpg",
+    "w": 5536,
+    "h": 2936,
+    "lic": "CC BY 4.0",
+    "art": "Jakub Hałun",
+    "desc": "Jerónimos Monastery in Belém, Lisbon"
+   },
+   {
+    "f": "Jerónimos_Monastery_in_Belém,_Lisbon,_20250604_1343_9263.jpg",
+    "w": 4932,
+    "h": 3293,
+    "lic": "CC BY 4.0",
+    "art": "Jakub Hałun",
+    "desc": "Jerónimos Monastery in Belém, Lisbon"
+   },
+   {
+    "f": "Jerónimos_Monastery_in_Belém,_Lisbon,_20250604_1342_9260.jpg",
+    "w": 3772,
+    "h": 2506,
+    "lic": "CC BY 4.0",
+    "art": "Jakub Hałun",
+    "desc": "Jerónimos Monastery in Belém, Lisbon"
+   },
+   {
+    "f": "Jerónimos_Monastery_in_Belém_-_Lisbon_-_Portugal_-_02.jpg",
+    "w": 5899,
+    "h": 4013,
+    "lic": "CC BY-SA 4.0",
+    "art": "NorbertNagel",
+    "desc": "Jerónimos Monastery in Belém - Lisbon - Portugal"
+   },
+   {
+    "f": "Jerónimos_Monastery_in_Belém,_Lisbon,_20250604_1227_9148.jpg",
+    "w": 3849,
+    "h": 3366,
+    "lic": "CC BY 4.0",
+    "art": "Jakub Hałun",
+    "desc": "Jerónimos Monastery in Belém, Lisbon"
+   },
+   {
+    "f": "Jerónimos_Monastery_in_Belém,_Lisbon,_20250604_1205_9141.jpg",
+    "w": 3152,
+    "h": 2833,
+    "lic": "CC BY 4.0",
+    "art": "Jakub Hałun",
+    "desc": "Jerónimos Monastery in Belém, Lisbon"
+   }
+  ]
+ },
+ "naA-3": {
+  "q": "Lord Stow's Bakery",
+  "c": [
+   {
+    "f": "Lord_Stow's_Bakery_Rua_do_Cunha_shop_01-02-2023.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "LN9267",
+    "desc": "This photo was taken in Taipa."
+   },
+   {
+    "f": "Lord_Stow's_Bakery_in_Bonifacio_Global_City.jpg",
+    "w": 4191,
+    "h": 3128,
+    "lic": "CC BY-SA 3.0",
+    "art": "Hans Olav Lien",
+    "desc": "A Lord Stow's Bakery in the 'Market! Market!' mall in Bonifacio Global City, Metro Manila, Philippines."
+   },
+   {
+    "f": "Lord_Stow's_Bakery_in_Coloane_16-05-2019.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "LN9267",
+    "desc": "This photo is taken in Coloane."
+   },
+   {
+    "f": "Coloane_Lord_Stow's_Bakery_egg_tart_25-04-2019.png",
+    "w": 681,
+    "h": 851,
+    "lic": "CC BY-SA 4.0",
+    "art": "LN9267",
+    "desc": "​這張照片在路環拍攝。"
+   },
+   {
+    "f": "Lord_Stow's_Bakery_Philippines9.jpg",
+    "w": 2906,
+    "h": 3952,
+    "lic": "CC BY-SA 4.0",
+    "art": "",
+    "desc": ""
+   },
+   {
+    "f": "Coloane_Lord_Stow's_Bakery_04-09-2023.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "LN9267",
+    "desc": "​這張照片在路環拍攝。"
+   },
+   {
+    "f": "Coloane_Lord_Stow's_Bakery_01-11-2024(3).jpg",
+    "w": 8064,
+    "h": 6048,
+    "lic": "CC BY-SA 4.0",
+    "art": "LN9267",
+    "desc": "​這張照片在路環市區拍攝。"
+   },
+   {
+    "f": "Coloane_Village_Lord_Stow's_Bakery_13-01-2023.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "LN9267",
+    "desc": "This photo was taken in downtown Coloane."
+   },
+   {
+    "f": "Coloane_Lord_Stow's_Bakery_01-11-2024(2).jpg",
+    "w": 8064,
+    "h": 6048,
+    "lic": "CC BY-SA 4.0",
+    "art": "LN9267",
+    "desc": "​這張照片在路環市區拍攝。"
+   },
+   {
+    "f": "Lord_Stow's_Bakery_in_Coloane_17-10-2023(2).jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "LN9267",
+    "desc": "​這張照片在路環拍攝。"
+   },
+   {
+    "f": "Coloane_Lord_Stow's_Bakery_01-11-2024(1).jpg",
+    "w": 8064,
+    "h": 6048,
+    "lic": "CC BY-SA 4.0",
+    "art": "LN9267",
+    "desc": "​這張照片在路環市區拍攝。"
+   },
+   {
+    "f": "Lord_Stow's_Bakery_in_Coloane_17-10-2023(1).jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "LN9267",
+    "desc": "​這張照片在路環拍攝。"
+   }
+  ]
+ },
+ "naA-4": {
+  "q": "Coloane Village",
+  "c": [
+   {
+    "f": "Coloane_Village_27-10-2023(12).jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "LN9267",
+    "desc": "​這張照片在路環市區拍攝。"
+   },
+   {
+    "f": "Coloane_Village,_Macau_(2051971111).jpg",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY 2.0",
+    "art": "yeowatzup",
+    "desc": "Coloane Village, Macau"
+   },
+   {
+    "f": "Coloane_Village_Lord_Stow's_Bakery_13-01-2023.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "LN9267",
+    "desc": "This photo was taken in downtown Coloane."
+   },
+   {
+    "f": "Coloane_Village,_Macau_(2051973505).jpg",
+    "w": 2304,
+    "h": 3072,
+    "lic": "CC BY 2.0",
+    "art": "yeowatzup",
+    "desc": "Coloane Village, Macau"
+   },
+   {
+    "f": "Coloane_Village_27-10-2023(3).jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "LN9267",
+    "desc": "​這張照片在路環市區拍攝。"
+   },
+   {
+    "f": "Coloane_Village,_Macau_(2052761544).jpg",
+    "w": 2265,
+    "h": 3021,
+    "lic": "CC BY 2.0",
+    "art": "yeowatzup",
+    "desc": "Coloane Village, Macau"
+   },
+   {
+    "f": "Coloane_Village_27-10-2023(4).jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "LN9267",
+    "desc": "​這張照片在路環市區拍攝。"
+   },
+   {
+    "f": "Coloane_Village,_Macau_(2052759250).jpg",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY 2.0",
+    "art": "yeowatzup",
+    "desc": "Coloane Village, Macau"
+   },
+   {
+    "f": "Coloane_Village_27-10-2023(10).jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "LN9267",
+    "desc": "​這張照片在路環市區拍攝。"
+   },
+   {
+    "f": "Coloane_Village_27-10-2023(2).jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "LN9267",
+    "desc": "​這張照片在路環市區拍攝。"
+   },
+   {
+    "f": "Coloane_Village_27-10-2023(6).jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "LN9267",
+    "desc": "​這張照片在路環市區拍攝。"
+   },
+   {
+    "f": "Coloane_Village_bus_stop_25-04-2019.jpg",
+    "w": 1504,
+    "h": 2016,
+    "lic": "CC BY-SA 4.0",
+    "art": "LN9267",
+    "desc": "​This photo is taken in Macau."
+   }
+  ]
+ },
+ "naA-5": {
+  "q": "Portuguese egg tart Macau",
+  "c": [
+   {
+    "f": "Portuguese_egg_tart_in_Macau.jpg",
+    "w": 3456,
+    "h": 4608,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pauloleong2002",
+    "desc": "Portuguese egg tart in Macau"
+   },
+   {
+    "f": "Macau_Tower_Patisserie_Portuguese_Custard_Tart_05-02-2023.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "LN9267",
+    "desc": "This photo was taken at the Tourist Tower."
+   },
+   {
+    "f": "Koi_Kei_Bakery_Portuguese_Custard_Tart_23-08-2024.jpg",
+    "w": 8064,
+    "h": 6048,
+    "lic": "CC BY-SA 4.0",
+    "art": "LN9267",
+    "desc": "​這張照片在媽閣拍攝。"
+   },
+   {
+    "f": "HK_food_Macau_Portuguese_Egg_Tarts_Oct-2012.jpg",
+    "w": 1200,
+    "h": 1600,
+    "lic": "CC BY-SA 3.0",
+    "art": "SWanSTaktrate",
+    "desc": "zh:上環 信德中心 澳門茶餐廳, Macau Restaurant, Shun Tak Centre, Hong Kong"
+   },
+   {
+    "f": "HK_food_Macau_Portuguese_Egg_Tarts_19-Oct-2012.jpg",
+    "w": 1200,
+    "h": 1600,
+    "lic": "CC BY-SA 3.0",
+    "art": "SWanSTaktrate",
+    "desc": "zh:上環 信德中心 澳門茶餐廳, Macau Restaurant, Shun Tak Centre, Hong Kong"
+   },
+   {
+    "f": "Portuguese_egg_tart.jpg",
+    "w": 4864,
+    "h": 3648,
+    "lic": "CC0",
+    "art": "Jason Goh",
+    "desc": "Some baked Portuguese egg tart"
+   },
+   {
+    "f": "Portuguese_Pastel_de_nata.jpeg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "ZhengZhou",
+    "desc": "Pastel de nata, the portuguese egg tart pastry"
+   },
+   {
+    "f": "Coloane.JPG",
+    "w": 2304,
+    "h": 1728,
+    "lic": "CC BY 2.5",
+    "art": "No machine-readable author provided. Whhalbert assumed (based on copyright claim",
+    "desc": "The Health Center of Coloane (right) seen from Lord Stow's Bakery, Coloane, Macau, famous for its Portuguese egg tarts"
+   }
+  ]
+ },
+ "bgA-0": {
+  "q": "Bulgogi",
+  "c": [
+   {
+    "f": "Bulgogi_3.jpg",
+    "w": 640,
+    "h": 640,
+    "lic": "CC BY 2.0",
+    "art": "Debbie Tingzon",
+    "desc": "Bulgogi"
+   },
+   {
+    "f": "Korean.cuisine-Bulgogi-01.jpg",
+    "w": 2272,
+    "h": 1704,
+    "lic": "CC BY-SA 2.0",
+    "art": "by ayustety",
+    "desc": "Bulgogi, a Korean dish"
+   },
+   {
+    "f": "Bulgogi_4.jpg",
+    "w": 640,
+    "h": 640,
+    "lic": "CC BY 2.0",
+    "art": "Debbie Tingzon",
+    "desc": "Bulgogi"
+   },
+   {
+    "f": "Bulgogi_1.jpg",
+    "w": 640,
+    "h": 640,
+    "lic": "CC BY 2.0",
+    "art": "Debbie Tingzon",
+    "desc": "Bulgogi (marinated beef)"
+   },
+   {
+    "f": "Bulgogi_(Marinated_beef._Served_with_rice)_-_Kogi_2023-09-11.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC0",
+    "art": "Andy Li",
+    "desc": "Bulgogi (Marinated beef. Served with rice) - Kogi"
+   },
+   {
+    "f": "Dak-bulgogi.jpg",
+    "w": 640,
+    "h": 640,
+    "lic": "CC BY 2.0",
+    "art": "Debbie Tingzon",
+    "desc": "Dak-bulgogi (spicy chicken bulgogi)"
+   },
+   {
+    "f": "Spicy_Pork_Bulgogi,_L'Arbre_de_Sel,_Montparnasse,_Paris_003.jpg",
     "w": 5472,
     "h": 3648,
     "lic": "CC BY 2.0",
     "art": "Guilhem Vellut from Paris, France",
-    "desc": "Chicken Pho @ Pho 21 @ Paris"
+    "desc": "Spicy Pork Bulgogi @ L'Arbre de Sel @ Montparnasse @ Paris"
    },
    {
-    "f": "Saigon_style_chicken_phở.jpg",
-    "w": 1536,
-    "h": 2048,
-    "lic": "CC BY-SA 4.0",
-    "art": "Do An Ngon Qua",
-    "desc": "A bowl of homemade Southern Vietnam style chicken phở positioned around the middle of the image with a smaller dish of toppings positioned at the bowl’s 11:00 p"
-   },
-   {
-    "f": "Feu_(5061986490).jpg",
-    "w": 5184,
-    "h": 3456,
-    "lic": "CC BY 2.0",
-    "art": "Christina Xu from Cambridge, USA",
-    "desc": "Feu, the Lao cousin of pho."
-   },
-   {
-    "f": "Pho_ga_(29741913464).jpg",
-    "w": 3959,
-    "h": 2969,
-    "lic": "CC BY 2.0",
-    "art": "T.Tseng",
-    "desc": "ASAP Phorage, Playa Del Rey, CA"
-   },
-   {
-    "f": "Phở_gà_(509307356).jpg",
-    "w": 3504,
-    "h": 2336,
-    "lic": "CC BY-SA 2.0",
-    "art": "Simon Law from Montréal, QC, Canada",
-    "desc": "Phở gà"
-   }
-  ]
- },
- "phR-2": {
-  "q": "Pho stall Hanoi",
-  "c": [
-   {
-    "f": "Namdinh-style_beef_pho_of_Phở_Cồ_Stall_at_Trung_Kính_Hạ_Village_23-02-2026_E2.jpg",
-    "w": 4080,
-    "h": 3060,
-    "lic": "CC BY-SA 4.0",
-    "art": "Bohdan Phúc Đan",
-    "desc": "Namdinh-style beef pho of Phở Cồ Stall at Trung Kính Hạ Village 2026"
-   },
-   {
-    "f": "Namdinh-style_beef_pho_of_Phở_Cồ_Stall_at_Trung_Kính_Hạ_Village_23-02-2026_E1.jpg",
-    "w": 4080,
-    "h": 3060,
-    "lic": "CC BY-SA 4.0",
-    "art": "Bohdan Phúc Đan",
-    "desc": "Namdinh-style beef pho of Phở Cồ Stall at Trung Kính Hạ Village 2026"
-   },
-   {
-    "f": "Lunch_at_Vinh_Quang_stall_14-02-2026._Hanoi-style_fried_rice.jpg",
-    "w": 3060,
-    "h": 4080,
-    "lic": "CC BY-SA 4.0",
-    "art": "Hoàng Đức Xuyên T59",
-    "desc": "Vinh Quang Beefpho Stall."
-   },
-   {
-    "f": "Lunch_at_Vinh_Quang_stall_14-02-2026._Namdinh-style_beef_pho_E2.jpg",
-    "w": 4080,
-    "h": 3060,
-    "lic": "CC BY-SA 4.0",
-    "art": "Hoàng Đức Xuyên T59",
-    "desc": "Vinh Quang Beefpho Stall"
-   },
-   {
-    "f": "Lunch_at_Vinh_Quang_stall_14-02-2026._Namdinh-style_beef_pho_E1.jpg",
-    "w": 4080,
-    "h": 3060,
-    "lic": "CC BY-SA 4.0",
-    "art": "Hoàng Đức Xuyên T59",
-    "desc": "Vinh Quang Beefpho Stall"
-   },
-   {
-    "f": "Beef_stew_of_Phở_Cồ_Stall_at_Trung_Kính_Hạ_Village_20-01-2026_E2.jpg",
-    "w": 3060,
-    "h": 4080,
-    "lic": "CC BY-SA 4.0",
-    "art": "Huy Vinh 299G",
-    "desc": "Trung Kính Hạ Village"
-   },
-   {
-    "f": "Beef_stew_of_Phở_Cồ_Stall_at_Trung_Kính_Hạ_Village_20-01-2026_E1.jpg",
-    "w": 4080,
-    "h": 3060,
-    "lic": "CC BY-SA 4.0",
-    "art": "Huy Vinh 299G",
-    "desc": "Trung Kính Hạ Village"
-   },
-   {
-    "f": "Sạp_báo_cạnh_Bưu_điện_Hà_Nội_(A_newspaper_kiosk_beside_Hanoi_Post_Office,_Vietnam).jpg",
-    "w": 3456,
-    "h": 4608,
-    "lic": "CC BY-SA 4.0",
-    "art": "TaiwaneseWaveVN",
-    "desc": "A newspaper stall beside Hanoi Post Office, located at 66 Trang Tien Street, Trang Tien Ward, Hoan Kiem District, Hanoi, Vietnam."
-   }
-  ]
- },
- "phR-3": {
-  "q": "Thời bao cấp",
-  "c": [
-   {
-    "f": "Thoi_bao_cap.jpg",
-    "w": 2592,
-    "h": 1944,
-    "lic": "CC BY-SA 3.0",
-    "art": "vi:User:Rungbachduong",
-    "desc": "Một căn phòng với những vật dụng tiêu biểu cho Thời bao cấp. Mô hình phục dựng tại Bảo tàng Dân tộc học Việt Nam. Các đồ dùng tiêu biểu có thể kể tới tủ lạnh Sa"
-   },
-   {
-    "f": "SG_th1n2023_(xe_máy_Hon-đa_thời_bao_cấp)_(2).jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC0",
-    "art": "Phương Huy",
-    "desc": "Motorcycles in Ho Chi Minh City"
-   },
-   {
-    "f": "SG_th1n2023_(xe_máy_Hon-đa_thời_bao_cấp)_(3).jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC0",
-    "art": "Phương Huy",
-    "desc": "Motorcycles in Ho Chi Minh City"
-   },
-   {
-    "f": "SG_th1n2023_(xe_máy_Hon-đa_thời_bao_cấp)_(1).jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC0",
-    "art": "Phương Huy",
-    "desc": "Motorcycles in Ho Chi Minh City"
-   },
-   {
-    "f": "SG_th1n2023_(xe_máy_Hon-đa_thời_bao_cấp)_(4).jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC0",
-    "art": "Phương Huy",
-    "desc": "Motorcycles in Ho Chi Minh City"
-   },
-   {
-    "f": "Món_ăn_Cửa_Việt,_Tết_2022_(cái_ly_bông_thời_bao_cấp)_(2).jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Phương Huy",
-    "desc": "Cửa Việt Beach"
-   },
-   {
-    "f": "Món_ăn_Cửa_Việt,_Tết_2022_(cái_ly_bông_thời_bao_cấp)_(1).jpg",
-    "w": 3024,
-    "h": 3987,
-    "lic": "CC BY-SA 4.0",
-    "art": "Phương Huy",
-    "desc": "Cửa Việt Beach"
-   },
-   {
-    "f": "Cam_Lộ_th5n2023_(quán_bánh_ướt_địa_phương,_nhà_nông_thôn_thời_bao_cấp)_(4).jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC0",
-    "art": "Phương Huy",
-    "desc": "Restaurants in Vietnam"
-   },
-   {
-    "f": "Quán_Liễn_quán_đường_CMT8_ở_Q3_(xe_độp_thời_bao_cấp_kháng_chiến)_(3).jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC0",
-    "art": "Phương Huy",
-    "desc": "Bicycles in Ho Chi Minh City"
-   },
-   {
-    "f": "Cam_Lộ_th5n2023_(quán_bánh_ướt_địa_phương,_nhà_nông_thôn_thời_bao_cấp)_(5).jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC0",
-    "art": "Phương Huy",
-    "desc": "Restaurants in Vietnam"
-   },
-   {
-    "f": "Quán_Liễn_quán_đường_CMT8_ở_Q3_(xe_độp_thời_bao_cấp_kháng_chiến)_(2).jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC0",
-    "art": "Phương Huy",
-    "desc": "Bicycles in Ho Chi Minh City"
-   },
-   {
-    "f": "Quán_Liễn_quán_đường_CMT8_ở_Q3_(xe_độp_thời_bao_cấp_kháng_chiến)_(1).jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC0",
-    "art": "Phương Huy",
-    "desc": "Bicycles in Ho Chi Minh City"
-   }
-  ]
- },
- "phR-4": {
-  "q": "Pho bo",
-  "c": [
-   {
-    "f": "Pho_Bo_by_Banh_&_Mee_in_Kirkgate_Market.jpg",
+    "f": "Ttukbaegi_bulgogi_-_Bulgogi(beef)_hot_pot_-_Kogi_Korean_cuisine_2024-09-03.jpg",
     "w": 4032,
     "h": 3024,
     "lic": "CC0",
     "art": "Andy Li",
-    "desc": "Pho Bo by Banh &amp; Mee in Kirkgate Market"
+    "desc": "Description on menu: \"Soy-marinated bulgogi cooked with broth in an earthenware pot. Served with steamed rice\""
    },
    {
-    "f": "Phở_bò_in_a_German_restaurant_02.jpg",
+    "f": "Spicy_Pork_Bulgogi,_L'Arbre_de_Sel,_Montparnasse,_Paris_001.jpg",
     "w": 5472,
     "h": 3648,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kritzolina",
-    "desc": "Phở bò served in a restaurant in Germany"
+    "lic": "CC BY 2.0",
+    "art": "Guilhem Vellut from Paris, France",
+    "desc": "Spicy Pork Bulgogi @ L'Arbre de Sel @ Montparnasse @ Paris"
    },
    {
-    "f": "Phở_bò_in_a_German_restaurant_01.jpg",
-    "w": 3648,
-    "h": 5472,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kritzolina",
-    "desc": "Phở bò served in a restaurant in Germany"
-   },
-   {
-    "f": "Phở_bò_in_a_German_restaurant_03.jpg",
+    "f": "Spicy_Pork_Bulgogi,_L'Arbre_de_Sel,_Montparnasse,_Paris_002.jpg",
     "w": 5472,
     "h": 3648,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kritzolina",
-    "desc": "Phở bò served in a restaurant in Germany"
-   },
-   {
-    "f": "Pho_on_the_window_table.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC0",
-    "art": "Andy Li",
-    "desc": "Pho: Hanoi Rump Steak - Flash fried steak with garlic"
-   },
-   {
-    "f": "Beef_Pho_(M)_-_Milk_No_Sugar.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC0",
-    "art": "Andy Li",
-    "desc": "Beef Pho (M) - Milk No Sugar"
-   },
-   {
-    "f": "First_bite_of_the_pho_in_The_Big_Bowl.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC0",
-    "art": "Andy Li",
-    "desc": "first bite of the pho in The Big Bowl"
-   },
-   {
-    "f": "Beef_noodle_soup_(Phở_bò)_-_Pho_Hanoi_Authentic_2024-12-01.jpg",
-    "w": 8160,
-    "h": 6144,
-    "lic": "CC0",
-    "art": "Andy Li",
-    "desc": "Description on menu: \"Traditional Vietnamese noodle soup with fresh vegetables and rice noodles.\""
-   },
-   {
-    "f": "Pho_Vietnamese_noodle_soup_in_Ho_Chi_Minh_City,_Vietnam.jpg",
-    "w": 3984,
-    "h": 2656,
-    "lic": "CC BY 4.0",
-    "art": "Vyacheslav Argenberg",
-    "desc": "Traditional Pho Vietnamese noodle soup in Ho Chi Minh City, Vietnam."
-   },
-   {
-    "f": "Pho_ga_(noodle_soup_with_chicken),_Hanoi_(6945821707).jpg",
-    "w": 2448,
-    "h": 1380,
     "lic": "CC BY 2.0",
-    "art": "David McKelvey from Brisbane, Australia",
-    "desc": "Phở or pho is a Vietnamese noodle soup consisting of broth, rice noodles called bánh phở, a few herbs, and meat, primarily made with either beef or chicken. Phở"
+    "art": "Guilhem Vellut from Paris, France",
+    "desc": "Spicy Pork Bulgogi @ L'Arbre de Sel @ Montparnasse @ Paris"
    },
    {
-    "f": "Pho_Bo_Ngau_Pin_Dac_Biet_at_Quan_Pho_Viet.jpg",
-    "w": 3418,
-    "h": 2562,
-    "lic": "CC BY 2.0",
-    "art": "Gary Stevens",
-    "desc": "Pho Bo Ngau Pin Dac Biet at Quan Pho Viet"
-   },
-   {
-    "f": "Pho_bo_3.jpg",
-    "w": 600,
-    "h": 600,
+    "f": "Spicy_honey_chicken_Korean_Bulgogi,_Arirang_Cannington,_2025_(01).jpg",
+    "w": 4080,
+    "h": 2296,
     "lic": "CC BY-SA 4.0",
-    "art": "Davidcronk",
-    "desc": "Pho Bo - Beef Noodle Soup"
-   }
-  ]
- },
- "bbR-0": {
-  "q": "Korean Air in-flight meal",
-  "c": [
-   {
-    "f": "Air_Koryo_in-flight_meal_chicken_curry_and_North_Korean_beer_October_2012_(8162397564).jpg",
-    "w": 5184,
-    "h": 3456,
-    "lic": "CC BY-SA 2.0",
-    "art": "calflier001",
-    "desc": "Air Koryo in-flight meal chicken curry and North Korean beer October 2012"
+    "art": "Bahnfrend",
+    "desc": "Spicy honey chicken Korean Bulgogi, Arirang Cannington"
    },
    {
-    "f": "Korean_Air_Economy_Class_Meal_(Seoul_(Incheon)～Aomori).JPG",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 4.0",
-    "art": "小野 優太",
-    "desc": "Korean Air Airline meals Seoul [Incheon] ～ Aomori"
-   },
-   {
-    "f": "KE41_Korean_meal.png",
-    "w": 1103,
-    "h": 827,
-    "lic": "CC BY 4.0",
-    "art": "Airplanefoodguy",
-    "desc": "A meal served onboard korean air flight 41"
-   },
-   {
-    "f": "Air-koryo-in-flight-meal-june-2008.jpg",
+    "f": "Bulgogi_5.jpg",
     "w": 3264,
     "h": 2448,
     "lic": "CC BY-SA 2.0",
-    "art": "(stephan)",
-    "desc": "Air Koryo meal, flight JS152 to Pyongyang, North Korea."
-   },
+    "art": "anokarina",
+    "desc": "Bulgogi"
+   }
+  ]
+ },
+ "bgA-1": {
+  "q": "Bulgogi grill",
+  "c": [
    {
-    "f": "Korean_Air_teaspoons_02.jpg",
-    "w": 2160,
-    "h": 3840,
-    "lic": "CC BY-SA 4.0",
-    "art": "Donald Trung",
-    "desc": "(Tea)spoons used to consume in-flight ✈ meals served by Korean Air."
-   },
-   {
-    "f": "Korean_Air_teaspoons_03.jpg",
-    "w": 3840,
-    "h": 2160,
-    "lic": "CC BY-SA 4.0",
-    "art": "Donald Trung",
-    "desc": "(Tea)spoons used to consume in-flight ✈ meals served by Korean Air."
-   },
-   {
-    "f": "Korean_Air_teaspoons_01.jpg",
-    "w": 2160,
-    "h": 3840,
-    "lic": "CC BY-SA 4.0",
-    "art": "Donald Trung",
-    "desc": "(Tea)spoons used to consume in-flight ✈ meals served by Korean Air."
-   },
-   {
-    "f": "Korean_Air_teaspoons_05.jpg",
-    "w": 3840,
-    "h": 2160,
-    "lic": "CC BY-SA 4.0",
-    "art": "Donald Trung",
-    "desc": "(Tea)spoons used to consume in-flight ✈ meals served by Korean Air."
-   },
-   {
-    "f": "Korean_Air_teaspoons_04.jpg",
-    "w": 3840,
-    "h": 2160,
-    "lic": "CC BY-SA 4.0",
-    "art": "Donald Trung",
-    "desc": "(Tea)spoons used to consume in-flight ✈ meals served by Korean Air."
-   },
-   {
-    "f": "Korean_Air_teaspoons_06.jpg",
-    "w": 3840,
-    "h": 2160,
-    "lic": "CC BY-SA 4.0",
-    "art": "Donald Trung",
-    "desc": "(Tea)spoons used to consume in-flight ✈ meals served by Korean Air."
-   },
-   {
-    "f": "KE42_Bibimbap.jpg",
-    "w": 1103,
-    "h": 827,
-    "lic": "CC BY 4.0",
-    "art": "Airplanefoodguy",
-    "desc": "The bibimbap meal on korean air flight 42"
-   },
-   {
-    "f": "Air_Koryo_II-62_P-885_in_flight.jpg",
-    "w": 3600,
-    "h": 2700,
+    "f": "Bulgogi_9.jpg",
+    "w": 1600,
+    "h": 1063,
     "lic": "CC BY 2.0",
-    "art": "Mark Fahey",
-    "desc": "Air Koryo II-62 P-885 in flight"
-   }
-  ]
- },
- "bbR-1": {
-  "q": "Korean Air Boeing 747",
-  "c": [
-   {
-    "f": "Korean_Air_Crago_B748F,_Frankfurt_(20260412-P1074930).jpg",
-    "w": 5184,
-    "h": 3888,
-    "lic": "CC BY-SA 4.0",
-    "art": "Matti Blume",
-    "desc": "Boeing 747-8F of Korean Air Cargo landing at Frankfurt Airport seen from Observation Point East"
+    "art": "Graham Hills",
+    "desc": "Bulgogi (grilled marinated beef slices)"
    },
    {
-    "f": "HL7487_Boeing_747_Korean_Air_(7364658600).jpg",
-    "w": 2304,
-    "h": 1536,
-    "lic": "CC BY-SA 3.0",
-    "art": "Aeroprints.com",
-    "desc": "At Frankfurt Main"
+    "f": "Bulgogi_7.jpg",
+    "w": 612,
+    "h": 612,
+    "lic": "CC BY 2.0",
+    "art": "Pat Loika",
+    "desc": "Bulgogi (grilled marinated beef slices)"
    },
    {
-    "f": "HL7493_Boeing_747_Korean_Air_(7588784908).jpg",
-    "w": 2304,
-    "h": 1536,
-    "lic": "CC BY-SA 3.0",
-    "art": "Aeroprints.com",
-    "desc": "At Nagoya Chūbu Centrair International"
+    "f": "Korean.cuisine-Bulgogi-01.jpg",
+    "w": 2272,
+    "h": 1704,
+    "lic": "CC BY-SA 2.0",
+    "art": "by ayustety",
+    "desc": "Bulgogi, a Korean dish"
    },
    {
-    "f": "HL7402_Boeing_747_Korean_Air_(7576727078).jpg",
-    "w": 2304,
-    "h": 1536,
-    "lic": "CC BY-SA 3.0",
-    "art": "Aeroprints.com",
-    "desc": "At Tokyo Haneda International"
+    "f": "Korean_barbeque-Bulgogi-14.jpg",
+    "w": 1024,
+    "h": 683,
+    "lic": "CC BY 2.0",
+    "art": "Elliot",
+    "desc": "Korean Grilled Beef, Kachi Korean Restaurant, Hayward"
    },
    {
-    "f": "HL7490_Boeing_747_Korean_Air_(7597282994).jpg",
-    "w": 2304,
-    "h": 1536,
-    "lic": "CC BY-SA 3.0",
-    "art": "Aeroprints.com",
-    "desc": "At Seoul Incheon International"
+    "f": "Lunch_at_Time_For_Kimchi_2023-10-02.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC0",
+    "art": "Andy Li",
+    "desc": "Items: left: Beef Bulgogi - \"with garlic and soy sauce served with rice and salad leaves\" right: Brighton Bibimbap - \"Choice of mushroom or tofu with organic fr"
    },
    {
-    "f": "HL7495_Boeing_747_Korean_Air_(7569965150).jpg",
-    "w": 2304,
-    "h": 1536,
-    "lic": "CC BY-SA 3.0",
-    "art": "Aeroprints.com",
-    "desc": "At Tokyo Narita International"
+    "f": "Bulgogi_3.jpg",
+    "w": 640,
+    "h": 640,
+    "lic": "CC BY 2.0",
+    "art": "Debbie Tingzon",
+    "desc": "Bulgogi"
    },
    {
-    "f": "HL7489_Boeing_747_Korean_Air_(7597326450).jpg",
-    "w": 2304,
-    "h": 1536,
-    "lic": "CC BY-SA 3.0",
-    "art": "Aeroprints.com",
-    "desc": "At Seoul Incheon International"
+    "f": "Bulgogi_1.jpg",
+    "w": 640,
+    "h": 640,
+    "lic": "CC BY 2.0",
+    "art": "Debbie Tingzon",
+    "desc": "Bulgogi (marinated beef)"
    },
    {
-    "f": "HL7489_Boeing_747_Korean_Air_(7597305428).jpg",
-    "w": 2304,
-    "h": 1536,
-    "lic": "CC BY-SA 3.0",
-    "art": "Aeroprints.com",
-    "desc": "At Seoul Incheon International"
+    "f": "Bulgogi_(Marinated_beef._Served_with_rice)_-_Kogi_2023-09-11.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC0",
+    "art": "Andy Li",
+    "desc": "Bulgogi (Marinated beef. Served with rice) - Kogi"
    },
    {
-    "f": "HL7402_Boeing_747_Korean_Air_(7595903940).jpg",
-    "w": 2304,
-    "h": 1536,
-    "lic": "CC BY-SA 3.0",
-    "art": "Aeroprints.com",
-    "desc": "At Seoul Gimpo International Airport"
+    "f": "Dak-bulgogi.jpg",
+    "w": 640,
+    "h": 640,
+    "lic": "CC BY 2.0",
+    "art": "Debbie Tingzon",
+    "desc": "Dak-bulgogi (spicy chicken bulgogi)"
    },
    {
-    "f": "HL7402_Boeing_747_Korean_Air_(7595927798).jpg",
-    "w": 2304,
-    "h": 1536,
-    "lic": "CC BY-SA 3.0",
-    "art": "Aeroprints.com",
-    "desc": "At Seoul Gimpo International Airport"
+    "f": "Bulgogi_4.jpg",
+    "w": 640,
+    "h": 640,
+    "lic": "CC BY 2.0",
+    "art": "Debbie Tingzon",
+    "desc": "Bulgogi"
    },
    {
-    "f": "HL7402_Boeing_747_Korean_Air_(7576725024).jpg",
-    "w": 2304,
-    "h": 1536,
-    "lic": "CC BY-SA 3.0",
-    "art": "Aeroprints.com",
-    "desc": "At Tokyo Haneda International"
-   },
-   {
-    "f": "HL7402_Boeing_747_Korean_Air_(7595926652).jpg",
-    "w": 2304,
-    "h": 1536,
-    "lic": "CC BY-SA 3.0",
-    "art": "Aeroprints.com",
-    "desc": "At Seoul Gimpo International Airport"
-   }
-  ]
- },
- "bbR-2": {
-  "q": "Bibimbap",
-  "c": [
-   {
-    "f": "Bokkeum_Bibimbap_and_Little_Piggy_Bao_Bun_by_Bao_Bun_Brighton.jpg",
+    "f": "Pork_Bulgogi_at_Eat_Taewon,_SM_Makati.jpg",
     "w": 3024,
     "h": 4032,
     "lic": "CC0",
-    "art": "Andy Li",
-    "desc": "\"Bokkeum Bibimbap\" and \"Little Piggy Bao Bun\" by Bao Bun Brighton"
+    "art": "Nikkaella",
+    "desc": "A serving of pork bulgogi, a korean grilled meat dish, at Eat Taewon restaurant in SM Makati."
    },
    {
-    "f": "Bibimbap_7.jpg",
-    "w": 5141,
-    "h": 3427,
+    "f": "Spicy_Pork_Bulgogi,_L'Arbre_de_Sel,_Montparnasse,_Paris_003.jpg",
+    "w": 5472,
+    "h": 3648,
     "lic": "CC BY 2.0",
-    "art": "Chloe Lim",
-    "desc": "Bibimbap (mixed rice)"
-   },
-   {
-    "f": "Bibimbap_6.jpg",
-    "w": 5141,
-    "h": 3427,
-    "lic": "CC BY 2.0",
-    "art": "Chloe Lim",
-    "desc": "Bibimbap (mixed rice)"
-   },
-   {
-    "f": "Korean.food-Bibimbap-02.jpg",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY-SA 2.0",
-    "art": "abex (a flickr user)",
-    "desc": "Dolsot bibimbap, a Korean traditional dish comprising various namul and rice"
-   },
-   {
-    "f": "Seoul_Bibimbap_(beef)_-_Time_For_Kimchi.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC0",
-    "art": "Andy Li",
-    "desc": "Seoul Bibimbap (beef) - Time For Kimchi"
-   },
-   {
-    "f": "Bibimbap_and_kimchi.jpg",
-    "w": 4032,
-    "h": 1816,
-    "lic": "CC BY-SA 4.0",
-    "art": "Stinglehammer",
-    "desc": "Bibimbap and kimchi"
-   },
-   {
-    "f": "Brighton_Bibimbap_(tofu)_-_Time_For_Kimchi.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC0",
-    "art": "Andy Li",
-    "desc": "Brighton Bibimbap (tofu) - Time For Kimchi"
-   },
-   {
-    "f": "Beef_Bibimbap_-_SAERO_2025-11-06.jpg",
-    "w": 8160,
-    "h": 6144,
-    "lic": "CC0",
-    "art": "Andy Li",
-    "desc": "Beef Bibimbap"
-   },
-   {
-    "f": "Bibimbap_with_egg.jpg",
-    "w": 2448,
-    "h": 3264,
-    "lic": "CC BY-SA 4.0",
-    "art": "Cjkennedy15",
-    "desc": "Food image; bowl with zucchini, carrot, cucumber, spinach, sunny side up egg, and sesame seed."
-   },
-   {
-    "f": "Brighton_Bibimbap_(mushroom)_-_Time_For_Kimchi_2023-12-15.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC0",
-    "art": "Andy Li",
-    "desc": "Description on menu: \"Choice of mushroom or tofu with organic fried egg\""
-   },
-   {
-    "f": "Bibimbap_at_Micun_Bibimbap,_CapitaMall_Crystal_(20211212122041).jpg",
-    "w": 3912,
-    "h": 2608,
-    "lic": "CC BY-SA 4.0",
-    "art": "N509FZ",
-    "desc": "CNY24 for this \"12-12 Special\", in commemoration of the Fifth Republic."
-   },
-   {
-    "f": "Korean_cuisine-Bibimbap-08.jpg",
-    "w": 1280,
-    "h": 960,
-    "lic": "CC BY-SA 2.0",
-    "art": "Agnes Ly (Agnes Ly) at Flickr",
-    "desc": "Bibimbap, a Korean dish"
+    "art": "Guilhem Vellut from Paris, France",
+    "desc": "Spicy Pork Bulgogi @ L'Arbre de Sel @ Montparnasse @ Paris"
    }
   ]
  },
- "bbR-3": {
-  "q": "Jeonju bibimbap",
+ "bgA-2": {
+  "q": "Goguryeo tomb mural",
   "c": [
    {
-    "f": "Korean_cuisine-Jeonju_bibimbap-02.jpg",
+    "f": "Goguryeo_tomb_mural.jpg",
+    "w": 740,
+    "h": 611,
+    "lic": "Public domain",
+    "art": "Unknown authorUnknown author",
+    "desc": "Tomb of the Hunters, Goguryeo mural"
+   },
+   {
+    "f": "백호_조선고적도보.jpg",
+    "w": 1354,
+    "h": 1010,
+    "lic": "Public domain",
+    "art": "朝鮮總督府",
+    "desc": "White Tiger(the mural of the Goguryeo Tomb)"
+   },
+   {
+    "f": "주작_조선고적도보.jpg",
+    "w": 1140,
+    "h": 1445,
+    "lic": "Public domain",
+    "art": "North Korea's Governor-General's Office",
+    "desc": "Vermilion Bird(the mural of the Goguryeo Tomb)"
+   },
+   {
+    "f": "현무_조선고적도보.jpg",
+    "w": 1303,
+    "h": 1040,
+    "lic": "Public domain",
+    "art": "朝鮮總督府",
+    "desc": "Black_Tortoise(the mural of the Goguryeo Tomb)"
+   },
+   {
+    "f": "청룡_조선고적도보.jpg",
+    "w": 1318,
+    "h": 953,
+    "lic": "Public domain",
+    "art": "朝鮮總督府",
+    "desc": "Azure_Dragon (the mural of the Goguryeo Tomb)"
+   },
+   {
+    "f": "Koreantombmural.JPG",
+    "w": 1186,
+    "h": 585,
+    "lic": "Public domain",
+    "art": "Unknown, Early 5th century",
+    "desc": "Detail of Worshipping Buddha and Bodhisattvas, Gaojuli, Early 5th century. Mural painting, eastern ceiling of main burial chamber, Dong gou Tomb No.1, Jian, Jil"
+   },
+   {
+    "f": "One_of_the_Three_Mausoleums_at_Kangso_(10104282095).jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "CC BY-SA 2.0",
+    "art": "Uri Tours",
+    "desc": "This is a UNESCO World Heritage Site due to the well preserved murals within. However, it costs 100 Euros to see them!"
+   },
+   {
+    "f": "Tokhung-ri_Tomb.jpg",
+    "w": 1500,
+    "h": 895,
+    "lic": "CC BY-SA 4.0",
+    "art": "Creative Commons Attribution ShareAlike 3.0",
+    "desc": "Tokhung-ri Tomb of Goguryeo"
+   },
+   {
+    "f": "강서대묘_조선고적도보.jpg",
+    "w": 1052,
+    "h": 628,
+    "lic": "Public domain",
+    "art": "North Korea's Governor-General's Office (朝鮮總督府)",
+    "desc": "Entry of Gangseo Daemyo, second half of Life - first half of VII. One of Kangso's three tombs."
+   },
+   {
+    "f": "Susan-ri_Tomb.jpg",
+    "w": 1596,
+    "h": 890,
+    "lic": "CC BY-SA 4.0",
+    "art": "Creative Commons Attribution ShareAlike 3.0",
+    "desc": "Susan-ri Tomb of Koguryo"
+   },
+   {
+    "f": "Unesco_Ancient_Koguryo_Kingdom.jpg",
+    "w": 760,
+    "h": 580,
+    "lic": "CC BY-SA 3.0",
+    "art": "Eurodollers",
+    "desc": "Illustration of Ancient Koguryo Kingdom added to UNESCO"
+   },
+   {
+    "f": "An3_woman.jpg",
+    "w": 700,
+    "h": 641,
+    "lic": "Public domain",
+    "art": "Unknown authorUnknown author",
+    "desc": "Mural Art in Anak Tomb No. 3. Painting in Anak Tomb No. 3, the 67th national treasure of Korea."
+   }
+  ]
+ },
+ "bgA-3": {
+  "q": "Bulgogi burger",
+  "c": [
+   {
+    "f": "Bulgogi_burger_2.jpg",
+    "w": 4500,
+    "h": 2994,
+    "lic": "CC BY-SA 2.0",
+    "art": "star5112",
+    "desc": "Bulgogi burger"
+   },
+   {
+    "f": "Bulgogi_burger_1.jpg",
+    "w": 4500,
+    "h": 2994,
+    "lic": "CC BY-SA 2.0",
+    "art": "star5112",
+    "desc": "Bulgogi burger"
+   },
+   {
+    "f": "Bulgogi_sandwich.jpg",
+    "w": 4928,
+    "h": 3264,
+    "lic": "CC BY 2.0",
+    "art": "jeffreyw",
+    "desc": "Bulgogi sandwich"
+   },
+   {
+    "f": "Lotteria_Bulgogi_Burger.JPG",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ominae",
+    "desc": "An unwrapped Bulgogi Burger and French Fries at the Lotteria Hanoi Lotte Center branch in Vietnam."
+   },
+   {
+    "f": "Burger_3.jpg",
+    "w": 1000,
+    "h": 668,
+    "lic": "CC BY 2.0",
+    "art": "Personal Creations",
+    "desc": "Burger hamburger korean bbq barbecue soy sauce sesame seed oil sirloin patty cabbage kimchi gochujang mayo mayonnaise toasted glaze brioche bun"
+   },
+   {
+    "f": "Bulgogi_burger.jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 2.0",
+    "art": "Alan Chan",
+    "desc": "Bulgogi burger"
+   },
+   {
+    "f": "Bulgogi_burger_3.jpg",
+    "w": 4500,
+    "h": 2994,
+    "lic": "CC BY-SA 2.0",
+    "art": "star5112",
+    "desc": "Bulgogi burger"
+   },
+   {
+    "f": "Lotteria_Hamburger_sets_menu_from_2007.jpg",
     "w": 2048,
     "h": 1536,
-    "lic": "CC BY-SA 2.0",
-    "art": "by cube300 at Flickr",
-    "desc": "Jeonju bibimbap, a Korean dish"
-   },
-   {
-    "f": "Korean_cuisine-Hwangpomuk-01.jpg",
-    "w": 957,
-    "h": 719,
-    "lic": "CC BY-SA 2.0",
-    "art": "by cube300 at Flickr",
-    "desc": "Jeonju bibimbap, a Korean dish"
-   },
-   {
-    "f": "Korea-Jeonju-Bibimbap_festival-01.jpg",
-    "w": 1080,
-    "h": 720,
-    "lic": "CC BY-SA 2.0",
-    "art": "by jetohs",
-    "desc": "A festival regarding bibimbap held in Jeonju, South Korea"
-   },
-   {
-    "f": "Korean_cuisine-Bibimbap-08.jpg",
-    "w": 1280,
-    "h": 960,
-    "lic": "CC BY-SA 2.0",
-    "art": "Agnes Ly (Agnes Ly) at Flickr",
-    "desc": "Bibimbap, a Korean dish"
-   },
-   {
-    "f": "Jeonju_Bibimpab.jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 3.0",
-    "art": "Frankhöffner",
-    "desc": "Jeonju Bibimpab"
-   },
-   {
-    "f": "Bibimbap_in_Jeonju.jpg",
-    "w": 2400,
-    "h": 1800,
-    "lic": "CC BY 3.0",
-    "art": "Douglas Paul Perkins",
-    "desc": "A bowl of bibimbap served at a restaurant in Jeonju. South Korea."
-   },
-   {
-    "f": "Rice_Mixed_with_Vegetables_and_Beef.jpg",
-    "w": 3168,
-    "h": 2099,
-    "lic": "CC BY-SA 2.0",
-    "art": "Korea.net / Korean Culture and Information Service",
-    "desc": "Rice topped with various cooked vegetables, such as zucchini, mushrooms and bean sprouts, plus beef and a fried egg. Served with red chili paste, which should b"
-   },
-   {
-    "f": "Bibimbap_(8111593238).jpg",
-    "w": 2886,
-    "h": 2375,
-    "lic": "CC BY-SA 2.0",
-    "art": "Korea.net / Korean Culture and Information Service (Jeon Han)",
-    "desc": "Bibimbap"
-   },
-   {
-    "f": "Bibimbap_4.jpg",
-    "w": 3936,
-    "h": 2624,
-    "lic": "CC0",
-    "art": "lovelyheewon",
-    "desc": "Jeonju-bibimbap"
-   },
-   {
-    "f": "Jeonju-bibim-bap.jpg",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY-SA 2.0",
-    "art": "Michael Sean Gallagher",
-    "desc": "Jeonju-bibim-bap (Jeonju mixed rice)"
-   },
-   {
-    "f": "Jeonju-bibim-bap_and_bindae-tteok.jpg",
-    "w": 1280,
-    "h": 960,
-    "lic": "CC BY-SA 2.0",
-    "art": "Michael Sean Gallagher",
-    "desc": "Jeonju-bibim-bap (Jeonju-style mixed rice) and bindae-tteok (mung bean pancake)"
-   },
-   {
-    "f": "Jeonju-bibim-bap_and_kongnamul-guk.png",
-    "w": 3072,
-    "h": 2048,
-    "lic": "CC BY-SA 2.0",
-    "art": "ecodallaluna",
-    "desc": "Jeonju-bibim-bap (Jeonju mixed rice) and kongnamul-guk (soybean sprout soup)"
+    "lic": "CC BY-SA 4.0",
+    "art": "Ib1233",
+    "desc": "Lotteria Hamburger sets(Bulgogi burger set and Cheese burger set. Burger, French Fries, Cola) from 2007"
    }
   ]
  },
- "bbR-4": {
+ "bgA-4": {
+  "q": "Neobiani",
+  "c": [
+   {
+    "f": "Neobiani.jpg",
+    "w": 2000,
+    "h": 1333,
+    "lic": "CC BY-SA 2.0 kr",
+    "art": "국립국어원",
+    "desc": "neobiani (thinly sliced, marinated, and grilled beef)"
+   }
+  ]
+ },
+ "bgA-5": {
   "q": "Siuijeonseo",
   "c": []
- },
- "bcR-0": {
-  "q": "Moti Mahal Daryaganj",
-  "c": []
- },
- "bcR-1": {
-  "q": "Delhi High Court",
-  "c": [
-   {
-    "f": "Kamlesh_kumar_Mishra_at_Delhi_High_Court.jpg",
-    "w": 960,
-    "h": 720,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kamlesh.legalaid",
-    "desc": "Kamlesh kumar Mishra at Delhi High Court after getting a protection order for young couple from delhi having ewntered into inter-caste marriage"
-   },
-   {
-    "f": "Senior_Advocate_Mr-_Rajiv_Khosla_ji_(President,_Delhi_High_Court_Bar_Association)_with_Advocate_Vikram_Dua-_2014-05-15_23-19.png",
-    "w": 939,
-    "h": 1093,
-    "lic": "CC BY-SA 3.0",
-    "art": "User:Vikramdua",
-    "desc": "Senior Advocate Mr. Rajiv Khosla ji (President, Delhi High Court Bar Association) with Advocate Vikram Dua."
-   },
-   {
-    "f": "Delhi_High_Court_Logo.png",
-    "w": 1470,
-    "h": 1459,
-    "lic": "CC BY 4.0",
-    "art": "Delhi High Court",
-    "desc": "Delhi High Court Logo"
-   },
-   {
-    "f": "Delhi_HC.jpg",
-    "w": 960,
-    "h": 720,
-    "lic": "CC BY-SA 4.0",
-    "art": "Surance",
-    "desc": "Nancy Erbe giving lecture to 300+ Judges Lawyers and mediations of Delhi High Court."
-   },
-   {
-    "f": "Ajit_Prakash_Shah,_Justice_AP_Shah.jpg",
-    "w": 2128,
-    "h": 1416,
-    "lic": "CC BY-SA 3.0",
-    "art": "Nikhil Kanekal",
-    "desc": "Former Chief Justice of the Delhi High Court and judge of the Bombay High Court"
-   },
-   {
-    "f": "Calcutta_High_Court.jpg",
-    "w": 3411,
-    "h": 2592,
-    "lic": "CC BY-SA 2.0",
-    "art": "Avrajyoti Mitra",
-    "desc": "Formally established in 1862, the w:Calcutta High Court was then known as High Court of Judicature at w:Fort William. The first High court to be set up in India"
-   },
-   {
-    "f": "Justice_Dalveer_Bhandari_felicitated.jpg",
-    "w": 1805,
-    "h": 1205,
-    "lic": "CC BY-SA 4.0",
-    "art": "Nagarji",
-    "desc": "Justice Dalveer Bhandari"
-   },
-   {
-    "f": "Leila_Seth.jpg",
-    "w": 2128,
-    "h": 1416,
-    "lic": "CC BY-SA 3.0",
-    "art": "Nikhil Kanekal",
-    "desc": "Leila Seth was the first woman judge on the Delhi High Court and also the first woman Chief Justice of a state high court."
-   },
-   {
-    "f": "Delhi_Queer_Pride_parade.jpg",
-    "w": 1200,
-    "h": 800,
-    "lic": "CC BY 2.0",
-    "art": "Ramesh Lalwani",
-    "desc": "The third edition of Pride Parade Delhi took place in central Delhi on 28th November. Over 2000 gays and supporters participated in the parade which started fro"
-   },
-   {
-    "f": "Reminiscences_of_Imperial_Delhi_Sonheri_or_Golden_Mosque.png",
-    "w": 1075,
-    "h": 658,
-    "lic": "Public domain",
-    "art": "Sir Thomas Metcalfe, 4th Baronet",
-    "desc": "The Soneiree Musjid or Golden Mosque, so denominated from its gilt domes is situated within the city and nearly opposite the Palace. It was constructed in AD 17"
-   },
-   {
-    "f": "Reminiscences_of_Imperial_Delhi_Moti_Masjid_within_the_Palace.png",
-    "w": 1074,
-    "h": 644,
-    "lic": "Public domain",
-    "art": "Sir Thomas Metcalfe, 4th Baronet",
-    "desc": "The Soneiree Musjid or Golden Mosque, so denominated from its gilt domes is situated within the city and nearly opposite the Palace. It was constructed in AD 17"
-   }
-  ]
- },
- "bcR-2": {
-  "q": "Chicken tikka masala",
-  "c": [
-   {
-    "f": "Chicken_tikka_masala_at_Yeti_in_Glen_Ellen_2015_-_Sarah_Stierch.jpg",
-    "w": 960,
-    "h": 960,
-    "lic": "CC BY 4.0",
-    "art": "Missvain",
-    "desc": "Chicken tikka masala served Yeti in Glen Ellen, California"
-   },
-   {
-    "f": "Chicken_tikka_masala.jpg",
-    "w": 2592,
-    "h": 3888,
-    "lic": "CC BY 2.0",
-    "art": "Michael Hays",
-    "desc": "Chicken Tikka Masala and Naan"
-   },
-   {
-    "f": "Chicken_Tikka_Masala_on_White_Plate_with_Spoon.jpg",
-    "w": 2060,
-    "h": 1902,
-    "lic": "CC BY-SA 4.0",
-    "art": "Lance Vanlewen",
-    "desc": "Chicken Tikka Masala on White Plate with Spoon"
-   },
-   {
-    "f": "Chicken_Tikka_Masala_-_Mohammed_-_Spice_Of_Life.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC0",
-    "art": "Andy Li",
-    "desc": "Chicken Tikka Masala - Mohammed - Spice Of Life"
-   },
-   {
-    "f": "Chicken_Tikka_Masala_@_Indian's_Food_@_Annecy_(27825645419).jpg",
-    "w": 5472,
-    "h": 3648,
-    "lic": "CC BY 2.0",
-    "art": "Guilhem Vellut from Annecy, France",
-    "desc": "Chicken Tikka Masala @ Indian's Food @ Annecy"
-   },
-   {
-    "f": "Chicken_Tikka_Masala_@_Indian's_Food_@_Annecy_(38894403364).jpg",
-    "w": 5472,
-    "h": 3648,
-    "lic": "CC BY 2.0",
-    "art": "Guilhem Vellut from Annecy, France",
-    "desc": "Chicken Tikka Masala @ Pakistani Food @ Annecy"
-   },
-   {
-    "f": "Line_tikka.jpg",
-    "w": 960,
-    "h": 1280,
-    "lic": "CC0",
-    "art": "ReshmaNazeerhussain",
-    "desc": "Line tikka"
-   },
-   {
-    "f": "Homemade_chicken_tikka_masala.jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 3.0",
-    "art": "Rezwalker",
-    "desc": "A dish of roasted chicken tikka in a spicy sauce."
-   },
-   {
-    "f": "Taj_Mahal_-_Chicken_Tikka_Massala.jpg",
-    "w": 4624,
-    "h": 3472,
-    "lic": "CC BY-SA 4.0",
-    "art": "Francesc Fort",
-    "desc": "Taj Mahal (Restaurant de València)"
-   },
-   {
-    "f": "Chicken_Tikka_Masala_3.JPG",
-    "w": 2816,
-    "h": 2112,
-    "lic": "CC0",
-    "art": "Miansari66",
-    "desc": "Chicken Tikka Masala"
-   },
-   {
-    "f": "Chicken_Tikka_Masala_2.JPG",
-    "w": 2816,
-    "h": 2112,
-    "lic": "CC0",
-    "art": "Miansari66",
-    "desc": "Chicken Tikka Masala"
-   },
-   {
-    "f": "Chicken_Tikka_Masala_1.JPG",
-    "w": 2816,
-    "h": 2112,
-    "lic": "CC0",
-    "art": "Miansari66",
-    "desc": "Chicken Tikka Masala"
-   }
-  ]
- },
- "bcR-3": {
-  "q": "Qissa Khwani Bazaar Peshawar",
-  "c": [
-   {
-    "f": "Qissa_Khwani_Bazaar,_Peshawar,_Pakistan_-_panoramio_-_franek2.jpg",
-    "w": 2816,
-    "h": 2120,
-    "lic": "CC BY-SA 3.0",
-    "art": "franek2",
-    "desc": "Qissa Khwani Bazaar, Peshawar, Pakistan"
-   },
-   {
-    "f": "Qissa_Khwani_Bazaar,_Peshawar,_Pakistan_-_panoramio.jpg",
-    "w": 2816,
-    "h": 2120,
-    "lic": "CC BY-SA 3.0",
-    "art": "franek2",
-    "desc": "Qissa Khwani Bazaar, Peshawar, Pakistan"
-   },
-   {
-    "f": "Qissa_Khwani_Bazaar,_Peshawar,_Pakistan_-_panoramio_-_franek2_(1).jpg",
-    "w": 2120,
-    "h": 2816,
-    "lic": "CC BY-SA 3.0",
-    "art": "franek2",
-    "desc": "Qissa Khwani Bazaar, Peshawar, Pakistan"
-   },
-   {
-    "f": "Qissa_Khwani_Bazaar,_Peshawar,_Pakistan_-_panoramio_-_franek2_(2).jpg",
-    "w": 2816,
-    "h": 2120,
-    "lic": "CC BY-SA 3.0",
-    "art": "franek2",
-    "desc": "Qissa Khwani Bazaar, Peshawar, Pakistan"
-   },
-   {
-    "f": "Oldpeshawarcity.jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 2.0",
-    "art": "Omer Wazir",
-    "desc": "A view of Peshawar's old city"
-   },
-   {
-    "f": "Photograph_of_a_busy_street_near_Qissa_Khwani_Bazaar_(Story-tellers_Bazaar)_near_Kabuli_Gate,_Peshawar,_by_Gertrude_Bell,_January_1903.png",
-    "w": 938,
-    "h": 572,
-    "lic": "Public domain",
-    "art": "Gertrude Bell",
-    "desc": "Photograph of a busy street near Qissa Khwani Bazaar (Story-tellers Bazaar) near Kabuli Gate, Peshawar, by Gertrude Bell, January 1903. Image source: https://ge"
-   },
-   {
-    "f": "Photograph_of_people_and_cows_at_Qissa_Khwani_Bazaar_(Story-tellers_Bazaar)_near_Kabuli_Gate,_Peshawar,_by_Gertrude_Bell,_January_1903.png",
-    "w": 916,
-    "h": 586,
-    "lic": "Public domain",
-    "art": "Gertrude Bell",
-    "desc": "Photograph of people and cows at Qissa Khwani Bazaar (Story-tellers Bazaar) near Kabuli Gate, Peshawar, by Gertrude Bell, January 1903. Image source: https://ge"
-   },
-   {
-    "f": "Photograph_of_people_in_Qissa_Khwani_Bazaar_(Story-tellers_Bazaar)_near_Kabuli_Gate,_Peshawar,_by_Gertrude_Bell,_January_1903_(RTW_2_112).png",
-    "w": 922,
-    "h": 588,
-    "lic": "Public domain",
-    "art": "Gertrude Bell",
-    "desc": "Photograph of people in Qissa Khwani Bazaar (Story-tellers Bazaar) near Kabuli Gate, Peshawar, by Gertrude Bell, January 1903. Image source: https://gertrudebel"
-   },
-   {
-    "f": "Photograph_of_shopkeepers_in_Qissa_Khwani_Bazaar_(Story-tellers_Bazaar)_near_Kabuli_Gate,_Peshawar,_by_Gertrude_Bell,_January_1903_(RTW_2_111).png",
-    "w": 941,
-    "h": 612,
-    "lic": "Public domain",
-    "art": "Gertrude Bell",
-    "desc": "Photograph of shopkeepers in Qissa Khwani Bazaar (Story-tellers Bazaar) near Kabuli Gate, Peshawar, by Gertrude Bell, January 1903. Image source: https://gertru"
-   },
-   {
-    "f": "Photograph_of_shopkeepers_in_Qissa_Khwani_Bazaar_(Story-tellers_Bazaar)_near_Kabuli_Gate,_Peshawar,_by_Gertrude_Bell,_January_1903_(RTW_2_110).png",
-    "w": 928,
-    "h": 601,
-    "lic": "Public domain",
-    "art": "Gertrude Bell",
-    "desc": "Photograph of shopkeepers in Qissa Khwani Bazaar (Story-tellers Bazaar) near Kabuli Gate, Peshawar, by Gertrude Bell, January 1903. Image source: https://gertru"
-   },
-   {
-    "f": "Photograph_of_people_in_Qissa_Khwani_Bazaar_(Story-tellers_Bazaar)_near_Kabuli_Gate,_Peshawar,_by_Gertrude_Bell,_January_1903_(RTW_2_114).png",
-    "w": 1025,
-    "h": 824,
-    "lic": "Public domain",
-    "art": "Gertrude Bell",
-    "desc": "Photograph of people in Qissa Khwani Bazaar (Story-tellers Bazaar) near Kabuli Gate, Peshawar, by Gertrude Bell, January 1903. Image source: Collection descript"
-   },
-   {
-    "f": "Photograph_of_people_in_Qissa_Khwani_Bazaar_(Story-tellers_Bazaar)_near_Kabuli_Gate,_Peshawar,_by_Gertrude_Bell,_January_1903_(RTW_2_113).png",
-    "w": 796,
-    "h": 934,
-    "lic": "Public domain",
-    "art": "Gertrude Bell",
-    "desc": "Photograph of people in Qissa Khwani Bazaar (Story-tellers Bazaar) near Kabuli Gate, Peshawar, by Gertrude Bell, January 1903. Image source: https://gertrudebel"
-   }
-  ]
- },
- "bcR-4": {
-  "q": "Butter chicken",
-  "c": [
-   {
-    "f": "Chicken_makhani.jpg",
-    "w": 3008,
-    "h": 2000,
-    "lic": "CC BY-SA 2.0",
-    "art": "stu_spivack",
-    "desc": "Chicken Makhani, murgh makhani, or \"Butter Chicken\"chicken makhani"
-   },
-   {
-    "f": "Butter_chicken_rice_bowl_-_chaiiwala_2024-02-10.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC0",
-    "art": "Andy Li",
-    "desc": "Description on menu: \"delicious shredded butter chicken, served with steamed basmati rice and a savoury chickpea and potato salad, as well as a refreshing tradi"
-   },
-   {
-    "f": "Butter_chicken,_chickpeas,_and_rice_in_a_takeout_container.jpg",
-    "w": 2448,
-    "h": 3264,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ser Amantio di Nicolao",
-    "desc": "Butter chicken, chickpeas, and rice in a takeout container"
-   },
-   {
-    "f": "Butter_Chicken_(2446546141).jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 2.0",
-    "art": "Mack Male from Edmonton, AB, Canada",
-    "desc": "Butter Chicken"
-   },
-   {
-    "f": "Butter_Chicken,_City_Grill_Kottayam.jpg",
-    "w": 9248,
-    "h": 6936,
-    "lic": "CC BY-SA 4.0",
-    "art": "Vis M",
-    "desc": "Butter Chicken from the City Grill, Kottayam, Kerala"
-   },
-   {
-    "f": "Butter_chicken,_self-cooked,_Roing,_Arunachal_Pradesh,_jpg.0001.jpg",
-    "w": 960,
-    "h": 960,
-    "lic": "CC BY-SA 4.0",
-    "art": "Abhi881991",
-    "desc": "It is a main course dish, originated from India. It's main ingredients are chicken, tomatoes, butter, kashmiri mirchi and curd."
-   },
-   {
-    "f": "Butter_Chicken_with_Jeera_Rice,_Air_Arabia,_2025_(01).jpg",
-    "w": 3704,
-    "h": 2406,
-    "lic": "CC BY-SA 4.0",
-    "art": "Bahnfrend",
-    "desc": "Air Arabia's Butter Chicken with Jeera Rice in-flight meal, served (but not yet opened) as a dinner on flight G9800 between Sharjah International Airport (SHJ/O"
-   },
-   {
-    "f": "Butter_Chicken_with_Jeera_Rice,_Air_Arabia,_2025_(02).jpg",
-    "w": 3776,
-    "h": 2520,
-    "lic": "CC BY-SA 4.0",
-    "art": "Bahnfrend",
-    "desc": "Air Arabia's Butter Chicken with Jeera Rice in-flight meal, served as a dinner on flight G9800 between Sharjah International Airport (SHJ/OMSJ), United Arab Emi"
-   },
-   {
-    "f": "Butter_Chicken,_rice,_pita,_cookie,_and_glass_of_water.jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC0",
-    "art": "TechnoKittyCat",
-    "desc": "Butter Chicken, rice, pita, cookie, and glass of water as taken from the Washington State University Hillside cafeteria."
-   },
-   {
-    "f": "Chicken_butter_masala.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Marajozkee",
-    "desc": "Chicken butter masala is a non-vegetarian dish, very popular in major cities in India, it is made up of chicken cooked with butter and other ingredients."
-   },
-   {
-    "f": "CreamyButterChicken.jpg",
-    "w": 4898,
-    "h": 3265,
-    "lic": "CC BY-SA 4.0",
-    "art": "Amar Nath Adak",
-    "desc": "A big bowl of Creamy buttery Butter chicken with Hot Garlic Naan that soothes your soul! This is from a small restaurant outside of Jim Corbett National Park. T"
-   },
-   {
-    "f": "Butter_naan_and_butter_chicken.jpg",
-    "w": 4000,
-    "h": 2252,
-    "lic": "CC BY-SA 4.0",
-    "art": "Radhika41",
-    "desc": "popular Punjabi dishes"
-   }
-  ]
  }
 }
