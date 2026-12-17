@@ -149,6 +149,7 @@ content:
             - { value: chivito, label: "チビート(ウルグアイ)" }
             - { value: chakalaka, label: "チャカラカ(南アフリカ)" }
             - { value: japchae, label: "チャプチェ(韓国)" }
+            - { value: churros, label: "チュロス(チュロス・コン・チョコラテ)(スペイン)" }
             - { value: chilicrab, label: "チリクラブ(シンガポール)" }
             - { value: chiliconcarne, label: "チリ・コン・カルネ(アメリカ(テキサス州))" }
             - { value: chilesennogada, label: "チレス・エン・ノガダ(メキシコ(プエブラ))" }
@@ -200,6 +201,7 @@ content:
             - { value: pastizzi, label: "パスティッツィ(マルタ)" }
             - { value: bastilla, label: "パスティーラ(モロッコ)" }
             - { value: pastelchoclo, label: "パステル・デ・チョクロ(チリ)" }
+            - { value: pasteldenata, label: "パステル・デ・ナタ(エッグタルト)(ポルトガル)" }
             - { value: krapao, label: "パッ・カプラオ(ガパオライス)(タイ)" }
             - { value: tucupi, label: "パト・ノ・トゥクピ(ブラジル(パラー))" }
             - { value: panettone, label: "パネットーネ(イタリア(ミラノ))" }
@@ -238,6 +240,7 @@ content:
             - { value: pupusa, label: "ププサ(エルサルバドル)" }
             - { value: placinta, label: "プラチンタ(モルドバ)" }
             - { value: pljeskavica, label: "プリェスカヴィツァ(セルビア)" }
+            - { value: bulgogi, label: "プルコギ(韓国)" }
             - { value: plokkfiskur, label: "プロックフィスクル(アイスランド)" }
             - { value: plov, label: "プロフ(ウズベキスタン)" }
             - { value: poutine, label: "プーティン(カナダ)" }
