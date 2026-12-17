@@ -1,42 +1,21 @@
 [
  {
-  "f": "Kuzu_Pirzola_-_Lammkoteletts.JPG",
-  "out": "img/sarimsakkebap.jpg",
-  "mode": "square",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Gaziantep,_Turkey_-_panoramio_(1).jpg",
-  "out": "img/hist/sarimsakkebap.jpg",
+  "f": "Dilapidated_watchtower,_Tughlaqabad_Fort,_Delhi.jpg",
+  "out": "img/inl/samosa-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Garlic_bulbs_and_cloves.jpg",
-  "out": "img/inl/sarimsakkebap-1.jpg",
+  "f": "Somali_Somosa_Navy_Air_Force.jpg",
+  "out": "img/inl/samosa-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Patlıcan_kebap_at_an_Urfa_restaurant.jpg",
-  "out": "img/inl/sarimsakkebap-2.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Diyarbakır'da_ocakbaşı_bir_ciğerci_(66235).jpg",
-  "out": "img/inl/sarimsakkebap-3.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Garlic_cloves_garlic.jpg",
-  "out": "img/inl/sarimsakkebap-4.jpg",
+  "f": "East_London_Mosque_Front_View.jpg",
+  "out": "img/inl/samosa-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
