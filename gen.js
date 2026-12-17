@@ -92,8 +92,8 @@ ${BASE?`<meta property="og:url" content="${url}">
 
 D.forEach((d,i)=>{
   const url=abs(`dishes/${d.id}.html`), img=abs(`img/${d.id}.jpg`);
-  const title=`${d.n}の作り方と歴史|${d.c}の本格レシピ - ${SITE}`;
-  const desc=`${d.c}の${d.n}を本格レシピで。${d.d} 材料と分量(${d.sv})、作り方の手順、料理の歴史と背景を写真付きで紹介します。`.slice(0,160);
+  const title=d.st?`${d.n}の作り方|${d.st} - ${SITE}`:`${d.n}の作り方と歴史|${d.c}の本格レシピ - ${SITE}`;
+  const desc=(d.st?`${d.x||d.d} ${d.n}の材料と作り方(${d.sv})と、知られざる歴史の小話を写真付きで紹介します。`:`${d.c}の${d.n}を本格レシピで。${d.d} 材料と分量(${d.sv})、作り方の手順、料理の歴史と背景を写真付きで紹介します。`).slice(0,160);
   const ingRows=d.ing.map(x=>Array.isArray(x)?`<tr><td>${esc(x[0])}${glLink(x[0],'../')}</td><td>${esc(x[1])}</td></tr>`:`<tr><th colspan="2">${esc(x)}</th></tr>`).join('');
   const rel=D.filter(x=>x.r===d.r&&x.id!==d.id).slice(0,6);
   const prev=D[(i-1+D.length)%D.length],next=D[(i+1)%D.length];

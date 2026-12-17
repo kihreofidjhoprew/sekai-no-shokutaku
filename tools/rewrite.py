@@ -88,6 +88,10 @@ elif cmd == "apply":
     D = json.load(open("data.json", encoding="utf-8"))
     for d in D["D"]:
         if d["id"] in BG: d["bg"] = BG[d["id"]]
+        for x in R:
+            if x["id"] == d["id"]:
+                for k in ("st", "x"):
+                    if x.get(k): d[k] = x[k]
     json.dump(D, open("data.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     for x in R:
         for n in range(1, 5): print(f"{x['id']}-{n}", I[f"{x['id']}-{n}"]["cap"], "|", I[f"{x['id']}-{n}"]["art"])
