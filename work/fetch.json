@@ -1,110 +1,38 @@
 [
  {
-  "out": "img/japchae.jpg",
-  "f": "Korean_cuisine_japchae_2.jpg",
-  "lic": "CC BY-SA 2.0",
-  "art": "The original uploader was Appleby at English Wikipedia."
- },
- {
-  "out": "img/hist/japchae.jpg",
-  "f": "Japchae,_Noodles_with_Sauteed_Vegetables.jpg",
-  "lic": "CC BY-SA 2.0",
-  "art": "Korea.net / Korean Culture and Information Service"
- },
- {
-  "out": "img/inl/japchae-1.jpg",
-  "f": "Korean_cuisine-Japchae-01.jpg",
-  "lic": "CC BY-SA 2.0",
-  "art": "Alpha"
- },
- {
-  "out": "img/inl/japchae-2.jpg",
-  "f": "Gyeonghoeru_(Royal_Banquet_Hall)_at_Gyeongbokgung_Palace,_Seoul.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Frank Schulenburg"
- },
- {
-  "out": "img/inl/japchae-3.jpg",
-  "f": "Dangmyeon.jpg",
-  "lic": "CC BY-SA 2.0 kr",
-  "art": "국립국어원"
- },
- {
-  "out": "img/inl/japchae-4.jpg",
-  "f": "Korean_cuisine(Kimchi,_Japchae,_Galbi,_etc.).jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "최광모"
- },
- {
-  "out": "img/pirozhki.jpg",
-  "f": "Пирожки_02.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Pannet"
- },
- {
-  "out": "img/hist/pirozhki.jpg",
-  "f": "Homemade_pirozhki.JPG",
+  "out": "img/sarimsakkebap.jpg",
+  "f": "Kuzu_Pirzola_-_Lammkoteletts.JPG",
   "lic": "CC BY-SA 3.0",
-  "art": "Рыцарь поля"
+  "art": "Dr. Bernd Gross"
  },
  {
-  "out": "img/inl/pirozhki-1.jpg",
-  "f": "Пирожки_01.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Pannet"
- },
- {
-  "out": "img/inl/pirozhki-2.jpg",
-  "f": "Korean_Sweet_Potato_Noodles.jpg",
+  "out": "img/hist/sarimsakkebap.jpg",
+  "f": "Gaziantep,_Turkey_-_panoramio_(1).jpg",
   "lic": "CC BY-SA 3.0",
-  "art": "Stilfehler"
+  "art": "Ben Bender"
  },
  {
-  "out": "img/inl/pirozhki-3.jpg",
-  "f": "Original_curry_bread_bakery_by_ayustety_in_Tokyo.jpg",
-  "lic": "CC BY 3.0",
-  "art": "ayustety from Tokyo, Japan"
- },
- {
-  "out": "img/inl/pirozhki-4.jpg",
-  "f": "Piroshky_Piroshky,_Seattle_(4534200322).jpg",
-  "lic": "CC BY 2.0",
-  "art": "GoToVan"
- },
- {
-  "out": "img/lasagne.jpg",
-  "f": "Lasagna_bolognese.jpg",
+  "out": "img/inl/sarimsakkebap-1.jpg",
+  "f": "Garlic_bulbs_and_cloves.jpg",
   "lic": "CC BY-SA 4.0",
-  "art": "Sambawamba"
+  "art": "Ivar Leidus"
  },
  {
-  "out": "img/hist/lasagne.jpg",
-  "f": "Bologna_-_Piazza_Maggiore_from_Palazzo_Comunale.jpg",
+  "out": "img/inl/sarimsakkebap-2.jpg",
+  "f": "Patlıcan_kebap_at_an_Urfa_restaurant.jpg",
   "lic": "CC BY-SA 4.0",
-  "art": "Ingo Mehling"
+  "art": "E4024"
  },
  {
-  "out": "img/inl/lasagne-1.jpg",
-  "f": "Lasagne_verdi_romagnole_2.jpg",
+  "out": "img/inl/sarimsakkebap-3.jpg",
+  "f": "Diyarbakır'da_ocakbaşı_bir_ciğerci_(66235).jpg",
   "lic": "CC BY-SA 4.0",
-  "art": "GastRomagna"
+  "art": "KediÇobanı"
  },
  {
-  "out": "img/inl/lasagne-2.jpg",
-  "f": "Liber_de_coquina_BNF_Latin_7131_f_98r_Lasanae.jpg",
+  "out": "img/inl/sarimsakkebap-4.jpg",
+  "f": "Garlic_cloves_garlic.jpg",
   "lic": "Public domain",
-  "art": "Unknown authorUnknown author"
- },
- {
-  "out": "img/inl/lasagne-3.jpg",
-  "f": "Sawse_Camelyn_in_The_Forme_of_Cury.jpg",
-  "lic": "Public domain",
-  "art": "the chief Master Cooks of King Richard II"
- },
- {
-  "out": "img/inl/lasagne-4.jpg",
-  "f": "Bologna,_Palazzo_della_Mercanzia_(2).jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Armin Kleiner"
+  "art": "Jon Sullivan"
  }
 ]
