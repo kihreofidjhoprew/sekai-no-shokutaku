@@ -1,342 +1,423 @@
 {
- "skA-0": {
-  "q": "Sarımsaklı kebap",
-  "c": []
- },
- "skA-1": {
-  "q": "Sarımsaklı kebabı",
-  "c": []
- },
- "skA-2": {
-  "q": "Gaziantep kebap",
+ "smA-0": {
+  "q": "Tughlaqabad Fort",
   "c": [
    {
-    "f": "Gaziantep_Street_kebab_(14174262099).jpg",
-    "w": 925,
-    "h": 874,
+    "f": "Outside_view_of_Tughlaqabad_Fort_in_Tughlakabad_05.jpg",
+    "w": 4128,
+    "h": 2322,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pinakpani",
+    "desc": "Outside view of Tughlaqabad Fort in Tughlakabad, South Delhi"
+   },
+   {
+    "f": "Tughlaqabad_Fort_Shot.jpg",
+    "w": 2160,
+    "h": 2700,
+    "lic": "CC BY-SA 4.0",
+    "art": "AnwarEmam",
+    "desc": "This is an aesthetically pleasing shot of the Tughlaqabad Fort in Delhi, India"
+   },
+   {
+    "f": "A_King's_View.JPG",
+    "w": 4898,
+    "h": 3265,
+    "lic": "CC BY-SA 3.0",
+    "art": "Shannon.Mathew",
+    "desc": "This is a photo of ASI monument number"
+   },
+   {
+    "f": "Citadels_of_Tughlaqabad_fort_268.jpg",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY-SA 4.0",
+    "art": "Anupamg",
+    "desc": "This is a photo of ASI monument number"
+   },
+   {
+    "f": "Dilapidated_watchtower,_Tughlaqabad_Fort,_Delhi.jpg",
+    "w": 1200,
+    "h": 800,
+    "lic": "CC BY-SA 4.0",
+    "art": "SpeakingArch",
+    "desc": "Dilapidated watchtower, Tughlaqabad Fort, Delhi"
+   },
+   {
+    "f": "Tughlaqabad_Fort_07a.JPG",
+    "w": 3888,
+    "h": 2592,
+    "lic": "CC BY-SA 3.0",
+    "art": "76nitins",
+    "desc": "Tughlaqabad Fort"
+   },
+   {
+    "f": "Tughlaqabad_Fort_40.JPG",
+    "w": 3888,
+    "h": 2592,
+    "lic": "CC BY-SA 3.0",
+    "art": "76nitins",
+    "desc": "Tughlaqabad Fort"
+   },
+   {
+    "f": "Tughlaqabad_Fort,_Tughlaqabad,_Delhi.jpg",
+    "w": 1024,
+    "h": 683,
     "lic": "CC BY 2.0",
-    "art": "Roberto Ciucci",
-    "desc": "Gaziantep_ Street kebab"
+    "art": "Saad.Akhtar",
+    "desc": "Tughlaqabad Fort, Tughlaqabad, Delhi."
    },
    {
-    "f": "Patlıcan_kebap_at_an_Urfa_restaurant.jpg",
-    "w": 2560,
-    "h": 1920,
-    "lic": "CC BY-SA 4.0",
-    "art": "E4024",
-    "desc": "Patlıcan kebap at an Urfa restaurant in Bahçelievler, Ankara. This \"kebap\" is one of the culinary conflicts between Gaziantep and Urfa. They both claim it as ow"
-   },
-   {
-    "f": "Patlıcan_kebabı_-_1.jpg",
-    "w": 2560,
-    "h": 1920,
-    "lic": "CC BY-SA 4.0",
-    "art": "E4024",
-    "desc": "Patlıcanlı kebap o patlıcan kebabı from the Gaziantep (Turkey) cuisine."
-   }
-  ]
- },
- "skA-3": {
-  "q": "Gaziantep",
-  "c": [
-   {
-    "f": "Gaziantep_street_large.jpg",
-    "w": 800,
-    "h": 600,
-    "lic": "CC BY-SA 3.0",
-    "art": "annette von spiegel. The original uploader was Miss-mirror at German Wikipedia.",
-    "desc": "Large Street in Gaziantep"
-   },
-   {
-    "f": "Gaziantep_1250590.jpg",
+    "f": "Tughlaqabad_Fort_004.jpg",
     "w": 3072,
     "h": 2304,
     "lic": "CC BY-SA 3.0",
-    "art": "Nevit Dilmen (talk)",
-    "desc": "Photographs from Gaziantep"
+    "art": "Anupamg",
+    "desc": "This is a photo of ASI monument number"
    },
    {
-    "f": "Gaziantep_1250602.jpg",
-    "w": 3072,
-    "h": 2304,
-    "lic": "CC BY-SA 3.0",
-    "art": "Nevit Dilmen (talk)",
-    "desc": "Photographs from Gaziantep"
-   },
-   {
-    "f": "Gaziantep_TÜRKİYE_-_panoramio_(1).jpg",
-    "w": 2592,
-    "h": 1936,
-    "lic": "CC BY 3.0",
-    "art": "Emin Başar ÖZDEMİR",
-    "desc": "Gaziantep TÜRKİYE"
-   },
-   {
-    "f": "Gaziantep,_Turkey_-_panoramio.jpg",
-    "w": 2048,
-    "h": 1148,
-    "lic": "CC BY-SA 3.0",
-    "art": "Ben Bender",
-    "desc": "Gaziantep, Turkey"
-   },
-   {
-    "f": "Gaziantep,_Turkey_-_panoramio_(1).jpg",
-    "w": 2048,
-    "h": 1148,
-    "lic": "CC BY-SA 3.0",
-    "art": "Ben Bender",
-    "desc": "Gaziantep, Turkey"
-   },
-   {
-    "f": "Gaziantep,_Turkey_-_panoramio_(2).jpg",
-    "w": 2048,
-    "h": 1148,
-    "lic": "CC BY-SA 3.0",
-    "art": "Ben Bender",
-    "desc": "Gaziantep, Turkey"
-   },
-   {
-    "f": "Gaziantep,_Turkey_-_panoramio_(3).jpg",
-    "w": 2048,
-    "h": 1148,
-    "lic": "CC BY-SA 3.0",
-    "art": "Ben Bender",
-    "desc": "Gaziantep, Turkey"
-   },
-   {
-    "f": "Gaziantep,_Turkey_-_panoramio_(4).jpg",
-    "w": 2048,
-    "h": 1148,
-    "lic": "CC BY-SA 3.0",
-    "art": "Ben Bender",
-    "desc": "Gaziantep, Turkey"
-   },
-   {
-    "f": "Gaziantep,_Turkey_-_panoramio_(10).jpg",
-    "w": 2048,
-    "h": 1148,
-    "lic": "CC BY-SA 3.0",
-    "art": "Ben Bender",
-    "desc": "Gaziantep, Turkey"
-   },
-   {
-    "f": "Bruls-_'Stedenband_Nijmegen-Gaziantep_onder_druk'.webm",
-    "w": 1920,
+    "f": "One_of_the_tunnels_of_the_Tughlaqabad_Fort,_Delhi.jpg",
+    "w": 1080,
     "h": 1080,
-    "lic": "CC BY 3.0",
-    "art": "N1",
-    "desc": "GAZIANTEP - De Turkse stad Gaziantep verwijdert de borden die herinneren aan de stedenband met Nijmegen. Vanwege de diplomatieke rel tussen Nederland en Turkije"
+    "lic": "CC BY-SA 4.0",
+    "art": "SpeakingArch",
+    "desc": "One of the tunnels of the Tughlaqabad Fort, Delhi."
    },
    {
-    "f": "Gaziantep,_Turkey_-_panoramio_(16).jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY 3.0",
-    "art": "Edwin Gortemulder",
-    "desc": "Gaziantep, Turkey"
+    "f": "Tughlaqabad_Fort_065.jpg",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY-SA 3.0",
+    "art": "Anupamg",
+    "desc": "This is a photo of ASI monument number"
+   },
+   {
+    "f": "Tughlaqabad_Fort_020.jpg",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY-SA 3.0",
+    "art": "Anupamg",
+    "desc": "This is a photo of ASI monument number"
    }
   ]
  },
- "skA-4": {
-  "q": "Garlic cloves",
+ "smA-1": {
+  "q": "Ibn Battuta",
   "c": [
    {
-    "f": "Garlic_bulbs_and_cloves.jpg",
-    "w": 8256,
-    "h": 5504,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ivar Leidus",
-    "desc": "Garlic bulbs and cloves"
-   },
-   {
-    "f": "Garlic_Press_and_Garlic.jpg",
-    "w": 800,
-    "h": 550,
-    "lic": "CC BY 2.5",
-    "art": "Lee Kindness",
-    "desc": "An Ikea garlic press, with pressed garlic."
-   },
-   {
-    "f": "Peeled_garlic_cloves🧄.jpg",
-    "w": 3000,
-    "h": 3000,
-    "lic": "CC0",
-    "art": "Fumikas Sagisavas",
-    "desc": "Peeled garlic cloves"
-   },
-   {
-    "f": "A_garlic_press_isolated_on_white_background.jpg",
-    "w": 5568,
-    "h": 3712,
-    "lic": "CC BY-SA 4.0",
-    "art": "Jonatan Svensson Glad",
-    "desc": "A garlic press isolated on white background"
-   },
-   {
-    "f": "Garlic_cloves_2.jpg",
-    "w": 4160,
-    "h": 3120,
-    "lic": "CC0",
-    "art": "Cesdeva",
-    "desc": "Broken head of garlic"
-   },
-   {
-    "f": "A_garlic_press_isolated_on_white_background_02.jpg",
-    "w": 5568,
-    "h": 3712,
-    "lic": "CC BY-SA 4.0",
-    "art": "Jonatan Svensson Glad",
-    "desc": "A garlic press isolated on white background"
-   },
-   {
-    "f": "A_garlic_press_isolated_on_white_background_01.jpg",
-    "w": 5568,
-    "h": 3712,
-    "lic": "CC BY-SA 4.0",
-    "art": "Jonatan Svensson Glad",
-    "desc": "A garlic press isolated on white background"
-   },
-   {
-    "f": "Garlic_cloves_garlic.jpg",
-    "w": 1280,
-    "h": 960,
+    "f": "Ibn_Battuta,_Sayr_mulhimah_min_al-Sharq_wa-al-Gharb.png",
+    "w": 683,
+    "h": 878,
     "lic": "Public domain",
-    "art": "Jon Sullivan",
-    "desc": "Image title: Garlic cloves garlic Image from Public domain images website, http://www.public-domain-image.com/full-image/flora-plants-public-domain-images-pictu"
+    "art": "Unknown authorUnknown author",
+    "desc": "An imaginary sketch representing Muslim explorer and traveller Ibn Battuta."
    },
    {
-    "f": "Garlic_cloves_for_pickled_asparagus.jpg",
-    "w": 4561,
-    "h": 3089,
-    "lic": "CC0",
-    "art": "Nutrition, Food Safety &amp; Health",
-    "desc": "Pickling vegetables at home"
+    "f": "Ibn_Battuta_Mall_on_2_June_2007_Pict_3.jpg",
+    "w": 638,
+    "h": 1014,
+    "lic": "CC BY-SA 3.0",
+    "art": "Imre Solt",
+    "desc": "This is a photo showing an interactive display about Ibn Battuta in Ibn Battuta Mall in Dubai, United Arab Emirates on 2 June 2007."
    },
    {
-    "f": "Sweet_and_sour_pickled_garlic_cloves.jpg",
-    "w": 3000,
-    "h": 3000,
-    "lic": "CC0",
-    "art": "Fumikas Sagisavas",
-    "desc": "Sweet and sour pickled garlic cloves"
-   },
-   {
-    "f": "Single_clove_garlic_(20240923).jpg",
-    "w": 3000,
-    "h": 3000,
-    "lic": "CC0",
-    "art": "Fumikas Sagisavas",
-    "desc": "Single clove garlic"
-   },
-   {
-    "f": "Bagnetto_verde_garlic_squeezing.jpg",
-    "w": 4092,
-    "h": 2775,
+    "f": "Bust_of_Ibn_Battuta_at_Ibn_Battuta_museum.jpg",
+    "w": 1105,
+    "h": 1609,
     "lic": "CC BY-SA 4.0",
-    "art": "F Ceragioli",
-    "desc": "Bagnetto verde: garlic squeezing"
+    "art": "Ideophagous",
+    "desc": "Bust of Ibn Battuta at Ibn Battuta museum, Tangier, Morocco."
+   },
+   {
+    "f": "Ibn_Battuta_1325-1332.png",
+    "w": 600,
+    "h": 570,
+    "lic": "CC BY-SA 3.0",
+    "art": "Wikipedia users",
+    "desc": "Ibn Battuta itinerary of 1325-1332"
+   },
+   {
+    "f": "Ibn_Battuta_metro_station_looking_south.jpg",
+    "w": 4896,
+    "h": 3672,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jpbowen",
+    "desc": "Ibn Battuta metro station looking south, Red Line, Dubai Metro, UAE."
+   },
+   {
+    "f": "Ibn_Battuta_metro_station_looking_north.jpg",
+    "w": 4896,
+    "h": 3672,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jpbowen",
+    "desc": "Ibn Battuta metro station looking north, Red Line, Dubai Metro, UAE."
+   },
+   {
+    "f": "Ibn_Battuta_metro_station_platform.jpg",
+    "w": 4896,
+    "h": 3672,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jpbowen",
+    "desc": "Ibn Battuta metro station platform, Red Line, Dubai Metro, UAE."
+   },
+   {
+    "f": "Ibn_Battuta_metro_station_sign.jpg",
+    "w": 4896,
+    "h": 3672,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jpbowen",
+    "desc": "Ibn Battuta metro station sign, Red Line, Dubai Metro, UAE."
+   },
+   {
+    "f": "Train_approaching_Ibn_Battuta_metro_station_from_the_south.jpg",
+    "w": 4896,
+    "h": 3672,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jpbowen",
+    "desc": "A train approaching the Ibn Battuta metro station from the south, Red Line, Dubai Metro, UAE."
+   },
+   {
+    "f": "Ibn_Battuta_journeys_routes-ar.png",
+    "w": 3269,
+    "h": 1624,
+    "lic": "CC BY-SA 4.0",
+    "art": "Michel Bakni",
+    "desc": "The routes of Ibn Battuta 's three journeys"
+   },
+   {
+    "f": "Ibn_Battuta_crater_AS15-M-2669.jpg",
+    "w": 640,
+    "h": 640,
+    "lic": "Public domain",
+    "art": "James Stuby based on NASA image",
+    "desc": "Ibn Battuta crater, Mare Fecunditatis, the moon."
+   },
+   {
+    "f": "Sign_on_Ibn_Battuta's_House_in_Tangier.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Anass Sedrati",
+    "desc": "Sign on Ibn Battuta's House in Tangier"
    }
   ]
  },
- "skA-5": {
-  "q": "Ocakbaşı",
+ "smA-2": {
+  "q": "Sambuus Somali",
   "c": [
    {
-    "f": "Diyarbakır'da_ocakbaşı_bir_ciğerci.jpg",
-    "w": 16320,
-    "h": 12240,
-    "lic": "CC BY-SA 4.0",
-    "art": "KediÇobanı",
-    "desc": "Diyarbakır'da ocakbaşı bir ciğerci"
-   },
-   {
-    "f": "Diyarbakır'da_ocakbaşı_bir_ciğerci_(99449).jpg",
-    "w": 10444,
-    "h": 16320,
-    "lic": "CC BY-SA 4.0",
-    "art": "KediÇobanı",
-    "desc": "Diyarbakır'da ocakbaşı bir ciğerci"
-   },
-   {
-    "f": "Diyarbakır'da_ocakbaşı_bir_ciğerci_(66235).jpg",
-    "w": 16320,
-    "h": 12240,
-    "lic": "CC BY-SA 4.0",
-    "art": "KediÇobanı",
-    "desc": "Diyarbakır'da ocakbaşı bir ciğerci"
-   },
-   {
-    "f": "Restaurant_Ocakbasi_Vienna.jpg",
-    "w": 4862,
-    "h": 3212,
-    "lic": "CC BY-SA 4.0",
-    "art": "Herzi Pinki",
-    "desc": "Das türkische Restaurant Ocakbasi Vienna am Wielandplatz / Ecke Erlachgasse in Wien-Favoriten."
-   },
-   {
-    "f": "Super_Ocakbasi_Restaurant,_Efe_Express_Ticaret_(8678907184).jpg",
-    "w": 2272,
-    "h": 1704,
-    "lic": "CC BY 2.0",
-    "art": "Lucy Fisher from London, UK",
-    "desc": "Stoke Newington High Street, London"
-   },
-   {
-    "f": "Teigfaden_-_Baklava.JPG",
-    "w": 4320,
-    "h": 3240,
-    "lic": "CC BY-SA 3.0",
-    "art": "Dr. Bernd Gross",
-    "desc": "Baklava - Teigfaden in Blätterteigmantel, gefüllt mit Walnuss, Türkisches Restaurant OCAKBASI, Dresden"
-   },
-   {
-    "f": "Badly_broken_paving_outside_477_High_Road.jpg",
-    "w": 3700,
-    "h": 2900,
-    "lic": "CC BY-SA 2.0",
-    "art": "Alan Stanton",
-    "desc": "The light blue door is the entrance to homes above shops. Next door to Erciyes Ocakbaşı Turkish grill/ restaurant. ________________________________ § Link to Go"
-   },
-   {
-    "f": "Sebzeli_Kuzu_güvec_-_Lammfleischauflauf.JPG",
-    "w": 4092,
-    "h": 2301,
-    "lic": "CC BY-SA 3.0",
-    "art": "Dr. Bernd Gross",
-    "desc": "Sebzeli Kuzu güvec - Lammfleischauflauf, Türkisches Restaurant OCAKBASI, Dresden"
-   },
-   {
-    "f": "Kuzu_Pirzola_-_Lammkoteletts.JPG",
-    "w": 4320,
-    "h": 2432,
-    "lic": "CC BY-SA 3.0",
-    "art": "Dr. Bernd Gross",
-    "desc": "Kuzu Pirzola - Lammkoteletts, Türkisches Restaurant OCAKBASI, Dresden"
-   },
-   {
-    "f": "Sebzeli_Dana_güvec_-_Rindfleischauflauf.JPG",
-    "w": 4320,
-    "h": 2432,
-    "lic": "CC BY-SA 3.0",
-    "art": "Dr. Bernd Gross",
-    "desc": "Sebzeli Dana güvec - Rindfleischauflauf, Türkisches Restaurant OCAKBASI, Dresden"
-   },
-   {
-    "f": "Karisik_Meze_Tabagi_-_Vorspeisen.JPG",
-    "w": 4320,
-    "h": 2432,
-    "lic": "CC BY-SA 3.0",
-    "art": "Dr. Bernd Gross",
-    "desc": "Karisik Meze Tabagi - Gemischter Vorspeisenteller, Türkisches Restaurant OCAKBASI, Dresden"
-   },
-   {
-    "f": "Kuzu_Sisi_Lammfleischspieß.JPG",
-    "w": 4320,
-    "h": 2432,
-    "lic": "CC BY-SA 3.0",
-    "art": "Dr. Bernd Gross",
-    "desc": "Kuzu Sisi Lammfleischspieß, Türkisches Restaurant OCAKBASI, Dresden"
+    "f": "Somali_Somosa_Navy_Air_Force.jpg",
+    "w": 1024,
+    "h": 682,
+    "lic": "Public domain",
+    "art": "U.S. Air Force Photo by Staff Sgt. Eboni Prince",
+    "desc": "U.S. Navy Petty Officer 2nd Class Jocelyn Morales, Combined Joint Task Force – Horn of Africa religious affairs chaplain assistant, grabs a samosa at the Mogadi"
    }
   ]
+ },
+ "smA-3": {
+  "q": "Mogadishu market",
+  "c": [
+   {
+    "f": "07-09-2011_Mogadishu_-_Mayor_and_President_open_new_market_area_in_Mogadishu_(6132423187).jpg",
+    "w": 3000,
+    "h": 2000,
+    "lic": "CC0",
+    "art": "AMISOM Public Information",
+    "desc": "07/09/2011 Mogadishu - Mayor and President open new market area in Mogadishu"
+   },
+   {
+    "f": "07-09-2011_Mogadishu_-_Mayor_and_President_open_new_market_area_in_Mogadishu_(6133087078).jpg",
+    "w": 3000,
+    "h": 2000,
+    "lic": "CC0",
+    "art": "AMISOM Public Information",
+    "desc": "President Sheikh Sharif Sheikh Ahmed greets children at the opening of a new market area in central Mogadishu PRESS HANDOUT - AU/UN IST/ANTHONY HUNT"
+   },
+   {
+    "f": "2016_02_15_Mogadishu_Vox_Pops-8_(24475091363).jpg",
+    "w": 4256,
+    "h": 2832,
+    "lic": "CC0",
+    "art": "AMISOM Public Information",
+    "desc": "“Insha Allah, we hope for a change after the 2016 elections. I expect businesses to grow; to see more help extended to the agriculture sector which will enhance"
+   },
+   {
+    "f": "A_man_readies_bananas_for_sale_during_the_holy_month_of_Ramadan_at_a_market_in_Mogadishu,_Somalia,_on_July_11._AMISOM_Photo_-_Ilyas_Ahmed_(27447011711).jpg",
+    "w": 5438,
+    "h": 3625,
+    "lic": "CC0",
+    "art": "AMISOM Public Information",
+    "desc": "A man readies bananas for sale during the holy month of Ramadan at a market in Mogadishu, Somalia, on July 11. AMISOM Photo / Ilyas Ahmed"
+   },
+   {
+    "f": "07-09-2011_Mogadishu_-_Mayor_and_President_open_new_market_area_in_Mogadishu_(6132223785).jpg",
+    "w": 3000,
+    "h": 2000,
+    "lic": "CC0",
+    "art": "AMISOM Public Information",
+    "desc": "Mohammed Ahmed Noor, Mayor of Mogadishu addresses crowds at the opening of a new market area in central Mogadishu PRESS HANDOUT - AU/UN IST/ANTHONY HUNT"
+   },
+   {
+    "f": "07-09-2011_Mogadishu_-_Mayor_and_President_open_new_market_area_in_Mogadishu_(6133087924).jpg",
+    "w": 3000,
+    "h": 2000,
+    "lic": "CC0",
+    "art": "AMISOM Public Information",
+    "desc": "President Sheikh Sharif Sheikh Ahmed and Mayor Mohammed Ahmed Noor PRESS HANDOUT - AU/UN IST/ANTHONY HUNT"
+   },
+   {
+    "f": "07-09-2011_Mogadishu_-_Mayor_and_President_open_new_market_area_in_Mogadishu_(6132216909).jpg",
+    "w": 3000,
+    "h": 2000,
+    "lic": "CC0",
+    "art": "AMISOM Public Information",
+    "desc": "Mohammed Ahmed Noor, Mayor of Mogadishu greets children at the opening of a new market area in central Mogadishu PRESS HANDOUT - AU/UN IST/ANTHONY HUNT"
+   },
+   {
+    "f": "07-09-2011_Mogadishu_-_Mayor_and_President_open_new_market_area_in_Mogadishu_(6132543447).jpg",
+    "w": 3000,
+    "h": 2000,
+    "lic": "CC0",
+    "art": "AMISOM Public Information",
+    "desc": "President Sheikh Sharif Sheikh Ahmed and Mayor Mohammed Ahmed Noor PRESS HANDOUT - AU/UN IST/ANTHONY HUNT"
+   },
+   {
+    "f": "07-09-2011_Mogadishu_-_Mayor_and_President_open_new_market_area_in_Mogadishu_(6133084394).jpg",
+    "w": 3000,
+    "h": 2000,
+    "lic": "CC0",
+    "art": "AMISOM Public Information",
+    "desc": "President Sheikh Sharif Sheikh Ahmed greets children at the opening of a new market area in central Mogadishu PRESS HANDOUT - AU/UN IST/ANTHONY HUNT"
+   },
+   {
+    "f": "07-09-2011_Mogadishu_-_Mayor_and_President_open_new_market_area_in_Mogadishu_(6132773582).jpg",
+    "w": 3000,
+    "h": 2000,
+    "lic": "CC0",
+    "art": "AMISOM Public Information",
+    "desc": "Mohammed Ahmed Noor, Mayor of Mogadishu addresses crowds at the opening of a new market area in central Mogadishu"
+   },
+   {
+    "f": "07-09-2011_Mogadishu_-_Mayor_and_President_open_new_market_area_in_Mogadishu_(6132762802).jpg",
+    "w": 3000,
+    "h": 2000,
+    "lic": "CC0",
+    "art": "AMISOM Public Information",
+    "desc": "Mohammed Ahmed Noor, Mayor of Mogadishu greets children at the opening of a new market area in central Mogadishu"
+   },
+   {
+    "f": "07-09-2011_Mogadishu_-_Mayor_and_President_open_new_market_area_in_Mogadishu_(6133085590).jpg",
+    "w": 3000,
+    "h": 2000,
+    "lic": "CC0",
+    "art": "AMISOM Public Information",
+    "desc": "President Sheikh Sharif Sheikh Ahmed greets children at the opening of a new market area in central Mogadishu PRESS HANDOUT - AU/UN IST/ANTHONY HUNT"
+   }
+  ]
+ },
+ "smA-4": {
+  "q": "East London Mosque",
+  "c": [
+   {
+    "f": "East_London_Mosque_Front_View.jpg",
+    "w": 2767,
+    "h": 1831,
+    "lic": "CC BY 3.0",
+    "art": "AA",
+    "desc": "Front view of the East London Mosque, London as seen from Whitechapel Road, with discrimination entrances based on gender."
+   },
+   {
+    "f": "Mosque_East_London_photo.JPG",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 3.0",
+    "art": "Lemur12",
+    "desc": "East London Mosque, London."
+   },
+   {
+    "f": "East_London_Mosque_-_panoramio.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 3.0",
+    "art": "Dilwar H",
+    "desc": "East London Mosque"
+   },
+   {
+    "f": "Aerial_view_of_East_London_Mosque_complex_-_Feb_2014.jpg",
+    "w": 953,
+    "h": 567,
+    "lic": "CC BY-SA 2.0",
+    "art": "East London Mosque",
+    "desc": "Aerial view of East London Mosque complex, including the London Muslim Centre and Maryam Centre"
+   },
+   {
+    "f": "Wajid_Akhter,_East_London_Mosque_Oct_2025.jpg",
+    "w": 3408,
+    "h": 5112,
+    "lic": "CC BY-SA 4.0",
+    "art": "JM Poilpre",
+    "desc": "Dr Wajid Akhter, Secretary General of the Muslim Council of Britain, East London Mosque, 4 October 2025"
+   },
+   {
+    "f": "East_London_Mosque_-_geograph.org.uk_-_4778053.jpg",
+    "w": 4000,
+    "h": 2250,
+    "lic": "CC BY-SA 2.0",
+    "art": "Peter Trimming",
+    "desc": "East London Mosque"
+   },
+   {
+    "f": "East_London_Mosque_-_geograph.org.uk_-_6652701.jpg",
+    "w": 1024,
+    "h": 684,
+    "lic": "CC BY-SA 2.0",
+    "art": "N Chadwick",
+    "desc": "East London Mosque"
+   },
+   {
+    "f": "East_London_Mosque_-_geograph.org.uk_-_6652702.jpg",
+    "w": 685,
+    "h": 1024,
+    "lic": "CC BY-SA 2.0",
+    "art": "N Chadwick",
+    "desc": "East London Mosque"
+   },
+   {
+    "f": "The_East_London_Mosque_-_geograph.org.uk_-_2661450.jpg",
+    "w": 3456,
+    "h": 2592,
+    "lic": "CC BY-SA 2.0",
+    "art": "Robert Lamb",
+    "desc": "The East London Mosque"
+   },
+   {
+    "f": "East_London_Mosque_-_geograph.org.uk_-_4778050.jpg",
+    "w": 4000,
+    "h": 2666,
+    "lic": "CC BY-SA 2.0",
+    "art": "Peter Trimming",
+    "desc": "East London Mosque"
+   },
+   {
+    "f": "East_London_Mosque_-_geograph.org.uk_-_6376679.jpg",
+    "w": 5456,
+    "h": 3632,
+    "lic": "CC BY-SA 2.0",
+    "art": "Ian S",
+    "desc": "East London Mosque"
+   },
+   {
+    "f": "East_London_Mosque_-_geograph.org.uk_-_6376676.jpg",
+    "w": 5456,
+    "h": 3632,
+    "lic": "CC BY-SA 2.0",
+    "art": "Ian S",
+    "desc": "East London Mosque"
+   }
+  ]
+ },
+ "smA-5": {
+  "q": "Ain-i-Akbari",
+  "c": []
  }
 }
