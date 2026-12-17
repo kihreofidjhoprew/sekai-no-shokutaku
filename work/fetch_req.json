@@ -1,21 +1,98 @@
 [
  {
-  "f": "Dilapidated_watchtower,_Tughlaqabad_Fort,_Delhi.jpg",
-  "out": "img/inl/samosa-2.jpg",
+  "f": "Oldham_Market_Hall.jpg",
+  "out": "img/inl/fishchips-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Somali_Somosa_Navy_Air_Force.jpg",
-  "out": "img/inl/samosa-3.jpg",
+  "f": "Winston_Churchill_cph.3a49758_(cropped).jpg",
+  "out": "img/inl/fishchips-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "East_London_Mosque_Front_View.jpg",
-  "out": "img/inl/samosa-4.jpg",
+  "f": "Hitchcock,_Alfred_02.jpg",
+  "out": "img/inl/fishchips-4.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.3
+ },
+ {
+  "f": "Potato_pancakes.jpg",
+  "out": "img/inl/draniki-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Küchenreibe_02_(fcm).jpg",
+  "out": "img/inl/draniki-3.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "2023.02.01_Draniki_with_Guliash_in_Cafe_Vasilki_in_Minsk_Belarus.jpg",
+  "out": "img/inl/draniki-4.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Namdinh-style_beef_pho_of_Phở_Cồ_Stall_at_Trung_Kính_Hạ_Village_23-02-2026_E2.jpg",
+  "out": "img/inl/pho-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Nam_Định_1924.jpg",
+  "out": "img/inl/pho-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Thoi_bao_cap.jpg",
+  "out": "img/inl/pho-3.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Rice_Mixed_with_Vegetables_and_Beef.jpg",
+  "out": "img/inl/bibimbap-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "KE42_Bibimbap.jpg",
+  "out": "img/inl/bibimbap-3.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Korea-Jeonju-Bibimbap_festival-01.jpg",
+  "out": "img/inl/bibimbap-4.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Photograph_of_a_busy_street_near_Qissa_Khwani_Bazaar_(Story-tellers_Bazaar)_near_Kabuli_Gate,_Peshawar,_by_Gertrude_Bell,_January_1903.png",
+  "out": "img/inl/butterchicken-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Chicken_tikka_masala_at_Yeti_in_Glen_Ellen_2015_-_Sarah_Stierch.jpg",
+  "out": "img/inl/butterchicken-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
