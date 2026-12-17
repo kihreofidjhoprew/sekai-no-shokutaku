@@ -5,7 +5,7 @@
 
 ## 1. 対象を5皿選ぶ
 1. `cd /home/claude/world-food && git pull -q`
-2. 閲覧数の順位を取る: クラウドブラウザ(mcp__remote-browser__browser_navigate)で `https://tabisurukitchen.com/rank.php?n=300` を開き、表示された JSON をそのまま `work_out/rank.json` に保存する(シェルからはこのサイトに届かない)。取れなければ rank.json なしで進める。
+2. 閲覧数の順位はブラウザで取らない(承認待ちで長時間止まるため)。`work_out/rank.json` があればそれを使い、なければ rank.json なしで進める。
 3. `python3 tools/rewrite.py list` で、まだ書き直していない料理を閲覧数の多い順に表示し、上から5皿選ぶ(資料や写真が足りない料理は飛ばしてよい。最低1皿)。
 
 ## 2. 調べて書く
