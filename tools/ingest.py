@@ -43,6 +43,7 @@ for fp in files:
     if x['s'] not in (0,1,2,3):E.append('sは0〜3')
     P=x['bg'].split('\n\n');T=all(re.match(r'^## .+\n.+',q,re.S) for q in P)
     if T and len(P)!=4:E.append('見出しつきのbgは「## 見出し」で始まる4段落')
+    if T and not x.get('st'):E.append('st(検索結果のタイトル用のひと言)がありません')
     if not T and (len(P)!=3 or any(q.startswith('## ') for q in P)):E.append('bgは「## 見出し」つき4段落(新形式)か、見出しなし3段落')
     NI=4 if T else 2
     for k in range(3,NI+1):

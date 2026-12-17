@@ -94,6 +94,7 @@ elif cmd == "apply":
                     if x.get(k): d[k] = x[k]
     json.dump(D, open("data.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     for x in R:
+        if not x.get("st"): print("警告: st(検索結果のタイトル用のひと言)がありません:", x["id"])
         for n in range(1, 5): print(f"{x['id']}-{n}", I[f"{x['id']}-{n}"]["cap"], "|", I[f"{x['id']}-{n}"]["art"])
 else:
     print(__doc__)
