@@ -1,98 +1,126 @@
 [
  {
-  "f": "Oldham_Market_Hall.jpg",
-  "out": "img/inl/fishchips-2.jpg",
+  "f": "Chocolate_con_churros_de_lazo.jpg",
+  "out": "img/churros.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Churros_con_chocolate_Barcelona.jpg",
+  "out": "img/hist/churros.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Winston_Churchill_cph.3a49758_(cropped).jpg",
-  "out": "img/inl/fishchips-3.jpg",
+  "f": "Chocolate_con_churros_(27343655726).jpg",
+  "out": "img/inl/churros-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Hitchcock,_Alfred_02.jpg",
-  "out": "img/inl/fishchips-4.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.3
- },
- {
-  "f": "Potato_pancakes.jpg",
-  "out": "img/inl/draniki-2.jpg",
+  "f": "Churra_sheep.jpg",
+  "out": "img/inl/churros-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Küchenreibe_02_(fcm).jpg",
-  "out": "img/inl/draniki-3.jpg",
+  "f": "Chocolatería_San_Ginés_-_Churros_in_Madrid_(52108735568).jpg",
+  "out": "img/inl/churros-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "2023.02.01_Draniki_with_Guliash_in_Cafe_Vasilki_in_Minsk_Belarus.jpg",
-  "out": "img/inl/draniki-4.jpg",
+  "f": "Spain-32_-_Casa_de_Correos_(2218072087).jpg",
+  "out": "img/inl/churros-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Namdinh-style_beef_pho_of_Phở_Cồ_Stall_at_Trung_Kính_Hạ_Village_23-02-2026_E2.jpg",
-  "out": "img/inl/pho-1.jpg",
+  "f": "Pastel_de_nata_septembre_2015.jpg",
+  "out": "img/pasteldenata.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Funchal_(Madeira,_Portugal),_Rua_Dr._Fernão_de_Ornelas,_Nata_7_-_Fernão_Ornelas_--_2025_--_1205.jpg",
+  "out": "img/hist/pasteldenata.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Nam_Định_1924.jpg",
-  "out": "img/inl/pho-2.jpg",
+  "f": "Pastel_de_Nata_\"custard_tart\"_-_Latina_2023-12-18.jpg",
+  "out": "img/inl/pasteldenata-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Thoi_bao_cap.jpg",
-  "out": "img/inl/pho-3.jpg",
+  "f": "Jerónimos_Monastery_in_Belém,_Lisbon,_20250604_1340_9252.jpg",
+  "out": "img/inl/pasteldenata-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Rice_Mixed_with_Vegetables_and_Beef.jpg",
-  "out": "img/inl/bibimbap-1.jpg",
+  "f": "Pastéis_de_Belém工房風景.jpg",
+  "out": "img/inl/pasteldenata-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "KE42_Bibimbap.jpg",
-  "out": "img/inl/bibimbap-3.jpg",
+  "f": "Coloane_Lord_Stow's_Bakery_04-09-2023.jpg",
+  "out": "img/inl/pasteldenata-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Korea-Jeonju-Bibimbap_festival-01.jpg",
-  "out": "img/inl/bibimbap-4.jpg",
+  "f": "Korean.cuisine-Bulgogi-01.jpg",
+  "out": "img/bulgogi.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Bulgogi_9.jpg",
+  "out": "img/hist/bulgogi.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Photograph_of_a_busy_street_near_Qissa_Khwani_Bazaar_(Story-tellers_Bazaar)_near_Kabuli_Gate,_Peshawar,_by_Gertrude_Bell,_January_1903.png",
-  "out": "img/inl/butterchicken-2.jpg",
+  "f": "Ttukbaegi_bulgogi_-_Bulgogi(beef)_hot_pot_-_Kogi_Korean_cuisine_2024-09-03.jpg",
+  "out": "img/inl/bulgogi-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Chicken_tikka_masala_at_Yeti_in_Glen_Ellen_2015_-_Sarah_Stierch.jpg",
-  "out": "img/inl/butterchicken-4.jpg",
+  "f": "Goguryeo_tomb_mural.jpg",
+  "out": "img/inl/bulgogi-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Neobiani.jpg",
+  "out": "img/inl/bulgogi-3.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Lotteria_Bulgogi_Burger.JPG",
+  "out": "img/inl/bulgogi-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
