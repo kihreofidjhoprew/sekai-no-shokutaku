@@ -1,126 +1,42 @@
 [
  {
-  "f": "Korean_cuisine_japchae_2.jpg",
-  "out": "img/japchae.jpg",
+  "f": "Kuzu_Pirzola_-_Lammkoteletts.JPG",
+  "out": "img/sarimsakkebap.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Japchae,_Noodles_with_Sauteed_Vegetables.jpg",
-  "out": "img/hist/japchae.jpg",
+  "f": "Gaziantep,_Turkey_-_panoramio_(1).jpg",
+  "out": "img/hist/sarimsakkebap.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Korean_cuisine-Japchae-01.jpg",
-  "out": "img/inl/japchae-1.jpg",
+  "f": "Garlic_bulbs_and_cloves.jpg",
+  "out": "img/inl/sarimsakkebap-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Gyeonghoeru_(Royal_Banquet_Hall)_at_Gyeongbokgung_Palace,_Seoul.jpg",
-  "out": "img/inl/japchae-2.jpg",
+  "f": "Patlıcan_kebap_at_an_Urfa_restaurant.jpg",
+  "out": "img/inl/sarimsakkebap-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Dangmyeon.jpg",
-  "out": "img/inl/japchae-3.jpg",
+  "f": "Diyarbakır'da_ocakbaşı_bir_ciğerci_(66235).jpg",
+  "out": "img/inl/sarimsakkebap-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Korean_cuisine(Kimchi,_Japchae,_Galbi,_etc.).jpg",
-  "out": "img/inl/japchae-4.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Пирожки_02.jpg",
-  "out": "img/pirozhki.jpg",
-  "mode": "square",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Homemade_pirozhki.JPG",
-  "out": "img/hist/pirozhki.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Пирожки_01.jpg",
-  "out": "img/inl/pirozhki-1.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Korean_Sweet_Potato_Noodles.jpg",
-  "out": "img/inl/pirozhki-2.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Original_curry_bread_bakery_by_ayustety_in_Tokyo.jpg",
-  "out": "img/inl/pirozhki-3.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Piroshky_Piroshky,_Seattle_(4534200322).jpg",
-  "out": "img/inl/pirozhki-4.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Lasagna_bolognese.jpg",
-  "out": "img/lasagne.jpg",
-  "mode": "square",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Bologna_-_Piazza_Maggiore_from_Palazzo_Comunale.jpg",
-  "out": "img/hist/lasagne.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Lasagne_verdi_romagnole_2.jpg",
-  "out": "img/inl/lasagne-1.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Liber_de_coquina_BNF_Latin_7131_f_98r_Lasanae.jpg",
-  "out": "img/inl/lasagne-2.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Sawse_Camelyn_in_The_Forme_of_Cury.jpg",
-  "out": "img/inl/lasagne-3.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Bologna,_Palazzo_della_Mercanzia_(2).jpg",
-  "out": "img/inl/lasagne-4.jpg",
+  "f": "Garlic_cloves_garlic.jpg",
+  "out": "img/inl/sarimsakkebap-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
