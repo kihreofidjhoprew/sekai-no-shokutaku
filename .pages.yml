@@ -198,10 +198,12 @@ content:
             - { value: baleada, label: "バレアダ(ホンジュラス)" }
             - { value: bandejapaisa, label: "バンデハ・パイサ(コロンビア)" }
             - { value: paella, label: "パエリア(スペイン)" }
+            - { value: pajeon, label: "パジョン(チヂミ)(韓国)" }
             - { value: pastizzi, label: "パスティッツィ(マルタ)" }
             - { value: bastilla, label: "パスティーラ(モロッコ)" }
             - { value: pastelchoclo, label: "パステル・デ・チョクロ(チリ)" }
             - { value: pasteldenata, label: "パステル・デ・ナタ(エッグタルト)(ポルトガル)" }
+            - { value: padthai, label: "パッタイ(タイ)" }
             - { value: krapao, label: "パッ・カプラオ(ガパオライス)(タイ)" }
             - { value: tucupi, label: "パト・ノ・トゥクピ(ブラジル(パラー))" }
             - { value: panettone, label: "パネットーネ(イタリア(ミラノ))" }
@@ -335,6 +337,7 @@ content:
             - { value: xiaolongbao, label: "小籠包(中国(上海))" }
             - { value: naengmyeon, label: "平壌冷麺(北朝鮮(平壌))" }
             - { value: chickenrice, label: "海南鶏飯(チキンライス)(シンガポール)" }
+            - { value: zhajiangmian, label: "炸醤麺(ジャージャー麺)(中国(北京))" }
             - { value: luroufan, label: "魯肉飯(ルーローファン)(台湾)" }
             - { value: morilles, label: "鶏のヴァン・ジョーヌとモリーユ茸煮(フランス(ジュラ))" }
             - { value: mapotofu, label: "麻婆豆腐(四川式)(中国(四川))" }
