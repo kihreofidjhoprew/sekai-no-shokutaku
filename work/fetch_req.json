@@ -1,126 +1,84 @@
 [
  {
-  "f": "Chocolate_con_churros_de_lazo.jpg",
-  "out": "img/churros.jpg",
-  "mode": "square",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Churros_con_chocolate_Barcelona.jpg",
-  "out": "img/hist/churros.jpg",
+  "f": "Kecap_manis_&_kecap_asin.jpg",
+  "out": "img/inl/nasigoreng-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Chocolate_con_churros_(27343655726).jpg",
-  "out": "img/inl/churros-1.jpg",
+  "f": "Barack_Obama_at_state_dinner_in_Jakarta.jpg",
+  "out": "img/inl/nasigoreng-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Churra_sheep.jpg",
-  "out": "img/inl/churros-2.jpg",
+  "f": "Beef_Rendang..JPG",
+  "out": "img/inl/nasigoreng-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Chocolatería_San_Ginés_-_Churros_in_Madrid_(52108735568).jpg",
-  "out": "img/inl/churros-3.jpg",
+  "f": "Chiang_Mai_-_Khao_Soi_Khun_Yai_-_ข้าวซอยคุณยาย_เชียงใหม่_(2026)_-_IMG_03.jpg",
+  "out": "img/inl/khaosoi-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Spain-32_-_Casa_de_Correos_(2218072087).jpg",
-  "out": "img/inl/churros-4.jpg",
+  "f": "Lao-style_khao_soi.jpg",
+  "out": "img/inl/khaosoi-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Pastel_de_nata_septembre_2015.jpg",
-  "out": "img/pasteldenata.jpg",
-  "mode": "square",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Funchal_(Madeira,_Portugal),_Rua_Dr._Fernão_de_Ornelas,_Nata_7_-_Fernão_Ornelas_--_2025_--_1205.jpg",
-  "out": "img/hist/pasteldenata.jpg",
+  "f": "Katong_Laksa.jpg",
+  "out": "img/inl/laksa-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Pastel_de_Nata_\"custard_tart\"_-_Latina_2023-12-18.jpg",
-  "out": "img/inl/pasteldenata-1.jpg",
+  "f": "Food_KatongLaksa.JPG",
+  "out": "img/inl/laksa-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Jerónimos_Monastery_in_Belém,_Lisbon,_20250604_1340_9252.jpg",
-  "out": "img/inl/pasteldenata-2.jpg",
+  "f": "Nanxiang_mantou_dian_by_Matt's_Life.jpg",
+  "out": "img/inl/xiaolongbao-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Pastéis_de_Belém工房風景.jpg",
-  "out": "img/inl/pasteldenata-3.jpg",
+  "f": "Din_Tai_Fung_PhilippinesA.jpg",
+  "out": "img/inl/xiaolongbao-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Coloane_Lord_Stow's_Bakery_04-09-2023.jpg",
-  "out": "img/inl/pasteldenata-4.jpg",
+  "f": "Making_Xiao_Long_Bao_at_Nanxiang_Mantou_Dian,_Roppongi_Hills.jpg",
+  "out": "img/inl/xiaolongbao-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Korean.cuisine-Bulgogi-01.jpg",
-  "out": "img/bulgogi.jpg",
-  "mode": "square",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Bulgogi_9.jpg",
-  "out": "img/hist/bulgogi.jpg",
+  "f": "Vegetable_Momos_-_Yak_Yeti_Yak_2025-07-23.jpg",
+  "out": "img/inl/momo-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Ttukbaegi_bulgogi_-_Bulgogi(beef)_hot_pot_-_Kogi_Korean_cuisine_2024-09-03.jpg",
-  "out": "img/inl/bulgogi-1.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Goguryeo_tomb_mural.jpg",
-  "out": "img/inl/bulgogi-2.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Neobiani.jpg",
-  "out": "img/inl/bulgogi-3.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Lotteria_Bulgogi_Burger.JPG",
-  "out": "img/inl/bulgogi-4.jpg",
+  "f": "ディプジョティ三軒茶屋店_2024年11月8日の東京_202411081136_IMG_8096.jpg",
+  "out": "img/inl/momo-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
