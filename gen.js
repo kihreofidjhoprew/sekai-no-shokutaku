@@ -183,10 +183,10 @@ const R=(a,b)=>{if(!s.includes(a))throw new Error('missing: '+a.slice(0,60));s=s
  s=s.replace('<span class="sub">～52皿～</span>','<span class="sub">～全'+D.length+'皿～</span>');
 }
 
-const ttl=`${SITE}|世界の料理の本格レシピと歴史を写真で紹介`;
+const ttl=`${SITE}|世界の料理の本格レシピと、知られざる面白小話`;
 const dsc=`フォー、パエリア、ビリヤニ、インジェラ、モレ・ポブラーノまで。アジア・中東・ヨーロッパ・アフリカ・アメリカ大陸・オセアニアの料理を、材料と分量つきの本格レシピ、作り方、歴史と背景とともに写真で紹介する料理図鑑です。`;
 const itemList={'@context':'https://schema.org','@type':'ItemList',name:'世界の料理',itemListElement:D.map((d,k)=>({'@type':'ListItem',position:k+1,name:d.n,...(BASE?{url:abs(`dishes/${d.id}.html`)}:{})}))};
-const site={'@context':'https://schema.org','@type':'WebSite',name:SITE,alternateName:['Tabisuru Kitchen','tabisurukitchen.com'],inLanguage:'ja',description:dsc,...(BASE?{url:abs('')}:{})};
+const site={'@context':'https://schema.org','@type':'WebSite',name:SITE,alternateName:['旅するキッチン(タビスルキッチン)','Tabisuru Kitchen'],inLanguage:'ja',description:dsc,...(BASE?{url:abs('')}:{})};
 R('<title>旅するキッチン</title>',`<title>${ttl}</title>
 <meta name="description" content="${dsc}">
 ${BASE?`<link rel="canonical" href="${abs('')}">`:''}

@@ -77,4 +77,21 @@ for pre, fn in sorted(used):
         sys.exit(f"画像がありません: {p}")
     shutil.copy2(p, os.path.join(dst, pre + fn))
 
+# サイトのアイコン(検索結果やブラウザのタブに出る)
+ICON = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "icons")
+TAGS = ('<link rel="icon" href="/favicon.ico" sizes="48x48">'
+        '<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">'
+        '<link rel="apple-touch-icon" href="/apple-touch-icon.png">')
+for fn in ("favicon.ico", "icon-192.png", "icon-512.png", "apple-touch-icon.png"):
+    shutil.copy2(os.path.join(ICON, fn), os.path.join(dst, fn))
+for name in os.listdir(dst):
+    if name.endswith(".html"):
+        fp = os.path.join(dst, name)
+        with open(fp, encoding="utf-8") as f:
+            t = f.read()
+        if 'rel="icon"' not in t and '<meta charset="utf-8">' in t:
+            t = t.replace('<meta charset="utf-8">', '<meta charset="utf-8">' + TAGS, 1)
+            with open(fp, "w", encoding="utf-8") as f:
+                f.write(t)
+
 print(f"{len(os.listdir(dst))} files -> {dst}")
