@@ -78,6 +78,7 @@ const head=(title,desc,url,img)=>`<!DOCTYPE html>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
+<meta name="robots" content="max-image-preview:large">
 ${BASE?`<link rel="canonical" href="${url}">`:''}
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="${SITE}">
