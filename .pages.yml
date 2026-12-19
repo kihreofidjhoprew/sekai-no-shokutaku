@@ -186,6 +186,7 @@ content:
             - { value: banhxeo, label: "バインセオ(ベトナム)" }
             - { value: banhchung, label: "バインチュン(ベトナム)" }
             - { value: banhmi, label: "バインミー(ベトナム)" }
+            - { value: baursak, label: "バウルサック(カザフスタン)" }
             - { value: bacalhau, label: "バカリャウ・ア・ブラース(ポルトガル)" }
             - { value: bazeen, label: "バジーン(リビア)" }
             - { value: buttertart, label: "バタータルト(カナダ)" }
@@ -252,6 +253,7 @@ content:
             - { value: pepperpot, label: "ペッパーポット(ガイアナ)" }
             - { value: pepian, label: "ペピアン(グアテマラ)" }
             - { value: pelmeni, label: "ペリメニ(ロシア)" }
+            - { value: hoppinjohn, label: "ホッピン・ジョン(アメリカ(サウスカロライナ州))" }
             - { value: khorkhog, label: "ホルホグ(モンゴル)" }
             - { value: khorovats, label: "ホロヴァツ(アルメニア)" }
             - { value: whitebait, label: "ホワイトベイト・フリッター(ニュージーランド)" }
@@ -337,6 +339,7 @@ content:
             - { value: xiaolongbao, label: "小籠包(中国(上海))" }
             - { value: naengmyeon, label: "平壌冷麺(北朝鮮(平壌))" }
             - { value: chickenrice, label: "海南鶏飯(チキンライス)(シンガポール)" }
+            - { value: tangyuan, label: "湯圓(タンユエン)(中国(寧波))" }
             - { value: zhajiangmian, label: "炸醤麺(ジャージャー麺)(中国(北京))" }
             - { value: luroufan, label: "魯肉飯(ルーローファン)(台湾)" }
             - { value: morilles, label: "鶏のヴァン・ジョーヌとモリーユ茸煮(フランス(ジュラ))" }
