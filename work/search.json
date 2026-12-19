@@ -1,1276 +1,1994 @@
 {
- "lgashl-0": {
-  "q": "ashlyan-fu",
-  "c": []
- },
- "lgashl-1": {
-  "q": "Ashlan fu Karakol",
-  "c": []
- },
- "lgashl-2": {
-  "q": "Dungan noodles Karakol",
-  "c": []
- },
- "lgdung-0": {
-  "q": "Dungan mosque Karakol",
+ "hoppinjohn-0": {
+  "q": "Hoppin' John",
   "c": [
    {
-    "f": "Minaret_of_Dungan_Mosque.jpg",
-    "w": 3112,
-    "h": 4668,
-    "lic": "CC0",
-    "art": "Bgag",
-    "desc": "Minaret of Dungan Mosque, Karakol, Kyrgyzstan"
+    "f": "Hoppin-john-bowl.JPG",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 3.0",
+    "art": "Srjenkins",
+    "desc": "This is a bowl of Hoppin' John"
    },
    {
-    "f": "Tower_of_Karakol_Dungan_Mosque.jpg",
-    "w": 4000,
-    "h": 6000,
+    "f": "Authentic_Gullah_Hoppin_John.jpg",
+    "w": 854,
+    "h": 733,
     "lic": "CC BY-SA 4.0",
-    "art": "Adam Harangozó",
-    "desc": "Tower of the Karakol Dungan Mosque‎"
+    "art": "Jclem4649",
+    "desc": "Gullah or Charleston Hoppin John"
    },
    {
-    "f": "Karakol_Dungan_Mosque_2.jpg",
-    "w": 5761,
-    "h": 3840,
+    "f": "Hoppin'_John_peas&rice.JPG",
+    "w": 3266,
+    "h": 2439,
     "lic": "CC BY-SA 4.0",
-    "art": "Adam Harangozó",
-    "desc": "Karakol Dungan Mosque‎"
+    "art": "Bubba73 (Jud McCranie)",
+    "desc": "Hoppin' John - black-eyed peas and rice, a food of the Southern US"
    },
    {
-    "f": "Detail_of_Karakol_Dungan_Mosque_2.jpg",
-    "w": 5790,
-    "h": 3860,
-    "lic": "CC BY-SA 4.0",
-    "art": "Adam Harangozó",
-    "desc": "Detail of the Karakol Dungan Mosque‎"
+    "f": "Hoppin-john-plate.JPG",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 3.0",
+    "art": "Srjenkins",
+    "desc": "Serving dish of Hoppin' John."
    },
    {
-    "f": "Karakol_Dungan_Mosque.jpg",
-    "w": 5761,
-    "h": 3840,
-    "lic": "CC BY-SA 4.0",
-    "art": "Adam Harangozó",
-    "desc": "Karakol Dungan Mosque‎"
-   },
-   {
-    "f": "People_at_Karakol_Dungan_Mosque.jpg",
-    "w": 5804,
-    "h": 3869,
-    "lic": "CC BY-SA 4.0",
-    "art": "Adam Harangozó",
-    "desc": "People at the Karakol Dungan Mosque‎"
-   },
-   {
-    "f": "Detail_of_Karakol_Dungan_Mosque.jpg",
-    "w": 6000,
+    "f": "Hoppin_John_(DC_Central_Kitchen).jpg",
+    "w": 6016,
     "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Adam Harangozó",
-    "desc": "Detail of the Karakol Dungan Mosque‎"
-   },
-   {
-    "f": "Karakol-Dungan-Mosque-Gate-4.jpg",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY-SA 2.5",
-    "art": "David Merrell",
-    "desc": "The front gate of the Dungan Mosque in Karakol, Kyrgyzstan. Upper text on the sign is a partially Uyghurized rendering of the mosque's Kyrgyz name into the Uygh"
-   },
-   {
-    "f": "Karakol-Dungan-Mosque-Exterior-5.jpg",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY-SA 2.5",
-    "art": "David Merrell",
-    "desc": "Outside of the Dungan Mosque in Karakol, Kyrgyzstan"
-   },
-   {
-    "f": "Karakol-Dungan-Mosque-Exterior-2.jpg",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY-SA 2.5",
-    "art": "David Merrell",
-    "desc": "The exterior of the Dungan Mosque in Karakol, Kyrgyzstan"
-   },
-   {
-    "f": "Dungan_mosque,_Karakol_(2563559173).jpg",
-    "w": 768,
-    "h": 576,
     "lic": "CC BY 2.0",
-    "art": "Malcolm Manners from Lakeland FL, USA",
-    "desc": "Dungan mosque, Karakol"
+    "art": "DC Central Kitchen",
+    "desc": "More images may be found at https://www.flickr.com/photos/dccentralkitchen/"
    },
    {
-    "f": "Dungan_mosque,_Karakol_(2563558687).jpg",
-    "w": 768,
-    "h": 576,
+    "f": "Hoppin'_John-2.jpg",
+    "w": 1000,
+    "h": 669,
     "lic": "CC BY 2.0",
-    "art": "Malcolm Manners from Lakeland FL, USA",
-    "desc": "Dungan mosque, Karakol"
-   }
-  ]
- },
- "lgdung-1": {
-  "q": "Karakol Dungan",
-  "c": [
-   {
-    "f": "Minaret_of_Dungan_Mosque.jpg",
-    "w": 3112,
-    "h": 4668,
-    "lic": "CC0",
-    "art": "Bgag",
-    "desc": "Minaret of Dungan Mosque, Karakol, Kyrgyzstan"
+    "art": "Robert S. Donovan",
+    "desc": "en:Hoppin' John"
    },
    {
-    "f": "Tower_of_Karakol_Dungan_Mosque.jpg",
-    "w": 4000,
-    "h": 6000,
+    "f": "Hoppin'_John.jpg",
+    "w": 2896,
+    "h": 1944,
+    "lic": "CC BY 2.0",
+    "art": "Kristen Taylor",
+    "desc": "en:Hoppin' John"
+   },
+   {
+    "f": "Plate_of_Hoppin'_John.jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "CC BY 2.0",
+    "art": "jeffreyw",
+    "desc": "A plate of Hoppin' John"
+   },
+   {
+    "f": "Hoppin_John.jpg",
+    "w": 2448,
+    "h": 3264,
     "lic": "CC BY-SA 4.0",
-    "art": "Adam Harangozó",
-    "desc": "Tower of the Karakol Dungan Mosque‎"
+    "art": "Lahti213",
+    "desc": "Hoppin John"
    },
    {
-    "f": "Karakol_Dungan_Mosque.jpg",
-    "w": 5761,
-    "h": 3840,
+    "f": "Black_Eyed_Pea_Hoppin_John.jpg",
+    "w": 1083,
+    "h": 679,
     "lic": "CC BY-SA 4.0",
-    "art": "Adam Harangozó",
-    "desc": "Karakol Dungan Mosque‎"
+    "art": "Jclem4649",
+    "desc": "Black Eyed Pea Hoppin John"
    },
    {
-    "f": "Karakol_Dungan_Mosque_2.jpg",
-    "w": 5761,
-    "h": 3840,
-    "lic": "CC BY-SA 4.0",
-    "art": "Adam Harangozó",
-    "desc": "Karakol Dungan Mosque‎"
-   },
-   {
-    "f": "Detail_of_Karakol_Dungan_Mosque_2.jpg",
-    "w": 5790,
-    "h": 3860,
-    "lic": "CC BY-SA 4.0",
-    "art": "Adam Harangozó",
-    "desc": "Detail of the Karakol Dungan Mosque‎"
-   },
-   {
-    "f": "People_at_Karakol_Dungan_Mosque.jpg",
-    "w": 5804,
-    "h": 3869,
-    "lic": "CC BY-SA 4.0",
-    "art": "Adam Harangozó",
-    "desc": "People at the Karakol Dungan Mosque‎"
-   },
-   {
-    "f": "Detail_of_Karakol_Dungan_Mosque.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Adam Harangozó",
-    "desc": "Detail of the Karakol Dungan Mosque‎"
-   },
-   {
-    "f": "Karakol-Dungan-Mosque-Gate-4.jpg",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY-SA 2.5",
-    "art": "David Merrell",
-    "desc": "The front gate of the Dungan Mosque in Karakol, Kyrgyzstan. Upper text on the sign is a partially Uyghurized rendering of the mosque's Kyrgyz name into the Uygh"
-   },
-   {
-    "f": "Karakol-Dungan-Mosque-Exterior-5.jpg",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY-SA 2.5",
-    "art": "David Merrell",
-    "desc": "Outside of the Dungan Mosque in Karakol, Kyrgyzstan"
-   },
-   {
-    "f": "Karakol-Dungan-Mosque-Exterior-2.jpg",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY-SA 2.5",
-    "art": "David Merrell",
-    "desc": "The exterior of the Dungan Mosque in Karakol, Kyrgyzstan"
-   },
-   {
-    "f": "Karakol-Dungan-Mosque-Exterior-1.jpg",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY-SA 2.5",
-    "art": "David Merrell",
-    "desc": "The exterior of the Dungan Mosque in Karakol, Kyrgyzstan"
-   },
-   {
-    "f": "Karakol-Dungan-Mosque-Minaret-3.jpg",
-    "w": 1200,
-    "h": 1600,
-    "lic": "CC BY-SA 2.5",
-    "art": "David Merrell",
-    "desc": "The minaret of the Dungan Mosque in Karakol, Kyrgyzstan"
-   }
-  ]
- },
- "lgramen-0": {
-  "q": "ramen bowl Japan",
-  "c": [
-   {
-    "f": "A_bowl_of_ramen_in_Osaka,_Japan.jpg",
-    "w": 4590,
-    "h": 8160,
-    "lic": "CC BY-SA 4.0",
-    "art": "Joli Rumi",
-    "desc": "A bowl of ramen in Osaka, Japan"
-   },
-   {
-    "f": "Bowl_of_shio_ramen_with_pork.jpg",
-    "w": 3468,
-    "h": 4624,
-    "lic": "CC0",
-    "art": "GiveMeMollusks",
-    "desc": "Bowl of shio ramen with pork from ramen bar in Kyoto, Japan"
-   },
-   {
-    "f": "Pork_Chashu_Bowl_(M)_-_Goemon_Ramen_Bar.jpg",
+    "f": "Hoppin'_John_at_Brenda's_Meat_&_Three_for_good_luck._San_Francisco,_CA._(39570682392).jpg",
     "w": 4032,
     "h": 3024,
-    "lic": "CC0",
-    "art": "Andy Li",
-    "desc": "Pork Chashu Bowl (M) - Goemon Ramen Bar"
+    "lic": "CC BY 2.0",
+    "art": "Kathy Drasky from San Francisco, United States",
+    "desc": "Hoppin' John at Brenda's Meat &amp; Three for good luck. San Francisco, CA."
    },
    {
-    "f": "Japanese_ramen_bowl_at_Bangkok_restaurant_(278).jpg",
-    "w": 1280,
+    "f": "American_cuisine-Hopping_John-01.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY 2.0",
+    "art": "by adactio",
+    "desc": "en:Hoppin' John"
+   }
+  ]
+ },
+ "hoppinjohn-1": {
+  "q": "Hoppin John black-eyed peas rice",
+  "c": [
+   {
+    "f": "Hoppin'_John_peas&rice.JPG",
+    "w": 3266,
+    "h": 2439,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bubba73 (Jud McCranie)",
+    "desc": "Hoppin' John - black-eyed peas and rice, a food of the Southern US"
+   }
+  ]
+ },
+ "hoppinjohn-2": {
+  "q": "Charleston South Carolina street",
+  "c": [
+   {
+    "f": "Dock_Street_Theatre,_Charleston_SC_20160704_1.jpg",
+    "w": 4170,
+    "h": 5833,
+    "lic": "CC BY-SA 4.0",
+    "art": "DXR",
+    "desc": "A view of Dock Street Theatre, Charleston, South Carolina"
+   },
+   {
+    "f": "Charleston_-_King_Street,_looking_north.jpg",
+    "w": 1595,
+    "h": 1049,
+    "lic": "Public domain",
+    "art": "Souvenir Post Card Co.",
+    "desc": "Photomechanical print (postcard) Undivided back No. 1621 Printed in Germany"
+   },
+   {
+    "f": "Charleston_-_King_Street_01.jpg",
+    "w": 1512,
     "h": 960,
-    "lic": "CC0",
-    "art": "Gkm563",
-    "desc": "Japanese ramen bowl at Bangkok restaurant (278)"
+    "lic": "Public domain",
+    "art": "Published for Martschink Sales Co., Charleston by E. C. Kropp Co.",
+    "desc": "Photomechanical print (postcard) : halftone, colored Divided back No. 90"
    },
    {
-    "f": "Hakata_ramen_bowl_closeup.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ominae",
-    "desc": "Closeup of Hakata ramen prepared at Yatai Keiji."
+    "f": "Charleston_-_King_Street,_looking_north_3.jpg",
+    "w": 1291,
+    "h": 824,
+    "lic": "Public domain",
+    "art": "Illustrated Post Card Co.",
+    "desc": "Photomechanical print (postcard) Undivided back No. 1295"
    },
    {
-    "f": "Hakata_ramen_bowl_closeup_second_shot.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ominae",
-    "desc": "Closeup of Hakata ramen prepared at Yatai Keiji."
+    "f": "Charleston_-_King_Street_02.jpg",
+    "w": 1505,
+    "h": 934,
+    "lic": "Public domain",
+    "art": "Published for Martschink Sales Co., Charleston by E. C. Kropp Co.",
+    "desc": "Photomechanical print (postcard) : halftone, colored Divided back No. 90"
    },
    {
-    "f": "Shio_ramen_from_Ryukyu_Ramen_Tondou,_Shin-Yokohama.jpg",
-    "w": 2965,
-    "h": 3280,
-    "lic": "CC BY-SA 4.0",
-    "art": "Yuet Man Lee",
-    "desc": "A bowl of shio (salt) ramen from the original Ryukyu Ramen Tondou restaurant in the Shin-Yokohama Ramen Museum"
-   },
-   {
-    "f": "Ramen_in_Mexico_City.jpg",
-    "w": 1170,
-    "h": 1534,
-    "lic": "CC0",
-    "art": "Redpanda1302",
-    "desc": "This is a bowl of ramen ordered in CDMX"
-   },
-   {
-    "f": "Fusion_of_Japanese_and_Meitei_cuisines_-_Mixed_bowl_of_octopus_ramen_noodles_and_traditional_Meetei_vegetables_-_Imphal,_Kangleipak_(Manipur)_02.jpg",
-    "w": 2992,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Haoreima",
-    "desc": "Fusion of Japanese and Meitei cuisines - Mixed bowl of octopus ramen noodles and traditional Meetei vegetables - Imphal, Kangleipak (Manipur)"
-   },
-   {
-    "f": "A_bowl_of_tonkotsu_ramen_at_Ichiran_in_Tokyo_in_July_2026.jpg",
-    "w": 4284,
-    "h": 5712,
-    "lic": "CC BY-SA 4.0",
-    "art": "Gatorfan252525",
-    "desc": "A bowl of tonkotsu ramen at Ichiran in Tokyo in July 2026"
-   },
-   {
-    "f": "Empty_bowl_@_Shoyu_Ramen_Royal_@_Dosanko_Larmen_@_Paris_(29930324514).jpg",
-    "w": 5472,
-    "h": 3648,
-    "lic": "CC BY 2.0",
-    "art": "Guilhem Vellut from Annecy, France",
-    "desc": "Empty bowl @ Shoyu Ramen Royal @ Dosanko Larmen @ Paris"
-   },
-   {
-    "f": "Ikkousha_tonkotsu_bowl.jpg",
-    "w": 1121,
-    "h": 1304,
-    "lic": "CC BY-SA 4.0",
-    "art": "Wesoree",
-    "desc": "A very scrumptious bowl of tonkostu ramen which was served in Toronto. The broth was very creamy, and was ordered with premium toppings. The base bowl lacks nor"
-   }
-  ]
- },
- "lgramen-1": {
-  "q": "shoyu ramen",
-  "c": [
-   {
-    "f": "Shoyu_Ramen.jpg",
-    "w": 5472,
-    "h": 3648,
-    "lic": "CC BY 2.0",
-    "art": "Guilhem Vellut",
-    "desc": "A common use of soy sauce is to put it in ramen noodles."
-   },
-   {
-    "f": "Shoyu_ramen_-_Goemon_Ramen_Bar_2024-01-26.jpg",
+    "f": "Broad_Street_Charleston,_South_Carolina_July_2024.jpg",
     "w": 4032,
     "h": 3024,
     "lic": "CC0",
-    "art": "Andy Li",
-    "desc": "Description on menu: \"Thick wheat noodles in a chicken bone broth, topped with chicken chashu, seasoned egg, sping onion, menma bamboo and wakame seaweed [soy s"
+    "art": "Thomson200",
+    "desc": "Charleston, South Carolina"
    },
    {
-    "f": "Shoyu_Ramen（Tokyo_Ramen）_-_01.jpg",
-    "w": 3299,
-    "h": 2474,
-    "lic": "CC BY-SA 4.0",
-    "art": "Quercus acuta",
-    "desc": "醤油ラーメン（東京ラーメン）"
-   },
-   {
-    "f": "Niboshi_Shoyu_Ramen,_Nishimaki-ryu,_Niigata,_Niigata,_Japan,_November_2021.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Tail furry",
-    "desc": "Niboshi Shoyu Ramen at Chuka Soba Nishimaki-ryu in Niigata City's Nishi Ward, taken in November 2021."
-   },
-   {
-    "f": "Shoyu_Ramen,_Kodawari_Ramen,_Paris_001.jpg",
-    "w": 5472,
-    "h": 3648,
+    "f": "Charleston,_South_Carolina,_USA_-_Tricycle_cabs.jpg",
+    "w": 2087,
+    "h": 1382,
     "lic": "CC BY 2.0",
-    "art": "Guilhem Vellut from Paris, France",
-    "desc": "Shoyu Ramen @ Kodawari Ramen @ Saint-Germain-des-Près @ Paris"
+    "art": "Donald West",
+    "desc": "King at Calhoun"
    },
    {
-    "f": "Shoyu_Ramen,_Kodawari_Ramen,_Paris_002.jpg",
-    "w": 5472,
-    "h": 3648,
+    "f": "Concord_Street,_Charleston,_South_Carolina_(1843).jpg",
+    "w": 3150,
+    "h": 2059,
+    "lic": "Public domain",
+    "art": "E.B. White",
+    "desc": "Concord Street, Charleston, South Carolina (1843)"
+   },
+   {
+    "f": "Classic_car_on_King_Street,_Charleston_South_Carolina.jpg",
+    "w": 2207,
+    "h": 2482,
     "lic": "CC BY 2.0",
-    "art": "Guilhem Vellut from Paris, France",
-    "desc": "Shoyu Ramen @ Kodawari Ramen @ Saint-Germain-des-Près @ Paris"
+    "art": "Donald West",
+    "desc": "Charleston, South Carolina"
    },
    {
-    "f": "Wonton_Shoyu_Ramen,_Yoyo_Ramen,_Paris_2_September_2016.jpg",
-    "w": 5152,
-    "h": 3864,
-    "lic": "CC BY 2.0",
-    "art": "Guilhem Vellut from Paris, France",
-    "desc": "Wonton Shoyu Ramen @ Yoyo Ramen @ Paris"
-   },
-   {
-    "f": "Shoyu_Ramen,_Sakura_Ramen,_Montparnasse,_Paris_2_March_2016.jpg",
-    "w": 5472,
-    "h": 3648,
-    "lic": "CC BY 2.0",
-    "art": "Guilhem Vellut from Paris, France",
-    "desc": ""
-   },
-   {
-    "f": "Shoyu_Ramen,_Kintaro,_Paris_001.jpg",
-    "w": 5472,
-    "h": 3648,
-    "lic": "CC BY 2.0",
-    "art": "Guilhem Vellut from Paris, France",
-    "desc": "Shoyu Ramen @ Kintaro @ Paris"
-   },
-   {
-    "f": "Shoyu_Ramen,_Hokkaido,_Paris_001.jpg",
-    "w": 5472,
-    "h": 3648,
-    "lic": "CC BY 2.0",
-    "art": "Guilhem Vellut from Paris, France",
-    "desc": "Shoyu Ramen @ Hokkaido @ Paris"
-   },
-   {
-    "f": "Shoyu_Ramen,_Taisho_Ken,_Paris_001.jpg",
-    "w": 5472,
-    "h": 3648,
-    "lic": "CC BY 2.0",
-    "art": "Guilhem Vellut from Paris, France",
-    "desc": "Shoyu Ramen @ Taisho Ken @ Paris"
-   },
-   {
-    "f": "Shoyu_Ramen,_Taisho_Ken,_Paris_002.jpg",
-    "w": 5472,
-    "h": 3648,
-    "lic": "CC BY 2.0",
-    "art": "Guilhem Vellut from Paris, France",
-    "desc": "Shoyu Ramen @ Taisho Ken @ Paris"
-   }
-  ]
- },
- "msplat-0": {
-  "q": "mansaf Jordan",
-  "c": [
-   {
-    "f": "Mansaf,_the_traditional_dish_of_Jordan.jpg",
-    "w": 750,
-    "h": 750,
+    "f": "554_Rutledge_Avenue,_Charleston,_South_Carolina_(Carolina_Street_facade).jpg",
+    "w": 2892,
+    "h": 2197,
     "lic": "CC BY-SA 4.0",
-    "art": "Jktab",
-    "desc": "A variant of mansaf in Amman, Jordan made with samneh(ghee)-infused rice and decorated with sauteed nuts alongside jameed-drenched lamb."
+    "art": "ProfReader",
+    "desc": "554 Rutledge Avenue, Charleston, South Carolina (Carolina Street facade)"
    },
    {
-    "f": "Préparation_du_mansaf-Jordanie_(8).jpg",
-    "w": 4320,
-    "h": 3040,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ji-Elle",
-    "desc": "Préparation du mansaf dans la région de Pétra (Jordanie). Le plus souvent à base d'agneau, il est ici préparé avec du poulet."
-   },
-   {
-    "f": "Mansaf_1.jpg",
-    "w": 4500,
-    "h": 4500,
-    "lic": "CC BY-SA 4.0",
-    "art": "Abdulla aljammal",
-    "desc": "منسف أردني باللحم البلدي و الجميد البلدي"
-   },
-   {
-    "f": "Jordanian_Traditional_Mansaf,_Petra_Restaurant,_2026_(01).jpg",
-    "w": 3356,
-    "h": 2237,
-    "lic": "CC BY-SA 4.0",
-    "art": "Bahnfrend",
-    "desc": "Jordanian Traditional Mansaf, served at Petra Restaurant, Victoria Park, Western Australia"
-   },
-   {
-    "f": "سدر_منسف_02.jpg",
-    "w": 3681,
-    "h": 2812,
-    "lic": "CC BY-SA 4.0",
-    "art": "Fjmustak",
-    "desc": "A platter of with lamb and , a traditional dish in the en:Levant, especially in Jordan and Palestine."
-   },
-   {
-    "f": "طبق_منسف.jpg",
-    "w": 3560,
-    "h": 2933,
-    "lic": "CC BY-SA 4.0",
-    "art": "Fjmustak",
-    "desc": "A plate of en:mansaf with lamb and en:jameed, a traditional dish in the en:Levant, especially in Jordan and Palestine."
-   },
-   {
-    "f": "سدر_منسف_01.jpg",
-    "w": 3594,
-    "h": 2883,
-    "lic": "CC BY-SA 4.0",
-    "art": "Fjmustak",
-    "desc": "A platter of with lamb and , a traditional dish in the en:Levant, especially in Jordan and Palestine."
-   },
-   {
-    "f": "Préparation_du_mansaf-Jordanie_(4).jpg",
-    "w": 4320,
-    "h": 3240,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ji-Elle",
-    "desc": "Préparation du mansaf dans la région de Pétra (Jordanie). Le plus souvent à base d'agneau, il est ici préparé avec du poulet."
-   },
-   {
-    "f": "Préparation_du_mansaf-Jordanie_(2).jpg",
-    "w": 4320,
-    "h": 3240,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ji-Elle",
-    "desc": "Préparation du mansaf dans la région de Pétra (Jordanie). Le plus souvent à base d'agneau, il est ici préparé avec du poulet."
-   },
-   {
-    "f": "Préparation_du_mansaf-Jordanie_(3).jpg",
-    "w": 4320,
-    "h": 3240,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ji-Elle",
-    "desc": "Préparation du mansaf dans la région de Pétra (Jordanie). Le plus souvent à base d'agneau, il est ici préparé avec du poulet."
-   },
-   {
-    "f": "Préparation_du_mansaf-Jordanie_(9).jpg",
-    "w": 2934,
-    "h": 2934,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ji-Elle",
-    "desc": "Préparation du mansaf dans la région de Pétra (Jordanie). Le plus souvent à base d'agneau, il est ici préparé avec du poulet."
-   },
-   {
-    "f": "Préparation_du_mansaf-Jordanie_(5).jpg",
-    "w": 4320,
-    "h": 3240,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ji-Elle",
-    "desc": "Préparation du mansaf dans la région de Pétra (Jordanie). Le plus souvent à base d'agneau, il est ici préparé avec du poulet."
-   }
-  ]
- },
- "msplat-1": {
-  "q": "mansaf eating",
-  "c": [
-   {
-    "f": "Jordan_3077.jpg",
-    "w": 4320,
-    "h": 3240,
-    "lic": "CC BY-SA 4.0",
-    "art": "Avery Jensen",
-    "desc": "Jameed in Jordan near Jerash, to eat with mansaf"
-   }
-  ]
- },
- "mskarak-0": {
-  "q": "Karak Castle",
-  "c": [
-   {
-    "f": "Kerak_BW_1.JPG",
-    "w": 3872,
-    "h": 2592,
-    "lic": "CC BY 3.0",
-    "art": "Berthold Werner",
-    "desc": "Kerak"
-   },
-   {
-    "f": "Karak_Castle,_Jordan_(قلعة_الكرك).jpg",
-    "w": 10782,
-    "h": 4251,
-    "lic": "CC BY-SA 4.0",
-    "art": "Petar Milošević",
-    "desc": "Karak Castle, Jordan (قلعة الكرك)"
-   },
-   {
-    "f": "Karak_Castle_2.jpg",
-    "w": 2008,
-    "h": 1340,
-    "lic": "CC BY-SA 3.0",
-    "art": "JoTB",
-    "desc": "This is a photo of a monument in Jordan identified by the ID"
-   },
-   {
-    "f": "Kerak_Castle_from_away.jpg",
-    "w": 3297,
-    "h": 3024,
-    "lic": "CC0",
-    "art": "Justwiki",
-    "desc": "قلعة الكرك من بعيد"
-   },
-   {
-    "f": "Karak_Castle_(11).jpg",
-    "w": 2448,
-    "h": 3264,
-    "lic": "CC BY-SA 4.0",
-    "art": "Khaled",
-    "desc": "Karak Castle"
-   },
-   {
-    "f": "20_Karak_Castle_(38)_(13251863094).jpg",
-    "w": 4000,
-    "h": 3000,
+    "f": "Charleston,_South_Carolina_March_2013_-_30.jpg",
+    "w": 3072,
+    "h": 2304,
     "lic": "CC BY-SA 2.0",
-    "art": "xorge",
-    "desc": "Une vue de la Jordanie."
+    "art": "Dougtone",
+    "desc": "Charleston, South Carolina"
    },
    {
-    "f": "Karak_Castle_(36735195705).jpg",
+    "f": "King_St_@_Queen_St_Charleston,_South_Carolina_July_2024.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC0",
+    "art": "Thomson200",
+    "desc": "Charleston, South Carolina"
+   }
+  ]
+ },
+ "hoppinjohn-3": {
+  "q": "Black-eyed peas",
+  "c": [
+   {
+    "f": "BlackEyedPeas.JPG",
+    "w": 3888,
+    "h": 2592,
+    "lic": "CC BY-SA 3.0",
+    "art": "Toby Hudson",
+    "desc": "Black-eyed peas (Vigna unguiculata subsp. unguiculata)."
+   },
+   {
+    "f": "Black_Eyed_Peas_performing_at_O2_Apollo_Manchester_Nov2018.jpeg",
+    "w": 1815,
+    "h": 1125,
+    "lic": "Public domain",
+    "art": "Matthew Waller",
+    "desc": "Black Eyed Peas, performing with new member Jessica Reynoso at O2 Apollo, Manchester."
+   },
+   {
+    "f": "Black_Eyed_Peas_at_Walmart_meeting.jpg",
     "w": 1024,
-    "h": 768,
+    "h": 683,
     "lic": "CC BY 2.0",
-    "art": "David Stanley from Nanaimo, Canada",
-    "desc": "The east wall and upper court of Karak Castle, 125 kilometers south of Amman, Jordan, were built by Crusaders in the 12th century."
+    "art": "Walmart",
+    "desc": "Black Eyed Peas during Walmart Shareholders' Meeting 2011"
    },
    {
-    "f": "20_Karak_Castle_(25)_(13251536945).jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 2.0",
-    "art": "xorge",
-    "desc": "Une vue de la Jordanie."
-   },
-   {
-    "f": "Karak_Castle_4.jpg",
-    "w": 1295,
-    "h": 2008,
-    "lic": "CC BY-SA 3.0",
-    "art": "JoTB",
-    "desc": ""
-   },
-   {
-    "f": "Karak_castle.jpg",
-    "w": 2560,
-    "h": 1920,
-    "lic": "CC BY-SA 2.0",
-    "art": "Alexander",
-    "desc": "The Karak crusader castle In Karak City in JordanDSC05847.JPG"
-   },
-   {
-    "f": "Karak_Castle_5.jpg",
-    "w": 2008,
-    "h": 1324,
-    "lic": "CC BY-SA 3.0",
-    "art": "JoTB",
-    "desc": ""
-   },
-   {
-    "f": "Z_Karak_Castle_11.jpg",
-    "w": 2448,
-    "h": 3264,
-    "lic": "CC BY-SA 3.0",
-    "art": "Freedom's Falcon",
-    "desc": ""
-   }
-  ]
- },
- "mskarak-1": {
-  "q": "Kerak castle Jordan",
-  "c": [
-   {
-    "f": "Kerak_BW_1.JPG",
-    "w": 3872,
-    "h": 2592,
-    "lic": "CC BY 3.0",
-    "art": "Berthold Werner",
-    "desc": "Kerak"
-   },
-   {
-    "f": "Jordan_Kerak_Castle_2485.jpg",
-    "w": 4928,
-    "h": 3280,
-    "lic": "CC BY-SA 4.0",
-    "art": "Dosseman",
-    "desc": "View of the kitchen area"
-   },
-   {
-    "f": "Kerak_Castle_from_away.jpg",
-    "w": 3297,
-    "h": 3024,
+    "f": "Black_eyed_peas_food.jpg",
+    "w": 4096,
+    "h": 1844,
     "lic": "CC0",
-    "art": "Justwiki",
-    "desc": "قلعة الكرك من بعيد"
+    "art": "Kuttykrishnan Photos",
+    "desc": "black eyed peas food"
    },
    {
-    "f": "Jordan_Kerak_Castle_2469.jpg",
-    "w": 3280,
-    "h": 4928,
-    "lic": "CC BY-SA 4.0",
-    "art": "Dosseman",
-    "desc": "A lone piece of decorated stone"
+    "f": "Les_Black_Eyed_Peas_en_concert_au_VIP_Room_Paris_3.jpg",
+    "w": 1500,
+    "h": 1000,
+    "lic": "CC BY-SA 2.0",
+    "art": "nicolas genin from Paris, France",
+    "desc": "Les Black Eyed Peas en concert privé au VIP Room Paris. avec will.i.am, apl.de.ap, Taboo et Fergie"
    },
    {
-    "f": "Jordan_Kerak_Castle_2536.jpg",
-    "w": 4928,
-    "h": 3280,
-    "lic": "CC BY-SA 4.0",
-    "art": "Dosseman",
-    "desc": "Notice indicating the lay out at the former entrance."
-   },
-   {
-    "f": "Jordan_Kerak_Castle_2468.jpg",
-    "w": 4928,
-    "h": 3280,
-    "lic": "CC BY-SA 4.0",
-    "art": "Dosseman",
-    "desc": "The castle is separated from the town by a ditch (that Saladin tried to fill during one siege). A metal footbridge now allows visitors in."
-   },
-   {
-    "f": "Kerak_BW_13.JPG",
-    "w": 3872,
-    "h": 2592,
-    "lic": "CC BY 3.0",
-    "art": "Berthold Werner",
-    "desc": "Al Karak castle, Jordan."
-   },
-   {
-    "f": "Jordan_Kerak_Castle_2474.jpg",
-    "w": 3280,
-    "h": 4928,
-    "lic": "CC BY-SA 4.0",
-    "art": "Dosseman",
-    "desc": "To the left we see the end of the lower gallery"
-   },
-   {
-    "f": "Jordan_Kerak_Castle_2539.jpg",
-    "w": 4928,
-    "h": 3280,
-    "lic": "CC BY-SA 4.0",
-    "art": "Dosseman",
-    "desc": "This is looking up from the lower court at the west side, towards the palace and donjon that were added in Muslim times, see picture 2530."
-   },
-   {
-    "f": "Kerak_BW_5.JPG",
-    "w": 1990,
-    "h": 2991,
-    "lic": "CC BY 3.0",
-    "art": "Berthold Werner",
-    "desc": "Al Karak, a reused capital in a wall"
-   },
-   {
-    "f": "Jordan_Kerak_Castle_2541.jpg",
-    "w": 4928,
-    "h": 3280,
-    "lic": "CC BY-SA 4.0",
-    "art": "Dosseman",
-    "desc": "A view along the west flank of the castle, looking to the north, one can see the slope that one has to climb to get to the higher reaches of the castle, where n"
-   },
-   {
-    "f": "Jordan_Kerak_Castle_2542.jpg",
-    "w": 4928,
-    "h": 3280,
-    "lic": "CC BY-SA 4.0",
-    "art": "Dosseman",
-    "desc": "A view along the west flank of the castle from the lower court, looking to the south."
-   }
-  ]
- },
- "hmrec-0": {
-  "q": "hummus Abu Ghosh",
-  "c": [
-   {
-    "f": "Abu_Shukri_Hummus_-_Abu_Gosht_-_October_2009_(4025797026).jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY 2.0",
-    "art": "David Berkowitz from New York, NY, USA",
-    "desc": "Travels of David Berkowitz - October 2009"
-   },
-   {
-    "f": "Hummus_etc._(7351539600).jpg",
-    "w": 2409,
-    "h": 1606,
-    "lic": "CC BY 2.0",
-    "art": "Shiran Pasternak from Irvington, NY",
-    "desc": "Hummus etc."
-   }
-  ]
- },
- "hmrec-1": {
-  "q": "Abu Ghosh village",
-  "c": [
-   {
-    "f": "Abu_Ghosh_village_LOC_matpc.16880.jpg",
-    "w": 4007,
-    "h": 3003,
+    "f": "Black_Eyed_Peas_2.jpg",
+    "w": 1600,
+    "h": 1200,
     "lic": "Public domain",
-    "art": "Matson Collection",
-    "desc": "Title: Abu Ghosh village Abstract/medium: G. Eric and Edith Matson Photograph Collection Physical description: 1 negative :"
+    "art": "Hunter Kahn",
+    "desc": "The Black Eyed Peas signing autographs before a concert at East Stroudsburg University of Pennsylvania"
    },
    {
-    "f": "106222_the_benedictine_monastery_at_abu_ghosh_PikiWiki_Israel.jpg",
-    "w": 5184,
-    "h": 3456,
-    "lic": "CC BY 2.5",
-    "art": "סתיו קונשטיק",
-    "desc": "Name: The Benedictine monastery at Abu GhoshDescription: It is a Benedictine monastery of the Olivite movement, located in the center of the village of Abu Ghos"
+    "f": "Festival_des_Vieilles_Charrues_2019_-_Black_Eyed_Peas_-_008.jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY-SA 4.0",
+    "art": "Thesupermat",
+    "desc": "Black Eyed Peas en concert lors du festival des vieilles charrues 2019."
    },
    {
-    "f": "106214_the_benedictine_monastery_at_abu_ghosh_PikiWiki_Israel.jpg",
-    "w": 3456,
-    "h": 5184,
-    "lic": "CC BY 2.5",
-    "art": "סתיו קונשטיק",
-    "desc": "Name: The Benedictine monastery at Abu GhoshDescription: It is a Benedictine monastery of the Olivite movement, located in the center of the village of Abu Ghos"
-   },
-   {
-    "f": "106217_the_benedictine_monastery_at_abu_ghosh_PikiWiki_Israel.jpg",
-    "w": 3456,
-    "h": 5184,
-    "lic": "CC BY 2.5",
-    "art": "סתיו קונשטיק",
-    "desc": "Name: The Benedictine monastery at Abu GhoshDescription: It is a Benedictine monastery of the Olivite movement, located in the center of the village of Abu Ghos"
-   },
-   {
-    "f": "106212_the_benedictine_monastery_at_abu_ghosh_PikiWiki_Israel.jpg",
-    "w": 5184,
-    "h": 3456,
-    "lic": "CC BY 2.5",
-    "art": "סתיו קונשטיק",
-    "desc": "Name: The Benedictine monastery at Abu GhoshDescription: It is a Benedictine monastery of the Olivite movement, located in the center of the village of Abu Ghos"
-   },
-   {
-    "f": "106216_the_benedictine_monastery_at_abu_ghosh_PikiWiki_Israel.jpg",
-    "w": 3456,
-    "h": 5184,
-    "lic": "CC BY 2.5",
-    "art": "סתיו קונשטיק",
-    "desc": "Name: The Benedictine monastery at Abu GhoshDescription: It is a Benedictine monastery of the Olivite movement, located in the center of the village of Abu Ghos"
-   },
-   {
-    "f": "PikiWiki_Israel_47003_The_village_of_Abu_Ghosh.jpg",
-    "w": 1431,
-    "h": 1133,
-    "lic": "Public domain",
-    "art": "אין מידע",
-    "desc": "The village of Abu Ghosh, Cities in Israel"
-   },
-   {
-    "f": "106213_the_benedictine_monastery_at_abu_ghosh_PikiWiki_Israel.jpg",
-    "w": 5184,
-    "h": 3456,
-    "lic": "CC BY 2.5",
-    "art": "סתיו קונשטיק",
-    "desc": "Name: The Benedictine monastery at Abu GhoshDescription: It is a Benedictine monastery of the Olivite movement, located in the center of the village of Abu Ghos"
-   },
-   {
-    "f": "106220_the_benedictine_monastery_at_abu_ghosh_PikiWiki_Israel.jpg",
-    "w": 3456,
-    "h": 5184,
-    "lic": "CC BY 2.5",
-    "art": "סתיו קונשטיק",
-    "desc": "Name: The Benedictine monastery at Abu GhoshDescription: It is a Benedictine monastery of the Olivite movement, located in the center of the village of Abu Ghos"
-   },
-   {
-    "f": "106221_the_benedictine_monastery_at_abu_ghosh_PikiWiki_Israel.jpg",
-    "w": 3456,
-    "h": 5184,
-    "lic": "CC BY 2.5",
-    "art": "סתיו קונשטיק",
-    "desc": "Name: The Benedictine monastery at Abu GhoshDescription: It is a Benedictine monastery of the Olivite movement, located in the center of the village of Abu Ghos"
-   },
-   {
-    "f": "106219_the_benedictine_monastery_at_abu_ghosh_PikiWiki_Israel.jpg",
-    "w": 5184,
-    "h": 3456,
-    "lic": "CC BY 2.5",
-    "art": "סתיו קונשטיק",
-    "desc": "Name: The Benedictine monastery at Abu GhoshDescription: It is a Benedictine monastery of the Olivite movement, located in the center of the village of Abu Ghos"
-   },
-   {
-    "f": "106215_the_benedictine_monastery_at_abu_ghosh_PikiWiki_Israel.jpg",
-    "w": 3456,
-    "h": 5184,
-    "lic": "CC BY 2.5",
-    "art": "סתיו קונשטיק",
-    "desc": "Name: The Benedictine monastery at Abu GhoshDescription: It is a Benedictine monastery of the Olivite movement, located in the center of the village of Abu Ghos"
-   }
-  ]
- },
- "hmplate-0": {
-  "q": "hummus plate pita",
-  "c": []
- },
- "hmplate-1": {
-  "q": "hummus Beirut",
-  "c": [
-   {
-    "f": "HummusLebanese.jpg",
-    "w": 1062,
-    "h": 1042,
-    "lic": "CC BY-SA 3.0",
-    "art": "Dumarest at English Wikipedia",
-    "desc": "Classic hummus, prepared at this home, photograph by Bruce Cameron [dumarest] We lived in Beirut Lebanon for over a year in 1963, and this was the standard humm"
-   },
-   {
-    "f": "Lebanese_Mézé_(4039076597).jpg",
+    "f": "Black_Eyed_Peas_performing.jpg",
     "w": 2816,
     "h": 2112,
     "lic": "CC BY 2.0",
-    "art": "Serge Melki from Indianapolis, USA",
-    "desc": "Birds, chicken liver in grenade syrups, hummus tabouli See where this picture was taken. [?]"
-   }
-  ]
- },
- "hmms-0": {
-  "q": "medieval Arabic cookbook manuscript",
-  "c": []
- },
- "hmms-1": {
-  "q": "Kanz al-fawaid",
-  "c": [
-   {
-    "f": "Page_titre_du_Kanz.jpg",
-    "w": 984,
-    "h": 744,
-    "lic": "Public domain",
-    "art": "anonyme (Kanz al-fwāyed fi tanwī̀ al-mawāyed)",
-    "desc": "page titre de l'exemplaire de Cambridge"
-   }
-  ]
- },
- "tdflip-0": {
-  "q": "tahdig",
-  "c": [
-   {
-    "f": "Cucayo_en_caldero_Barranquilla.jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY 3.0",
-    "art": "Jdvillalobos",
-    "desc": "Cucayo in caldron Barranquilla"
+    "art": "compulsiveprep_8",
+    "desc": "Black Eyed Peas performing."
    },
    {
-    "f": "Tahdig_mit_Safran.jpg",
-    "w": 3024,
-    "h": 4032,
+    "f": "Black_eyed_peas-07.jpg",
+    "w": 1548,
+    "h": 1513,
     "lic": "CC BY-SA 4.0",
-    "art": "Alice Wiegand",
-    "desc": "Tahdig with saffron"
+    "art": "Mika Väisänen",
+    "desc": "Hamburg/Germany 2000"
    },
    {
-    "f": "Lavash_bread_Tahdig.png",
-    "w": 2821,
-    "h": 2736,
-    "lic": "CC BY-SA 3.0",
-    "art": "MRG90",
-    "desc": "Iranian Tahdig, made of Lavash bread."
-   },
-   {
-    "f": "Freshippo_salted_egg_yolk_dried_meat_floss_glutinous_rice.jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC0",
-    "art": "Fumikas Sagisavas",
-    "desc": "Freshippo salted egg yolk dried meat floss glutinous rice"
-   },
-   {
-    "f": "Persianmom's_mother's_(persiangrandma)_perfect_tahdig_rice.png",
-    "w": 2048,
-    "h": 2026,
+    "f": "Southern-style_Black_Eeyed_Peas.jpg",
+    "w": 4032,
+    "h": 3024,
     "lic": "CC BY-SA 4.0",
-    "art": "AninnymouseEditor",
-    "desc": "Macro Image of golden brown Irani tahdig rice"
+    "art": "Nolabob",
+    "desc": "The dish is cooked with bacon, andouille sausage, collard greens, blackeye peas, seasoning, and vegetable broth and is served over rice."
    },
    {
-    "f": "Ailin15VeganRiceWithTahdig.JPG",
-    "w": 3504,
-    "h": 2336,
-    "lic": "CC0",
-    "art": "AilinParsa",
-    "desc": "White rice with tahdig (Iranian)"
-   },
-   {
-    "f": "Tahdig_rice_with_B2_picture.jpg",
-    "w": 4624,
-    "h": 3472,
-    "lic": "CC BY 4.0",
-    "art": "Nizzan Cohen",
-    "desc": "Tahdig persian rice with B2 picture from potatos, made after USA attak on Fordow Uranium Enrichment Plant"
-   },
-   {
-    "f": "Potato_Tahdig.JPG",
-    "w": 3648,
-    "h": 2736,
-    "lic": "CC BY-SA 4.0",
-    "art": "MRG90",
-    "desc": "Potato tahdig"
-   },
-   {
-    "f": "Guoba2.jpg",
-    "w": 685,
-    "h": 1024,
+    "f": "Black_Eyed_Peas_0691_(1519407988).jpg",
+    "w": 3456,
+    "h": 2304,
     "lic": "CC BY 2.0",
+    "art": "https://www.flickr.com/photos/mejiaperalta/",
+    "desc": "Black Eyed Peas. Estadio Denis Martinez. Octubre 2007"
+   },
+   {
+    "f": "Black_Eyed_Peas_0234_(1519297354).jpg",
+    "w": 1000,
+    "h": 667,
+    "lic": "CC BY 2.0",
+    "art": "https://www.flickr.com/photos/mejiaperalta/",
+    "desc": "Black Eyed Peas. Estadio Denis Martinez. Octubre 2007"
+   }
+  ]
+ },
+ "hoppinjohn-4": {
+  "q": "Collard greens",
+  "c": [
+   {
+    "f": "Collard_Greens_and_Gravy_2.jpg",
+    "w": 3024,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ian.Collard10",
+    "desc": "blues band"
+   },
+   {
+    "f": "Collard_greens_on_a_stovetop.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nolabob",
+    "desc": "Collard greens fried with bacon, peppers, onions, and garlic, followed by slow cooking with chicken broth, salt, pepper, and cayenne."
+   },
+   {
+    "f": "Collard_Greens_and_Gravy.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ian.Collard10",
+    "desc": "band"
+   },
+   {
+    "f": "Collard-Greens-Bundle.jpg",
+    "w": 3960,
+    "h": 2740,
+    "lic": "Public domain",
+    "art": "Evan-Amos",
+    "desc": "A bundle of collard greens, from an organic food co-op."
+   },
+   {
+    "f": "Pulled_pork,_jalapeno_sausage,_collard_greens,_and_baked_beans_-_Cambridge,_MA.jpg",
+    "w": 2637,
+    "h": 2069,
+    "lic": "CC0",
+    "art": "Daderot",
+    "desc": "Pulled pork, jalapeno sausage, collard greens, and baked beans - Cambridge, Massachusetts, USA."
+   },
+   {
+    "f": "Couve-galega.JPG",
+    "w": 1200,
+    "h": 1600,
+    "lic": "CC BY-SA 2.5",
+    "art": "No machine-readable author provided. Manuel Anastácio assumed (based on copyrigh",
+    "desc": "Couve-galega (ex. Brassica oleracea var. acephala DC.) is the Portuguese kale in Brassica oleracea Collard Group."
+   },
+   {
+    "f": "Collard_greens,_sukuma_wiki.jpg",
+    "w": 8256,
+    "h": 5504,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ssemmanda will",
+    "desc": "Collard greens, sukuma wiki"
+   },
+   {
+    "f": "Collard_Leaves.jpg",
+    "w": 1734,
+    "h": 1506,
+    "lic": "Public domain",
+    "art": "Ann Perry",
+    "desc": "Zitat USDA \"A sampling of leaves from different Carolina collard landraces clearly shows leaf variation among them.\" (Brassica oleracea)"
+   },
+   {
+    "f": "Yams,_black-eyed_peas,_collard_greens_(6213122509).jpg",
+    "w": 1000,
+    "h": 715,
+    "lic": "CC BY 2.0",
+    "art": "Leslie Seaton from Seattle, WA, USA",
+    "desc": "I am not usually a big yam fan, but his were delicious! I heard another attendee remark they were some of the best she'd ever had. He used honey and orange to f"
+   },
+   {
+    "f": "Collard_greens_in_Galicia,_Spain.jpg",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC BY-SA 2.0",
+    "art": "el Buho nº30",
+    "desc": "Collard greens in Galicia, Spain"
+   },
+   {
+    "f": "Collard_greens,_sukuma_wiki_5.jpg",
+    "w": 7476,
+    "h": 4749,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ssemmanda will",
+    "desc": "Preparing Collard greens, sukuma wiki 1"
+   },
+   {
+    "f": "Collard_greens,_sukuma_wiki_1.jpg",
+    "w": 8256,
+    "h": 5504,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ssemmanda will",
+    "desc": "Preparing Collard greens, sukuma wiki 1"
+   }
+  ]
+ },
+ "hoppinjohn-5": {
+  "q": "Carolina Gold rice",
+  "c": [
+   {
+    "f": "USMC-111014-M-CT526-051.jpg",
+    "w": 2499,
+    "h": 1666,
+    "lic": "Public domain",
+    "art": "",
+    "desc": "Patty Desens (center right), American Gold Star Mother with the Azalea Chapter, and Ronald Bower (left), past district governor at District 37, Toastmasters Int"
+   },
+   {
+    "f": "Skilled_African_Labor_(7222778658).jpg",
+    "w": 750,
+    "h": 1050,
+    "lic": "CC BY 2.0",
+    "art": "Unknown authorUnknown author",
+    "desc": "Many West African men, women, and children were captured, brought to America, and sold as slaves. They were prized because of their rice growing knowledge and s"
+   },
+   {
+    "f": "Skilled_African_Labor_(7222778746).jpg",
+    "w": 750,
+    "h": 1050,
+    "lic": "CC BY 2.0",
+    "art": "TradingCardsNPS",
+    "desc": "Many West African men, women, and children were captured, brought to America, and sold as slaves. They were prized because of their rice growing knowledge and s"
+   },
+   {
+    "f": "Blue_Hill_at_Stone_Barns_dining_25.jpg",
+    "w": 2448,
+    "h": 2448,
+    "lic": "CC BY 2.0",
+    "art": "T.Tseng",
+    "desc": "Tomato nigiri with carolina gold rice - 15294061382; Blue Hill at Stone Barns, Pocantico Hills NY"
+   },
+   {
+    "f": "Blue_Hill_at_Stone_Barns_dining_23.jpg",
+    "w": 2448,
+    "h": 2448,
+    "lic": "CC BY 2.0",
+    "art": "T.Tseng",
+    "desc": "Tomato nigiri with carolina gold rice; Blue Hill at Stone Barns, Pocantico Hills NY"
+   },
+   {
+    "f": "Bunce_Island_Historical_Summary_panel.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC0",
+    "art": "Pierre Chrzanowski",
+    "desc": "Text on the panel: Bunce Island was one of the forty major European commercial forts built along the West African coast during the slave trade era. Bunce Island"
+   }
+  ]
+ },
+ "hoppinjohn-6": {
+  "q": "rice field South Carolina plantation",
+  "c": [
+   {
+    "f": "Charleston_South_Carolina-Ashley_River_beyond_flooded_rice_field_at_Middleton_Place_Plantation-20060430150916.jpg",
+    "w": 2016,
+    "h": 1512,
+    "lic": "CC BY-SA 4.0",
+    "art": "Brian Zinnel",
+    "desc": "Apr 2006 - Charleston, South Carolina. Ashley River beyond flooded rice field at Middleton Place Plantation."
+   },
+   {
+    "f": "2nd_South_Carolina_Infantry_Regiment_raid_on_rice_plantation,_Combahee,_South_Carolina,_and_escaped_slave_named_Gordon_LCCN2014645368.tif",
+    "w": 5784,
+    "h": 8122,
+    "lic": "Public domain",
+    "art": "McPherson &amp; Oliver, photographer",
+    "desc": "Title: 2nd South Carolina Infantry Regiment raid on rice plantation, Combahee, South Carolina, and escaped slave named Gordon Abstract/medium: 4 prints and text"
+   },
+   {
+    "f": "2nd_South_Carolina_Infantry_Regiment_raid_on_rice_plantation,_Combahee,_South_Carolina,_and_escaped_slave_named_Gordon_LCCN2014645368.jpg",
+    "w": 5784,
+    "h": 8122,
+    "lic": "Public domain",
+    "art": "McPherson &amp; Oliver, photographer",
+    "desc": "Title: 2nd South Carolina Infantry Regiment raid on rice plantation, Combahee, South Carolina, and escaped slave named Gordon Abstract/medium: 4 prints and text"
+   },
+   {
+    "f": "Snowy_heron_or_white_egret_Ardea_candidissima,_Gm._Male_adult_spring_plumage._Rice_plantation,_South_Carolina_c.1_v.3_plate_242_-_DPLA_-_ebcba9025766e4d160688f3cae8d290d_(page_2).jpg",
+    "w": 5122,
+    "h": 7824,
+    "lic": "Public domain",
+    "art": "Audubon, John James, 1785-1851; Havell, Robert, 1793-1878",
+    "desc": "Title from item. For more information regarding the modern identification of the species depicted in these prints, consult Low, Susanne M, \"An index and guide t"
+   },
+   {
+    "f": "Snowy_heron_or_white_egret_Ardea_candidissima,_Gm._Male_adult_spring_plumage._Rice_plantation,_South_Carolina_c.1_v.3_plate_242_-_DPLA_-_ebcba9025766e4d160688f3cae8d290d_(page_1).jpg",
+    "w": 5122,
+    "h": 7830,
+    "lic": "Public domain",
+    "art": "Audubon, John James, 1785-1851; Havell, Robert, 1793-1878",
+    "desc": "Title from item. For more information regarding the modern identification of the species depicted in these prints, consult Low, Susanne M, \"An index and guide t"
+   },
+   {
+    "f": "Ashley_River_Road_-_The_Rice_Mill_at_Middleton_Place_-_NARA_-_7717156.jpg",
+    "w": 1198,
+    "h": 773,
+    "lic": "Public domain",
+    "art": "Unknown authorUnknown author or not provided",
+    "desc": "Scope and content: The original finding aid described this photograph as: Original Caption: This building served an important process in the rice business. Run "
+   },
+   {
+    "f": "Mulberry_Thomas_Broughton_Plantation_House_EXTERIOR_VIEW_-_Mulberry,_Cooper_River,_West_Branch,_Moncks_Corner,_Berkeley_County,_SC_HABS_SC,8-MONCO.V,5-1.tif",
+    "w": 5000,
+    "h": 3586,
+    "lic": "Public domain",
     "art": "",
     "desc": ""
    },
    {
-    "f": "Tahdig.jpg",
-    "w": 3072,
-    "h": 2304,
-    "lic": "CC BY 2.0",
-    "art": "Ron Diggity",
-    "desc": "Tahdig"
+    "f": "TREE-LINED_DRIVEWAY_LEADING_TO_PLANTATION,_FROM_WEST_-_Mulberry,_Cooper_River,_West_Branch,_Moncks_Corner,_Berkeley_County,_SC_HABS_SC,8-MONCO.V,5-15.tif",
+    "w": 5000,
+    "h": 3972,
+    "lic": "Public domain",
+    "art": "",
+    "desc": ""
    },
    {
-    "f": "Nurungji.jpg",
+    "f": "LIVE_OAK_TREES_(QUERCUS_VIRGINIANA)._On_driveway_leading_to_plantation._-_Mulberry,_Cooper_River,_West_Branch,_Moncks_Corner,_Berkeley_County,_SC_HABS_SC,8-MONCO.V,5-16.tif",
+    "w": 5000,
+    "h": 3962,
+    "lic": "Public domain",
+    "art": "",
+    "desc": ""
+   },
+   {
+    "f": "Bedroom_upstairs_at_Hampton_Plantation.jpg",
+    "w": 4288,
+    "h": 3216,
+    "lic": "CC BY-SA 4.0",
+    "art": "CharlestonSCwriter",
+    "desc": "One of the bedrooms at the back of the house, facing the river and rice fields on the second floor."
+   },
+   {
+    "f": "SOUTH_(FRONT)_SIDE_-_Mulberry,_Cooper_River,_West_Branch,_Moncks_Corner,_Berkeley_County,_SC_HABS_SC,8-MONCO.V,5-3.tif",
+    "w": 5000,
+    "h": 3951,
+    "lic": "Public domain",
+    "art": "",
+    "desc": ""
+   },
+   {
+    "f": "MAIN_ENTRY,_SOUTH_(FRONT)_ELEVATION_-_Mulberry,_Cooper_River,_West_Branch,_Moncks_Corner,_Berkeley_County,_SC_HABS_SC,8-MONCO.V,5-7.tif",
+    "w": 4011,
+    "h": 5000,
+    "lic": "Public domain",
+    "art": "",
+    "desc": ""
+   }
+  ]
+ },
+ "hoppinjohn-7": {
+  "q": "Gullah",
+  "c": [
+   {
+    "f": "Gullah_Speaker_at_Boone_Hall_Plantation.jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dr. Blazer",
+    "desc": "Gullah Speaker at Boone Hall Plantation"
+   },
+   {
+    "f": "Sea_Island_red_peas.jpg",
+    "w": 4096,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Roemj9999",
+    "desc": "Sea Island red peas are a cultivar of Vigna unguiculata subsp. Unguiculata. They were brought to the Sea Islands of the American south via the Trans-Atlantic sl"
+   },
+   {
+    "f": "Gullah_basket.JPG",
+    "w": 3796,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bubba73 (Jud McCranie)",
+    "desc": "Straw basket made by the Gullah culture of coastal Georgia &amp; South Carolina, USA"
+   },
+   {
+    "f": "Gullah_s_carolina_1790.jpg",
+    "w": 3981,
+    "h": 2573,
+    "lic": "Public domain",
+    "art": "Attributed to John Rose",
+    "desc": "\"The Old Plantation,\" South Carolina, about 1790. This famous painting shows Gullah slaves dancing and playing musical instruments derived from Africa. Scholars"
+   },
+   {
+    "f": "Authentic_Gullah_Hoppin_John.jpg",
+    "w": 854,
+    "h": 733,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jclem4649",
+    "desc": "Gullah or Charleston Hoppin John"
+   },
+   {
+    "f": "Amiri_Farris_painting_Gullah_Woman.jpg",
+    "w": 1065,
+    "h": 1364,
+    "lic": "CC BY 4.0",
+    "art": "Hilton Head Islander",
+    "desc": "Amiri Farris painting Gullah Woman"
+   },
+   {
+    "f": "Ibo_or_Igbo_Landing_historical_marker,_St._Simons,_GA,_US.jpg",
+    "w": 3701,
+    "h": 3707,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jud McCranie",
+    "desc": "Historical marker for Igbo Landing or Ibo Landing. On St. Simons, Georgia, US, near the northwest corner for Fredrica Road and Sea Island Road."
+   },
+   {
+    "f": "Coffin_Point_Praise_House.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Richard N Horne",
+    "desc": "Coffin Point Praise House, 57 Coffin Point Rd, St. Helena Island, South Carolina"
+   },
+   {
+    "f": "Come_By_Here_Kumbaya_Transcription_of_1926_recording.jpg",
+    "w": 1296,
+    "h": 1688,
+    "lic": "Public domain",
+    "art": "Author unknown. Sung by H Wylie. Recorded by Robert Winslow Gordon. Transcriptio",
+    "desc": "Transcription of a 1926 recording stored at the Library of Congress. The song \"Come By Here\" is more popularly known as \"Kumbaya\" or \"Kum Ba Ya.\" The transcript"
+   },
+   {
+    "f": "Kongo_Cosmogram_01.png",
+    "w": 1080,
+    "h": 1000,
+    "lic": "CC BY-SA 4.0",
+    "art": "MiddleOfAfrica",
+    "desc": "The Yowa, or Dikenga Cross, is a symbol in Bakongo spirituality that depicts the physical world, the spiritual (ancestral) world, the Kalûnga river (line) that "
+   },
+   {
+    "f": "Charleston-city-market-shed-sc2.jpg",
+    "w": 3394,
+    "h": 1844,
+    "lic": "CC BY 3.0",
+    "art": "Brian Stansberry",
+    "desc": "Old City Market shed entrance along Church Street in Charleston, South Carolina, USA, part of the NRHP-listed Market Hall and Sheds. The vendors on the left are"
+   },
+   {
+    "f": "JacksonM_ACC_CoF2018.jpg",
+    "w": 1603,
+    "h": 1615,
+    "lic": "CC BY-SA 4.0",
+    "art": "Brandon Eckroth",
+    "desc": "Image of fiber artist Mary Jackson"
+   }
+  ]
+ },
+ "tangyuan-0": {
+  "q": "Tangyuan",
+  "c": [
+   {
+    "f": "Pumpkin_tangyuan_(汤圆)_with_red_bean_baste_and_black_sesame_fillings.jpg",
+    "w": 880,
+    "h": 587,
+    "lic": "CC BY 2.0",
+    "art": "cherrylet",
+    "desc": "Pumpkin tangyuan (汤圆) with red bean paste and black sesame fillings"
+   },
+   {
+    "f": "Wufangzhai_Tangyuan_in_Wuhan.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Zheng Zhou",
+    "desc": "Wufangzhai Tangyuan in Wuhan"
+   },
+   {
+    "f": "圓仔.jpg",
     "w": 3264,
     "h": 2448,
-    "lic": "CC BY 2.0",
-    "art": "Hyeon-Jeong Suk",
-    "desc": "nurungji (scorched rice)"
-   },
-   {
-    "f": "Nurungji_packed.JPG",
-    "w": 2848,
-    "h": 2136,
-    "lic": "CC BY-SA 3.0",
-    "art": "Kbarends",
-    "desc": "Nurungji sold in packages"
-   }
-  ]
- },
- "tdflip-1": {
-  "q": "Persian rice crust tahdig",
-  "c": []
- },
- "tdgil-0": {
-  "q": "Gilan rice paddy",
-  "c": [
-   {
-    "f": "Mechanized_rice_seedling_in_Davasara,_Rudsar,_Gilan_24_Tasnim.jpg",
-    "w": 800,
-    "h": 557,
-    "lic": "CC BY 4.0",
-    "art": "Omid Rajabipour",
-    "desc": "At the same time as the start of rice cultivation in the paddy fields of Gilan, mechanized rice seedling was carried out in the paddy fields of Davasara village"
-   },
-   {
-    "f": "Gilan_-_Tutkabon_-_Sendes_-_Rice_field_-_panoramio.jpg",
-    "w": 4928,
-    "h": 3264,
-    "lic": "CC BY 3.0",
-    "art": "Alireza Javaheri",
-    "desc": "Gilan - Tutkabon - Sendes - Rice field"
-   }
-  ]
- },
- "tdgil-1": {
-  "q": "rice field Gilan Iran",
-  "c": [
-   {
-    "f": "Gilan_-_Tutkabon_-_Sendes_-_Rice_field_-_panoramio.jpg",
-    "w": 4928,
-    "h": 3264,
-    "lic": "CC BY 3.0",
-    "art": "Alireza Javaheri",
-    "desc": "Gilan - Tutkabon - Sendes - Rice field"
-   },
-   {
-    "f": "Gilan,_Iran_(11314184186).jpg",
-    "w": 5616,
-    "h": 3744,
-    "lic": "CC BY 2.0",
-    "art": "Ninara from Helsinki, Finland",
-    "desc": "Rice fields in Gilan"
-   },
-   {
-    "f": "Mechanized_rice_seedling_in_Davasara,_Rudsar,_Gilan_24_Tasnim.jpg",
-    "w": 800,
-    "h": 557,
-    "lic": "CC BY 4.0",
-    "art": "Omid Rajabipour",
-    "desc": "At the same time as the start of rice cultivation in the paddy fields of Gilan, mechanized rice seedling was carried out in the paddy fields of Davasara village"
-   }
-  ]
- },
- "tdgil-2": {
-  "q": "Rasht Iran",
-  "c": []
- },
- "iskpour-0": {
-  "q": "Iskender kebap Bursa",
-  "c": [
-   {
-    "f": "Iskender_Kebap_Bursa_Iskender.JPG",
-    "w": 4896,
-    "h": 3264,
-    "lic": "CC BY 3.0",
-    "art": "Benreis",
-    "desc": "Iskender kebab, grilled on rotisserie lamb is served and thinly cut and with flatbread, yogurt, grilled peppers and tomatoes. At the table then doused with melt"
-   },
-   {
-    "f": "İskender_Kebap.jpg",
-    "w": 3888,
-    "h": 2592,
-    "lic": "CC BY-SA 4.0",
-    "art": "Garrett Ziegler",
-    "desc": "İskender kebap is one of the most well-known dishes of northwestern Turkey. It takes its name from its inventor, İskender Efendi (Master Alexander), who lived i"
-   },
-   {
-    "f": "Bursa_kebap_-_butter.jpg",
-    "w": 2560,
-    "h": 1920,
-    "lic": "CC BY-SA 4.0",
-    "art": "E4024",
-    "desc": "Para ver como se sirve (a mano izquierda, arriba) mantequilla derretida sobre el Bursa kebap."
-   },
-   {
-    "f": "Bursa_or_iskender_kebabı.jpg",
-    "w": 2560,
-    "h": 1920,
-    "lic": "CC BY-SA 4.0",
-    "art": "E4024",
-    "desc": "\"Bursa kebabı\" or \"iskender kebap\" from Bursa in Ankara, Turkey."
-   },
-   {
-    "f": "Bursa_kebap.jpg",
-    "w": 2560,
-    "h": 1920,
-    "lic": "CC BY-SA 4.0",
-    "art": "E4024",
-    "desc": "Ver el art en CA:WP por instrucciones, pf."
-   },
-   {
-    "f": "Bursa_tarihi_iskender_kebapcısı_by_ismail_soytekinoğlu_-_panoramio.jpg",
-    "w": 2592,
-    "h": 1944,
-    "lic": "CC BY-SA 3.0",
-    "art": "ismail soytekınoglu",
-    "desc": "bursa tarihi iskender kebapcısı by ismail soytekinoğlu"
-   },
-   {
-    "f": "İskender_kebap.JPG",
-    "w": 3648,
-    "h": 2736,
-    "lic": "CC BY 3.0",
-    "art": "Adriao",
-    "desc": "İskender kebap, a turkish dish."
-   },
-   {
-    "f": "Tarihi_Mavi_Dükkan_İskender_01.jpg",
-    "w": 3290,
-    "h": 1816,
-    "lic": "CC BY 4.0",
-    "art": "Derbrauni",
-    "desc": "Tarihi Mavi Dükkan İskender 1867"
-   },
-   {
-    "f": "Bursa_kebabı_in_Ankara.jpg",
-    "w": 2560,
-    "h": 1920,
-    "lic": "CC BY-SA 4.0",
-    "art": "E4024",
-    "desc": "\"İskender\" or \"Bursa kebabı\" in Ankara"
-   },
-   {
-    "f": "Tarihi_Mavi_Dükkan_İskender_02.jpg",
-    "w": 1816,
-    "h": 3163,
-    "lic": "CC BY 4.0",
-    "art": "Derbrauni",
-    "desc": "Tarihi Mavi Dükkan İskender 1867"
-   },
-   {
-    "f": "Tarihi_Mavi_Dükkan_İskender_03.jpg",
-    "w": 1816,
-    "h": 1710,
-    "lic": "CC BY 4.0",
-    "art": "Derbrauni",
-    "desc": "Tarihi Mavi Dükkan İskender 1867"
-   },
-   {
-    "f": "Tarihi_Mavi_Dükkan_İskender_04.jpg",
-    "w": 2326,
-    "h": 1816,
-    "lic": "CC BY 4.0",
-    "art": "Derbrauni",
-    "desc": "Tarihi Mavi Dükkan İskender 1867"
-   }
-  ]
- },
- "iskpour-1": {
-  "q": "Iskender kebab butter",
-  "c": [
-   {
-    "f": "Iskender_Kebap_Bursa_Iskender.JPG",
-    "w": 4896,
-    "h": 3264,
-    "lic": "CC BY 3.0",
-    "art": "Benreis",
-    "desc": "Iskender kebab, grilled on rotisserie lamb is served and thinly cut and with flatbread, yogurt, grilled peppers and tomatoes. At the table then doused with melt"
-   }
-  ]
- },
- "iskberlin-0": {
-  "q": "Döner kebab Berlin",
-  "c": [
-   {
-    "f": "Döner_Kebab,_Berlin,_2010_(01).jpg",
-    "w": 1445,
-    "h": 963,
-    "lic": "CC BY 2.0",
-    "art": "AleGranholm",
-    "desc": "Döner Kebab, hier von einem türkischen Imbiss in Berlin, Deutschland."
-   },
-   {
-    "f": "20240608_Döner_Kebab_mit_Efes_Bier_Alibaba_Bistro_Berlin_anagoria.jpg",
-    "w": 3715,
-    "h": 2732,
-    "lic": "CC BY-SA 4.0",
-    "art": "Anagoria",
-    "desc": "Döner Kebab with Efes beer, served at Alibaba Bistro in Berlin"
-   },
-   {
-    "f": "Chicken_Döner_in_Berlin.jpg",
-    "w": 2448,
-    "h": 3264,
     "lic": "CC BY-SA 2.0",
-    "art": "Felipe Tofani",
-    "desc": "Rüya is one of many hidden secrets that Berlin keeps at plain sight. I have been in front of this diner kebab imbiss in Schöneberg too many times to count but I"
+    "art": "Sebastian Mary",
+    "desc": "Tangyuan (food)."
    },
    {
-    "f": "Vegan_Doner_Kebab_at_Vöner_(35741227085).jpg",
-    "w": 2000,
-    "h": 1500,
-    "lic": "CC BY 2.0",
-    "art": "Andy Hay from UK",
-    "desc": "Vegan Doner Kebab at Vöner"
+    "f": "石磨芝麻糊湯丸_-_深深甜品.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC0",
+    "art": "Andy Li",
+    "desc": "​石磨芝麻糊湯丸 - 深深甜品"
    },
    {
-    "f": "A_Berlin_style_Döner_with_a_glass_of_beer_on_side.jpg",
-    "w": 2854,
-    "h": 3361,
+    "f": "Glutinous_Rive_Balls_(Tang_Yuan).jpg",
+    "w": 756,
+    "h": 1008,
     "lic": "CC BY-SA 4.0",
-    "art": "Chemipanda",
-    "desc": "A Berlin style Döner with a glass of beer on side"
+    "art": "WeeWZ",
+    "desc": "A traditional dessert made from flour and glutinous rice, people also like to add in different colours to the flour. It usually symbolises reunion and Chinese w"
    },
    {
-    "f": "Berlin_life_Döner_Logo.jpg",
+    "f": "Egy_tál_tangyuan.jpg",
+    "w": 1918,
+    "h": 2003,
+    "lic": "CC BY 4.0",
+    "art": "Hunor Péter",
+    "desc": "Egy tál tangyuan"
+   },
+   {
+    "f": "Tangyuan_in_box.JPG",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 3.0",
+    "art": "",
+    "desc": ""
+   },
+   {
+    "f": "202501_桂花蜜綜合湯圓刨冰,Aka_冰火湯圓.jpg",
+    "w": 6180,
+    "h": 4120,
+    "lic": "CC BY-SA 4.0",
+    "art": "Junyu-K",
+    "desc": "Osmanthus syrup shaved ice + 5 hot tangyuan (stuffed sticky rice balls) The source of repast : Yu Pin Yuan Iced and Hot Tangyuan(御品元), Taipei City, Taiwan"
+   },
+   {
+    "f": "Sculpture_of_Tangyuan,_Mar_2020.jpg",
     "w": 3024,
     "h": 4032,
     "lic": "CC BY-SA 4.0",
-    "art": "ChickSR",
-    "desc": "Berlin life Döner Logo Aufkleber"
+    "art": "颜邯",
+    "desc": "Sculpture of Tangyuan, situated near the border of Jiamusi and Tangyuan."
    },
    {
-    "f": "Vegan_Doner_Kebab_at_Vöner_(35741227085)_(cropped).jpg",
-    "w": 1156,
-    "h": 1194,
-    "lic": "CC BY 2.0",
-    "art": "Andy Hay from UK",
-    "desc": "Vegan Doner Kebab at Vöner"
+    "f": "Transparent_tangyuan_(glutinous_rice_balls,_汤圆)_-_Flickr_-_GeorgeTan^4_-_Thanks_for_your_support.jpg",
+    "w": 5998,
+    "h": 3374,
+    "lic": "CC0",
+    "art": "GT#4 - thank you for your support from Singapore",
+    "desc": "Winter Solstice (冬至) - Celebrated in Asia, 冬至 welcomes the Winter with tangyuan (glutinous rice balls, 汤圆), which are symbols of reunion and prosperity for the "
    },
    {
-    "f": "City_Döner_Berlin_Grünau_S-Bahn.jpg",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "MOs810",
-    "desc": "City Döner - Berlin Grünau (S-Bahn)."
+    "f": "Hsin_Tung_Yang_Tangyuan_Booth_beside_Exit_of_Shin_Kong_Mitsukoshi_Taipei_Station_Store.jpg",
+    "w": 4884,
+    "h": 3235,
+    "lic": "CC0",
+    "art": "玄史生",
+    "desc": "​元宵節下午，新光三越台北站前店門口旁的新東陽手工元宵攤。"
    },
    {
-    "f": "(202404)_Berlin_07.jpg",
-    "w": 4640,
-    "h": 3472,
-    "lic": "CC BY-SA 4.0",
-    "art": "Roy Zuo",
-    "desc": "People (Germans) queuing up for discounted Döner Kebab in Berlin"
-   },
-   {
-    "f": "Döner_kebap.jpg",
-    "w": 1024,
-    "h": 768,
-    "lic": "CC BY 2.0",
-    "art": "FrugalGlutton.com",
-    "desc": "Döner kebab sandwich with chicken from Mustafa's Gemüsekebap in Berlin, Germany"
-   },
-   {
-    "f": "Oef-beduernisanstalt_h-lassen_gemuese-kebab-63_breslauer-platz-1_2022-07-16.png",
-    "w": 4990,
-    "h": 3725,
-    "lic": "CC BY-SA 4.0",
-    "art": "Babewyn",
-    "desc": "Young man poses next to the döner stand on Breslauer Platz, Berlin-Schöneberg (Friedenau). The structure which is listed as a historical building was originally"
-   },
-   {
-    "f": "Döner_Hauptbahnhof_Potsdam_(3784807791).jpg",
-    "w": 1926,
-    "h": 2015,
-    "lic": "CC BY 2.0",
-    "art": "Steffen Zahn from Berlin, Germany",
-    "desc": "Bahnhof Potsdam"
+    "f": "Tangyuan_Museum_5.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC0",
+    "art": "호고호",
+    "desc": "​Tangyuan Museum"
    }
   ]
  },
- "iskberlin-1": {
-  "q": "Dönerbude Berlin",
-  "c": []
+ "tangyuan-1": {
+  "q": "汤圆",
+  "c": [
+   {
+    "f": "Pumpkin_tangyuan_(汤圆)_with_red_bean_baste_and_black_sesame_fillings.jpg",
+    "w": 880,
+    "h": 587,
+    "lic": "CC BY 2.0",
+    "art": "cherrylet",
+    "desc": "Pumpkin tangyuan (汤圆) with red bean paste and black sesame fillings"
+   },
+   {
+    "f": "汤圆_Cooked_Tang_Yuan_(329781165).jpg",
+    "w": 800,
+    "h": 600,
+    "lic": "CC BY-SA 2.0",
+    "art": "Alpha from Melbourne, Australia",
+    "desc": "汤圆 Tang Yuan for 冬至 Winter Solstice The spots are bits of ground sesame leaking from within! :P"
+   },
+   {
+    "f": "Transparent_tangyuan_(glutinous_rice_balls,_汤圆)_-_Flickr_-_GeorgeTan^4_-_Thanks_for_your_support.jpg",
+    "w": 5998,
+    "h": 3374,
+    "lic": "CC0",
+    "art": "GT#4 - thank you for your support from Singapore",
+    "desc": "Winter Solstice (冬至) - Celebrated in Asia, 冬至 welcomes the Winter with tangyuan (glutinous rice balls, 汤圆), which are symbols of reunion and prosperity for the "
+   },
+   {
+    "f": "圓仔.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 2.0",
+    "art": "Sebastian Mary",
+    "desc": "Tangyuan (food)."
+   },
+   {
+    "f": "七宝汤圆.jpg",
+    "w": 3000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "钉钉",
+    "desc": "​上海七宝汤圆"
+   },
+   {
+    "f": "石磨芝麻糊湯丸_-_深深甜品.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC0",
+    "art": "Andy Li",
+    "desc": "​石磨芝麻糊湯丸 - 深深甜品"
+   },
+   {
+    "f": "Glutinous_Rive_Balls_(Tang_Yuan).jpg",
+    "w": 756,
+    "h": 1008,
+    "lic": "CC BY-SA 4.0",
+    "art": "WeeWZ",
+    "desc": "A traditional dessert made from flour and glutinous rice, people also like to add in different colours to the flour. It usually symbolises reunion and Chinese w"
+   },
+   {
+    "f": "醪糟汤圆.jpg",
+    "w": 612,
+    "h": 612,
+    "lic": "CC BY-SA 2.0",
+    "art": "shizhao",
+    "desc": "​醪糟汤圆，小吃"
+   },
+   {
+    "f": "新加坡兴化人冬至汤圆.jpg",
+    "w": 720,
+    "h": 960,
+    "lic": "Public domain",
+    "art": "Ronggy",
+    "desc": "Heng Hwa dialect group preparing rice dumplings in Singapore during Winter Solstice."
+   },
+   {
+    "f": "Egy_tál_tangyuan.jpg",
+    "w": 1918,
+    "h": 2003,
+    "lic": "CC BY 4.0",
+    "art": "Hunor Péter",
+    "desc": "Egy tál tangyuan"
+   },
+   {
+    "f": "Wedang_dongo_khas_Solo.jpg",
+    "w": 4080,
+    "h": 3060,
+    "lic": "CC BY-SA 4.0",
+    "art": "Risanprasetyo/Febri Ady Prasetyo",
+    "desc": "Wedang dongo, minuman jahe hangat dari Kota Solo, Jawa Tengah."
+   },
+   {
+    "f": "202501_桂花蜜綜合湯圓刨冰,Aka_冰火湯圓.jpg",
+    "w": 6180,
+    "h": 4120,
+    "lic": "CC BY-SA 4.0",
+    "art": "Junyu-K",
+    "desc": "Osmanthus syrup shaved ice + 5 hot tangyuan (stuffed sticky rice balls) The source of repast : Yu Pin Yuan Iced and Hot Tangyuan(御品元), Taipei City, Taiwan"
+   }
+  ]
+ },
+ "tangyuan-2": {
+  "q": "Ningbo tangyuan",
+  "c": [
+   {
+    "f": "Tangyuan_Production_displayed_in_Ningbo_Museum.jpg",
+    "w": 2304,
+    "h": 1536,
+    "lic": "CC BY-SA 3.0",
+    "art": "Siyuwj",
+    "desc": "Tangyuan Production displayed in Ningbo Museum"
+   }
+  ]
+ },
+ "tangyuan-3": {
+  "q": "Yuan Shikai",
+  "c": [
+   {
+    "f": "YuanShikaiPresidente1915.jpg",
+    "w": 2480,
+    "h": 3296,
+    "lic": "Public domain",
+    "art": "Photo by Rio V. De Sieux [1]",
+    "desc": "Chinese President Yuan Shikai in 1915"
+   },
+   {
+    "f": "Yuan_Shikai_with_army_officers.jpg",
+    "w": 625,
+    "h": 805,
+    "lic": "Public domain",
+    "art": "Unknown authorUnknown author",
+    "desc": "大総統就任直後の袁世凱。"
+   },
+   {
+    "f": "Yuan_Shikai_(1904).jpg",
+    "w": 1224,
+    "h": 1480,
+    "lic": "Public domain",
+    "art": "Unknown authorUnknown author",
+    "desc": "in 1904, the Tacoma Times referred to Yuan Shikai as \"Chinaman of the Hour\", \"the biggest man in China\", and \"the most progressive Chinaman in the world\"."
+   },
+   {
+    "f": "Yuan_Shikai,_sitting_down.jpg",
+    "w": 1075,
+    "h": 1708,
+    "lic": "Public domain",
+    "art": "Sir Alexander Hosie (1853-1925)",
+    "desc": "Yuan Shikai, President of the Republic of China"
+   },
+   {
+    "f": "Yuan_Shikai,_1859-1916,_Militärgouverneur_in_Shantung.jpg",
+    "w": 1714,
+    "h": 1722,
+    "lic": "CC BY-SA 4.0",
+    "art": "Siegfried Weiß",
+    "desc": "Yuan Shikai, 1859-1916, Militärgouverneur in Shantung"
+   },
+   {
+    "f": "1_dollar_Yuan_Shikai_X_-_1921.png",
+    "w": 2714,
+    "h": 1342,
+    "lic": "CC0",
+    "art": "Windrain",
+    "desc": "1 dollar Yuan Shikai X - 1921"
+   },
+   {
+    "f": "Yuan_Shikai_on_his_country_state.jpg",
+    "w": 1333,
+    "h": 1909,
+    "lic": "Public domain",
+    "art": "Unknown authorUnknown author",
+    "desc": "\"Yuan Shikai on his country state.\""
+   },
+   {
+    "f": "1_dollar_Yuan_Shikai_1921_-_2.png",
+    "w": 2234,
+    "h": 1124,
+    "lic": "CC BY-SA 4.0",
+    "art": "Windrain",
+    "desc": "1 dollar Yuan Shikai 1921 - 2"
+   },
+   {
+    "f": "1_dollar_Yuan_Shikai_10_-_1921.png",
+    "w": 2786,
+    "h": 1424,
+    "lic": "CC BY-SA 4.0",
+    "art": "Windrain",
+    "desc": "1 dollar Yuan Shikai 10 - 1921"
+   },
+   {
+    "f": "Yuan_Shikai_Mausoleum_past_days_09.jpg",
+    "w": 950,
+    "h": 670,
+    "lic": "Public domain",
+    "art": "Unknown authorUnknown author",
+    "desc": "景仁堂に参拝する軍官と站哨の儀仗兵。"
+   },
+   {
+    "f": "1_dollar_Yuan_Shikai_1921_-_1.png",
+    "w": 2252,
+    "h": 1098,
+    "lic": "CC BY-SA 4.0",
+    "art": "Windrain",
+    "desc": "1 dollar Yuan Shikai 1921 - 1"
+   },
+   {
+    "f": "1_dollar_Yuan_Shikai_1921_-_III.png",
+    "w": 2477,
+    "h": 1240,
+    "lic": "CC BY-SA 4.0",
+    "art": "Windrain",
+    "desc": "1 dollar Yuan Shikai 1921 - III"
+   }
+  ]
+ },
+ "tangyuan-4": {
+  "q": "Lantern Festival lanterns China",
+  "c": [
+   {
+    "f": "Kaohsiung_Music_Center_and_Great_Tiger_Bridge_during_2022_Taiwan_Lantern_Festival.jpg",
+    "w": 5626,
+    "h": 3690,
+    "lic": "CC BY-SA 4.0",
+    "art": "Tiouraren (Y.-C. Tsai)",
+    "desc": "The northeast side of the Kaohsiung Music Center during the 2022 Taiwan Lantern Festival. The temporary floating bridge \"Great Tiger Bridge\" on the left side wa"
+   },
+   {
+    "f": "2017_Magical_Lantern_Festival_London_-_Palace_of_Westminster.jpg",
+    "w": 4759,
+    "h": 2794,
+    "lic": "CC BY-SA 4.0",
+    "art": "DeFacto",
+    "desc": "The Palace of Westminster at the 2017 Magical Lantern Festival London, The festival, held to celebrate the Chinese New Year of the Rooster 2017, was held in the"
+   },
+   {
+    "f": "Christchurch_Lantern_Festival,_New_Zealand,_2009-02-14.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 4.0",
+    "art": "Alankang",
+    "desc": "​Christchurch Lantern Festival，紐西蘭基督城，攝於2009-02-14"
+   },
+   {
+    "f": "2018Yuejin_Lantern_Festival_月津港燈節_光的織遇.jpg",
+    "w": 4128,
+    "h": 3096,
+    "lic": "CC BY-SA 4.0",
+    "art": "月亮灣",
+    "desc": "​2018月津港燈節中曲橋的作品-光的織遇"
+   },
+   {
+    "f": "2015_Taiwan_Lantern_Festival_01.jpg",
+    "w": 7360,
+    "h": 4912,
+    "lic": "CC BY 2.0",
+    "art": "曾 成訓",
+    "desc": "2015 Taiwan Lantern Festival"
+   },
+   {
+    "f": "Chinese_Lantern_(made_with_paper).jpg",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pauloleong2002",
+    "desc": "more usual carrying by Children during Mid Autumn Festival"
+   },
+   {
+    "f": "2015_Taiwan_Lantern_Festival_08.jpg",
+    "w": 7360,
+    "h": 4912,
+    "lic": "CC BY 2.0",
+    "art": "曾 成訓",
+    "desc": "2015 Taiwan Lantern Festival"
+   },
+   {
+    "f": "2015_Taiwan_Lantern_Festival_12.jpg",
+    "w": 4800,
+    "h": 3200,
+    "lic": "CC BY 2.0",
+    "art": "曾 成訓",
+    "desc": "2015 Taiwan Lantern Festival"
+   },
+   {
+    "f": "Statues_of_mother_and_daughter_celebrating_the_Lantern_Festival._Xi'an.jpg",
+    "w": 768,
+    "h": 1024,
+    "lic": "CC BY-SA 4.0",
+    "art": "John Hill",
+    "desc": "Statues of mother and daughter celebrating the Lantern Festival. Xi'an"
+   },
+   {
+    "f": "2015_Taiwan_Lantern_Festival_09.jpg",
+    "w": 7360,
+    "h": 4912,
+    "lic": "CC BY 2.0",
+    "art": "曾 成訓",
+    "desc": "2015 Taiwan Lantern Festival"
+   },
+   {
+    "f": "Staten_Island_Lantern_Festival_(81813).jpg",
+    "w": 2196,
+    "h": 1915,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rhododendrites",
+    "desc": "Dancer on stage at the NYC Winter Lantern Festival in Staten Island, December 2018"
+   },
+   {
+    "f": "Staten_Island_Lantern_Festival_(81817).jpg",
+    "w": 3197,
+    "h": 2096,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rhododendrites",
+    "desc": "Dancer on stage at the NYC Winter Lantern Festival in Staten Island, December 2018"
+   }
+  ]
+ },
+ "tangyuan-5": {
+  "q": "Dongzhi winter solstice tangyuan",
+  "c": [
+   {
+    "f": "汤圆_Cooked_Tang_Yuan_(329781165).jpg",
+    "w": 800,
+    "h": 600,
+    "lic": "CC BY-SA 2.0",
+    "art": "Alpha from Melbourne, Australia",
+    "desc": "汤圆 Tang Yuan for 冬至 Winter Solstice The spots are bits of ground sesame leaking from within! :P"
+   }
+  ]
+ },
+ "tangyuan-6": {
+  "q": "Ningbo city",
+  "c": [
+   {
+    "f": "Ningbo_City_Exhibition_Hall.jpg",
+    "w": 4624,
+    "h": 3468,
+    "lic": "CC BY-SA 4.0",
+    "art": "Cz4523",
+    "desc": "​宁波市城市展览馆"
+   },
+   {
+    "f": "Ningbo-location-MAP-in-Zhejiang-Region-China.jpg",
+    "w": 1092,
+    "h": 851,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dagvidur",
+    "desc": "Location MAP Ningbo City in Zhejiang Region, China. Based on a map obtained from Wikimedia Commons: File:China edcp location map.svg File:China_edcp_location_ma"
+   },
+   {
+    "f": "Ningbo_City_God_Temple,_2021-10-23_06.jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY-SA 4.0",
+    "art": "Siyuwj",
+    "desc": "City God Temple in Ningbo, Zhejiang, China"
+   },
+   {
+    "f": "Ningbo_City_Exhibition_Hall_06.jpg",
+    "w": 4624,
+    "h": 3468,
+    "lic": "CC BY-SA 4.0",
+    "art": "Cz4523",
+    "desc": "​宁波市城市展览馆"
+   },
+   {
+    "f": "Ningbo_City_Exhibition_Hall_01.jpg",
+    "w": 4624,
+    "h": 3468,
+    "lic": "CC BY-SA 4.0",
+    "art": "Cz4523",
+    "desc": "​宁波市城市展览馆"
+   },
+   {
+    "f": "Ningbo_City_Exhibition_Hall_05.jpg",
+    "w": 4624,
+    "h": 3468,
+    "lic": "CC BY-SA 4.0",
+    "art": "Cz4523",
+    "desc": "​宁波市城市展览馆"
+   },
+   {
+    "f": "Ningbo_City_Exhibition_Hall_03.jpg",
+    "w": 4624,
+    "h": 3468,
+    "lic": "CC BY-SA 4.0",
+    "art": "Cz4523",
+    "desc": "​宁波市城市展览馆"
+   },
+   {
+    "f": "Ningbo_City_Exhibition_Hall_02.jpg",
+    "w": 4624,
+    "h": 3468,
+    "lic": "CC BY-SA 4.0",
+    "art": "Cz4523",
+    "desc": "​宁波市城市展览馆"
+   },
+   {
+    "f": "Ningbo_City_Exhibition_Hall_04.jpg",
+    "w": 4624,
+    "h": 3468,
+    "lic": "CC BY-SA 4.0",
+    "art": "Cz4523",
+    "desc": "​宁波市城市展览馆"
+   },
+   {
+    "f": "Ningbo_Book_City_Main_Building.jpg",
+    "w": 1936,
+    "h": 2592,
+    "lic": "CC BY-SA 2.0",
+    "art": "Calibre Wong",
+    "desc": "宁波书城主楼"
+   },
+   {
+    "f": "Ningbo_Book_City,_2014-01.JPG",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY-SA 3.0",
+    "art": "Siyuwj",
+    "desc": "​2014年1月的宁波书城"
+   },
+   {
+    "f": "Ningbo_City_Exhibition_Hall,_2023-05-20_29.jpg",
+    "w": 4624,
+    "h": 3468,
+    "lic": "CC BY-SA 4.0",
+    "art": "Cz4523",
+    "desc": "​宁波市城市展览馆"
+   }
+  ]
+ },
+ "tangyuan-7": {
+  "q": "glutinous rice flour",
+  "c": [
+   {
+    "f": "Glutinous_rice_flour.jpg",
+    "w": 1361,
+    "h": 1021,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ocomejessian",
+    "desc": "Glutinous rice flour.jpg"
+   },
+   {
+    "f": "HK_Pancake_cooking_Sept-2010_Ingredient_糯米粉_Glutinous_Rice_Flour.JPG",
+    "w": 1536,
+    "h": 2048,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ocomejessian",
+    "desc": "zh:煎餅 材料 糯米粉"
+   },
+   {
+    "f": "HK_Pancake_cooking_Sept-2010_Step_003_Mixing_all_ingredients_Glutinous_Rice_Flour_with_蛋漿_eggs_water_雞粉_Chicken_powder.JPG",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ocomejessian",
+    "desc": "zh:煎餅 材料 混合"
+   },
+   {
+    "f": "2014_uncooked_Thai_glutinous_rice.jpg",
+    "w": 2560,
+    "h": 2560,
+    "lic": "CC BY-SA 4.0",
+    "art": "Takeaway",
+    "desc": "The colour balance of this image was correctly established as to show the exact colour of the rice."
+   },
+   {
+    "f": "Glutinous_rice_flour_(_Tepung_Pulut).jpg",
+    "w": 720,
+    "h": 1280,
+    "lic": "CC0",
+    "art": "MQB318",
+    "desc": "Tepung Pulut"
+   },
+   {
+    "f": "Bamboo_basket_filled_with_glutinous_rice_flour_for_Yuanxiao_shaking_(20210225185342).jpg",
+    "w": 4032,
+    "h": 2688,
+    "lic": "CC BY-SA 4.0",
+    "art": "N509FZ",
+    "desc": "To make Yuanxiao, a bamboo basket called Poluo (笸箩) filled with glutinous flour is used. Cubic fillings are dipped with water and shaken in such baskets."
+   },
+   {
+    "f": "HK_TKO_將軍澳南_Tseung_Kwan_O_South_唐俊街_21_Tong_Chun_Street_海翩滙_Papillons_Square_shop_海港酒家_Victoria_Harbour_Seafood_Restaurant_sweet_芒果糯米糍_Mango_glutinous_rice_dumpling_October_2021_SS2_02.jpg",
+    "w": 4128,
+    "h": 3096,
+    "lic": "CC BY-SA 4.0",
+    "art": "HAOMena LAOUCIE",
+    "desc": "HK TKO zh:將軍澳南 Tseung Kwan O South zh:唐俊街 21 Tong Chun Street zh:海翩滙 Papillons Square 商場 mall shop zh:海港酒家 Victoria Harbour Seafood Restaurant in October 2021"
+   },
+   {
+    "f": "Imprinted_Black_Sesame_Rice_Cake_-_Making_(06).jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "DragonSamYU",
+    "desc": "Mix \"mother\" doughs for imprinted black sesame rice cakes with more glutinuous rice flour. Imprinted black sesame rice cake is a folklore cuisine in some region"
+   },
+   {
+    "f": "HK_TKO_將軍澳南_Tseung_Kwan_O_South_唐俊街_21_Tong_Chun_Street_海翩滙_Papillons_Square_shop_海港酒家_Victoria_Harbour_Seafood_Restaurant_sweet_芒果糯米糍_Mango_glutinous_rice_dumpling_October_2021_SS2_01.jpg",
+    "w": 4128,
+    "h": 3096,
+    "lic": "CC BY-SA 4.0",
+    "art": "HAOMena LAOUCIE",
+    "desc": "HK TKO zh:將軍澳南 Tseung Kwan O South zh:唐俊街 21 Tong Chun Street zh:海翩滙 Papillons Square 商場 mall shop zh:海港酒家 Victoria Harbour Seafood Restaurant in October 2021"
+   },
+   {
+    "f": "HK_WC_灣仔_Wan_Chai_軒尼詩道_289_Hennessy_Road_朱鈞記商業中心_CKK_Commercial_Building_醉瓊樓酒家_Tsui_King_Lau_Chinese_Hakka_cuisine_糯米糍_Glutinous_rice_dumpling_night_October_2022_Px3.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "SHEU Boningwa 1001 RSA",
+    "desc": "HK WC 灣仔 Wan Chai zh:軒尼詩道 289 Hennessy Road 朱鈞記商業中心 CKK Commercial Building 醉瓊樓酒家 Tsui King Lau Chinese Hakka cuisine in October 2022"
+   },
+   {
+    "f": "Imprinted_Black_Sesame_Rice_Cake_-_Making_(08b).jpg",
+    "w": 4240,
+    "h": 2832,
+    "lic": "CC BY-SA 4.0",
+    "art": "DragonSamYU",
+    "desc": "Imprinted black sesame rice cake is a folklore cuisine in some regions of Guangdong (Canton) and Guangxi, with sesame filling in glutinous rice crust, both mixe"
+   },
+   {
+    "f": "Imprinted_Black_Sesame_Rice_Cake_-_Making_(02).jpg",
+    "w": 4240,
+    "h": 2832,
+    "lic": "CC BY-SA 4.0",
+    "art": "DragonSamYU",
+    "desc": "Imprinted black sesame rice cake is a folklore cuisine in some regions of Guangdong (Canton) and Guangxi, served on banana leaves tailored to round shape."
+   }
+  ]
+ },
+ "baursak-0": {
+  "q": "Baursak",
+  "c": [
+   {
+    "f": "Boortsog_2.JPG",
+    "w": 3328,
+    "h": 1872,
+    "lic": "Public domain",
+    "art": "Brücke-Osteuropa",
+    "desc": "Boortsog"
+   },
+   {
+    "f": "Kazakh_culture_Baursak.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY 4.0",
+    "art": "Armanilo",
+    "desc": "H"
+   },
+   {
+    "f": "Баурсаки.jpg",
+    "w": 3267,
+    "h": 4900,
+    "lic": "CC BY-SA 4.0",
+    "art": "NataAllice",
+    "desc": "This media has been taken in the country: Kazakhstan"
+   },
+   {
+    "f": "Тоқаш(бауырсақ).jpg",
+    "w": 3120,
+    "h": 4160,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bbj",
+    "desc": "Токаш,один из видов баурсака"
+   },
+   {
+    "f": "Boortsog_a_served_in_a_Mongolian_restaurant_in_Japan.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "UjuiUjuMandan",
+    "desc": "Boortsog a served in a Mongolian restaurant in Japan"
+   },
+   {
+    "f": "Бауырсаки_на_Наурыз.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Игорь Улитин",
+    "desc": "Baursaks are a traditional Turkic flour product"
+   },
+   {
+    "f": "A_laid_table_full_of_Kazakh_national_dishes.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Symbat Bolatova",
+    "desc": "The photo shows a table set up in a yurt built especially for the Nauryz holiday. The table features Kazakh dishes such as nauryz koje, bauyrsak, kurt, zhent, b"
+   },
+   {
+    "f": "Kazakh_national_food.jpg",
+    "w": 3548,
+    "h": 2661,
+    "lic": "CC BY-SA 4.0",
+    "art": "Symbat Bolatova",
+    "desc": "The table in the picture is full of Kazakh national dishes such as kaimak, kazy, zhent, kurt, balkaimak, tary and bauyrsak. There are also fruit, bread and swee"
+   },
+   {
+    "f": "Kalmyk_tea_(\"Khalmg_Tse\"_or_\"Dzhomba\")_and_Bortsoki_-_Калмыцкий_чай_(Хальмг_цә_или_джомба)_и_Борцоки_(2025-07-05).jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nakonana",
+    "desc": "Salty Kalmyk tea, also known under the names \"Khalmg Tse\" or \"Dzhomba\", and Kalmyk savoury pastry \"Bortsoki\" in an ethno-café in Elista, Kalmykia, Russia"
+   },
+   {
+    "f": "Kalmyk_savoury_pastry_Bortsoki_-_Борцоки_(калмыцкая_выпечка)_(2025-07-05).jpg",
+    "w": 4000,
+    "h": 6000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nakonana",
+    "desc": "Kalmyk savory pastry Bortsoki in an ethno-café in Elista, Kalmykia, Russia"
+   },
+   {
+    "f": "A_set_table_full_of_Kazakh_national_dishes.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Symbat Bolatova",
+    "desc": "In this image, you can see a table laid in a yurt built specifically to celebrate Nauryz. The table shows Kazakh national dishes such as bauyrsak, tary, kurt, z"
+   },
+   {
+    "f": "BaursakKZ.JPG",
+    "w": 2048,
+    "h": 1536,
+    "lic": "Public domain",
+    "art": "Ds02006",
+    "desc": "Boortsogs made in Kazakhstan"
+   }
+  ]
+ },
+ "baursak-1": {
+  "q": "Бауырсак",
+  "c": [
+   {
+    "f": "Boortsog_2.JPG",
+    "w": 3328,
+    "h": 1872,
+    "lic": "Public domain",
+    "art": "Brücke-Osteuropa",
+    "desc": "Boortsog"
+   },
+   {
+    "f": "Тоқаш(бауырсақ).jpg",
+    "w": 3120,
+    "h": 4160,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bbj",
+    "desc": "Токаш,один из видов баурсака"
+   },
+   {
+    "f": "Баурсаки.jpg",
+    "w": 3267,
+    "h": 4900,
+    "lic": "CC BY-SA 4.0",
+    "art": "NataAllice",
+    "desc": "This media has been taken in the country: Kazakhstan"
+   },
+   {
+    "f": "Kazakh_culture_Baursak.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY 4.0",
+    "art": "Armanilo",
+    "desc": "H"
+   },
+   {
+    "f": "Boortsog_a_served_in_a_Mongolian_restaurant_in_Japan.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "UjuiUjuMandan",
+    "desc": "Boortsog a served in a Mongolian restaurant in Japan"
+   },
+   {
+    "f": "Kazakh_national_food.jpg",
+    "w": 3548,
+    "h": 2661,
+    "lic": "CC BY-SA 4.0",
+    "art": "Symbat Bolatova",
+    "desc": "The table in the picture is full of Kazakh national dishes such as kaimak, kazy, zhent, kurt, balkaimak, tary and bauyrsak. There are also fruit, bread and swee"
+   },
+   {
+    "f": "A_laid_table_full_of_Kazakh_national_dishes.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Symbat Bolatova",
+    "desc": "The photo shows a table set up in a yurt built especially for the Nauryz holiday. The table features Kazakh dishes such as nauryz koje, bauyrsak, kurt, zhent, b"
+   },
+   {
+    "f": "A_set_table_full_of_Kazakh_national_dishes.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Symbat Bolatova",
+    "desc": "In this image, you can see a table laid in a yurt built specifically to celebrate Nauryz. The table shows Kazakh national dishes such as bauyrsak, tary, kurt, z"
+   },
+   {
+    "f": "Бауырсаки_на_Наурыз.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Игорь Улитин",
+    "desc": "Baursaks are a traditional Turkic flour product"
+   },
+   {
+    "f": "Kalmyk_tea_(\"Khalmg_Tse\"_or_\"Dzhomba\")_and_Bortsoki_-_Калмыцкий_чай_(Хальмг_цә_или_джомба)_и_Борцоки_(2025-07-05).jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nakonana",
+    "desc": "Salty Kalmyk tea, also known under the names \"Khalmg Tse\" or \"Dzhomba\", and Kalmyk savoury pastry \"Bortsoki\" in an ethno-café in Elista, Kalmykia, Russia"
+   },
+   {
+    "f": "Kalmyk_savoury_pastry_Bortsoki_-_Борцоки_(калмыцкая_выпечка)_(2025-07-05).jpg",
+    "w": 4000,
+    "h": 6000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nakonana",
+    "desc": "Kalmyk savory pastry Bortsoki in an ethno-café in Elista, Kalmykia, Russia"
+   },
+   {
+    "f": "Boortsog.JPG",
+    "w": 2048,
+    "h": 1776,
+    "lic": "Public domain",
+    "art": "Vidor",
+    "desc": "Boortsog, a type of Mongolian biscuit"
+   }
+  ]
+ },
+ "baursak-2": {
+  "q": "Boortsog",
+  "c": [
+   {
+    "f": "Boortsog_2.JPG",
+    "w": 3328,
+    "h": 1872,
+    "lic": "Public domain",
+    "art": "Brücke-Osteuropa",
+    "desc": "Boortsog"
+   },
+   {
+    "f": "Boortsog_a_served_in_a_Mongolian_restaurant_in_Japan.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "UjuiUjuMandan",
+    "desc": "Boortsog a served in a Mongolian restaurant in Japan"
+   },
+   {
+    "f": "Баурсаки.jpg",
+    "w": 3267,
+    "h": 4900,
+    "lic": "CC BY-SA 4.0",
+    "art": "NataAllice",
+    "desc": "This media has been taken in the country: Kazakhstan"
+   },
+   {
+    "f": "Kazakh_culture_Baursak.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY 4.0",
+    "art": "Armanilo",
+    "desc": "H"
+   },
+   {
+    "f": "Тоқаш(бауырсақ).jpg",
+    "w": 3120,
+    "h": 4160,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bbj",
+    "desc": "Токаш,один из видов баурсака"
+   },
+   {
+    "f": "Boortsog_Aaruul.JPG",
+    "w": 3328,
+    "h": 1872,
+    "lic": "Public domain",
+    "art": "Brücke-Osteuropa",
+    "desc": "Boortsog, aaruul and ul boov, served in a Nomade's yurt in Gobi."
+   },
+   {
+    "f": "Boortsog.JPG",
+    "w": 2048,
+    "h": 1776,
+    "lic": "Public domain",
+    "art": "Vidor",
+    "desc": "Boortsog, a type of Mongolian biscuit"
+   },
+   {
+    "f": "A_laid_table_full_of_Kazakh_national_dishes.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Symbat Bolatova",
+    "desc": "The photo shows a table set up in a yurt built especially for the Nauryz holiday. The table features Kazakh dishes such as nauryz koje, bauyrsak, kurt, zhent, b"
+   },
+   {
+    "f": "Kazakh_national_food.jpg",
+    "w": 3548,
+    "h": 2661,
+    "lic": "CC BY-SA 4.0",
+    "art": "Symbat Bolatova",
+    "desc": "The table in the picture is full of Kazakh national dishes such as kaimak, kazy, zhent, kurt, balkaimak, tary and bauyrsak. There are also fruit, bread and swee"
+   },
+   {
+    "f": "Бауырсаки_на_Наурыз.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Игорь Улитин",
+    "desc": "Baursaks are a traditional Turkic flour product"
+   },
+   {
+    "f": "Kalmyk_tea_(\"Khalmg_Tse\"_or_\"Dzhomba\")_and_Bortsoki_-_Калмыцкий_чай_(Хальмг_цә_или_джомба)_и_Борцоки_(2025-07-05).jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nakonana",
+    "desc": "Salty Kalmyk tea, also known under the names \"Khalmg Tse\" or \"Dzhomba\", and Kalmyk savoury pastry \"Bortsoki\" in an ethno-café in Elista, Kalmykia, Russia"
+   },
+   {
+    "f": "Kalmyk_savoury_pastry_Bortsoki_-_Борцоки_(калмыцкая_выпечка)_(2025-07-05).jpg",
+    "w": 4000,
+    "h": 6000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nakonana",
+    "desc": "Kalmyk savory pastry Bortsoki in an ethno-café in Elista, Kalmykia, Russia"
+   }
+  ]
+ },
+ "baursak-3": {
+  "q": "Kazakh dastarkhan",
+  "c": [
+   {
+    "f": "Winter_home_interior_of_the_end_of_the_XIX_and_beginning_of_the_XX_centuries._Akmola_Regional_Museum_of_History_and_Local_Lore_(3).jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nurken",
+    "desc": "A Kazakh winter home interior replica of the end of the XIX and beginning of the XX centuries. Akmola Regional Museum of History and Local Lore, Kokshetau, Kaza"
+   },
+   {
+    "f": "Winter_home_interior_of_the_end_of_the_XIX_and_beginning_of_the_XX_centuries._Akmola_Regional_Museum_of_History_and_Local_Lore_(1).jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nurken",
+    "desc": "A Kazakh winter home interior replica of the end of the XIX and beginning of the XX centuries. Akmola Regional Museum of History and Local Lore, Kokshetau, Kaza"
+   },
+   {
+    "f": "Winter_home_interior_of_the_end_of_the_XIX_and_beginning_of_the_XX_centuries._Akmola_Regional_Museum_of_History_and_Local_Lore_(2).jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nurken",
+    "desc": "A Kazakh winter home interior replica of the end of the XIX and beginning of the XX centuries. Akmola Regional Museum of History and Local Lore, Kokshetau, Kaza"
+   },
+   {
+    "f": "Winter_home_interior_of_the_end_of_the_XIX_and_beginning_of_the_XX_centuries._Akmola_Regional_Museum_of_History_and_Local_Lore_(4).jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nurken",
+    "desc": "A Kazakh winter home interior replica of the end of the XIX and beginning of the XX centuries. Akmola Regional Museum of History and Local Lore, Kokshetau, Kaza"
+   },
+   {
+    "f": "Winter_home_interior_of_the_end_of_the_XIX_and_beginning_of_the_XX_centuries._Akmola_Regional_Museum_of_History_and_Local_Lore_(5).jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nurken",
+    "desc": "A Kazakh winter home interior replica of the end of the XIX and beginning of the XX centuries. Akmola Regional Museum of History and Local Lore, Kokshetau, Kaza"
+   }
+  ]
+ },
+ "baursak-4": {
+  "q": "Kazakh yurt",
+  "c": [
+   {
+    "f": "Kazakh_yurts_at_night_in_the_Kyzylkum_desert,_Uzbekistan.jpg",
+    "w": 8159,
+    "h": 5442,
+    "lic": "CC BY-SA 4.0",
+    "art": "Carsten Siegel",
+    "desc": "Kazakh yurts in the Kyzylkum desert, Uzbekistan."
+   },
+   {
+    "f": "Kazah_Jurt2.jpg",
+    "w": 4392,
+    "h": 2888,
+    "lic": "CC BY-SA 4.0",
+    "art": "Alexandr frolov",
+    "desc": "Kazakh yurt of medium size"
+   },
+   {
+    "f": "Nikolay_Khludov_—_Interior_of_a_Kazakh_Yurt_(1914).jpg",
+    "w": 800,
+    "h": 554,
+    "lic": "Public domain",
+    "art": "Nikolay Khludov",
+    "desc": "Interior of a Kazakh Yurt (1914) by Russian artist Nikolay Khludov."
+   },
+   {
+    "f": "Yurt_at_the_Foot_of_the_Cliffs,_Aktobe_Region,_Kazakhstan.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY 4.0",
+    "art": "Danatleg122",
+    "desc": "Traditional yurt nestled at the base of scenic cliffs in Aktobe Region."
+   },
+   {
+    "f": "Kazakh_yurt_in_Bayan-Olgii,_Mongolia_2009.jpg",
+    "w": 1280,
+    "h": 857,
+    "lic": "CC BY-SA 2.0",
+    "art": "Todd Anderson",
+    "desc": "We stayed at the Blue Wolf Ger Camp, inside the city. Very warm, very nice, sweet Kazakh carpets. Olgii, Mongolia - August 14, 2009"
+   },
+   {
+    "f": "Kazakh_furniture_in_a_yurt.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Symbat Bolatova",
+    "desc": "The image shows Kazakh furniture items such as a sandyk with national ornamentation, a \"shay sandyk\" with a swan print and a national-style tapestry made in 198"
+   },
+   {
+    "f": "Yurt_inside_out.jpg",
+    "w": 960,
+    "h": 1232,
+    "lic": "CC BY-SA 2.5",
+    "art": "Unknown authorUnknown author",
+    "desc": "At the art exhibition devoted to the roots of Kazakh people"
+   },
+   {
+    "f": "Baiyanggou_Kazakh_yurts.jpg",
+    "w": 4048,
+    "h": 3036,
+    "lic": "CC BY-SA 4.0",
+    "art": "Voidvector",
+    "desc": "Baiyanggou Kazakh yurts"
+   },
+   {
+    "f": "Kazakh_girl_in_a_yurt_on_Nauryz_day.jpg",
+    "w": 2367,
+    "h": 3156,
+    "lic": "CC BY-SA 4.0",
+    "art": "Symbat Bolatova",
+    "desc": "A cheerful girl stands in front of a table full of Kazakh national food, waiting for the Nauryz performance to begin. A skullcap can be seen on her head, and sh"
+   },
+   {
+    "f": "A_set_table_full_of_Kazakh_national_dishes.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Symbat Bolatova",
+    "desc": "In this image, you can see a table laid in a yurt built specifically to celebrate Nauryz. The table shows Kazakh national dishes such as bauyrsak, tary, kurt, z"
+   },
+   {
+    "f": "SK_yurt_camp_(1_of_1)-8.jpg",
+    "w": 5568,
+    "h": 3712,
+    "lic": "CC BY-SA 4.0",
+    "art": "Myrzabek Ozubekov",
+    "desc": "Local shepherd's yurt camp in Song-Kul valley"
+   },
+   {
+    "f": "A_laid_table_full_of_Kazakh_national_dishes.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Symbat Bolatova",
+    "desc": "The photo shows a table set up in a yurt built especially for the Nauryz holiday. The table features Kazakh dishes such as nauryz koje, bauyrsak, kurt, zhent, b"
+   }
+  ]
+ },
+ "baursak-5": {
+  "q": "Almaty",
+  "c": [
+   {
+    "f": "Ascension_Cathedral,_Almaty_KZ.JPG",
+    "w": 2680,
+    "h": 2116,
+    "lic": "CC BY 3.0",
+    "art": "Stomac",
+    "desc": "Ascension Cathedral, Almaty, Kazakhstan. View from South"
+   },
+   {
+    "f": "Ascension_Cathedral,_Almaty_(LRM_20240402_221113-RR).jpg",
+    "w": 2262,
+    "h": 2828,
+    "lic": "CC BY-SA 4.0",
+    "art": "Matti Blume",
+    "desc": "Ascension Cathedral, Almaty at night"
+   },
+   {
+    "f": "\"Almaty\"ensiklopediasy,1983_jylgy_basylym.jpg",
+    "w": 3120,
+    "h": 4160,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bekbal",
+    "desc": "\"Алматы\"энициклопедиясы.Алматы,Қазақ Кеңес энциклопедиясының бас редакциясы,1983"
+   },
+   {
+    "f": "Almaty,_Kazakhstan_(Алматы,_Қазақстан_-_Beshbarmak_бешбармақ.jpg",
+    "w": 2809,
+    "h": 3602,
+    "lic": "CC BY 4.0",
+    "art": "Sharon Hahn Darlin",
+    "desc": "Beshbarmak бешбармақ"
+   },
+   {
+    "f": "Almaty_Kök_Töbe.jpg",
+    "w": 5861,
+    "h": 3907,
+    "lic": "CC0",
+    "art": "Dauren Nabijan",
+    "desc": "Almaty skyline from the hill Kök Töbe as of June 2026"
+   },
+   {
+    "f": "Almaty_1912.jpg",
+    "w": 787,
+    "h": 564,
+    "lic": "Public domain",
+    "art": "Engineer Popov",
+    "desc": "Old map of Almaty Kazakhstan from 1912"
+   },
+   {
+    "f": "Almaty,_Kazakhstan_(Алматы,_Қазақстан)_meal_July_2026_-_2.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY 4.0",
+    "art": "Sharon Hahn Darlin",
+    "desc": "View of Sairan Reservoir (Сайран көлі) and grocery"
+   },
+   {
+    "f": "Космостанция.jpg",
+    "w": 2700,
+    "h": 1668,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dina Julayeva",
+    "desc": "Almaty view from the mounatin range above Tian Shan space observing station. Ile-Alatau national park. Almaty Region, Kazakhstan."
+   },
+   {
+    "f": "Almaty,_Kazakhstan_(Алматы,_Қазақстан)_meal_July_2026_-_1.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY 4.0",
+    "art": "Sharon Hahn Darlin",
+    "desc": "Lunch made with tandyr nan (тандыр-нан) 🍞💕. Delighted to learn that both the cured beef and chicken are barely salted"
+   },
+   {
+    "f": "Almaty,_Kazakhstan_(Алматы,_Қазақстан)_meal_July_2026_-_3.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY 4.0",
+    "art": "Sharon Hahn Darlin",
+    "desc": "tandyr nan (тандыр-нан) and fruit assortment"
+   },
+   {
+    "f": "Almaty,_Kazakhstan_(Алматы,_Қазақстан)_2026_-_Starbucks_Coffee.jpg",
+    "w": 1501,
+    "h": 2054,
+    "lic": "CC BY 4.0",
+    "art": "Sharon Hahn Darlin",
+    "desc": "Almaty, Kazakhstan (Алматы, Қазақстан) 🇰🇿 - Starbucks Coffee"
+   },
+   {
+    "f": "Almaty,_Kok-tobe_exposition_3.jpg",
+    "w": 2000,
+    "h": 1074,
+    "lic": "CC BY-SA 3.0",
+    "art": "Edgarpo01",
+    "desc": "Almaty at night, Kok-tobe exposition 3"
+   }
+  ]
+ },
+ "baursak-6": {
+  "q": "Shelpek",
+  "c": [
+   {
+    "f": "ShelpekKZ2.JPG",
+    "w": 2272,
+    "h": 1704,
+    "lic": "Public domain",
+    "art": "Ds02006",
+    "desc": "Shelpek, the dish of cuisine of Kazakhstan"
+   },
+   {
+    "f": "ShelpekKZ1.JPG",
+    "w": 2272,
+    "h": 1704,
+    "lic": "Public domain",
+    "art": "Ds02006",
+    "desc": "Shelpek, a dish of cuisine of Kazakhstan"
+   },
+   {
+    "f": "Shelpek_01.png",
+    "w": 1920,
+    "h": 1080,
+    "lic": "CC BY 4.0",
+    "art": "AIDEPCUL",
+    "desc": "Shelpek is a thin fried Central Asian flatbread, served in daily life, ceremonies, and family gatherings."
+   },
+   {
+    "f": "Коканд,_медресе_Чалпак.jpg",
+    "w": 4032,
+    "h": 2268,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nikolai Bulykin",
+    "desc": "Chalpak madrasa. Kokand, Ferghana Region, Uzbekistan."
+   }
+  ]
+ },
+ "baursak-7": {
+  "q": "Kazakh wedding",
+  "c": [
+   {
+    "f": "Kazakh_wedding_3.jpg",
+    "w": 1203,
+    "h": 800,
+    "lic": "CC BY 2.0",
+    "art": "jerome taylor",
+    "desc": "Muslim wedding at a mosque in Semei. Kazakhs are not very religious. This couple couldn't even remember the shahadah. The imam had to remind them of the words!"
+   },
+   {
+    "f": "Traditional_Wedding_of_a_A_Kazakh_bride.jpg",
+    "w": 1000,
+    "h": 667,
+    "lic": "CC BY-SA 4.0",
+    "art": "Amhogas",
+    "desc": "Traditional Wedding of a A Kazakh bride"
+   },
+   {
+    "f": "Modern_kazakh_bride.jpg",
+    "w": 2464,
+    "h": 1898,
+    "lic": "CC BY 2.0",
+    "art": "Ken and Nyetta",
+    "desc": "Modern kazakh bride in Astana (Kazakhstan)."
+   },
+   {
+    "f": "Scenes_from_Traditional_Wedding_of_a_A_Kazakh_bride.jpg",
+    "w": 3744,
+    "h": 5616,
+    "lic": "CC BY-SA 4.0",
+    "art": "Amhogas",
+    "desc": "Scenes from Traditional Wedding of a A Kazakh bride"
+   },
+   {
+    "f": "Historical_Kazakh_wedding_garb_photo.jpg",
+    "w": 571,
+    "h": 960,
+    "lic": "Public domain",
+    "art": "historical public records photo",
+    "desc": "an authentic photo of a kazakh bride in her ceremonial wedding garb complete with head-dress(headgear). circa. 1800's-1900's"
+   },
+   {
+    "f": "Kazakh_saukele.jpg",
+    "w": 2252,
+    "h": 2243,
+    "lic": "CC0",
+    "art": "Dauren Nabijan",
+    "desc": "Kazakh saukele, female headdress used for weddings and other formal events"
+   },
+   {
+    "f": "Wedding_ceremony_in_South_Kazakhstan_03.jpg",
+    "w": 1544,
+    "h": 1024,
+    "lic": "CC BY 2.0",
+    "art": "canonim",
+    "desc": "Свадебные обряды казахов."
+   },
+   {
+    "f": "Wedding_ceremony_in_South_Kazakhstan_04.jpg",
+    "w": 1544,
+    "h": 1024,
+    "lic": "CC BY 2.0",
+    "art": "canonim",
+    "desc": "Свадебные обряды казахов."
+   },
+   {
+    "f": "Wedding_ceremony_in_South_Kazakhstan_02.jpg",
+    "w": 1544,
+    "h": 1024,
+    "lic": "CC BY 2.0",
+    "art": "canonim",
+    "desc": "Свадебные обряды казахов."
+   },
+   {
+    "f": "Wedding_ceremony_in_South_Kazakhstan_01.jpg",
+    "w": 1544,
+    "h": 1024,
+    "lic": "CC BY 2.0",
+    "art": "canonim",
+    "desc": "Свадебные обряды казахов."
+   },
+   {
+    "f": "Kazakh_Bride.jpg",
+    "w": 4000,
+    "h": 6000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jamiraquaai",
+    "desc": "A bride from Kazakhstan during the \"Kyz Uzatu\" celebration"
+   },
+   {
+    "f": "Kazakh_Bride_3.jpg",
+    "w": 4000,
+    "h": 6000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jamiraquaai",
+    "desc": "A bride from Kazakhstan during the \"Kyz Uzatu\" celebration"
+   }
+  ]
  }
 }
