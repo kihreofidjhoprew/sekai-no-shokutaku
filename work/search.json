@@ -1,511 +1,1276 @@
 {
- "ptB-0": {
-  "q": "Phat thai",
-  "c": [
-   {
-    "f": "Phat_Thai_kung_Chang_Khien_street_stall.jpg",
-    "w": 2500,
-    "h": 2500,
-    "lic": "CC BY-SA 3.0",
-    "art": "Takeaway",
-    "desc": "Phat Thai kung sot (\"fresh\" prawn phat Thai), costing 35 baht, from a street stall in the Chang Khien neighbourhood of Chiang Mai, Thailand. The kung sot (\"fres"
-   },
-   {
-    "f": "Phat_thai_-_Chiang_Mai_-_2017-07-08_(002).jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC0",
-    "art": "Iudexvivorum",
-    "desc": "Phat thai (ผัดไทย) as sold in Chiang Mai, Thailand."
-   },
-   {
-    "f": "Thai_Charoen_Phat_Thai_-_2017-04-15_(038).jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC0",
-    "art": "Iudexvivorum",
-    "desc": "Thai Charoen (ไทยเจริญ) is a bizarre food shop in Chum Phon Province, Thailand. They offer strange, but still very delicious, phat thai (\"Thai stir-fry\") and ho"
-   },
-   {
-    "f": "Thai_Charoen_Phat_Thai_-_2017-04-15_(039).jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC0",
-    "art": "Iudexvivorum",
-    "desc": "Thai Charoen (ไทยเจริญ) is a bizarre food shop in Chum Phon Province, Thailand. They offer strange, but still very delicious, phat thai (\"Thai stir-fry\") and ho"
-   },
-   {
-    "f": "Thai_Charoen_Phat_Thai_-_2017-04-15_(037).jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC0",
-    "art": "Iudexvivorum",
-    "desc": "Thai Charoen (ไทยเจริญ) is a bizarre food shop in Chum Phon Province, Thailand. They offer strange, but still very delicious, phat thai (\"Thai stir-fry\") and ho"
-   },
-   {
-    "f": "Ban_Phat_Thai_-_2017-05-12_(010).jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC0",
-    "art": "Iudexvivorum",
-    "desc": "Ban Phat Thai (บ้านผัดไทย), a food shop in Bangkok, Thailand, that offers phat thai (\"Thai stir-fry\"). The taste of their phat thai did, however, not impress a "
-   },
-   {
-    "f": "Phat_thai_-_Bangkok_-_2017-06-16_(002).jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC0",
-    "art": "Iudexvivorum",
-    "desc": "The popular Ghost Gate Phat Thai (ผัดไทยประตูผี) of Thip Samai Shop (ทิพย์สมัย), located at the Ghost Gate (ประตูผี) in Phra Nakhon District, Bangkok, Thailand."
-   },
-   {
-    "f": "Phat_thai_-_Bangkok_-_2017-06-16_(001).jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC0",
-    "art": "Iudexvivorum",
-    "desc": "The popular Ghost Gate Phat Thai (ผัดไทยประตูผี) of Thip Samai Shop (ทิพย์สมัย), located at the Ghost Gate (ประตูผี) in Phra Nakhon District, Bangkok, Thailand."
-   },
-   {
-    "f": "Crispy_pork_phat_thai_-_Chiang_Rai_-_2017-07-01_(003).jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC0",
-    "art": "Iudexvivorum",
-    "desc": "Crispy pork phat thai (ผัดไทยหมูกรอบ) as sold in Chiang Rai, Thailand."
-   },
-   {
-    "f": "Phat_thai_-_Chiang_Mai_-_2017-07-08_(006).jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC0",
-    "art": "Iudexvivorum",
-    "desc": "Phat thai (ผัดไทย) as sold in Chiang Mai, Thailand."
-   },
-   {
-    "f": "Crispy_pork_phat_thai_-_Chiang_Rai_-_2017-07-01_(002).jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC0",
-    "art": "Iudexvivorum",
-    "desc": "Crispy pork phat thai (ผัดไทยหมูกรอบ) as sold in Chiang Rai, Thailand."
-   },
-   {
-    "f": "Phat_thai_-_Chiang_Mai_-_2017-07-08_(007).jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC0",
-    "art": "Iudexvivorum",
-    "desc": "Phat thai (ผัดไทย) as sold in Chiang Mai, Thailand."
-   }
-  ]
+ "lgashl-0": {
+  "q": "ashlyan-fu",
+  "c": []
  },
- "ptB-1": {
-  "q": "Pad Thai Thailand food",
+ "lgashl-1": {
+  "q": "Ashlan fu Karakol",
+  "c": []
+ },
+ "lgashl-2": {
+  "q": "Dungan noodles Karakol",
+  "c": []
+ },
+ "lgdung-0": {
+  "q": "Dungan mosque Karakol",
   "c": [
    {
-    "f": "Pad_Thai_with_Squid_-_Thai_Street_Food,_Worthing_2026-06-21.jpg",
-    "w": 8160,
-    "h": 6144,
+    "f": "Minaret_of_Dungan_Mosque.jpg",
+    "w": 3112,
+    "h": 4668,
     "lic": "CC0",
-    "art": "Andy Li",
-    "desc": "Description of \"Pad Thai\" in menu: \"Stir-fried rice noodles with egg, tamarind sauce, bean sprouts, spring onion and carrot. Served with lemon and crushed peanu"
+    "art": "Bgag",
+    "desc": "Minaret of Dungan Mosque, Karakol, Kyrgyzstan"
    },
    {
-    "f": "Pad_Thai_at_Kinn_Thai_Restaurant,_Canberra,_2022.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kgbo",
-    "desc": "Pad Thai at Kinn Thai Restaurant, Canberra, 2022"
-   },
-   {
-    "f": "Pad_Thai_at_Good_Catch_Thai_Urban_Bistro,_New_Orleans.jpg",
-    "w": 5472,
-    "h": 3648,
-    "lic": "CC BY-SA 2.0",
-    "art": "pelican",
-    "desc": "Pad Thai at Good Catch Thai Urban Bistro, New Orleans"
-   },
-   {
-    "f": "Pad_Thai_@_Khao_Thai_Restaurant_(6064207597).jpg",
-    "w": 1936,
-    "h": 2592,
-    "lic": "CC BY 2.0",
-    "art": "andrewarchy from Toronto, Canada",
-    "desc": "103 Murray Street, Ottawa (613) 241-7276"
-   },
-   {
-    "f": "Pad_Thai_(Jhanjay_Vegetarian_Thai_Cuisine,_Ballard,_Seattle).jpg",
-    "w": 2746,
-    "h": 1962,
-    "lic": "CC BY-SA 2.0",
-    "art": "bochalla",
-    "desc": "David gets this dish every time we go to Jhanjay, which may just be our favorite Thai restaurant in Seattle."
-   },
-   {
-    "f": "Pad_Thai_Vegetarian_-_Spicy_Noodle.jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY-SA 2.0",
-    "art": "avlxyz",
-    "desc": "Pad Thai Vegetarian - Spicy Noodle AUD8 --- Half the train network was badly affected by the crazy winds in Melbourne, so instead of spending hours waiting for "
-   },
-   {
-    "f": "Pad_Thai_(6737829343).jpg",
-    "w": 1024,
-    "h": 765,
-    "lic": "CC BY-SA 2.0",
-    "art": "Jen Arrr",
-    "desc": "Sookjai Thai"
-   },
-   {
-    "f": "Pad_thai,_restaurant_tailandés,_Xàbia.jpg",
-    "w": 3526,
-    "h": 2682,
-    "lic": "CC BY-SA 4.0",
-    "art": "Joanbanjo",
-    "desc": "Pad thai, restaurant tailandés, Xàbia."
-   },
-   {
-    "f": "Pad_Thai_P1130063.JPG",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 3.0",
-    "art": "deror_avi",
-    "desc": "Preparing Thai Pad Thai, May Kaidee's Cooking School, Bangkok, Thailand"
-   },
-   {
-    "f": "Stir_fry_with_chilli_&_basil_(Pad_Krapow)_with_chicken_and_rice_-_Thai_Dish_2026-11-24.jpg",
-    "w": 8160,
-    "h": 6144,
-    "lic": "CC0",
-    "art": "Andy Li",
-    "desc": "Description on menu: \"Thai popular fried dish, hot and spicy with chilli, garlic and basil.\""
-   },
-   {
-    "f": "Pad_Thai_at_Restaurant_Thai_Vegan_Kitchen_Helsinki.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY 2.0",
-    "art": "Tony Webster",
-    "desc": "Helsinki, Finland"
-   },
-   {
-    "f": "Pad_Thai_garnished_with_orchid.jpg",
+    "f": "Tower_of_Karakol_Dungan_Mosque.jpg",
     "w": 4000,
     "h": 6000,
     "lic": "CC BY-SA 4.0",
-    "art": "Kenamparo",
-    "desc": "Pad Thai garnished with orchid"
+    "art": "Adam Harangozó",
+    "desc": "Tower of the Karakol Dungan Mosque‎"
+   },
+   {
+    "f": "Karakol_Dungan_Mosque_2.jpg",
+    "w": 5761,
+    "h": 3840,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adam Harangozó",
+    "desc": "Karakol Dungan Mosque‎"
+   },
+   {
+    "f": "Detail_of_Karakol_Dungan_Mosque_2.jpg",
+    "w": 5790,
+    "h": 3860,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adam Harangozó",
+    "desc": "Detail of the Karakol Dungan Mosque‎"
+   },
+   {
+    "f": "Karakol_Dungan_Mosque.jpg",
+    "w": 5761,
+    "h": 3840,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adam Harangozó",
+    "desc": "Karakol Dungan Mosque‎"
+   },
+   {
+    "f": "People_at_Karakol_Dungan_Mosque.jpg",
+    "w": 5804,
+    "h": 3869,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adam Harangozó",
+    "desc": "People at the Karakol Dungan Mosque‎"
+   },
+   {
+    "f": "Detail_of_Karakol_Dungan_Mosque.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adam Harangozó",
+    "desc": "Detail of the Karakol Dungan Mosque‎"
+   },
+   {
+    "f": "Karakol-Dungan-Mosque-Gate-4.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 2.5",
+    "art": "David Merrell",
+    "desc": "The front gate of the Dungan Mosque in Karakol, Kyrgyzstan. Upper text on the sign is a partially Uyghurized rendering of the mosque's Kyrgyz name into the Uygh"
+   },
+   {
+    "f": "Karakol-Dungan-Mosque-Exterior-5.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 2.5",
+    "art": "David Merrell",
+    "desc": "Outside of the Dungan Mosque in Karakol, Kyrgyzstan"
+   },
+   {
+    "f": "Karakol-Dungan-Mosque-Exterior-2.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 2.5",
+    "art": "David Merrell",
+    "desc": "The exterior of the Dungan Mosque in Karakol, Kyrgyzstan"
+   },
+   {
+    "f": "Dungan_mosque,_Karakol_(2563559173).jpg",
+    "w": 768,
+    "h": 576,
+    "lic": "CC BY 2.0",
+    "art": "Malcolm Manners from Lakeland FL, USA",
+    "desc": "Dungan mosque, Karakol"
+   },
+   {
+    "f": "Dungan_mosque,_Karakol_(2563558687).jpg",
+    "w": 768,
+    "h": 576,
+    "lic": "CC BY 2.0",
+    "art": "Malcolm Manners from Lakeland FL, USA",
+    "desc": "Dungan mosque, Karakol"
    }
   ]
  },
- "ptB-2": {
-  "q": "Rice noodles",
+ "lgdung-1": {
+  "q": "Karakol Dungan",
   "c": [
    {
-    "f": "Thick_rice_noodles_cooked_in_small_pot_in_Kunming_(20210323074612).jpg",
-    "w": 4032,
-    "h": 2688,
-    "lic": "CC BY-SA 4.0",
-    "art": "N509FZ",
-    "desc": "Commonly eaten as breakfast."
+    "f": "Minaret_of_Dungan_Mosque.jpg",
+    "w": 3112,
+    "h": 4668,
+    "lic": "CC0",
+    "art": "Bgag",
+    "desc": "Minaret of Dungan Mosque, Karakol, Kyrgyzstan"
    },
    {
-    "f": "Rice_Noodle_With_Braised_Duck_And_Hard_Boiled_Egg_-_March_2024.jpg",
-    "w": 1440,
-    "h": 1439,
-    "lic": "CC BY-SA 4.0",
-    "art": "Banej",
-    "desc": "Rice Noodle With Braised Duck And Hard Boiled Egg From Ang Mo Kio Central Food Centre, Singapore"
-   },
-   {
-    "f": "Rice_Noodle_With_Braised_Duck_And_Hard_Boiled_Egg_From_Ang_Mo_Kio_Central_Food_Centre,_Singapore.jpg",
-    "w": 4284,
-    "h": 4284,
-    "lic": "CC BY-SA 4.0",
-    "art": "Banej",
-    "desc": "Rice Noodle With Braised Duck And Hard Boiled Egg From Ang Mo Kio Central Food Centre, Singapore"
-   },
-   {
-    "f": "Homemade_fried_rice_noodles_in_cantonese_style.jpg",
+    "f": "Tower_of_Karakol_Dungan_Mosque.jpg",
     "w": 4000,
-    "h": 3000,
+    "h": 6000,
     "lic": "CC BY-SA 4.0",
-    "art": "Geoffreyrabbit",
-    "desc": "Homemade Cantonese style fried rice noodles with pork and shrimps in Hong Kong's family"
+    "art": "Adam Harangozó",
+    "desc": "Tower of the Karakol Dungan Mosque‎"
    },
    {
-    "f": "Thin_rice_noodles_cooked_in_small_pot_in_Kunming_(20210322091628).jpg",
-    "w": 3869,
-    "h": 2579,
+    "f": "Karakol_Dungan_Mosque.jpg",
+    "w": 5761,
+    "h": 3840,
     "lic": "CC BY-SA 4.0",
-    "art": "N509FZ",
-    "desc": "Two kinds of rice noodles can be chosen."
+    "art": "Adam Harangozó",
+    "desc": "Karakol Dungan Mosque‎"
    },
    {
-    "f": "Fried_tofu,_rice_noodle_with_shrimp_paste.jpg",
+    "f": "Karakol_Dungan_Mosque_2.jpg",
+    "w": 5761,
+    "h": 3840,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adam Harangozó",
+    "desc": "Karakol Dungan Mosque‎"
+   },
+   {
+    "f": "Detail_of_Karakol_Dungan_Mosque_2.jpg",
+    "w": 5790,
+    "h": 3860,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adam Harangozó",
+    "desc": "Detail of the Karakol Dungan Mosque‎"
+   },
+   {
+    "f": "People_at_Karakol_Dungan_Mosque.jpg",
+    "w": 5804,
+    "h": 3869,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adam Harangozó",
+    "desc": "People at the Karakol Dungan Mosque‎"
+   },
+   {
+    "f": "Detail_of_Karakol_Dungan_Mosque.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adam Harangozó",
+    "desc": "Detail of the Karakol Dungan Mosque‎"
+   },
+   {
+    "f": "Karakol-Dungan-Mosque-Gate-4.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 2.5",
+    "art": "David Merrell",
+    "desc": "The front gate of the Dungan Mosque in Karakol, Kyrgyzstan. Upper text on the sign is a partially Uyghurized rendering of the mosque's Kyrgyz name into the Uygh"
+   },
+   {
+    "f": "Karakol-Dungan-Mosque-Exterior-5.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 2.5",
+    "art": "David Merrell",
+    "desc": "Outside of the Dungan Mosque in Karakol, Kyrgyzstan"
+   },
+   {
+    "f": "Karakol-Dungan-Mosque-Exterior-2.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 2.5",
+    "art": "David Merrell",
+    "desc": "The exterior of the Dungan Mosque in Karakol, Kyrgyzstan"
+   },
+   {
+    "f": "Karakol-Dungan-Mosque-Exterior-1.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 2.5",
+    "art": "David Merrell",
+    "desc": "The exterior of the Dungan Mosque in Karakol, Kyrgyzstan"
+   },
+   {
+    "f": "Karakol-Dungan-Mosque-Minaret-3.jpg",
+    "w": 1200,
+    "h": 1600,
+    "lic": "CC BY-SA 2.5",
+    "art": "David Merrell",
+    "desc": "The minaret of the Dungan Mosque in Karakol, Kyrgyzstan"
+   }
+  ]
+ },
+ "lgramen-0": {
+  "q": "ramen bowl Japan",
+  "c": [
+   {
+    "f": "A_bowl_of_ramen_in_Osaka,_Japan.jpg",
+    "w": 4590,
+    "h": 8160,
+    "lic": "CC BY-SA 4.0",
+    "art": "Joli Rumi",
+    "desc": "A bowl of ramen in Osaka, Japan"
+   },
+   {
+    "f": "Bowl_of_shio_ramen_with_pork.jpg",
+    "w": 3468,
+    "h": 4624,
+    "lic": "CC0",
+    "art": "GiveMeMollusks",
+    "desc": "Bowl of shio ramen with pork from ramen bar in Kyoto, Japan"
+   },
+   {
+    "f": "Pork_Chashu_Bowl_(M)_-_Goemon_Ramen_Bar.jpg",
     "w": 4032,
-    "h": 3016,
-    "lic": "CC BY-SA 4.0",
-    "art": "Khanh Ha, Tran",
-    "desc": "Traditional cuisine of Vietnam: Fried tofu, rice noodle with shrimp paste."
+    "h": 3024,
+    "lic": "CC0",
+    "art": "Andy Li",
+    "desc": "Pork Chashu Bowl (M) - Goemon Ramen Bar"
    },
    {
-    "f": "Mianyang_Rice_Noodles.jpg",
-    "w": 1280,
-    "h": 1706,
-    "lic": "CC BY-SA 4.0",
-    "art": "Sandykkzk",
-    "desc": "Mianyang Rice Noodles"
-   },
-   {
-    "f": "Guangxi_Yulin_rice_noodles.jpg",
+    "f": "Japanese_ramen_bowl_at_Bangkok_restaurant_(278).jpg",
     "w": 1280,
     "h": 960,
     "lic": "CC0",
-    "art": "Fumikas Sagisavas",
-    "desc": "Guangxi Yulin rice noodles"
+    "art": "Gkm563",
+    "desc": "Japanese ramen bowl at Bangkok restaurant (278)"
    },
    {
-    "f": "Rice_Noodles_Drying_-_Hsipaw_-_Myanmar_(Burma)_(12224458643).jpg",
-    "w": 3648,
-    "h": 2736,
-    "lic": "CC BY-SA 2.0",
-    "art": "Adam Jones from Kelowna, BC, Canada",
-    "desc": "Rice Noodles Drying - Hsipaw - Myanmar (Burma)"
-   },
-   {
-    "f": "Chinese_spicy_soup_rice_noodle_with_spicy_tofu.jpg",
-    "w": 1707,
-    "h": 1280,
-    "lic": "CC0",
-    "art": "Mystery6002",
-    "desc": "Hunan Lengshuijiang spicy tofu rice noodles with three side dishes fried peanuts, zha cai, and bean sprout)"
-   },
-   {
-    "f": "Homemade_rice_noodles_with_meat_balls_and_food.jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Geoffreyrabbit",
-    "desc": "Homemade rice noodles with meat ball and pork for dinner at home"
-   },
-   {
-    "f": "Guilin_rice_noodles_in_Beijing_(20150915111711).jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 4.0",
-    "art": "N509FZ",
-    "desc": "CNY15 at that moment."
-   }
-  ]
- },
- "ptB-3": {
-  "q": "Thai restaurant",
-  "c": [
-   {
-    "f": "Royal-thai-restaurant-exterior-view.jpg",
-    "w": 1607,
-    "h": 769,
-    "lic": "CC BY-SA 4.0",
-    "art": "Donald jamson",
-    "desc": "Exterior view of the Royal Thai restaurant located at 94 Lange Leidsedwarsstraat in Amsterdam, Netherlands. This photo captures the storefront and street contex"
-   },
-   {
-    "f": "Pailin_Thai_Restaurant,_Station_Street,_Lewes_2026-07-03.jpg",
-    "w": 8067,
-    "h": 6074,
-    "lic": "CC0",
-    "art": "Andy Li",
-    "desc": "Pailin Thai Restaurant, Station Street, Lewes"
-   },
-   {
-    "f": "Vegas_Chinese_&_Thai_Restaurant.jpg",
-    "w": 1000,
-    "h": 696,
-    "lic": "CC BY-SA 2.0",
-    "art": "pony rojo",
-    "desc": "Vegas Chinese &amp; Thai Restaurant"
-   },
-   {
-    "f": "Sawadee_Thai_Restaurant,_St_James's_Street,_Brighton_2024-10-05.jpg",
-    "w": 6052,
-    "h": 8037,
-    "lic": "CC0",
-    "art": "Andy Li",
-    "desc": "Sawadee Thai Restaurant, St James's Street, Brighton"
-   },
-   {
-    "f": "Pad_Pad_Thai_Restaurant,_Brighton_Road,_Worthing_2025-12-16.jpg",
-    "w": 8160,
-    "h": 6144,
-    "lic": "CC0",
-    "art": "Andy Li",
-    "desc": "Pad Pad Thai Restaurant, Brighton Road, Worthing"
-   },
-   {
-    "f": "Thai_Malay_Seafood_Garden.jpg",
-    "w": 2620,
-    "h": 1965,
-    "lic": "CC BY-SA 4.0",
-    "art": "Chongkian",
-    "desc": "A Thai restaurant in Johor, Malaysia"
-   },
-   {
-    "f": "Thai_Pad_Thai,_Dyke_Road,_Brighton_2025-07-09.jpg",
-    "w": 8160,
-    "h": 6144,
-    "lic": "CC0",
-    "art": "Andy Li",
-    "desc": "Thai Pad Thai, Dyke Road, Brighton"
-   },
-   {
-    "f": "Thai_BBQ.jpg",
-    "w": 1024,
-    "h": 731,
-    "lic": "CC BY-SA 2.0",
-    "art": "pony rojo",
-    "desc": "Thai BBQ 1424 S. 3rd Street, Las Vegas. Nevada 89104"
-   },
-   {
-    "f": "Thai_Golden_Horse,_The_Broadway,_Newbury,_Berkshire.jpg",
-    "w": 2877,
-    "h": 1940,
-    "lic": "CC0",
-    "art": "Mertbiol",
-    "desc": "Thai Golden Horse, The Broadway, Newbury, Berkshire"
-   },
-   {
-    "f": "Thai_Basil.png",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Curlyrnd",
-    "desc": "restaurant in Piscataway"
-   },
-   {
-    "f": "Thai_Dish,_Bath_Place,_Worthing_2026-07-02.jpg",
-    "w": 8083,
-    "h": 6086,
-    "lic": "CC0",
-    "art": "Andy Li",
-    "desc": "Thai Dish, Bath Place, Worthing"
-   },
-   {
-    "f": "Cafe-flor-restaurant-antigua-guatemala-entrance.jpg",
-    "w": 800,
-    "h": 600,
-    "lic": "CC BY 2.0",
-    "art": "Marina Kuperman Villatoro",
-    "desc": "Cafe Flor, Antigua Guatemala"
-   }
-  ]
- },
- "ptB-4": {
-  "q": "Charye",
-  "c": [
-   {
-    "f": "Charye-sang.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC0",
-    "art": "jinsoo jang",
-    "desc": "Charye-sang (ancestral rite table)"
-   },
-   {
-    "f": "Charye-sang_2.jpg",
-    "w": 3822,
-    "h": 2570,
-    "lic": "CC BY 2.0",
-    "art": "Dylan Park",
-    "desc": "Charye-sang (ancestral rite table)"
-   },
-   {
-    "f": "KOCIS_charye-sang_(4994899719).jpg",
-    "w": 1000,
-    "h": 780,
-    "lic": "CC BY-SA 2.0",
-    "art": "Korea.net / Korean Culture and Information Service",
-    "desc": "charye-sang, table setting for ancestor worship ceremony"
-   },
-   {
-    "f": "Charye-sang,_table_setting_for_ancestor_worship_ceremony.jpg",
-    "w": 1000,
-    "h": 667,
-    "lic": "CC BY-SA 2.0",
-    "art": "Korea.net / Korean Culture and Information Service",
-    "desc": "Charye-sang, table setting for ancestor worship ceremony"
-   },
-   {
-    "f": "聚福-祭天.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "簡賜郎",
-    "desc": "In Taiwanese Taoism, 2nd February of lunar calendar is the god of earth's birthday. Everyone will prepare the paper joss paper, sweets(which is believed the god"
-   },
-   {
-    "f": "聚福-備金.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "簡賜郎",
-    "desc": "In Taiwanese Taoism, 2nd February of lunar calendar is the god of earth's birthday. Everyone will prepare the paper joss paper, sweets(which is believed the god"
-   },
-   {
-    "f": "聚福-送發.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "簡賜郎",
-    "desc": "In Taiwanese Taoism, 2nd February of lunar calendar is the god of earth's birthday. Everyone will prepare the paper joss paper, sweets(which is believed the god"
-   },
-   {
-    "f": "聚福-送福米.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "簡賜郎",
-    "desc": "In Taiwanese Taoism, 2nd February of lunar calendar is the god of earth's birthday. Everyone will prepare the paper joss paper, sweets(which is believed the god"
-   },
-   {
-    "f": "聚福-起金.jpg",
+    "f": "Hakata_ramen_bowl_closeup.jpg",
     "w": 3024,
     "h": 4032,
     "lic": "CC BY-SA 4.0",
-    "art": "簡賜郎",
-    "desc": "In Taiwanese Taoism, 2nd February of lunar calendar is the god of earth's birthday. Everyone will prepare the paper joss paper, sweets(which is believed the god"
+    "art": "Ominae",
+    "desc": "Closeup of Hakata ramen prepared at Yatai Keiji."
    },
    {
-    "f": "聚福-頂祭品.jpg",
-    "w": 4032,
-    "h": 3024,
+    "f": "Hakata_ramen_bowl_closeup_second_shot.jpg",
+    "w": 3024,
+    "h": 4032,
     "lic": "CC BY-SA 4.0",
-    "art": "簡賜郎",
-    "desc": "In Taiwanese Taoism, 2nd February of lunar calendar is the god of earth's birthday. Everyone will prepare the paper joss paper, sweets(which is believed the god"
+    "art": "Ominae",
+    "desc": "Closeup of Hakata ramen prepared at Yatai Keiji."
    },
    {
-    "f": "聚福-送祭.jpg",
-    "w": 4032,
-    "h": 3024,
+    "f": "Shio_ramen_from_Ryukyu_Ramen_Tondou,_Shin-Yokohama.jpg",
+    "w": 2965,
+    "h": 3280,
     "lic": "CC BY-SA 4.0",
-    "art": "簡賜郎",
-    "desc": "In Taiwanese Taoism, 2nd February of lunar calendar is the god of earth's birthday. Everyone will prepare the paper joss paper, sweets(which is believed the god"
+    "art": "Yuet Man Lee",
+    "desc": "A bowl of shio (salt) ramen from the original Ryukyu Ramen Tondou restaurant in the Shin-Yokohama Ramen Museum"
    },
    {
-    "f": "聚福-燒金紙.jpg",
-    "w": 4032,
-    "h": 3024,
+    "f": "Ramen_in_Mexico_City.jpg",
+    "w": 1170,
+    "h": 1534,
+    "lic": "CC0",
+    "art": "Redpanda1302",
+    "desc": "This is a bowl of ramen ordered in CDMX"
+   },
+   {
+    "f": "Fusion_of_Japanese_and_Meitei_cuisines_-_Mixed_bowl_of_octopus_ramen_noodles_and_traditional_Meetei_vegetables_-_Imphal,_Kangleipak_(Manipur)_02.jpg",
+    "w": 2992,
+    "h": 4000,
     "lic": "CC BY-SA 4.0",
-    "art": "簡賜郎",
-    "desc": "In Taiwanese Taoism, 2nd February of lunar calendar is the god of earth's birthday. Everyone will prepare the paper joss paper, sweets(which is believed the god"
+    "art": "Haoreima",
+    "desc": "Fusion of Japanese and Meitei cuisines - Mixed bowl of octopus ramen noodles and traditional Meetei vegetables - Imphal, Kangleipak (Manipur)"
+   },
+   {
+    "f": "A_bowl_of_tonkotsu_ramen_at_Ichiran_in_Tokyo_in_July_2026.jpg",
+    "w": 4284,
+    "h": 5712,
+    "lic": "CC BY-SA 4.0",
+    "art": "Gatorfan252525",
+    "desc": "A bowl of tonkotsu ramen at Ichiran in Tokyo in July 2026"
+   },
+   {
+    "f": "Empty_bowl_@_Shoyu_Ramen_Royal_@_Dosanko_Larmen_@_Paris_(29930324514).jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY 2.0",
+    "art": "Guilhem Vellut from Annecy, France",
+    "desc": "Empty bowl @ Shoyu Ramen Royal @ Dosanko Larmen @ Paris"
+   },
+   {
+    "f": "Ikkousha_tonkotsu_bowl.jpg",
+    "w": 1121,
+    "h": 1304,
+    "lic": "CC BY-SA 4.0",
+    "art": "Wesoree",
+    "desc": "A very scrumptious bowl of tonkostu ramen which was served in Toronto. The broth was very creamy, and was ordered with premium toppings. The base bowl lacks nor"
    }
   ]
  },
- "ptB-5": {
-  "q": "Jeon Korean food",
+ "lgramen-1": {
+  "q": "shoyu ramen",
+  "c": [
+   {
+    "f": "Shoyu_Ramen.jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY 2.0",
+    "art": "Guilhem Vellut",
+    "desc": "A common use of soy sauce is to put it in ramen noodles."
+   },
+   {
+    "f": "Shoyu_ramen_-_Goemon_Ramen_Bar_2024-01-26.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC0",
+    "art": "Andy Li",
+    "desc": "Description on menu: \"Thick wheat noodles in a chicken bone broth, topped with chicken chashu, seasoned egg, sping onion, menma bamboo and wakame seaweed [soy s"
+   },
+   {
+    "f": "Shoyu_Ramen（Tokyo_Ramen）_-_01.jpg",
+    "w": 3299,
+    "h": 2474,
+    "lic": "CC BY-SA 4.0",
+    "art": "Quercus acuta",
+    "desc": "醤油ラーメン（東京ラーメン）"
+   },
+   {
+    "f": "Niboshi_Shoyu_Ramen,_Nishimaki-ryu,_Niigata,_Niigata,_Japan,_November_2021.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Tail furry",
+    "desc": "Niboshi Shoyu Ramen at Chuka Soba Nishimaki-ryu in Niigata City's Nishi Ward, taken in November 2021."
+   },
+   {
+    "f": "Shoyu_Ramen,_Kodawari_Ramen,_Paris_001.jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY 2.0",
+    "art": "Guilhem Vellut from Paris, France",
+    "desc": "Shoyu Ramen @ Kodawari Ramen @ Saint-Germain-des-Près @ Paris"
+   },
+   {
+    "f": "Shoyu_Ramen,_Kodawari_Ramen,_Paris_002.jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY 2.0",
+    "art": "Guilhem Vellut from Paris, France",
+    "desc": "Shoyu Ramen @ Kodawari Ramen @ Saint-Germain-des-Près @ Paris"
+   },
+   {
+    "f": "Wonton_Shoyu_Ramen,_Yoyo_Ramen,_Paris_2_September_2016.jpg",
+    "w": 5152,
+    "h": 3864,
+    "lic": "CC BY 2.0",
+    "art": "Guilhem Vellut from Paris, France",
+    "desc": "Wonton Shoyu Ramen @ Yoyo Ramen @ Paris"
+   },
+   {
+    "f": "Shoyu_Ramen,_Sakura_Ramen,_Montparnasse,_Paris_2_March_2016.jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY 2.0",
+    "art": "Guilhem Vellut from Paris, France",
+    "desc": ""
+   },
+   {
+    "f": "Shoyu_Ramen,_Kintaro,_Paris_001.jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY 2.0",
+    "art": "Guilhem Vellut from Paris, France",
+    "desc": "Shoyu Ramen @ Kintaro @ Paris"
+   },
+   {
+    "f": "Shoyu_Ramen,_Hokkaido,_Paris_001.jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY 2.0",
+    "art": "Guilhem Vellut from Paris, France",
+    "desc": "Shoyu Ramen @ Hokkaido @ Paris"
+   },
+   {
+    "f": "Shoyu_Ramen,_Taisho_Ken,_Paris_001.jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY 2.0",
+    "art": "Guilhem Vellut from Paris, France",
+    "desc": "Shoyu Ramen @ Taisho Ken @ Paris"
+   },
+   {
+    "f": "Shoyu_Ramen,_Taisho_Ken,_Paris_002.jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY 2.0",
+    "art": "Guilhem Vellut from Paris, France",
+    "desc": "Shoyu Ramen @ Taisho Ken @ Paris"
+   }
+  ]
+ },
+ "msplat-0": {
+  "q": "mansaf Jordan",
+  "c": [
+   {
+    "f": "Mansaf,_the_traditional_dish_of_Jordan.jpg",
+    "w": 750,
+    "h": 750,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jktab",
+    "desc": "A variant of mansaf in Amman, Jordan made with samneh(ghee)-infused rice and decorated with sauteed nuts alongside jameed-drenched lamb."
+   },
+   {
+    "f": "Préparation_du_mansaf-Jordanie_(8).jpg",
+    "w": 4320,
+    "h": 3040,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ji-Elle",
+    "desc": "Préparation du mansaf dans la région de Pétra (Jordanie). Le plus souvent à base d'agneau, il est ici préparé avec du poulet."
+   },
+   {
+    "f": "Mansaf_1.jpg",
+    "w": 4500,
+    "h": 4500,
+    "lic": "CC BY-SA 4.0",
+    "art": "Abdulla aljammal",
+    "desc": "منسف أردني باللحم البلدي و الجميد البلدي"
+   },
+   {
+    "f": "Jordanian_Traditional_Mansaf,_Petra_Restaurant,_2026_(01).jpg",
+    "w": 3356,
+    "h": 2237,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bahnfrend",
+    "desc": "Jordanian Traditional Mansaf, served at Petra Restaurant, Victoria Park, Western Australia"
+   },
+   {
+    "f": "سدر_منسف_02.jpg",
+    "w": 3681,
+    "h": 2812,
+    "lic": "CC BY-SA 4.0",
+    "art": "Fjmustak",
+    "desc": "A platter of with lamb and , a traditional dish in the en:Levant, especially in Jordan and Palestine."
+   },
+   {
+    "f": "طبق_منسف.jpg",
+    "w": 3560,
+    "h": 2933,
+    "lic": "CC BY-SA 4.0",
+    "art": "Fjmustak",
+    "desc": "A plate of en:mansaf with lamb and en:jameed, a traditional dish in the en:Levant, especially in Jordan and Palestine."
+   },
+   {
+    "f": "سدر_منسف_01.jpg",
+    "w": 3594,
+    "h": 2883,
+    "lic": "CC BY-SA 4.0",
+    "art": "Fjmustak",
+    "desc": "A platter of with lamb and , a traditional dish in the en:Levant, especially in Jordan and Palestine."
+   },
+   {
+    "f": "Préparation_du_mansaf-Jordanie_(4).jpg",
+    "w": 4320,
+    "h": 3240,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ji-Elle",
+    "desc": "Préparation du mansaf dans la région de Pétra (Jordanie). Le plus souvent à base d'agneau, il est ici préparé avec du poulet."
+   },
+   {
+    "f": "Préparation_du_mansaf-Jordanie_(2).jpg",
+    "w": 4320,
+    "h": 3240,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ji-Elle",
+    "desc": "Préparation du mansaf dans la région de Pétra (Jordanie). Le plus souvent à base d'agneau, il est ici préparé avec du poulet."
+   },
+   {
+    "f": "Préparation_du_mansaf-Jordanie_(3).jpg",
+    "w": 4320,
+    "h": 3240,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ji-Elle",
+    "desc": "Préparation du mansaf dans la région de Pétra (Jordanie). Le plus souvent à base d'agneau, il est ici préparé avec du poulet."
+   },
+   {
+    "f": "Préparation_du_mansaf-Jordanie_(9).jpg",
+    "w": 2934,
+    "h": 2934,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ji-Elle",
+    "desc": "Préparation du mansaf dans la région de Pétra (Jordanie). Le plus souvent à base d'agneau, il est ici préparé avec du poulet."
+   },
+   {
+    "f": "Préparation_du_mansaf-Jordanie_(5).jpg",
+    "w": 4320,
+    "h": 3240,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ji-Elle",
+    "desc": "Préparation du mansaf dans la région de Pétra (Jordanie). Le plus souvent à base d'agneau, il est ici préparé avec du poulet."
+   }
+  ]
+ },
+ "msplat-1": {
+  "q": "mansaf eating",
+  "c": [
+   {
+    "f": "Jordan_3077.jpg",
+    "w": 4320,
+    "h": 3240,
+    "lic": "CC BY-SA 4.0",
+    "art": "Avery Jensen",
+    "desc": "Jameed in Jordan near Jerash, to eat with mansaf"
+   }
+  ]
+ },
+ "mskarak-0": {
+  "q": "Karak Castle",
+  "c": [
+   {
+    "f": "Kerak_BW_1.JPG",
+    "w": 3872,
+    "h": 2592,
+    "lic": "CC BY 3.0",
+    "art": "Berthold Werner",
+    "desc": "Kerak"
+   },
+   {
+    "f": "Karak_Castle,_Jordan_(قلعة_الكرك).jpg",
+    "w": 10782,
+    "h": 4251,
+    "lic": "CC BY-SA 4.0",
+    "art": "Petar Milošević",
+    "desc": "Karak Castle, Jordan (قلعة الكرك)"
+   },
+   {
+    "f": "Karak_Castle_2.jpg",
+    "w": 2008,
+    "h": 1340,
+    "lic": "CC BY-SA 3.0",
+    "art": "JoTB",
+    "desc": "This is a photo of a monument in Jordan identified by the ID"
+   },
+   {
+    "f": "Kerak_Castle_from_away.jpg",
+    "w": 3297,
+    "h": 3024,
+    "lic": "CC0",
+    "art": "Justwiki",
+    "desc": "قلعة الكرك من بعيد"
+   },
+   {
+    "f": "Karak_Castle_(11).jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "Khaled",
+    "desc": "Karak Castle"
+   },
+   {
+    "f": "20_Karak_Castle_(38)_(13251863094).jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 2.0",
+    "art": "xorge",
+    "desc": "Une vue de la Jordanie."
+   },
+   {
+    "f": "Karak_Castle_(36735195705).jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC BY 2.0",
+    "art": "David Stanley from Nanaimo, Canada",
+    "desc": "The east wall and upper court of Karak Castle, 125 kilometers south of Amman, Jordan, were built by Crusaders in the 12th century."
+   },
+   {
+    "f": "20_Karak_Castle_(25)_(13251536945).jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 2.0",
+    "art": "xorge",
+    "desc": "Une vue de la Jordanie."
+   },
+   {
+    "f": "Karak_Castle_4.jpg",
+    "w": 1295,
+    "h": 2008,
+    "lic": "CC BY-SA 3.0",
+    "art": "JoTB",
+    "desc": ""
+   },
+   {
+    "f": "Karak_castle.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 2.0",
+    "art": "Alexander",
+    "desc": "The Karak crusader castle In Karak City in JordanDSC05847.JPG"
+   },
+   {
+    "f": "Karak_Castle_5.jpg",
+    "w": 2008,
+    "h": 1324,
+    "lic": "CC BY-SA 3.0",
+    "art": "JoTB",
+    "desc": ""
+   },
+   {
+    "f": "Z_Karak_Castle_11.jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 3.0",
+    "art": "Freedom's Falcon",
+    "desc": ""
+   }
+  ]
+ },
+ "mskarak-1": {
+  "q": "Kerak castle Jordan",
+  "c": [
+   {
+    "f": "Kerak_BW_1.JPG",
+    "w": 3872,
+    "h": 2592,
+    "lic": "CC BY 3.0",
+    "art": "Berthold Werner",
+    "desc": "Kerak"
+   },
+   {
+    "f": "Jordan_Kerak_Castle_2485.jpg",
+    "w": 4928,
+    "h": 3280,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dosseman",
+    "desc": "View of the kitchen area"
+   },
+   {
+    "f": "Kerak_Castle_from_away.jpg",
+    "w": 3297,
+    "h": 3024,
+    "lic": "CC0",
+    "art": "Justwiki",
+    "desc": "قلعة الكرك من بعيد"
+   },
+   {
+    "f": "Jordan_Kerak_Castle_2469.jpg",
+    "w": 3280,
+    "h": 4928,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dosseman",
+    "desc": "A lone piece of decorated stone"
+   },
+   {
+    "f": "Jordan_Kerak_Castle_2536.jpg",
+    "w": 4928,
+    "h": 3280,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dosseman",
+    "desc": "Notice indicating the lay out at the former entrance."
+   },
+   {
+    "f": "Jordan_Kerak_Castle_2468.jpg",
+    "w": 4928,
+    "h": 3280,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dosseman",
+    "desc": "The castle is separated from the town by a ditch (that Saladin tried to fill during one siege). A metal footbridge now allows visitors in."
+   },
+   {
+    "f": "Kerak_BW_13.JPG",
+    "w": 3872,
+    "h": 2592,
+    "lic": "CC BY 3.0",
+    "art": "Berthold Werner",
+    "desc": "Al Karak castle, Jordan."
+   },
+   {
+    "f": "Jordan_Kerak_Castle_2474.jpg",
+    "w": 3280,
+    "h": 4928,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dosseman",
+    "desc": "To the left we see the end of the lower gallery"
+   },
+   {
+    "f": "Jordan_Kerak_Castle_2539.jpg",
+    "w": 4928,
+    "h": 3280,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dosseman",
+    "desc": "This is looking up from the lower court at the west side, towards the palace and donjon that were added in Muslim times, see picture 2530."
+   },
+   {
+    "f": "Kerak_BW_5.JPG",
+    "w": 1990,
+    "h": 2991,
+    "lic": "CC BY 3.0",
+    "art": "Berthold Werner",
+    "desc": "Al Karak, a reused capital in a wall"
+   },
+   {
+    "f": "Jordan_Kerak_Castle_2541.jpg",
+    "w": 4928,
+    "h": 3280,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dosseman",
+    "desc": "A view along the west flank of the castle, looking to the north, one can see the slope that one has to climb to get to the higher reaches of the castle, where n"
+   },
+   {
+    "f": "Jordan_Kerak_Castle_2542.jpg",
+    "w": 4928,
+    "h": 3280,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dosseman",
+    "desc": "A view along the west flank of the castle from the lower court, looking to the south."
+   }
+  ]
+ },
+ "hmrec-0": {
+  "q": "hummus Abu Ghosh",
+  "c": [
+   {
+    "f": "Abu_Shukri_Hummus_-_Abu_Gosht_-_October_2009_(4025797026).jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY 2.0",
+    "art": "David Berkowitz from New York, NY, USA",
+    "desc": "Travels of David Berkowitz - October 2009"
+   },
+   {
+    "f": "Hummus_etc._(7351539600).jpg",
+    "w": 2409,
+    "h": 1606,
+    "lic": "CC BY 2.0",
+    "art": "Shiran Pasternak from Irvington, NY",
+    "desc": "Hummus etc."
+   }
+  ]
+ },
+ "hmrec-1": {
+  "q": "Abu Ghosh village",
+  "c": [
+   {
+    "f": "Abu_Ghosh_village_LOC_matpc.16880.jpg",
+    "w": 4007,
+    "h": 3003,
+    "lic": "Public domain",
+    "art": "Matson Collection",
+    "desc": "Title: Abu Ghosh village Abstract/medium: G. Eric and Edith Matson Photograph Collection Physical description: 1 negative :"
+   },
+   {
+    "f": "106222_the_benedictine_monastery_at_abu_ghosh_PikiWiki_Israel.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY 2.5",
+    "art": "סתיו קונשטיק",
+    "desc": "Name: The Benedictine monastery at Abu GhoshDescription: It is a Benedictine monastery of the Olivite movement, located in the center of the village of Abu Ghos"
+   },
+   {
+    "f": "106214_the_benedictine_monastery_at_abu_ghosh_PikiWiki_Israel.jpg",
+    "w": 3456,
+    "h": 5184,
+    "lic": "CC BY 2.5",
+    "art": "סתיו קונשטיק",
+    "desc": "Name: The Benedictine monastery at Abu GhoshDescription: It is a Benedictine monastery of the Olivite movement, located in the center of the village of Abu Ghos"
+   },
+   {
+    "f": "106217_the_benedictine_monastery_at_abu_ghosh_PikiWiki_Israel.jpg",
+    "w": 3456,
+    "h": 5184,
+    "lic": "CC BY 2.5",
+    "art": "סתיו קונשטיק",
+    "desc": "Name: The Benedictine monastery at Abu GhoshDescription: It is a Benedictine monastery of the Olivite movement, located in the center of the village of Abu Ghos"
+   },
+   {
+    "f": "106212_the_benedictine_monastery_at_abu_ghosh_PikiWiki_Israel.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY 2.5",
+    "art": "סתיו קונשטיק",
+    "desc": "Name: The Benedictine monastery at Abu GhoshDescription: It is a Benedictine monastery of the Olivite movement, located in the center of the village of Abu Ghos"
+   },
+   {
+    "f": "106216_the_benedictine_monastery_at_abu_ghosh_PikiWiki_Israel.jpg",
+    "w": 3456,
+    "h": 5184,
+    "lic": "CC BY 2.5",
+    "art": "סתיו קונשטיק",
+    "desc": "Name: The Benedictine monastery at Abu GhoshDescription: It is a Benedictine monastery of the Olivite movement, located in the center of the village of Abu Ghos"
+   },
+   {
+    "f": "PikiWiki_Israel_47003_The_village_of_Abu_Ghosh.jpg",
+    "w": 1431,
+    "h": 1133,
+    "lic": "Public domain",
+    "art": "אין מידע",
+    "desc": "The village of Abu Ghosh, Cities in Israel"
+   },
+   {
+    "f": "106213_the_benedictine_monastery_at_abu_ghosh_PikiWiki_Israel.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY 2.5",
+    "art": "סתיו קונשטיק",
+    "desc": "Name: The Benedictine monastery at Abu GhoshDescription: It is a Benedictine monastery of the Olivite movement, located in the center of the village of Abu Ghos"
+   },
+   {
+    "f": "106220_the_benedictine_monastery_at_abu_ghosh_PikiWiki_Israel.jpg",
+    "w": 3456,
+    "h": 5184,
+    "lic": "CC BY 2.5",
+    "art": "סתיו קונשטיק",
+    "desc": "Name: The Benedictine monastery at Abu GhoshDescription: It is a Benedictine monastery of the Olivite movement, located in the center of the village of Abu Ghos"
+   },
+   {
+    "f": "106221_the_benedictine_monastery_at_abu_ghosh_PikiWiki_Israel.jpg",
+    "w": 3456,
+    "h": 5184,
+    "lic": "CC BY 2.5",
+    "art": "סתיו קונשטיק",
+    "desc": "Name: The Benedictine monastery at Abu GhoshDescription: It is a Benedictine monastery of the Olivite movement, located in the center of the village of Abu Ghos"
+   },
+   {
+    "f": "106219_the_benedictine_monastery_at_abu_ghosh_PikiWiki_Israel.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY 2.5",
+    "art": "סתיו קונשטיק",
+    "desc": "Name: The Benedictine monastery at Abu GhoshDescription: It is a Benedictine monastery of the Olivite movement, located in the center of the village of Abu Ghos"
+   },
+   {
+    "f": "106215_the_benedictine_monastery_at_abu_ghosh_PikiWiki_Israel.jpg",
+    "w": 3456,
+    "h": 5184,
+    "lic": "CC BY 2.5",
+    "art": "סתיו קונשטיק",
+    "desc": "Name: The Benedictine monastery at Abu GhoshDescription: It is a Benedictine monastery of the Olivite movement, located in the center of the village of Abu Ghos"
+   }
+  ]
+ },
+ "hmplate-0": {
+  "q": "hummus plate pita",
+  "c": []
+ },
+ "hmplate-1": {
+  "q": "hummus Beirut",
+  "c": [
+   {
+    "f": "HummusLebanese.jpg",
+    "w": 1062,
+    "h": 1042,
+    "lic": "CC BY-SA 3.0",
+    "art": "Dumarest at English Wikipedia",
+    "desc": "Classic hummus, prepared at this home, photograph by Bruce Cameron [dumarest] We lived in Beirut Lebanon for over a year in 1963, and this was the standard humm"
+   },
+   {
+    "f": "Lebanese_Mézé_(4039076597).jpg",
+    "w": 2816,
+    "h": 2112,
+    "lic": "CC BY 2.0",
+    "art": "Serge Melki from Indianapolis, USA",
+    "desc": "Birds, chicken liver in grenade syrups, hummus tabouli See where this picture was taken. [?]"
+   }
+  ]
+ },
+ "hmms-0": {
+  "q": "medieval Arabic cookbook manuscript",
+  "c": []
+ },
+ "hmms-1": {
+  "q": "Kanz al-fawaid",
+  "c": [
+   {
+    "f": "Page_titre_du_Kanz.jpg",
+    "w": 984,
+    "h": 744,
+    "lic": "Public domain",
+    "art": "anonyme (Kanz al-fwāyed fi tanwī̀ al-mawāyed)",
+    "desc": "page titre de l'exemplaire de Cambridge"
+   }
+  ]
+ },
+ "tdflip-0": {
+  "q": "tahdig",
+  "c": [
+   {
+    "f": "Cucayo_en_caldero_Barranquilla.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY 3.0",
+    "art": "Jdvillalobos",
+    "desc": "Cucayo in caldron Barranquilla"
+   },
+   {
+    "f": "Tahdig_mit_Safran.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Alice Wiegand",
+    "desc": "Tahdig with saffron"
+   },
+   {
+    "f": "Lavash_bread_Tahdig.png",
+    "w": 2821,
+    "h": 2736,
+    "lic": "CC BY-SA 3.0",
+    "art": "MRG90",
+    "desc": "Iranian Tahdig, made of Lavash bread."
+   },
+   {
+    "f": "Freshippo_salted_egg_yolk_dried_meat_floss_glutinous_rice.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC0",
+    "art": "Fumikas Sagisavas",
+    "desc": "Freshippo salted egg yolk dried meat floss glutinous rice"
+   },
+   {
+    "f": "Persianmom's_mother's_(persiangrandma)_perfect_tahdig_rice.png",
+    "w": 2048,
+    "h": 2026,
+    "lic": "CC BY-SA 4.0",
+    "art": "AninnymouseEditor",
+    "desc": "Macro Image of golden brown Irani tahdig rice"
+   },
+   {
+    "f": "Ailin15VeganRiceWithTahdig.JPG",
+    "w": 3504,
+    "h": 2336,
+    "lic": "CC0",
+    "art": "AilinParsa",
+    "desc": "White rice with tahdig (Iranian)"
+   },
+   {
+    "f": "Tahdig_rice_with_B2_picture.jpg",
+    "w": 4624,
+    "h": 3472,
+    "lic": "CC BY 4.0",
+    "art": "Nizzan Cohen",
+    "desc": "Tahdig persian rice with B2 picture from potatos, made after USA attak on Fordow Uranium Enrichment Plant"
+   },
+   {
+    "f": "Potato_Tahdig.JPG",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 4.0",
+    "art": "MRG90",
+    "desc": "Potato tahdig"
+   },
+   {
+    "f": "Guoba2.jpg",
+    "w": 685,
+    "h": 1024,
+    "lic": "CC BY 2.0",
+    "art": "",
+    "desc": ""
+   },
+   {
+    "f": "Tahdig.jpg",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY 2.0",
+    "art": "Ron Diggity",
+    "desc": "Tahdig"
+   },
+   {
+    "f": "Nurungji.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY 2.0",
+    "art": "Hyeon-Jeong Suk",
+    "desc": "nurungji (scorched rice)"
+   },
+   {
+    "f": "Nurungji_packed.JPG",
+    "w": 2848,
+    "h": 2136,
+    "lic": "CC BY-SA 3.0",
+    "art": "Kbarends",
+    "desc": "Nurungji sold in packages"
+   }
+  ]
+ },
+ "tdflip-1": {
+  "q": "Persian rice crust tahdig",
+  "c": []
+ },
+ "tdgil-0": {
+  "q": "Gilan rice paddy",
+  "c": [
+   {
+    "f": "Mechanized_rice_seedling_in_Davasara,_Rudsar,_Gilan_24_Tasnim.jpg",
+    "w": 800,
+    "h": 557,
+    "lic": "CC BY 4.0",
+    "art": "Omid Rajabipour",
+    "desc": "At the same time as the start of rice cultivation in the paddy fields of Gilan, mechanized rice seedling was carried out in the paddy fields of Davasara village"
+   },
+   {
+    "f": "Gilan_-_Tutkabon_-_Sendes_-_Rice_field_-_panoramio.jpg",
+    "w": 4928,
+    "h": 3264,
+    "lic": "CC BY 3.0",
+    "art": "Alireza Javaheri",
+    "desc": "Gilan - Tutkabon - Sendes - Rice field"
+   }
+  ]
+ },
+ "tdgil-1": {
+  "q": "rice field Gilan Iran",
+  "c": [
+   {
+    "f": "Gilan_-_Tutkabon_-_Sendes_-_Rice_field_-_panoramio.jpg",
+    "w": 4928,
+    "h": 3264,
+    "lic": "CC BY 3.0",
+    "art": "Alireza Javaheri",
+    "desc": "Gilan - Tutkabon - Sendes - Rice field"
+   },
+   {
+    "f": "Gilan,_Iran_(11314184186).jpg",
+    "w": 5616,
+    "h": 3744,
+    "lic": "CC BY 2.0",
+    "art": "Ninara from Helsinki, Finland",
+    "desc": "Rice fields in Gilan"
+   },
+   {
+    "f": "Mechanized_rice_seedling_in_Davasara,_Rudsar,_Gilan_24_Tasnim.jpg",
+    "w": 800,
+    "h": 557,
+    "lic": "CC BY 4.0",
+    "art": "Omid Rajabipour",
+    "desc": "At the same time as the start of rice cultivation in the paddy fields of Gilan, mechanized rice seedling was carried out in the paddy fields of Davasara village"
+   }
+  ]
+ },
+ "tdgil-2": {
+  "q": "Rasht Iran",
+  "c": []
+ },
+ "iskpour-0": {
+  "q": "Iskender kebap Bursa",
+  "c": [
+   {
+    "f": "Iskender_Kebap_Bursa_Iskender.JPG",
+    "w": 4896,
+    "h": 3264,
+    "lic": "CC BY 3.0",
+    "art": "Benreis",
+    "desc": "Iskender kebab, grilled on rotisserie lamb is served and thinly cut and with flatbread, yogurt, grilled peppers and tomatoes. At the table then doused with melt"
+   },
+   {
+    "f": "İskender_Kebap.jpg",
+    "w": 3888,
+    "h": 2592,
+    "lic": "CC BY-SA 4.0",
+    "art": "Garrett Ziegler",
+    "desc": "İskender kebap is one of the most well-known dishes of northwestern Turkey. It takes its name from its inventor, İskender Efendi (Master Alexander), who lived i"
+   },
+   {
+    "f": "Bursa_kebap_-_butter.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 4.0",
+    "art": "E4024",
+    "desc": "Para ver como se sirve (a mano izquierda, arriba) mantequilla derretida sobre el Bursa kebap."
+   },
+   {
+    "f": "Bursa_or_iskender_kebabı.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 4.0",
+    "art": "E4024",
+    "desc": "\"Bursa kebabı\" or \"iskender kebap\" from Bursa in Ankara, Turkey."
+   },
+   {
+    "f": "Bursa_kebap.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 4.0",
+    "art": "E4024",
+    "desc": "Ver el art en CA:WP por instrucciones, pf."
+   },
+   {
+    "f": "Bursa_tarihi_iskender_kebapcısı_by_ismail_soytekinoğlu_-_panoramio.jpg",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 3.0",
+    "art": "ismail soytekınoglu",
+    "desc": "bursa tarihi iskender kebapcısı by ismail soytekinoğlu"
+   },
+   {
+    "f": "İskender_kebap.JPG",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY 3.0",
+    "art": "Adriao",
+    "desc": "İskender kebap, a turkish dish."
+   },
+   {
+    "f": "Tarihi_Mavi_Dükkan_İskender_01.jpg",
+    "w": 3290,
+    "h": 1816,
+    "lic": "CC BY 4.0",
+    "art": "Derbrauni",
+    "desc": "Tarihi Mavi Dükkan İskender 1867"
+   },
+   {
+    "f": "Bursa_kebabı_in_Ankara.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 4.0",
+    "art": "E4024",
+    "desc": "\"İskender\" or \"Bursa kebabı\" in Ankara"
+   },
+   {
+    "f": "Tarihi_Mavi_Dükkan_İskender_02.jpg",
+    "w": 1816,
+    "h": 3163,
+    "lic": "CC BY 4.0",
+    "art": "Derbrauni",
+    "desc": "Tarihi Mavi Dükkan İskender 1867"
+   },
+   {
+    "f": "Tarihi_Mavi_Dükkan_İskender_03.jpg",
+    "w": 1816,
+    "h": 1710,
+    "lic": "CC BY 4.0",
+    "art": "Derbrauni",
+    "desc": "Tarihi Mavi Dükkan İskender 1867"
+   },
+   {
+    "f": "Tarihi_Mavi_Dükkan_İskender_04.jpg",
+    "w": 2326,
+    "h": 1816,
+    "lic": "CC BY 4.0",
+    "art": "Derbrauni",
+    "desc": "Tarihi Mavi Dükkan İskender 1867"
+   }
+  ]
+ },
+ "iskpour-1": {
+  "q": "Iskender kebab butter",
+  "c": [
+   {
+    "f": "Iskender_Kebap_Bursa_Iskender.JPG",
+    "w": 4896,
+    "h": 3264,
+    "lic": "CC BY 3.0",
+    "art": "Benreis",
+    "desc": "Iskender kebab, grilled on rotisserie lamb is served and thinly cut and with flatbread, yogurt, grilled peppers and tomatoes. At the table then doused with melt"
+   }
+  ]
+ },
+ "iskberlin-0": {
+  "q": "Döner kebab Berlin",
+  "c": [
+   {
+    "f": "Döner_Kebab,_Berlin,_2010_(01).jpg",
+    "w": 1445,
+    "h": 963,
+    "lic": "CC BY 2.0",
+    "art": "AleGranholm",
+    "desc": "Döner Kebab, hier von einem türkischen Imbiss in Berlin, Deutschland."
+   },
+   {
+    "f": "20240608_Döner_Kebab_mit_Efes_Bier_Alibaba_Bistro_Berlin_anagoria.jpg",
+    "w": 3715,
+    "h": 2732,
+    "lic": "CC BY-SA 4.0",
+    "art": "Anagoria",
+    "desc": "Döner Kebab with Efes beer, served at Alibaba Bistro in Berlin"
+   },
+   {
+    "f": "Chicken_Döner_in_Berlin.jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 2.0",
+    "art": "Felipe Tofani",
+    "desc": "Rüya is one of many hidden secrets that Berlin keeps at plain sight. I have been in front of this diner kebab imbiss in Schöneberg too many times to count but I"
+   },
+   {
+    "f": "Vegan_Doner_Kebab_at_Vöner_(35741227085).jpg",
+    "w": 2000,
+    "h": 1500,
+    "lic": "CC BY 2.0",
+    "art": "Andy Hay from UK",
+    "desc": "Vegan Doner Kebab at Vöner"
+   },
+   {
+    "f": "A_Berlin_style_Döner_with_a_glass_of_beer_on_side.jpg",
+    "w": 2854,
+    "h": 3361,
+    "lic": "CC BY-SA 4.0",
+    "art": "Chemipanda",
+    "desc": "A Berlin style Döner with a glass of beer on side"
+   },
+   {
+    "f": "Berlin_life_Döner_Logo.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "ChickSR",
+    "desc": "Berlin life Döner Logo Aufkleber"
+   },
+   {
+    "f": "Vegan_Doner_Kebab_at_Vöner_(35741227085)_(cropped).jpg",
+    "w": 1156,
+    "h": 1194,
+    "lic": "CC BY 2.0",
+    "art": "Andy Hay from UK",
+    "desc": "Vegan Doner Kebab at Vöner"
+   },
+   {
+    "f": "City_Döner_Berlin_Grünau_S-Bahn.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "MOs810",
+    "desc": "City Döner - Berlin Grünau (S-Bahn)."
+   },
+   {
+    "f": "(202404)_Berlin_07.jpg",
+    "w": 4640,
+    "h": 3472,
+    "lic": "CC BY-SA 4.0",
+    "art": "Roy Zuo",
+    "desc": "People (Germans) queuing up for discounted Döner Kebab in Berlin"
+   },
+   {
+    "f": "Döner_kebap.jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC BY 2.0",
+    "art": "FrugalGlutton.com",
+    "desc": "Döner kebab sandwich with chicken from Mustafa's Gemüsekebap in Berlin, Germany"
+   },
+   {
+    "f": "Oef-beduernisanstalt_h-lassen_gemuese-kebab-63_breslauer-platz-1_2022-07-16.png",
+    "w": 4990,
+    "h": 3725,
+    "lic": "CC BY-SA 4.0",
+    "art": "Babewyn",
+    "desc": "Young man poses next to the döner stand on Breslauer Platz, Berlin-Schöneberg (Friedenau). The structure which is listed as a historical building was originally"
+   },
+   {
+    "f": "Döner_Hauptbahnhof_Potsdam_(3784807791).jpg",
+    "w": 1926,
+    "h": 2015,
+    "lic": "CC BY 2.0",
+    "art": "Steffen Zahn from Berlin, Germany",
+    "desc": "Bahnhof Potsdam"
+   }
+  ]
+ },
+ "iskberlin-1": {
+  "q": "Dönerbude Berlin",
   "c": []
  }
 }
