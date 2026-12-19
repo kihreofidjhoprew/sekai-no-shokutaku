@@ -1,98 +1,126 @@
 [
  {
-  "f": "Karakol_Dungan_Mosque_2.jpg",
-  "out": "img/inl/laghman-3.jpg",
+  "f": "Plate_of_Hoppin'_John.jpg",
+  "out": "img/hoppinjohn.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Gullah_s_carolina_1790.jpg",
+  "out": "img/hist/hoppinjohn.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Japanese_ramen_bowl_at_Bangkok_restaurant_(278).jpg",
-  "out": "img/inl/laghman-4.jpg",
+  "f": "BlackEyedPeas.JPG",
+  "out": "img/inl/hoppinjohn-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "سدر_منسف_02.jpg",
-  "out": "img/inl/mansaf-1.jpg",
+  "f": "Charleston_-_King_Street_01.jpg",
+  "out": "img/inl/hoppinjohn-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Préparation_du_mansaf-Jordanie_(4).jpg",
-  "out": "img/inl/mansaf-4.jpg",
+  "f": "Collard_greens_on_a_stovetop.jpg",
+  "out": "img/inl/hoppinjohn-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "HummusLebanese.jpg",
-  "out": "img/inl/hummus-1.jpg",
+  "f": "Charleston_South_Carolina-Ashley_River_beyond_flooded_rice_field_at_Middleton_Place_Plantation-20060430150916.jpg",
+  "out": "img/inl/hoppinjohn-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Abu_Shukri_Hummus_-_Abu_Gosht_-_October_2009_(4025797026).jpg",
-  "out": "img/inl/hummus-3.jpg",
+  "f": "Wufangzhai_Tangyuan_in_Wuhan.jpg",
+  "out": "img/tangyuan.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Chinese_Lantern_(made_with_paper).jpg",
+  "out": "img/hist/tangyuan.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Page_titre_du_Kanz.jpg",
-  "out": "img/inl/hummus-4.jpg",
+  "f": "Pumpkin_tangyuan_(汤圆)_with_red_bean_baste_and_black_sesame_fillings.jpg",
+  "out": "img/inl/tangyuan-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Tahdig_mit_Safran.jpg",
-  "out": "img/inl/tahdig-1.jpg",
+  "f": "YuanShikaiPresidente1915.jpg",
+  "out": "img/inl/tangyuan-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.3
+ },
+ {
+  "f": "圓仔.jpg",
+  "out": "img/inl/tangyuan-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Gilan_-_Tutkabon_-_Sendes_-_Rice_field_-_panoramio.jpg",
-  "out": "img/inl/tahdig-2.jpg",
+  "f": "Ningbo_City_God_Temple,_2021-10-23_06.jpg",
+  "out": "img/inl/tangyuan-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Ailin15VeganRiceWithTahdig.JPG",
-  "out": "img/inl/tahdig-4.jpg",
+  "f": "Boortsog_2.JPG",
+  "out": "img/baursak.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Nikolay_Khludov_—_Interior_of_a_Kazakh_Yurt_(1914).jpg",
+  "out": "img/hist/baursak.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Bursa_or_iskender_kebabı.jpg",
-  "out": "img/inl/iskender-1.jpg",
+  "f": "Баурсаки.jpg",
+  "out": "img/inl/baursak-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.6
+ },
+ {
+  "f": "Kazakh_national_food.jpg",
+  "out": "img/inl/baursak-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Tarihi_Mavi_Dükkan_İskender_02.jpg",
-  "out": "img/inl/iskender-2.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.4
- },
- {
-  "f": "Tarihi_Mavi_Dükkan_İskender_01.jpg",
-  "out": "img/inl/iskender-3.jpg",
+  "f": "Almaty_Kök_Töbe.jpg",
+  "out": "img/inl/baursak-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "(202404)_Berlin_07.jpg",
-  "out": "img/inl/iskender-4.jpg",
+  "f": "ShelpekKZ2.JPG",
+  "out": "img/inl/baursak-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
