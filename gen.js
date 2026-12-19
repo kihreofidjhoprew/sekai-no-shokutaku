@@ -195,7 +195,9 @@ ${BASE?`<link rel="canonical" href="${abs('')}">`:''}
 <meta property="og:title" content="${ttl}">
 <meta property="og:description" content="${dsc}">
 ${BASE?`<meta property="og:url" content="${abs('')}">
-<meta property="og:image" content="${abs('img/paella.jpg')}">`:''}
+<meta property="og:image" content="${abs('og-home.jpg')}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">`:''}
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
 ${jsonld(site)}
