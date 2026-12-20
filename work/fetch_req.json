@@ -1,77 +1,98 @@
 [
  {
-  "f": "Ukrainian_Borsch_with_Pampushky_in_Zaporizhia.JPG",
-  "out": "img/inl/borscht-1.jpg",
+  "f": "Haggis_on_a_platter.jpg",
+  "out": "img/inl/haggis-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Heracleum_sphondylium_3_RF.jpg",
-  "out": "img/inl/borscht-2.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Yevhen_Klopotenko_Volia_Space_01.png",
-  "out": "img/inl/borscht-3.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Bográcsgulyás2.jpg",
-  "out": "img/inl/goulash-1.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Albert_Szent-Györgyi.jpg",
-  "out": "img/inl/goulash-3.jpg",
+  "f": "1794_Robert_Burns_portrait_after_A._Nasmyth_by_J._Beugo.jpg",
+  "out": "img/inl/haggis-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.3
  },
  {
-  "f": "Bouillabaisse_at_restaurant_Palmia_Greenport.jpg",
-  "out": "img/inl/bouillabaisse-1.jpg",
+  "f": "MacSween_Vegetarian_Haggis.jpg",
+  "out": "img/inl/haggis-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "JACOPO-TINTORETTO-JACOPO-ROBUSTI_VULKAN-UEBERRASCHT-VENUS-UND-MARS_CC-BY-SA_BSTGS_9257.jpg",
-  "out": "img/inl/bouillabaisse-4.jpg",
+  "f": "Wild_Haggis.jpg",
+  "out": "img/inl/haggis-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "San_Jacinto_de_Polonia_(anónimo,_s._XVII)._Convento_de_Santo_Domingo,_Quito.jpg",
-  "out": "img/inl/pierogi-2.jpg",
+  "f": "Swiss_cheese_fondue.JPG",
+  "out": "img/inl/fondue-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Great_Pittsburgh_Pierogy_Race_of_9_May_2010.jpg",
-  "out": "img/inl/pierogi-4.jpg",
+  "f": "Fondue_au_chocolat.JPG",
+  "out": "img/inl/fondue-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "MussakasMeMelitsanesKePatates01.JPG",
-  "out": "img/inl/moussaka-3.jpg",
+  "f": "JOLLOF_RICE_WITH_CHICKEN.jpg",
+  "out": "img/inl/jollof-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Musakka_ve_pilav.jpg",
-  "out": "img/inl/moussaka-4.jpg",
+  "f": "Jollof_Rice_Ghana.jpg",
+  "out": "img/inl/jollof-3.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Jollof_in_Ghana.jpg",
+  "out": "img/inl/jollof-4.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Traditional_Injera_Making.JPG",
+  "out": "img/inl/injera-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "The_Teff_Harvest,_Northern_Ethiopia_(3131617016).jpg",
+  "out": "img/inl/injera-3.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Ethiopian_fasting_platter.jpg",
+  "out": "img/inl/injera-4.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Moroccan_food-Chicken_tagine_with_preserved_lemons_and_olives-01.jpg",
+  "out": "img/inl/tagine-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Img02417-Safi-BabChaaba-200605.jpg",
+  "out": "img/inl/tagine-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
