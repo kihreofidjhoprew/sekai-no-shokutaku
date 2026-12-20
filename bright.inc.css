@@ -190,6 +190,6 @@ body.inner-side #gside .nv.l2,body.inner-side #gside .nv.l3{font-size:13px;min-h
 .tale h3.tt+.inl,#dBg h3.tt+.hfig{margin-top:10px}
 .tale .inl+p{margin-top:0}
 .ftr{padding-left:0;padding-right:0}
-.ftr::before,.ftr::after{content:"旅するキッチン";flex:0 0 calc(max(16px,calc((100vw - min(1080px,88vw))/2)) - 16px);display:flex;align-items:center;justify-content:center;writing-mode:vertical-rl;font-family:"Dela Gothic One",sans-serif;font-size:clamp(0px,calc((100vw - 1080px)/8),44px);letter-spacing:.12em;color:var(--logo,#b5432a);overflow:hidden;white-space:nowrap}
-@media(max-width:1239px){.ftr::before,.ftr::after{content:"";font-size:0}}
+.ftr::before,.ftr::after{content:"旅するキッチン";flex:0 0 calc(max(16px,calc((100vw - min(1080px,88vw))/2)) - 16px);display:flex;align-items:center;justify-content:center;font-family:"Dela Gothic One",sans-serif;font-size:min(40px,calc(((100vw - 1080px)/2 - 16px)/8.2));letter-spacing:.04em;color:var(--logo,#b5432a);overflow:hidden;white-space:nowrap}
+@media(max-width:1399px){.ftr::before,.ftr::after{content:"";font-size:0}}
 @media(max-width:700px){.ftr{padding:0}.ftr::before,.ftr::after{flex-basis:calc(7vw - 10px)}}
