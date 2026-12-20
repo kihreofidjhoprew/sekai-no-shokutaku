@@ -1,80 +1,68 @@
 [
  {
-  "out": "img/inl/plov-1.jpg",
-  "f": "Plov_Tashkent.jpg",
-  "lic": "CC BY-SA 3.0",
-  "art": "Ekrem Canli"
- },
- {
-  "out": "img/inl/plov-2.jpg",
-  "f": "Portrait_of_Avicenna;_anon.,_Wellcome_M0009341.jpg",
-  "lic": "CC BY 4.0",
-  "art": ""
- },
- {
-  "out": "img/inl/plov-3.jpg",
-  "f": "Приготовление_узбекского_плова_в_Ташкенте.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Игорь Улитин"
- },
- {
-  "out": "img/inl/falafel-1.jpg",
-  "f": "Falafel_frying_in_Aleppo.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Preacher lad"
- },
- {
-  "out": "img/inl/falafel-3.jpg",
-  "f": "Falafels_2.jpg",
-  "lic": "CC BY-SA 3.0",
-  "art": "Popo le Chien"
- },
- {
-  "out": "img/inl/maqluba-1.jpg",
-  "f": "طبخة_المقلوبة_Maqluba.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Ramadan9044"
- },
- {
-  "out": "img/inl/maqluba-3.jpg",
-  "f": "مقلوبة_سورية.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "ساندرا"
- },
- {
-  "out": "img/inl/maqluba-4.jpg",
-  "f": "Maqloubeh.JPG",
-  "lic": "CC BY-SA 3.0",
-  "art": "Nasib Bitar"
- },
- {
-  "out": "img/inl/paella-1.jpg",
-  "f": "Paella_a_la_leña.jpg",
-  "lic": "CC BY 3.0",
-  "art": "Ferbr1"
- },
- {
-  "out": "img/inl/paella-2.jpg",
-  "f": "Cooking_Paella_-_Flickr_-_keith_ellwood.jpg",
-  "lic": "CC BY 2.0",
-  "art": "keith ellwood from Valencia Spain, Spain"
- },
- {
-  "out": "img/inl/paella-3.jpg",
-  "f": "Paella_gigante_en_el_cauce_seco_del_río_Turia.jpg",
-  "lic": "CC BY-SA 3.0",
-  "art": "Ferbr1"
- },
- {
-  "out": "img/inl/margherita-2.jpg",
-  "f": "Margherita_of_Savoy,_Queen_of_ItalyFXD.jpg",
+  "out": "img/inl/borscht-1.jpg",
+  "f": "Ukrainian_Borsch_with_Pampushky_in_Zaporizhia.JPG",
   "lic": "Public domain",
-  "art": "File:Margherita of Savoy, Queen of Italy.jpg: Unknown authorUnknown author derivative work: Giorgio Pallavicini"
+  "art": "Brücke-Osteuropa"
  },
  {
-  "out": "img/inl/margherita-3.jpg",
-  "f": "TargaInvenzionePizzaMargheritaDaBrandi.jpg",
+  "out": "img/inl/borscht-2.jpg",
+  "f": "Heracleum_sphondylium_3_RF.jpg",
+  "lic": "CC BY 4.0",
+  "art": "Robert Flogaus-Faust"
+ },
+ {
+  "out": "img/inl/borscht-3.jpg",
+  "f": "Yevhen_Klopotenko_Volia_Space_01.png",
+  "lic": "CC BY 4.0",
+  "art": "Міністерство молоді та спорту України"
+ },
+ {
+  "out": "img/inl/goulash-1.jpg",
+  "f": "Bográcsgulyás2.jpg",
   "lic": "CC BY-SA 4.0",
-  "art": "Alessandro57"
+  "art": "Hello world"
+ },
+ {
+  "out": "img/inl/goulash-3.jpg",
+  "f": "Albert_Szent-Györgyi.jpg",
+  "lic": "Public domain",
+  "art": "J.W. McGuire"
+ },
+ {
+  "out": "img/inl/bouillabaisse-1.jpg",
+  "f": "Bouillabaisse_at_restaurant_Palmia_Greenport.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "JIP"
+ },
+ {
+  "out": "img/inl/bouillabaisse-4.jpg",
+  "f": "JACOPO-TINTORETTO-JACOPO-ROBUSTI_VULKAN-UEBERRASCHT-VENUS-UND-MARS_CC-BY-SA_BSTGS_9257.jpg",
+  "lic": "Public domain",
+  "art": "Jacopo Tintoretto"
+ },
+ {
+  "out": "img/inl/pierogi-2.jpg",
+  "f": "San_Jacinto_de_Polonia_(anónimo,_s._XVII)._Convento_de_Santo_Domingo,_Quito.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Ranoutofusername"
+ },
+ {
+  "out": "img/inl/pierogi-4.jpg",
+  "f": "Great_Pittsburgh_Pierogy_Race_of_9_May_2010.jpg",
+  "lic": "CC BY-SA 2.0",
+  "art": "Christopher Amrich"
+ },
+ {
+  "out": "img/inl/moussaka-3.jpg",
+  "f": "MussakasMeMelitsanesKePatates01.JPG",
+  "lic": "CC BY-SA 2.5",
+  "art": "Robert Kindermann aka RobertK"
+ },
+ {
+  "out": "img/inl/moussaka-4.jpg",
+  "f": "Musakka_ve_pilav.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "E4024"
  }
 ]
