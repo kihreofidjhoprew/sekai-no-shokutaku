@@ -1,691 +1,838 @@
 {
- "b1plov-0": {
-  "q": "Besh Qozon Tashkent",
+ "b2bor-0": {
+  "q": "Heracleum sphondylium",
   "c": [
    {
-    "f": "Приготовление_узбекского_плова.jpg",
-    "w": 5184,
+    "f": "Zaaddozen_van_gewone_berenklauw_(Heracleum_sphondylium)._10-08-2023._(actm.)_02.jpg",
+    "w": 4298,
+    "h": 3438,
+    "lic": "CC BY-SA 4.0",
+    "art": "Agnes Monkelbaan",
+    "desc": "Seed pods of Heracleum sphondylium. Focus stack of 89 photos."
+   },
+   {
+    "f": "Heracleum_sphondylium_fleur.jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pierre-Jacques DESPA",
+    "desc": "Close-up of flowers of a Heracleum sphondylium"
+   },
+   {
+    "f": "Gewone_berenklauw_(Heracleum_sphondylium)_(d.j.b.)_01.jpg",
+    "w": 3456,
     "h": 3456,
     "lic": "CC BY-SA 4.0",
-    "art": "Игорь Улитин",
-    "desc": "Cooking Uzbek pilaf at the Besh Qozon restaurant in Tashkent"
+    "art": "Dominicus Johannes Bergsma",
+    "desc": "Heracleum sphondylium. The plant is already pressing out of the cold soil in February."
    },
    {
-    "f": "Приготовление_узбекского_плова_в_Ташкенте.jpg",
-    "w": 5184,
+    "f": "Heracleum_sphondylium_with_flies_and_a_spider.jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pierre-Jacques DESPA",
+    "desc": "Common hogweed (Heracleum sphondylium) in Forêt (Trooz)"
+   },
+   {
+    "f": "Heracleum_sphondylium_3_RF.jpg",
+    "w": 4163,
+    "h": 3091,
+    "lic": "CC BY 4.0",
+    "art": "Robert Flogaus-Faust",
+    "desc": "Common hogweed (Heracleum sphondylium), Dreieich, Hesse, Germany"
+   },
+   {
+    "f": "Gewone_berenklauw_(Heracleum_sphondylium)_(d.j.b.)_02.jpg",
+    "w": 4158,
+    "h": 3326,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dominicus Johannes Bergsma",
+    "desc": "Heracleum sphondylium. The plant is already pressing out of the cold soil in February."
+   },
+   {
+    "f": "Zaaddozen_van_gewone_berenklauw_(Heracleum_sphondylium)._10-08-2023._(actm.)_01.jpg",
+    "w": 3333,
+    "h": 3333,
+    "lic": "CC BY-SA 4.0",
+    "art": "Agnes Monkelbaan",
+    "desc": "Seed pods of Heracleum sphondylium. Focus stack of 71 photos."
+   },
+   {
+    "f": "Heracleum_sphondylium._Bosque_do_Banquete_de_Conxo._Santiago_de_Compostela._Galiza.jpg",
+    "w": 4480,
+    "h": 4480,
+    "lic": "CC BY-SA 4.0",
+    "art": "Luis Miguel Bugallo Sánchez",
+    "desc": "Heracleum sphondylium. Conxo Banquet Forest, Santiago de Compostela, Galicia (Spain)."
+   },
+   {
+    "f": "Bloemknop_gewone_berenklauw_(Heracleum_sphondylium)._Locatie._Nationaal_Park_Lauwersmeer_01.jpg",
+    "w": 2725,
     "h": 3456,
     "lic": "CC BY-SA 4.0",
-    "art": "Игорь Улитин",
-    "desc": "Men pour rice into a cauldron while cooking pilaf at the Tashkent restaurant Besh Qozon"
-   }
-  ]
- },
- "b1plov-1": {
-  "q": "Central Asian Plov Center",
-  "c": []
- },
- "b1plov-2": {
-  "q": "Avicenna Ibn Sina portrait",
-  "c": [
-   {
-    "f": "Ibn-Sina.jpg",
-    "w": 1920,
-    "h": 2560,
-    "lic": "CC BY 4.0",
-    "art": "Muntadher Saleh",
-    "desc": "Avicenna (Ibn Sina) by Iraqi Polymath Muntadher Saleh"
+    "art": "Dominicus Johannes Bergsma",
+    "desc": "Flower bud common hogweed (Heracleum sphondylium). Location. Lauwersmeer National Park in the Netherlands."
    },
    {
-    "f": "Ibn_Sīnā,_Sayr_mulhimah_min_al-Sharq_wa-al-Gharb.png",
-    "w": 696,
-    "h": 796,
-    "lic": "Public domain",
-    "art": "Unknown authorUnknown author",
-    "desc": "An imaginary sketch representing Muslim polymath Ibn Sīnā."
-   },
-   {
-    "f": "Portrait_of_Avicenna;_anon.,_Wellcome_M0009341.jpg",
-    "w": 2739,
-    "h": 3864,
-    "lic": "CC BY 4.0",
-    "art": "",
-    "desc": "Portrait of Avicenna headed 'Aboalis Avicenna, Medicin, Chap. 134.' Iconographic Collections Keywords: Ibn Sina (Avicenna)"
-   },
-   {
-    "f": "Avicenna-miniatur.jpg",
-    "w": 801,
-    "h": 1249,
-    "lic": "Public domain",
-    "art": "Unknown authorUnknown author",
-    "desc": "Ibn Sina (Avicenna)"
-   },
-   {
-    "f": "Avicenna,_detail_from_Canon_Wellcome_M0008362.jpg",
-    "w": 2124,
-    "h": 5402,
-    "lic": "CC BY 4.0",
-    "art": "",
-    "desc": "(Detial) Portraits of Avicenna and Rhasiz Rare Books Keywords: slide 227; Ibn Sina (Avicenna); epb; avicenna"
-   },
-   {
-    "f": "Collage_of_Notable_Muslim_Figures_(72).png",
-    "w": 2907,
-    "h": 3607,
+    "f": "Bloemknop_gewone_berenklauw_(Heracleum_sphondylium)._Locatie._Nationaal_Park_Lauwersmeer_02.jpg",
+    "w": 3480,
+    "h": 3388,
     "lic": "CC BY-SA 4.0",
-    "art": "Inu06",
-    "desc": "Collage of 72 Notable Muslim Figures Across History: Avicenna (Ibn Sina), Mimar Sinan, Ulugh Beg, Abu Bakr al-Razi (Rhazes), Fatima al-Fihriya, Evliya Çelebi, a"
+    "art": "Dominicus Johannes Bergsma",
+    "desc": "Flower bud common hogweed (Heracleum sphondylium). Location. Lauwersmeer National Park in the Netherlands."
    },
    {
-    "f": "Mosaic_of_Hamadan_Gathering.jpg",
-    "w": 1050,
-    "h": 1000,
-    "lic": "CC BY 2.0",
-    "art": "Hamed Saber",
-    "desc": "Soudeh asked me to generate portraits mosaic of attendants of 3rd Iranian Flickr Gathering in Hamadan. I know, I'm too late ;) We were 33 persons, from 7 to 58 "
-   }
-  ]
- },
- "b1plov-3": {
-  "q": "Uzbek kazan plov cooking",
-  "c": [
+    "f": "Bloemknop_gewone_berenklauw_(Heracleum_sphondylium)._Locatie._Nationaal_Park_Lauwersmeer_in_Groningen.jpg",
+    "w": 4101,
+    "h": 2631,
+    "lic": "CC BY-SA 4.0",
+    "art": "Agnes Monkelbaan",
+    "desc": "Flower bud common hogweed (Heracleum sphondylium). Location. Lauwersmeer National Park in the Netherlands."
+   },
    {
-    "f": "Plov_Tashkent.jpg",
-    "w": 3888,
-    "h": 2592,
+    "f": "Heracleum_sphondylium_Berenklauw.jpg",
+    "w": 1278,
+    "h": 1704,
     "lic": "CC BY-SA 3.0",
-    "art": "Ekrem Canli",
-    "desc": "public plov cooking in Tashkent/Uzbekistan"
-   }
-  ]
- },
- "b1fal-0": {
-  "q": "falafel frying",
-  "c": [
-   {
-    "f": "Falafels_2.jpg",
-    "w": 4160,
-    "h": 2340,
-    "lic": "CC BY-SA 3.0",
-    "art": "Popo le Chien",
-    "desc": "Rows of falafels, lebanese fried patties made of chickpeas"
-   },
-   {
-    "f": "Falafel_frying_in_Aleppo.jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 4.0",
-    "art": "Preacher lad",
-    "desc": "Falafel frying in Aleppo"
-   },
-   {
-    "f": "Athenian_Grill_-_April_2023_-_Sarah_Stierch_11.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY 4.0",
-    "art": "Missvain",
-    "desc": "Falafel with french fries at the Athenian Grill, Suisun City, California"
-   },
-   {
-    "f": "Falafel_before_frying.JPG",
-    "w": 2816,
-    "h": 2112,
-    "lic": "CC0",
-    "art": "Miansari66",
-    "desc": "Falafel"
-   },
-   {
-    "f": "Falafel_beim_Isarinselfest_München_2.jpg",
-    "w": 5100,
-    "h": 2769,
-    "lic": "CC BY-SA 4.0",
-    "art": "Burkhard Mücke",
-    "desc": "St. Lukas und Isarinselfest in der anliegenden Steinstraße und Isarpromenade"
-   },
-   {
-    "f": "Falafel_1.JPG",
-    "w": 2816,
-    "h": 2112,
-    "lic": "CC0",
-    "art": "Miansari66",
-    "desc": "Falafel"
-   },
-   {
-    "f": "Falafel_small.jpg",
-    "w": 1280,
-    "h": 960,
-    "lic": "CC BY-SA 3.0",
-    "art": "Elias Bröms, http://www.meatinfo.org",
-    "desc": "falafel balls - fried made from spiced fava beans and/or chickpeas"
-   },
-   {
-    "f": "Falafel_Burger_with_Fries_(3389411458).jpg",
-    "w": 3247,
-    "h": 2304,
-    "lic": "CC BY 2.0",
-    "art": "Vegan Feast Catering",
-    "desc": "Falafel Burger with Fries"
-   },
-   {
-    "f": "Falafel_is_everywhere_in_Israel._Delicious_deep-fried_chickpea_paired_with_hummus,_Israeli_salad,_other_Middle_Eastern_treats,_is_served_as_a_burger_in_a_pita_bread._Falafel_is_safest_bet_for_vegetarians.jpg",
-    "w": 5184,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "Mohammad Shad Siddiqui",
-    "desc": "Falafel is everywhere in Israel. Delicious deep-fried chickpea paired with hummus, Israeli salad, and other Middle Eastern treats, is served as a burger in a pi"
-   },
-   {
-    "f": "Falafel_and_Homemade_Hummus_-_Lavash_2024-09-11.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC0",
-    "art": "Andy Li",
-    "desc": "Description on menu: \"Dressed with olive oil\""
-   },
-   {
-    "f": "JWP_Treffen_Köln_05.JPG",
-    "w": 2816,
-    "h": 2112,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kritzolina",
-    "desc": "Das gab es zu Essen (Detail)"
-   },
-   {
-    "f": "JWP_Treffen_Köln_04.JPG",
-    "w": 2816,
-    "h": 2112,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kritzolina",
-    "desc": "Das gab es zu Essen (Detail)"
-   }
-  ]
- },
- "b1fal-1": {
-  "q": "Taameya Egypt",
-  "c": [
-   {
-    "f": "For_a_living.jpg",
-    "w": 2985,
-    "h": 4171,
-    "lic": "CC BY-SA 4.0",
-    "art": "Abdo tahoon",
-    "desc": "This is an image with the theme \"Health and Wellness in Africa\" from:"
-   }
-  ]
- },
- "b1fal-2": {
-  "q": "falafel sandwich pita",
-  "c": [
-   {
-    "f": "Twilight_Cafe_and_Deli_Falafel_Pita_Sandwich_(18560111150).jpg",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY-SA 2.0",
-    "art": "Willis Lam",
-    "desc": "June 12th is International Falafel Day!"
-   },
-   {
-    "f": "Twilight_Cafe_and_Deli_Falafel_Pita_Sandwich_Open_2_(18560111260).jpg",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY-SA 2.0",
-    "art": "Willis Lam",
-    "desc": "June 12th is International Falafel Day! NOTE: 700th Flickr Food Photo!"
-   },
-   {
-    "f": "Twilight_Cafe_and_Deli_Falafel_Pita_Sandwich_Open_1_(18560111240).jpg",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY-SA 2.0",
-    "art": "Willis Lam",
-    "desc": "June 12th is International Falafel Day!"
-   },
-   {
-    "f": "Falafel_in_a_pita.jpg",
-    "w": 5616,
-    "h": 3744,
-    "lic": "CC BY-SA 2.0",
-    "art": "Israel_photo_gallery",
-    "desc": "falafel in a pita Photo taken by Dana Friedlander for the Israeli Ministry of Tourism. Credit attribution requested"
-   },
-   {
-    "f": "Falafel_in_a_pita2.jpg",
-    "w": 5616,
-    "h": 3744,
-    "lic": "CC BY-SA 2.0",
-    "art": "Israel_photo_gallery",
-    "desc": "Falafel Photo taken by Dana Friedlander for the Israeli Ministry of Tourism. Credit attribution requested"
-   }
-  ]
- },
- "b1maq-0": {
-  "q": "maqluba flipping",
-  "c": []
- },
- "b1maq-1": {
-  "q": "maqluba",
-  "c": [
-   {
-    "f": "Makluba.JPG",
-    "w": 4224,
-    "h": 3168,
-    "lic": "Public domain",
-    "art": "Arafataslan",
-    "desc": "plato de makluba"
-   },
-   {
-    "f": "Malta_-_Qrendi_-_Misrah_tal-Maqluba_-_Il-Maqluba_13_ies.jpg",
-    "w": 5616,
-    "h": 3744,
-    "lic": "CC BY-SA 3.0",
-    "art": "Frank Vincentz",
-    "desc": "Il-Maqluba, Misraħ tal-Maqluba in Qrendi, Malta"
-   },
-   {
-    "f": "طبخة_المقلوبة_Maqluba.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ramadan9044",
-    "desc": "تتكون طبخة (المقلوبة) من الأرز والخضار مثل (البطاطا، الجزر، الباذنجان، الثوم، البصل في بعض الأحيان، والقرنبيط)، وكذالك الدجاج، أو لحمة (العجل، ضأن، الخروف). سُم"
-   },
-   {
-    "f": "Maqloubeh.JPG",
-    "w": 2816,
-    "h": 2112,
-    "lic": "CC BY-SA 3.0",
-    "art": "Nasib Bitar",
-    "desc": "Maqloubeh, with Yogurt and Salad"
-   },
-   {
-    "f": "Modern_Iraqi_maqluba_with_two_different_rice_colors.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ghazwan Mattoka",
-    "desc": "Modern Iraqi maqluba with two different rice colors"
-   },
-   {
-    "f": "مقلوبة_سورية.jpg",
-    "w": 3984,
-    "h": 2816,
-    "lic": "CC BY-SA 4.0",
-    "art": "ساندرا",
-    "desc": "مقلوبة باذنجان باللحم- طبق رئيسي في بلاد الشام"
-   },
-   {
-    "f": "طبخة_المقلوبة_Maqluba_(cropped).jpg",
-    "w": 2890,
-    "h": 2167,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ramadan9044",
-    "desc": "تتكون طبخة (المقلوبة) من الأرز والخضار مثل (البطاطا، الجزر، الباذنجان، الثوم، البصل في بعض الأحيان، والقرنبيط)، وكذالك الدجاج، أو لحمة (العجل، ضأن، الخروف). سُم"
-   },
-   {
-    "f": "Malta_-_Qrendi_-_Misrah_tal-Maqluba_-_Il-Maqluba_17_ies.jpg",
-    "w": 5616,
-    "h": 3744,
-    "lic": "CC BY-SA 3.0",
-    "art": "Frank Vincentz",
-    "desc": "Il-Maqluba, Misraħ tal-Maqluba in Qrendi, Malta"
-   },
-   {
-    "f": "Malta_-_Qrendi_-_Misrah_tal-Maqluba_-_Il-Maqluba_18_ies.jpg",
-    "w": 5616,
-    "h": 3744,
-    "lic": "CC BY-SA 3.0",
-    "art": "Frank Vincentz",
-    "desc": "Il-Maqluba, Misraħ tal-Maqluba in Qrendi, Malta"
-   },
-   {
-    "f": "Malta_-_Qrendi_-_Misrah_tal-Maqluba_-_Il-Maqluba_09_ies.jpg",
-    "w": 5616,
-    "h": 3744,
-    "lic": "CC BY-SA 3.0",
-    "art": "Frank Vincentz",
-    "desc": "Il-Maqluba, Misraħ tal-Maqluba in Qrendi, Malta"
-   },
-   {
-    "f": "Malta_-_Qrendi_-_Misrah_tal-Maqluba_-_Il-Maqluba_07_ies.jpg",
-    "w": 5616,
-    "h": 3744,
-    "lic": "CC BY-SA 3.0",
-    "art": "Frank Vincentz",
-    "desc": "Il-Maqluba, Misraħ tal-Maqluba in Qrendi, Malta"
-   },
-   {
-    "f": "Malta_-_Qrendi_-_Misrah_tal-Maqluba_-_Il-Maqluba_11_ies.jpg",
-    "w": 5616,
-    "h": 3744,
-    "lic": "CC BY-SA 3.0",
-    "art": "Frank Vincentz",
-    "desc": "Il-Maqluba, Misraħ tal-Maqluba in Qrendi, Malta"
-   }
-  ]
- },
- "b1maq-2": {
-  "q": "Al-Aqsa Mosque",
-  "c": [
-   {
-    "f": "Cladding_panel,_al-Aqsa_Mosque,_c._715,_Jerusalem.jpg",
-    "w": 1856,
-    "h": 2304,
-    "lic": "CC BY-SA 4.0",
-    "art": "Gennadii Saus i Segura",
-    "desc": "Cladding panel, al-Aqsa Mosque, c. 715, Jerusalem"
-   },
-   {
-    "f": "Vegetal_cladding_panel,_from_Jerusalem,_al-Aqsa_Mosque,_c._715,_Jerusalem.jpg",
-    "w": 1856,
-    "h": 2304,
-    "lic": "CC BY-SA 4.0",
-    "art": "Gennadii Saus i Segura",
-    "desc": "Vegetal cladding panel, al-Aqsa Mosque, c. 715, Jerusalem"
-   }
-  ]
- },
- "b1maq-3": {
-  "q": "Baghdad manuscript cookbook",
-  "c": []
- },
- "b1pae-0": {
-  "q": "paella valenciana rabbit",
-  "c": []
- },
- "b1pae-1": {
-  "q": "Albufera rice fields",
-  "c": [
-   {
-    "f": "Albufera_de_València_–_canal_with_boats_at_the_lake_shore.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Punteador",
-    "desc": "Canal with boats at the shore of the Albufera lagoon south of Valencia (Spain), a shallow coastal lake of about 24 km² with an average depth of 1 m, surrounded "
-   },
-   {
-    "f": "Night_Storm_In_The_Rice_Fields_(85778209).jpeg",
-    "w": 627,
-    "h": 940,
-    "lic": "CC BY 3.0",
-    "art": "Juan Carlos Simón",
-    "desc": "500px provided description: Night Storm In The Rice Fields [#night ,#storm ,#albufera ,#Valencia]"
-   },
-   {
-    "f": "Valencia,_Spain.jpg",
-    "w": 10002,
-    "h": 10001,
-    "lic": "CC BY-SA 3.0 igo",
-    "art": "European Space Agency",
-    "desc": "The Copernicus Sentinel-2 satellite takes us over the city of Valencia and its stunning blue coast. Situated on the east coast of the Iberian Peninsula, Valenci"
-   },
-   {
-    "f": "Valencia,_Spain_ESA396538.tiff",
-    "w": 10002,
-    "h": 10001,
-    "lic": "CC BY-SA 3.0 igo",
-    "art": "European Space Agency",
-    "desc": "The Copernicus Sentinel-2 satellite takes us over the city of Valencia and its stunning blue coast. Situated on the east coast of the Iberian Peninsula, Valenci"
-   }
-  ]
- },
- "b1pae-2": {
-  "q": "paella pan fire wood",
-  "c": [
-   {
-    "f": "Paella_a_la_leña.jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY 3.0",
-    "art": "Ferbr1",
-    "desc": "Una paella a la leña preparándose en Valencia"
-   },
-   {
-    "f": "Paella_a_la_leña_en_Valencia.jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY-SA 3.0",
-    "art": "Ferbr1",
-    "desc": "Paella a la leña, en Valencia"
-   },
-   {
-    "f": "Paella_callejera.jpg",
-    "w": 724,
-    "h": 572,
-    "lic": "CC BY 2.5",
     "art": "",
     "desc": ""
    }
   ]
  },
- "b1pae-3": {
-  "q": "giant paella",
+ "b2bor-1": {
+  "q": "Ukrainian borscht pampushky",
   "c": [
    {
-    "f": "Giant_Paella_Bowl_(2690969026).jpg",
-    "w": 3072,
-    "h": 2048,
-    "lic": "CC BY 2.0",
-    "art": "Elizabeth from Lansing, MI, USA",
-    "desc": "I didn't have any of this but I'm sure it was good! Photo by Elizabeth (table4five) Website: http://table4five.net/"
+    "f": "Ukrainian_Borsch_with_Pampushky_in_Zaporizhia.JPG",
+    "w": 3328,
+    "h": 1872,
+    "lic": "Public domain",
+    "art": "Brücke-Osteuropa",
+    "desc": "Ukrainian Borsch with Pampushky in the Korchma - Restaurant of Traditional Ukrainian Cuisine in Zaporizhia"
    },
    {
-    "f": "Giant_Paella_(6478456443).jpg",
-    "w": 5044,
-    "h": 3056,
-    "lic": "CC BY 2.0",
-    "art": "Tony Hisgett from Birmingham, UK",
-    "desc": "Giant Paella"
-   },
-   {
-    "f": "Paella_Gegant_Caudete.JPG",
-    "w": 1280,
-    "h": 960,
-    "lic": "CC BY 3.0",
-    "art": "Carlesmari",
-    "desc": "Paella Gegant"
-   },
-   {
-    "f": "Giant_Paellas,_Xalo_Spain_(21353729089).jpg",
-    "w": 3406,
-    "h": 2293,
-    "lic": "CC BY 2.0",
-    "art": "www.mikebark.eu from Stockholm/Jalón, Sweden/Spain",
-    "desc": "Giant Paellas, Xalo Spain"
-   },
-   {
-    "f": "PAELLA_GIGANTE_PARA_4000_INVITADOS.JPG",
-    "w": 2048,
-    "h": 1360,
+    "f": "Food_from_Puzata_Hata_restaurant_in_Lviv.jpg",
+    "w": 4160,
+    "h": 3088,
     "lic": "CC BY-SA 4.0",
-    "art": "Labambinapaellas",
-    "desc": "L ABAMBINA CATERING ,GRANDES EVENTOS GASTRONOMICOS"
+    "art": "Maksym Kozlenko",
+    "desc": "Food from Puzata Hata restaurant in Lviv"
+   }
+  ]
+ },
+ "b2bor-2": {
+  "q": "Yevhen Klopotenko",
+  "c": [
+   {
+    "f": "Євген_Клопотенко_01.jpg",
+    "w": 4000,
+    "h": 6000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Владислав Нагорний",
+    "desc": "Євген Клопотенко"
    },
    {
-    "f": "Paella_gigante_en_el_cauce_seco_del_río_Turia.jpg",
-    "w": 2592,
-    "h": 1944,
-    "lic": "CC BY-SA 3.0",
-    "art": "Ferbr1",
-    "desc": "Paella gigante en el cauce seco del río Turia."
+    "f": "Levgen-Klopotenko.jpg",
+    "w": 4414,
+    "h": 6924,
+    "lic": "CC BY-SA 4.0",
+    "art": "Gilzetbase",
+    "desc": "Levgen Klopotenko Wiba Award Cannes 2022"
    },
    {
-    "f": "Reusachtige_Paella_op_Dam_in_Amsterdam_ter_gelegenheid_van_Spanje-manifestatie,_Bestanddeelnr_933-8149.jpg",
-    "w": 3640,
-    "h": 2427,
-    "lic": "CC0",
-    "art": "Bart Molendijk / Anefo",
-    "desc": "Paella gigante en la Plaza Dam en Amsterdam."
+    "f": "Yevhen_Klopotenko_Volia_Space_01.png",
+    "w": 2000,
+    "h": 1505,
+    "lic": "CC BY 4.0",
+    "art": "Міністерство молоді та спорту України",
+    "desc": "Події 6 серпня в Українському домі Volia Space"
    },
    {
-    "f": "Paella_(272279536).jpg",
-    "w": 1200,
-    "h": 1800,
-    "lic": "CC BY-SA 2.0",
-    "art": "Roberto Ferrari from Campogalliano (Modena), Italy",
-    "desc": "Paella"
+    "f": "Yevhen_Klopotenko_Volia_Space_02.png",
+    "w": 2000,
+    "h": 1505,
+    "lic": "CC BY 4.0",
+    "art": "Міністерство молоді та спорту України",
+    "desc": "Події 6 серпня в Українському домі Volia Space"
    },
    {
-    "f": "Paella_day_cornudella_de_montsant_2003.jpg",
-    "w": 1770,
-    "h": 1190,
-    "lic": "CC BY-SA 3.0",
-    "art": "John Dalton at English Wikipedia",
-    "desc": "The photo is of a giant seafood Paella cooked on the Catalonian National Day (\"Paella Day\") 2003 in the village square of en:Cornudella de Montsant, Spain. The "
+    "f": "Yevhen_Klopotenko_Volia_Space_03.png",
+    "w": 2000,
+    "h": 1506,
+    "lic": "CC BY 4.0",
+    "art": "Міністерство молоді та спорту України",
+    "desc": "Події 6 серпня в Українському домі Volia Space"
    },
    {
-    "f": "Paella_line_-_keith_ellwood.jpg",
-    "w": 2440,
-    "h": 4084,
+    "f": "Yevhen_Klopotenko_Volia_Space_04.png",
+    "w": 2000,
+    "h": 1505,
+    "lic": "CC BY 4.0",
+    "art": "Міністерство молоді та спорту України",
+    "desc": "Події 6 серпня в Українському домі Volia Space"
+   },
+   {
+    "f": "Healthy_eating_workshop_with_Yevhen_Klopotenko_at_Spilno_Christmas_5U5A1878_(52629870562).jpg",
+    "w": 4898,
+    "h": 3265,
     "lic": "CC BY 2.0",
-    "art": "keith ellwood from Valencia Spain, Spain",
-    "desc": "Las Fallas, Valencia Spain Spring Festival, the building and burning of the Falla 15th to 19th March. Europe's largest and longest street party, an exuberant, a"
+    "art": "UNICEF Ukraine from Kyiv, Ukraine",
+    "desc": "5U5A1878"
    },
    {
-    "f": "PaellaGigante.JPG",
+    "f": "Healthy_eating_workshop_with_Yevhen_Klopotenko_at_Spilno_Christmas_5U5A2032_(52629870527).jpg",
+    "w": 4898,
+    "h": 3265,
+    "lic": "CC BY 2.0",
+    "art": "UNICEF Ukraine from Kyiv, Ukraine",
+    "desc": "5U5A2032"
+   },
+   {
+    "f": "Healthy_eating_workshop_with_Yevhen_Klopotenko_at_Spilno_Christmas_5U5A1946_(52630828285).jpg",
+    "w": 4898,
+    "h": 3265,
+    "lic": "CC BY 2.0",
+    "art": "UNICEF Ukraine from Kyiv, Ukraine",
+    "desc": "5U5A1946"
+   },
+   {
+    "f": "Healthy_eating_workshop_with_Yevhen_Klopotenko_at_Spilno_Christmas_5U5A1905_(52630828580).jpg",
+    "w": 4898,
+    "h": 3265,
+    "lic": "CC BY 2.0",
+    "art": "UNICEF Ukraine from Kyiv, Ukraine",
+    "desc": "5U5A1905"
+   },
+   {
+    "f": "Healthy_eating_workshop_with_Yevhen_Klopotenko_at_Spilno_Christmas_5U5A1799_(52630868823).jpg",
+    "w": 4898,
+    "h": 3265,
+    "lic": "CC BY 2.0",
+    "art": "UNICEF Ukraine from Kyiv, Ukraine",
+    "desc": "5U5A1799"
+   },
+   {
+    "f": "Healthy_eating_workshop_with_Yevhen_Klopotenko_at_Spilno_Christmas_5U5A1791_(52629872367).jpg",
+    "w": 4898,
+    "h": 3265,
+    "lic": "CC BY 2.0",
+    "art": "UNICEF Ukraine from Kyiv, Ukraine",
+    "desc": "5U5A1791"
+   }
+  ]
+ },
+ "b2gou-0": {
+  "q": "Albert Szent-Györgyi",
+  "c": [
+   {
+    "f": "Albert_Szent-Györgyi.jpg",
+    "w": 5432,
+    "h": 7583,
+    "lic": "Public domain",
+    "art": "J.W. McGuire",
+    "desc": "Portrait of Nobel Prize laureate Albert Szent-Györgyi when he was a research fellow at the National Institutes of Health from 1948 to 1950."
+   },
+   {
+    "f": "Albert_Szent-Györgyi,_Eger.JPG",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rakás",
+    "desc": "Szent-Györgyi Albert emléktáblája Egerben"
+   },
+   {
+    "f": "Albert_Szent-Györgyi_and_Rózsa_Ignácz,_Graphisoft_Park_U4,_2016_Aquincum.jpg",
     "w": 2272,
     "h": 1704,
-    "lic": "Public domain",
-    "art": "Luispihormiguero",
-    "desc": "Paella gigante (para más de 75 personas, aunque no estoy seguro) hecha con motivo de las fiestas de Nacimiento, en Almería (España)."
+    "lic": "CC BY-SA 3.0",
+    "art": "Globetrotter19",
+    "desc": "Albert Szent-Györgyi and actually Rózsa Ignácz actress, because instead of a portrait of Eszter Pécsi, there is a portrait of Rózsa Ignácz on the wall of the Gr"
    },
    {
-    "f": "Cooking_Paella_-_Flickr_-_keith_ellwood.jpg",
-    "w": 3512,
-    "h": 2848,
-    "lic": "CC BY 2.0",
-    "art": "keith ellwood from Valencia Spain, Spain",
-    "desc": "Las Fallas, Valencia Spain Spring Festival, the building and burning of the Falla 15th to 19th March. Europe's largest and longest street party, an exuberant, a"
-   }
-  ]
- },
- "b1mar-0": {
-  "q": "Pizzeria Brandi Naples",
-  "c": [
+    "f": "Bust_of_Albert_Szent-Györgyi,_Szeged_UNJ.jpg",
+    "w": 967,
+    "h": 1524,
+    "lic": "CC BY-SA 3.0",
+    "art": "Újfalusi Németh Jenő",
+    "desc": "Szent-Györgyi Albert (Felállítás 1987. december 11., Kalmár Márton, vörös mészkő)[1] - Szeged, Dóm tér, Déli árkádok. Photographer: Újfalusi Németh Jenő"
+   },
    {
-    "f": "TargaInvenzionePizzaMargheritaDaBrandi.jpg",
-    "w": 3264,
-    "h": 1836,
+    "f": "Albert_Szent-Györgyi_Medical_University.jpg",
+    "w": 3024,
+    "h": 4032,
     "lic": "CC BY-SA 4.0",
-    "art": "Alessandro57",
-    "desc": "Plate remembering the invention of Pizza Margherita at Pizzeria Brandi in Naples"
+    "art": "Vmark26",
+    "desc": "Márer House. Side view of the former Albert Szent-Györgyi Medical University. Since 2001 part of the University of Szeged /wikipedia/"
    },
    {
-    "f": "Pizze_alla_napoletana_-_Il_Bersagliere_1880_(cropped).png",
-    "w": 655,
-    "h": 622,
+    "f": "Terény,_Szent-Györgyi_Albert-mellszobor_2021_01.jpg",
+    "w": 1600,
+    "h": 2400,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pasztilla aka Attila Terbócs",
+    "desc": "Bust of Albert Szent-Györgyi in Terény, Hungary"
+   },
+   {
+    "f": "Terény,_Szent-Györgyi_Albert-mellszobor_2021_02.jpg",
+    "w": 1600,
+    "h": 2400,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pasztilla aka Attila Terbócs",
+    "desc": "Bust of Albert Szent-Györgyi in Terény, Hungary"
+   },
+   {
+    "f": "Szentgyorgyi_Albert_otorai_tea_Szeged_1937_okt_31_Pesti_Naplo.jpg",
+    "w": 2125,
+    "h": 823,
     "lic": "Public domain",
     "art": "Unknown authorUnknown author",
-    "desc": "“Pizze alla napoletana” (Neaplolitan pizza) – Article in the Roman newspaper Il Bersagliere of 19th June 1880, giving an account of Giovanni Brandi, owner of se"
+    "desc": "Szent-Györgyi Albert öt órai teája a kollégáival, Szegeden."
+   },
+   {
+    "f": "Szentgyorgyi_Albert_diakjaival_1937_okt_31_Pesti_Naplo.jpg",
+    "w": 3162,
+    "h": 2256,
+    "lic": "Public domain",
+    "art": "Unknown authorUnknown author",
+    "desc": "Szent-Györgyi Albertet, a Nobel-díjas professzorukat üdvözlik a szegedi diákok. Szeged."
+   },
+   {
+    "f": "Szentgyorgyi_Albert_eurotura_1934ben_1937_okt_31_Pesti_Naplo.jpg",
+    "w": 1519,
+    "h": 878,
+    "lic": "Public domain",
+    "art": "Unknown authorUnknown author",
+    "desc": "Szent-Györgyi Albert BSA J34 típusú, 499 cm3-es, kéthengeres, felülszelepelt, V-henger-elrendezésű angol motorjával, amellyel 1934-ben európai túrán vett részt."
+   },
+   {
+    "f": "Albert_Szent-Györgyi_(plakkaat,_Bloemsingel_1,_Groningen,_The_Netherlands).jpg",
+    "w": 1707,
+    "h": 1280,
+    "lic": "CC BY-SA 4.0",
+    "art": "Writeroscar",
+    "desc": "Albert Szent-Györgyi (plakaat, Bloemsingel 1, Groningen, The Netherlands)"
+   },
+   {
+    "f": "Szent-Györgyi_Albert_Általános_Iskola_és_Gimnázium_10.jpg",
+    "w": 1563,
+    "h": 2876,
+    "lic": "CC BY-SA 4.0",
+    "art": "12akd",
+    "desc": "Szent-Györgyi Albert Általános Iskola és Gimnázium"
    }
   ]
  },
- "b1mar-1": {
-  "q": "Queen Margherita of Savoy",
+ "b2gou-1": {
+  "q": "Szeged paprika",
   "c": [
    {
-    "f": "Margherita_of_Savoy,_Queen_of_Italy.jpg",
-    "w": 673,
+    "f": "Szeged_H-START_Ao_50_55_19-37_070-2_(706_Paprika_IC)_2016-04-17.JPG",
+    "w": 4320,
+    "h": 2432,
+    "lic": "CC BY-SA 2.5 hu",
+    "art": "User:Beroesz",
+    "desc": "Máv-Start's 50 55 19-37 070-2 Ao class domestic coach in Szeged. The once first class coach was graded down to second class."
+   },
+   {
+    "f": "Kotányi_János_Paprika_malma.jpg",
+    "w": 740,
+    "h": 567,
+    "lic": "Public domain",
+    "art": "AnonymousUnknown author",
+    "desc": "Kotányi János Paprika malmának épülete Szegeden. 1881-ben kezdte működését"
+   },
+   {
+    "f": "Szeged-paprika1.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "Public domain",
+    "art": "Váradi Zsolt (talk · contribs)",
+    "desc": "Szegedi paprika (prepared for Guinness-record)"
+   },
+   {
+    "f": "Csonkastrasse,_Namensschild,_2023_Szeged.jpg",
+    "w": 1364,
+    "h": 2069,
+    "lic": "CC BY-SA 4.0",
+    "art": "Globetrotter19",
+    "desc": "Street name sign and plaque to the name giver with inscription: \"János Csonka (1852–1939), inventor of the carburetor / Ferenc Csonka (1848–1940), pioneer of pa"
+   },
+   {
+    "f": "Szeged_alsóváros_Ópusztaszer.JPG",
+    "w": 2592,
+    "h": 1944,
+    "lic": "Public domain",
+    "art": "Csanády",
+    "desc": "Originally re-built after the great flood in 1879 the building was home of a paprika farmer from the lower town of Szeged"
+   },
+   {
+    "f": "Gedenktafel_László_Benedek,_Lechnerplatz_4,_2023_Szeged.jpg",
+    "w": 1559,
+    "h": 1013,
+    "lic": "CC BY-SA 4.0",
+    "art": "Globetrotter19",
+    "desc": "László Benedek marble plaque. Created by János Hemmert Installed in 1978. Text: ~'Dr. László Benedek (1901-1977), candidate of agricultural sciences, plant bree"
+   },
+   {
+    "f": "Deák_Ferenc_Straße_17,_Fische,_Kreuz,_2023_Szeged.jpg",
+    "w": 2150,
     "h": 900,
-    "lic": "Public domain",
-    "art": "Unknown authorUnknown author",
-    "desc": "Margherita of Savoy, Queen of Italy"
+    "lic": "CC BY-SA 4.0",
+    "art": "Globetrotter19",
+    "desc": "Two storey modern building. Former? Csongrád County Agriculture Office building. - On its facade: 'Agricultural Life Pictures' by László Vígh (2000 building orn"
    },
    {
-    "f": "Margherita_of_Savoy,_Queen_of_ItalyFXD.jpg",
-    "w": 2692,
-    "h": 3600,
-    "lic": "Public domain",
-    "art": "File:Margherita of Savoy, Queen of Italy.jpg: Unknown authorUnknown author deriv",
-    "desc": "Margherita of Savoy, Queen of Italy"
+    "f": "Deák_Ferenc_Straße_17,_Baum,_Kuhglocken,_2023_Szeged.jpg",
+    "w": 1117,
+    "h": 628,
+    "lic": "CC BY-SA 4.0",
+    "art": "Globetrotter19",
+    "desc": "Two storey modern building. Former? Csongrád County Agriculture Office building. - On its facade: 'Agricultural Life Pictures' by László Vígh (2000 building orn"
    },
    {
-    "f": "Queen_of_Italy_Margherita_of_Savoy_in_Portrait.png",
-    "w": 1571,
-    "h": 2048,
+    "f": "Deák_Ferenc_Straße_17,_Hausrind,_Reh,_2023_Szeged.jpg",
+    "w": 2179,
+    "h": 917,
+    "lic": "CC BY-SA 4.0",
+    "art": "Globetrotter19",
+    "desc": "Two storey modern building. Former? Csongrád County Agriculture Office building. - On its facade: 'Agricultural Life Scenes' by László Vígh (2000 building ornam"
+   },
+   {
+    "f": "Deák_Ferenc_Straße_17,_Traubenpresse,_Getreide,_Feld,_Wein,_2023_Szeged.jpg",
+    "w": 2171,
+    "h": 1049,
+    "lic": "CC BY-SA 4.0",
+    "art": "Globetrotter19",
+    "desc": "Two storey modern building. Former? Csongrád County Agriculture Office building. - On its facade: 'Agricultural Life Scenes' by László Vígh (2000 building ornam"
+   },
+   {
+    "f": "Deák_Ferenc_Straße_17,_Brot,_Schweine,_Feld,_Sonnenblume,_2023_Szeged.jpg",
+    "w": 1977,
+    "h": 951,
+    "lic": "CC BY-SA 4.0",
+    "art": "Globetrotter19",
+    "desc": "Two storey modern building. Former? Csongrád County Agriculture Office building. - On its facade: 'Agricultural Life Pictures' by László Vígh (2000 building orn"
+   },
+   {
+    "f": "Muzej_Pick_salame_i_paprike_-_panoramio.jpg",
+    "w": 4288,
+    "h": 3216,
+    "lic": "CC BY 3.0",
+    "art": "Mister No",
+    "desc": "Muzej Pick salame i paprike. - Pick Szalámi és Szegedi Paprika Múzeum. - Szeged, Felső Tisza-Part 10"
+   }
+  ]
+ },
+ "b2gou-2": {
+  "q": "bogrács gulyás",
+  "c": [
+   {
+    "f": "Gemeinschaftsgarten_Magdolna_Straße,_Bogrács_kochen,_2025_Magdolnanegyed.jpg",
+    "w": 2182,
+    "h": 1636,
+    "lic": "CC BY-SA 4.0",
+    "art": "Globetrotter19",
+    "desc": "Grundkert Community Garden. For more than 13 years, the oldest community garden in Józsefváros has been operating, now in its fourth year on Magdolna Street. Th"
+   },
+   {
+    "f": "Bográcsgulyás2.jpg",
+    "w": 2536,
+    "h": 2432,
+    "lic": "CC BY-SA 4.0",
+    "art": "Hello world",
+    "desc": "Gulyás bográcsban tálalva"
+   }
+  ]
+ },
+ "b2bou-0": {
+  "q": "Le Miramar Marseille bouillabaisse",
+  "c": []
+ },
+ "b2bou-1": {
+  "q": "bouillabaisse served",
+  "c": [
+   {
+    "f": "Bouillabaisse_at_restaurant_Palmia_Greenport.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "JIP",
+    "desc": "A bowl of bouillabaisse served for lunch at restaurant Palmia Greenport in Kalasatama, Helsinki, Finland in August 2024."
+   },
+   {
+    "f": "Bouillabaisse_at_restaurant_Belge.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "JIP",
+    "desc": "A small bowl of bouillabaisse served as a starter at restaurant Belge in Helsinki, Finland."
+   },
+   {
+    "f": "Bouillabaisse_at_Factory_Hämeentie_in_April_2025.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "JIP",
+    "desc": "A bowl of bouillabaisse served for lunch at restaurant Factory Hämeentie in Sörnäinen, Helsinki, Finland in April 2025."
+   },
+   {
+    "f": "Bouillabaisse_at_Palmia_Greenport_in_February_2026.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "JIP",
+    "desc": "A bowl of bouillabaisse served at restaurant Palmia Greenport in Kalasatama, Helsinki, Finland in February 2026."
+   },
+   {
+    "f": "Brazilian_bouillabaisse.jpg",
+    "w": 1760,
+    "h": 1168,
+    "lic": "CC BY-SA 2.0",
+    "art": "",
+    "desc": ""
+   }
+  ]
+ },
+ "b2bou-2": {
+  "q": "Venus Vulcan painting",
+  "c": [
+   {
+    "f": "Mars_and_Venus_Surprised_by_Vulcan_-_Tintoretto.jpg",
+    "w": 8120,
+    "h": 5968,
+    "lic": "CC BY 4.0",
+    "art": "GoldenArtists",
+    "desc": "Mars and Venus Surprised by Vulcan - Tintoretto"
+   },
+   {
+    "f": "Jacopo_Tintoretto_-_Venus,_Mars,_and_Vulcan_-_WGA22664.jpg",
+    "w": 1259,
+    "h": 850,
     "lic": "Public domain",
-    "art": "Vincenzo de Stefani",
+    "art": "Jacopo Tintoretto",
     "desc": ""
    },
    {
-    "f": "Baptism_Queen_Margherita.jpg",
-    "w": 990,
-    "h": 1419,
+    "f": "Jacopo_Tintoretto_035.jpg",
+    "w": 2048,
+    "h": 1409,
     "lic": "Public domain",
-    "art": "Giovanni Battista Massa",
-    "desc": "Baptism of Margherita of Savoy"
+    "art": "Jacopo Tintoretto",
+    "desc": ""
    },
    {
-    "f": "Margherita_of_Savoy,_Queen_of_Italy.png",
-    "w": 562,
-    "h": 1024,
+    "f": "Boucher_Venus_and_Vulcan.jpg",
+    "w": 2000,
+    "h": 4082,
     "lic": "Public domain",
-    "art": "Unknown authorUnknown author",
-    "desc": "Margherita of Savoy, Queen of Italy"
+    "art": "François Boucher",
+    "desc": "Venus and Vulcan"
    },
    {
-    "f": "Margherita_of_Savoy_print.jpg",
-    "w": 1000,
-    "h": 1550,
+    "f": "Venus,_Vulcan_and_Cupid.jpg",
+    "w": 1200,
+    "h": 693,
     "lic": "Public domain",
-    "art": "Engraved by Alberto Maso Gilli.",
-    "desc": "Margherita of Savoy (1851-1926) became queen of Italy when her husband, Umberto I, succeeded to the throne in 1878. The Italian public held the queen in high re"
+    "art": "William Etty",
+    "desc": "Etty, William; Venus, Vulcan and Cupid"
    },
    {
-    "f": "Queen_Margherita_of_Italy_(1903).jpg",
-    "w": 1400,
-    "h": 1712,
+    "f": "JACOPO-TINTORETTO-JACOPO-ROBUSTI_VULKAN-UEBERRASCHT-VENUS-UND-MARS_CC-BY-SA_BSTGS_9257.jpg",
+    "w": 3000,
+    "h": 2034,
     "lic": "Public domain",
-    "art": "Unknown authorUnknown author",
-    "desc": "In 1903, Margherita of Savoy was Dowager Queen of Italy. From Tacoma Times, Vol. 1, No. 3, Wednesday, December 23, 1903, page 3."
+    "art": "Jacopo Tintoretto",
+    "desc": "Vulkan überrascht Venus und Mars, um 1555"
    },
    {
-    "f": "Margherita_of_Savoy_(Margherita_Maria_Teresa_Giovanna;_20_November_1851_–_4_January_1926).jpg",
-    "w": 1536,
-    "h": 2048,
-    "lic": "CC BY-SA 3.0",
-    "art": "পৰশমণি বড়া",
-    "desc": "It is a portrait of Margherita Maria Teresa Giovanna. She was the queen consort of the kingdom of Italy during the reign (1878–1900) of her husband, Umberto I. "
-   },
-   {
-    "f": "Inkstand_of_Queen_Margherita_of_Italy_-_Calamaio_della_Regina_Margherita_d'Italia_-_encrier_de_la_reine_Margherita_d'Italie.png",
-    "w": 2278,
-    "h": 1498,
-    "lic": "CC0",
-    "art": "Ledingstöd",
-    "desc": "Marble and gilded bronze inkstand of Margherita of Savoy, Queen of Italy from 1878 to 1900."
-   },
-   {
-    "f": "Margherita_of_Savoy_-_Queen_of_Italy.jpg",
-    "w": 647,
-    "h": 1023,
+    "f": "Vulkan_überrascht_Venus_und_Mars.JPG",
+    "w": 1225,
+    "h": 809,
     "lic": "Public domain",
-    "art": "Michele Gordigiani",
-    "desc": "Portrait of Margherita of Savoy (1851-1926), wife of Umberto I of Italy (1844-1900)"
+    "art": "Jacopo Tintoretto",
+    "desc": ""
    },
    {
-    "f": "Margherita_of_Savoy_(PP-73-4-005).jpg",
-    "w": 636,
-    "h": 962,
+    "f": "Jacopo_Tintoretto_-_Venus,_Mars,_and_Vulcan_(detail)_-_WGA22666.jpg",
+    "w": 1034,
+    "h": 800,
     "lic": "Public domain",
-    "art": "Fratelli D'Alessandri",
-    "desc": "Margherita of Savoy. Photograph by Fratelli D'Alessandri."
+    "art": "Jacopo Tintoretto",
+    "desc": ""
    },
    {
-    "f": "Queen_Margherita_of_Italy_-_standing_full_length_portrait.jpg",
-    "w": 1872,
-    "h": 2892,
+    "f": "Jacopo_Tintoretto_-_Venus,_Mars,_and_Vulcan_(detail)_-_WGA22665.jpg",
+    "w": 894,
+    "h": 882,
     "lic": "Public domain",
-    "art": "Unknown photographer",
-    "desc": "Queen Margherita of Italy"
+    "art": "Jacopo Tintoretto",
+    "desc": "detail"
+   },
+   {
+    "f": "Venus_and_Vulcan_(Cornelis_Cornelisz._van_Harlem)_-_Nationalmuseum_-_23770.tif",
+    "w": 3500,
+    "h": 3024,
+    "lic": "Public domain",
+    "art": "Cornelis van Haarlem",
+    "desc": "Venus and Vulcan"
+   },
+   {
+    "f": "Sebastiano_Ricci_-_Venus_in_the_forge_of_Vulcan.jpg",
+    "w": 2000,
+    "h": 1426,
+    "lic": "Public domain",
+    "art": "Sebastiano Ricci",
+    "desc": ""
+   },
+   {
+    "f": "Andrea_Locatelli_-_Venus_and_Vulcan.jpg",
+    "w": 1582,
+    "h": 978,
+    "lic": "Public domain",
+    "art": "Andrea Locatelli",
+    "desc": "Venus and Vulcan"
    }
   ]
  },
- "b1mar-2": {
-  "q": "Neapolitan pizza dough hand",
+ "b2pie-0": {
+  "q": "Great Pierogi Race Pittsburgh",
+  "c": [
+   {
+    "f": "Great_Pittsburgh_Pierogy_Race_of_9_May_2010.jpg",
+    "w": 3872,
+    "h": 2592,
+    "lic": "CC BY-SA 2.0",
+    "art": "Christopher Amrich",
+    "desc": "Sauerkraut Saul (red hat) leads the mascot race, followed by Cheese Chester (yellow hat), Oliver Onion (purple hat), and Jalapeño Hannah (green hat)"
+   },
+   {
+    "f": "Great_Pittsburgh_Pierogy_racers_waving_to_crowd.jpg",
+    "w": 3872,
+    "h": 2592,
+    "lic": "CC BY-SA 2.0",
+    "art": "Christopher Amrich",
+    "desc": "Jalapeño Hannah (green hat) and Sauerkraut Saul (red hat) walk as Cheese Chester (yellow hat) and Oliver Onion (purple hat) wave at the crowd"
+   },
+   {
+    "f": "Pierogie_race_august_2006.jpg",
+    "w": 1304,
+    "h": 1108,
+    "lic": "CC BY-SA 3.0",
+    "art": "malo",
+    "desc": "A pierogie race taking place between innings at PNC Park."
+   }
+  ]
+ },
+ "b2pie-1": {
+  "q": "Saint Hyacinth pierogi",
   "c": []
  },
- "b1mar-3": {
-  "q": "pizzaiolo Naples oven",
+ "b2pie-2": {
+  "q": "Wigilia table Poland",
+  "c": [
+   {
+    "f": "Malczewski_wigilia_na_syberii.jpg",
+    "w": 4000,
+    "h": 2486,
+    "lic": "Public domain",
+    "art": "Jacek Malczewski",
+    "desc": ""
+   },
+   {
+    "f": "Wigilia_potrawy_554.jpg",
+    "w": 1319,
+    "h": 996,
+    "lic": "CC BY-SA 3.0",
+    "art": "Przykuta",
+    "desc": "Traditional setting of the Christmas Eve table in Poland"
+   },
+   {
+    "f": "Stol_wigilijny.JPG",
+    "w": 2688,
+    "h": 1866,
+    "lic": "Public domain",
+    "art": "Diabetes",
+    "desc": "Stół wigilijny (wigilia Bożego Narodzenia)"
+   }
+  ]
+ },
+ "b2mou-0": {
+  "q": "Nikolaos Tselementes",
   "c": []
+ },
+ "b2mou-1": {
+  "q": "Turkish musakka",
+  "c": [
+   {
+    "f": "Musakka_ve_pilav.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 4.0",
+    "art": "E4024",
+    "desc": "\"Patlıcan musakka\" (eggplant musakka) and \"pilav\" from Turkey. In the Turkish cuisine there are several \"musakka\" dishes, with patlıcan (eggplant) or other vegg"
+   },
+   {
+    "f": "Musakka_and_pilav.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 4.0",
+    "art": "E4024",
+    "desc": "Musakka and pilav from Turkey."
+   },
+   {
+    "f": "Musakka_1.jpg",
+    "w": 1456,
+    "h": 1456,
+    "lic": "CC BY-SA 4.0",
+    "art": "E4024",
+    "desc": "Musakka and pilav from Turkey."
+   },
+   {
+    "f": "Patatesli_patlıcan_oturtma.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 4.0",
+    "art": "E4024",
+    "desc": "Patatesli patlıcan oturtma, from the Turkish cuisine. \"Oturrtma\" can be considered as a \"pure Turkish\" synonym for \"musakka\" in Turkey but is used not only for "
+   },
+   {
+    "f": "Patatesli_musakka.jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC BY-SA 4.0",
+    "art": "E4024",
+    "desc": "Patatesli musakka is a sort of \"musakka\" (or \"patlıcan musakka\") in the Turkish cuisine, made with eggplants, potatoes and minced meat"
+   },
+   {
+    "f": "Patates-patlıcan_oturtma.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 4.0",
+    "art": "E4024",
+    "desc": "A plate of patatesli patlıcan oturtma (musakka of potatoes and eggplants, but no ground meat), Turkey."
+   },
+   {
+    "f": "Patates-patlıcan_oturtma_(without_meat).jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 4.0",
+    "art": "E4024",
+    "desc": "\"Patates-patlıcan oturtma\" (without meat, kind of a musakka version we tried). Result: Excellent!"
+   },
+   {
+    "f": "Patlıcan_dish.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 4.0",
+    "art": "E4024",
+    "desc": "The intention was to prepare an alternative to musakka or oturtma, but this dish with eggplants, potatoes, tomatoes, onions and small pieces of veal (not ground"
+   }
+  ]
+ },
+ "b2mou-2": {
+  "q": "Egyptian moussaka",
+  "c": []
+ },
+ "b2mou-3": {
+  "q": "potato moussaka",
+  "c": [
+   {
+    "f": "Eggplant_Potato_Moussaka_(43128264982).jpg",
+    "w": 4752,
+    "h": 3168,
+    "lic": "CC BY 2.0",
+    "art": "Joey Doll",
+    "desc": "Eggplant Potato Moussaka"
+   },
+   {
+    "f": "Eggplant_Potato_Moussaka_(140489889).jpeg",
+    "w": 2048,
+    "h": 1365,
+    "lic": "CC BY 3.0",
+    "art": "J Doll",
+    "desc": "500px provided description: Eggplant Potato Moussaka [#Food ,#veganomnom]"
+   },
+   {
+    "f": "Eggplant_Potato_Moussaka_(140489869).jpeg",
+    "w": 2048,
+    "h": 1365,
+    "lic": "CC BY 3.0",
+    "art": "J Doll",
+    "desc": "500px provided description: Eggplant Potato Moussaka [#Food ,#veganomnom]"
+   },
+   {
+    "f": "Eggplant_Potato_Moussaka_(43128259612).jpg",
+    "w": 4752,
+    "h": 3168,
+    "lic": "CC BY 2.0",
+    "art": "Joey Doll",
+    "desc": "Eggplant Potato Moussaka"
+   },
+   {
+    "f": "Eggplant_Potato_Moussaka_(41367622210).jpg",
+    "w": 4752,
+    "h": 3168,
+    "lic": "CC BY 2.0",
+    "art": "Joey Doll",
+    "desc": "Eggplant Potato Moussaka"
+   },
+   {
+    "f": "Мусака_од_компири.jpg",
+    "w": 4370,
+    "h": 6367,
+    "lic": "CC BY-SA 4.0",
+    "art": "Original: Cuklev",
+    "desc": "A traditional Macedonian potato-based moussaka"
+   },
+   {
+    "f": "Moussaka_with_potatoes.jpg",
+    "w": 2304,
+    "h": 1728,
+    "lic": "Public domain",
+    "art": "Bomac (talk)",
+    "desc": "Musaka"
+   },
+   {
+    "f": "Moussaka_-_Brunswick_Centre_-_London_2026-06-04.jpg",
+    "w": 2235,
+    "h": 2018,
+    "lic": "CC BY-SA 4.0",
+    "art": "Haydn Blackey",
+    "desc": "Drew loved his Moussaka with its layers of minced beef, sliced potatoes, courgettes, and aubergines, topped with a rich, creamy béchamel sauce and baked in a cl"
+   },
+   {
+    "f": "Мусака_од_компири_(cropped).jpg",
+    "w": 3806,
+    "h": 4147,
+    "lic": "CC BY-SA 4.0",
+    "art": "Cuklev (original image) ; cropped by Off-shell",
+    "desc": "Potato moussaka"
+   },
+   {
+    "f": "MussakasMeMelitsanesKePatates01.JPG",
+    "w": 1400,
+    "h": 933,
+    "lic": "CC BY-SA 2.5",
+    "art": "Robert Kindermann aka RobertK",
+    "desc": "Moussaka with aubergine and potatoes"
+   },
+   {
+    "f": "Мусака_со_компири_и_месо.jpg",
+    "w": 2543,
+    "h": 1772,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sentimentalna",
+    "desc": "Moussaka with potatoes and meat"
+   },
+   {
+    "f": "Potato_and_eggplant_mousssaka_with_loads_of_bechamel_(21226764046).jpg",
+    "w": 960,
+    "h": 720,
+    "lic": "CC0",
+    "art": "terri_bateman",
+    "desc": "Potato and eggplant mousssaka with loads of bechamel"
+   }
+  ]
  }
 }
