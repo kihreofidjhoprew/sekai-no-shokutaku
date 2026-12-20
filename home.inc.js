@@ -4,12 +4,13 @@ const GM={};for(const g of GEN)GM[g[0]]=D.filter(d=>(d.g||[]).includes(g[0])).ma
 window.GENRE=k=>GEN.find(g=>g[0]===k)[1];window.inGen=(d,k)=>GM[k].includes(d.id);
 const RIMG={asia:'tomyum',mideast:'falafel',centralasia:'plov',europe:'margherita',africa:'tagine',namerica:'clamchowder',camerica:'tacos',samerica:'asado',oceania:'kokoda'};
 const toList=()=>document.getElementById('list').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+{const T=__TALES__;const i=Math.floor((Date.now()+9*3600e3)/864e5);const L=T.length,a=T[i%L],o=[1,2,3].map(k=>T[(i+k*37)%L]);const e=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));const el=document.getElementById('tl');if(el&&L)el.innerHTML=`<a class="tl-main" href="${a.u}#${a.a}"><div class="tl-img"><img src="${a.im}" alt="${e(a.t)}" width="640" height="400"></div><div class="tl-body"><span class="tl-lab">今日の小話</span><span class="tl-dish">${e(a.n)}(${e(a.c)})</span><h3>${e(a.t)}</h3><p>${e(a.p)}</p><em>続きを読む →</em></div></a><div class="tl-more"><b>ほかの小話も読む</b>${o.map(x=>`<a href="${x.u}#${x.a}"><span>${e(x.n)}</span>${e(x.t)}</a>`).join('')}</div>`}
 const img=(d,w)=>`<img src="img/${d.id}.jpg" alt="${d.n}の写真" loading="lazy" width="${w}" height="${w}">`;
 const mini=d=>`<a class="hc" href="dishes/${d.id}.html" data-id="${d.id}"><div class="hp">${img(d,400)}<span class="rg">${REG[d.r][0]}</span></div><h3>${d.n}</h3><div class="meta"><span>${fl(d)}${d.c}</span><span>${d.tm}</span></div></a>`;
 let seed=Math.floor(Date.now()/864e5);
 const RK0=[...D].sort((a,b)=>(b.ad||'').localeCompare(a.ad||'')||0);
 const rp=(rk)=>{const by=Object.fromEntries(D.map(d=>[d.id,d]));const seen=new Set();const L=[];for(const r of rk){const d=by[r.id];if(d&&!seen.has(d.id)){seen.add(d.id);L.push([d,r.n])}if(L.length>=5)break}for(const d of RK0){if(L.length>=5)break;if(!seen.has(d.id)){seen.add(d.id);L.push([d,0])}}
-document.getElementById('pk').innerHTML=L.map(([d,n],i)=>`<a class="hc big" href="dishes/${d.id}.html" data-id="${d.id}"><div class="hp">${img(d,600)}<span class="rkn rn${i+1}">${i+1}</span><span class="rg">${REG[d.r][0]}</span></div><h3>${d.n}</h3><div class="meta"><span>${fl(d)}${d.c}</span><span class="chili">${spice(d.s)}</span>${n?`<span class="pvn">${n.toLocaleString('ja-JP')} PV</span>`:''}</div><p>${d.d}</p></a>`).join('')};
+document.getElementById('pk').innerHTML=L.map(([d,n],i)=>`<a class="hc big" href="dishes/${d.id}.html" data-id="${d.id}"><div class="hp">${img(d,600)}<span class="rkn rn${i+1}">${i+1}</span><span class="rg">${REG[d.r][0]}</span></div><h3>${d.n}</h3><div class="meta"><span>${fl(d)}${d.c}</span><span class="chili">${spice(d.s)}</span>${n?`<span class="pvn">${n.toLocaleString('ja-JP')} PV</span>`:''}</div><p>${d.k||d.d}</p></a>`).join('')};
 rp([]);fetch('/rank.php?n=5',{cache:'no-store'}).then(r=>r.ok?r.json():[]).then(j=>{if(Array.isArray(j)&&j.length)rp(j)}).catch(()=>{});
 document.getElementById('gn').innerHTML=GEN.map(([k,l,p])=>`<button type="button" class="gt" data-g="${k}"><img src="img/${p}.jpg" alt="" loading="lazy" width="300" height="300"><span><b>${l}</b><small>${GM[k].length}皿</small></span></button>`).join('');
 document.getElementById('ar6').innerHTML=Object.entries(REG).map(([k,v])=>{const ds=D.filter(d=>d.r===k),cs=[...new Set(ds.flatMap(d=>(FLG[d.id]||[]).map(x=>x[1])))];return`<button type="button" class="rc" data-r="${k}"><div class="rp"><img src="img/${RIMG[k]}.jpg" alt="" loading="lazy" width="500" height="500"><b>${v[0]}</b></div><div class="rt"><span>${cs.length}か国・${ds.length}皿</span><small>${cs.slice(0,5).join('、')}${cs.length>5?' ほか':''}</small></div></button>`}).join('');
@@ -18,7 +19,7 @@ const hot=[...D].sort((a,b)=>b.s-a.s||D.indexOf(a)-D.indexOf(b)).slice(0,5);
 document.getElementById('rkHot').innerHTML=hot.map((d,i)=>row(d,i,d=>`<span class="chili">${spice(d.s)}${tox(d)}</span>`)).join('');
 const q=D.filter(d=>d.tm==='約30分').slice(0,5);
 document.getElementById('rkQuick').innerHTML=q.map((d,i)=>row(d,i,d=>d.tm)).join('');
-document.getElementById('nw').innerHTML=[...D].sort((x,y)=>(y.no||0)-(x.no||0)).slice(0,6).map(d=>`<a class="nc" href="dishes/${d.id}.html" data-id="${d.id}">${img(d,240)}<span><span class="rg2">${REG[d.r][0]}・${d.c}</span><b>${d.n}</b><small>${d.d}</small></span></a>`).join('');
+document.getElementById('nw').innerHTML=[...D].sort((x,y)=>(y.no||0)-(x.no||0)).slice(0,6).map(d=>`<a class="nc" href="dishes/${d.id}.html" data-id="${d.id}">${img(d,240)}<span><span class="rg2">${REG[d.r][0]}・${d.c}</span><b>${d.n}</b><small>${d.k||d.d}</small></span></a>`).join('');
 document.querySelector('main').addEventListener('click',e=>{
   const g=e.target.closest('.gt');if(g){SEL={t:'g',v:g.dataset.g};query='';qi.value='';renderTabs();render();toList();return}
   const r=e.target.closest('.rc');if(r){SEL={t:'r',v:r.dataset.r};OPN.add(r.dataset.r);query='';qi.value='';renderTabs();render();toList()}
@@ -73,7 +74,7 @@ const show=c=>{const ct=CT[c];if(!ct)return;
   wcard.className='wcard';
   wcard.innerHTML=`${FD[c]?`<img class="wcf" src="${FD[c]}" alt="${ct.n}の国旗">`:''}<div class="wcn"><b>${ct.n}</b>${ln&&ln!==ct.n?`<span dir="auto">${esc(ln)}</span>`:''}</div><button type="button" class="wx" aria-label="選択を解除">×</button>`;
   wlist.hidden=false;
-  wlist.innerHTML=`<div class="wlh"><b>${ct.n}の料理</b><small>${ct.ds.length}皿</small></div><div class="wls">${ct.ds.map(d=>`<a class="wpi" href="dishes/${d.id}.html"><img src="img/${d.id}.jpg" alt="" loading="lazy" width="112" height="112"><span><b>${d.n}</b><small>${d.d}</small><em><span class="chili">${spice(d.s)}</span>${d.tm}</em></span></a>`).join('')}</div>`;
+  wlist.innerHTML=`<div class="wlh"><b>${ct.n}の料理</b><small>${ct.ds.length}皿</small></div><div class="wls">${ct.ds.map(d=>`<a class="wpi" href="dishes/${d.id}.html"><img src="img/${d.id}.jpg" alt="" loading="lazy" width="112" height="112"><span><b>${d.n}</b><small>${d.k||d.d}</small><em><span class="chili">${spice(d.s)}</span>${d.tm}</em></span></a>`).join('')}</div>`;
   wlist.querySelector('.wls').scrollTop=0;
   wcard.querySelector('.wx').onclick=empty;
   if(matchMedia('(max-width:900px)').matches)wcard.scrollIntoView({behavior:'smooth',block:'nearest'})};

@@ -29,6 +29,8 @@ const licUrl=l=>{const m=/^CC (BY(?:-SA)?) ([\d.]+)/i.exec(l||'');if(m)return`ht
 const licH=l=>licUrl(l)?`<a href="${licUrl(l)}">${esc(l)}</a>`:esc(l);
 const fileUrl=f=>`https://commons.wikimedia.org/wiki/File:${encodeURIComponent(f)}`;
 const INL=fs.existsSync(path.join(__dirname,'inl.json'))?JSON.parse(fs.readFileSync(path.join(__dirname,'inl.json'),'utf8')):{};
+const hookOf=d=>{if(!d.x)return d.d;const ss=d.x.match(/[^。！？]+[。！？]/g)||[d.x];let t=ss[0];if(t.length<28&&ss[1])t+=ss[1];return t};
+D.forEach(d=>{d.k=hookOf(d)});
 const bgP=t=>{const m=t.match(/^## (.+)\n([\s\S]*)$/);return m?`<h3 class="tt">${esc(m[1])}</h3><p>${esc(m[2])}</p>`:`<p>${esc(t)}</p>`};
 const inlFig=(id,k,pre)=>{const x=INL[id+'-'+k];if(!x||!HAS('inl',id+'-'+k+'.jpg'))return'';return`<figure class="inl"><img src="${DU('inl/'+id+'-'+k+'.jpg')}" alt="${esc(x.cap)}" width="960" height="540" loading="lazy"><figcaption>${esc(x.cap)}</figcaption></figure>`};
 const GL=JSON.parse(fs.readFileSync(path.join(__dirname,'glossary.json'),'utf8'));
@@ -132,7 +134,7 @@ ${jsonld(crumbs)}
 <ul class="facts"><li>${esc(d.sv)}</li><li>調理 ${esc(d.tm)}</li>${d.s||d.p?`<li class="chili">${spice(d.s)}${tox(d)}</li>`:''}<li class="pv" id="pv" data-id="${d.id}" hidden></li></ul>
 </div>
 </div>
-<section class="hist"><h2>${esc(d.n)}の歴史と背景</h2><div class="story">${H[d.id]&&HAS('hist',d.id+'.jpg')?`<figure><img src="${DU('hist/'+d.id+'.jpg')}" alt="${esc(H[d.id].cap)}" width="960" height="540" loading="lazy"><figcaption>${esc(H[d.id].cap)}</figcaption></figure>`:''}<div class="tale">${d.bg.split(/\n\n/).map((t,k)=>{const m=t.match(/^## (.+)\n([\s\S]*)$/);return m?`<h3 class="tt">${esc(m[1])}</h3>${inlFig(d.id,k+1,'../')}<p>${esc(m[2])}</p>`:bgP(t)+inlFig(d.id,k+1,'../')}).join('')}</div></div></section>
+<section class="hist"><h2>${esc(d.n)}の歴史と背景</h2><div class="story">${H[d.id]&&HAS('hist',d.id+'.jpg')?`<figure><img src="${DU('hist/'+d.id+'.jpg')}" alt="${esc(H[d.id].cap)}" width="960" height="540" loading="lazy"><figcaption>${esc(H[d.id].cap)}</figcaption></figure>`:''}<div class="tale">${d.bg.split(/\n\n/).map((t,k)=>{const m=t.match(/^## (.+)\n([\s\S]*)$/);return m?`<h3 class="tt" id="t${k+1}">${esc(m[1])}</h3>${inlFig(d.id,k+1,'../')}<p>${esc(m[2])}</p>`:bgP(t)+inlFig(d.id,k+1,'../')}).join('')}</div></div></section>
 ${d.p&&d.pw?`<aside class="toxw" role="note"><b>☠️ 毒に注意</b><p>${esc(d.pw)}</p></aside>`:''}
 <div class="cols">
 <section><h2>材料(${esc(d.sv)})</h2><table class="ing">${ingRows}</table></section>
@@ -174,7 +176,7 @@ document.querySelectorAll('.sh-ig').forEach(b=>b.addEventListener('click',async 
 let s=fs.readFileSync(path.join(__dirname,'index.src.html'),'utf8');
 const R=(a,b)=>{if(!s.includes(a))throw new Error('missing: '+a.slice(0,60));s=s.replace(a,b)};
 {const J=o=>JSON.stringify(o).replace(/</g,'\\u003c');
- const keys=['id','n','c','r','s','d','i','b','t','v','vc','sb','g','ad','no','p'];
+ const keys=['id','n','c','r','s','d','k','i','b','t','v','vc','sb','g','ad','no','p'];
  const rc=Object.fromEntries(D.map(d=>[d.id,{sv:d.sv,tm:d.tm,ing:d.ing,h:d.h}]));
  const n0=s.length;
  s=s.replace(/const RC=\{[\s\S]*?\};\n/,()=>'const RC='+J(rc)+';\n');
@@ -202,10 +204,10 @@ ${BASE?`<meta property="og:url" content="${abs('')}">
 <meta name="twitter:card" content="summary_large_image">
 ${jsonld(site)}
 ${jsonld(itemList)}`);
-const cardTpl=d=>`<a class="card" href="dishes/${d.id}.html" data-id="${d.id}"><div class="pic"><img src="img/${d.id}.jpg" alt="${esc(d.n)}の写真" loading="lazy" width="600" height="600"></div><h3>${esc(d.n)}</h3><div class="meta"><span>${flagH(d.id,"")}${esc(d.c)}</span><span class="chili">${spice(d.s)}${tox(d)}</span></div><div class="meta"><span>調理 ${esc(d.tm)}</span></div><p>${esc(d.d)}</p></a>`;
+const cardTpl=d=>`<a class="card" href="dishes/${d.id}.html" data-id="${d.id}"><div class="pic"><img src="img/${d.id}.jpg" alt="${esc(d.n)}の写真" loading="lazy" width="600" height="600"></div><h3>${esc(d.n)}</h3><div class="meta"><span>${flagH(d.id,"")}${esc(d.c)}</span><span class="chili">${spice(d.s)}${tox(d)}</span></div><div class="meta"><span>調理 ${esc(d.tm)}</span></div><p>${esc(d.k)}</p></a>`;
 R('<div class="grid" id="grid"></div>',`<div class="grid" id="grid">${D.map(cardTpl).join('')}</div>`);
 R('`<button class="card" type="button" data-id="${d.id}">','`<a class="card" href="dishes/${d.id}.html" data-id="${d.id}">');
-R('<p>${d.d}</p></button>`','<p>${d.d}</p></a>`');
+R('<p>${d.d}</p></button>`','<p>${d.k||d.d}</p></a>`');
 R("grid.addEventListener('click',e=>{const b=e.target.closest('.card');if(b)open(b.dataset.id)});","");
 R('<button class="ghost" id="dNext" type="button">次の皿 →</button></div>','<button class="ghost" id="dNext" type="button">次の皿 →</button><a class="ghost" id="dPage" href="#" style="display:inline-flex;align-items:center;text-decoration:none">この料理のページ・シェア</a></div>');
 R("$('dTime').textContent=","$('dPage').href='dishes/'+d.id+'.html';$('dTime').textContent=");
@@ -373,11 +375,14 @@ R("tabs.addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)retu
 R('.steps{',fs.readFileSync(path.join(__dirname,'nav.inc.css'),'utf8')+'.steps{');
 }
 
-R('<section class="band after-hero" id="list">',fs.readFileSync(path.join(__dirname,'home.inc.html'),'utf8')+'<section class="band" id="list">');
+const TALES=[];for(const d of D){if(!d.bg.startsWith('## '))continue;d.bg.split(/\n\n/).forEach((t,k)=>{if(k===0)return;const m=t.match(/^## (.+)\n([\s\S]*)$/);if(!m)return;const ss=m[2].match(/[^。！？]+[。！？]/g)||[m[2]];let p='';for(const x of ss){p+=x;if(p.length>=90)break}const im=INL[d.id+'-'+(k+1)]&&HAS('inl',d.id+'-'+(k+1)+'.jpg');TALES.push({id:d.id,n:d.n,c:d.c,t:m[1],p,a:'t'+(k+1),im:im?'img/inl/'+d.id+'-'+(k+1)+'.jpg':'img/'+d.id+'.jpg',u:'dishes/'+d.id+'.html'})})}
+const taleDay=Math.floor((Date.now()+9*3600e3)/864e5);
+const taleHTML=(T,i)=>{const L=T.length,a=T[i%L],o=[1,2,3].map(j=>T[(i+j*37)%L]);return`<a class="tl-main" href="${a.u}#${a.a}"><div class="tl-img"><img src="${a.im}" alt="${esc(a.t)}" width="640" height="400" loading="lazy"></div><div class="tl-body"><span class="tl-lab">今日の小話</span><span class="tl-dish">${esc(a.n)}(${esc(a.c)})</span><h3>${esc(a.t)}</h3><p>${esc(a.p)}</p><em>続きを読む →</em></div></a><div class="tl-more"><b>ほかの小話も読む</b>${o.map(x=>`<a href="${x.u}#${x.a}"><span>${esc(x.n)}</span>${esc(x.t)}</a>`).join('')}</div>`};
+R('<section class="band after-hero" id="list">',fs.readFileSync(path.join(__dirname,'home.inc.html'),'utf8').replace('<!--TALE-->',()=>taleHTML(TALES,taleDay))+'<section class="band" id="list">');
 R('    <p class="slcap" id="slcap"></p>','    <div class="kw" id="kw"><span>人気の食材</span>'+['ココナッツミルク','ライム','ヨーグルト','ひよこ豆','羊肉','クミン','パクチー','チーズ'].map(w=>`<button type="button">${w}</button>`).join('')+'</div>\n    <p class="slcap" id="slcap"></p>');
 R('<div class="links"><a href="#list">料理一覧</a><a href="glossary.html">食材・スパイス辞典</a><a href="#today">今日の一皿</a></div>','<div class="links"><a href="#area">地域</a><a href="#genre">ジャンル</a><a href="#pick">ランキング</a><a href="#list">料理一覧</a><a href="glossary.html">食材・スパイス辞典</a></div>');
 R('.steps{',fs.readFileSync(path.join(__dirname,'home.inc.css'),'utf8')+'.steps{');
-R('renderTabs();render();renderToday();',fs.readFileSync(path.join(__dirname,'home.inc.js'),'utf8').replace('__WM__',()=>fs.readFileSync(path.join(__dirname,'worldmap.json'),'utf8')).replace('__EN__',()=>fs.readFileSync(path.join(__dirname,'endonyms.json'),'utf8'))+'\nrenderTabs();render();renderToday();');
+R('renderTabs();render();renderToday();',fs.readFileSync(path.join(__dirname,'home.inc.js'),'utf8').replace('__TALES__',()=>JSON.stringify(TALES).replace(/</g,'\\u003c')).replace('__WM__',()=>fs.readFileSync(path.join(__dirname,'worldmap.json'),'utf8')).replace('__EN__',()=>fs.readFileSync(path.join(__dirname,'endonyms.json'),'utf8'))+'\nrenderTabs();render();renderToday();');
 R("$('tdOpen').onclick=()=>open(td.id);","$('tdOpen').onclick=()=>{location.href='dishes/'+td.id+'.html'};");
 {const a="grid.innerHTML=L.length?L.map(",b="別の言葉で探してみてください。</div>`;";
 if(!s.includes(a)||!s.includes(b))throw new Error('list render not found');
