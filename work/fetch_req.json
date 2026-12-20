@@ -1,89 +1,5 @@
 [
  {
-  "f": "Khoresht-e_fesenjan.jpg",
-  "out": "img/inl/fesenjan-1.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Persepolis_24.11.2009_11-18-45.jpg",
-  "out": "img/inl/fesenjan-2.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Gilan_-_Tutkabon_-_Sendes_-_Rice_field_-_panoramio.jpg",
-  "out": "img/inl/fesenjan-3.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Yalda_2021_-_Palladium_Mall_2.jpg",
-  "out": "img/inl/fesenjan-4.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "2018-02-03_Chicken_Piri-Piri,_Albufeira.JPG",
-  "out": "img/inl/frangopiri-1.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "02-07-2017_African_Birds_Eye_Chili_or_Piri_piri,_(Capsicum_frutescens_cultivars),_Albufeira.JPG",
-  "out": "img/inl/frangopiri-2.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Briggate_Nando's,_Leeds_Feb24.jpg",
-  "out": "img/inl/frangopiri-3.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Maputo_Seaside_View.jpg",
-  "out": "img/inl/frangopiri-4.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Costa_Rican_Gallo_Pinto.jpg",
-  "out": "img/inl/gallopinto-1.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Lizano_sauce.jpg",
-  "out": "img/inl/gallopinto-2.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Gallo_Pinto.jpg",
-  "out": "img/inl/gallopinto-3.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Secretary_Blinken_Makes_Gallo_Pinto_(51224860866).jpg",
-  "out": "img/inl/gallopinto-4.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
   "f": "Gazpacho_andaluz.jpg",
   "out": "img/inl/gazpacho-1.jpg",
   "mode": "wide",
@@ -102,39 +18,11 @@
   "out": "img/inl/gazpacho-3.jpg",
   "mode": "wide",
   "fx": 0.5,
-  "fy": 0.2
+  "fy": 0.45
  },
  {
   "f": "Salmorejo_served_in_Seville,_Spain.png",
   "out": "img/inl/gazpacho-4.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Kazbegi,_Khinkali,_Georgia.jpg",
-  "out": "img/inl/khinkali-1.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Pasanauri,_Georgia_-_panoramio.jpg",
-  "out": "img/inl/khinkali-2.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Khinkali,_Restaurant_Aragvi.jpg",
-  "out": "img/inl/khinkali-3.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Georgians_at_a_feast,_by_Castelli.jpg",
-  "out": "img/inl/khinkali-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
