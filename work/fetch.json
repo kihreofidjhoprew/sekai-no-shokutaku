@@ -1,26 +1,110 @@
 [
  {
-  "out": "img/inl/gazpacho-1.jpg",
-  "f": "Gazpacho_andaluz.jpg",
+  "out": "img/soupjoumou.jpg",
+  "f": "Soup_joumou.jpg",
   "lic": "CC BY-SA 4.0",
-  "art": "Juan Emilio Prades Bel"
+  "art": "Lëa-Kim Châteauneuf"
  },
  {
-  "out": "img/inl/gazpacho-2.jpg",
-  "f": "Don_Quixote_and_Sancho_Panza,_Brussels.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Yair Haklai"
- },
- {
-  "out": "img/inl/gazpacho-3.jpg",
-  "f": "Eugénie_de_Montijo,_Kejsarinna_av_Frankrike.jpg",
+  "out": "img/hist/soupjoumou.jpg",
+  "f": "Jean_Jacques_Dessalines.jpg",
   "lic": "Public domain",
-  "art": "Sergey Lvovich Levitsky"
+  "art": "Louis Rigaud"
  },
  {
-  "out": "img/inl/gazpacho-4.jpg",
-  "f": "Salmorejo_served_in_Seville,_Spain.png",
+  "out": "img/inl/soupjoumou-1.jpg",
+  "f": "Turban_squash.JPG",
+  "lic": "CC BY-SA 3.0",
+  "art": ""
+ },
+ {
+  "out": "img/inl/soupjoumou-2.jpg",
+  "f": "Soup_Joumou.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Aliceba"
+ },
+ {
+  "out": "img/inl/soupjoumou-3.jpg",
+  "f": "Jean-Jacques_Dessalines_statue.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "Rémi Kaupp"
+ },
+ {
+  "out": "img/inl/soupjoumou-4.jpg",
+  "f": "The_Citadelle_Laferrière,_Haiti_(7761638618).jpg",
+  "lic": "CC BY 2.0",
+  "art": "Alex Proimos from Sydney, Australia"
+ },
+ {
+  "out": "img/cotechino.jpg",
+  "f": "Cotechino-Servito-Polenta-Lenticchie.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "J.P.Lon"
+ },
+ {
+  "out": "img/hist/cotechino.jpg",
+  "f": "MO-Modena-1918-le-tre-specialità.jpg",
+  "lic": "Public domain",
+  "art": "Unknown authorUnknown author"
+ },
+ {
+  "out": "img/inl/cotechino-1.jpg",
+  "f": "Mirandola_-_Municipio.jpg",
+  "lic": "Public domain",
+  "art": "Ediz. G. Pini - Modena"
+ },
+ {
+  "out": "img/inl/cotechino-2.jpg",
+  "f": "Zampone.jpg",
+  "lic": "CC BY 2.0",
+  "art": "David Orban"
+ },
+ {
+  "out": "img/inl/cotechino-3.jpg",
+  "f": "Lenticchie_z01.jpg",
+  "lic": "CC BY-SA 2.5",
+  "art": "Zyance"
+ },
+ {
+  "out": "img/inl/cotechino-4.jpg",
+  "f": "Cotechino-Intero.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "J.P.Lon"
+ },
+ {
+  "out": "img/blackbun.jpg",
+  "f": "Black_bun_cut_open.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "IMBJR"
+ },
+ {
+  "out": "img/hist/blackbun.jpg",
+  "f": "Mary,_Queen_of_Scots_Met_DP889999.jpg",
   "lic": "CC0",
-  "art": "Funknendai"
+  "art": "After François Clouet"
+ },
+ {
+  "out": "img/inl/blackbun-1.jpg",
+  "f": "Edinburgh_Old_Town_-_geograph.org.uk_-_7047112.jpg",
+  "lic": "CC BY-SA 2.0",
+  "art": "Lauren"
+ },
+ {
+  "out": "img/inl/blackbun-2.jpg",
+  "f": "Edinburgh_Hogmanay_2013-14.JPG",
+  "lic": "CC BY-SA 3.0",
+  "art": "Northmetpit"
+ },
+ {
+  "out": "img/inl/blackbun-3.jpg",
+  "f": "Hogmanay_Torch_Parade_in_Edinburgh.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "FloridaNCgirl"
+ },
+ {
+  "out": "img/inl/blackbun-4.jpg",
+  "f": "Edinburgh_Old_Town_(5797254849).jpg",
+  "lic": "CC BY 2.0",
+  "art": "Ronnie Macdonald from Chelmsford, United Kingdom"
  }
 ]
