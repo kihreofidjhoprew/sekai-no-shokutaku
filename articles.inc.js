@@ -65,7 +65,7 @@ for(const a of A){
   const bodyH=md(a.body);
   const ttl=`${a.title} - ${SITE}`,dsc=(a.desc||a.body.replace(/[#>*_`!\[\]()\-]/g,'').replace(/\s+/g,' ').slice(0,110));
   const ld={'@context':'https://schema.org','@type':'Article',headline:a.title,datePublished:a.date||undefined,description:dsc,
-    image:a.coverSrc&&BASE?abs(a.coverSrc):undefined,author:{'@type':'Organization',name:SITE},publisher:{'@type':'Organization',name:SITE}};
+    image:a.coverSrc&&BASE?abs(a.coverSrc):undefined,author:{'@type':'Person',name:'異国飯おじさん'},publisher:{'@type':'Organization',name:SITE}};
   const dishes=a.dishes.map(id=>by[id]).map(d=>`<a class="arc" href="dishes/${d.id}.html"><img src="img/${d.id}.jpg" alt="" width="96" height="96" loading="lazy"><span><b>${esc(d.n)}</b><small>${esc(d.c)}</small><em>${esc(d.d||'')}</em></span></a>`).join('');
   const html=`<!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -98,6 +98,7 @@ ${jsonld(ld)}
 .arc span{display:flex;flex-direction:column;min-width:0}.arc b{font-size:16px}.arc small{color:var(--mute);font-size:12.5px}
 .arc em{font-style:normal;font-size:13px;color:var(--mute);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-top:2px}
 .arc:hover b{color:var(--red)}
+.arl{max-width:1100px;margin:0 auto}.lay{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}.auth{background:#fff;border:1px solid var(--line,#eee);border-radius:16px;padding:20px;text-align:center;align-self:start}.auth img{width:120px;height:120px;border-radius:50%;display:block;margin:0 auto 10px;border:1px solid var(--line,#eee)}.auth .al{font-size:12px;color:var(--mute,#777);margin:0}.auth .an{font-size:18px;font-weight:700;margin:2px 0 10px}.auth .ab{font-size:13.5px;line-height:1.8;text-align:left;margin:0}@media(min-width:1000px){.arl{max-width:1100px;margin:0 auto}.lay{grid-template-columns:minmax(0,1fr) 250px;gap:36px}.auth{position:sticky;top:20px;margin-top:12px}}
 .arn{max-width:760px;margin:30px auto 0;text-align:center}.arn a{color:var(--red);font-weight:700}
 </style>
 </head><body>
@@ -105,8 +106,8 @@ ${jsonld(ld)}
 <main class="wrap">
 <p class="crumb" style="font-size:13px;margin:14px 0"><a href="index.html">${SITE}</a> › <a href="features.html">特集</a> › ${esc(a.title)}</p>
 <div class="arh${a.coverSrc?'':' noimg'}">${a.coverSrc?`<img src="${a.coverSrc}" alt="">`:''}<div class="in">${a.date?`<time datetime="${a.date}">${fmtd(a.date)}</time>`:''}<h1>${esc(a.title)}</h1>${a.desc?`<p>${esc(a.desc)}</p>`:''}</div></div>
-<article class="arb">${bodyH}</article>
-${dishes?`<section class="ard"><h2>この特集で紹介した料理</h2>${dishes}</section>`:''}
+<div class="lay arl"><div><article class="arb">${bodyH}</article>
+${dishes?`<section class="ard"><h2>この特集で紹介した料理</h2>${dishes}</section>`:''}</div><aside class="auth" aria-label="この記事を書いた人"><img src="/author.jpg" alt="異国飯おじさんの似顔絵" width="120" height="120" loading="lazy"><p class="al">この記事を書いた人</p><p class="an">異国飯おじさん</p><p class="ab">世界の珍しい料理を、自分で作って食べるのが何よりの楽しみ。各国の料理の歴史や、現地で語り継がれてきた小話を調べながら、このサイトで紹介しています。</p></aside></div>
 <p class="arn"><a href="features.html">← 特集一覧へ</a></p>
 </main>
 <footer><div class="wrap"><a href="index.html">${SITE}</a> | <a href="features.html">特集</a> | <a href="credits.html">画像の著作権表示</a></div></footer>

@@ -51,7 +51,7 @@ const css=`.tox{margin-left:4px}.toxw{margin:28px 0;padding:16px 20px;border:2px
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Zen Kaku Gothic New",system-ui,sans-serif;overflow-x:clip}
 a{color:inherit}h1,h2,.logo{font-family:"Dela Gothic One",sans-serif;font-weight:400;line-height:1.15;text-wrap:balance;margin:0}
-.wrap{max-width:1100px;margin:0 auto;padding:0 max(5vw,16px)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 max(5vw,16px)}.lay{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}.auth{background:#fff;border:1px solid var(--line,#eee);border-radius:16px;padding:20px;text-align:center;align-self:start}.auth img{width:120px;height:120px;border-radius:50%;display:block;margin:0 auto 10px;border:1px solid var(--line,#eee)}.auth .al{font-size:12px;color:var(--mute,#777);margin:0}.auth .an{font-size:18px;font-weight:700;margin:2px 0 10px}.auth .ab{font-size:13.5px;line-height:1.8;text-align:left;margin:0}@media(min-width:1000px){.lay{grid-template-columns:minmax(0,1fr) 250px;gap:36px}.auth{position:sticky;top:20px;margin-top:12px}}
 header{background:var(--red);color:#fff;padding:14px 0}header .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;align-items:center}
 header a{color:#fff;text-decoration:none}.logo{font-size:20px}header nav a{padding:10px 10px;display:inline-block}
 .crumb{font-size:14px;color:var(--mute);margin:18px 0 0}.crumb a{color:var(--mute)}
@@ -109,7 +109,7 @@ D.forEach((d,i)=>{
     keywords:[d.n,d.c,REG[d.r][0],'本格レシピ','作り方','歴史'].join(','),recipeYield:d.sv,
     recipeIngredient:d.ing.filter(Array.isArray).map(x=>`${x[0]} ${x[1]}`),
     recipeInstructions:d.h.map((t,k)=>({'@type':'HowToStep',position:k+1,text:t})),
-    author:{'@type':'Organization',name:SITE},inLanguage:'ja'};
+    author:{'@type':'Person',name:'異国飯おじさん'},inLanguage:'ja'};
   if(BASE){ld.image=[img,...(HAS('hist',d.id+'.jpg')?[abs('img/hist/'+d.id+'.jpg')]:[])];ld.url=url}
   const crumbs={'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[
     {'@type':'ListItem',position:1,name:SITE,...(BASE?{item:abs('')}:{})},
@@ -124,7 +124,7 @@ ${jsonld(crumbs)}
 <header><div class="wrap"><a class="logo" href="../index.html">${SITE}</a><nav><a href="../list.html">料理一覧</a><a href="../glossary.html">食材・スパイス辞典</a><a href="../index.html#today">今日の一皿</a><a href="../features.html">特集</a></nav></div></header>
 <main class="wrap">
 <p class="crumb"><a href="../index.html">${SITE}</a> › <a href="../index.html#list">${esc(REG[d.r][0])}</a> › ${esc(d.n)}</p>
-<article>
+<div class="lay"><article>
 <div class="hero">
 <figure class="ph"><img src="../img/${d.id}.jpg" alt="${esc(d.c)}の料理「${esc(d.n)}」の写真" width="600" height="600"></figure>
 <div>
@@ -146,7 +146,7 @@ ${BASE?`<a class="sh sh-line" href="https://social-plugins.line.me/lineit/share?
 <a class="sh sh-fb" href="https://www.facebook.com/sharer/sharer.php?u=${shareUrl}" target="_blank" rel="noopener">${ICO('fb')}<span>Facebookでシェア</span></a>
 <a class="sh sh-ig" href="https://www.instagram.com/" data-url="${esc(url)}" data-title="${esc(d.n)}" role="button">${ICO('ig')}<span>インスタに貼る</span></a>`:''}
 </div></section>
-</article>
+</article><aside class="auth" aria-label="この記事を書いた人"><img src="/author.jpg" alt="異国飯おじさんの似顔絵" width="120" height="120" loading="lazy"><p class="al">この記事を書いた人</p><p class="an">異国飯おじさん</p><p class="ab">世界の珍しい料理を、自分で作って食べるのが何よりの楽しみ。各国の料理の歴史や、現地で語り継がれてきた小話を調べながら、このサイトで紹介しています。</p></aside></div>
 <section><h2>${esc(REG[d.r][0])}のほかの料理</h2><div class="rel">${rel.map(x=>`<a href="${x.id}.html"><img src="../img/${x.id}.jpg" alt="${esc(x.n)}の写真" loading="lazy" width="600" height="600"><span>${esc(x.n)}</span><small>${flagH(x.id,'../')}${esc(x.c)}</small></a>`).join('')}</div></section>
 <nav class="pn"><a href="${prev.id}.html">← ${esc(prev.n)}</a><a href="${next.id}.html">${esc(next.n)} →</a></nav>
 <section class="pcred"><h2>写真のクレジット</h2><ul>${c?'':'<li><b>料理の写真</b>:サイト運営者が用意した画像</li>'}${[c?[ '料理の写真',c,'正方形に切り抜き']:null,H[d.id]&&HAS('hist',d.id+'.jpg')?[H[d.id].cap,H[d.id],'切り抜き']:null,...[1,2,3,4].map(k=>INL[d.id+'-'+k]&&HAS('inl',d.id+'-'+k+'.jpg')?[INL[d.id+'-'+k].cap,INL[d.id+'-'+k],'切り抜き']:null)].filter(Boolean).map(([t,x,m])=>`<li><b>${esc(t)}</b>:${esc(x.art||'作者不明')} / ${licH(x.lic)} / <a href="${fileUrl(x.f)}">Wikimedia Commons</a>(${m})</li>`).join('')}</ul><p>レシピは現地の伝統的な作り方をもとに独自にまとめたものです。分量や時間は目安です。<a href="../credits.html">サイト内の画像の著作権表示一覧</a></p></section>

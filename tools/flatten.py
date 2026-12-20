@@ -82,7 +82,7 @@ ICON = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "icons")
 TAGS = ('<link rel="icon" href="/favicon.ico" sizes="48x48">'
         '<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">'
         '<link rel="apple-touch-icon" href="/apple-touch-icon.png">')
-for fn in ("favicon.ico", "icon-192.png", "icon-512.png", "apple-touch-icon.png", "og-home.jpg"):
+for fn in ("favicon.ico", "icon-192.png", "icon-512.png", "apple-touch-icon.png", "og-home.jpg", "author.jpg"):
     shutil.copy2(os.path.join(ICON, fn), os.path.join(dst, fn))
 for name in os.listdir(dst):
     if name.endswith(".html"):
