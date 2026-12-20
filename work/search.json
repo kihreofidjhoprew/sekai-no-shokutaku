@@ -1,1845 +1,1635 @@
 {
- "b10car-0": {
-  "q": "spaghetti alla carbonara",
+ "b11fes-0": {
+  "q": "fesenjan",
   "c": [
    {
-    "f": "Spaghetti_alla_Carbonara_(Madrid).JPG",
-    "w": 3888,
-    "h": 2592,
-    "lic": "CC BY-SA 3.0",
-    "art": "Tamorlan",
-    "desc": "Spaghetti alla Carbonara en Madrid"
-   },
-   {
-    "f": "Espaguetis_carbonara.jpg",
-    "w": 2048,
-    "h": 1365,
-    "lic": "CC BY-SA 4.0",
-    "art": "Javier Somoza",
-    "desc": "Plato de espaguetis con la salsa carbonara tradicional, hecha a base de huevo, guanciale de cerdo y queso pecorino romano."
-   },
-   {
-    "f": "Spaghetti_alla_Carbonara.jpg",
-    "w": 1600,
-    "h": 900,
-    "lic": "Public domain",
-    "art": "Mattes Boch (Mboch on English Wikipedia)",
-    "desc": "Spaghetti alla carbonara"
-   },
-   {
-    "f": "Kesselbach,_Spaghetti_alla_carbonara.jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC0",
-    "art": "Gerda Arendt",
-    "desc": "Spaghetti alla carbonara, served at restaurant Zum Tal in Kesselbach"
-   },
-   {
-    "f": "Pasta_carbonara.jpg",
-    "w": 3650,
-    "h": 2082,
-    "lic": "CC BY-SA 3.0",
-    "art": "Dandy1022",
-    "desc": "A plate of Spaghetti alla carbonara cooked at home in the Visayas[1], (Philippines)."
-   },
-   {
-    "f": "Spaghetti_alla_carbonara_02.jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY-SA 4.0",
-    "art": "Arnaud 25",
-    "desc": "Spaghettis à la carbonara"
-   },
-   {
-    "f": "Spaghetti_alla_Carbonara_2.jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 4.0",
-    "art": "Amin",
-    "desc": "Spaghetti alla Carbonara"
-   },
-   {
-    "f": "Spaghetti_alla_Carbonara_3.jpg",
-    "w": 5472,
-    "h": 3648,
-    "lic": "CC BY-SA 4.0",
-    "art": "Lasagnolo9 at Italian Wikipedia (= formerly Ramagliolo9 at Italian Wikipedia)",
-    "desc": "Un piatto di spaghetti alla carbonara"
-   },
-   {
-    "f": "Spaghetti-alla-carbonara-ingredients.jpg",
-    "w": 1300,
-    "h": 1733,
-    "lic": "CC BY-SA 4.0",
-    "art": "Amin",
-    "desc": "Bacon, eggs and cheese make up the main ingredients for the carbonara dish"
-   },
-   {
-    "f": "Spaghetti_alla_Carbonara_(cropped).jpg",
-    "w": 974,
-    "h": 791,
-    "lic": "Public domain",
-    "art": "Mattes Boch (Mboch on English Wikipedia)",
-    "desc": "Spaghetti alla carbonara"
-   },
-   {
-    "f": "Spaghetti_alla_carbonara_classica.jpg",
-    "w": 1280,
-    "h": 960,
-    "lic": "CC BY 2.0",
-    "art": "gaku.",
-    "desc": "Classic Spaghetti alla Carbonara"
-   },
-   {
-    "f": "Spaghetti_alla_carbonara_(32998643591).jpg",
-    "w": 5184,
-    "h": 3456,
-    "lic": "CC BY 2.0",
-    "art": "Luca Nebuloni",
-    "desc": "Spaghetti alla carbonara (Recipe in italian with translation available: http://www.mangiaconme.it/2013/09/spaghetti-alla-carbonara/ )"
-   }
-  ]
- },
- "b10car-1": {
-  "q": "guanciale",
-  "c": [
-   {
-    "f": "Guanciale_artigianale.jpg",
-    "w": 2304,
-    "h": 3072,
-    "lic": "CC BY-SA 2.0",
-    "art": "Jill and Jamie",
-    "desc": "Guanciale (i.e. cured pork jowl or cheeks) just hangin' in the doorway of a little food shop in Trastevere, Rome - Italy."
-   },
-   {
-    "f": "グアンチャーレ_安田記念_パドック_2019.jpg",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC BY-SA 2.0",
-    "art": "https://www.flickr.com/photos/nakashi/",
-    "desc": "安田記念 パドック 2019"
-   },
-   {
-    "f": "Guanciale_Shinzan_Kinen_2015(IMG2).jpg",
-    "w": 2960,
-    "h": 2220,
-    "lic": "CC BY-SA 3.0",
-    "art": "Nadaraikon",
-    "desc": "Japanese race horse Guanciale at Kyoto racecourse."
-   },
-   {
-    "f": "Guanciale_Shinzan_Kinen_2015(IMG1).jpg",
-    "w": 960,
-    "h": 540,
-    "lic": "CC BY-SA 3.0",
-    "art": "Nadaraikon",
-    "desc": "Japanese race horse Guanciale at Kyoto racecourse."
-   },
-   {
-    "f": "Rigattoni_amb_guanciale_a_la_carbonara.jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Francesc Fort",
-    "desc": "Mito Benifaió"
-   },
-   {
-    "f": "Guanciale_di_Norcia.jpg",
-    "w": 1280,
-    "h": 853,
-    "lic": "CC BY-SA 2.0",
-    "art": "Emanuele Persiani",
-    "desc": "Guanciale di Norcia - Italy"
-   },
-   {
-    "f": "Guanciale_(2009).jpg",
-    "w": 3648,
-    "h": 2736,
-    "lic": "CC BY 2.0",
-    "art": "Jeffrey_Allen",
-    "desc": "New York City, 2009"
-   },
-   {
-    "f": "Guanciale_closeup.jpg",
-    "w": 8688,
-    "h": 5792,
-    "lic": "CC BY-SA 4.0",
-    "art": "Popo le Chien",
-    "desc": "Guanciale - lard from pork cheek."
-   },
-   {
-    "f": "Guanciale_closeup_(cropped).jpg",
-    "w": 5155,
-    "h": 2634,
-    "lic": "CC BY-SA 4.0",
-    "art": "Popo le Chien",
-    "desc": "Guanciale - lard from pork cheek."
-   },
-   {
-    "f": "2019-02-01_Guanciale_al_Pepe_gewuerfelt.JPG",
-    "w": 3893,
-    "h": 2618,
-    "lic": "CC BY 4.0",
-    "art": "Sir James",
-    "desc": "Guanciale al Pepe = italienischer luftgetrockneter, ungeräucherter Speck aus der Schweinebacke mit Pfeffer, gewürfelt."
-   },
-   {
-    "f": "2019-02-02_Guanciale_al_Pepe_02.JPG",
-    "w": 4032,
-    "h": 2297,
-    "lic": "CC BY 4.0",
-    "art": "Sir James",
-    "desc": "Guanciale al Pepe = italienischer luftgetrockneter, ungeräucherter Speck aus der Schweinebacke mit Pfeffer."
-   },
-   {
-    "f": "2019-01-31_Guanciale_al_Pepe_ca_800g.JPG",
-    "w": 3909,
-    "h": 2439,
-    "lic": "CC BY 4.0",
-    "art": "Sir James",
-    "desc": "Guanciale al Pepe (circa 800g) = italienischer luftgetrockneter, ungeräucherter Speck aus der Schweinebacke mit Pfeffer."
-   }
-  ]
- },
- "b10car-2": {
-  "q": "Trastevere trattoria",
-  "c": [
-   {
-    "f": "Dessert,_Trastevere,_Rome_neighborhood_(46372651822).jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY 2.0",
-    "art": "Deb Nystrom from Ann Arbor, Michigan, USA",
-    "desc": "La Tavernetta 29 da Tony e Andrea A great place to eat, and he personally accommodated our vegan friend. Highly recommended. MAKE a RESERVATION or arrive early."
-   },
-   {
-    "f": "Rome_(46423038271).jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY 2.0",
-    "art": "Deb Nystrom from Ann Arbor, Michigan, USA",
-    "desc": "La Tavernetta 29 da Tony e Andrea A great place to eat. The owner personally accommodated our vegan friend. Highly recommended. MAKE a RESERVATION or arrive ear"
-   },
-   {
-    "f": "Desserts_(44606558740).jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY 2.0",
-    "art": "Deb Nystrom from Ann Arbor, Michigan, USA",
-    "desc": "La Tavernetta 29 da Tony e Andrea A great place to eat. The owner personally accommodated our vegan friend. Highly recommended. MAKE a RESERVATION or arrive ear"
-   },
-   {
-    "f": "Oxtail_entree_(45700262084).jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY 2.0",
-    "art": "Deb Nystrom from Ann Arbor, Michigan, USA",
-    "desc": "La Tavernetta 29 da Tony e Andrea A great place to eat. The owner personally accommodated our vegan friend. Highly recommended. MAKE a RESERVATION or arrive ear"
-   }
-  ]
- },
- "b10car-3": {
-  "q": "pecorino romano",
-  "c": [
-   {
-    "f": "Pecorino_Romano_on_board.jpg",
-    "w": 964,
-    "h": 1260,
-    "lic": "CC BY-SA 2.0",
-    "art": "Deanna from Chicago 'burbs",
-    "desc": "Pecorino Romano and a glass of wine"
-   },
-   {
-    "f": "Various_cheeses.jpg",
-    "w": 3264,
-    "h": 2176,
-    "lic": "CC BY-SA 2.0",
-    "art": "Maria from Washington, USA",
-    "desc": "Clockwise: 12 o' clock Manchego 1 fresh Bufalo mozzarella 3 German Brie. 6 Gourim or something like that.. 9 Sagederby 10 Pecorino Romano"
-   },
-   {
-    "f": "Pecorino_romano_e_fave.jpg",
-    "w": 2496,
-    "h": 1664,
-    "lic": "CC BY-SA 3.0",
-    "art": "Annarita Migliaccio",
-    "desc": "Pecorino romano e fave."
-   },
-   {
-    "f": "Pecorino_romano_cheese.jpg",
-    "w": 1280,
-    "h": 960,
-    "lic": "Public domain",
-    "art": "Jon Sullivan",
-    "desc": "Image title: Pecorino romano cheese Image from Public domain images website, http://www.public-domain-image.com/full-image/food-and-drink-public-domain-images-p"
-   },
-   {
-    "f": "Porchetta,_rucola,_pecorino_-_housemade_porchetta,_organic_arugula,_pecorino_romano_(15566708419).jpg",
-    "w": 640,
-    "h": 640,
-    "lic": "CC BY 2.0",
-    "art": "Arnold Gatilao from Oakland, CA, USA",
-    "desc": "Porchetta, rucola, pecorino - housemade porchetta, organic arugula, pecorino romano"
-   },
-   {
-    "f": "Pasta_alla_Gricia.jpg",
-    "w": 1600,
-    "h": 1067,
-    "lic": "CC BY 2.0",
-    "art": "Luca Nebuloni from Milan, Italy",
-    "desc": "Pasta alla gricia (with guanciale, pecorino romano and black pepper)."
-   },
-   {
-    "f": "Pecorino_romano_(ovčí_sýr_z_Říma)_01.jpg",
-    "w": 2448,
-    "h": 3264,
-    "lic": "CC BY-SA 4.0",
-    "art": "Pohled 111",
-    "desc": "Autor fotografie Jiří Zelenka. Pecorino Romano (ovčí sýr z Říma). Extra tvrdý Italský sýr z ovčího mléka. Je určen ke strouhání. Itálie."
-   },
-   {
-    "f": "Pecorino_romano_(ovčí_sýr_z_Říma)_02.jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 4.0",
-    "art": "Pohled 111",
-    "desc": "Autor fotografie Jiří Zelenka. Pecorino Romano (ovčí sýr z Říma). Extra tvrdý Italský sýr z ovčího mléka. Je určen ke strouhání. Itálie."
-   },
-   {
-    "f": "Pecorino_romano_-_Brasserie_on_3_foods_December_17_2026_Conrad_Manila_Pasay_05.jpg",
-    "w": 4450,
-    "h": 2643,
-    "lic": "CC BY 4.0",
-    "art": "P1898",
-    "desc": "Pecorino romano at Brasserie on 3 (flagship all-day dining buffet and à la carte restaurant 3rd floor of Conrad Manila in Mall of Asia Complex Pasay)"
-   }
-  ]
- },
- "b10cas-0": {
-  "q": "cassoulet",
-  "c": [
-   {
-    "f": "Cassoulet.jpg",
-    "w": 2304,
-    "h": 1704,
-    "lic": "Public domain",
-    "art": "Alberto Domene Vasallo",
-    "desc": "Cassoulet, a typical dish from France."
-   },
-   {
-    "f": "Cassoulet_Carcassonne_FRA_001.JPG",
-    "w": 2717,
-    "h": 2148,
-    "lic": "CC BY-SA 3.0",
-    "art": "ignis",
-    "desc": "Cassoulet à Carcassonne (Aude, France)."
-   },
-   {
-    "f": "Cassoulet_Toulouse_FRA_001.JPG",
-    "w": 3456,
-    "h": 2304,
-    "lic": "CC BY-SA 3.0",
-    "art": "ignis",
-    "desc": "Cassoulet(Toulouse, France)"
-   },
-   {
-    "f": "Cassoulet_toulousain.jpg",
-    "w": 1278,
-    "h": 1358,
-    "lic": "Public domain",
-    "art": "Guilhem06 19:56, 6 December 2006 (UTC)",
-    "desc": "Cassoulet toulousain"
-   },
-   {
-    "f": "Cassoulet.cuit.jpg",
-    "w": 1284,
-    "h": 1291,
-    "lic": "Public domain",
-    "art": "GD. Guilhem06 21:37, 20 April 2007 (UTC)",
-    "desc": "Cassoulet cuit"
-   },
-   {
-    "f": "Bowl_of_cassoulet.JPG",
-    "w": 1764,
-    "h": 1122,
-    "lic": "CC BY-SA 3.0",
-    "art": "BrokenSphere",
-    "desc": "A bowl of cassoulet that I had in Carcassonne, France."
-   },
-   {
-    "f": "La_confrérie_du_cassoulet.jpg",
-    "w": 1778,
-    "h": 1000,
-    "lic": "CC BY-SA 2.0",
-    "art": "ryanovineyards",
-    "desc": "La confrérie du cassoulet"
-   },
-   {
-    "f": "Cassoulet_de_la_Confrérie_Universelle.jpg",
-    "w": 576,
-    "h": 1024,
-    "lic": "CC BY-SA 2.0",
-    "art": "ryanovineyards",
-    "desc": "Cassoulet servi par la confrérie de l'Académie Universelle du Cassoulet"
-   },
-   {
-    "f": "Cassoulet_(4550113469).jpg",
-    "w": 3776,
-    "h": 2520,
-    "lic": "CC BY-SA 2.0",
-    "art": "Ewan Munro from London, UK",
-    "desc": "Thursday evening's dinner, thanks to Steve."
-   },
-   {
-    "f": "Bald_Faced_Stag,_East_Finchley,_London_(4334637504).jpg",
-    "w": 3408,
-    "h": 2272,
-    "lic": "CC BY-SA 2.0",
-    "art": "Ewan Munro from London, UK",
-    "desc": "The baked stuffed squid with chorizo filling, and a white bean and tomato cassoulet. Ben had this, so I cannot commnet. At The Bald Faced Stag, High Road."
-   },
-   {
-    "f": "Galvin_Bistrot_de_Luxe,_Marylebone,_London_(6347352846).jpg",
-    "w": 3776,
-    "h": 2520,
-    "lic": "CC BY-SA 2.0",
-    "art": "Ewan Munro from London, UK",
-    "desc": "Very excellent sausage in this cassoulet. At Galvin Bistrot de Luxe, Baker Street."
-   },
-   {
-    "f": "Casoulette_en_Tolouse.jpg",
-    "w": 3072,
-    "h": 4096,
-    "lic": "CC BY-SA 3.0",
-    "art": "Asierito23",
-    "desc": "Casoulette en Tolousse"
-   }
-  ]
- },
- "b10cas-1": {
-  "q": "Castelnaudary",
-  "c": [
-   {
-    "f": "Castelnaudary_bassin_canal.jpg",
-    "w": 3456,
-    "h": 2592,
-    "lic": "CC BY-SA 3.0",
-    "art": "Profburp",
-    "desc": "Castelnaudary - Grand bassin du canal du midi"
-   },
-   {
-    "f": "Gare_de_Castelnaudary-2014.jpg",
-    "w": 3182,
-    "h": 2386,
-    "lic": "CC BY-SA 4.0",
-    "art": "AirScott",
-    "desc": "Gare de Castelnaudary (Aude, France)."
-   },
-   {
-    "f": "Combat_of_Castelnaudary,_1632.png",
-    "w": 1477,
-    "h": 892,
-    "lic": "Public domain",
-    "art": "Charles-Nicolas Cochin the Elder",
-    "desc": "Combat of Castelnaudary, 1632"
-   },
-   {
-    "f": "Grande_Confrerie_du_Cassoulet_de_Castelnaudary_2024.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "APB11",
-    "desc": "La Grande Confrérie du Cassoulet de Castelnaudary."
-   },
-   {
-    "f": "Castelnaudary_-_jardin_des_vents_-_boîte_à_livres.jpg",
-    "w": 1875,
-    "h": 2500,
-    "lic": "CC BY-SA 4.0",
-    "art": "Sidney",
-    "desc": "Boîte à livres à Castelnaudary"
-   },
-   {
-    "f": "Duke_Henry_II_of_Montmorency_at_the_battle_of_Castelnaudary,_1632.jpg",
-    "w": 669,
-    "h": 979,
-    "lic": "Public domain",
-    "art": "Henri Félix Emmanuel Philippoteaux",
-    "desc": "Duke Henry II of Montmorency at the battle of Castelnaudary, 1632"
-   },
-   {
-    "f": "Castelnaudary_-_09.jpg",
-    "w": 4000,
-    "h": 6000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Tylwyth Eldar",
-    "desc": "Maison près des Halles, Place Vrdun à Castelnaudary."
-   },
-   {
-    "f": "Castelnaudary_-_Mairie.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Tylwyth Eldar",
-    "desc": "Mairie de Castelnaudary."
-   },
-   {
-    "f": "Castelnaudary_-_Tour.jpg",
-    "w": 4000,
-    "h": 6000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Tylwyth Eldar",
-    "desc": "Moulin en ruines à Castelnaudary, à côté du Moulin de Cugarel."
-   },
-   {
-    "f": "Castelnaudary_-_Cinéma.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Tylwyth Eldar",
-    "desc": "Ancien cinéma à Castelnaudary, rue de la Comédie."
-   },
-   {
-    "f": "Castelnaudary_-_Porche.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Tylwyth Eldar",
-    "desc": "Porche sculpté à Castelnaudary, rue de la Comédie."
-   },
-   {
-    "f": "Castelnaudary_-_Panorama_07.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Tylwyth Eldar",
-    "desc": "Panorama aperçu depuis le Moulin du Cugarel‎ à Castelnaudary."
-   }
-  ]
- },
- "b10cas-2": {
-  "q": "cassole terre",
-  "c": [
-   {
-    "f": "Pottery_in_Iran_-_qom_فروشگاه_سفال_در_ایران،_قم_05.jpg",
-    "w": 3648,
-    "h": 2736,
-    "lic": "CC BY-SA 4.0",
-    "art": "Mostafameraji",
-    "desc": "Pottery is the craft of making ceramic material into pots or pottery wares using clay. Major types of potterywares include earthenware, stoneware and porcelain."
-   },
-   {
-    "f": "Pottery_in_Iran_-_qom_فروشگاه_سفال_در_ایران،_قم_06.jpg",
-    "w": 3648,
-    "h": 2736,
-    "lic": "CC BY-SA 4.0",
-    "art": "Mostafameraji",
-    "desc": "Pottery is the craft of making ceramic material into pots or pottery wares using clay. Major types of potterywares include earthenware, stoneware and porcelain."
-   },
-   {
-    "f": "Pottery_in_Iran.jpg",
-    "w": 3648,
-    "h": 2736,
-    "lic": "CC BY-SA 4.0",
-    "art": "Mostafameraji",
-    "desc": "Pottery is the craft of making ceramic material into pots or pottery wares using clay. Major types of potterywares include earthenware, stoneware and porcelain."
-   },
-   {
-    "f": "Pottery_in_Iran_-_qom_فروشگاه_سفال_در_ایران،_قم_29.jpg",
-    "w": 3648,
-    "h": 2736,
-    "lic": "CC BY-SA 4.0",
-    "art": "Mostafameraji",
-    "desc": "Pottery is the craft of making ceramic material into pots or pottery wares using clay. Major types of potterywares include earthenware, stoneware and porcelain."
-   },
-   {
-    "f": "Pottery_in_Iran_-_qom_فروشگاه_سفال_در_ایران،_قم_11.jpg",
-    "w": 3648,
-    "h": 2736,
-    "lic": "CC BY-SA 4.0",
-    "art": "Mostafameraji",
-    "desc": "Pottery is the craft of making ceramic material into pots or pottery wares using clay. Major types of potterywares include earthenware, stoneware and porcelain."
-   },
-   {
-    "f": "Pottery_in_Iran_-_qom_فروشگاه_سفال_در_ایران،_قم_01.jpg",
-    "w": 3648,
-    "h": 2736,
-    "lic": "CC BY-SA 4.0",
-    "art": "Mostafameraji",
-    "desc": "Pottery is the craft of making ceramic material into pots or pottery wares using clay. Major types of potterywares include earthenware, stoneware and porcelain."
-   },
-   {
-    "f": "Pottery_in_Iran_-_qom_فروشگاه_سفال_در_ایران،_قم_02.jpg",
-    "w": 3648,
-    "h": 2736,
-    "lic": "CC BY-SA 4.0",
-    "art": "Mostafameraji",
-    "desc": "Pottery is the craft of making ceramic material into pots or pottery wares using clay. Major types of potterywares include earthenware, stoneware and porcelain."
-   },
-   {
-    "f": "Pottery_in_Iran_-_qom_فروشگاه_سفال_در_ایران،_قم_08.jpg",
-    "w": 3648,
-    "h": 2736,
-    "lic": "CC BY-SA 4.0",
-    "art": "Mostafameraji",
-    "desc": "Pottery is the craft of making ceramic material into pots or pottery wares using clay. Major types of potterywares include earthenware, stoneware and porcelain."
-   },
-   {
-    "f": "Pottery_in_Iran_-_qom_فروشگاه_سفال_در_ایران،_قم_14.jpg",
-    "w": 3648,
-    "h": 2736,
-    "lic": "CC BY-SA 4.0",
-    "art": "Mostafameraji",
-    "desc": "Pottery is the craft of making ceramic material into pots or pottery wares using clay. Major types of potterywares include earthenware, stoneware and porcelain."
-   },
-   {
-    "f": "Pottery_in_Iran_-_qom_فروشگاه_سفال_در_ایران،_قم_04.jpg",
-    "w": 3648,
-    "h": 2736,
-    "lic": "CC BY-SA 4.0",
-    "art": "Mostafameraji",
-    "desc": "Pottery is the craft of making ceramic material into pots or pottery wares using clay. Major types of potterywares include earthenware, stoneware and porcelain."
-   },
-   {
-    "f": "Pottery_in_Iran_-_qom_فروشگاه_سفال_در_ایران،_قم_12.jpg",
-    "w": 3648,
-    "h": 2736,
-    "lic": "CC BY-SA 4.0",
-    "art": "Mostafameraji",
-    "desc": "Pottery is the craft of making ceramic material into pots or pottery wares using clay. Major types of potterywares include earthenware, stoneware and porcelain."
-   },
-   {
-    "f": "Pottery_in_Iran_-_qom_فروشگاه_سفال_در_ایران،_قم_03.jpg",
-    "w": 3648,
-    "h": 2736,
-    "lic": "CC BY-SA 4.0",
-    "art": "Mostafameraji",
-    "desc": "Pottery is the craft of making ceramic material into pots or pottery wares using clay. Major types of potterywares include earthenware, stoneware and porcelain."
-   }
-  ]
- },
- "b10cas-3": {
-  "q": "Prosper Montagné",
-  "c": [
-   {
-    "f": "ProsperMontagneAugRouguet1964_copie.jpg",
-    "w": 994,
-    "h": 1274,
-    "lic": "Public domain",
-    "art": "1, 2 et 4 anonymes 3 Auguste Rouquet (1887-1938)",
-    "desc": "source https://club-prosper-montagne.be/qui-etait/"
-   },
-   {
-    "f": "Prosper_Montagné_fisc1933.jpg",
-    "w": 567,
-    "h": 873,
-    "lic": "Public domain",
-    "art": "1 Jules Pendariès 1862-1933 2 Camille La Broue 18??-1938 3 anonyme La Liberté ma",
-    "desc": "source https://www.retronews.fr/journal/le-figaro-1854-/18-juin-1933/104/625289/6"
-   },
-   {
-    "f": "Prosper_Montagné_1938.jpg",
-    "w": 709,
-    "h": 1023,
-    "lic": "Public domain",
-    "art": "1 - cliché anonyme 1933 - source BNF-Retronews 2 - table de France 1938 - source",
-    "desc": "source https://www.retronews.fr/journal/le-petit-journal/23-fevrier-1938/100/418109/3?from=%2Fsearch%23allTerms%3DReine%2520P%25C3%25A9dauque%26phrase%3DProsper"
-   },
-   {
-    "f": "Prosper_Montagné_1933.jpg",
-    "w": 861,
-    "h": 668,
-    "lic": "Public domain",
-    "art": "1 - cliché anonyme 1933 - source BNF-Retronews 2 - table de France 1938 - source",
-    "desc": "source https://www.retronews.fr/journal/paris-soir/17-novembre-1933/131/106841/12?from=%2Fsearch%23phrase%3DProsper%2520Montagn%25C3%25A9%26exact%3Dtrue%26sort%"
-   },
-   {
-    "f": "Prosper_Montagné_1924.jpg",
-    "w": 567,
-    "h": 771,
-    "lic": "Public domain",
-    "art": "1 Jules Pendariès 1862-1933 2 Camille La Broue 18??-1938 3 anonyme La Liberté ma",
-    "desc": "spource https://www.retronews.fr/journal/comoedia/1-novembre-1924/775/2502703/4"
-   },
-   {
-    "f": "Prosper_Montagné_1934.jpg",
-    "w": 661,
-    "h": 564,
-    "lic": "Public domain",
-    "art": "1 Jules Pendariès 1862-1933 2 Camille La Broue 18??-1938 3 anonyme La Liberté ma",
-    "desc": "source https://www.retronews.fr/journal/la-liberte-1865-1940/28-mai-1934/1701/3532269/2"
-   },
-   {
-    "f": "Plaque_Prosper_Montagné,_5_rue_de_l'Échelle,_Paris_1.jpg",
-    "w": 1740,
-    "h": 1190,
-    "lic": "CC BY-SA 3.0",
-    "art": "Wikimedia Commons / Mu",
-    "desc": "Plaque apposée au n° 5 de la rue de l'Échelle, Paris 1er. « Ici était la maison où Prosper Montagné de 1921 à 1930 a servi l'art culinaire et les lettres. »"
-   },
-   {
-    "f": "Dieppe_-_Maison_de_qualité_club_Prosper_Montagné_(juil_2022).jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Sebleouf",
-    "desc": "Panneau indiquant une maison de qualité, diplômée par le club international Prosper Montagné, au 170 Grande Rue, à Dieppe (Seine-Maritime, France)."
-   },
-   {
-    "f": "Plaque_Prosper_Montagné,_5_rue_de_l'Échelle,_Paris_1er_2-2.jpg",
-    "w": 2376,
-    "h": 1605,
-    "lic": "CC BY-SA 4.0",
-    "art": "Polymagou",
-    "desc": "Plaque en hommage à Prosper Montagné, 5 rue de l'Échelle (Paris, 1er)."
-   },
-   {
-    "f": "Plaque_Prosper_Montagné,_5_rue_de_l'Échelle,_Paris_1er_2-1.jpg",
-    "w": 5422,
-    "h": 3614,
-    "lic": "CC BY-SA 4.0",
-    "art": "Polymagou",
-    "desc": "Plaque en hommage à Prosper Montagné, 5 rue de l'Échelle (Paris, 1er)."
-   },
-   {
-    "f": "Gedenktafel_Prosper_Montagné.jpg",
-    "w": 3096,
-    "h": 4128,
-    "lic": "CC BY-SA 4.0",
-    "art": "Harvey Kneeslapper",
-    "desc": "Gedenktafel am Geburtshaus des französischen Kochs und Kochbuchautors Prosper Montagné in Carcassonne."
-   },
-   {
-    "f": "ProsperMontagnéjaanv1925.jpg",
-    "w": 889,
-    "h": 711,
-    "lic": "Public domain",
-    "art": "1, 2 et 4 anonymes 3 Auguste Rouquet (1887-1938)",
-    "desc": "source https://www.retronews.fr/journal/excelsior/10-janvier-1925/353/2782027/1?from=%2Fsearch%23phrase%3DProsper%2520Montagn%25C3%25A9%26exact%3Dtrue%26sort%3D"
-   }
-  ]
- },
- "b10cla-0": {
-  "q": "New England clam chowder",
-  "c": [
-   {
-    "f": "Quail_07_bg_041506.jpg",
-    "w": 1024,
-    "h": 768,
-    "lic": "Public domain",
-    "art": "Jon SullivanThe original uploader was Y6y6y6 at English Wikipedia.",
-    "desc": "New England clam chowder"
-   },
-   {
-    "f": "New_England-style_clam_chowder_(22848857879).jpg",
-    "w": 4793,
-    "h": 3198,
-    "lic": "CC BY 2.0",
-    "art": "Scottb211 from Gaylord, Michigan, U.S.A.",
-    "desc": "Prescott, Arizona."
-   },
-   {
-    "f": "2021-09-04_Fluffy_Clam_Chowder.jpg",
-    "w": 4677,
-    "h": 3122,
-    "lic": "CC BY-SA 4.0",
-    "art": "Gordon Leggett",
-    "desc": "\"Fluffy clam chowder\" starts as a home-made traditional New England or Boston clam chowder (milk or cream-based chowder made with milk, butter, potatoes, salt p"
-   },
-   {
-    "f": "Bobby_has_Ben's_new_england_clam_chowder.jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY-SA 2.0",
-    "art": "Joshua Dickens",
-    "desc": "Bobby Flay has Ben's new england clam chowder in Williamsburg."
-   },
-   {
-    "f": "Clam_chowder.jpg",
-    "w": 1024,
-    "h": 768,
-    "lic": "Public domain",
-    "art": "Jon Sullivan",
-    "desc": "New England clam chowder"
-   },
-   {
-    "f": "2019-02-07_23_58_09_Campbell's_Home_Style_New_England_Clam_Chowder_after_being_heated_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Famartin",
-    "desc": "Campbell's Home Style New England Clam Chowder after being heated in the Franklin Farm section of Oak Hill, Fairfax County, Virginia"
-   },
-   {
-    "f": "2019-02-07_23_53_16_An_open_can_of_Campbell's_Home_Style_New_England_Clam_Chowder_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Famartin",
-    "desc": "An open can of Campbell's Home Style New England Clam Chowder in the Franklin Farm section of Oak Hill, Fairfax County, Virginia"
-   },
-   {
-    "f": "2019-02-07_23_53_57_Campbell's_Home_Style_New_England_Clam_Chowder_after_being_poured_into_a_bowl_but_before_being_heated_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Famartin",
-    "desc": "Campbell's Home Style New England Clam Chowder after being poured into a bowl but before being heated in the Franklin Farm section of Oak Hill, Fairfax County, "
-   },
-   {
-    "f": "Noyo_River_Grill_-_2021-08-23_-_Sarah_Stierch_02.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY 4.0",
-    "art": "Missvain",
-    "desc": "Clam chowder at Noyo River Grill in Fort Bragg, California."
-   },
-   {
-    "f": "Manhattan_Clam_Chowder_1.jpg",
-    "w": 850,
-    "h": 626,
-    "lic": "CC BY 2.0",
-    "art": "Alexa",
-    "desc": "Manhattan Clam Chowder"
-   },
-   {
-    "f": "Pier_Place_-_January_2025_-_Sarah_Stierch_01.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC0",
-    "art": "Missvain",
-    "desc": "Clam chowder at Pier Place, Point Arena, California"
-   },
-   {
-    "f": "Cup_of_clam_chowder,_with_saltines.jpg",
-    "w": 8160,
-    "h": 6120,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ser Amantio di Nicolao",
-    "desc": "Red Lobster, Arundel Mills"
-   }
-  ]
- },
- "b10cla-1": {
-  "q": "Manhattan clam chowder",
-  "c": [
-   {
-    "f": "Manhattan_Clam_Chowder_1.jpg",
-    "w": 850,
-    "h": 626,
-    "lic": "CC BY 2.0",
-    "art": "Alexa",
-    "desc": "Manhattan Clam Chowder"
-   },
-   {
-    "f": "Quail_07_bg_041506.jpg",
-    "w": 1024,
-    "h": 768,
-    "lic": "Public domain",
-    "art": "Jon SullivanThe original uploader was Y6y6y6 at English Wikipedia.",
-    "desc": "New England clam chowder"
-   },
-   {
-    "f": "ManhattanClamChowder.jpg",
-    "w": 1920,
-    "h": 2108,
-    "lic": "CC BY-SA 2.0",
-    "art": "stu_spivack",
-    "desc": "Manhattan clam chowderManhattan clam chowder"
-   },
-   {
-    "f": "Cup_of_clam_chowder,_with_saltines.jpg",
-    "w": 8160,
-    "h": 6120,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ser Amantio di Nicolao",
-    "desc": "Red Lobster, Arundel Mills"
-   },
-   {
-    "f": "Pier_Place_-_January_2025_-_Sarah_Stierch_01.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC0",
-    "art": "Missvain",
-    "desc": "Clam chowder at Pier Place, Point Arena, California"
-   },
-   {
-    "f": "Noyo_River_Grill_-_2021-08-23_-_Sarah_Stierch_02.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY 4.0",
-    "art": "Missvain",
-    "desc": "Clam chowder at Noyo River Grill in Fort Bragg, California."
-   },
-   {
-    "f": "Quincy_Market_-_Boston_Chowda_clam_chowder.jpg",
-    "w": 3456,
-    "h": 5184,
-    "lic": "CC BY-SA 3.0",
-    "art": "Jason Zhang",
-    "desc": "A bowl of clam chowder with oyster crackers from Boston Chowda at Quincy Market in Boston, Massachusetts."
-   },
-   {
-    "f": "Clam_Chowder_Picnic_(from_McGuire_Scrapbook)_MET_267452.jpg",
-    "w": 2406,
-    "h": 1950,
-    "lic": "CC0",
-    "art": "William Holbrook Beard",
-    "desc": "Drawing; Drawings"
-   },
-   {
-    "f": "Clam_Chowder_Picnic_(from_McGuire_Scrapbook)_MET_ap26.216.72.jpg",
-    "w": 1114,
-    "h": 978,
-    "lic": "CC0",
-    "art": "William Holbrook Beard",
-    "desc": "Drawing; Drawings"
-   },
-   {
-    "f": "2021-09-04_Fluffy_Clam_Chowder.jpg",
-    "w": 4677,
-    "h": 3122,
-    "lic": "CC BY-SA 4.0",
-    "art": "Gordon Leggett",
-    "desc": "\"Fluffy clam chowder\" starts as a home-made traditional New England or Boston clam chowder (milk or cream-based chowder made with milk, butter, potatoes, salt p"
-   },
-   {
-    "f": "Clam_chowder_with_beer_and_sour_dough_bread.jpg",
-    "w": 1280,
-    "h": 960,
-    "lic": "Public domain",
-    "art": "Jon Sullivan",
-    "desc": "Image title: Clam chowder with beer and sour dough bread Image from Public domain images website, http://www.public-domain-image.com/full-image/food-and-drink-p"
-   },
-   {
-    "f": "Imag0417.jpg",
-    "w": 2611,
-    "h": 1562,
-    "lic": "CC BY-SA 2.0",
-    "art": "MaxMahem",
-    "desc": "w/ Clam Chowder"
-   }
-  ]
- },
- "b10cla-2": {
-  "q": "Union Oyster House",
-  "c": [
-   {
-    "f": "Union_Oyster_House_-_photograph.jpg",
-    "w": 761,
-    "h": 962,
-    "lic": "Public domain",
-    "art": "Arthur C. Haskell",
-    "desc": "Union Oyster House, Boston, Massachusetts - photograph of front facade, as of 1945. This image is a cropped version from the Library of Congress online collecti"
-   },
-   {
-    "f": "Union-oyster-house-2.jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 3.0",
-    "art": "Schneidz",
-    "desc": "Union Oyster House"
-   },
-   {
-    "f": "Union-oyster-house-1.jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 3.0",
-    "art": "Schneidz",
-    "desc": "Union Oyster House"
-   },
-   {
-    "f": "Ye_Olde_Union_Oyster_House.jpg",
-    "w": 2988,
-    "h": 5312,
-    "lic": "CC BY-SA 4.0",
-    "art": "TanRo",
-    "desc": "First opened in 1862, this historic restaurant is one of the country's oldest."
-   },
-   {
-    "f": "Union_Oyster_House_Boston_plaque.jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Spudgun67",
-    "desc": "Union Oyster House Boston plaque erected 2003 at 41 Union St, Boston, MA 02108, United States"
-   },
-   {
-    "f": "Union_Oyster_House_-_Floor_Plan.jpg",
-    "w": 4100,
-    "h": 3323,
-    "lic": "Public domain",
-    "art": "",
-    "desc": "Union Oyster House, Boston, Massachusetts - floor plan and details. This image is a cropped version from the Library of Congress online collection; see catalog "
-   },
-   {
-    "f": "Union_Oyster_House.jpg",
-    "w": 4928,
-    "h": 3264,
-    "lic": "CC BY-SA 2.0",
-    "art": "Sayamindu Dasgupta",
-    "desc": "Ye Olde Union Oyster House"
-   },
-   {
-    "f": "Union_Oyster_House,_Boston,_MA.JPG",
-    "w": 3264,
-    "h": 2448,
-    "lic": "Public domain",
-    "art": "Daderot",
-    "desc": "Union Oyster House, Boston, Massachusetts, USA. I took this photograph."
-   },
-   {
-    "f": "Old_oyster_house_(Union_Oyster_House),_by_Edmund_L._Mitchell,_May_1959,_from_the_Digital_Commonwealth_-_commonwealth_w3765t90n.jpg",
-    "w": 6071,
-    "h": 4138,
-    "lic": "Public domain",
-    "art": "Edmund L. Mitchell",
-    "desc": "Old oyster house (Union Oyster House), by Edmund L. Mitchell, May 1959, from the Digital Commonwealth - commonwealth w3765t90n."
-   },
-   {
-    "f": "Back_view_of_the_Union_Oyster_House_(8907066435).jpg",
+    "f": "Khoresht-e_fesenjan.jpg",
     "w": 4288,
     "h": 2848,
     "lic": "CC BY 2.0",
-    "art": "lovinkat",
-    "desc": "Back view of the Union Oyster House"
+    "art": "stringparts",
+    "desc": "Fesenjān, a Persian stew of meat, pomegranate juice, and ground walnuts."
    },
    {
-    "f": "Union_Oyster_House_Sign,_2009_(53683787188).jpg",
-    "w": 2256,
-    "h": 1496,
-    "lic": "CC BY-SA 2.0",
-    "art": "Ethan Long",
-    "desc": "Union Oyster House Sign, 2009"
+    "f": "Persische_Küche_Hauptspeisen.jpg",
+    "w": 3792,
+    "h": 2885,
+    "lic": "CC BY-SA 4.0",
+    "art": "Alice Wiegand",
+    "desc": "Persian cuisine, top clockwise: Fesenjān (pomegranate and walnut stew), Bahmia (okra with lamb), Gheimeh, Ghormeh Sabzi"
    },
    {
-    "f": "Union_Oyster_House_2025.jpg",
-    "w": 4030,
-    "h": 2629,
-    "lic": "CC BY 4.0",
-    "art": "Seasider53",
-    "desc": "Union Oyster House, Boston"
+    "f": "TRADITIONAL_PERSIAN_CUISINE-_Bangalore_-_Karnataka_-_IMG_7678.jpg",
+    "w": 1834,
+    "h": 2438,
+    "lic": "CC BY-SA 4.0",
+    "art": "Lekhashree G",
+    "desc": "TRADITIONAL PERSIAN PLATTER An exquisite Persian meal consisting of Tahdig : a specialty of the cuisine, rich flavours topped with crisp caramelised rice and po"
+   },
+   {
+    "f": "TRADITIONAL_PERSIAN_CUISINE-_Bangalore_-_Karnataka_-_IMG_7706.jpg",
+    "w": 2156,
+    "h": 1681,
+    "lic": "CC BY-SA 4.0",
+    "art": "Lekhashree G",
+    "desc": "TRADITIONAL PERSIAN PLATTER An exquisite Persian meal consisting of Tahdig : a specialty of the cuisine, rich flavours topped with crisp caramelised rice and po"
+   },
+   {
+    "f": "Fesenjan_7861.jpg",
+    "w": 6048,
+    "h": 8064,
+    "lic": "CC BY-SA 4.0",
+    "art": "Darafsh",
+    "desc": "خورش فسنجان"
+   },
+   {
+    "f": "Fesenjon_1.JPG",
+    "w": 2816,
+    "h": 2112,
+    "lic": "CC0",
+    "art": "Miansari66",
+    "desc": "Irani fesenjon"
+   },
+   {
+    "f": "Fesenjon_Irani.JPG",
+    "w": 2816,
+    "h": 2112,
+    "lic": "CC0",
+    "art": "Miansari66",
+    "desc": "Fesenjon is an Irani dish"
+   },
+   {
+    "f": "Fesenjun_876.jpg",
+    "w": 1120,
+    "h": 1492,
+    "lic": "CC BY-SA 4.0",
+    "art": "Darafsh",
+    "desc": "خورش فسنجان"
+   },
+   {
+    "f": "Fisinjan-pilow_azerbaijani.JPG",
+    "w": 2822,
+    "h": 2882,
+    "lic": "CC BY-SA 4.0",
+    "art": "Tubus",
+    "desc": "Fsincan plov"
+   },
+   {
+    "f": "TRADITIONAL_PERSIAN_CUISINE-_Bangalore_-_Karnataka_-_526e44df-ee95-4107-998b-5a6c7e415beb.jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC BY-SA 4.0",
+    "art": "Lekhashree G",
+    "desc": "TRADITIONAL PERSIAN PLATTER An exquisite Persian meal consisting of Tahdig : a specialty of the cuisine, rich flavours topped with crisp caramelised rice and po"
    }
   ]
  },
- "b10cla-3": {
-  "q": "quahog clams",
+ "b11fes-1": {
+  "q": "Persepolis",
   "c": [
    {
-    "f": "Stuffies_Quahogs_Stuffed_Clam_(51487115652).jpg",
-    "w": 5184,
-    "h": 3888,
-    "lic": "CC BY 2.0",
-    "art": "ajay_suresh",
-    "desc": "Stuffies / Quahogs / Stuffed Clam"
+    "f": "Persépolis,_Irán,_2016-09-24,_DD_53.jpg",
+    "w": 6961,
+    "h": 5231,
+    "lic": "CC BY-SA 4.0",
+    "art": "Diego Delso",
+    "desc": "This is a photo of a monument in Iran identified by the ID"
    },
    {
-    "f": "Mercenaria_mercenaria_Planted_Marine_Tank.jpg",
+    "f": "Persépolis,_Irán,_2016-09-24,_DD_56.jpg",
+    "w": 8609,
+    "h": 3806,
+    "lic": "CC BY-SA 4.0",
+    "art": "Diego Delso",
+    "desc": "This is a photo of a monument in Iran identified by the ID"
+   },
+   {
+    "f": "Persépolis,_Irán,_2016-09-24,_DD_64-68_PAN.jpg",
+    "w": 18620,
+    "h": 4379,
+    "lic": "CC BY-SA 4.0",
+    "art": "Diego Delso",
+    "desc": "This is a photo of a monument in Iran identified by the ID"
+   },
+   {
+    "f": "Persépolis,_Irán,_2016-09-24,_DD_15.jpg",
+    "w": 8568,
+    "h": 5033,
+    "lic": "CC BY-SA 4.0",
+    "art": "Diego Delso",
+    "desc": "This is a photo of a monument in Iran identified by the ID"
+   },
+   {
+    "f": "Persepolis_24.11.2009_11-18-45.jpg",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 3.0",
+    "art": "Hansueli Krapf",
+    "desc": "Iran, Griffins"
+   },
+   {
+    "f": "Persepolis_Panorama_360_Virtual_Reality_Tachar_castle.jpg",
+    "w": 10622,
+    "h": 3731,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mshayati",
+    "desc": "This is a photo of a monument in Iran identified by the ID"
+   },
+   {
+    "f": "Persepolis,_Iran_15.jpg",
+    "w": 4574,
+    "h": 3050,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bernard Gagnon",
+    "desc": "Persepolis seen from SE, Iran"
+   },
+   {
+    "f": "2018-09-21_Iran,_Persepolis,_Tachara_(from_the_west).jpg",
+    "w": 2848,
+    "h": 4288,
+    "lic": "CC BY 4.0",
+    "art": "Laurens R. Krol",
+    "desc": "This is a photo of a monument in Iran identified by the ID"
+   },
+   {
+    "f": "2018-09-21_Iran,_Persepolis,_Tachara_(from_the_southeast).jpg",
+    "w": 3909,
+    "h": 2590,
+    "lic": "CC BY 4.0",
+    "art": "Laurens R. Krol",
+    "desc": "This is a photo of a monument in Iran identified by the ID"
+   },
+   {
+    "f": "Persepolis_-_Tomb_of_Artaxerxes_III_01.jpg",
+    "w": 4037,
+    "h": 2691,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bernard Gagnon",
+    "desc": "Tomb of Artaxerxes III, Persepolis, Iran"
+   },
+   {
+    "f": "2018-09-21_Iran,_Persepolis,_Tachara_(from_the_northeast).jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "CC BY 4.0",
+    "art": "Laurens R. Krol",
+    "desc": "This is a photo of a monument in Iran identified by the ID"
+   },
+   {
+    "f": "Persépolis,_Irán,_2016-09-24,_DD_76.jpg",
+    "w": 4970,
+    "h": 7506,
+    "lic": "CC BY-SA 4.0",
+    "art": "Diego Delso",
+    "desc": "Persepolis, Iran"
+   }
+  ]
+ },
+ "b11fes-2": {
+  "q": "Yalda night pomegranate",
+  "c": [
+   {
+    "f": "Yalda_night_1396_or_2017.jpg",
+    "w": 933,
+    "h": 807,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mohammadmosalman",
+    "desc": "Artificial pomegranate used in a Yalda Night (Farsi: شب یلدا) 2017 or 1396 (Iran)"
+   },
+   {
+    "f": "Grphymahyd_Persian_model_in_Yalda_Night_Style_2020_(3).jpg",
+    "w": 1169,
+    "h": 1377,
+    "lic": "CC BY-SA 2.0",
+    "art": "Grphy mahyd",
+    "desc": "Grphymahyd Persian model in Yalda Night Style. Yaldā Night (Persian: شب یلدا‎ shab-e yalda) or Chelleh Night is an Iranian Northern Hemisphere's winter solstice"
+   },
+   {
+    "f": "Yalda_Night_Exhibition_in_Kermanshah_11_(Mehr,_2025).jpg",
+    "w": 1280,
+    "h": 853,
+    "lic": "CC BY 4.0",
+    "art": "Sara Babaei",
+    "desc": "Translation of original description: On the eve of Yalda night, the Yalda Exhibition of Kermanshah has given a different atmosphere to the urban atmosphere with"
+   },
+   {
+    "f": "Yalda_Night_Exhibition_in_Kermanshah_13_(Mehr,_2025).jpg",
+    "w": 1280,
+    "h": 853,
+    "lic": "CC BY 4.0",
+    "art": "Sara Babaei",
+    "desc": "Translation of original description: On the eve of Yalda night, the Yalda Exhibition of Kermanshah has given a different atmosphere to the urban atmosphere with"
+   },
+   {
+    "f": "Yalda_Night_Exhibition_in_Kermanshah_4_(Mehr,_2025).jpg",
+    "w": 1280,
+    "h": 853,
+    "lic": "CC BY 4.0",
+    "art": "Sara Babaei",
+    "desc": "Translation of original description: On the eve of Yalda night, the Yalda Exhibition of Kermanshah has given a different atmosphere to the urban atmosphere with"
+   },
+   {
+    "f": "Yalda_2021_-_Palladium_Mall_2.jpg",
+    "w": 1280,
+    "h": 722,
+    "lic": "CC0",
+    "art": "Kassitian",
+    "desc": "Pomegranate as a symbol of Yalda - Palladium Mall, Zaaferanieh, Tehran, Iran - 2021"
+   },
+   {
+    "f": "Combination_of_Yalda_(Iranian_tradition)_and_Christmass_at_the_company._-fb_(5279210531).jpg",
+    "w": 1152,
+    "h": 864,
+    "lic": "CC BY 2.0",
+    "art": "Jadi from Iran",
+    "desc": "Combination of Yalda (Iranian tradition) and Christmass at the company. #fb"
+   },
+   {
+    "f": "Bazaar_of_Hamadan,_Yaldā_Night_-_21_December_2017_01.jpg",
+    "w": 1050,
+    "h": 638,
+    "lic": "CC BY 4.0",
+    "art": "Behzad Alipour",
+    "desc": "Bazaar of Hamadan, Yaldā Night - 21 December 2017. full gallery"
+   },
+   {
+    "f": "Bazaar_of_Hamadan,_Yaldā_Night_-_21_December_2017_05.jpg",
+    "w": 1050,
+    "h": 638,
+    "lic": "CC BY 4.0",
+    "art": "Behzad Alipour",
+    "desc": "Bazaar of Hamadan, Yaldā Night - 21 December 2017. full gallery"
+   }
+  ]
+ },
+ "b11fes-3": {
+  "q": "Gilan rice paddy",
+  "c": [
+   {
+    "f": "Gilan_-_Tutkabon_-_Sendes_-_Rice_field_-_panoramio.jpg",
+    "w": 4928,
+    "h": 3264,
+    "lic": "CC BY 3.0",
+    "art": "Alireza Javaheri",
+    "desc": "Gilan - Tutkabon - Sendes - Rice field"
+   },
+   {
+    "f": "Mechanized_rice_seedling_in_Davasara,_Rudsar,_Gilan_24_Tasnim.jpg",
+    "w": 800,
+    "h": 557,
+    "lic": "CC BY 4.0",
+    "art": "Omid Rajabipour",
+    "desc": "At the same time as the start of rice cultivation in the paddy fields of Gilan, mechanized rice seedling was carried out in the paddy fields of Davasara village"
+   }
+  ]
+ },
+ "b11fra-0": {
+  "q": "frango piri piri",
+  "c": [
+   {
+    "f": "2018-02-03_Chicken_Piri-Piri,_Albufeira_(1).JPG",
+    "w": 2384,
+    "h": 2301,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you",
+    "desc": "Chicken Piri piri (Frango Piri piri) is a Portuguese dish of barbecue chicken in which Piri piri peppers are sometimes used to flavour the bird usually in the f"
+   },
+   {
+    "f": "2018-02-03_Chicken_Piri-Piri,_Albufeira_(2).JPG",
+    "w": 3628,
+    "h": 2869,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you",
+    "desc": "Chicken Piri piri (Frango Piri piri) is a Portuguese dish of barbecue chicken in which Piri piri peppers are sometimes used to flavour the bird usually in the f"
+   },
+   {
+    "f": "2018-02-03_Chicken_Piri-Piri,_Albufeira.JPG",
+    "w": 3445,
+    "h": 3327,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you",
+    "desc": "Chicken Piri piri (Frango Piri piri) is a Portuguese dish of barbecue chicken in which Piri piri peppers are sometimes used to flavour the bird usually in the f"
+   },
+   {
+    "f": "Chicken_Piripiri,26_July_2015_(4).JPG",
+    "w": 5152,
+    "h": 3864,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you",
+    "desc": "Chicken Piri piri (Frango Piri piri) is a Portuguese dish of barbecue chicken in which Piri piri peppers are sometimes used to flavour the bird usually in the f"
+   },
+   {
+    "f": "Chicken_Piripiri,26_July_2015_(6).JPG",
+    "w": 5152,
+    "h": 3864,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you",
+    "desc": "Chicken Piri piri (Frango Piri piri) is a Portuguese dish of barbecue chicken in which Piri piri peppers are sometimes used to flavour the bird usually in the f"
+   },
+   {
+    "f": "Chicken_Piripiri,26_July_2015_(2).JPG",
+    "w": 5152,
+    "h": 3864,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you",
+    "desc": "Chicken Piri piri (Frango Piri piri) is a Portuguese dish of barbecue chicken in which Piri piri peppers are sometimes used to flavour the bird usually in the f"
+   },
+   {
+    "f": "Piri_piri_BiryaniG.jpg",
+    "w": 2797,
+    "h": 3111,
+    "lic": "CC BY-SA 4.0",
+    "art": "",
+    "desc": ""
+   },
+   {
+    "f": "Chicken,_french_fries,_and_bread_for_lunch,_Nando's_restaurant,_Rosslyn,_Arlington,_Virginia.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ser_Amantio_di_Nicolao",
+    "desc": "A dish of peri-peri chicken, chips, and garlic bread, served at a Nando's restaurant."
+   },
+   {
+    "f": "-2020-09-13_Barbequed_chicken,_Trimingham.JPG",
+    "w": 5152,
+    "h": 3864,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you",
+    "desc": "Chicken Piri piri cooking on a barbeque in the village of Trimingham, Norfolk, England."
+   },
+   {
+    "f": "Flame-grilled_PERi-PERi_chicken.jpg",
+    "w": 2285,
+    "h": 1714,
+    "lic": "CC BY-SA 4.0",
+    "art": "Banej",
+    "desc": "Nando's flame-grilled PERi-PERi chicken"
+   },
+   {
+    "f": "Piri_piri_Biryani_mixedH.jpg",
+    "w": 3072,
+    "h": 3570,
+    "lic": "CC BY-SA 4.0",
+    "art": "",
+    "desc": ""
+   }
+  ]
+ },
+ "b11fra-1": {
+  "q": "Nando's restaurant",
+  "c": [
+   {
+    "f": "Nando's_Carousel_Westfield,_2025_(01).jpg",
+    "w": 3145,
+    "h": 2098,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bahnfrend",
+    "desc": "Nando's Carousel Westfield"
+   },
+   {
+    "f": "Briggate_Nando's,_Leeds_Feb24.jpg",
+    "w": 4176,
+    "h": 2784,
+    "lic": "CC BY-SA 4.0",
+    "art": "Hullian111",
+    "desc": "The Nando's restaurant on Briggate in Leeds city centre"
+   },
+   {
+    "f": "Nando's_Restaurant_-_geograph.org.uk_-_4779340.jpg",
+    "w": 1200,
+    "h": 799,
+    "lic": "CC BY-SA 2.0",
+    "art": "Ian S",
+    "desc": "Nando's Restaurant"
+   },
+   {
+    "f": "Nandos-Canal-Walk.jpg",
+    "w": 675,
+    "h": 900,
+    "lic": "Public domain",
+    "art": "",
+    "desc": ""
+   },
+   {
+    "f": "Nando's_Restaurant,_Paisley_-_geograph.org.uk_-_6567140.jpg",
+    "w": 1280,
+    "h": 852,
+    "lic": "CC BY-SA 2.0",
+    "art": "Richard Dorrell",
+    "desc": "Nando's Restaurant, Paisley"
+   },
+   {
+    "f": "Nando’s_Munno_Para_Retail_Hub_20260414-122033.jpg",
+    "w": 4284,
+    "h": 5712,
+    "lic": "CC0",
+    "art": "RegionVisitor90",
+    "desc": "Sweet potato fries with Peri Peri salt served at Nando’s Munno Para Retail Hub"
+   },
+   {
+    "f": "Nando's_Malasia.jpg",
+    "w": 1000,
+    "h": 667,
+    "lic": "CC BY 2.0",
+    "art": "Krista",
+    "desc": "Nando's. Spotted: Gurney Plaza, Penang, Malaysia. Gist: Flame-grilled Peri-Peri Afro-Portuguese chicken . Oddity: Peri 3 Bean Salad, which is nowhere to be seen"
+   },
+   {
+    "f": "PERinaise_Classic_Burger_+_Reg_PERi-PERi_Chips_+_Drink,_Nando's_Karawara,_2026_(01).jpg",
+    "w": 2773,
+    "h": 2773,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bahnfrend",
+    "desc": "PERinaise Classic Burger + Reg PERi-PERi Chips + Drink"
+   },
+   {
+    "f": "Booth_seating,_Nando's_restaurant,_Rosslyn,_Arlington,_Virginia.jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ser_Amantio_di_Nicolao",
+    "desc": ""
+   },
+   {
+    "f": "PERinaise_Classic_Burger_+_Reg_PERi-PERi_Chips_+_Drink,_Nando's_Karawara,_2026_(02).jpg",
+    "w": 2783,
+    "h": 2783,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bahnfrend",
+    "desc": "PERinaise Classic Burger + Reg PERi-PERi Chips + Drink"
+   },
+   {
+    "f": "Counter_seating,_Nando's_restaurant,_Rosslyn,_Arlington,_Virginia.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ser_Amantio_di_Nicolao",
+    "desc": "Counter seating, Nando's restaurant, Rosslyn, Arlington, Virginia."
+   },
+   {
+    "f": "Nando's_Restaurant.jpg",
+    "w": 3102,
+    "h": 1890,
+    "lic": "CC BY-SA 2.0",
+    "art": "Bernard DUPONT",
+    "desc": "Golden Reef City Casino, Johannesburg, Gauteng, SOUTH AFRICA"
+   }
+  ]
+ },
+ "b11fra-2": {
+  "q": "African bird's eye chili",
+  "c": [
+   {
+    "f": "02-07-2017_African_Birds_Eye_Chili_or_Piri_piri,_(Capsicum_frutescens_cultivars),_Albufeira.JPG",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you",
+    "desc": "An example of an African Birds Eye Chili plant or Piri piri, (Capsicum frutescens cultivars) growing in the city of Albufeira, Algarve, Porugal."
+   },
+   {
+    "f": "Pili-pili.JPG",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 3.0",
+    "art": "No machine-readable author provided. Ali-baba assumed (based on copyright claims",
+    "desc": "graines de pili-pili séchées"
+   },
+   {
+    "f": "2017-12-12_Dried_Piri-piri_peppers,_Albufeira.JPG",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you",
+    "desc": "Piri-piri peppers or African Birds Eye Chili during the drying out process grown in a garden within the city of Albufeira, Algarve, Portugal"
+   },
+   {
+    "f": "Capsicum_frutescens_'Piri-piri'_(6674322781).jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 2.0",
+    "art": "Dinesh Valke from Thane, India",
+    "desc": "Capsicum frutescens 'Piri-piri'"
+   },
+   {
+    "f": "Piri_piri.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 3.0",
+    "art": "Orrling",
+    "desc": "Back to Lake Tanganyika. A flushed exciting bunch of red hot peppers that here and in South Africa are called Piripiri and have a strong association to both the"
+   },
+   {
+    "f": "Capsicum_frutescens_'Piri-piri'_(6674320757).jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 2.0",
+    "art": "Dinesh Valke from Thane, India",
+    "desc": "Capsicum frutescens 'Piri-piri'"
+   },
+   {
+    "f": "Capsicum_frutescens_'Piri-piri'_(6674324785).jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 2.0",
+    "art": "Dinesh Valke from Thane, India",
+    "desc": "Capsicum frutescens 'Piri-piri'"
+   },
+   {
+    "f": "30-07-2017_Southern_green_shield_bug,_(Nezara_viridula),_Albufeira_(1).JPG",
+    "w": 1984,
+    "h": 2710,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you",
+    "desc": "A example of a Southern green shield bug (Nezara viridula) found on a Piri-piri pepper plant in the neighbourhood of Areias de São João within the city of Albuf"
+   },
+   {
+    "f": "Community_leader,_South_Kivu_(12187658885).jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY 2.0",
+    "art": "Oxfam East Africa",
+    "desc": "Many people live in fear of violence or illegal taxation from armed forces and local authorities in this South Kivu village. Aimee Brown/Oxfam"
+   },
+   {
+    "f": "09-07-2017_Piri_piri_peppers.JPG",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you",
+    "desc": "An example of an African Birds Eye Chili plant or Piri piri, (Capsicum frutescens cultivars) growing in the city of Albufeira, Algarve, Porugal."
+   },
+   {
+    "f": "Piri-Piri_(50761245603).jpg",
+    "w": 2832,
+    "h": 3776,
+    "lic": "CC BY 2.0",
+    "art": "F Delventhal from Outside Washington, D.C., US",
+    "desc": "Piri-Piri"
+   },
+   {
+    "f": "30-07-2017_Southern_green_shield_bug,_(Nezara_viridula),_Albufeira_(2).JPG",
+    "w": 1412,
+    "h": 1909,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you",
+    "desc": "A example of a Southern green shield bug (Nezara viridula) found on a Piri-piri pepper plant in the neighbourhood of Areias de São João within the city of Albuf"
+   }
+  ]
+ },
+ "b11fra-3": {
+  "q": "Maputo",
+  "c": [
+   {
+    "f": "Maputo_Train_Station.jpg",
+    "w": 1024,
+    "h": 682,
+    "lic": "CC BY-SA 2.0",
+    "art": "Maurits &amp; Marjol from Cape Town, South Africa",
+    "desc": "Train Station, Maputo, Mozambique."
+   },
+   {
+    "f": "Maputo_seen_from_southeast_-_October_2006.jpg",
+    "w": 1973,
+    "h": 1313,
+    "lic": "CC BY-SA 3.0",
+    "art": "AmigoDia",
+    "desc": "Maputo seen from the air, from southeast."
+   },
+   {
+    "f": "Catedral_de_Maputo,_Moçambique.jpg",
+    "w": 2858,
+    "h": 3819,
+    "lic": "CC BY-SA 4.0",
+    "art": "Wisneyykarin",
+    "desc": "Church in Maputo"
+   },
+   {
+    "f": "Av._10_de_Novembro,_Maputo_2025.jpg",
+    "w": 2345,
+    "h": 3059,
+    "lic": "CC BY-SA 4.0",
+    "art": "Wisneyykarin",
+    "desc": "View for Maputo-Katembe Bridge, 2025"
+   },
+   {
+    "f": "Maputo_Seaside_View.jpg",
+    "w": 5056,
+    "h": 3792,
+    "lic": "CC BY-SA 4.0",
+    "art": "Claus Wonnemann",
+    "desc": "Maputo seaside view as seen from Katembe"
+   },
+   {
+    "f": "View_of_Maputo_City,_from_Alto_Mae.jpg",
     "w": 4032,
     "h": 3024,
     "lic": "CC BY-SA 4.0",
-    "art": "Coughdrop12",
-    "desc": "A Quahog (Mercenaria mercenaria) in a personal planted marine tank, prior to burrowing into the substrate. These are often sold as “Cleaner clams” and require l"
+    "art": "Wisneyykarin",
+    "desc": "View for the buildings at Maputo City on Alto-Mae, 2026"
    },
    {
-    "f": "Arctica_islandica_valves.jpg",
-    "w": 3600,
-    "h": 2700,
+    "f": "Baía_de_Maputo,_2026.jpg",
+    "w": 2427,
+    "h": 3236,
     "lic": "CC BY-SA 4.0",
-    "art": "Hans Hillewaert",
-    "desc": "Ocean quahog from the North Sea."
+    "art": "Wisneyykarin",
+    "desc": "View of Maputo Bay, 2026"
    },
    {
-    "f": "Mercenaria_mercenaria.jpg",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY-SA 3.0",
-    "art": "本人",
-    "desc": "Mercenaria mercenaria(ホンビノス)"
-   },
-   {
-    "f": "MercenariaDentition081111.jpg",
-    "w": 3941,
-    "h": 2010,
-    "lic": "CC BY-SA 3.0",
-    "art": "Wilson44691",
-    "desc": "Dentition of the left valve of the clam Mercenaria mercenaria (East Coast of North America)."
-   },
-   {
-    "f": "Petersen_1918_Plate_III._Venus_community.tif",
-    "w": 2442,
-    "h": 2685,
-    "lic": "Public domain",
-    "art": "C.G. Johannes Petersen",
-    "desc": "Drawing illustrating animals found in a 0.1 m^2 sample from the Venus-community in Kattegat. Depth 10-11 m. Venus gallina (18), Tellina fabula (10), Montacuta f"
-   },
-   {
-    "f": "Arctica_islandica_384934266.jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY 4.0",
-    "art": "Vsevolod Rudyi",
-    "desc": "Ocean Quahog (Arctica islandica) in Norway"
-   },
-   {
-    "f": "Honbinosugai-3D-QUYK-10669.jpg",
-    "w": 954,
-    "h": 699,
-    "lic": "CC0",
-    "art": "Ffish.asia",
-    "desc": "ホンビノスガイ（房総半島産）の3Dモデル｜外部リンク"
-   },
-   {
-    "f": "Clams,_illustration_from_The_Encyclopedia_of_Food_by_Artemas_Ward.jpg",
-    "w": 2449,
-    "h": 3601,
-    "lic": "Public domain",
-    "art": "Artemas Ward",
-    "desc": "Clams, illustration from The Encyclopedia of Food by Artemas Ward; soft clams, hard clams, tonging for Hard Clams, Digging Soft Clams"
-   },
-   {
-    "f": "Mercenaria_mercenaria2.jpg",
-    "w": 2272,
-    "h": 1704,
-    "lic": "CC BY-SA 3.0",
-    "art": "self",
-    "desc": "Mercenaria mercenaria"
-   },
-   {
-    "f": "Tawes_Crab_and_Clam_Bake_-_51588683480.jpg",
-    "w": 3000,
-    "h": 2400,
-    "lic": "CC BY 2.0",
-    "art": "MDGovpics",
-    "desc": "Governor Hogan enjoys the annual Tawes Crab &amp; Clam Bake by Steve Kwak at Governor's Reception Room, 100 State Circle, Annapolis MD 21401"
-   },
-   {
-    "f": "FMIB_48203_Quahaug_farm_of_Z_A_Howes_at_Wellfleet_Several_hundred_bushels_of_seed_quahaugs_are_planted_between_the_tide_lines_The.jpeg",
-    "w": 1332,
-    "h": 823,
-    "lic": "Public domain",
-    "art": "State of Massachusetts Fish and Game Commission",
-    "desc": "Quahaug farm of Z. A. Howes at Wellfleet. Several hundred bushels of seed quahaugs are planted between the tide lines. The boundaries of the grant are market wi"
-   }
-  ]
- },
- "b10dos-0": {
-  "q": "masala dosa",
-  "c": [
-   {
-    "f": "Masala_dosa_01.jpg",
-    "w": 4032,
-    "h": 2481,
+    "f": "Villa_algarve_in_maputo_01.jpg",
+    "w": 3008,
+    "h": 2000,
     "lic": "CC BY-SA 4.0",
-    "art": "Marajozkee",
-    "desc": "Masala dosa or masale dose is a variation of the popular South Indian food dosa, which has its origins in Tuluva Mangalorean cuisine. It is made from rice, lent"
+    "art": "Alexander Leisser",
+    "desc": "Villa Algarve in Maputo, Mocambique"
    },
    {
-    "f": "Masala_Dosa_and_Vada.jpg",
-    "w": 3573,
-    "h": 2786,
+    "f": "Plains_zebras_(Equus_quagga)_Maputo.jpg",
+    "w": 5613,
+    "h": 3743,
     "lic": "CC BY-SA 4.0",
-    "art": "Gannu03",
-    "desc": "Masala Dosa and Vada from Kerala"
+    "art": "Charles J. Sharp",
+    "desc": "Plains zebras (Equus quagga) in Maputo National Park, Mozambique"
    },
    {
-    "f": "Masala_dosa_2.jpg",
-    "w": 3000,
-    "h": 4000,
+    "f": "Casas_Coloridas_Malhangalene_B,_Maputo.jpg",
+    "w": 2940,
+    "h": 3920,
     "lic": "CC BY-SA 4.0",
-    "art": "Harpreet 712",
-    "desc": "South Indian dish"
+    "art": "Wisneyykarin",
+    "desc": "Colorful houses in Malhangalene B, Maputo"
    },
    {
-    "f": "Masala_Dosa_in_Ballygunge,_Kolkata.jpg",
-    "w": 3120,
-    "h": 4160,
-    "lic": "CC BY-SA 4.0",
-    "art": "Billjones94",
-    "desc": "Masala Dosa in Ballygunge, Kolkata. Photo taken on July 23, 2022."
-   },
-   {
-    "f": "Masala_dosa_from_Varanasi.jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Gannu03",
-    "desc": "Masala dosa from Varanasi"
-   },
-   {
-    "f": "Masala_Dosa_from_Kerala_3.jpg",
-    "w": 12240,
-    "h": 16320,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ganesh Mohan T",
-    "desc": "Masala Dosa from Kerala"
-   },
-   {
-    "f": "Masala_Dosa_in_Banana_Leaf_with_Chutney.jpg",
-    "w": 2741,
-    "h": 1770,
-    "lic": "CC BY 2.0",
-    "art": "ideowl",
-    "desc": "Masala Dosa in Banana Leaf with Chutney"
-   },
-   {
-    "f": "Masala_Dosa_from_Kerala_2.jpg",
-    "w": 12240,
-    "h": 16320,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ganesh Mohan T",
-    "desc": "Masala Dosa from Kerala"
-   },
-   {
-    "f": "Masala_Dosa_02.jpg",
-    "w": 3480,
-    "h": 4640,
-    "lic": "CC BY-SA 4.0",
-    "art": "Saisumanth532",
-    "desc": "Masala Dosa"
-   },
-   {
-    "f": "Masala_Dosa_from_Kochi,_Kerala,_India_-2069313.jpg",
-    "w": 2592,
-    "h": 1944,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ranjithsiji",
-    "desc": "Masala Dosa from Kochi, Kerala, India"
-   },
-   {
-    "f": "Masala_dosa_(10915).jpg",
-    "w": 1759,
-    "h": 2540,
-    "lic": "CC BY-SA 4.0",
-    "art": "Afsarnayakkan",
-    "desc": "ally consists of a crispy rice and lentil crepe (the dosa) filled with a spiced potato mixture (the masala). The key ingredients include rice, urad dal (black l"
-   },
-   {
-    "f": "Masala_Dosa_from_Udaipur.jpg",
-    "w": 12240,
-    "h": 16320,
-    "lic": "CC BY-SA 4.0",
-    "art": "Gannu03",
-    "desc": "Masala Dosa from Udaipur"
-   }
-  ]
- },
- "b10dos-1": {
-  "q": "dosa tawa",
-  "c": [
-   {
-    "f": "Conrad_Meit_-_Adam_und_Eva,_c._1510-17_(detail).png",
-    "w": 1077,
-    "h": 813,
-    "lic": "Public domain",
-    "art": "The original uploader was Rxhl at Wikimedia Commons.",
-    "desc": "Boxwood statuettes of Adam and Eve by Conrat Meit, completed between c. 1510 and c. 1515."
-   },
-   {
-    "f": "Tawa_Dosa.JPG",
-    "w": 3920,
-    "h": 2204,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kumawat10",
-    "desc": "Dosa in preparation"
-   },
-   {
-    "f": "Ambigram_tiny_sins_hurt_yeah_(pattern_-_animated).gif",
-    "w": 1000,
-    "h": 1000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Basile Morin",
-    "desc": "Ambigram tiny sins hurt yeah. 180° rotational symmetry. Purple text on turquoise background."
-   },
-   {
-    "f": "Ambigram_tiny_sins_hurt_yeah_(pattern).png",
-    "w": 6000,
-    "h": 6000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Basile Morin",
-    "desc": "Ambigram tiny sins hurt yeah. 180° rotational symmetry. Orange text on purple background."
-   },
-   {
-    "f": "Tamil_Nadu_Home_Dosa_Start.JPG",
-    "w": 3648,
-    "h": 2736,
-    "lic": "CC BY-SA 4.0",
-    "art": "Geecay",
-    "desc": "Dosa, South Indian Tiffin"
-   },
-   {
-    "f": "Tamil_Nadu_Home_Dosa_Back_side.JPG",
-    "w": 3648,
-    "h": 2736,
-    "lic": "CC BY-SA 4.0",
-    "art": "Geecay",
-    "desc": "Dosa, South Indian Tiffin"
-   },
-   {
-    "f": "Surnoli_dosa-_Bangalore_home-04_pic.jpg",
-    "w": 2448,
-    "h": 3264,
-    "lic": "CC BY-SA 4.0",
-    "art": "shruthi gaurav alva",
-    "desc": "Traditional sweet pancake breakfast item in Konkani households ( Gaud Saraswat Brahmins).Surnoli is a breakfast dosa item either slightly sweet the yellow versi"
-   },
-   {
-    "f": "Francisco_Camilo_-_The_Infant_Jesus_as_Victor_over_Sin_and_Death_-_c._1640-60.jpg",
-    "w": 3320,
-    "h": 4333,
-    "lic": "Public domain",
-    "art": "Francisco Camilo",
-    "desc": "The Infant Jesus as Victor over Sin and Death"
-   },
-   {
-    "f": "Adam_and_Eve_being_expelled_from_the_Garden_of_Eden.jpg",
-    "w": 3000,
-    "h": 2001,
-    "lic": "CC BY 4.0",
-    "art": "Kadumago",
-    "desc": "Classic scene of angels expelling Adam and Eve from the Garden of Eden."
-   },
-   {
-    "f": "Alegoría_del_infierno_(s._XVIII)_atribuido_a_Miguel_Jerónimo_Zendejas_en_Símbolo_y_Reino_01.jpg",
-    "w": 3000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Luis Alvaz",
-    "desc": "Miguel Jerónimo Zendejas, atribuido (Puebla, México, ca. 1724-1815) Alegoria del Infierno Mediados del siglo XVIII Museo Nacional de Historia, Castillo de Chapu"
-   },
-   {
-    "f": "Stones_against_sin_near_Fürber,_225974.jpg",
-    "w": 5446,
-    "h": 3623,
-    "lic": "CC BY-SA 4.0",
-    "art": "Zde",
-    "desc": "The so-called stones against sin. On the road between the Falkensteinkirche and Fürberg at Wolfgangsee."
-   },
-   {
-    "f": "Basilique-NDDE-vitrail-le_péché.jpg",
-    "w": 3877,
-    "h": 5815,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ideefixe",
-    "desc": "vitrail le péché d'Adam et d'Eve"
-   }
-  ]
- },
- "b10dos-2": {
-  "q": "Udupi restaurant",
-  "c": [
-   {
-    "f": "Arab_Udupi_restaurant_sign.JPG",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Jpbowen",
-    "desc": "Arab Udupi restaurant sign at night in Abu Dhabi, United Arab Emirates."
-   },
-   {
-    "f": "Neer_Dose_-_Hotel_Latha,_Kota,_Udupi_-_Karnataka_-_PXL2415.jpg",
+    "f": "Âmago_Coffee,_Maputo.jpg",
     "w": 3024,
     "h": 4032,
     "lic": "CC BY-SA 4.0",
-    "art": "Harikrishnan N",
-    "desc": "Neer dosa, literally meaning water dosa in Tulu, is a crêpe prepared from rice batter. Neer dosa is a delicacy from Tulu Nadu region, and part of Udupi - Mangal"
+    "art": "Wisneyykarin",
+    "desc": "âmago coffee, Maputo City"
    },
    {
-    "f": "Udupi_City_Centre.jpg",
-    "w": 1764,
-    "h": 878,
-    "lic": "CC BY-SA 4.0",
-    "art": "Creativedigitals",
-    "desc": "City Centre is all set to become a landmark for shopping destination in udupi. This lifestyle mall is designed for showrooms, service outlets and restaurants; t"
-   },
-   {
-    "f": "Gudbud_-_Diana_Restaurant,_Udupi_-_Karnataka_-_PXL6228.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Harikrishnan N",
-    "desc": "GudBud is an ice cream sundae very popular in Karnataka. Made of vanilla Ice cream, some fresh tropical fruits, maybe some nuts, topped with a generous scoop of"
-   },
-   {
-    "f": "Chocolate_Sundae_-_Diana_Restaurant,_Udupi_-_Karnataka_-_PXL1585.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Harikrishnan N",
-    "desc": "Chocolate Sundae - Chocolate ice cream, vanilla ice cream covered with chocolate sauce, nuts."
-   },
-   {
-    "f": "Udupi_Krishna,_SK_Jewellery,_and_London_Rock,_London,_Ontario,_2026-08-01.jpg",
-    "w": 4762,
-    "h": 3810,
-    "lic": "CC BY-SA 4.0",
-    "art": "Chris Woodrich",
-    "desc": "Udupi Krishna (198 Dundas Street), SK Jewellery (200 Dundas Street), and London Rock (202 Dundas Street), London, Ontario, 2026-08-01"
-   },
-   {
-    "f": "Hotel_diana_idly.jpg",
-    "w": 960,
-    "h": 1280,
-    "lic": "CC BY 2.0",
-    "art": "madhukar pai",
-    "desc": "Diana is probably the most famous udupi restaurant in udupi. So their idly better be good :) and they are! great stuff. a plate costs 10Rs."
-   },
-   {
-    "f": "Crab_Roast.jpg",
-    "w": 1280,
-    "h": 718,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kalpita.chakrabortty",
-    "desc": "If you are a seafood lover, you must try fish and other seafood delicacies from Konkan region of Karnataka. We had tried it from both Udupi and Mangalore before"
-   },
-   {
-    "f": "Pulikodel_-_Ash_gourd_in_coconut_gravy.jpg",
-    "w": 1541,
+    "f": "Jardim_dos_Namorados,_Maputo.jpg",
+    "w": 1536,
     "h": 2048,
     "lic": "CC BY-SA 4.0",
-    "art": "Radhikamprabhu82",
-    "desc": "Puli koddel (as we call this in konkani) is one of the traditional and authentic Udupi recipes made specially during the festive season in the temples. This dis"
-   },
-   {
-    "f": "Goli_baje_or_Mangalore_bajji.jpg",
-    "w": 3648,
-    "h": 2736,
-    "lic": "CC BY-SA 3.0",
-    "art": "Rayabhari",
-    "desc": "Goli baje or Mangaloe bajji,Udupi cuisine,India"
-   },
-   {
-    "f": "Colocasia-fritters.jpg",
-    "w": 1200,
-    "h": 780,
-    "lic": "CC BY-SA 4.0",
-    "art": "Vivekpat30",
-    "desc": "Colocasia leaves fritters"
-   },
-   {
-    "f": "Uduipi_sambhar.jpg",
-    "w": 800,
-    "h": 1200,
-    "lic": "CC BY-SA 4.0",
-    "art": "Sapanabehl",
-    "desc": "Udupi style sambhar recipe"
+    "art": "Wisneyykarin",
+    "desc": "Jardim dos Namorados in Maputo City, view for the sea."
    }
   ]
  },
- "b10dos-3": {
-  "q": "idli dosa batter grinder",
+ "b11gal-0": {
+  "q": "gallo pinto",
   "c": [
    {
-    "f": "Wet_grinder.JPG",
+    "f": "Gallo_pinto-IMG_0672.JPG",
+    "w": 3538,
+    "h": 3538,
+    "lic": "CC BY 3.0",
+    "art": "C T Johansson",
+    "desc": "Gallo pinto"
+   },
+   {
+    "f": "Gallo_Pinto.jpg",
+    "w": 2609,
+    "h": 2886,
+    "lic": "CC BY 4.0",
+    "art": "Gmasmcal",
+    "desc": "Nicaragüense Gallo Pinto"
+   },
+   {
+    "f": "Costa_Rican_Gallo_Pinto.jpg",
+    "w": 3888,
+    "h": 2592,
+    "lic": "CC BY 3.0",
+    "art": "Legendre17",
+    "desc": "Traditional Costa Rican breakfast. Gallo pinto made with rice, beans, fried egg, cheese, and corn tortilla. Taken at a restaurant in Zarcero, Alajuela, Costa Ri"
+   },
+   {
+    "f": "Gallo_pinto_cr.jpg",
+    "w": 1080,
+    "h": 1076,
+    "lic": "CC BY-SA 4.0",
+    "art": "Aleat88",
+    "desc": "Desayuno costarricense. Tomada en la escuela \"Costa Rica network food\""
+   },
+   {
+    "f": "Gallo_Pinto_at_breakfast.jpg",
+    "w": 900,
+    "h": 673,
+    "lic": "CC BY 2.0",
+    "art": "James Diggans from Washington, DC, USA",
+    "desc": "A Costa Rican breakfast with gallo pinto"
+   },
+   {
+    "f": "Secretary_Blinken_Makes_Gallo_Pinto_(51224860866).jpg",
+    "w": 7417,
+    "h": 4945,
+    "lic": "Public domain",
+    "art": "U.S. Department of State from United States",
+    "desc": "Secretary of State Antony J. Blinken makes Gallo Pinto with a locally employed staff member from U.S. Embassy San Jose in San Jose, Costa Rica on June 2, 2021. "
+   },
+   {
+    "f": "Secretary_Blinken_Makes_Gallo_Pinto_(51224860786).jpg",
+    "w": 7352,
+    "h": 4901,
+    "lic": "Public domain",
+    "art": "U.S. Department of State from United States",
+    "desc": "Secretary of State Antony J. Blinken makes Gallo Pinto with a locally employed staff member from U.S. Embassy San Jose in San Jose, Costa Rica on June 2, 2021. "
+   },
+   {
+    "f": "Secretary_Blinken_Makes_Gallo_Pinto_(51224152837).jpg",
+    "w": 7860,
+    "h": 5240,
+    "lic": "Public domain",
+    "art": "U.S. Department of State from United States",
+    "desc": "Secretary of State Antony J. Blinken makes Gallo Pinto with a locally employed staff member from U.S. Embassy San Jose in San Jose, Costa Rica on June 2, 2021. "
+   },
+   {
+    "f": "Nicaraguan_gallo_pinto.jpg",
+    "w": 2559,
+    "h": 1877,
+    "lic": "CC BY-SA 4.0",
+    "art": "Xaymacan",
+    "desc": "Gallo pinto bought at a Nicaraguan restaurant in Florida."
+   },
+   {
+    "f": "Desayuno_tradicional_de_Costa_Rica.jpg",
+    "w": 1200,
+    "h": 1600,
+    "lic": "CC BY 4.0",
+    "art": "Aherver",
+    "desc": "Traditional Costa Rican breakfast: gallo pinto, scrambled eggs, sausage, avocado, Turrialba cheese, natilla, banana, and toast"
+   },
+   {
+    "f": "Pinto_con_huevo.jpg",
+    "w": 2608,
+    "h": 4624,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pequeño mar",
+    "desc": "Pinto con huevo. Platillo típico de Costa Rica, que consiste en arroz blanco con frijoles negros, plátano frito y puede ir acompañado de huevo, pollo, cerdo o p"
+   },
+   {
+    "f": "CRI_07_2018_0120.jpg",
+    "w": 3000,
+    "h": 2000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mariordo (Mario Roberto Durán Ortiz)",
+    "desc": "Gallo pinto is the typical breakfast dish of Costa Rica. Gallo pinto is a mixture of rice and black beans, as shown served also with fried eggs, plantain, bacon"
+   }
+  ]
+ },
+ "b11gal-1": {
+  "q": "Salsa Lizano",
+  "c": [
+   {
+    "f": "Lizano_sauce.jpg",
+    "w": 3024,
+    "h": 3024,
+    "lic": "CC0",
+    "art": "Valereee",
+    "desc": "Lizano sauce"
+   },
+   {
+    "f": "Arrollados_salados_cr.jpg",
+    "w": 963,
+    "h": 569,
+    "lic": "CC BY-SA 4.0",
+    "art": "Aleat88",
+    "desc": "Arrollados de pan con relleno salado (jamón, queso crema, aceitunas, mostaza, salsa Lizano, chile dulce y cebolla) típicos de Costa Rica"
+   },
+   {
+    "f": "Empanadas_de_Costa_Rica_01.jpg",
+    "w": 4160,
+    "h": 3120,
+    "lic": "CC BY-SA 4.0",
+    "art": "Aleat88",
+    "desc": "Tradicionales empanadas costarricenses, hechas unas con harina de maíz frita y las otras con harina de trigo horneada. El relleno es de pollo con papas y de car"
+   },
+   {
+    "f": "Empanadas_de_Costa_Rica_02.png",
+    "w": 2643,
+    "h": 1982,
+    "lic": "CC BY-SA 4.0",
+    "art": "Aleat88",
+    "desc": "Tradicionales empanadas costarricenses, hechas unas con harina de maíz frita y las otras con harina de trigo horneada. El relleno es de pollo con papas y de car"
+   }
+  ]
+ },
+ "b11gal-2": {
+  "q": "Costa Rica breakfast casado",
+  "c": []
+ },
+ "b11gal-3": {
+  "q": "Managua",
+  "c": [
+   {
+    "f": "Avenida_Bolivar_A_Chavez.jpg",
+    "w": 2048,
+    "h": 1154,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jairo Cajina",
+    "desc": "Avenida ubicada cerca del Centro histórico de Managua donde esta la Antigua Catedral de Managua, Palacio Nacional, Asamblea Nacional, y otros edificios represen"
+   },
+   {
+    "f": "Downtown_Managua,_July_1994.jpg",
+    "w": 3152,
+    "h": 1935,
+    "lic": "CC BY 4.0",
+    "art": "James Postema",
+    "desc": "The vacant spaces and buildings of Managua, more than 20 years after the 1972 earthquake"
+   },
+   {
+    "f": "Managua_1956.jpg",
+    "w": 6683,
+    "h": 4979,
+    "lic": "Public domain",
+    "art": "US Army Map Service",
+    "desc": "Old map of Managua Honduras from 1956"
+   },
+   {
+    "f": "New_Flag_Of_Managua.png",
+    "w": 1500,
+    "h": 1000,
+    "lic": "CC0",
+    "art": "Aml-401",
+    "desc": "Updated Flag of Managua, Nicaragua"
+   },
+   {
+    "f": "1893_5c_Nicaragua_Managua_Yv52_Mi52.jpg",
+    "w": 600,
+    "h": 763,
+    "lic": "Public domain",
+    "art": "Hamilton Bank Note Co., New York",
+    "desc": "5 centavos issue 1893 Nicaragua, circle at Managua Yv52 Mi52"
+   },
+   {
+    "f": "Antigua_catedral_de_managua.jpg",
+    "w": 3472,
+    "h": 4624,
+    "lic": "CC0",
+    "art": "NicaraguaWikiprome",
+    "desc": "Facade of the Old Cathedral of Managua"
+   },
+   {
+    "f": "1897_20c_Nicaragua_Managua_YvT12_MiP12Y.jpg",
+    "w": 593,
+    "h": 645,
+    "lic": "Public domain",
+    "art": "Hamilton Bank Note Co",
+    "desc": "20 centavos violet Nicaragua Postage Due issue 1897, linear cancel at Managua YvT12 MiP12Y"
+   },
+   {
+    "f": "1897_50c_Nicaragua_FranqueoOfficial_Managua_YvS76_MiD81_Wz.jpg",
+    "w": 558,
+    "h": 622,
+    "lic": "Public domain",
+    "art": "Government of Nicaragua",
+    "desc": "50 centavos Nicaragua Franqueo Official, issue 1897 with watermark, violet linear at Managua. YvS76 MiD81 Wz"
+   },
+   {
+    "f": "Panoramica_De_Managua.jpg",
+    "w": 1024,
+    "h": 683,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jassonjairjjjj",
+    "desc": "Panoramica de Managua"
+   },
+   {
+    "f": "Metro_Managua_trffic.jpg",
+    "w": 3200,
+    "h": 1920,
+    "lic": "CC BY-SA 4.0",
+    "art": "Byralaal",
+    "desc": "Busy traffic in the heart of the new centre of Managua, Nicaragua."
+   },
+   {
+    "f": "Lake_Managua_from_the_Malecon.jpg",
+    "w": 3200,
+    "h": 1920,
+    "lic": "CC BY-SA 4.0",
+    "art": "Byralaal",
+    "desc": "At its sunset, the lake of Managua from the shore."
+   },
+   {
+    "f": "Old_Managua_Cathedral_from_Highway.jpg",
+    "w": 3200,
+    "h": 1920,
+    "lic": "CC BY-SA 4.0",
+    "art": "Byralaal",
+    "desc": "Antigua Catedral de Managua mirando desde el sureste."
+   }
+  ]
+ },
+ "b11gaz-0": {
+  "q": "gazpacho",
+  "c": [
+   {
+    "f": "Gazpacho_Cazuela_Barro.jpg",
+    "w": 2800,
+    "h": 2100,
+    "lic": "CC BY-SA 2.0",
+    "art": "Bocadorada",
+    "desc": "Gazpacho servido en una cazuela de barro"
+   },
+   {
+    "f": "Gazpacho_ingredients.png",
+    "w": 1080,
+    "h": 1300,
+    "lic": "CC BY-SA 4.0",
+    "art": "GeoO",
+    "desc": "Gazpacho ingredients. The visual was created on the basis of free images."
+   },
+   {
+    "f": "Gazpacho_de_tomate_y_pepino,_Mazatlán,_14_de_noviembre_de_2022_10.jpg",
+    "w": 4128,
+    "h": 2322,
+    "lic": "CC0",
+    "art": "El Nuevo Doge",
+    "desc": "Tomato and cucumber gazpacho, Mazatlán. Date: November 14, 2022."
+   },
+   {
+    "f": "Gazpacho_de_tomate_y_pepino,_Mazatlán,_14_de_noviembre_de_2022_12.jpg",
+    "w": 4128,
+    "h": 2322,
+    "lic": "CC0",
+    "art": "El Nuevo Doge",
+    "desc": "Tomato and cucumber gazpacho, Mazatlán. Date: November 14, 2022."
+   },
+   {
+    "f": "Gazpacho_andaluz.jpg",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY-SA 4.0",
+    "art": "Juan Emilio Prades Bel",
+    "desc": "Gazpacho andaluz, gastronomía tradicional de Andalucía (España)."
+   },
+   {
+    "f": "Gazpacho_de_tomate_y_pepino,_Mazatlán,_14_de_noviembre_de_2022_04.jpg",
+    "w": 4128,
+    "h": 2322,
+    "lic": "CC0",
+    "art": "El Nuevo Doge",
+    "desc": "Tomato and cucumber gazpacho, Mazatlán. Date: November 14, 2022."
+   },
+   {
+    "f": "Gazpacho,_chicken_breast,_and_asparagus,_all_cold_-_Massachusetts.jpg",
+    "w": 3006,
+    "h": 3003,
+    "lic": "CC BY-SA 4.0",
+    "art": "Daderot",
+    "desc": "Gazpacho, chicken breast, and asparagus, all cold - Massachusetts, USA."
+   },
+   {
+    "f": "Gazpacho_de_tomate_y_pepino,_Mazatlán,_14_de_noviembre_de_2022_15.jpg",
+    "w": 4128,
+    "h": 2322,
+    "lic": "CC0",
+    "art": "El Nuevo Doge",
+    "desc": "Tomato and cucumber gazpacho, Mazatlán. Date: November 14, 2022."
+   },
+   {
+    "f": "Gazpacho_de_tomate_y_pepino,_Mazatlán,_14_de_noviembre_de_2022_20.jpg",
+    "w": 4128,
+    "h": 2322,
+    "lic": "CC0",
+    "art": "El Nuevo Doge",
+    "desc": "Tomato and cucumber gazpacho, Mazatlán. Date: November 14, 2022."
+   },
+   {
+    "f": "Gazpacho_con_su_guarnición_-_jlastras.jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC BY 2.0",
+    "art": "Javier Lastras from España/Spain",
+    "desc": "Tazón de gazpacho, con su guarnición."
+   },
+   {
+    "f": "Gazpacho_-_Aperitivo.jpg",
+    "w": 2592,
+    "h": 3888,
+    "lic": "CC BY-SA 3.0",
+    "art": "Tamorlan",
+    "desc": "Gazpacho - Aperitivo (Madrid)"
+   },
+   {
+    "f": "Gazpacho_in_a_white_bowl.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 3.0",
+    "art": "E4024",
+    "desc": "Gazpacho elaborado por un editor de Wikipedia."
+   }
+  ]
+ },
+ "b11gaz-1": {
+  "q": "Don Quixote Sancho Panza",
+  "c": [
+   {
+    "f": "2017_Sotavento._Don_Quixote_e_Sancho_Panza._Galiza-2.jpg",
+    "w": 3388,
+    "h": 5082,
+    "lic": "CC BY-SA 4.0",
+    "art": "Luis Miguel Bugallo Sánchez (Lmbuga)",
+    "desc": "Don Quijote and Sancho with wind turbines. Sotavento, Xermade, Galicia (Spain)"
+   },
+   {
+    "f": "Bruxelles_-_Place_d'Espagne_-_Statue_Don_Quichotte_et_Sancho_Panza_(Lorenzo_Coullaut_Valera).jpg",
+    "w": 2985,
+    "h": 2676,
+    "lic": "CC0",
+    "art": "Romainbehar",
+    "desc": "Statue Don Quichotte et Sancho Panza, d'après Lorenzo Coullaut Valera."
+   },
+   {
+    "f": "Don_Quixote_Sancho_Panza,_Brussels.jpg",
+    "w": 3648,
+    "h": 5472,
+    "lic": "CC0",
+    "art": "Karmakolle",
+    "desc": "Don Quixote and Sancho Panza, Brussels"
+   },
+   {
+    "f": "Don_Quixote_and_Sancho_Panza,_Brussels.jpg",
+    "w": 4032,
+    "h": 1908,
+    "lic": "CC BY-SA 4.0",
+    "art": "Yair Haklai",
+    "desc": "Don Quixote and Sancho Panza by Lorenzo Coullaut Valera, Brussels"
+   },
+   {
+    "f": "Don_Quixote_and_Sancho_Panza,_Brussels-2.jpg",
+    "w": 1908,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Yair Haklai",
+    "desc": "Don Quixote and Sancho Panza by Lorenzo Coullaut Valera, Brussels"
+   },
+   {
+    "f": "Don_Quixote_and_Sancho_Panza,_Brussels-3.jpg",
+    "w": 1908,
+    "h": 1735,
+    "lic": "CC BY-SA 4.0",
+    "art": "Yair Haklai",
+    "desc": "Don Quixote and Sancho Panza by Lorenzo Coullaut Valera, Brussels"
+   },
+   {
+    "f": "20180907_Don_Quixote_and_Sancho_Panza_Brussels.jpg",
+    "w": 4512,
+    "h": 3012,
+    "lic": "CC BY 4.0",
+    "art": "Flocci Nivis",
+    "desc": "The statue depicting Don Quixote and Sancho Panza in Brussels."
+   },
+   {
+    "f": "Don_Quixote_and_Sancho_Panza_MET_DP805801.jpg",
+    "w": 3873,
+    "h": 2561,
+    "lic": "CC0",
+    "art": "Honoré Daumier",
+    "desc": "Drawing; Drawings"
+   },
+   {
+    "f": "Belgium-6517_-_Don_Quixote_(13935042848).jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 2.0",
+    "art": "Dennis G. Jarvis",
+    "desc": "The unforgettable characters of Don Quixote and his loyal aide Sancho Panza, are known throughout the world, even by many people who have not read the epic work"
+   },
+   {
+    "f": "Monumento_de_Don_Quixote_e_Sancho_Panza_en_Brusel.jpg",
+    "w": 1944,
+    "h": 2592,
+    "lic": "CC BY 2.0",
+    "art": "Antonio Zugaldia from Washington, D.C., United States",
+    "desc": "Quijote y Sancho, en la plaza de España."
+   },
+   {
+    "f": "Don_Quijote_y_Sancho_Panza.001_-_Brussel.JPG",
+    "w": 4160,
+    "h": 2340,
+    "lic": "CC BY-SA 4.0",
+    "art": "Fernando Losada Rodríguez",
+    "desc": "Don Quixote and Sancho Panza sculpture, Brussels (Belgium)."
+   },
+   {
+    "f": "Don_Quixote_and_Sancho_Panza_MET_68571.jpg",
+    "w": 2000,
+    "h": 1339,
+    "lic": "CC0",
+    "art": "Honoré Daumier",
+    "desc": "Drawing; Drawings"
+   }
+  ]
+ },
+ "b11gaz-2": {
+  "q": "salmorejo",
+  "c": [
+   {
+    "f": "Salmorejo_cordouan.JPG",
+    "w": 2592,
+    "h": 1936,
+    "lic": "CC0",
+    "art": "P.Lechien",
+    "desc": "Cordoban salmorejo."
+   },
+   {
+    "f": "Salmorejo_ingredients.png",
+    "w": 1620,
+    "h": 2025,
+    "lic": "CC BY-SA 4.0",
+    "art": "GeoO",
+    "desc": "Salmorejo ingredients. The visual was created on the basis of free images."
+   },
+   {
+    "f": "Salmorejo_served_in_Seville,_Spain.png",
+    "w": 3024,
+    "h": 3025,
+    "lic": "CC0",
+    "art": "Funknendai",
+    "desc": "Salmorejo served at a bar in Seville, Spain, July 2024"
+   },
+   {
+    "f": "Salmorejo_Sevilla.jpg",
+    "w": 1200,
+    "h": 1600,
+    "lic": "CC BY-SA 2.0",
+    "art": "Flickr.Whisker from France",
+    "desc": "Salmorejo."
+   },
+   {
+    "f": "Salmorejo.jpg",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY-SA 4.0",
+    "art": "Juan Emilio Prades Bel",
+    "desc": "Salmorejo cordobés."
+   },
+   {
+    "f": "Salmorejo_em_Córdova.jpg",
     "w": 1280,
     "h": 960,
     "lic": "Public domain",
-    "art": "Vinayak.s at English Wikipedia",
-    "desc": "This photograph was taken by me, Vinayak.S, at 15:05hrs IST, on 25th January 2006. It is one the popular types of wet grinders, used in many Indian households. "
-   }
-  ]
- },
- "b10egu-0": {
-  "q": "egusi soup",
-  "c": [
-   {
-    "f": "Pot_of_Egusi_soup.jpg",
-    "w": 4037,
-    "h": 2372,
-    "lic": "CC BY-SA 4.0",
-    "art": "Bukky658",
-    "desc": "This is an image with the theme \"Health and Wellness in Africa\" from:"
+    "art": "Adriao",
+    "desc": "Salmorejo at Cordoba, Spain."
    },
    {
-    "f": "Egusi_soup_in_a_plate.jpg",
-    "w": 3120,
-    "h": 4160,
-    "lic": "CC BY-SA 4.0",
-    "art": "Tesleemah",
-    "desc": "Egusi soup is made from grounded melon seeds, vegetables and fish/meat"
-   },
-   {
-    "f": "Egusi_soup_with_pounded_yam_and_assorted_meats.jpg",
-    "w": 1080,
-    "h": 1059,
-    "lic": "CC BY-SA 4.0",
-    "art": "Onyenachi64",
-    "desc": "Egusi soup with pounded yam and assorted meats"
-   },
-   {
-    "f": "Egusi_Soup._Egusi_is_the_indegenious_soup_of_Nigerians._This_soup_is_named_after_the_thickener_-Egusi;Egusi_is_gotten_from_Fluted_Pumpkin_or_Melon_seeds..jpg",
-    "w": 1944,
-    "h": 2592,
-    "lic": "CC BY-SA 4.0",
-    "art": "Okache Ruthie",
-    "desc": "This is an image of food from"
-   },
-   {
-    "f": "Egusi_soup_with_ponmo_and_beef.jpg",
-    "w": 720,
-    "h": 717,
-    "lic": "CC BY-SA 4.0",
-    "art": "Bukky658",
-    "desc": "This is an image with the theme \"Health and Wellness in Africa\" from:"
-   },
-   {
-    "f": "EGUSI_SOUP.JPG",
-    "w": 2592,
-    "h": 1728,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ask4ugo",
-    "desc": "NIGERIAN"
-   },
-   {
-    "f": "Egusi_and_bitter_leaf_soup..jpg",
-    "w": 1920,
-    "h": 1920,
-    "lic": "CC BY-SA 4.0",
-    "art": "Drkevwe",
-    "desc": "This is an image of food from"
-   },
-   {
-    "f": "EGUSI_UNSHELLED.JPG",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY-SA 3.0",
-    "art": "Zz411 at English Wikipedia",
-    "desc": "Egusi seeds with shells"
-   },
-   {
-    "f": "Egusi_soup_April.jpg",
-    "w": 4160,
-    "h": 6240,
-    "lic": "CC BY-SA 4.0",
-    "art": "Sasu photography",
-    "desc": "This is an image with the theme \"Farm to Plate\" from:"
-   },
-   {
-    "f": "Eba_and_Egusi_soup.JPG",
-    "w": 2448,
-    "h": 3264,
-    "lic": "CC BY-SA 4.0",
-    "art": "Phazipotash",
-    "desc": "This is an image of food from"
-   },
-   {
-    "f": "Egusi_soup_333.jpg",
-    "w": 6240,
-    "h": 4160,
-    "lic": "CC BY-SA 4.0",
-    "art": "Sasu photography",
-    "desc": "This is an image with the theme \"Farm to Plate\" from:"
-   },
-   {
-    "f": "Egusi_Okra_soup_ingredients.jpg",
-    "w": 4032,
-    "h": 2268,
-    "lic": "CC BY-SA 4.0",
-    "art": "Senator BNB",
-    "desc": "This is an image with the theme \"Farm to Plate\" from:"
-   }
-  ]
- },
- "b10egu-1": {
-  "q": "egusi seeds",
-  "c": [
-   {
-    "f": "EGUSI_UNSHELLED.JPG",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY-SA 3.0",
-    "art": "Zz411 at English Wikipedia",
-    "desc": "Egusi seeds with shells"
-   },
-   {
-    "f": "Egusi_(Melon_seeds).jpg",
-    "w": 2263,
-    "h": 3735,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ei'eke",
-    "desc": "This is an image with the theme \"Farm to Plate\" from:"
-   },
-   {
-    "f": "EGUSI.JPG",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY-SA 3.0",
-    "art": "Zz411 at English Wikipedia",
-    "desc": "Egusi seeds without shells"
-   },
-   {
-    "f": "Egusi_seeds.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC0",
-    "art": "Judethedeus",
-    "desc": "Egusi seeds used for egusi soup"
-   },
-   {
-    "f": "Cheerful_Egusi_Seller_(Melon_Seed).jpg",
-    "w": 4016,
-    "h": 6016,
-    "lic": "CC BY-SA 4.0",
-    "art": "Dappasolomon001",
-    "desc": "Cheerful Egusi Seller (Melon Seed)"
-   },
-   {
-    "f": "An_Egusi_seller.jpg",
-    "w": 4000,
-    "h": 6000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ei'eke",
-    "desc": "This is an image with the theme \"Farm to Plate\" from:"
-   },
-   {
-    "f": "Egusi_Soup._Egusi_is_the_indegenious_soup_of_Nigerians._This_soup_is_named_after_the_thickener_-Egusi;Egusi_is_gotten_from_Fluted_Pumpkin_or_Melon_seeds..jpg",
-    "w": 1944,
-    "h": 2592,
-    "lic": "CC BY-SA 4.0",
-    "art": "Okache Ruthie",
-    "desc": "This is an image of food from"
-   },
-   {
-    "f": "Egusi_soup_April.jpg",
-    "w": 4160,
-    "h": 6240,
-    "lic": "CC BY-SA 4.0",
-    "art": "Sasu photography",
-    "desc": "This is an image with the theme \"Farm to Plate\" from:"
-   },
-   {
-    "f": "Egusi_soup_and_Eba.jpg",
+    "f": "Salmorejo,_Madrid,_2018.jpg",
     "w": 3000,
     "h": 4000,
     "lic": "CC BY-SA 4.0",
-    "art": "Chioma Mbakwe (Tinuke)",
-    "desc": "A plate of Egusi (melon seed) soup and eba (made from fermented and roasted cassava) as side dish. This is a Nigerian cuisine."
+    "art": "Benjamín Núñez González",
+    "desc": "Salmorejo, Madrid"
    },
    {
-    "f": "Melon_seeds_(Egusi)_grinder.jpg",
-    "w": 1080,
-    "h": 720,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ei'eke",
-    "desc": "This is an image with the theme \"Farm to Plate\" from:"
-   },
-   {
-    "f": "Egusi_soup_in_a_plate.jpg",
-    "w": 3120,
-    "h": 4160,
-    "lic": "CC BY-SA 4.0",
-    "art": "Tesleemah",
-    "desc": "Egusi soup is made from grounded melon seeds, vegetables and fish/meat"
-   },
-   {
-    "f": "Melon_seeds.jpg",
-    "w": 2134,
-    "h": 3263,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ei'eke",
-    "desc": "This is an image with the theme \"Farm to Plate\" from:"
-   }
-  ]
- },
- "b10egu-2": {
-  "q": "egusi melon",
-  "c": [
-   {
-    "f": "Egusi_Soup._Egusi_is_the_indegenious_soup_of_Nigerians._This_soup_is_named_after_the_thickener_-Egusi;Egusi_is_gotten_from_Fluted_Pumpkin_or_Melon_seeds..jpg",
-    "w": 1944,
-    "h": 2592,
-    "lic": "CC BY-SA 4.0",
-    "art": "Okache Ruthie",
-    "desc": "This is an image of food from"
-   },
-   {
-    "f": "Melon_soup_(Egusi)_and_swallow_(_Nigerian_dish).jpg",
-    "w": 3135,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Beendy234",
-    "desc": "Melon soup (Egusi) and swallow ( Nigerian dish)"
-   },
-   {
-    "f": "Egusi_melon.jpg",
-    "w": 8000,
-    "h": 6000,
-    "lic": "CC BY 3.0",
-    "art": "Brigade Piron",
-    "desc": "Egusi melon"
-   },
-   {
-    "f": "Egusi_(Melon_seeds).jpg",
-    "w": 2263,
-    "h": 3735,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ei'eke",
-    "desc": "This is an image with the theme \"Farm to Plate\" from:"
-   },
-   {
-    "f": "African_Egusi_Melon_Plant.jpg",
-    "w": 2448,
-    "h": 3264,
-    "lic": "CC BY-SA 4.0",
-    "art": "Abdurrazaq A.F.O",
-    "desc": "Egusi Melon"
-   },
-   {
-    "f": "Cheerful_Egusi_Seller_(Melon_Seed).jpg",
-    "w": 4016,
-    "h": 6016,
-    "lic": "CC BY-SA 4.0",
-    "art": "Dappasolomon001",
-    "desc": "Cheerful Egusi Seller (Melon Seed)"
-   },
-   {
-    "f": "Melon_seeds_(Egusi)_grinder.jpg",
-    "w": 1080,
-    "h": 720,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ei'eke",
-    "desc": "This is an image with the theme \"Farm to Plate\" from:"
-   },
-   {
-    "f": "Egusi_soup_in_a_plate.jpg",
-    "w": 3120,
-    "h": 4160,
-    "lic": "CC BY-SA 4.0",
-    "art": "Tesleemah",
-    "desc": "Egusi soup is made from grounded melon seeds, vegetables and fish/meat"
-   },
-   {
-    "f": "A_plate_of_melon_soup_(egusi_soup).jpg",
-    "w": 1086,
-    "h": 1448,
-    "lic": "CC BY-SA 4.0",
-    "art": "Uduak123",
-    "desc": "A rich, thick Nigerian melon soup containing chunks of fish and meat, leafy vegetables and red palm oil"
-   },
-   {
-    "f": "Egusi_and_bitter_leaf_soup..jpg",
-    "w": 1920,
-    "h": 1920,
-    "lic": "CC BY-SA 4.0",
-    "art": "Drkevwe",
-    "desc": "This is an image of food from"
-   },
-   {
-    "f": "Egusi_melon_(Citrullus_mucosospermus)_on_vine_in_Nigeria.jpg",
-    "w": 960,
-    "h": 1280,
-    "lic": "CC BY 4.0",
-    "art": "Victorpeter001",
-    "desc": "An egusi melon (Citrullus mucosospermus) growing on its vine in Akwa Ibom State, Nigeria."
-   },
-   {
-    "f": "Big_lot_of_Egusi_soup.jpg",
-    "w": 842,
-    "h": 764,
-    "lic": "CC BY-SA 4.0",
-    "art": "Noila's Enterprises",
-    "desc": "Egusi soup also know as melon seed is a West Africa dish, popular in countries like Nigeria, Cameroon, Ghana"
-   }
-  ]
- },
- "b10egu-3": {
-  "q": "pounded yam egusi",
-  "c": [
-   {
-    "f": "Egusi_soup_with_pounded_yam_and_assorted_meats.jpg",
-    "w": 1080,
-    "h": 1059,
-    "lic": "CC BY-SA 4.0",
-    "art": "Onyenachi64",
-    "desc": "Egusi soup with pounded yam and assorted meats"
-   },
-   {
-    "f": "Pounded_Yam_and_Egusi_Soup.jpg",
-    "w": 2560,
-    "h": 1920,
-    "lic": "CC BY-SA 4.0",
-    "art": "Justdifference",
-    "desc": "This is an image of food from"
-   },
-   {
-    "f": "Pounded_yam_and_Egusi_soup.jpg",
-    "w": 3003,
-    "h": 3829,
-    "lic": "CC BY-SA 4.0",
-    "art": "OT Flow",
-    "desc": "This is an image with the theme \"Health and Wellness in Africa\" from:"
-   },
-   {
-    "f": "Pounded_yam_and_egusi_soup.jpg",
-    "w": 7087,
-    "h": 4724,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kambai Akau",
-    "desc": "During the 23/24 October 2021 A Hatch-Tyap-Wikipedia In-person Training Event."
-   },
-   {
-    "f": "EGUSI_SOUP_AND_POUNDED_YAM.JPG",
+    "f": "Salmorejo_-_Barajas.JPG",
     "w": 2592,
-    "h": 1728,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ask4ugo",
-    "desc": "NIGERIAN"
+    "h": 1936,
+    "lic": "CC BY-SA 3.0",
+    "art": "Tamorlan",
+    "desc": "Salmorejo"
    },
    {
-    "f": "Plates_of_Egusi_Soup_with_vegetables_and_wrapped_Pounded_Yam.jpg",
-    "w": 998,
-    "h": 1080,
-    "lic": "CC BY-SA 4.0",
-    "art": "James Moore200",
-    "desc": "Plates of Egusi Soup and wrapped Pounded Yam"
+    "f": "Salmorejo_at_Jaleo_DC.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY 2.0",
+    "art": "ShashiBellamkonda",
+    "desc": "Conejo en salmorejo con puré de albaricoques (Canary Islands-style marinated rabbit confit with apricot purée) at Jaleo in Washington, DC"
    },
    {
-    "f": "Pounded_yam_and_egusi_soup.png",
-    "w": 1312,
-    "h": 1199,
+    "f": "Salmorejo_cordobés.JPG",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 4.0",
+    "art": "Cillas",
+    "desc": "Salmorejo de Córdoba (Andalucía, España). Crema fría a base de tomates, pan, ajos, aceite de oliva, vinagre y sal, adornado con virutas de jamón serrano."
+   },
+   {
+    "f": "Salmorejo_cordobes_-_jlastras.jpg",
+    "w": 768,
+    "h": 1024,
+    "lic": "CC BY 2.0",
+    "art": "Javier Lastras from España/Spain",
+    "desc": "Salmorejo cordobés."
+   },
+   {
+    "f": "Salmorejo_201207.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 3.0",
+    "art": "Tirithel",
+    "desc": "Salmorejo con guarnición de jamón ibérico y huevo duro"
+   }
+  ]
+ },
+ "b11gaz-3": {
+  "q": "Eugénie de Montijo",
+  "c": [
+   {
+    "f": "Eugénie_de_Montijo,_Kejsarinna_av_Frankrike.jpg",
+    "w": 1172,
+    "h": 1596,
+    "lic": "Public domain",
+    "art": "Sergey Lvovich Levitsky",
+    "desc": ""
+   },
+   {
+    "f": "The_Empress_Eugénie_(Eugénie_de_Montijo,_1826–1920,_Condesa_de_Teba)_MET_DT10159.jpg",
+    "w": 1472,
+    "h": 1861,
     "lic": "CC0",
-    "art": "Theohilusjo",
-    "desc": "Pounded yam with egusi"
+    "art": "Franz Xaver Winterhalter",
+    "desc": ""
    },
    {
-    "f": "Pounded_Yam_with_Egusi_with_beef.jpg",
-    "w": 720,
+    "f": "Eugénie_de_Montijo_in_photograph.jpg",
+    "w": 606,
+    "h": 967,
+    "lic": "Public domain",
+    "art": "Sergey Lvovich Levitsky",
+    "desc": "Eugénie de Montijo in photograph"
+   },
+   {
+    "f": "Eugénie_de_Montijo,_Taiyo_magazine.jpg",
+    "w": 639,
+    "h": 963,
+    "lic": "Public domain",
+    "art": "博文館新社",
+    "desc": "Eugénie de Montijo, Empress consort of the French, as featured in the magazine Taiyō."
+   },
+   {
+    "f": "Kaiserin_Eugénie_der_Franzosen.jpg",
+    "w": 3130,
+    "h": 5176,
+    "lic": "Public domain",
+    "art": "Unknown authorUnknown author",
+    "desc": "L'Impératrice Eugénie"
+   },
+   {
+    "f": "Portret_van_Eugénie_de_Montijo,_keizerin_van_Frankrijk,_RP-F-F00677-AY.jpg",
+    "w": 1848,
+    "h": 1762,
+    "lic": "CC0",
+    "art": "Rijksmuseum",
+    "desc": "IdentificatieTitel(s): Fotoreproductie van een portret van Elisabeth Amalie Eugenie in Beieren, keizerin van OostenrijkObjecttype: foto carte-de-visite reproduc"
+   },
+   {
+    "f": "Empress_Eugénie_MET_DP259477.jpg",
+    "w": 2580,
+    "h": 3833,
+    "lic": "CC0",
+    "art": "Creator:Olympe Aguado de las Marismas",
+    "desc": "Photograph; Photographs"
+   },
+   {
+    "f": "S._M._L'IMPÉRATRICE_EUGÉNIE.png",
+    "w": 1749,
+    "h": 2493,
+    "lic": "Public domain",
+    "art": "After Franz Xaver Winterhalter / Edmond Morin / Henry Linton",
+    "desc": "Portrait of the French Empress Eugénie de Montijo. Wood engraving from 1858 by Edmond Morin and Henry Linton. (The original painting is a portrait by Franz Xave"
+   },
+   {
+    "f": "Eugénie_de_Montijo_(1911).jpg",
+    "w": 1784,
+    "h": 2309,
+    "lic": "Public domain",
+    "art": "Unknown authorUnknown author",
+    "desc": "Eugénie de Montijo - Pierrefonds (1911)"
+   },
+   {
+    "f": "Montijo_-_Callejero_15.jpg",
+    "w": 1268,
+    "h": 922,
+    "lic": "CC0",
+    "art": "Zarateman",
+    "desc": "Montijo (Badajoz)"
+   },
+   {
+    "f": "Eugénie_de_Montijo,_1861.jpg",
+    "w": 1024,
+    "h": 1117,
+    "lic": "Public domain",
+    "art": "Franz Xaver Winterhalter",
+    "desc": "Eugénie de Montijo by Franz Xaver Winterhalter, 1861"
+   },
+   {
+    "f": "L'impératrice_Eugénie_en_prière_MET_DP150965.jpg",
+    "w": 1465,
+    "h": 1867,
+    "lic": "CC0",
+    "art": "Gustave Le Gray",
+    "desc": "Photograph; Photographs"
+   }
+  ]
+ },
+ "b11khi-0": {
+  "q": "khinkali",
+  "c": [
+   {
+    "f": "Khinkali,_Restaurant_Aragvi.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 2.0",
+    "art": "Sandra C from Canada",
+    "desc": "Aragvi 832 Sheppard Ave W, Toronto"
+   },
+   {
+    "f": "Khinkali_mixed.jpg",
+    "w": 2736,
+    "h": 3648,
+    "lic": "CC BY-SA 4.0",
+    "art": "Chemipanda",
+    "desc": "Georgian Dumpling, Khinkali"
+   },
+   {
+    "f": "Kazbegi,_Khinkali,_Georgia.jpg",
+    "w": 4912,
+    "h": 3264,
+    "lic": "CC BY 4.0",
+    "art": "Vyacheslav Argenberg",
+    "desc": "Khinkali. Kazbegi, Stepantsminda, Mtskheta-Mtianeti, Georgia."
+   },
+   {
+    "f": "Khinkali_-_Batumi.jpg",
+    "w": 4624,
+    "h": 3472,
+    "lic": "CC BY-SA 4.0",
+    "art": "Francesc Fort",
+    "desc": "Xiaomiantuan estil georgià a un restaurant de València"
+   },
+   {
+    "f": "Khinkali_a_València.jpg",
+    "w": 4624,
+    "h": 3472,
+    "lic": "CC BY-SA 4.0",
+    "art": "Francesc Fort",
+    "desc": "Xiaomiantuan estil georgià a un restaurant de València"
+   },
+   {
+    "f": "Khinkali_-_Batumi_València.jpg",
+    "w": 4624,
+    "h": 3472,
+    "lic": "CC BY-SA 4.0",
+    "art": "Francesc Fort",
+    "desc": "Xiaomiantuan estil georgià a un restaurant de València"
+   },
+   {
+    "f": "Khinkali_a_València_-_Satsivi.jpg",
+    "w": 4624,
+    "h": 3472,
+    "lic": "CC BY-SA 4.0",
+    "art": "Francesc Fort",
+    "desc": "Xiaomiantuan estil georgià a un restaurant de València"
+   },
+   {
+    "f": "Khinkali_-_Traditional_Georgian_food.jpg",
+    "w": 3000,
+    "h": 3586,
+    "lic": "CC BY-SA 4.0",
+    "art": "Helen Owl",
+    "desc": "Traditional Georgian food"
+   },
+   {
+    "f": "Tbilisi,_Khachapuri_and_khinkali,_Georgian_traditional_food,_Georgia.jpg",
+    "w": 4912,
+    "h": 3264,
+    "lic": "CC BY 4.0",
+    "art": "Vyacheslav Argenberg",
+    "desc": "Khachapuri and khinkali. Georgian traditional food. Tbilisi, Georgia."
+   },
+   {
+    "f": "Khinkali_in_LALI.jpg",
+    "w": 1960,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Armineaghayan",
+    "desc": "Khinkali in LALI"
+   },
+   {
+    "f": "Pork_Khinkali_at_Georgia's_Feast,_Beijing_(20230719120524).jpg",
+    "w": 4032,
+    "h": 2688,
+    "lic": "CC BY-SA 4.0",
+    "art": "N509FZ",
+    "desc": "The \"Khinkali\" is a Georgian version of soup-filled buns, but it's boiled in water instead of steamed! The top is still raw, so the correct eating method is pin"
+   },
+   {
+    "f": "Irkutsk,_Georgian_food,_Khinkali,_Satsebeli,_Red_wine,_Russia.jpg",
+    "w": 4912,
+    "h": 3264,
+    "lic": "CC BY 4.0",
+    "art": "Vyacheslav Argenberg",
+    "desc": "Authentic Georgian food: khinkali, satsebeli, red semi-sweet wine. Irkutsk, Russia."
+   }
+  ]
+ },
+ "b11khi-1": {
+  "q": "Pasanauri",
+  "c": [
+   {
+    "f": "Entry_Pasanauri,_GE.jpg",
+    "w": 4128,
+    "h": 2322,
+    "lic": "CC BY-SA 4.0",
+    "art": "Raf24~commonswiki",
+    "desc": "Entry to Pasanauri, Georgia"
+   },
+   {
+    "f": "Near_Pasanauri,_Georgian_Military_Road._1900s.jpg",
+    "w": 776,
+    "h": 600,
+    "lic": "CC BY-SA 4.0",
+    "art": "AnonymousUnknown author",
+    "desc": "Near Pasanauri, Georgian Military Road. 1900s."
+   },
+   {
+    "f": "Pasanauri,_Georgia_-_panoramio.jpg",
+    "w": 3264,
+    "h": 2046,
+    "lic": "CC BY-SA 3.0",
+    "art": "G.N.",
+    "desc": "Pasanauri, Georgia"
+   },
+   {
+    "f": "Cows_passing_a_bridge_-_Pasanauri,_Georgia.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 2.0",
+    "art": "Fif' from Paris, France",
+    "desc": "Cows passing a bridge - Pasanauri, Georgia"
+   },
+   {
+    "f": "Pasanauri_1870s,_Toll-Gate.jpg",
+    "w": 760,
+    "h": 587,
+    "lic": "Public domain",
+    "art": "George Kennan",
+    "desc": "Georgian Military Road, Passanauri Toll-Gate."
+   },
+   {
+    "f": "View_towards_Tbilisi_from_Mt._Burvana,_Pasanauri_-_panoramio.jpg",
+    "w": 853,
     "h": 1280,
-    "lic": "CC BY-SA 4.0",
-    "art": "Niji07",
-    "desc": "A picture of a healthy meal."
+    "lic": "CC BY-SA 3.0",
+    "art": "Alex Mestiashvili",
+    "desc": "View towards Tbilisi from Mt. Burvana, Pasanauri"
    },
    {
-    "f": "Pounded_yam_and_egusi_soup_with_fish.jpg",
-    "w": 720,
-    "h": 1280,
+    "f": "Mt_Sapersheti_(view_from_Pasanauri).jpg",
+    "w": 3456,
+    "h": 2304,
     "lic": "CC BY-SA 4.0",
-    "art": "Niji07",
-    "desc": "A Picture of a healthy meal"
+    "art": "Yasuhiro Kojima",
+    "desc": "Mount Sapersheti (2,602 m) as viewed from Pasanauri, Mtskheta-Mtianeti, Georgia"
    },
    {
-    "f": "Egusi_soup_in_a_plate.jpg",
-    "w": 3120,
-    "h": 4160,
-    "lic": "CC BY-SA 4.0",
-    "art": "Tesleemah",
-    "desc": "Egusi soup is made from grounded melon seeds, vegetables and fish/meat"
+    "f": "View_almost_from_the_top_of_Sakorne_to_Pasanauri_-_panoramio.jpg",
+    "w": 5030,
+    "h": 2182,
+    "lic": "CC BY-SA 3.0",
+    "art": "Alex Mestiashvili",
+    "desc": "view almost from the top of Sakorne to Pasanauri"
    },
    {
-    "f": "Owo_Attire.png",
-    "w": 1080,
-    "h": 1475,
+    "f": "F._Gadayev._Georgian_Military_Road._1880s_18.jpg",
+    "w": 746,
+    "h": 600,
     "lic": "CC BY-SA 4.0",
-    "art": "Folake007",
-    "desc": "\"Omaloghomade\"- Proud Owo indigene Coming from the southwest part of Nigeria, Owo is an indigenous town in Ondo State. Known for its rich culture and food, espe"
+    "art": "Fyodor Gadayev (1858–1896)",
+    "desc": "F. Gadayev. Georgian Military Road. 1880s"
    },
    {
-    "f": "Yoruba_Dishes.png",
-    "w": 1079,
-    "h": 1045,
+    "f": "F._Gadayev._Georgian_Military_Road._1880s_01.jpg",
+    "w": 753,
+    "h": 600,
     "lic": "CC BY-SA 4.0",
-    "art": "Aidinoble",
-    "desc": "This is an image of food from"
+    "art": "Fyodor Gadayev (1858–1896)",
+    "desc": "F. Gadayev. Georgian Military Road. 1880s"
+   },
+   {
+    "f": "The_road,_near_Passanaur,_Groussie.jpg",
+    "w": 757,
+    "h": 1024,
+    "lic": "Public domain",
+    "art": "Unknown authorUnknown author",
+    "desc": "Georgian Military Road: The road, near Passanaur, Groussie, (i.e., Georgia), Russia"
+   },
+   {
+    "f": "Aragvi_-_panoramio.jpg",
+    "w": 1536,
+    "h": 1024,
+    "lic": "CC BY-SA 3.0",
+    "art": "Alex Mestiashvili",
+    "desc": "Aragvi"
+   }
+  ]
+ },
+ "b11khi-2": {
+  "q": "khinkali making",
+  "c": []
+ },
+ "b11khi-3": {
+  "q": "Georgian supra feast",
+  "c": [
+   {
+    "f": "Georgians_at_a_feast,_by_Castelli.jpg",
+    "w": 1973,
+    "h": 1171,
+    "lic": "Public domain",
+    "art": "Public domainPublic domainfalsefalse This work is in the public domain in its co",
+    "desc": "Georgians at a feast, by Castelli"
+   },
+   {
+    "f": "Georgians_at_a_feast,_by_Castelli_(2).jpg",
+    "w": 2117,
+    "h": 1156,
+    "lic": "Public domain",
+    "art": "Public domainPublic domainfalsefalse This work is in the public domain in its co",
+    "desc": "Georgians at a feast, by Castelli"
+   },
+   {
+    "f": "Georgians_at_a_feast,_by_Castelli_(3).jpg",
+    "w": 1881,
+    "h": 1121,
+    "lic": "Public domain",
+    "art": "Public domainPublic domainfalsefalse This work is in the public domain in its co",
+    "desc": "Georgians at a feast, by Castelli"
+   },
+   {
+    "f": "Georgian_Feast_(7).jpg",
+    "w": 2576,
+    "h": 1932,
+    "lic": "CC BY 2.0",
+    "art": "rugbyxm",
+    "desc": "...finally after the fast"
+   },
+   {
+    "f": "Georgian_Feast.jpg",
+    "w": 2576,
+    "h": 1932,
+    "lic": "CC BY 2.0",
+    "art": "rugbyxm",
+    "desc": "Georgian Feast"
+   },
+   {
+    "f": "Pirosmani._Feast_of_Three_Noblemen.jpg",
+    "w": 605,
+    "h": 750,
+    "lic": "Public domain",
+    "art": "Niko Pirosmani",
+    "desc": ""
+   },
+   {
+    "f": "Seven_men_in_Cossak_costume,_posing_as_if_at_a_feast,_Georgia_(Republic).jpg",
+    "w": 3836,
+    "h": 2890,
+    "lic": "Public domain",
+    "art": "James Guthrie Harbord Collection",
+    "desc": "Seven men in Cossak costume, posing as if at a feast, Georgia (Republic)"
+   },
+   {
+    "f": "Celebration_by_Pirosmani.jpg",
+    "w": 1185,
+    "h": 623,
+    "lic": "Public domain",
+    "art": "Niko Pirosmani",
+    "desc": "Ein georgisches Supra, häufiges Motiv in den Bildern Pirosmanis."
+   },
+   {
+    "f": "Pirosmani._Family_party.jpg",
+    "w": 1000,
+    "h": 679,
+    "lic": "Public domain",
+    "art": "Niko Pirosmani",
+    "desc": ""
+   },
+   {
+    "f": "Pirosmani._Tiflis_(Tbilisi)_Shopkeepers_Dining_with_Phonograph_(Oilcloth_176x116).jpg",
+    "w": 1837,
+    "h": 2801,
+    "lic": "Public domain",
+    "art": "Niko Pirosmani",
+    "desc": ""
+   },
+   {
+    "f": "Pirosmani_kutezh.jpg",
+    "w": 1184,
+    "h": 760,
+    "lic": "Public domain",
+    "art": "Niko Pirosmani",
+    "desc": ""
+   },
+   {
+    "f": "სუფრა.jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY 2.0",
+    "art": "Thomas Quine",
+    "desc": "Berlin 2014"
    }
   ]
  }
