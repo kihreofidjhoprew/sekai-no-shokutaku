@@ -1,140 +1,140 @@
 [
  {
-  "f": "Loco_moco_001.jpg",
-  "out": "img/inl/locomoco-1.jpg",
+  "f": "Yassa_poisson.jpg",
+  "out": "img/inl/yassa-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Downtown_Hilo_-_panoramio.jpg",
-  "out": "img/inl/locomoco-2.jpg",
+  "f": "Rice_paddy,_Casamance,_Senegal.jpg",
+  "out": "img/inl/yassa-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Breakfast_(1088868114).jpg",
-  "out": "img/inl/locomoco-3.jpg",
+  "f": "Poulet_yassa_01.jpg",
+  "out": "img/inl/yassa-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Wardsplatelunch.jpg",
-  "out": "img/inl/locomoco-4.jpg",
+  "f": "Pirogues_-_Saint-Louis._Senegal.jpg",
+  "out": "img/inl/yassa-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Kayseride_bir_restoranda_Kayseri_mantısı_(cropped).jpg",
-  "out": "img/inl/manti-1.jpg",
+  "f": "Asado_argentino_a_la_parrilla_con_chorizos_y_achuras.jpg",
+  "out": "img/inl/asado-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Kayseri_Mantısı.jpg",
-  "out": "img/inl/manti-2.jpg",
+  "f": "Gauchos_preparando_asado_(circa_1916).jpg",
+  "out": "img/inl/asado-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Women_making_manti.jpg",
-  "out": "img/inl/manti-3.jpg",
+  "f": "Gaucho_preparando_el_asado_en_San_Antonio_de_Areco,_Argentina_(2360383807).jpg",
+  "out": "img/inl/asado-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Manti_in_a_metal_plate.jpg",
-  "out": "img/inl/manti-4.jpg",
+  "f": "El_caminito2_-_Buenos_Aires_-_Argentina.jpg",
+  "out": "img/inl/asado-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Nasi_lemak_on_banana_leaf.jpg",
-  "out": "img/inl/nasilemak-1.jpg",
+  "f": "Bacalhau_a_Bras.jpg",
+  "out": "img/inl/bacalhau-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Stacked_packs_of_nasi_lemak,_Seremban.jpg",
-  "out": "img/inl/nasilemak-2.jpg",
+  "f": "Stockfish_LC0149.jpg",
+  "out": "img/inl/bacalhau-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Nasi_Lemak_Traditional,_Khas_Pulau_Pinang,_Malaysia.jpg",
-  "out": "img/inl/nasilemak-3.jpg",
+  "f": "Sagres_+_Creoula_(18679868150).jpg",
+  "out": "img/inl/bacalhau-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Sambal_Ikan_Bilis_Nasi_Lemak.jpg",
-  "out": "img/inl/nasilemak-4.jpg",
+  "f": "Bacalhau_a_bras_en_Mil_Estorias_(52214548936).jpg",
+  "out": "img/inl/bacalhau-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Pozole_rojo_para_la_comida.jpg",
-  "out": "img/inl/pozole-1.jpg",
+  "f": "Бешбармак_-_казахское_национальное_блюдо.jpg",
+  "out": "img/inl/beshbarmak-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Pozole.jpg",
-  "out": "img/inl/pozole-2.jpg",
+  "f": "Бесбармақ,ұлттық_тағам.jpg",
+  "out": "img/inl/beshbarmak-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Xipe_Totec_Tepean_Front.jpg",
-  "out": "img/inl/pozole-3.jpg",
+  "f": "Бешбармак_из_говядины_01.jpg",
+  "out": "img/inl/beshbarmak-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Pozole_verde_estilo_Guerrero.JPG",
-  "out": "img/inl/pozole-4.jpg",
+  "f": "'Horse_meat_sausages'_in_Chorsu_Bazaar.jpg",
+  "out": "img/inl/beshbarmak-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Shakshuka_by_Calliopejen1.jpg",
-  "out": "img/inl/shakshuka-1.jpg",
+  "f": "Durban's_Famous_Mutton_Bunny_Chow.jpg",
+  "out": "img/inl/bunnychow-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Harissa_Sauce.JPG",
-  "out": "img/inl/shakshuka-2.jpg",
+  "f": "Grey_Street_Masjid_(Grey_&Queen_Street)-20140223.jpg",
+  "out": "img/inl/bunnychow-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "113342_dr._shakshuka_PikiWiki_Israel.jpg",
-  "out": "img/inl/shakshuka-3.jpg",
+  "f": "Chicken_Curry_Bunny_Chow.JPG",
+  "out": "img/inl/bunnychow-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Breakfast_of_bread_and_shakshuka_at_Artjuna_cafe,_Goa.jpg",
-  "out": "img/inl/shakshuka-4.jpg",
+  "f": "Kota_Joe.jpg",
+  "out": "img/inl/bunnychow-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
