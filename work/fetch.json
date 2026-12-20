@@ -1,86 +1,92 @@
 [
  {
-  "out": "img/inl/haggis-1.jpg",
-  "f": "Haggis_on_a_platter.jpg",
-  "lic": "CC BY-SA 3.0",
-  "art": "Kim Traynor"
+  "out": "img/inl/bobotie-1.jpg",
+  "f": "Bobotie_South_Africa.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Olivier Lemoine Photographe professionnel vigne / vin, Beaune, Bourgogne, (https://Photo-Terroir.fr)"
  },
  {
-  "out": "img/inl/haggis-2.jpg",
-  "f": "1794_Robert_Burns_portrait_after_A._Nasmyth_by_J._Beugo.jpg",
-  "lic": "Public domain",
-  "art": "John Beugo"
- },
- {
-  "out": "img/inl/haggis-3.jpg",
-  "f": "MacSween_Vegetarian_Haggis.jpg",
+  "out": "img/inl/bobotie-3.jpg",
+  "f": "Bo-Kaap,_Cape_Town_-_BoKaap3893.jpg",
   "lic": "CC0",
-  "art": "Melissa Highton"
+  "art": "lumoplank"
  },
  {
-  "out": "img/inl/haggis-4.jpg",
-  "f": "Wild_Haggis.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "MyName (StaraBlazkova)"
- },
- {
-  "out": "img/inl/fondue-1.jpg",
-  "f": "Swiss_cheese_fondue.JPG",
-  "lic": "CC0",
-  "art": "Brücke-Osteuropa"
- },
- {
-  "out": "img/inl/fondue-3.jpg",
-  "f": "Fondue_au_chocolat.JPG",
-  "lic": "CC BY-SA 3.0",
-  "art": "Jpbazard Jean-Pierre Bazard"
- },
- {
-  "out": "img/inl/jollof-1.jpg",
-  "f": "JOLLOF_RICE_WITH_CHICKEN.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "DromoTetteh"
- },
- {
-  "out": "img/inl/jollof-3.jpg",
-  "f": "Jollof_Rice_Ghana.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Fquasie"
- },
- {
-  "out": "img/inl/jollof-4.jpg",
-  "f": "Jollof_in_Ghana.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Fquasie"
- },
- {
-  "out": "img/inl/injera-1.jpg",
-  "f": "Traditional_Injera_Making.JPG",
-  "lic": "CC BY-SA 4.0",
-  "art": "Natnael Tadele"
- },
- {
-  "out": "img/inl/injera-3.jpg",
-  "f": "The_Teff_Harvest,_Northern_Ethiopia_(3131617016).jpg",
+  "out": "img/inl/bobotie-4.jpg",
+  "f": "Spiced_Bobotie_(52930716473).jpg",
   "lic": "CC BY 2.0",
-  "art": "A. Davey from Where I Live Now: Pacific Northwest"
+  "art": "Steven Miller"
  },
  {
-  "out": "img/inl/injera-4.jpg",
-  "f": "Ethiopian_fasting_platter.jpg",
-  "lic": "CC0",
-  "art": "Jbinthecity"
+  "out": "img/inl/couscous-3.jpg",
+  "f": "Cuscus_a_Trapani.jpg",
+  "lic": "CC BY 4.0",
+  "art": "Civa61"
  },
  {
-  "out": "img/inl/tagine-1.jpg",
-  "f": "Moroccan_food-Chicken_tagine_with_preserved_lemons_and_olives-01.jpg",
-  "lic": "CC BY 2.0",
-  "art": "Foodista"
+  "out": "img/inl/couscous-4.jpg",
+  "f": "San_Vito_Lo_Capo_view.jpg",
+  "lic": "CC BY 3.0",
+  "art": "Mateusz Giełczyński"
  },
  {
-  "out": "img/inl/tagine-4.jpg",
-  "f": "Img02417-Safi-BabChaaba-200605.jpg",
+  "out": "img/inl/fufu-1.jpg",
+  "f": "Fufu_and_light_soup_in_asanka.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "daSupremo"
+ },
+ {
+  "out": "img/inl/fufu-2.jpg",
+  "f": "A_Woman_Pounding_Fufu_in_Accra_Ghana.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Sheihu Salawatia"
+ },
+ {
+  "out": "img/inl/fufu-3.jpg",
+  "f": "Fufu_1.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "HarunaSylvester"
+ },
+ {
+  "out": "img/inl/moambe-1.jpg",
+  "f": "Poulet_à_la_moambe.JPG",
+  "lic": "CC BY-SA 4.0",
+  "art": "Brigade Piron"
+ },
+ {
+  "out": "img/inl/moambe-2.jpg",
+  "f": "Plat_de_Nyembwe.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Mabiala serge"
+ },
+ {
+  "out": "img/inl/moambe-3.jpg",
+  "f": "Matonge.jpg",
+  "lic": "CC BY-SA 2.5",
+  "art": "Finne Boonen"
+ },
+ {
+  "out": "img/inl/koshary-1.jpg",
+  "f": "Egyptian_Koshari.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Basma"
+ },
+ {
+  "out": "img/inl/koshary-2.jpg",
+  "f": "Claudia_Roden_2012_(cropped).jpg",
   "lic": "CC BY-SA 3.0",
-  "art": "ArishG"
+  "art": "Navaro"
+ },
+ {
+  "out": "img/inl/koshary-3.jpg",
+  "f": "Flickr_-_Gaspa_-_Cairo,_Abou_Tarek_restourant.jpg",
+  "lic": "CC BY 2.0",
+  "art": "Francesco Gasparetti from Senigallia, Italy"
+ },
+ {
+  "out": "img/inl/koshary-4.jpg",
+  "f": "Abu_tariq_koshari.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "Morios"
  }
 ]
