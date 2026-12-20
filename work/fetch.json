@@ -1,110 +1,80 @@
 [
  {
-  "out": "img/hoppinjohn.jpg",
-  "f": "Plate_of_Hoppin'_John.jpg",
-  "lic": "CC BY 2.0",
-  "art": "jeffreyw"
- },
- {
-  "out": "img/hist/hoppinjohn.jpg",
-  "f": "Gullah_s_carolina_1790.jpg",
-  "lic": "Public domain",
-  "art": "Attributed to John Rose"
- },
- {
-  "out": "img/inl/hoppinjohn-1.jpg",
-  "f": "BlackEyedPeas.JPG",
+  "out": "img/inl/plov-1.jpg",
+  "f": "Plov_Tashkent.jpg",
   "lic": "CC BY-SA 3.0",
-  "art": "Toby Hudson"
+  "art": "Ekrem Canli"
  },
  {
-  "out": "img/inl/hoppinjohn-2.jpg",
-  "f": "Charleston_-_King_Street_01.jpg",
-  "lic": "Public domain",
-  "art": "Published for Martschink Sales Co., Charleston by E. C. Kropp Co."
+  "out": "img/inl/plov-2.jpg",
+  "f": "Portrait_of_Avicenna;_anon.,_Wellcome_M0009341.jpg",
+  "lic": "CC BY 4.0",
+  "art": ""
  },
  {
-  "out": "img/inl/hoppinjohn-3.jpg",
-  "f": "Collard_greens_on_a_stovetop.jpg",
+  "out": "img/inl/plov-3.jpg",
+  "f": "Приготовление_узбекского_плова_в_Ташкенте.jpg",
   "lic": "CC BY-SA 4.0",
-  "art": "Nolabob"
+  "art": "Игорь Улитин"
  },
  {
-  "out": "img/inl/hoppinjohn-4.jpg",
-  "f": "Charleston_South_Carolina-Ashley_River_beyond_flooded_rice_field_at_Middleton_Place_Plantation-20060430150916.jpg",
+  "out": "img/inl/falafel-1.jpg",
+  "f": "Falafel_frying_in_Aleppo.jpg",
   "lic": "CC BY-SA 4.0",
-  "art": "Brian Zinnel"
+  "art": "Preacher lad"
  },
  {
-  "out": "img/tangyuan.jpg",
-  "f": "Wufangzhai_Tangyuan_in_Wuhan.jpg",
+  "out": "img/inl/falafel-3.jpg",
+  "f": "Falafels_2.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "Popo le Chien"
+ },
+ {
+  "out": "img/inl/maqluba-1.jpg",
+  "f": "طبخة_المقلوبة_Maqluba.jpg",
   "lic": "CC BY-SA 4.0",
-  "art": "Zheng Zhou"
+  "art": "Ramadan9044"
  },
  {
-  "out": "img/hist/tangyuan.jpg",
-  "f": "Chinese_Lantern_(made_with_paper).jpg",
+  "out": "img/inl/maqluba-3.jpg",
+  "f": "مقلوبة_سورية.jpg",
   "lic": "CC BY-SA 4.0",
-  "art": "Pauloleong2002"
+  "art": "ساندرا"
  },
  {
-  "out": "img/inl/tangyuan-1.jpg",
-  "f": "Pumpkin_tangyuan_(汤圆)_with_red_bean_baste_and_black_sesame_fillings.jpg",
+  "out": "img/inl/maqluba-4.jpg",
+  "f": "Maqloubeh.JPG",
+  "lic": "CC BY-SA 3.0",
+  "art": "Nasib Bitar"
+ },
+ {
+  "out": "img/inl/paella-1.jpg",
+  "f": "Paella_a_la_leña.jpg",
+  "lic": "CC BY 3.0",
+  "art": "Ferbr1"
+ },
+ {
+  "out": "img/inl/paella-2.jpg",
+  "f": "Cooking_Paella_-_Flickr_-_keith_ellwood.jpg",
   "lic": "CC BY 2.0",
-  "art": "cherrylet"
+  "art": "keith ellwood from Valencia Spain, Spain"
  },
  {
-  "out": "img/inl/tangyuan-2.jpg",
-  "f": "YuanShikaiPresidente1915.jpg",
+  "out": "img/inl/paella-3.jpg",
+  "f": "Paella_gigante_en_el_cauce_seco_del_río_Turia.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "Ferbr1"
+ },
+ {
+  "out": "img/inl/margherita-2.jpg",
+  "f": "Margherita_of_Savoy,_Queen_of_ItalyFXD.jpg",
   "lic": "Public domain",
-  "art": "Photo by Rio V. De Sieux [1]"
+  "art": "File:Margherita of Savoy, Queen of Italy.jpg: Unknown authorUnknown author derivative work: Giorgio Pallavicini"
  },
  {
-  "out": "img/inl/tangyuan-3.jpg",
-  "f": "圓仔.jpg",
-  "lic": "CC BY-SA 2.0",
-  "art": "Sebastian Mary"
- },
- {
-  "out": "img/inl/tangyuan-4.jpg",
-  "f": "Ningbo_City_God_Temple,_2021-10-23_06.jpg",
+  "out": "img/inl/margherita-3.jpg",
+  "f": "TargaInvenzionePizzaMargheritaDaBrandi.jpg",
   "lic": "CC BY-SA 4.0",
-  "art": "Siyuwj"
- },
- {
-  "out": "img/baursak.jpg",
-  "f": "Boortsog_2.JPG",
-  "lic": "Public domain",
-  "art": "Brücke-Osteuropa"
- },
- {
-  "out": "img/hist/baursak.jpg",
-  "f": "Nikolay_Khludov_—_Interior_of_a_Kazakh_Yurt_(1914).jpg",
-  "lic": "Public domain",
-  "art": "Nikolay Khludov"
- },
- {
-  "out": "img/inl/baursak-1.jpg",
-  "f": "Баурсаки.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "NataAllice"
- },
- {
-  "out": "img/inl/baursak-2.jpg",
-  "f": "Kazakh_national_food.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Symbat Bolatova"
- },
- {
-  "out": "img/inl/baursak-3.jpg",
-  "f": "Almaty_Kök_Töbe.jpg",
-  "lic": "CC0",
-  "art": "Dauren Nabijan"
- },
- {
-  "out": "img/inl/baursak-4.jpg",
-  "f": "ShelpekKZ2.JPG",
-  "lic": "Public domain",
-  "art": "Ds02006"
+  "art": "Alessandro57"
  }
 ]
