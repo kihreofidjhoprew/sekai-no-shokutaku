@@ -1,105 +1,140 @@
 [
  {
-  "f": "Bobotie_South_Africa.jpg",
-  "out": "img/inl/bobotie-1.jpg",
+  "f": "Best_Ceviche_Ever_(Lima,_Peru).jpg",
+  "out": "img/inl/ceviche-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Bo-Kaap,_Cape_Town_-_BoKaap3893.jpg",
-  "out": "img/inl/bobotie-3.jpg",
+  "f": "Lunchtime_ceviche_at_the_Mercado_Central.jpg",
+  "out": "img/inl/ceviche-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Spiced_Bobotie_(52930716473).jpg",
-  "out": "img/inl/bobotie-4.jpg",
+  "f": "Ceviche_de_Lenguado_(Lima,_Peru).jpg",
+  "out": "img/inl/ceviche-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Cuscus_a_Trapani.jpg",
-  "out": "img/inl/couscous-3.jpg",
+  "f": "Leche_de_tigre.JPG",
+  "out": "img/inl/ceviche-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "San_Vito_Lo_Capo_view.jpg",
-  "out": "img/inl/couscous-4.jpg",
+  "f": "Poutine_from_Windsor,_ON.jpg",
+  "out": "img/inl/poutine-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Fufu_and_light_soup_in_asanka.jpg",
-  "out": "img/inl/fufu-1.jpg",
+  "f": "Warwick_(QC)-rue_Hotel-de-Ville-2024-08-16.jpg",
+  "out": "img/inl/poutine-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "A_Woman_Pounding_Fufu_in_Accra_Ghana.jpg",
-  "out": "img/inl/fufu-2.jpg",
+  "f": "Drummondville.jpg",
+  "out": "img/inl/poutine-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Fufu_1.jpg",
-  "out": "img/inl/fufu-3.jpg",
+  "f": "Cheese_curds_2.jpg",
+  "out": "img/inl/poutine-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Poulet_à_la_moambe.JPG",
-  "out": "img/inl/moambe-1.jpg",
+  "f": "Gumbo_-_Kate_2012.jpg",
+  "out": "img/inl/gumbo-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Plat_de_Nyembwe.jpg",
-  "out": "img/inl/moambe-2.jpg",
+  "f": "Fresh_okra_(1).jpg",
+  "out": "img/inl/gumbo-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Matonge.jpg",
-  "out": "img/inl/moambe-3.jpg",
+  "f": "Sassafras_albidum_3zz.jpg",
+  "out": "img/inl/gumbo-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Egyptian_Koshari.jpg",
-  "out": "img/inl/koshary-1.jpg",
+  "f": "Old_French_Market_New_Orleans_Wagons_W_H_Jackson.jpg",
+  "out": "img/inl/gumbo-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Claudia_Roden_2012_(cropped).jpg",
-  "out": "img/inl/koshary-2.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.3
- },
- {
-  "f": "Flickr_-_Gaspa_-_Cairo,_Abou_Tarek_restourant.jpg",
-  "out": "img/inl/koshary-3.jpg",
+  "f": "Arepa-reina-pepiada-arepasdelgringo.jpg",
+  "out": "img/inl/arepa-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Abu_tariq_koshari.jpg",
-  "out": "img/inl/koshary-4.jpg",
+  "f": "Arepas_cooked_with_firewood.jpg",
+  "out": "img/inl/arepa-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Desayuno_en_Budare_con_tres_arepas_de_maiz_blanco_y_lonjas_de_asado_negro..jpg",
+  "out": "img/inl/arepa-3.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Arepa_Boyacense.jpg",
+  "out": "img/inl/arepa-4.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Empanadas_argentinas_con_diferentes_repulgues.jpg",
+  "out": "img/inl/empanada-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Empanadas_salteñas_(al_paso).jpg",
+  "out": "img/inl/empanada-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Empanadas_de_Tafí_del_Valle_(Tucumán,_Argentina).jpg",
+  "out": "img/inl/empanada-3.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Casa_Histórica_de_la_Independencia_•_Casa_de_Tucumán_(64931).jpg",
+  "out": "img/inl/empanada-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
