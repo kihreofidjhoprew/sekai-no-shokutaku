@@ -1,140 +1,140 @@
 [
  {
-  "f": "Yassa_poisson.jpg",
-  "out": "img/inl/yassa-1.jpg",
+  "f": "Spaghetti_alla_Carbonara.jpg",
+  "out": "img/inl/carbonara-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Rice_paddy,_Casamance,_Senegal.jpg",
-  "out": "img/inl/yassa-2.jpg",
+  "f": "Kesselbach,_Spaghetti_alla_carbonara.jpg",
+  "out": "img/inl/carbonara-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Poulet_yassa_01.jpg",
-  "out": "img/inl/yassa-3.jpg",
+  "f": "Rome_(46423038271).jpg",
+  "out": "img/inl/carbonara-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Pirogues_-_Saint-Louis._Senegal.jpg",
-  "out": "img/inl/yassa-4.jpg",
+  "f": "Guanciale_artigianale.jpg",
+  "out": "img/inl/carbonara-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Asado_argentino_a_la_parrilla_con_chorizos_y_achuras.jpg",
-  "out": "img/inl/asado-1.jpg",
+  "f": "Cassoulet_Carcassonne_FRA_001.JPG",
+  "out": "img/inl/cassoulet-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Gauchos_preparando_asado_(circa_1916).jpg",
-  "out": "img/inl/asado-2.jpg",
+  "f": "Castelnaudary_bassin_canal.jpg",
+  "out": "img/inl/cassoulet-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Gaucho_preparando_el_asado_en_San_Antonio_de_Areco,_Argentina_(2360383807).jpg",
-  "out": "img/inl/asado-3.jpg",
+  "f": "Prosper_Montagné_1938.jpg",
+  "out": "img/inl/cassoulet-3.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.25
+ },
+ {
+  "f": "Grande_Confrerie_du_Cassoulet_de_Castelnaudary_2024.jpg",
+  "out": "img/inl/cassoulet-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "El_caminito2_-_Buenos_Aires_-_Argentina.jpg",
-  "out": "img/inl/asado-4.jpg",
+  "f": "New_England-style_clam_chowder_(22848857879).jpg",
+  "out": "img/inl/clamchowder-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Bacalhau_a_Bras.jpg",
-  "out": "img/inl/bacalhau-1.jpg",
+  "f": "Mercenaria_mercenaria_Planted_Marine_Tank.jpg",
+  "out": "img/inl/clamchowder-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Stockfish_LC0149.jpg",
-  "out": "img/inl/bacalhau-2.jpg",
+  "f": "Ye_Olde_Union_Oyster_House.jpg",
+  "out": "img/inl/clamchowder-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Sagres_+_Creoula_(18679868150).jpg",
-  "out": "img/inl/bacalhau-3.jpg",
+  "f": "ManhattanClamChowder.jpg",
+  "out": "img/inl/clamchowder-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Bacalhau_a_bras_en_Mil_Estorias_(52214548936).jpg",
-  "out": "img/inl/bacalhau-4.jpg",
+  "f": "Masala_dosa_01.jpg",
+  "out": "img/inl/dosa-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Бешбармак_-_казахское_национальное_блюдо.jpg",
-  "out": "img/inl/beshbarmak-1.jpg",
+  "f": "Tawa_Dosa.JPG",
+  "out": "img/inl/dosa-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Бесбармақ,ұлттық_тағам.jpg",
-  "out": "img/inl/beshbarmak-2.jpg",
+  "f": "Arab_Udupi_restaurant_sign.JPG",
+  "out": "img/inl/dosa-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Бешбармак_из_говядины_01.jpg",
-  "out": "img/inl/beshbarmak-3.jpg",
+  "f": "Wet_grinder.JPG",
+  "out": "img/inl/dosa-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "'Horse_meat_sausages'_in_Chorsu_Bazaar.jpg",
-  "out": "img/inl/beshbarmak-4.jpg",
+  "f": "Egusi_soup_in_a_plate.jpg",
+  "out": "img/inl/egusi-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Durban's_Famous_Mutton_Bunny_Chow.jpg",
-  "out": "img/inl/bunnychow-1.jpg",
+  "f": "Cheerful_Egusi_Seller_(Melon_Seed).jpg",
+  "out": "img/inl/egusi-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Grey_Street_Masjid_(Grey_&Queen_Street)-20140223.jpg",
-  "out": "img/inl/bunnychow-2.jpg",
+  "f": "Egusi_melon.jpg",
+  "out": "img/inl/egusi-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Chicken_Curry_Bunny_Chow.JPG",
-  "out": "img/inl/bunnychow-3.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Kota_Joe.jpg",
-  "out": "img/inl/bunnychow-4.jpg",
+  "f": "Pounded_Yam_and_Egusi_Soup.jpg",
+  "out": "img/inl/egusi-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
