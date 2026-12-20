@@ -1,28 +1,126 @@
 [
  {
-  "f": "Gazpacho_andaluz.jpg",
-  "out": "img/inl/gazpacho-1.jpg",
+  "f": "Soup_joumou.jpg",
+  "out": "img/soupjoumou.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Jean_Jacques_Dessalines.jpg",
+  "out": "img/hist/soupjoumou.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Don_Quixote_and_Sancho_Panza,_Brussels.jpg",
-  "out": "img/inl/gazpacho-2.jpg",
+  "f": "Turban_squash.JPG",
+  "out": "img/inl/soupjoumou-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Eugénie_de_Montijo,_Kejsarinna_av_Frankrike.jpg",
-  "out": "img/inl/gazpacho-3.jpg",
+  "f": "Soup_Joumou.jpg",
+  "out": "img/inl/soupjoumou-2.jpg",
   "mode": "wide",
   "fx": 0.5,
-  "fy": 0.45
+  "fy": 0.5
  },
  {
-  "f": "Salmorejo_served_in_Seville,_Spain.png",
-  "out": "img/inl/gazpacho-4.jpg",
+  "f": "Jean-Jacques_Dessalines_statue.jpg",
+  "out": "img/inl/soupjoumou-3.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "The_Citadelle_Laferrière,_Haiti_(7761638618).jpg",
+  "out": "img/inl/soupjoumou-4.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Cotechino-Servito-Polenta-Lenticchie.jpg",
+  "out": "img/cotechino.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "MO-Modena-1918-le-tre-specialità.jpg",
+  "out": "img/hist/cotechino.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Mirandola_-_Municipio.jpg",
+  "out": "img/inl/cotechino-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Zampone.jpg",
+  "out": "img/inl/cotechino-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Lenticchie_z01.jpg",
+  "out": "img/inl/cotechino-3.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Cotechino-Intero.jpg",
+  "out": "img/inl/cotechino-4.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Black_bun_cut_open.jpg",
+  "out": "img/blackbun.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Mary,_Queen_of_Scots_Met_DP889999.jpg",
+  "out": "img/hist/blackbun.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Edinburgh_Old_Town_-_geograph.org.uk_-_7047112.jpg",
+  "out": "img/inl/blackbun-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Edinburgh_Hogmanay_2013-14.JPG",
+  "out": "img/inl/blackbun-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Hogmanay_Torch_Parade_in_Edinburgh.jpg",
+  "out": "img/inl/blackbun-3.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Edinburgh_Old_Town_(5797254849).jpg",
+  "out": "img/inl/blackbun-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
