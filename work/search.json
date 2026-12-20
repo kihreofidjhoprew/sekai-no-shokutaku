@@ -1,1635 +1,965 @@
 {
- "b11fes-0": {
-  "q": "fesenjan",
+ "soupjoumou-0": {
+  "q": "soup joumou",
   "c": [
    {
-    "f": "Khoresht-e_fesenjan.jpg",
-    "w": 4288,
-    "h": 2848,
-    "lic": "CC BY 2.0",
-    "art": "stringparts",
-    "desc": "Fesenjān, a Persian stew of meat, pomegranate juice, and ground walnuts."
-   },
-   {
-    "f": "Persische_Küche_Hauptspeisen.jpg",
-    "w": 3792,
-    "h": 2885,
+    "f": "Soup_joumou.jpg",
+    "w": 2000,
+    "h": 1333,
     "lic": "CC BY-SA 4.0",
-    "art": "Alice Wiegand",
-    "desc": "Persian cuisine, top clockwise: Fesenjān (pomegranate and walnut stew), Bahmia (okra with lamb), Gheimeh, Ghormeh Sabzi"
+    "art": "Lëa-Kim Châteauneuf",
+    "desc": "Chaudron de soupe de giraumon, un plat traditionnel haïtien."
    },
    {
-    "f": "TRADITIONAL_PERSIAN_CUISINE-_Bangalore_-_Karnataka_-_IMG_7678.jpg",
-    "w": 1834,
-    "h": 2438,
+    "f": "Soup_Joumou.jpg",
+    "w": 3024,
+    "h": 3024,
     "lic": "CC BY-SA 4.0",
-    "art": "Lekhashree G",
-    "desc": "TRADITIONAL PERSIAN PLATTER An exquisite Persian meal consisting of Tahdig : a specialty of the cuisine, rich flavours topped with crisp caramelised rice and po"
+    "art": "Aliceba",
+    "desc": "Haitian pumpkin soup eaten on January 1 to celebrate Haitian Independence."
    },
    {
-    "f": "TRADITIONAL_PERSIAN_CUISINE-_Bangalore_-_Karnataka_-_IMG_7706.jpg",
-    "w": 2156,
-    "h": 1681,
+    "f": "Soupe_Joumou.jpg",
+    "w": 3024,
+    "h": 3024,
     "lic": "CC BY-SA 4.0",
-    "art": "Lekhashree G",
-    "desc": "TRADITIONAL PERSIAN PLATTER An exquisite Persian meal consisting of Tahdig : a specialty of the cuisine, rich flavours topped with crisp caramelised rice and po"
+    "art": "Marie D Martel",
+    "desc": "Soupe Joumou ou soupe giraumon"
    },
    {
-    "f": "Fesenjan_7861.jpg",
-    "w": 6048,
-    "h": 8064,
-    "lic": "CC BY-SA 4.0",
-    "art": "Darafsh",
-    "desc": "خورش فسنجان"
-   },
-   {
-    "f": "Fesenjon_1.JPG",
-    "w": 2816,
-    "h": 2112,
-    "lic": "CC0",
-    "art": "Miansari66",
-    "desc": "Irani fesenjon"
-   },
-   {
-    "f": "Fesenjon_Irani.JPG",
-    "w": 2816,
-    "h": 2112,
-    "lic": "CC0",
-    "art": "Miansari66",
-    "desc": "Fesenjon is an Irani dish"
-   },
-   {
-    "f": "Fesenjun_876.jpg",
-    "w": 1120,
-    "h": 1492,
-    "lic": "CC BY-SA 4.0",
-    "art": "Darafsh",
-    "desc": "خورش فسنجان"
-   },
-   {
-    "f": "Fisinjan-pilow_azerbaijani.JPG",
-    "w": 2822,
-    "h": 2882,
-    "lic": "CC BY-SA 4.0",
-    "art": "Tubus",
-    "desc": "Fsincan plov"
-   },
-   {
-    "f": "TRADITIONAL_PERSIAN_CUISINE-_Bangalore_-_Karnataka_-_526e44df-ee95-4107-998b-5a6c7e415beb.jpg",
-    "w": 1024,
-    "h": 768,
-    "lic": "CC BY-SA 4.0",
-    "art": "Lekhashree G",
-    "desc": "TRADITIONAL PERSIAN PLATTER An exquisite Persian meal consisting of Tahdig : a specialty of the cuisine, rich flavours topped with crisp caramelised rice and po"
+    "f": "MyPlate_gov_Cultural_Food_(20241025-USDA-FNS-UNK-0078).jpg",
+    "w": 3300,
+    "h": 2475,
+    "lic": "Public domain",
+    "art": "USDAgov",
+    "desc": "Squash Soup | Soup Joumou, Soup Joumou is a traditional Haitian soup made with calabaza squash, a pumpkin-like gourd that is native to the Caribbean and is cook"
    }
   ]
  },
- "b11fes-1": {
-  "q": "Persepolis",
+ "soupjoumou-1": {
+  "q": "Citadelle Laferrière",
   "c": [
    {
-    "f": "Persépolis,_Irán,_2016-09-24,_DD_53.jpg",
-    "w": 6961,
-    "h": 5231,
-    "lic": "CC BY-SA 4.0",
-    "art": "Diego Delso",
-    "desc": "This is a photo of a monument in Iran identified by the ID"
+    "f": "Citadelle_Laferrière_Aerial_View.jpg",
+    "w": 3022,
+    "h": 2015,
+    "lic": "Public domain",
+    "art": "SPC Gibran Torres, United States Army",
+    "desc": "Citadelle Laferrière aerial view from an Army UH-60 Blackhawk during operation Unified Response."
    },
    {
-    "f": "Persépolis,_Irán,_2016-09-24,_DD_56.jpg",
-    "w": 8609,
-    "h": 3806,
-    "lic": "CC BY-SA 4.0",
-    "art": "Diego Delso",
-    "desc": "This is a photo of a monument in Iran identified by the ID"
-   },
-   {
-    "f": "Persépolis,_Irán,_2016-09-24,_DD_64-68_PAN.jpg",
-    "w": 18620,
-    "h": 4379,
-    "lic": "CC BY-SA 4.0",
-    "art": "Diego Delso",
-    "desc": "This is a photo of a monument in Iran identified by the ID"
-   },
-   {
-    "f": "Persépolis,_Irán,_2016-09-24,_DD_15.jpg",
-    "w": 8568,
-    "h": 5033,
-    "lic": "CC BY-SA 4.0",
-    "art": "Diego Delso",
-    "desc": "This is a photo of a monument in Iran identified by the ID"
-   },
-   {
-    "f": "Persepolis_24.11.2009_11-18-45.jpg",
+    "f": "Citadelle_Laferrière_guns_2.jpg",
     "w": 2592,
     "h": 1944,
     "lic": "CC BY-SA 3.0",
-    "art": "Hansueli Krapf",
-    "desc": "Iran, Griffins"
+    "art": "Rémi Kaupp",
+    "desc": "The Citadelle Laferrière, near Milot in Haiti : guns and bullets at the rear."
    },
    {
-    "f": "Persepolis_Panorama_360_Virtual_Reality_Tachar_castle.jpg",
-    "w": 10622,
-    "h": 3731,
-    "lic": "CC BY-SA 4.0",
-    "art": "Mshayati",
-    "desc": "This is a photo of a monument in Iran identified by the ID"
-   },
-   {
-    "f": "Persepolis,_Iran_15.jpg",
-    "w": 4574,
-    "h": 3050,
-    "lic": "CC BY-SA 4.0",
-    "art": "Bernard Gagnon",
-    "desc": "Persepolis seen from SE, Iran"
-   },
-   {
-    "f": "2018-09-21_Iran,_Persepolis,_Tachara_(from_the_west).jpg",
-    "w": 2848,
-    "h": 4288,
-    "lic": "CC BY 4.0",
-    "art": "Laurens R. Krol",
-    "desc": "This is a photo of a monument in Iran identified by the ID"
-   },
-   {
-    "f": "2018-09-21_Iran,_Persepolis,_Tachara_(from_the_southeast).jpg",
-    "w": 3909,
-    "h": 2590,
-    "lic": "CC BY 4.0",
-    "art": "Laurens R. Krol",
-    "desc": "This is a photo of a monument in Iran identified by the ID"
-   },
-   {
-    "f": "Persepolis_-_Tomb_of_Artaxerxes_III_01.jpg",
-    "w": 4037,
-    "h": 2691,
-    "lic": "CC BY-SA 4.0",
-    "art": "Bernard Gagnon",
-    "desc": "Tomb of Artaxerxes III, Persepolis, Iran"
-   },
-   {
-    "f": "2018-09-21_Iran,_Persepolis,_Tachara_(from_the_northeast).jpg",
-    "w": 4288,
-    "h": 2848,
-    "lic": "CC BY 4.0",
-    "art": "Laurens R. Krol",
-    "desc": "This is a photo of a monument in Iran identified by the ID"
-   },
-   {
-    "f": "Persépolis,_Irán,_2016-09-24,_DD_76.jpg",
-    "w": 4970,
-    "h": 7506,
-    "lic": "CC BY-SA 4.0",
-    "art": "Diego Delso",
-    "desc": "Persepolis, Iran"
-   }
-  ]
- },
- "b11fes-2": {
-  "q": "Yalda night pomegranate",
-  "c": [
-   {
-    "f": "Yalda_night_1396_or_2017.jpg",
-    "w": 933,
-    "h": 807,
-    "lic": "CC BY-SA 4.0",
-    "art": "Mohammadmosalman",
-    "desc": "Artificial pomegranate used in a Yalda Night (Farsi: شب یلدا) 2017 or 1396 (Iran)"
-   },
-   {
-    "f": "Grphymahyd_Persian_model_in_Yalda_Night_Style_2020_(3).jpg",
-    "w": 1169,
-    "h": 1377,
-    "lic": "CC BY-SA 2.0",
-    "art": "Grphy mahyd",
-    "desc": "Grphymahyd Persian model in Yalda Night Style. Yaldā Night (Persian: شب یلدا‎ shab-e yalda) or Chelleh Night is an Iranian Northern Hemisphere's winter solstice"
-   },
-   {
-    "f": "Yalda_Night_Exhibition_in_Kermanshah_11_(Mehr,_2025).jpg",
-    "w": 1280,
-    "h": 853,
-    "lic": "CC BY 4.0",
-    "art": "Sara Babaei",
-    "desc": "Translation of original description: On the eve of Yalda night, the Yalda Exhibition of Kermanshah has given a different atmosphere to the urban atmosphere with"
-   },
-   {
-    "f": "Yalda_Night_Exhibition_in_Kermanshah_13_(Mehr,_2025).jpg",
-    "w": 1280,
-    "h": 853,
-    "lic": "CC BY 4.0",
-    "art": "Sara Babaei",
-    "desc": "Translation of original description: On the eve of Yalda night, the Yalda Exhibition of Kermanshah has given a different atmosphere to the urban atmosphere with"
-   },
-   {
-    "f": "Yalda_Night_Exhibition_in_Kermanshah_4_(Mehr,_2025).jpg",
-    "w": 1280,
-    "h": 853,
-    "lic": "CC BY 4.0",
-    "art": "Sara Babaei",
-    "desc": "Translation of original description: On the eve of Yalda night, the Yalda Exhibition of Kermanshah has given a different atmosphere to the urban atmosphere with"
-   },
-   {
-    "f": "Yalda_2021_-_Palladium_Mall_2.jpg",
-    "w": 1280,
-    "h": 722,
-    "lic": "CC0",
-    "art": "Kassitian",
-    "desc": "Pomegranate as a symbol of Yalda - Palladium Mall, Zaaferanieh, Tehran, Iran - 2021"
-   },
-   {
-    "f": "Combination_of_Yalda_(Iranian_tradition)_and_Christmass_at_the_company._-fb_(5279210531).jpg",
-    "w": 1152,
-    "h": 864,
+    "f": "The_Citadelle_Laferrière,_Haiti_(7761638618).jpg",
+    "w": 4185,
+    "h": 2354,
     "lic": "CC BY 2.0",
-    "art": "Jadi from Iran",
-    "desc": "Combination of Yalda (Iranian tradition) and Christmass at the company. #fb"
+    "art": "Alex Proimos from Sydney, Australia",
+    "desc": "The Citadelle Laferrière or, Citadelle Henry Christophe, or simply the Citadelle, is a large mountaintop fortress in northern Haiti, approximately 17 miles sout"
    },
    {
-    "f": "Bazaar_of_Hamadan,_Yaldā_Night_-_21_December_2017_01.jpg",
-    "w": 1050,
-    "h": 638,
-    "lic": "CC BY 4.0",
-    "art": "Behzad Alipour",
-    "desc": "Bazaar of Hamadan, Yaldā Night - 21 December 2017. full gallery"
+    "f": "Citadelle_Laferrière_1.jpg",
+    "w": 1196,
+    "h": 772,
+    "lic": "Public domain",
+    "art": "Gs 12",
+    "desc": "Photo I took in Haiti in 2005; of the Citadelle Laferrière."
    },
    {
-    "f": "Bazaar_of_Hamadan,_Yaldā_Night_-_21_December_2017_05.jpg",
-    "w": 1050,
-    "h": 638,
-    "lic": "CC BY 4.0",
-    "art": "Behzad Alipour",
-    "desc": "Bazaar of Hamadan, Yaldā Night - 21 December 2017. full gallery"
-   }
-  ]
- },
- "b11fes-3": {
-  "q": "Gilan rice paddy",
-  "c": [
-   {
-    "f": "Gilan_-_Tutkabon_-_Sendes_-_Rice_field_-_panoramio.jpg",
-    "w": 4928,
-    "h": 3264,
-    "lic": "CC BY 3.0",
-    "art": "Alireza Javaheri",
-    "desc": "Gilan - Tutkabon - Sendes - Rice field"
-   },
-   {
-    "f": "Mechanized_rice_seedling_in_Davasara,_Rudsar,_Gilan_24_Tasnim.jpg",
-    "w": 800,
-    "h": 557,
-    "lic": "CC BY 4.0",
-    "art": "Omid Rajabipour",
-    "desc": "At the same time as the start of rice cultivation in the paddy fields of Gilan, mechanized rice seedling was carried out in the paddy fields of Davasara village"
-   }
-  ]
- },
- "b11fra-0": {
-  "q": "frango piri piri",
-  "c": [
-   {
-    "f": "2018-02-03_Chicken_Piri-Piri,_Albufeira_(1).JPG",
-    "w": 2384,
-    "h": 2301,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you",
-    "desc": "Chicken Piri piri (Frango Piri piri) is a Portuguese dish of barbecue chicken in which Piri piri peppers are sometimes used to flavour the bird usually in the f"
-   },
-   {
-    "f": "2018-02-03_Chicken_Piri-Piri,_Albufeira_(2).JPG",
-    "w": 3628,
-    "h": 2869,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you",
-    "desc": "Chicken Piri piri (Frango Piri piri) is a Portuguese dish of barbecue chicken in which Piri piri peppers are sometimes used to flavour the bird usually in the f"
-   },
-   {
-    "f": "2018-02-03_Chicken_Piri-Piri,_Albufeira.JPG",
-    "w": 3445,
-    "h": 3327,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you",
-    "desc": "Chicken Piri piri (Frango Piri piri) is a Portuguese dish of barbecue chicken in which Piri piri peppers are sometimes used to flavour the bird usually in the f"
-   },
-   {
-    "f": "Chicken_Piripiri,26_July_2015_(4).JPG",
-    "w": 5152,
-    "h": 3864,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you",
-    "desc": "Chicken Piri piri (Frango Piri piri) is a Portuguese dish of barbecue chicken in which Piri piri peppers are sometimes used to flavour the bird usually in the f"
-   },
-   {
-    "f": "Chicken_Piripiri,26_July_2015_(6).JPG",
-    "w": 5152,
-    "h": 3864,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you",
-    "desc": "Chicken Piri piri (Frango Piri piri) is a Portuguese dish of barbecue chicken in which Piri piri peppers are sometimes used to flavour the bird usually in the f"
-   },
-   {
-    "f": "Chicken_Piripiri,26_July_2015_(2).JPG",
-    "w": 5152,
-    "h": 3864,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you",
-    "desc": "Chicken Piri piri (Frango Piri piri) is a Portuguese dish of barbecue chicken in which Piri piri peppers are sometimes used to flavour the bird usually in the f"
-   },
-   {
-    "f": "Piri_piri_BiryaniG.jpg",
-    "w": 2797,
-    "h": 3111,
-    "lic": "CC BY-SA 4.0",
-    "art": "",
-    "desc": ""
-   },
-   {
-    "f": "Chicken,_french_fries,_and_bread_for_lunch,_Nando's_restaurant,_Rosslyn,_Arlington,_Virginia.jpg",
-    "w": 3264,
-    "h": 2448,
+    "f": "Citadelle_Laferrière_terrace.jpg",
+    "w": 2592,
+    "h": 1944,
     "lic": "CC BY-SA 3.0",
-    "art": "Ser_Amantio_di_Nicolao",
-    "desc": "A dish of peri-peri chicken, chips, and garlic bread, served at a Nando's restaurant."
+    "art": "Rémi Kaupp",
+    "desc": "The Citadelle Laferrière, near Milot in Haiti."
    },
    {
-    "f": "-2020-09-13_Barbequed_chicken,_Trimingham.JPG",
-    "w": 5152,
-    "h": 3864,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you",
-    "desc": "Chicken Piri piri cooking on a barbeque in the village of Trimingham, Norfolk, England."
+    "f": "Citadelle_Laferrière_guns.jpg",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 3.0",
+    "art": "Rémi Kaupp",
+    "desc": "The Citadelle Laferrière, near Milot in Haiti : a row of guns."
    },
    {
-    "f": "Flame-grilled_PERi-PERi_chicken.jpg",
-    "w": 2285,
-    "h": 1714,
-    "lic": "CC BY-SA 4.0",
-    "art": "Banej",
-    "desc": "Nando's flame-grilled PERi-PERi chicken"
+    "f": "Citadelle_Laferrière_from_above.jpg",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 3.0",
+    "art": "Rémi Kaupp",
+    "desc": "The Citadelle Laferrière, near Milot in Haiti, seen from the upper platform."
    },
    {
-    "f": "Piri_piri_Biryani_mixedH.jpg",
-    "w": 3072,
-    "h": 3570,
-    "lic": "CC BY-SA 4.0",
-    "art": "",
-    "desc": ""
+    "f": "Citadelle_Laferrière_terrace_2.jpg",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 3.0",
+    "art": "Rémi Kaupp",
+    "desc": "The Citadelle Laferrière, near Milot in Haiti."
+   },
+   {
+    "f": "Citadelle_Laferrière_top_roof.jpg",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 3.0",
+    "art": "Rémi Kaupp",
+    "desc": "The Citadelle Laferrière, near Milot in Haiti : the upper platform."
+   },
+   {
+    "f": "Citadelle_Laferrière_terrace_3.jpg",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 3.0",
+    "art": "Rémi Kaupp",
+    "desc": "The Citadelle Laferrière, near Milot in Haiti."
+   },
+   {
+    "f": "Citadelle_Laferrière_back_wall.jpg",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 3.0",
+    "art": "Rémi Kaupp",
+    "desc": "The Citadelle Laferrière, near Milot in Haiti : the back wall."
+   },
+   {
+    "f": "Citadelle_Laferrière_sign.jpg",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 3.0",
+    "art": "Rémi Kaupp",
+    "desc": "The Citadelle Laferrière, near Milot in Haiti : the sign commemorating Henri Christophe's death."
    }
   ]
  },
- "b11fra-1": {
-  "q": "Nando's restaurant",
+ "soupjoumou-2": {
+  "q": "Jean-Jacques Dessalines",
   "c": [
    {
-    "f": "Nando's_Carousel_Westfield,_2025_(01).jpg",
-    "w": 3145,
-    "h": 2098,
+    "f": "Jean_Jacques_Dessalines.jpg",
+    "w": 651,
+    "h": 786,
+    "lic": "Public domain",
+    "art": "Louis Rigaud",
+    "desc": "Jean Jacques Dessalines, president and then emperor of Haiti"
+   },
+   {
+    "f": "Jean-Jacques_Dessalines_Death_and_Legacy_statue.jpg",
+    "w": 2848,
+    "h": 2136,
+    "lic": "Public domain",
+    "art": "Pat6998",
+    "desc": "Jean-Jacques Dessalines. Death and Legacy"
+   },
+   {
+    "f": "Jean_Jacques_Dessalines_14122022.jpg",
+    "w": 4032,
+    "h": 1960,
+    "lic": "CC BY 4.0",
+    "art": "Geelav",
+    "desc": "Haiti"
+   },
+   {
+    "f": "Jean-Jacques_Dessalines_statue.jpg",
+    "w": 881,
+    "h": 1249,
+    "lic": "CC BY-SA 3.0",
+    "art": "Rémi Kaupp",
+    "desc": "Statue of Jean-Jacques Dessalines, figure of the Haitian revolution."
+   },
+   {
+    "f": "Dessalines_emperor_haiti.jpg",
+    "w": 726,
+    "h": 1107,
     "lic": "CC BY-SA 4.0",
-    "art": "Bahnfrend",
-    "desc": "Nando's Carousel Westfield"
+    "art": "Pôlehistoire",
+    "desc": "Jacques Dessalines"
    },
    {
-    "f": "Briggate_Nando's,_Leeds_Feb24.jpg",
-    "w": 4176,
-    "h": 2784,
-    "lic": "CC BY-SA 4.0",
-    "art": "Hullian111",
-    "desc": "The Nando's restaurant on Briggate in Leeds city centre"
-   },
-   {
-    "f": "Nando's_Restaurant_-_geograph.org.uk_-_4779340.jpg",
-    "w": 1200,
-    "h": 799,
-    "lic": "CC BY-SA 2.0",
-    "art": "Ian S",
-    "desc": "Nando's Restaurant"
-   },
-   {
-    "f": "Nandos-Canal-Walk.jpg",
-    "w": 675,
-    "h": 900,
+    "f": "Jean-Jaques_Dessalines_(Fondateur_de_l'Independance_d'Haiti).jpg",
+    "w": 917,
+    "h": 1378,
     "lic": "Public domain",
     "art": "",
     "desc": ""
    },
    {
-    "f": "Nando's_Restaurant,_Paisley_-_geograph.org.uk_-_6567140.jpg",
-    "w": 1280,
-    "h": 852,
-    "lic": "CC BY-SA 2.0",
-    "art": "Richard Dorrell",
-    "desc": "Nando's Restaurant, Paisley"
+    "f": "Jean-Jacques_Dessalines_Coat_of_arms.jpg",
+    "w": 1099,
+    "h": 1238,
+    "lic": "Public domain",
+    "art": "Unknown authorUnknown author",
+    "desc": "This the Haitian Emperor Jean-Jacques Dessalines’ coat of arms (Haiti c.1804). He was the first leader of independent Haiti."
    },
    {
-    "f": "Nando’s_Munno_Para_Retail_Hub_20260414-122033.jpg",
-    "w": 4284,
-    "h": 5712,
-    "lic": "CC0",
-    "art": "RegionVisitor90",
-    "desc": "Sweet potato fries with Peri Peri salt served at Nando’s Munno Para Retail Hub"
-   },
-   {
-    "f": "Nando's_Malasia.jpg",
-    "w": 1000,
-    "h": 667,
-    "lic": "CC BY 2.0",
-    "art": "Krista",
-    "desc": "Nando's. Spotted: Gurney Plaza, Penang, Malaysia. Gist: Flame-grilled Peri-Peri Afro-Portuguese chicken . Oddity: Peri 3 Bean Salad, which is nowhere to be seen"
-   },
-   {
-    "f": "PERinaise_Classic_Burger_+_Reg_PERi-PERi_Chips_+_Drink,_Nando's_Karawara,_2026_(01).jpg",
-    "w": 2773,
-    "h": 2773,
+    "f": "General_Jean-Jacques_Dessalines_holding_a_mutiliated_white_woman's_head.046.jpg",
+    "w": 553,
+    "h": 800,
     "lic": "CC BY-SA 4.0",
-    "art": "Bahnfrend",
-    "desc": "PERinaise Classic Burger + Reg PERi-PERi Chips + Drink"
+    "art": "Manuel López López",
+    "desc": "Entitled simply Desalines, it depicts the general, sword raised in one arm, while the other holds a severed head of a white colonist woman. Engraving made by Ma"
    },
    {
-    "f": "Booth_seating,_Nando's_restaurant,_Rosslyn,_Arlington,_Virginia.jpg",
-    "w": 2448,
-    "h": 3264,
-    "lic": "CC BY-SA 3.0",
-    "art": "Ser_Amantio_di_Nicolao",
-    "desc": ""
+    "f": "Vidadejjdessalin00dubr_orig_0118.jpg",
+    "w": 1800,
+    "h": 2705,
+    "lic": "Public domain",
+    "art": "Dubroca, 1757-ca. 1835; López Cancelada, Juan, b. 1765; Yedra, Francisco Moscard",
+    "desc": "Original caption in Spanish is \"Coronacion de Juan Santiago Desalines primer Emperador de Hayti.\" Translates into English as \"Coronation of Juan Santiago Desali"
    },
    {
-    "f": "PERinaise_Classic_Burger_+_Reg_PERi-PERi_Chips_+_Drink,_Nando's_Karawara,_2026_(02).jpg",
-    "w": 2783,
-    "h": 2783,
+    "f": "Monument_Jean-Jacques_Dessaline_~_Grande-Rivière_du_Nord.jpg",
+    "w": 2592,
+    "h": 1728,
     "lic": "CC BY-SA 4.0",
-    "art": "Bahnfrend",
-    "desc": "PERinaise Classic Burger + Reg PERi-PERi Chips + Drink"
+    "art": "Naica Dumeny",
+    "desc": "À la mémoire du père de la nation haïtienne"
    },
    {
-    "f": "Counter_seating,_Nando's_restaurant,_Rosslyn,_Arlington,_Virginia.jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 3.0",
-    "art": "Ser_Amantio_di_Nicolao",
-    "desc": "Counter seating, Nando's restaurant, Rosslyn, Arlington, Virginia."
+    "f": "Manuel_Lopez_Lopez_Iodibo_-_Desalines_-_Huyes_del_valor_frances,_pero_matando_blancos.jpg",
+    "w": 1753,
+    "h": 2534,
+    "lic": "Public domain",
+    "art": "Manuel López López",
+    "desc": "Entitled simply Desalines, it depicts the general, sword raised in one arm, while the other holds a severed head of a white colonist woman. Engraving made by Ma"
    },
    {
-    "f": "Nando's_Restaurant.jpg",
-    "w": 3102,
-    "h": 1890,
-    "lic": "CC BY-SA 2.0",
-    "art": "Bernard DUPONT",
-    "desc": "Golden Reef City Casino, Johannesburg, Gauteng, SOUTH AFRICA"
+    "f": "Equestrian_statue_of_Jean-Jacques_Dessalines_in_Port-au-Prince_(close).jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bdx",
+    "desc": "Equestrian statue of the Haitian independance leader Jean-Jacques Dessalines on the Champ de Mars in the centre of Port-au-Prince."
    }
   ]
  },
- "b11fra-2": {
-  "q": "African bird's eye chili",
+ "soupjoumou-3": {
+  "q": "giraumon squash",
   "c": [
    {
-    "f": "02-07-2017_African_Birds_Eye_Chili_or_Piri_piri,_(Capsicum_frutescens_cultivars),_Albufeira.JPG",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you",
-    "desc": "An example of an African Birds Eye Chili plant or Piri piri, (Capsicum frutescens cultivars) growing in the city of Albufeira, Algarve, Porugal."
-   },
-   {
-    "f": "Pili-pili.JPG",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY-SA 3.0",
-    "art": "No machine-readable author provided. Ali-baba assumed (based on copyright claims",
-    "desc": "graines de pili-pili séchées"
-   },
-   {
-    "f": "2017-12-12_Dried_Piri-piri_peppers,_Albufeira.JPG",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you",
-    "desc": "Piri-piri peppers or African Birds Eye Chili during the drying out process grown in a garden within the city of Albufeira, Algarve, Portugal"
-   },
-   {
-    "f": "Capsicum_frutescens_'Piri-piri'_(6674322781).jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY-SA 2.0",
-    "art": "Dinesh Valke from Thane, India",
-    "desc": "Capsicum frutescens 'Piri-piri'"
-   },
-   {
-    "f": "Piri_piri.jpg",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC BY-SA 3.0",
-    "art": "Orrling",
-    "desc": "Back to Lake Tanganyika. A flushed exciting bunch of red hot peppers that here and in South Africa are called Piripiri and have a strong association to both the"
-   },
-   {
-    "f": "Capsicum_frutescens_'Piri-piri'_(6674320757).jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY-SA 2.0",
-    "art": "Dinesh Valke from Thane, India",
-    "desc": "Capsicum frutescens 'Piri-piri'"
-   },
-   {
-    "f": "Capsicum_frutescens_'Piri-piri'_(6674324785).jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY-SA 2.0",
-    "art": "Dinesh Valke from Thane, India",
-    "desc": "Capsicum frutescens 'Piri-piri'"
-   },
-   {
-    "f": "30-07-2017_Southern_green_shield_bug,_(Nezara_viridula),_Albufeira_(1).JPG",
-    "w": 1984,
-    "h": 2710,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you",
-    "desc": "A example of a Southern green shield bug (Nezara viridula) found on a Piri-piri pepper plant in the neighbourhood of Areias de São João within the city of Albuf"
-   },
-   {
-    "f": "Community_leader,_South_Kivu_(12187658885).jpg",
+    "f": "Cucurbita_moschata_Butternut_2012_G2.jpg",
     "w": 5184,
     "h": 3456,
-    "lic": "CC BY 2.0",
-    "art": "Oxfam East Africa",
-    "desc": "Many people live in fear of violence or illegal taxation from armed forces and local authorities in this South Kivu village. Aimee Brown/Oxfam"
+    "lic": "Public domain",
+    "art": "George Chernilevsky",
+    "desc": "Butternut squash, cultivar variety of Cucurbita moschata, ripe fruit. Ukraine, Vinnytsia Rajon"
    },
    {
-    "f": "09-07-2017_Piri_piri_peppers.JPG",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you",
-    "desc": "An example of an African Birds Eye Chili plant or Piri piri, (Capsicum frutescens cultivars) growing in the city of Albufeira, Algarve, Porugal."
+    "f": "Cucurbita_2018_G1.jpg",
+    "w": 5800,
+    "h": 3500,
+    "lic": "Public domain",
+    "art": "George Chernilevsky",
+    "desc": "Squashes Cucurbita maxima (red) and butternut squashes Cucurbita moschata (yellow-orange), ripe fruits. Ukraine, Vinnytsia rajon."
    },
    {
-    "f": "Piri-Piri_(50761245603).jpg",
-    "w": 2832,
-    "h": 3776,
-    "lic": "CC BY 2.0",
-    "art": "F Delventhal from Outside Washington, D.C., US",
-    "desc": "Piri-Piri"
-   },
-   {
-    "f": "30-07-2017_Southern_green_shield_bug,_(Nezara_viridula),_Albufeira_(2).JPG",
-    "w": 1412,
-    "h": 1909,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kolforn (Kolforn) I'd appreciate if you could mail me (Kolforn@gmail.com) if you",
-    "desc": "A example of a Southern green shield bug (Nezara viridula) found on a Piri-piri pepper plant in the neighbourhood of Areias de São João within the city of Albuf"
-   }
-  ]
- },
- "b11fra-3": {
-  "q": "Maputo",
-  "c": [
-   {
-    "f": "Maputo_Train_Station.jpg",
-    "w": 1024,
-    "h": 682,
-    "lic": "CC BY-SA 2.0",
-    "art": "Maurits &amp; Marjol from Cape Town, South Africa",
-    "desc": "Train Station, Maputo, Mozambique."
-   },
-   {
-    "f": "Maputo_seen_from_southeast_-_October_2006.jpg",
-    "w": 1973,
-    "h": 1313,
+    "f": "Turban_squash.JPG",
+    "w": 1086,
+    "h": 1023,
     "lic": "CC BY-SA 3.0",
-    "art": "AmigoDia",
-    "desc": "Maputo seen from the air, from southeast."
+    "art": "",
+    "desc": ""
    },
    {
-    "f": "Catedral_de_Maputo,_Moçambique.jpg",
-    "w": 2858,
-    "h": 3819,
-    "lic": "CC BY-SA 4.0",
-    "art": "Wisneyykarin",
-    "desc": "Church in Maputo"
-   },
-   {
-    "f": "Av._10_de_Novembro,_Maputo_2025.jpg",
-    "w": 2345,
-    "h": 3059,
-    "lic": "CC BY-SA 4.0",
-    "art": "Wisneyykarin",
-    "desc": "View for Maputo-Katembe Bridge, 2025"
-   },
-   {
-    "f": "Maputo_Seaside_View.jpg",
-    "w": 5056,
-    "h": 3792,
-    "lic": "CC BY-SA 4.0",
-    "art": "Claus Wonnemann",
-    "desc": "Maputo seaside view as seen from Katembe"
-   },
-   {
-    "f": "View_of_Maputo_City,_from_Alto_Mae.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Wisneyykarin",
-    "desc": "View for the buildings at Maputo City on Alto-Mae, 2026"
-   },
-   {
-    "f": "Baía_de_Maputo,_2026.jpg",
-    "w": 2427,
-    "h": 3236,
-    "lic": "CC BY-SA 4.0",
-    "art": "Wisneyykarin",
-    "desc": "View of Maputo Bay, 2026"
-   },
-   {
-    "f": "Villa_algarve_in_maputo_01.jpg",
-    "w": 3008,
-    "h": 2000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Alexander Leisser",
-    "desc": "Villa Algarve in Maputo, Mocambique"
-   },
-   {
-    "f": "Plains_zebras_(Equus_quagga)_Maputo.jpg",
-    "w": 5613,
-    "h": 3743,
-    "lic": "CC BY-SA 4.0",
-    "art": "Charles J. Sharp",
-    "desc": "Plains zebras (Equus quagga) in Maputo National Park, Mozambique"
-   },
-   {
-    "f": "Casas_Coloridas_Malhangalene_B,_Maputo.jpg",
-    "w": 2940,
-    "h": 3920,
-    "lic": "CC BY-SA 4.0",
-    "art": "Wisneyykarin",
-    "desc": "Colorful houses in Malhangalene B, Maputo"
-   },
-   {
-    "f": "Âmago_Coffee,_Maputo.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Wisneyykarin",
-    "desc": "âmago coffee, Maputo City"
-   },
-   {
-    "f": "Jardim_dos_Namorados,_Maputo.jpg",
-    "w": 1536,
-    "h": 2048,
-    "lic": "CC BY-SA 4.0",
-    "art": "Wisneyykarin",
-    "desc": "Jardim dos Namorados in Maputo City, view for the sea."
-   }
-  ]
- },
- "b11gal-0": {
-  "q": "gallo pinto",
-  "c": [
-   {
-    "f": "Gallo_pinto-IMG_0672.JPG",
-    "w": 3538,
-    "h": 3538,
-    "lic": "CC BY 3.0",
-    "art": "C T Johansson",
-    "desc": "Gallo pinto"
-   },
-   {
-    "f": "Gallo_Pinto.jpg",
-    "w": 2609,
-    "h": 2886,
-    "lic": "CC BY 4.0",
-    "art": "Gmasmcal",
-    "desc": "Nicaragüense Gallo Pinto"
-   },
-   {
-    "f": "Costa_Rican_Gallo_Pinto.jpg",
-    "w": 3888,
-    "h": 2592,
-    "lic": "CC BY 3.0",
-    "art": "Legendre17",
-    "desc": "Traditional Costa Rican breakfast. Gallo pinto made with rice, beans, fried egg, cheese, and corn tortilla. Taken at a restaurant in Zarcero, Alajuela, Costa Ri"
-   },
-   {
-    "f": "Gallo_pinto_cr.jpg",
-    "w": 1080,
-    "h": 1076,
-    "lic": "CC BY-SA 4.0",
-    "art": "Aleat88",
-    "desc": "Desayuno costarricense. Tomada en la escuela \"Costa Rica network food\""
-   },
-   {
-    "f": "Gallo_Pinto_at_breakfast.jpg",
-    "w": 900,
-    "h": 673,
-    "lic": "CC BY 2.0",
-    "art": "James Diggans from Washington, DC, USA",
-    "desc": "A Costa Rican breakfast with gallo pinto"
-   },
-   {
-    "f": "Secretary_Blinken_Makes_Gallo_Pinto_(51224860866).jpg",
-    "w": 7417,
-    "h": 4945,
-    "lic": "Public domain",
-    "art": "U.S. Department of State from United States",
-    "desc": "Secretary of State Antony J. Blinken makes Gallo Pinto with a locally employed staff member from U.S. Embassy San Jose in San Jose, Costa Rica on June 2, 2021. "
-   },
-   {
-    "f": "Secretary_Blinken_Makes_Gallo_Pinto_(51224860786).jpg",
-    "w": 7352,
-    "h": 4901,
-    "lic": "Public domain",
-    "art": "U.S. Department of State from United States",
-    "desc": "Secretary of State Antony J. Blinken makes Gallo Pinto with a locally employed staff member from U.S. Embassy San Jose in San Jose, Costa Rica on June 2, 2021. "
-   },
-   {
-    "f": "Secretary_Blinken_Makes_Gallo_Pinto_(51224152837).jpg",
-    "w": 7860,
-    "h": 5240,
-    "lic": "Public domain",
-    "art": "U.S. Department of State from United States",
-    "desc": "Secretary of State Antony J. Blinken makes Gallo Pinto with a locally employed staff member from U.S. Embassy San Jose in San Jose, Costa Rica on June 2, 2021. "
-   },
-   {
-    "f": "Nicaraguan_gallo_pinto.jpg",
-    "w": 2559,
-    "h": 1877,
-    "lic": "CC BY-SA 4.0",
-    "art": "Xaymacan",
-    "desc": "Gallo pinto bought at a Nicaraguan restaurant in Florida."
-   },
-   {
-    "f": "Desayuno_tradicional_de_Costa_Rica.jpg",
-    "w": 1200,
-    "h": 1600,
-    "lic": "CC BY 4.0",
-    "art": "Aherver",
-    "desc": "Traditional Costa Rican breakfast: gallo pinto, scrambled eggs, sausage, avocado, Turrialba cheese, natilla, banana, and toast"
-   },
-   {
-    "f": "Pinto_con_huevo.jpg",
-    "w": 2608,
-    "h": 4624,
-    "lic": "CC BY-SA 4.0",
-    "art": "Pequeño mar",
-    "desc": "Pinto con huevo. Platillo típico de Costa Rica, que consiste en arroz blanco con frijoles negros, plátano frito y puede ir acompañado de huevo, pollo, cerdo o p"
-   },
-   {
-    "f": "CRI_07_2018_0120.jpg",
-    "w": 3000,
-    "h": 2000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Mariordo (Mario Roberto Durán Ortiz)",
-    "desc": "Gallo pinto is the typical breakfast dish of Costa Rica. Gallo pinto is a mixture of rice and black beans, as shown served also with fried eggs, plantain, bacon"
-   }
-  ]
- },
- "b11gal-1": {
-  "q": "Salsa Lizano",
-  "c": [
-   {
-    "f": "Lizano_sauce.jpg",
-    "w": 3024,
-    "h": 3024,
-    "lic": "CC0",
-    "art": "Valereee",
-    "desc": "Lizano sauce"
-   },
-   {
-    "f": "Arrollados_salados_cr.jpg",
-    "w": 963,
-    "h": 569,
-    "lic": "CC BY-SA 4.0",
-    "art": "Aleat88",
-    "desc": "Arrollados de pan con relleno salado (jamón, queso crema, aceitunas, mostaza, salsa Lizano, chile dulce y cebolla) típicos de Costa Rica"
-   },
-   {
-    "f": "Empanadas_de_Costa_Rica_01.jpg",
-    "w": 4160,
-    "h": 3120,
-    "lic": "CC BY-SA 4.0",
-    "art": "Aleat88",
-    "desc": "Tradicionales empanadas costarricenses, hechas unas con harina de maíz frita y las otras con harina de trigo horneada. El relleno es de pollo con papas y de car"
-   },
-   {
-    "f": "Empanadas_de_Costa_Rica_02.png",
-    "w": 2643,
-    "h": 1982,
-    "lic": "CC BY-SA 4.0",
-    "art": "Aleat88",
-    "desc": "Tradicionales empanadas costarricenses, hechas unas con harina de maíz frita y las otras con harina de trigo horneada. El relleno es de pollo con papas y de car"
-   }
-  ]
- },
- "b11gal-2": {
-  "q": "Costa Rica breakfast casado",
-  "c": []
- },
- "b11gal-3": {
-  "q": "Managua",
-  "c": [
-   {
-    "f": "Avenida_Bolivar_A_Chavez.jpg",
-    "w": 2048,
-    "h": 1154,
-    "lic": "CC BY-SA 4.0",
-    "art": "Jairo Cajina",
-    "desc": "Avenida ubicada cerca del Centro histórico de Managua donde esta la Antigua Catedral de Managua, Palacio Nacional, Asamblea Nacional, y otros edificios represen"
-   },
-   {
-    "f": "Downtown_Managua,_July_1994.jpg",
-    "w": 3152,
-    "h": 1935,
-    "lic": "CC BY 4.0",
-    "art": "James Postema",
-    "desc": "The vacant spaces and buildings of Managua, more than 20 years after the 1972 earthquake"
-   },
-   {
-    "f": "Managua_1956.jpg",
-    "w": 6683,
-    "h": 4979,
-    "lic": "Public domain",
-    "art": "US Army Map Service",
-    "desc": "Old map of Managua Honduras from 1956"
-   },
-   {
-    "f": "New_Flag_Of_Managua.png",
-    "w": 1500,
-    "h": 1000,
-    "lic": "CC0",
-    "art": "Aml-401",
-    "desc": "Updated Flag of Managua, Nicaragua"
-   },
-   {
-    "f": "1893_5c_Nicaragua_Managua_Yv52_Mi52.jpg",
-    "w": 600,
-    "h": 763,
-    "lic": "Public domain",
-    "art": "Hamilton Bank Note Co., New York",
-    "desc": "5 centavos issue 1893 Nicaragua, circle at Managua Yv52 Mi52"
-   },
-   {
-    "f": "Antigua_catedral_de_managua.jpg",
-    "w": 3472,
-    "h": 4624,
-    "lic": "CC0",
-    "art": "NicaraguaWikiprome",
-    "desc": "Facade of the Old Cathedral of Managua"
-   },
-   {
-    "f": "1897_20c_Nicaragua_Managua_YvT12_MiP12Y.jpg",
-    "w": 593,
-    "h": 645,
-    "lic": "Public domain",
-    "art": "Hamilton Bank Note Co",
-    "desc": "20 centavos violet Nicaragua Postage Due issue 1897, linear cancel at Managua YvT12 MiP12Y"
-   },
-   {
-    "f": "1897_50c_Nicaragua_FranqueoOfficial_Managua_YvS76_MiD81_Wz.jpg",
-    "w": 558,
-    "h": 622,
-    "lic": "Public domain",
-    "art": "Government of Nicaragua",
-    "desc": "50 centavos Nicaragua Franqueo Official, issue 1897 with watermark, violet linear at Managua. YvS76 MiD81 Wz"
-   },
-   {
-    "f": "Panoramica_De_Managua.jpg",
-    "w": 1024,
-    "h": 683,
-    "lic": "CC BY-SA 4.0",
-    "art": "Jassonjairjjjj",
-    "desc": "Panoramica de Managua"
-   },
-   {
-    "f": "Metro_Managua_trffic.jpg",
-    "w": 3200,
-    "h": 1920,
-    "lic": "CC BY-SA 4.0",
-    "art": "Byralaal",
-    "desc": "Busy traffic in the heart of the new centre of Managua, Nicaragua."
-   },
-   {
-    "f": "Lake_Managua_from_the_Malecon.jpg",
-    "w": 3200,
-    "h": 1920,
-    "lic": "CC BY-SA 4.0",
-    "art": "Byralaal",
-    "desc": "At its sunset, the lake of Managua from the shore."
-   },
-   {
-    "f": "Old_Managua_Cathedral_from_Highway.jpg",
-    "w": 3200,
-    "h": 1920,
-    "lic": "CC BY-SA 4.0",
-    "art": "Byralaal",
-    "desc": "Antigua Catedral de Managua mirando desde el sureste."
-   }
-  ]
- },
- "b11gaz-0": {
-  "q": "gazpacho",
-  "c": [
-   {
-    "f": "Gazpacho_Cazuela_Barro.jpg",
-    "w": 2800,
-    "h": 2100,
-    "lic": "CC BY-SA 2.0",
-    "art": "Bocadorada",
-    "desc": "Gazpacho servido en una cazuela de barro"
-   },
-   {
-    "f": "Gazpacho_ingredients.png",
-    "w": 1080,
-    "h": 1300,
-    "lic": "CC BY-SA 4.0",
-    "art": "GeoO",
-    "desc": "Gazpacho ingredients. The visual was created on the basis of free images."
-   },
-   {
-    "f": "Gazpacho_de_tomate_y_pepino,_Mazatlán,_14_de_noviembre_de_2022_10.jpg",
-    "w": 4128,
-    "h": 2322,
-    "lic": "CC0",
-    "art": "El Nuevo Doge",
-    "desc": "Tomato and cucumber gazpacho, Mazatlán. Date: November 14, 2022."
-   },
-   {
-    "f": "Gazpacho_de_tomate_y_pepino,_Mazatlán,_14_de_noviembre_de_2022_12.jpg",
-    "w": 4128,
-    "h": 2322,
-    "lic": "CC0",
-    "art": "El Nuevo Doge",
-    "desc": "Tomato and cucumber gazpacho, Mazatlán. Date: November 14, 2022."
-   },
-   {
-    "f": "Gazpacho_andaluz.jpg",
+    "f": "Planta_de_zapallo,_Mallin_Ahogado,_Patagonia,_Argentina,_2025.jpg",
     "w": 3072,
-    "h": 2304,
+    "h": 4096,
     "lic": "CC BY-SA 4.0",
-    "art": "Juan Emilio Prades Bel",
-    "desc": "Gazpacho andaluz, gastronomía tradicional de Andalucía (España)."
+    "art": "Vlasta x",
+    "desc": "Planta de zapallo, Mallin Ahogado, Patagonia, Argentina, 2025"
    },
    {
-    "f": "Gazpacho_de_tomate_y_pepino,_Mazatlán,_14_de_noviembre_de_2022_04.jpg",
-    "w": 4128,
-    "h": 2322,
-    "lic": "CC0",
-    "art": "El Nuevo Doge",
-    "desc": "Tomato and cucumber gazpacho, Mazatlán. Date: November 14, 2022."
-   },
-   {
-    "f": "Gazpacho,_chicken_breast,_and_asparagus,_all_cold_-_Massachusetts.jpg",
-    "w": 3006,
-    "h": 3003,
-    "lic": "CC BY-SA 4.0",
-    "art": "Daderot",
-    "desc": "Gazpacho, chicken breast, and asparagus, all cold - Massachusetts, USA."
-   },
-   {
-    "f": "Gazpacho_de_tomate_y_pepino,_Mazatlán,_14_de_noviembre_de_2022_15.jpg",
-    "w": 4128,
-    "h": 2322,
-    "lic": "CC0",
-    "art": "El Nuevo Doge",
-    "desc": "Tomato and cucumber gazpacho, Mazatlán. Date: November 14, 2022."
-   },
-   {
-    "f": "Gazpacho_de_tomate_y_pepino,_Mazatlán,_14_de_noviembre_de_2022_20.jpg",
-    "w": 4128,
-    "h": 2322,
-    "lic": "CC0",
-    "art": "El Nuevo Doge",
-    "desc": "Tomato and cucumber gazpacho, Mazatlán. Date: November 14, 2022."
-   },
-   {
-    "f": "Gazpacho_con_su_guarnición_-_jlastras.jpg",
-    "w": 1024,
-    "h": 768,
-    "lic": "CC BY 2.0",
-    "art": "Javier Lastras from España/Spain",
-    "desc": "Tazón de gazpacho, con su guarnición."
-   },
-   {
-    "f": "Gazpacho_-_Aperitivo.jpg",
-    "w": 2592,
+    "f": "Calabaza_(cucúrbita_moschata).jpg",
+    "w": 5184,
     "h": 3888,
-    "lic": "CC BY-SA 3.0",
-    "art": "Tamorlan",
-    "desc": "Gazpacho - Aperitivo (Madrid)"
-   },
-   {
-    "f": "Gazpacho_in_a_white_bowl.jpg",
-    "w": 2560,
-    "h": 1920,
-    "lic": "CC BY-SA 3.0",
-    "art": "E4024",
-    "desc": "Gazpacho elaborado por un editor de Wikipedia."
-   }
-  ]
- },
- "b11gaz-1": {
-  "q": "Don Quixote Sancho Panza",
-  "c": [
-   {
-    "f": "2017_Sotavento._Don_Quixote_e_Sancho_Panza._Galiza-2.jpg",
-    "w": 3388,
-    "h": 5082,
-    "lic": "CC BY-SA 4.0",
-    "art": "Luis Miguel Bugallo Sánchez (Lmbuga)",
-    "desc": "Don Quijote and Sancho with wind turbines. Sotavento, Xermade, Galicia (Spain)"
-   },
-   {
-    "f": "Bruxelles_-_Place_d'Espagne_-_Statue_Don_Quichotte_et_Sancho_Panza_(Lorenzo_Coullaut_Valera).jpg",
-    "w": 2985,
-    "h": 2676,
-    "lic": "CC0",
-    "art": "Romainbehar",
-    "desc": "Statue Don Quichotte et Sancho Panza, d'après Lorenzo Coullaut Valera."
-   },
-   {
-    "f": "Don_Quixote_Sancho_Panza,_Brussels.jpg",
-    "w": 3648,
-    "h": 5472,
-    "lic": "CC0",
-    "art": "Karmakolle",
-    "desc": "Don Quixote and Sancho Panza, Brussels"
-   },
-   {
-    "f": "Don_Quixote_and_Sancho_Panza,_Brussels.jpg",
-    "w": 4032,
-    "h": 1908,
-    "lic": "CC BY-SA 4.0",
-    "art": "Yair Haklai",
-    "desc": "Don Quixote and Sancho Panza by Lorenzo Coullaut Valera, Brussels"
-   },
-   {
-    "f": "Don_Quixote_and_Sancho_Panza,_Brussels-2.jpg",
-    "w": 1908,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Yair Haklai",
-    "desc": "Don Quixote and Sancho Panza by Lorenzo Coullaut Valera, Brussels"
-   },
-   {
-    "f": "Don_Quixote_and_Sancho_Panza,_Brussels-3.jpg",
-    "w": 1908,
-    "h": 1735,
-    "lic": "CC BY-SA 4.0",
-    "art": "Yair Haklai",
-    "desc": "Don Quixote and Sancho Panza by Lorenzo Coullaut Valera, Brussels"
-   },
-   {
-    "f": "20180907_Don_Quixote_and_Sancho_Panza_Brussels.jpg",
-    "w": 4512,
-    "h": 3012,
     "lic": "CC BY 4.0",
-    "art": "Flocci Nivis",
-    "desc": "The statue depicting Don Quixote and Sancho Panza in Brussels."
-   },
-   {
-    "f": "Don_Quixote_and_Sancho_Panza_MET_DP805801.jpg",
-    "w": 3873,
-    "h": 2561,
-    "lic": "CC0",
-    "art": "Honoré Daumier",
-    "desc": "Drawing; Drawings"
-   },
-   {
-    "f": "Belgium-6517_-_Don_Quixote_(13935042848).jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY-SA 2.0",
-    "art": "Dennis G. Jarvis",
-    "desc": "The unforgettable characters of Don Quixote and his loyal aide Sancho Panza, are known throughout the world, even by many people who have not read the epic work"
-   },
-   {
-    "f": "Monumento_de_Don_Quixote_e_Sancho_Panza_en_Brusel.jpg",
-    "w": 1944,
-    "h": 2592,
-    "lic": "CC BY 2.0",
-    "art": "Antonio Zugaldia from Washington, D.C., United States",
-    "desc": "Quijote y Sancho, en la plaza de España."
-   },
-   {
-    "f": "Don_Quijote_y_Sancho_Panza.001_-_Brussel.JPG",
-    "w": 4160,
-    "h": 2340,
-    "lic": "CC BY-SA 4.0",
-    "art": "Fernando Losada Rodríguez",
-    "desc": "Don Quixote and Sancho Panza sculpture, Brussels (Belgium)."
-   },
-   {
-    "f": "Don_Quixote_and_Sancho_Panza_MET_68571.jpg",
-    "w": 2000,
-    "h": 1339,
-    "lic": "CC0",
-    "art": "Honoré Daumier",
-    "desc": "Drawing; Drawings"
-   }
-  ]
- },
- "b11gaz-2": {
-  "q": "salmorejo",
-  "c": [
-   {
-    "f": "Salmorejo_cordouan.JPG",
-    "w": 2592,
-    "h": 1936,
-    "lic": "CC0",
-    "art": "P.Lechien",
-    "desc": "Cordoban salmorejo."
-   },
-   {
-    "f": "Salmorejo_ingredients.png",
-    "w": 1620,
-    "h": 2025,
-    "lic": "CC BY-SA 4.0",
-    "art": "GeoO",
-    "desc": "Salmorejo ingredients. The visual was created on the basis of free images."
-   },
-   {
-    "f": "Salmorejo_served_in_Seville,_Spain.png",
-    "w": 3024,
-    "h": 3025,
-    "lic": "CC0",
-    "art": "Funknendai",
-    "desc": "Salmorejo served at a bar in Seville, Spain, July 2024"
-   },
-   {
-    "f": "Salmorejo_Sevilla.jpg",
-    "w": 1200,
-    "h": 1600,
-    "lic": "CC BY-SA 2.0",
-    "art": "Flickr.Whisker from France",
-    "desc": "Salmorejo."
-   },
-   {
-    "f": "Salmorejo.jpg",
-    "w": 3072,
-    "h": 2304,
-    "lic": "CC BY-SA 4.0",
     "art": "Juan Emilio Prades Bel",
-    "desc": "Salmorejo cordobés."
+    "desc": "Calabaza Butternut (cucúrbita moschata). Calabaza de carrilet (Castellón, España)"
    },
    {
-    "f": "Salmorejo_em_Córdova.jpg",
-    "w": 1280,
-    "h": 960,
-    "lic": "Public domain",
-    "art": "Adriao",
-    "desc": "Salmorejo at Cordoba, Spain."
-   },
-   {
-    "f": "Salmorejo,_Madrid,_2018.jpg",
-    "w": 3000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Benjamín Núñez González",
-    "desc": "Salmorejo, Madrid"
-   },
-   {
-    "f": "Salmorejo_-_Barajas.JPG",
-    "w": 2592,
-    "h": 1936,
-    "lic": "CC BY-SA 3.0",
-    "art": "Tamorlan",
-    "desc": "Salmorejo"
-   },
-   {
-    "f": "Salmorejo_at_Jaleo_DC.jpg",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY 2.0",
-    "art": "ShashiBellamkonda",
-    "desc": "Conejo en salmorejo con puré de albaricoques (Canary Islands-style marinated rabbit confit with apricot purée) at Jaleo in Washington, DC"
-   },
-   {
-    "f": "Salmorejo_cordobés.JPG",
-    "w": 2592,
-    "h": 1944,
-    "lic": "CC BY-SA 4.0",
-    "art": "Cillas",
-    "desc": "Salmorejo de Córdoba (Andalucía, España). Crema fría a base de tomates, pan, ajos, aceite de oliva, vinagre y sal, adornado con virutas de jamón serrano."
-   },
-   {
-    "f": "Salmorejo_cordobes_-_jlastras.jpg",
-    "w": 768,
-    "h": 1024,
-    "lic": "CC BY 2.0",
-    "art": "Javier Lastras from España/Spain",
-    "desc": "Salmorejo cordobés."
-   },
-   {
-    "f": "Salmorejo_201207.jpg",
+    "f": "Arroz_blanco_con_picadillo_de_carne,_tomate_y_cebolla,_acompañado_de_rodajas_de_calabaza_hervida.jpg",
     "w": 4000,
     "h": 3000,
-    "lic": "CC BY-SA 3.0",
-    "art": "Tirithel",
-    "desc": "Salmorejo con guarnición de jamón ibérico y huevo duro"
-   }
-  ]
- },
- "b11gaz-3": {
-  "q": "Eugénie de Montijo",
-  "c": [
-   {
-    "f": "Eugénie_de_Montijo,_Kejsarinna_av_Frankrike.jpg",
-    "w": 1172,
-    "h": 1596,
-    "lic": "Public domain",
-    "art": "Sergey Lvovich Levitsky",
-    "desc": ""
-   },
-   {
-    "f": "The_Empress_Eugénie_(Eugénie_de_Montijo,_1826–1920,_Condesa_de_Teba)_MET_DT10159.jpg",
-    "w": 1472,
-    "h": 1861,
-    "lic": "CC0",
-    "art": "Franz Xaver Winterhalter",
-    "desc": ""
-   },
-   {
-    "f": "Eugénie_de_Montijo_in_photograph.jpg",
-    "w": 606,
-    "h": 967,
-    "lic": "Public domain",
-    "art": "Sergey Lvovich Levitsky",
-    "desc": "Eugénie de Montijo in photograph"
-   },
-   {
-    "f": "Eugénie_de_Montijo,_Taiyo_magazine.jpg",
-    "w": 639,
-    "h": 963,
-    "lic": "Public domain",
-    "art": "博文館新社",
-    "desc": "Eugénie de Montijo, Empress consort of the French, as featured in the magazine Taiyō."
-   },
-   {
-    "f": "Kaiserin_Eugénie_der_Franzosen.jpg",
-    "w": 3130,
-    "h": 5176,
-    "lic": "Public domain",
-    "art": "Unknown authorUnknown author",
-    "desc": "L'Impératrice Eugénie"
-   },
-   {
-    "f": "Portret_van_Eugénie_de_Montijo,_keizerin_van_Frankrijk,_RP-F-F00677-AY.jpg",
-    "w": 1848,
-    "h": 1762,
-    "lic": "CC0",
-    "art": "Rijksmuseum",
-    "desc": "IdentificatieTitel(s): Fotoreproductie van een portret van Elisabeth Amalie Eugenie in Beieren, keizerin van OostenrijkObjecttype: foto carte-de-visite reproduc"
-   },
-   {
-    "f": "Empress_Eugénie_MET_DP259477.jpg",
-    "w": 2580,
-    "h": 3833,
-    "lic": "CC0",
-    "art": "Creator:Olympe Aguado de las Marismas",
-    "desc": "Photograph; Photographs"
-   },
-   {
-    "f": "S._M._L'IMPÉRATRICE_EUGÉNIE.png",
-    "w": 1749,
-    "h": 2493,
-    "lic": "Public domain",
-    "art": "After Franz Xaver Winterhalter / Edmond Morin / Henry Linton",
-    "desc": "Portrait of the French Empress Eugénie de Montijo. Wood engraving from 1858 by Edmond Morin and Henry Linton. (The original painting is a portrait by Franz Xave"
-   },
-   {
-    "f": "Eugénie_de_Montijo_(1911).jpg",
-    "w": 1784,
-    "h": 2309,
-    "lic": "Public domain",
-    "art": "Unknown authorUnknown author",
-    "desc": "Eugénie de Montijo - Pierrefonds (1911)"
-   },
-   {
-    "f": "Montijo_-_Callejero_15.jpg",
-    "w": 1268,
-    "h": 922,
-    "lic": "CC0",
-    "art": "Zarateman",
-    "desc": "Montijo (Badajoz)"
-   },
-   {
-    "f": "Eugénie_de_Montijo,_1861.jpg",
-    "w": 1024,
-    "h": 1117,
-    "lic": "Public domain",
-    "art": "Franz Xaver Winterhalter",
-    "desc": "Eugénie de Montijo by Franz Xaver Winterhalter, 1861"
-   },
-   {
-    "f": "L'impératrice_Eugénie_en_prière_MET_DP150965.jpg",
-    "w": 1465,
-    "h": 1867,
-    "lic": "CC0",
-    "art": "Gustave Le Gray",
-    "desc": "Photograph; Photographs"
-   }
-  ]
- },
- "b11khi-0": {
-  "q": "khinkali",
-  "c": [
-   {
-    "f": "Khinkali,_Restaurant_Aragvi.jpg",
-    "w": 5184,
-    "h": 3456,
-    "lic": "CC BY-SA 2.0",
-    "art": "Sandra C from Canada",
-    "desc": "Aragvi 832 Sheppard Ave W, Toronto"
-   },
-   {
-    "f": "Khinkali_mixed.jpg",
-    "w": 2736,
-    "h": 3648,
     "lic": "CC BY-SA 4.0",
-    "art": "Chemipanda",
-    "desc": "Georgian Dumpling, Khinkali"
+    "art": "Horacio Cambeiro",
+    "desc": "Arroz con picadillo y calabaza: Plato casero argentino compuesto de arroz blanco hervido cubierto con un picadillo (salsa de carne molida) preparado con tomate,"
    },
    {
-    "f": "Kazbegi,_Khinkali,_Georgia.jpg",
-    "w": 4912,
-    "h": 3264,
-    "lic": "CC BY 4.0",
-    "art": "Vyacheslav Argenberg",
-    "desc": "Khinkali. Kazbegi, Stepantsminda, Mtskheta-Mtianeti, Georgia."
+    "f": "Seminole_pumpkin_fruit.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY 3.0",
+    "art": "A Thinking Stomach",
+    "desc": "A ripe Seminole pumpkin placed on a wood surface, as viewed above and slightly skew"
    },
    {
-    "f": "Khinkali_-_Batumi.jpg",
-    "w": 4624,
-    "h": 3472,
+    "f": "Plato_de_arroz_con_carne_molida_guisada_y_calabaza_hervida,_servido_en_mesa_casera.jpg",
+    "w": 4000,
+    "h": 3000,
     "lic": "CC BY-SA 4.0",
-    "art": "Francesc Fort",
-    "desc": "Xiaomiantuan estil georgià a un restaurant de València"
+    "art": "Horacio Cambeiro",
+    "desc": "Arroz con picadillo y calabaza: Plato casero argentino compuesto de arroz blanco hervido cubierto con un picadillo (salsa de carne molida) preparado con tomate,"
    },
    {
-    "f": "Khinkali_a_València.jpg",
-    "w": 4624,
-    "h": 3472,
+    "f": "12.Hari_Raya_Unduh-Unduh_di_Kediri.jpg",
+    "w": 6000,
+    "h": 3376,
     "lic": "CC BY-SA 4.0",
-    "art": "Francesc Fort",
-    "desc": "Xiaomiantuan estil georgià a un restaurant de València"
+    "art": "Ahmadekohadi",
+    "desc": "Arak-arakan Hari raya Unduh-Unduh Di Desa Sindurejo yang merupakan pergabungan tradisi Kristiani, Jawa dan Kediri dan bentuk toleransi. Tradisi ini bertujuan un"
    },
    {
-    "f": "Khinkali_-_Batumi_València.jpg",
-    "w": 4624,
-    "h": 3472,
+    "f": "Cucurbita_moschata_Flower.jpg",
+    "w": 6120,
+    "h": 8160,
     "lic": "CC BY-SA 4.0",
-    "art": "Francesc Fort",
-    "desc": "Xiaomiantuan estil georgià a un restaurant de València"
+    "art": "PapiPijuan",
+    "desc": "It is a large, star-shaped flower with crinkled, bright yellow or orange petals. Its leaves are broad and lobed, featuring small whitish spots where the veins m"
    },
    {
-    "f": "Khinkali_a_València_-_Satsivi.jpg",
-    "w": 4624,
-    "h": 3472,
-    "lic": "CC BY-SA 4.0",
-    "art": "Francesc Fort",
-    "desc": "Xiaomiantuan estil georgià a un restaurant de València"
-   },
-   {
-    "f": "Khinkali_-_Traditional_Georgian_food.jpg",
-    "w": 3000,
-    "h": 3586,
-    "lic": "CC BY-SA 4.0",
-    "art": "Helen Owl",
-    "desc": "Traditional Georgian food"
-   },
-   {
-    "f": "Tbilisi,_Khachapuri_and_khinkali,_Georgian_traditional_food,_Georgia.jpg",
-    "w": 4912,
-    "h": 3264,
-    "lic": "CC BY 4.0",
-    "art": "Vyacheslav Argenberg",
-    "desc": "Khachapuri and khinkali. Georgian traditional food. Tbilisi, Georgia."
-   },
-   {
-    "f": "Khinkali_in_LALI.jpg",
-    "w": 1960,
+    "f": "Vindskydd_Norrby_skog_tillagar_butternutpumpa_i_glöden.jpg",
+    "w": 3024,
     "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Armineaghayan",
-    "desc": "Khinkali in LALI"
+    "lic": "CC0",
+    "art": "Salgo60",
+    "desc": "Vindskydd Norrby skog tillagar butternutpumpa i glöden"
    },
    {
-    "f": "Pork_Khinkali_at_Georgia's_Feast,_Beijing_(20230719120524).jpg",
-    "w": 4032,
-    "h": 2688,
-    "lic": "CC BY-SA 4.0",
-    "art": "N509FZ",
-    "desc": "The \"Khinkali\" is a Georgian version of soup-filled buns, but it's boiled in water instead of steamed! The top is still raw, so the correct eating method is pin"
-   },
-   {
-    "f": "Irkutsk,_Georgian_food,_Khinkali,_Satsebeli,_Red_wine,_Russia.jpg",
-    "w": 4912,
-    "h": 3264,
-    "lic": "CC BY 4.0",
-    "art": "Vyacheslav Argenberg",
-    "desc": "Authentic Georgian food: khinkali, satsebeli, red semi-sweet wine. Irkutsk, Russia."
+    "f": "Starr_070906-8913_Cucurbita_moschata.jpg",
+    "w": 2112,
+    "h": 2816,
+    "lic": "CC BY 3.0",
+    "art": "Forest &amp; Kim Starr",
+    "desc": "Cucurbita moschata (habit). Location: Maui, Kula Ace Hardware and Nursery"
    }
   ]
  },
- "b11khi-1": {
-  "q": "Pasanauri",
+ "cotechino-0": {
+  "q": "cotechino lenticchie",
   "c": [
    {
-    "f": "Entry_Pasanauri,_GE.jpg",
-    "w": 4128,
-    "h": 2322,
-    "lic": "CC BY-SA 4.0",
-    "art": "Raf24~commonswiki",
-    "desc": "Entry to Pasanauri, Georgia"
+    "f": "Lenticchie_e_cotechino_fatti_in_casa.jpeg",
+    "w": 640,
+    "h": 728,
+    "lic": "CC BY 2.0",
+    "art": "Andrea Tosatto from Torino, Italia",
+    "desc": "via Instagram &lt;a href=\"https://ift.tt/2LjwOkQ\" rel=\"noreferrer nofollow\"&gt;ift.tt/2LjwOkQ&lt;/a&gt;"
    },
    {
-    "f": "Near_Pasanauri,_Georgian_Military_Road._1900s.jpg",
-    "w": 776,
-    "h": 600,
-    "lic": "CC BY-SA 4.0",
-    "art": "AnonymousUnknown author",
-    "desc": "Near Pasanauri, Georgian Military Road. 1900s."
-   },
-   {
-    "f": "Pasanauri,_Georgia_-_panoramio.jpg",
-    "w": 3264,
-    "h": 2046,
+    "f": "Cotechino-Servito-Polenta-Lenticchie.jpg",
+    "w": 1435,
+    "h": 1027,
     "lic": "CC BY-SA 3.0",
-    "art": "G.N.",
-    "desc": "Pasanauri, Georgia"
+    "art": "J.P.Lon",
+    "desc": "A Cotechino Modena, sliced, ready to serve with Polenta, and Lentils in sauce, as popularly served in Italy, especially around the New Year."
+   }
+  ]
+ },
+ "cotechino-1": {
+  "q": "zampone",
+  "c": [
+   {
+    "f": "Cotechino-Servito-Polenta-Lenticchie.jpg",
+    "w": 1435,
+    "h": 1027,
+    "lic": "CC BY-SA 3.0",
+    "art": "J.P.Lon",
+    "desc": "A Cotechino Modena, sliced, ready to serve with Polenta, and Lentils in sauce, as popularly served in Italy, especially around the New Year."
    },
    {
-    "f": "Cows_passing_a_bridge_-_Pasanauri,_Georgia.jpg",
+    "f": "Zampone_-_Pig_Trotter_filled_with_Cotechino_Sausage_-_Giuseppe_Arnaldo_and_Sons_AUD26.jpg",
     "w": 2048,
     "h": 1536,
     "lic": "CC BY-SA 2.0",
-    "art": "Fif' from Paris, France",
-    "desc": "Cows passing a bridge - Pasanauri, Georgia"
+    "art": "avlxyz",
+    "desc": "I love a good pork trotter. My definition of good is that it should not be too fatty, but the skin should be soft and gooey, cooked long enough for the gelatins"
    },
    {
-    "f": "Pasanauri_1870s,_Toll-Gate.jpg",
-    "w": 760,
-    "h": 587,
-    "lic": "Public domain",
-    "art": "George Kennan",
-    "desc": "Georgian Military Road, Passanauri Toll-Gate."
+    "f": "Zampone.jpg",
+    "w": 1188,
+    "h": 1168,
+    "lic": "CC BY 2.0",
+    "art": "David Orban",
+    "desc": "Zampone, an italian speciality (stuffed knuckles of pork) from the region of Emilia-Romagna."
    },
    {
-    "f": "View_towards_Tbilisi_from_Mt._Burvana,_Pasanauri_-_panoramio.jpg",
-    "w": 853,
-    "h": 1280,
-    "lic": "CC BY-SA 3.0",
-    "art": "Alex Mestiashvili",
-    "desc": "View towards Tbilisi from Mt. Burvana, Pasanauri"
-   },
-   {
-    "f": "Mt_Sapersheti_(view_from_Pasanauri).jpg",
-    "w": 3456,
-    "h": 2304,
-    "lic": "CC BY-SA 4.0",
-    "art": "Yasuhiro Kojima",
-    "desc": "Mount Sapersheti (2,602 m) as viewed from Pasanauri, Mtskheta-Mtianeti, Georgia"
-   },
-   {
-    "f": "View_almost_from_the_top_of_Sakorne_to_Pasanauri_-_panoramio.jpg",
-    "w": 5030,
-    "h": 2182,
-    "lic": "CC BY-SA 3.0",
-    "art": "Alex Mestiashvili",
-    "desc": "view almost from the top of Sakorne to Pasanauri"
-   },
-   {
-    "f": "F._Gadayev._Georgian_Military_Road._1880s_18.jpg",
-    "w": 746,
-    "h": 600,
-    "lic": "CC BY-SA 4.0",
-    "art": "Fyodor Gadayev (1858–1896)",
-    "desc": "F. Gadayev. Georgian Military Road. 1880s"
-   },
-   {
-    "f": "F._Gadayev._Georgian_Military_Road._1880s_01.jpg",
-    "w": 753,
-    "h": 600,
-    "lic": "CC BY-SA 4.0",
-    "art": "Fyodor Gadayev (1858–1896)",
-    "desc": "F. Gadayev. Georgian Military Road. 1880s"
-   },
-   {
-    "f": "The_road,_near_Passanaur,_Groussie.jpg",
-    "w": 757,
-    "h": 1024,
+    "f": "MO-Modena-1918-le-tre-specialità.jpg",
+    "w": 568,
+    "h": 862,
     "lic": "Public domain",
     "art": "Unknown authorUnknown author",
-    "desc": "Georgian Military Road: The road, near Passanaur, Groussie, (i.e., Georgia), Russia"
+    "desc": "Modena - Saluti da Modena - Le tre specialità: Lambrusco al centro, Zampone a manca, la Ghirlandina bella alta e franca."
    },
    {
-    "f": "Aragvi_-_panoramio.jpg",
-    "w": 1536,
-    "h": 1024,
+    "f": "Zampone_Braque_de_Weimar.jpg",
+    "w": 1936,
+    "h": 2592,
     "lic": "CC BY-SA 3.0",
-    "art": "Alex Mestiashvili",
-    "desc": "Aragvi"
+    "art": "PFV",
+    "desc": "Hfjfufififjfifi"
+   },
+   {
+    "f": "Cotechino-Intero.jpg",
+    "w": 1399,
+    "h": 1253,
+    "lic": "CC BY-SA 3.0",
+    "art": "J.P.Lon",
+    "desc": "A whole Cotechino Modena, Just cooked, ready to serve."
+   },
+   {
+    "f": "1941-01-06-Lettera-Ester-da-Milano-a.jpg",
+    "w": 1975,
+    "h": 2683,
+    "lic": "CC BY 4.0",
+    "art": "Albertomos",
+    "desc": "Lettera del 6 gennaio 1941 scritta da Ester da Milano ai suoceri a Bologna"
    }
   ]
  },
- "b11khi-2": {
-  "q": "khinkali making",
-  "c": []
- },
- "b11khi-3": {
-  "q": "Georgian supra feast",
+ "cotechino-2": {
+  "q": "Mirandola",
   "c": [
    {
-    "f": "Georgians_at_a_feast,_by_Castelli.jpg",
-    "w": 1973,
-    "h": 1171,
+    "f": "Mirandola1.JPG",
+    "w": 2048,
+    "h": 1536,
     "lic": "Public domain",
-    "art": "Public domainPublic domainfalsefalse This work is in the public domain in its co",
-    "desc": "Georgians at a feast, by Castelli"
+    "art": "Boardvital111",
+    "desc": "Mirandola-1"
    },
    {
-    "f": "Georgians_at_a_feast,_by_Castelli_(2).jpg",
-    "w": 2117,
-    "h": 1156,
+    "f": "Mirandola2.JPG",
+    "w": 2048,
+    "h": 1536,
     "lic": "Public domain",
-    "art": "Public domainPublic domainfalsefalse This work is in the public domain in its co",
-    "desc": "Georgians at a feast, by Castelli"
+    "art": "Boardvital111",
+    "desc": "== Summary == DescriptionMirandola2.JPG Mirandola-2 Date 8/20/10 Source Own work Author Boardvital111 Permission(Reusing this file) All Rights Released"
    },
    {
-    "f": "Georgians_at_a_feast,_by_Castelli_(3).jpg",
-    "w": 1881,
-    "h": 1121,
-    "lic": "Public domain",
-    "art": "Public domainPublic domainfalsefalse This work is in the public domain in its co",
-    "desc": "Georgians at a feast, by Castelli"
+    "f": "Vero_disegno_de_la_Mirandola_con_le_citta_casteli_ville_poste_nel_suo_sito._RRA_3=_72._Pièce_31.jpg",
+    "w": 1740,
+    "h": 2346,
+    "lic": "CC BY-SA 4.0",
+    "art": "Unknown authorUnknown author",
+    "desc": "[Scale not determinable] (E 10°17' - E 12°24' / N 45°29' - N 44°37') Second state. Perspective representation of towns, castles and forts. [Format: 415 x 320 mm"
    },
    {
-    "f": "Georgian_Feast_(7).jpg",
-    "w": 2576,
-    "h": 1932,
+    "f": "Mirandola_-_veduta_parziale.jpg",
+    "w": 836,
+    "h": 1189,
+    "lic": "Public domain",
+    "art": "Unknown authorUnknown author",
+    "desc": "Mirandola - veduta parziale dal campanile del Duomo"
+   },
+   {
+    "f": "Paolo_Monti_-_Servizio_fotografico_(Mirandola,_1976)_-_BEIC_6329210.jpg",
+    "w": 856,
+    "h": 1280,
+    "lic": "CC BY-SA 4.0",
+    "art": "Paolo Monti",
+    "desc": "Mirandola. Palazzo non identificato. Esterno: vista scorciata della facciata e particolare dell'ingresso. Modena provinciaper E.P.T. Bologna"
+   },
+   {
+    "f": "Mirandola_-_via_Statale_sud.jpg",
+    "w": 1154,
+    "h": 795,
+    "lic": "Public domain",
+    "art": "Unknown authorUnknown author",
+    "desc": "Mirandola - via Statale sud"
+   },
+   {
+    "f": "City_of_Mirandola_in_2023.01.jpg",
+    "w": 3000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "CAPTAIN RAJU",
+    "desc": "City of Mirandola"
+   },
+   {
+    "f": "Mirandola_-_Municipio.jpg",
+    "w": 1596,
+    "h": 1105,
+    "lic": "Public domain",
+    "art": "Ediz. G. Pini - Modena",
+    "desc": "Mirandola - Municipio"
+   },
+   {
+    "f": "Patente_per_la_vendita_di_pane_(Repubblica_Cisalpina_-_Dipartimento_del_Panaro_-_Mirandola).jpg",
+    "w": 765,
+    "h": 1157,
+    "lic": "Public domain",
+    "art": "Repubblica Cisalpina",
+    "desc": "Patente per la vendita di pane (Repubblica Cisalpina - Dipartimento del Panaro - Mirandola)"
+   },
+   {
+    "f": "Pico_della_Mirandola_dinanzi_a_Lorenzino_de'_Medici.jpg",
+    "w": 2666,
+    "h": 1450,
+    "lic": "Public domain",
+    "art": "Angelo Pietrasanta",
+    "desc": "Angelo Pietrasanta, Pico della Mirandola dinanzi a Lorenzino de' Medici (Palazzo Reale di Milano)"
+   },
+   {
+    "f": "Settimo_-_Villa_Mirandola_03.jpg",
+    "w": 5184,
+    "h": 3888,
+    "lic": "CC BY-SA 4.0",
+    "art": "Syrio",
+    "desc": "Settimo (Pescantina, Veneto, Italy) - Villa Mirandola"
+   },
+   {
+    "f": "Settimo_-_Villa_Mirandola_02.jpg",
+    "w": 5184,
+    "h": 3888,
+    "lic": "CC BY-SA 4.0",
+    "art": "Syrio",
+    "desc": "Settimo (Pescantina, Veneto, Italy) - Villa Mirandola"
+   }
+  ]
+ },
+ "cotechino-3": {
+  "q": "lenticchie Castelluccio",
+  "c": [
+   {
+    "f": "Lenticchie_z01.jpg",
+    "w": 800,
+    "h": 600,
+    "lic": "CC BY-SA 2.5",
+    "art": "Zyance",
+    "desc": "Lenticchie di Castelluccio"
+   },
+   {
+    "f": "Castelluccio_di_Norcia_-_Fiorita_-_Flickr_-_Un_ragazzo_chiamato_Bi.jpg",
+    "w": 900,
+    "h": 1200,
+    "lic": "CC BY-SA 2.0",
+    "art": "Fabrizio Sciami from Terni, Italy",
+    "desc": "Flickr meeting @ Castelluccio di Norcia - 06/07/08 a zonzo per la piana, tra lenticchie e allergie"
+   },
+   {
+    "f": "Like_a_blue_sea.jpg",
+    "w": 6016,
+    "h": 4016,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ddgfoto",
+    "desc": "cornflowers blooming in spring, at Castelluccio di Norcia, Umbria (Italy)"
+   },
+   {
+    "f": "Can't_find_my_way_home_-_Flickr_-_enrico.pighetti.jpg",
+    "w": 5184,
+    "h": 3456,
     "lic": "CC BY 2.0",
-    "art": "rugbyxm",
-    "desc": "...finally after the fast"
+    "art": "Enrico Pighetti from Civitanova Marche, Italia",
+    "desc": "Castelluccio, fioritura 2018"
+   }
+  ]
+ },
+ "blackbun-0": {
+  "q": "black bun",
+  "c": [
+   {
+    "f": "Black_bun_cut_open.jpg",
+    "w": 2091,
+    "h": 1434,
+    "lic": "CC BY-SA 3.0",
+    "art": "IMBJR",
+    "desc": "A black bun cut open, showing the fruit cake interior."
    },
    {
-    "f": "Georgian_Feast.jpg",
-    "w": 2576,
-    "h": 1932,
+    "f": "Black_pepper_with_hot_dog_bun.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC0",
+    "art": "Fumikas Sagisavas",
+    "desc": "Black pepper with hot dog bun"
+   },
+   {
+    "f": "Cinnamon_bun_-_Black_Mocha_2024-01-08.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC0",
+    "art": "Andy Li",
+    "desc": "cinnamon bun - Black Mocha"
+   },
+   {
+    "f": "Cinnamon_bun_-_Black_Mocha_2025-08-12.jpg",
+    "w": 8160,
+    "h": 6144,
+    "lic": "CC0",
+    "art": "Andy Li",
+    "desc": "Cinnamon bun"
+   },
+   {
+    "f": "Peter_Ustinov_black_&_white_Allan_Warren.jpg",
+    "w": 4728,
+    "h": 6576,
+    "lic": "CC BY-SA 3.0",
+    "art": "Allan warren",
+    "desc": "Sir Peter Ustinov in London. The photo was taken in his suite at the Berkeley hotel, over tea and a feast of jam scones and cream buns. Note: He was not knighte"
+   },
+   {
+    "f": "Black_steamed_bun_with_meat.jpg",
+    "w": 3456,
+    "h": 4608,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pauloleong2002",
+    "desc": "This photo has been taken in the country: China"
+   },
+   {
+    "f": "Cinnamon_bun_and_black_americano_-_Waitrose_café,_Worthing_2026-05-17.jpg",
+    "w": 8160,
+    "h": 6144,
+    "lic": "CC0",
+    "art": "Andy Li",
+    "desc": "cinnamon bun and black americano"
+   },
+   {
+    "f": "Black_rice_and_multigrain_steamed_buns.jpg",
+    "w": 3000,
+    "h": 3000,
+    "lic": "CC0",
+    "art": "Fumikas Sagisavas",
+    "desc": "Black rice and multigrain steamed buns"
+   },
+   {
+    "f": "Bun_Bo_Nam_Bo_Kureci_Maso_Zlaty_Klas_2025.jpg",
+    "w": 3072,
+    "h": 4096,
+    "lic": "CC0",
+    "art": "Mojmir Churavy",
+    "desc": "\"Bun Bo Nam Bo\" - literally noodles with beef from the south - is a traditional South Vietnamese dish of rice noodles (bun), beef (bo) and vegetables. Bun Bo Na"
+   },
+   {
+    "f": "Bun_Bo_Nam_Bo_Smazene_Zavitky_Zlaty_Klas_2025.jpg",
+    "w": 3072,
+    "h": 4096,
+    "lic": "CC0",
+    "art": "Mojmir Churavy",
+    "desc": "\"Bun Bo Nam Bo\" - literally noodles with beef from the south - is a traditional South Vietnamese dish of rice noodles (bun), beef (bo) and vegetables. Bun Bo Na"
+   },
+   {
+    "f": "Sky_lantern_-_Bun_Vat_Phu_2012.JPG",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 3.0",
+    "art": "GuillaumeG",
+    "desc": "Sky lantern during Bun Vat Phu (Vat Phu Champasak, Laos)."
+   },
+   {
+    "f": "Bun_and_coffee_at_restaurant_Wanda's.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "JIP",
+    "desc": "A Finnish bun pastry and a cup of coffee in a cardboard cup served for dessert at restaurant Wanda's in Myyrmäki, Vantaa, Finland in October 2024."
+   }
+  ]
+ },
+ "blackbun-1": {
+  "q": "Hogmanay Edinburgh",
+  "c": [
+   {
+    "f": "Edinburgh_Hogmanay_2013-14.JPG",
+    "w": 2304,
+    "h": 1728,
+    "lic": "CC BY-SA 3.0",
+    "art": "Northmetpit",
+    "desc": "A picture taken at the Edinburgh Hogmanay street party in 2013"
+   },
+   {
+    "f": "Hogmanay_Torch_Parade_in_Edinburgh_Scotland.jpg",
+    "w": 1494,
+    "h": 840,
+    "lic": "CC BY-SA 4.0",
+    "art": "FloridaNCgirl",
+    "desc": "This media has been taken in the country: United Kingdom"
+   },
+   {
+    "f": "Edinburgh_Hogmanay_Longship.jpg",
+    "w": 800,
+    "h": 600,
+    "lic": "CC BY 2.5",
+    "art": "Lee Kindness",
+    "desc": "A Viking longship is burnt during Edinburgh's annual w:Hogmanay (New Year) celebrations."
+   },
+   {
+    "f": "Edinburgh's_Hogmanay_-_you_have_been_warned^_-_geograph.org.uk_-_3269927.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 2.0",
+    "art": "M J Richardson",
+    "desc": "Edinburgh's Hogmanay - you have been warned!"
+   },
+   {
+    "f": "Edinburgh_Hogmanay_Stage_2013-14.JPG",
+    "w": 2304,
+    "h": 1728,
+    "lic": "CC BY-SA 3.0",
+    "art": "Northmetpit",
+    "desc": "The stage at the Edinburgh Hogmanay 2013-14"
+   },
+   {
+    "f": "Edinburgh_Hogmanay_Halesl.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Alice",
+    "desc": "Same event of Hogmanay"
+   },
+   {
+    "f": "Edinburgh_Hogmanay_2013-14_Ferris_Wheel.JPG",
+    "w": 2304,
+    "h": 1728,
+    "lic": "CC BY-SA 3.0",
+    "art": "Northmetpit",
+    "desc": "Ferris wheel at the Edinburgh Hogmanay"
+   },
+   {
+    "f": "Hogmanay_Torch_Parade_in_Edinburgh.jpg",
+    "w": 1824,
+    "h": 1060,
+    "lic": "CC BY-SA 4.0",
+    "art": "FloridaNCgirl",
+    "desc": "Crowds celebrating Hogmanay with a torch walk through the streets."
+   },
+   {
+    "f": "Johnnie_Walker_sculptures_on_the_Mound_in_Edinburgh,_Hogmanay_2018-2019.jpg",
+    "w": 3088,
+    "h": 2056,
+    "lic": "CC BY-SA 4.0",
+    "art": "Stephencdickson",
+    "desc": "Johnnie Walker sculptures on the Mound in Edinburgh, Hogmanay 2018-2019"
+   },
+   {
+    "f": "Hogmanay_in_Edinburgh.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Alice",
+    "desc": "Hogmanay we continue in Halesland park"
+   },
+   {
+    "f": "Hogmanay_Torch_Parade.jpg",
+    "w": 1380,
+    "h": 801,
+    "lic": "CC BY-SA 4.0",
+    "art": "FloridaNCgirl",
+    "desc": "This media has been taken in the country: United Kingdom"
+   },
+   {
+    "f": "Edinburgh_Hogmanay_2010_(4234016709).jpg",
+    "w": 3456,
+    "h": 2592,
     "lic": "CC BY 2.0",
-    "art": "rugbyxm",
-    "desc": "Georgian Feast"
+    "art": "John Lord from Edinburgh, Scotland",
+    "desc": "Edinburgh Hogmanay 2010"
+   }
+  ]
+ },
+ "blackbun-2": {
+  "q": "Mary Queen of Scots portrait",
+  "c": [
+   {
+    "f": "Portrait_of_Mary_Queen_of_Scots_(4671651).jpg",
+    "w": 1200,
+    "h": 1680,
+    "lic": "Public domain",
+    "art": "Unknown authorUnknown author",
+    "desc": "A portrait from the Welsh Portrait Collection at the National Library of Wales. Depicted person: Mary, Queen of Scots – Queen of Scotland from 1542 to 1567 (154"
    },
    {
-    "f": "Pirosmani._Feast_of_Three_Noblemen.jpg",
-    "w": 605,
-    "h": 750,
+    "f": "Mary,_Queen_of_Scots,_by_an_unknown_artist_after_a_portrait_by_Nicholas_Hilliard.jpg",
+    "w": 2868,
+    "h": 3042,
+    "lic": "CC BY 4.0",
+    "art": "APK",
+    "desc": "Mary, Queen of Scots, by an unknown artist after a portrait by Nicholas Hilliard"
+   },
+   {
+    "f": "0032Hd._Portrait_of_Mary,_Queen_of_Scots_(Mary_Stuart),_XVI.jpg",
+    "w": 2785,
+    "h": 3451,
     "lic": "Public domain",
-    "art": "Niko Pirosmani",
+    "art": "Unknown authorUnknown author",
+    "desc": "Portrait of Mary, Queen of Scots (Mary Stuart), XVI (unknown French artist): Voronezh Regional Art Museum"
+   },
+   {
+    "f": "Mary,_Queen_of_Scots_Met_DP889999.jpg",
+    "w": 1692,
+    "h": 2120,
+    "lic": "CC0",
+    "art": "After François Clouet",
     "desc": ""
    },
    {
-    "f": "Seven_men_in_Cossak_costume,_posing_as_if_at_a_feast,_Georgia_(Republic).jpg",
-    "w": 3836,
-    "h": 2890,
-    "lic": "Public domain",
-    "art": "James Guthrie Harbord Collection",
-    "desc": "Seven men in Cossak costume, posing as if at a feast, Georgia (Republic)"
-   },
-   {
-    "f": "Celebration_by_Pirosmani.jpg",
-    "w": 1185,
-    "h": 623,
-    "lic": "Public domain",
-    "art": "Niko Pirosmani",
-    "desc": "Ein georgisches Supra, häufiges Motiv in den Bildern Pirosmanis."
-   },
-   {
-    "f": "Pirosmani._Family_party.jpg",
-    "w": 1000,
-    "h": 679,
-    "lic": "Public domain",
-    "art": "Niko Pirosmani",
+    "f": "Mary,_Queen_of_Scots_Met_DP890307.jpg",
+    "w": 2524,
+    "h": 3559,
+    "lic": "CC0",
+    "art": "Creator:Printed by Delpech",
     "desc": ""
    },
    {
-    "f": "Pirosmani._Tiflis_(Tbilisi)_Shopkeepers_Dining_with_Phonograph_(Oilcloth_176x116).jpg",
-    "w": 1837,
-    "h": 2801,
-    "lic": "Public domain",
-    "art": "Niko Pirosmani",
+    "f": "Mary,_Queen_of_Scots_Met_DP890277.jpg",
+    "w": 2192,
+    "h": 3253,
+    "lic": "CC0",
+    "art": "Creator:Printed by Khull, Blackie &amp; Co.",
     "desc": ""
    },
    {
-    "f": "Pirosmani_kutezh.jpg",
-    "w": 1184,
-    "h": 760,
-    "lic": "Public domain",
-    "art": "Niko Pirosmani",
+    "f": "Mary,_Queen_of_Scots_Met_DP890087.jpg",
+    "w": 2572,
+    "h": 3343,
+    "lic": "CC0",
+    "art": "",
     "desc": ""
    },
    {
-    "f": "სუფრა.jpg",
-    "w": 5472,
-    "h": 3648,
+    "f": "Mary,_Queen_of_Scots_Met_DP890299.jpg",
+    "w": 2973,
+    "h": 3677,
+    "lic": "CC0",
+    "art": "Creator:Schenck &amp; McFarlane",
+    "desc": ""
+   },
+   {
+    "f": "Mary,_Queen_of_Scots_Met_DP890088.jpg",
+    "w": 2575,
+    "h": 3396,
+    "lic": "CC0",
+    "art": "",
+    "desc": ""
+   },
+   {
+    "f": "Mary,_Queen_of_Scots_Met_DP890078.jpg",
+    "w": 2744,
+    "h": 3466,
+    "lic": "CC0",
+    "art": "",
+    "desc": ""
+   },
+   {
+    "f": "Mary,_Queen_of_Scots_Met_DP890071.jpg",
+    "w": 1441,
+    "h": 2195,
+    "lic": "CC0",
+    "art": "",
+    "desc": ""
+   },
+   {
+    "f": "Mary,_Queen_of_Scots_after_Nicholas_Hilliard.jpg",
+    "w": 2400,
+    "h": 2521,
+    "lic": "Public domain",
+    "art": "After Nicholas Hilliard",
+    "desc": "\"Mary, Queen of Scots in captivity\". This portrait is one of the many portraits of the queen of Scots during her captivity in England. They are known as \"Sheffi"
+   }
+  ]
+ },
+ "blackbun-3": {
+  "q": "Edinburgh Old Town",
+  "c": [
+   {
+    "f": "Edinburgh_Royal_Mile_from_Salisbury_Crags_20211019.jpg",
+    "w": 29077,
+    "h": 4280,
+    "lic": "CC BY-SA 3.0",
+    "art": "Daniel Kraft",
+    "desc": "Panoramic view of the old town of Edinburgh, in particular the Royal Mile, from Salisbury Crags. This is a panoramic in cylindrical projection, with a horizonta"
+   },
+   {
+    "f": "Edinburgh_old_town_panorama_20211019.jpg",
+    "w": 20524,
+    "h": 4303,
+    "lic": "CC BY-SA 3.0",
+    "art": "Daniel Kraft",
+    "desc": "Panoramic view of the old town of Edinburgh from the north (near the Scott Monument)."
+   },
+   {
+    "f": "Edinburgh_cannon_and_old_town_20211020.jpg",
+    "w": 4099,
+    "h": 2824,
+    "lic": "CC BY-SA 3.0",
+    "art": "Daniel Kraft",
+    "desc": "The Portuguese Cannon on Calton Hill, overlooking the old town with the Edinburgh Castle in the background and the Dugald Stewart Monument on the right."
+   },
+   {
+    "f": "Edinburgh_Old_Town_-_geograph.org.uk_-_7047112.jpg",
+    "w": 2869,
+    "h": 1875,
+    "lic": "CC BY-SA 2.0",
+    "art": "Lauren",
+    "desc": "Edinburgh Old Town"
+   },
+   {
+    "f": "Edinburgh_Old_Town-rbg.jpg",
+    "w": 10873,
+    "h": 2615,
+    "lic": "CC BY-SA 3.0",
+    "art": "Rainier Brunet-Guilly",
+    "desc": "Edinburgh Old Town"
+   },
+   {
+    "f": "Edinburgh_Old_Town_roofscape_-_geograph.org.uk_-_3650936.jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC BY-SA 2.0",
+    "art": "Steve Fareham",
+    "desc": "Edinburgh Old Town roofscape"
+   },
+   {
+    "f": "Edinburgh_Old_Town_(5797254849).jpg",
+    "w": 4051,
+    "h": 3068,
     "lic": "CC BY 2.0",
-    "art": "Thomas Quine",
-    "desc": "Berlin 2014"
+    "art": "Ronnie Macdonald from Chelmsford, United Kingdom",
+    "desc": "Edinburgh Old Town"
+   },
+   {
+    "f": "Edinburgh_Old_Town_and_South_Bridge_-_geograph.org.uk_-_7883271.jpg",
+    "w": 3355,
+    "h": 2472,
+    "lic": "CC BY-SA 2.0",
+    "art": "Anthony O'Neil",
+    "desc": "Edinburgh Old Town and South Bridge"
+   },
+   {
+    "f": "Old_Town_skyline,_Edinburgh_-_geograph.org.uk_-_8087811.jpg",
+    "w": 5355,
+    "h": 3162,
+    "lic": "CC BY-SA 2.0",
+    "art": "Anthony O'Neil",
+    "desc": "Old Town skyline, Edinburgh"
+   },
+   {
+    "f": "Edinburgh_Old_Town.jpg",
+    "w": 720,
+    "h": 540,
+    "lic": "Public domain",
+    "art": "Karl1587",
+    "desc": "Edinburgh Old Town"
+   },
+   {
+    "f": "Edinburgh_Old_Town_1_(5797210267).jpg",
+    "w": 4029,
+    "h": 3039,
+    "lic": "CC BY 2.0",
+    "art": "Ronnie Macdonald from Chelmsford, United Kingdom",
+    "desc": "Edinburgh Old Town 1"
+   },
+   {
+    "f": "Edinburgh_Old_Town_4_(5797223131).jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY 2.0",
+    "art": "Ronnie Macdonald from Chelmsford, United Kingdom",
+    "desc": "Edinburgh Old Town 4"
    }
   ]
  }
