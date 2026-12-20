@@ -1,68 +1,86 @@
 [
  {
-  "out": "img/inl/borscht-1.jpg",
-  "f": "Ukrainian_Borsch_with_Pampushky_in_Zaporizhia.JPG",
+  "out": "img/inl/haggis-1.jpg",
+  "f": "Haggis_on_a_platter.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "Kim Traynor"
+ },
+ {
+  "out": "img/inl/haggis-2.jpg",
+  "f": "1794_Robert_Burns_portrait_after_A._Nasmyth_by_J._Beugo.jpg",
   "lic": "Public domain",
+  "art": "John Beugo"
+ },
+ {
+  "out": "img/inl/haggis-3.jpg",
+  "f": "MacSween_Vegetarian_Haggis.jpg",
+  "lic": "CC0",
+  "art": "Melissa Highton"
+ },
+ {
+  "out": "img/inl/haggis-4.jpg",
+  "f": "Wild_Haggis.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "MyName (StaraBlazkova)"
+ },
+ {
+  "out": "img/inl/fondue-1.jpg",
+  "f": "Swiss_cheese_fondue.JPG",
+  "lic": "CC0",
   "art": "Brücke-Osteuropa"
  },
  {
-  "out": "img/inl/borscht-2.jpg",
-  "f": "Heracleum_sphondylium_3_RF.jpg",
-  "lic": "CC BY 4.0",
-  "art": "Robert Flogaus-Faust"
+  "out": "img/inl/fondue-3.jpg",
+  "f": "Fondue_au_chocolat.JPG",
+  "lic": "CC BY-SA 3.0",
+  "art": "Jpbazard Jean-Pierre Bazard"
  },
  {
-  "out": "img/inl/borscht-3.jpg",
-  "f": "Yevhen_Klopotenko_Volia_Space_01.png",
-  "lic": "CC BY 4.0",
-  "art": "Міністерство молоді та спорту України"
- },
- {
-  "out": "img/inl/goulash-1.jpg",
-  "f": "Bográcsgulyás2.jpg",
+  "out": "img/inl/jollof-1.jpg",
+  "f": "JOLLOF_RICE_WITH_CHICKEN.jpg",
   "lic": "CC BY-SA 4.0",
-  "art": "Hello world"
+  "art": "DromoTetteh"
  },
  {
-  "out": "img/inl/goulash-3.jpg",
-  "f": "Albert_Szent-Györgyi.jpg",
-  "lic": "Public domain",
-  "art": "J.W. McGuire"
- },
- {
-  "out": "img/inl/bouillabaisse-1.jpg",
-  "f": "Bouillabaisse_at_restaurant_Palmia_Greenport.jpg",
+  "out": "img/inl/jollof-3.jpg",
+  "f": "Jollof_Rice_Ghana.jpg",
   "lic": "CC BY-SA 4.0",
-  "art": "JIP"
+  "art": "Fquasie"
  },
  {
-  "out": "img/inl/bouillabaisse-4.jpg",
-  "f": "JACOPO-TINTORETTO-JACOPO-ROBUSTI_VULKAN-UEBERRASCHT-VENUS-UND-MARS_CC-BY-SA_BSTGS_9257.jpg",
-  "lic": "Public domain",
-  "art": "Jacopo Tintoretto"
- },
- {
-  "out": "img/inl/pierogi-2.jpg",
-  "f": "San_Jacinto_de_Polonia_(anónimo,_s._XVII)._Convento_de_Santo_Domingo,_Quito.jpg",
+  "out": "img/inl/jollof-4.jpg",
+  "f": "Jollof_in_Ghana.jpg",
   "lic": "CC BY-SA 4.0",
-  "art": "Ranoutofusername"
+  "art": "Fquasie"
  },
  {
-  "out": "img/inl/pierogi-4.jpg",
-  "f": "Great_Pittsburgh_Pierogy_Race_of_9_May_2010.jpg",
-  "lic": "CC BY-SA 2.0",
-  "art": "Christopher Amrich"
- },
- {
-  "out": "img/inl/moussaka-3.jpg",
-  "f": "MussakasMeMelitsanesKePatates01.JPG",
-  "lic": "CC BY-SA 2.5",
-  "art": "Robert Kindermann aka RobertK"
- },
- {
-  "out": "img/inl/moussaka-4.jpg",
-  "f": "Musakka_ve_pilav.jpg",
+  "out": "img/inl/injera-1.jpg",
+  "f": "Traditional_Injera_Making.JPG",
   "lic": "CC BY-SA 4.0",
-  "art": "E4024"
+  "art": "Natnael Tadele"
+ },
+ {
+  "out": "img/inl/injera-3.jpg",
+  "f": "The_Teff_Harvest,_Northern_Ethiopia_(3131617016).jpg",
+  "lic": "CC BY 2.0",
+  "art": "A. Davey from Where I Live Now: Pacific Northwest"
+ },
+ {
+  "out": "img/inl/injera-4.jpg",
+  "f": "Ethiopian_fasting_platter.jpg",
+  "lic": "CC0",
+  "art": "Jbinthecity"
+ },
+ {
+  "out": "img/inl/tagine-1.jpg",
+  "f": "Moroccan_food-Chicken_tagine_with_preserved_lemons_and_olives-01.jpg",
+  "lic": "CC BY 2.0",
+  "art": "Foodista"
+ },
+ {
+  "out": "img/inl/tagine-4.jpg",
+  "f": "Img02417-Safi-BabChaaba-200605.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "ArishG"
  }
 ]
