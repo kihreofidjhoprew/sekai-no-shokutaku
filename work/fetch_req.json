@@ -1,98 +1,105 @@
 [
  {
-  "f": "Haggis_on_a_platter.jpg",
-  "out": "img/inl/haggis-1.jpg",
+  "f": "Bobotie_South_Africa.jpg",
+  "out": "img/inl/bobotie-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "1794_Robert_Burns_portrait_after_A._Nasmyth_by_J._Beugo.jpg",
-  "out": "img/inl/haggis-2.jpg",
+  "f": "Bo-Kaap,_Cape_Town_-_BoKaap3893.jpg",
+  "out": "img/inl/bobotie-3.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Spiced_Bobotie_(52930716473).jpg",
+  "out": "img/inl/bobotie-4.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Cuscus_a_Trapani.jpg",
+  "out": "img/inl/couscous-3.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "San_Vito_Lo_Capo_view.jpg",
+  "out": "img/inl/couscous-4.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Fufu_and_light_soup_in_asanka.jpg",
+  "out": "img/inl/fufu-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "A_Woman_Pounding_Fufu_in_Accra_Ghana.jpg",
+  "out": "img/inl/fufu-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Fufu_1.jpg",
+  "out": "img/inl/fufu-3.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Poulet_à_la_moambe.JPG",
+  "out": "img/inl/moambe-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Plat_de_Nyembwe.jpg",
+  "out": "img/inl/moambe-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Matonge.jpg",
+  "out": "img/inl/moambe-3.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Egyptian_Koshari.jpg",
+  "out": "img/inl/koshary-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Claudia_Roden_2012_(cropped).jpg",
+  "out": "img/inl/koshary-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.3
  },
  {
-  "f": "MacSween_Vegetarian_Haggis.jpg",
-  "out": "img/inl/haggis-3.jpg",
+  "f": "Flickr_-_Gaspa_-_Cairo,_Abou_Tarek_restourant.jpg",
+  "out": "img/inl/koshary-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Wild_Haggis.jpg",
-  "out": "img/inl/haggis-4.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Swiss_cheese_fondue.JPG",
-  "out": "img/inl/fondue-1.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Fondue_au_chocolat.JPG",
-  "out": "img/inl/fondue-3.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "JOLLOF_RICE_WITH_CHICKEN.jpg",
-  "out": "img/inl/jollof-1.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Jollof_Rice_Ghana.jpg",
-  "out": "img/inl/jollof-3.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Jollof_in_Ghana.jpg",
-  "out": "img/inl/jollof-4.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Traditional_Injera_Making.JPG",
-  "out": "img/inl/injera-1.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "The_Teff_Harvest,_Northern_Ethiopia_(3131617016).jpg",
-  "out": "img/inl/injera-3.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Ethiopian_fasting_platter.jpg",
-  "out": "img/inl/injera-4.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Moroccan_food-Chicken_tagine_with_preserved_lemons_and_olives-01.jpg",
-  "out": "img/inl/tagine-1.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Img02417-Safi-BabChaaba-200605.jpg",
-  "out": "img/inl/tagine-4.jpg",
+  "f": "Abu_tariq_koshari.jpg",
+  "out": "img/inl/koshary-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
