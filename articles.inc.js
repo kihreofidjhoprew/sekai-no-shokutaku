@@ -44,7 +44,7 @@ function md(src){
     if(/^\s*<(p|div|figure|table|ul|ol|h\d|blockquote|iframe|img)\b/i.test(l)){const b=[];while(i<L.length&&L[i].trim())b.push(L[i++]);out.push(b.join('\n').replace(/(<img[^>]*src=")([^"]+)/g,(_,a,u)=>a+imgp(u)));continue}
     const b=[];while(i<L.length&&L[i].trim()&&!/^(#{1,4}\s|>|\s*([-*+]|\d+\.)\s)/.test(L[i]))b.push(L[i++]);
     const t=b.join('\n');
-    if(/^!\[[^\]]*\]\([^)]+\)$/.test(t.trim())){const mm=t.trim().match(/^!\[([^\]]*)\]\(([^)\s]+)/);out.push(`<figure><img src="${imgp(mm[2])}" alt="${mm[1]}" loading="lazy">${mm[1]?`<figcaption>${mm[1]}</figcaption>`:''}</figure>`)}
+    if(/^!\[[^\]]*\]\([^)]+\)$/.test(t.trim())){const mm=t.trim().match(/^!\[([^\]]*)\]\(([^)\s]+)/);if(/\.(jpe?g|png|gif|webp|heic|heif|avif|bmp|tiff?)$/i.test(mm[1].trim()))mm[1]='';out.push(`<figure><img src="${imgp(mm[2])}" alt="${mm[1]}" loading="lazy">${mm[1]?`<figcaption>${mm[1]}</figcaption>`:''}</figure>`)}
     else out.push(`<p>${inl(t)}</p>`)}
   return out.join('\n')}
 
