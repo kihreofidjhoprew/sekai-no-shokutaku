@@ -102,6 +102,7 @@ content:
             - { value: kokoda, label: "ココダ(フィジー)" }
             - { value: gosari, label: "コサリナムル(韓国)" }
             - { value: koshary, label: "コシャリ(エジプト)" }
+            - { value: cotechino, label: "コテキーノ・コン・レンティッキエ(イタリア(モデナ))" }
             - { value: conchfritters, label: "コンク・フリッター(バハマ)" }
             - { value: sadza, label: "サザ(ジンバブエ)" }
             - { value: satay, label: "サテ・アヤム(インドネシア)" }
@@ -131,6 +132,7 @@ content:
             - { value: smorrebrod, label: "スモーブロー(デンマーク)" }
             - { value: suya, label: "スヤ(ナイジェリア)" }
             - { value: svickova, label: "スヴィチュコヴァー(チェコ)" }
+            - { value: soupjoumou, label: "スープ・ジュムー(ハイチ)" }
             - { value: souvla, label: "スーヴラ(キプロス)" }
             - { value: seswaa, label: "セスワ(ボツワナ)" }
             - { value: ceviche, label: "セビーチェ(ペルー)" }
@@ -235,6 +237,7 @@ content:
             - { value: fulmedames, label: "フール・メダンメス(エジプト)" }
             - { value: bouillabaisse, label: "ブイヤベース(フランス)" }
             - { value: buchedenoel, label: "ブッシュ・ド・ノエル(フランス)" }
+            - { value: blackbun, label: "ブラック・バン(イギリス(スコットランド))" }
             - { value: brik, label: "ブリック(チュニジア)" }
             - { value: halusky, label: "ブリンゾベー・ハルシュキ(スロバキア)" }
             - { value: boerewors, label: "ブルボス(南アフリカ)" }
