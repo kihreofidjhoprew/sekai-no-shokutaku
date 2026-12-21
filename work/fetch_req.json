@@ -1,1 +1,93 @@
-[{"f": "Cedar-Riverside_and_Saint_Paul_skyline_seen_from_the_Foshay_Tower_observation_deck,_May_2018.jpg", "out": "img/inl/bariis-4.jpg", "mode": "wide", "fx": 0.5, "fy": 0.5}]
+[
+ {
+  "f": "Boerenkool_met_worst.jpg",
+  "out": "img/inl/stamppot-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "De_Spaanse_kookpot_van_Leiden,_1574,_RP-P-OB-79.597.jpg",
+  "out": "img/inl/stamppot-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.4
+ },
+ {
+  "f": "Kermis_en_feest_Leidens_Ontzet.jpg",
+  "out": "img/inl/stamppot-3.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Bánh_xèo_1.jpg",
+  "out": "img/inl/banhxeo-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Cai_Rang_Floating_Market_1.jpg",
+  "out": "img/inl/banhxeo-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Bánh_xèo_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg",
+  "out": "img/inl/banhxeo-3.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Buffalo_wings.jpg",
+  "out": "img/inl/buffalowings-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Anchor_Bar_(Buffalo,_New_York)_002.jpg",
+  "out": "img/inl/buffalowings-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Chiles_en_nogada_La_Ópera_CDMX_01.jpg",
+  "out": "img/inl/chilesennogada-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Catedral_de_Puebla_-_amaneciendo.jpg",
+  "out": "img/inl/chilesennogada-3.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Chilli_crab-01.jpg",
+  "out": "img/inl/chilicrab-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Black_pepper_crab,_New_Ubin_Seafood,_Singapore_-_20150424.jpg",
+  "out": "img/inl/chilicrab-3.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Singapore_Hawker_Alexandra_Food_Centre.jpg",
+  "out": "img/inl/chilicrab-4.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ }
+]
