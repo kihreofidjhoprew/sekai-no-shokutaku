@@ -1,2296 +1,2630 @@
 {
- "r9to-0": {
-  "q": "FESPACO",
+ "r10mac-0": {
+  "q": "Kuwait dhow",
   "c": [
    {
-    "f": "Siege_FESPACO_Ouaga.jpg",
-    "w": 3588,
-    "h": 2691,
-    "lic": "CC BY-SA 3.0",
-    "art": "Sputniktilt",
-    "desc": "FESPACO headquarters, Ouagadougou"
-   },
-   {
-    "f": "Logo_du_FESPACO.jpg",
-    "w": 5403,
-    "h": 6718,
-    "lic": "CC0",
-    "art": "FESPACO",
-    "desc": "This is FESPACO corporate identity"
-   },
-   {
-    "f": "Siege_du_Fespaco.jpg",
-    "w": 3840,
-    "h": 1728,
-    "lic": "CC BY-SA 4.0",
-    "art": "Séba79",
-    "desc": "Fespaco, Bilbalgo, Ouagadougou, Burkina Faso"
-   },
-   {
-    "f": "L'art_au_sein_du_fespaco.jpg",
-    "w": 4160,
-    "h": 3120,
-    "lic": "CC0",
-    "art": "ZIZIEN Rachiratou Nathalie",
-    "desc": "Un homme tenant une camera juste à l'entrée du Fespaco représenté par un robot"
-   },
-   {
-    "f": "Fespaco_étalon.jpg",
-    "w": 720,
-    "h": 943,
-    "lic": "CC BY-SA 4.0",
-    "art": "Archives du FESPACO",
-    "desc": "Trophée de l'Etalon d'or de Yennenga, grand prix du FESPACO"
-   },
-   {
-    "f": "Affiche_Officielle_Fespaco2023.jpg",
-    "w": 2362,
-    "h": 3506,
-    "lic": "CC BY-SA 4.0",
-    "art": "Olivier Barlet",
-    "desc": "affiche officielle du Fespaco 2023, reproduction autorisée"
-   },
-   {
-    "f": "Fespaco2001_affiche.jpg",
-    "w": 843,
-    "h": 1122,
-    "lic": "CC BY-SA 4.0",
-    "art": "Archives du FESPACO",
-    "desc": "affiche du 17ème Fespaco"
-   },
-   {
-    "f": "Fespaco2015_affiche.jpg",
-    "w": 739,
-    "h": 960,
-    "lic": "CC BY-SA 4.0",
-    "art": "FESPACO – Festival panafricain du film et de la télévision de Ouagadougou",
-    "desc": "Affiche du Festival panafricain du film et de la télévision de Ouagadougou 2015"
-   },
-   {
-    "f": "Fespaco2021_affiche.jpg",
-    "w": 600,
-    "h": 768,
-    "lic": "CC BY-SA 4.0",
-    "art": "FESPACO – Festival panafricain du film et de la télévision de Ouagadougou",
-    "desc": "Affiche du Festival panafricain du film et de la télévision de Ouagadougou 2021"
-   },
-   {
-    "f": "Affiche_fespaco2025.jpg",
-    "w": 556,
-    "h": 787,
+    "f": "Kuwait_City_Arabian_Gulf_Street_Dhow_2.jpg",
+    "w": 4298,
+    "h": 3079,
     "lic": "CC BY 4.0",
-    "art": "Unknown authorUnknown author",
-    "desc": "Affiche officielle du FESPACO 2025"
+    "art": "Zairon",
+    "desc": "a Dhow at the Arabian Gulf Street, Kuwait City, Kuwait"
    },
    {
-    "f": "Fespaco1994_affiche.jpg",
-    "w": 1385,
+    "f": "Kuwait_City_Arabian_Gulf_Street_Dhow_1.jpg",
+    "w": 4573,
+    "h": 2354,
+    "lic": "CC BY 4.0",
+    "art": "Zairon",
+    "desc": "a Dhow at the Arabian Gulf Street, Kuwait City, Kuwait"
+   },
+   {
+    "f": "Kuwait_City_Dhow_Harbour_09.jpg",
+    "w": 4572,
+    "h": 2280,
+    "lic": "CC BY 4.0",
+    "art": "Zairon",
+    "desc": "Dhow Harbour, Kuwait City, Kuwait"
+   },
+   {
+    "f": "Kuwait_City_Dhow_Harbour_02.jpg",
+    "w": 4519,
+    "h": 2885,
+    "lic": "CC BY 4.0",
+    "art": "Zairon",
+    "desc": "Dhow Harbour, Kuwait City, Kuwait"
+   },
+   {
+    "f": "Kuwait_City_Dhow_Harbour_05.jpg",
+    "w": 4592,
+    "h": 2955,
+    "lic": "CC BY 4.0",
+    "art": "Zairon",
+    "desc": "Dhow Harbour, Kuwait City, Kuwait"
+   },
+   {
+    "f": "Kuwait_City_Dhow_Harbour_08.jpg",
+    "w": 4536,
+    "h": 2883,
+    "lic": "CC BY 4.0",
+    "art": "Zairon",
+    "desc": "Dhow Harbour, Kuwait City, Kuwait"
+   },
+   {
+    "f": "Kuwait_City_Dhow_Harbour_13.jpg",
+    "w": 4514,
+    "h": 2997,
+    "lic": "CC BY 4.0",
+    "art": "Zairon",
+    "desc": "Dhow Harbour, Kuwait City, Kuwait"
+   },
+   {
+    "f": "Kuwait_City_Dhow_Harbour_07.jpg",
+    "w": 4559,
+    "h": 2347,
+    "lic": "CC BY 4.0",
+    "art": "Zairon",
+    "desc": "Dhow Harbour, Kuwait City, Kuwait"
+   },
+   {
+    "f": "Kuwait_City_Dhow_Harbour_03.jpg",
+    "w": 4534,
+    "h": 2614,
+    "lic": "CC BY 4.0",
+    "art": "Zairon",
+    "desc": "Dhow Harbour, Kuwait City, Kuwait"
+   },
+   {
+    "f": "Kuwait_City_Dhow_Harbour_04.jpg",
+    "w": 4592,
+    "h": 2861,
+    "lic": "CC BY 4.0",
+    "art": "Zairon",
+    "desc": "Dhow Harbour, Kuwait City, Kuwait"
+   },
+   {
+    "f": "Kuwait_City_Dhow_Harbour_01.jpg",
+    "w": 4574,
+    "h": 2994,
+    "lic": "CC BY 4.0",
+    "art": "Zairon",
+    "desc": "Dhow Harbour, Kuwait City, Kuwait"
+   },
+   {
+    "f": "Kuwait_City_Dhow_Harbour_10.jpg",
+    "w": 4554,
+    "h": 2902,
+    "lic": "CC BY 4.0",
+    "art": "Zairon",
+    "desc": "Dhow Harbour, Kuwait City, Kuwait"
+   }
+  ]
+ },
+ "r10mac-1": {
+  "q": "Pearl diving Kuwait",
+  "c": [
+   {
+    "f": "Waterclothes.jpg",
+    "w": 1936,
+    "h": 2592,
+    "lic": "CC BY-SA 3.0",
+    "art": "Kuwaitsoccer",
+    "desc": "old kuwaiti dress used during diving"
+   }
+  ]
+ },
+ "r10mac-2": {
+  "q": "Machboos",
+  "c": [
+   {
+    "f": "Kabsa.jpg",
+    "w": 1280,
+    "h": 960,
+    "lic": "Public domain",
+    "art": "Basel15 at en.wikipedia",
+    "desc": "Kabsa"
+   },
+   {
+    "f": "Machboos.JPG",
+    "w": 2816,
+    "h": 2112,
+    "lic": "CC0",
+    "art": "Miansari66",
+    "desc": "Machboos/ Machbus / Makboos مكبوس, Dish popular in Kuwait,Bahrain ,UAE and Qatar,"
+   },
+   {
+    "f": "ঘরোয়া_কাবসা.jpg",
+    "w": 1542,
     "h": 2048,
-    "lic": "CC BY-SA 4.0",
-    "art": "FESPACO – Festival panafricain du film et de la télévision de Ouagadougou",
-    "desc": "Affiche du 25ème anniversaire du Festival panafricain du film et de la télévision de Ouagadougou"
+    "lic": "CC0",
+    "art": "Asia Akter",
+    "desc": "ঘরোয়া পরিবেশন"
    },
    {
-    "f": "Fespaco2005_affiche.jpg",
-    "w": 843,
-    "h": 1205,
-    "lic": "CC BY-SA 4.0",
-    "art": "Archives du FESPACO",
-    "desc": "affiche du 19ème Fespaco"
-   }
-  ]
- },
- "r9to-1": {
-  "q": "Dolo beer Burkina Faso",
-  "c": []
- },
- "r9to-2": {
-  "q": "Ouagadougou market",
-  "c": [
-   {
-    "f": "Ouagadougou_mosque_03_2008.jpg",
-    "w": 2592,
-    "h": 1944,
-    "lic": "CC BY-SA 2.0",
-    "art": "C. Hugues https://www.flickr.com/photos/chugues/",
-    "desc": "Ouagadougou Grand Mosque, Street merchants in the foreground"
-   },
-   {
-    "f": "Rood_Woko_Ouagadougou_2013b.jpg",
-    "w": 4135,
-    "h": 2324,
-    "lic": "CC BY-SA 3.0",
-    "art": "Sputniktilt",
-    "desc": "Rood Woko, central market of Ouagadougou, Burkina Faso"
-   },
-   {
-    "f": "Rood_Woko_Ouagadougou_2013.jpg",
-    "w": 4600,
-    "h": 2587,
-    "lic": "CC BY-SA 3.0",
-    "art": "Sputniktilt",
-    "desc": "Rood Woko, central market of Ouagadougou, Burkina Faso"
-   },
-   {
-    "f": "Ouagadougou_(3844863341).jpg",
-    "w": 1390,
-    "h": 720,
-    "lic": "CC BY 2.0",
-    "art": "Steve Evans from Citizen of the World",
-    "desc": "West African dolls for sale at the artesan market in Ouagadougou, Burkina Faso."
-   },
-   {
-    "f": "Marina_Market_in_Ouagadougou,_Burkina_Faso,_2009_(1).jpg",
-    "w": 1024,
-    "h": 766,
-    "lic": "CC BY 2.0",
-    "art": "Jeff Attaway from Dakar, Senegal",
-    "desc": "Exterior of Marina Market in Ouagadougou, Burkina Faso."
-   },
-   {
-    "f": "Marina_Market_in_Ouagadougou,_Burkina_Faso,_2009_(2).jpg",
-    "w": 1024,
-    "h": 766,
-    "lic": "CC BY 2.0",
-    "art": "Jeff Attaway from Dakar, Senegal",
-    "desc": "Exterior of Marina Market in Ouagadougou, Burkina Faso."
-   },
-   {
-    "f": "Ouagadougou_(3852630415).jpg",
+    "f": "কাবসা.jpg",
     "w": 1080,
-    "h": 720,
-    "lic": "CC BY 2.0",
-    "art": "Steve Evans from Citizen of the World",
-    "desc": "Vendor in Ouagadougou artisan market proudly displays one of his many African animal hand puppets."
+    "h": 1436,
+    "lic": "CC0",
+    "art": "Asia Akter",
+    "desc": "পূর্ব দৃশ্য"
    },
    {
-    "f": "Traditional_medicine_in_Ouagadougou.jpg",
-    "w": 3504,
-    "h": 2336,
-    "lic": "CC BY-SA 2.0",
-    "art": "Ferdinand Reus from Arnhem, Holland",
-    "desc": "Traditional medicine in Ouagadougou"
+    "f": "Feast_at_a_Qatari_wedding_with_traditional_foods.png",
+    "w": 1920,
+    "h": 1080,
+    "lic": "CC BY 3.0",
+    "art": "Dana Club Doha @ YouTube",
+    "desc": "Feast at a Qatari wedding with traditional cuisine, including machbous."
    },
    {
-    "f": "Marché_de_Baskuy.jpg",
-    "w": 3840,
-    "h": 1728,
+    "f": "Qatari_machbous_served_at_a_wedding.png",
+    "w": 1920,
+    "h": 1080,
+    "lic": "CC BY 3.0",
+    "art": "Dana Club Doha @ YouTube",
+    "desc": "Qatari machbous served at a wedding."
+   },
+   {
+    "f": "Machboos_(cropped).JPG",
+    "w": 1838,
+    "h": 1838,
+    "lic": "CC0",
+    "art": "Miansari66",
+    "desc": "Machboos/ Machbus / Makboos مكبوس, Dish popular in Kuwait,Bahrain ,UAE and Qatar,"
+   },
+   {
+    "f": "Kabsa_3.jpg",
+    "w": 3911,
+    "h": 2630,
+    "lic": "CC BY-SA 3.0",
+    "art": "Vengolis",
+    "desc": "wild tobaco"
+   },
+   {
+    "f": "Kabsa_ingredients.png",
+    "w": 1485,
+    "h": 1788,
     "lic": "CC BY-SA 4.0",
-    "art": "Dakissaga Abdoul Phataho",
-    "desc": "Marché de Baskuy, Kolgnaaba, Ouagadougou, Burkina Faso"
+    "art": "GeoO",
+    "desc": "Kabsa ingredients. The visual was created on the basis of free images."
    },
    {
-    "f": "Boy_riding_through_the_market.jpg",
-    "w": 2448,
-    "h": 3264,
+    "f": "كبسة_بالمكسرات.jpg",
+    "w": 3648,
+    "h": 1744,
     "lic": "CC BY-SA 4.0",
-    "art": "Rikyelle Momo Nguematio",
-    "desc": "Childhood is indeed fleeting, but paradoxically so everlasting."
+    "art": "منال شحادة",
+    "desc": "كبسة على الطريقة اللبنانية"
    },
    {
-    "f": "ASC_Leiden_-_F._van_der_Kraaij_Collection_-_03_-_065_-_Une_route_non_goudronnée,_Avenue_240_-_Ouagadougou,_Burkina_Faso,_1981.tif",
-    "w": 4358,
-    "h": 6589,
-    "lic": "CC BY-SA 4.0",
-    "art": "Fred van der Kraaij",
-    "desc": "An unpaved road, Avenue 240 (1980s streetname) in the district of Gounghin Sud with heaps of garbage. Two lorries. The Gounghin Sud market in the background wit"
+    "f": "Kabsa_1.JPG",
+    "w": 2816,
+    "h": 2112,
+    "lic": "CC0",
+    "art": "Miansari66",
+    "desc": "Kabsa is a National Dish of Saudi Arabia"
    },
    {
-    "f": "ASC_Leiden_-_van_Achterberg_Collection_-_1_-_134_-_Un_village_pendant_une_pause_de_bus_en_route_de_Dori_à_Ouagadougou,_Burkina_Faso_-_Yako,_Burkina_Faso_-_9-29_novembre_1996.tiff",
-    "w": 6716,
-    "h": 4347,
-    "lic": "CC BY-SA 4.0",
-    "art": "Angeline A. van Achterberg",
-    "desc": "A village during a bus break on the way from Dori to Ouagadougou, Burkina Faso. People at a market."
+    "f": "Kabsa_3.JPG",
+    "w": 4320,
+    "h": 3240,
+    "lic": "CC BY-SA 3.0",
+    "art": "Dr. Bernd Gross",
+    "desc": "Arabic chicken dishes"
    }
   ]
  },
- "r9waa-0": {
-  "q": "Waakye",
+ "r10moh-0": {
+  "q": "Mohinga",
   "c": [
    {
-    "f": "Waakye_in_Ghana.jpg",
-    "w": 810,
-    "h": 1080,
-    "lic": "CC BY-SA 4.0",
-    "art": "Edithobayaa1",
-    "desc": "This is an image with the theme \"Health and Wellness in Africa\" from:"
+    "f": "IMG_Mohinga.JPG",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 3.0",
+    "art": "Wagaung",
+    "desc": "Mohinga with fritters, baya gyaw (urad dal) - top of picture, and pè gyan gyaw (split chickpea) - left and bottom of picture, both cut or fragmented. Note also "
    },
    {
-    "f": "Waakye_in_a_leaf.jpg",
-    "w": 1170,
-    "h": 2208,
+    "f": "Mohinga_(83848).jpg",
+    "w": 7366,
+    "h": 5738,
     "lic": "CC BY-SA 4.0",
-    "art": "Maame1Yaa",
-    "desc": "Waakye with sausage, fish, fried plantain and salads all in a leaf with shito and tomato stew on the side"
+    "art": "SarKaLay စာကလေး",
+    "desc": "Mohinga မုန့်ဟင်းခါး ၊ မြန်မာ့ ရိုးရာ အစားအစာ ယဥ်ကျေးမှု"
    },
    {
-    "f": "Waakye_with_kelewele,_spaghetti,_salad,_stew_and_shito.jpg",
-    "w": 4032,
-    "h": 3024,
+    "f": "Mohinga_(20250315).jpg",
+    "w": 3072,
+    "h": 4080,
     "lic": "CC BY-SA 4.0",
-    "art": "Maame1Yaa",
-    "desc": "Waakye(Rice and beans) with kelewele(fried spiced Riped plantains), spaghetti, salad, stew and shito"
+    "art": "Allervous",
+    "desc": "​中和華新街緬甸餐館販售的魚湯米線"
    },
    {
-    "f": "A_table_of_waakye,_salad,_spaghetti,_shito,_stew,_eggs_and_kelewele.jpg",
+    "f": "Mohinga_at_A_Nyar_Tar.jpg",
+    "w": 3468,
+    "h": 4624,
+    "lic": "CC BY-SA 4.0",
+    "art": "Orderinchaos",
+    "desc": "Mohinga served at A Nyar Tar Burmese restaurant in Bentley, Western Australia."
+   },
+   {
+    "f": "Mohinga_stall,_Mandalay,_Myanmar.JPG",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 3.0",
+    "art": "Wagaung",
+    "desc": "Mohinga is made available all day by a pavement stall such as this one in Mandalay, set up simply by parking a trishaw designed to carry a huge cauldron of fish"
+   },
+   {
+    "f": "Mohinga_soup_and_tea_leaf_salad_A_Nyar_Tar.jpg",
+    "w": 4624,
+    "h": 3468,
+    "lic": "CC BY-SA 4.0",
+    "art": "Orderinchaos",
+    "desc": "Mohinga and tea leaf salad served at A Nyar Tar, a Burmese restaurant in Bentley, Western Australia."
+   },
+   {
+    "f": "Myanmar’s_Traditional_Food_-_Mohinga.jpg",
     "w": 3024,
     "h": 4032,
     "lic": "CC BY-SA 4.0",
-    "art": "Maame1Yaa",
-    "desc": "A table of waakye, salad, spaghetti, shito, stew, eggs and kelewele"
+    "art": "Soonduggyhuppy",
+    "desc": "This photo showcases Mohinga, Myanmar’s beloved traditional rice noodle soup served in a rich, savory fish broth. Often considered the national dish, Mohinga is"
    },
    {
-    "f": "Waakye_Festival_04.jpg",
-    "w": 3645,
-    "h": 2471,
+    "f": "Mohinga_in_Myanmar.jpg",
+    "w": 854,
+    "h": 1024,
     "lic": "CC BY-SA 4.0",
-    "art": "NanaYawBotar",
-    "desc": "Waakye festival celebrated at Mmofra park in dzorwulu in Accra, Ghana."
+    "art": "Dương Vinh Hoàng",
+    "desc": "Mohinga in Myanmar"
    },
    {
-    "f": "Waakye101.jpg",
-    "w": 4032,
-    "h": 3024,
+    "f": "Mohinga_bowl.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC0",
+    "art": "Junosang",
+    "desc": "Bowl of Mohinga noodles"
+   },
+   {
+    "f": "Mohnga.jpg",
+    "w": 1024,
+    "h": 683,
+    "lic": "CC BY-SA 2.0",
+    "art": "Charles Haynes",
+    "desc": "Mohinga, traditional Burmese soup."
+   },
+   {
+    "f": "Mohinga.jpg",
+    "w": 1944,
+    "h": 2592,
+    "lic": "Public domain",
+    "art": "Hintha",
+    "desc": "Ready-made mohinga powder"
+   },
+   {
+    "f": "မုန့်ဟင်းခါး.jpg",
+    "w": 7172,
+    "h": 5652,
     "lic": "CC BY-SA 4.0",
-    "art": "Xibitgh",
-    "desc": "Waakye food in Ghana"
-   },
+    "art": "SarKaLay စာကလေး",
+    "desc": "မုန့်ဟင်းခါး ၊ မြန်မာ့ အစားအစာ ယဥ်ကျေးမှု"
+   }
+  ]
+ },
+ "r10moh-1": {
+  "q": "Irrawaddy River",
+  "c": [
    {
-    "f": "Waakye_in_leaf.jpg",
-    "w": 1284,
-    "h": 1970,
+    "f": "20160801_Irrawaddy_River_Bagan_6788.jpg",
+    "w": 4821,
+    "h": 3208,
     "lic": "CC BY-SA 4.0",
-    "art": "Afimaame",
-    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+    "art": "Jakub Hałun",
+    "desc": "Sunset over Irrawaddy River in Bagan, Myanmar"
    },
    {
-    "f": "Waakye_Festival_02.jpg",
-    "w": 2720,
-    "h": 3250,
+    "f": "Irrawaddy_River.jpg",
+    "w": 3872,
+    "h": 2592,
+    "lic": "CC BY 4.0",
+    "art": "Philip Nalangan",
+    "desc": "Irrawaddy River in Baghan, Myanmar"
+   },
+   {
+    "f": "Sagaing,_Irrawaddy_River,_Ayeyarwady,_Myanmar.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY 4.0",
+    "art": "Vyacheslav Argenberg",
+    "desc": "Irrawaddy River. Ayeyarwady. Sagaing, Zeyapura, Myanmar."
+   },
+   {
+    "f": "Sagaing,_Myanmar.jpg",
+    "w": 4000,
+    "h": 2248,
+    "lic": "CC BY 4.0",
+    "art": "Vyacheslav Argenberg",
+    "desc": "Sagaing with numerous Buddhist monasteries is an important religious and monastic centre in Myanmar. Sagaing, Zeyapura, Myanmar."
+   },
+   {
+    "f": "Meanders_of_the_Irrawaddy_River_(153454).jpg",
+    "w": 5568,
+    "h": 3712,
+    "lic": "Public domain",
+    "art": "Astronaut photograph ISS070-E-42458 was acquired on December 16, 2023, with a Ni",
+    "desc": "An astronaut aboard the International Space Station took this photograph of the Irrawaddy River while orbiting over Southeast Asia. The Irrawaddy is the largest"
+   },
+   {
+    "f": "Nyaung-U,_Bagan,_Myanmar,_The_shores_of_Irrawaddy_River.jpg",
+    "w": 4000,
+    "h": 2248,
+    "lic": "CC BY 4.0",
+    "art": "Vyacheslav Argenberg",
+    "desc": "It is the Myanmar's largest river and most important commercial waterway. After Rudyard Kipling's poem, Irrawaddy River is referred to as 'The Road to Mandalay'"
+   },
+   {
+    "f": "The_Ayeyarwady_(Irrawady)_river_and_Sagaing_Township_from_the_Yadanabon_Bridge.jpg",
+    "w": 4272,
+    "h": 2848,
     "lic": "CC BY-SA 4.0",
-    "art": "NanaYawBotar",
-    "desc": "Waakye festival celebrated at Mmofra park in dzorwulu in Accra, Ghana."
+    "art": "Sgroey",
+    "desc": "The Ayeyarwady (Irrawady) river and Sagaing Township from the Yadanabon Bridge"
    },
    {
-    "f": "Waakye_Festival_03.jpg",
-    "w": 3645,
-    "h": 2438,
+    "f": "Sagaing,_Irrawaddy_River,_Myanmar.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY 4.0",
+    "art": "Vyacheslav Argenberg",
+    "desc": "Irrawaddy River. Sagaing with numerous Buddhist monasteries is an important religious and monastic centre in Myanmar. Sagaing, Zeyapura, Myanmar."
+   },
+   {
+    "f": "A_Wild_Roselle_Plant_Growing_On_the_Bank_of_Irrawaddy_River_Myanmar.jpg",
+    "w": 3488,
+    "h": 2616,
+    "lic": "CC BY 3.0",
+    "art": "Mgba",
+    "desc": "A wild white Roselle plant growing on the bank of Irrawaddy River near Kamma, Magway Division, Myanmar."
+   },
+   {
+    "f": "Irrawaddy_River_Bank.jpg",
+    "w": 3904,
+    "h": 2987,
     "lic": "CC BY-SA 4.0",
-    "art": "NanaYawBotar",
-    "desc": "Waakye festival celebrated at Mmofra park in dzorwulu in Accra, Ghana."
+    "art": "SaiHtooKyaw",
+    "desc": "Irrawaddy River Bank"
    },
    {
-    "f": "Waakye,_egg,_spaghetti_and_shitor.jpg",
+    "f": "Irrawaddy-River-Myanmar-Burma-2005.jpg",
+    "w": 2368,
+    "h": 1730,
+    "lic": "CC BY-SA 3.0",
+    "art": "Bjørn Christian Tørrissen",
+    "desc": "The Irrawaddy River photographed from a commercial Bangkok-bound flight from Europe. The river flows slowly and reaches widely into the surrounding landscape."
+   },
+   {
+    "f": "Along_the_Irrawaddy_river_(8870007373).jpg",
+    "w": 3696,
+    "h": 2448,
+    "lic": "CC BY 2.0",
+    "art": "madras91",
+    "desc": "near Mandalay"
+   }
+  ]
+ },
+ "r10moh-2": {
+  "q": "Banana stem",
+  "c": [
+   {
+    "f": "Banana_stem_borer_(Telchin_licus_insularis)_Tr.JPG",
+    "w": 4822,
+    "h": 3215,
+    "lic": "CC BY-SA 4.0",
+    "art": "Charles J. Sharp",
+    "desc": "Banana stem borer moth (Telchin licus insularis), Trinidad"
+   },
+   {
+    "f": "Banana_stem_borer_(Telchin_licus_insularis)_underside_Tr.JPG",
+    "w": 4741,
+    "h": 3161,
+    "lic": "CC BY-SA 4.0",
+    "art": "Charles J. Sharp",
+    "desc": "Banana stem borer moth (Telchin licus insularis) underside, Trinidad"
+   },
+   {
+    "f": "Banana_bunch,_stem_wrapped.jpg",
     "w": 3024,
     "h": 4032,
     "lic": "CC BY-SA 4.0",
-    "art": "",
+    "art": "Smokefoot",
+    "desc": "Wrapping the stem slows the release ethylene from bananas"
+   },
+   {
+    "f": "With_stem,Yelakki_banana,_bangalore,_karnataka_stem.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY 4.0",
+    "art": "Mohanramus",
+    "desc": "Yelakki banana with stem (Elakki Bale), purchased and photographed in Karnataka, India, August 2026"
+   },
+   {
+    "f": "Banana_stem_8.8.26.jpg",
+    "w": 2832,
+    "h": 4240,
+    "lic": "CC BY-SA 4.0",
+    "art": "Shreesha Sharma",
+    "desc": "Banana stem"
+   },
+   {
+    "f": "Banana_stem_thoran_from_Kerala_DSC_4677.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ranjithsiji",
+    "desc": "Thoran made from Banana stem from Kerala, India"
+   },
+   {
+    "f": "Stem_of_a_banana_plant.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Deishini Mariam",
+    "desc": "Stem of a banana plant"
+   },
+   {
+    "f": "Banana_stem_fritters_low_oil.jpg",
+    "w": 3072,
+    "h": 4096,
+    "lic": "CC BY-SA 3.0",
+    "art": "Raseswari",
+    "desc": "banana stem fritters low oil"
+   },
+   {
+    "f": "Banana_stem_02.jpg",
+    "w": 3710,
+    "h": 2328,
+    "lic": "CC BY-SA 4.0",
+    "art": "Vis M",
+    "desc": "banana stem for sale"
+   },
+   {
+    "f": "Banana_stem_02b.jpg",
+    "w": 9280,
+    "h": 6944,
+    "lic": "CC BY-SA 4.0",
+    "art": "Vis M",
+    "desc": "Banana stem for selling"
+   },
+   {
+    "f": "Stem_of_a_banana_tree.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adarshjchandran",
+    "desc": "stem of a banana tree"
+   },
+   {
+    "f": "Beans_,_ivy_gourd,_banana_stem_,_potato_stir_fry.jpg",
+    "w": 3072,
+    "h": 3962,
+    "lic": "CC BY-SA 3.0",
+    "art": "Raseswari",
+    "desc": "beans , ivy gourd, banana stem , potato stir fry"
+   }
+  ]
+ },
+ "r10mou-0": {
+  "q": "Fritkot",
+  "c": [
+   {
+    "f": "Friterie_Tabora_in_Brussels_(DSCF7283).jpg",
+    "w": 3997,
+    "h": 3260,
+    "lic": "CC BY 4.0",
+    "art": "Trougnouf (Benoit Brummer)",
+    "desc": "This photo of immovable heritage has been taken in the Brussels Capital Region"
+   },
+   {
+    "f": "Halluin_friterie_rouge_porte.jpg",
+    "w": 4776,
+    "h": 3185,
+    "lic": "CC BY-SA 4.0",
+    "art": "Velvet",
+    "desc": "View of Friterie de la Rouge Porte, Avenue de l'Abbé Lemire, in Halluin."
+   },
+   {
+    "f": "Lille_friterie_chti'mi.jpg",
+    "w": 4919,
+    "h": 3279,
+    "lic": "CC BY-SA 4.0",
+    "art": "Velvet",
+    "desc": "View of the Friterie Chti'mi, Avenue de Dunkerque, in Lille."
+   },
+   {
+    "f": "Loos_friterie_place_dupont.jpg",
+    "w": 4852,
+    "h": 3235,
+    "lic": "CC BY-SA 4.0",
+    "art": "Velvet",
+    "desc": "Friterie Loossoise, Place Georges Dupont, in Loos."
+   },
+   {
+    "f": "Fretin_960_rue_du_chemin_vert_friterie.jpg",
+    "w": 3936,
+    "h": 2624,
+    "lic": "CC BY-SA 4.0",
+    "art": "Velvet",
+    "desc": "Friterie, Rue du Chemin Vert 960, in Fretin."
+   },
+   {
+    "f": "Lille_lomme_chti_creux_gd_but.jpg",
+    "w": 4867,
+    "h": 3053,
+    "lic": "CC BY-SA 4.0",
+    "art": "Velvet",
+    "desc": "Chip shop Le Cht'i Creux, Rue du Grand But, in Lille-Lomme."
+   },
+   {
+    "f": "Willems_friterie_manu_steph.jpg",
+    "w": 4456,
+    "h": 2936,
+    "lic": "CC BY-SA 4.0",
+    "art": "Velvet",
+    "desc": "Friterie, Rue de la République 9, in Willems."
+   },
+   {
+    "f": "Mouscron_friterie_grande_rue.jpg",
+    "w": 4695,
+    "h": 3130,
+    "lic": "CC BY-SA 4.0",
+    "art": "Velvet",
+    "desc": "Friterie, Grande Rue, in Mouscron."
+   },
+   {
+    "f": "Loos_passage_a_niveau_rue_jules_guesde.jpg",
+    "w": 4328,
+    "h": 2885,
+    "lic": "CC BY-SA 4.0",
+    "art": "Velvet",
+    "desc": "Level crossing, Rue Jules Guesde, in Loos."
+   },
+   {
+    "f": "Lille_friterie_rue_fbrg_des_postes.jpg",
+    "w": 4114,
+    "h": 2743,
+    "lic": "CC BY-SA 4.0",
+    "art": "Velvet",
+    "desc": "Friterie, Rue du Faubourg des Postes, in Lille."
+   },
+   {
+    "f": "(Venice)_Insegna_dell'arte_dei_Fritoleri_(friggitori)_-_Museo_Correr.jpg",
+    "w": 7442,
+    "h": 5493,
+    "lic": "Public domain",
+    "art": "Didier Descouens",
     "desc": ""
    },
    {
-    "f": "Waakye_in_leaves.jpg",
-    "w": 2448,
-    "h": 3264,
+    "f": "Luc_De_Ryck_en_Eddie_Cooremans_-_Frietkotcultuur._©_Werkplaats_immaterieel_erfgoed.jpg",
+    "w": 3830,
+    "h": 5742,
     "lic": "CC BY-SA 4.0",
-    "art": "daSupremo",
-    "desc": "Waakye"
-   },
-   {
-    "f": "Waakye_and_shito.jpg",
-    "w": 2448,
-    "h": 3264,
-    "lic": "CC BY-SA 4.0",
-    "art": "daSupremo",
-    "desc": "Waakye"
+    "art": "Bas Bogaerts (in opdracht van Werkplaats immaterieel erfgoed)",
+    "desc": "Foto over de frietkotcultuur in het kader van de campagne Zo goed voelt immaterieel erfgoed van Werkplaats immaterieel erfgoed in 2023."
    }
   ]
  },
- "r9waa-1": {
-  "q": "Shito sauce",
-  "c": []
- },
- "r9waa-2": {
-  "q": "Jamestown Accra lighthouse",
+ "r10mou-1": {
+  "q": "Yerseke mussels",
   "c": [
    {
-    "f": "Lighthouse_at_Jamestown_in_Accra.jpg",
-    "w": 2304,
-    "h": 1728,
-    "lic": "CC BY-SA 3.0",
-    "art": "Adotey Hoffman",
-    "desc": "Lighthouse at Jamestown in Accra"
+    "f": "MosselkotterYE187.JPG",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC0",
+    "art": "Hortensja Bukietowa",
+    "desc": "A ship for fishing mussels in the port of Yerseke, the Netherlands."
    },
    {
-    "f": "Jamestown_Lighthouse_20170122.jpg",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "Gereon K.",
-    "desc": "Jamestown Lighthouse in Accra, Ghana on 22 January 2017."
+    "f": "MosselkotterYE77.JPG",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC0",
+    "art": "Hortensja Bukietowa",
+    "desc": "A ship for fishing mussels in the port of Yerseke, the Netherlands."
    },
    {
-    "f": "Accra_Jamestown_lighthouse_interior_2011_B002.jpg",
-    "w": 3072,
-    "h": 4608,
-    "lic": "CC BY 2.0",
-    "art": "Mike Norton (on Flickr)",
-    "desc": "Inside of the lighthouse in Jamestown (Accra, Ghana)"
+    "f": "DeltaMossel2.JPG",
+    "w": 3474,
+    "h": 1830,
+    "lic": "CC0",
+    "art": "Hortensja Bukietowa",
+    "desc": "A fridge truck for transporting mussels."
    },
    {
-    "f": "Jamestown_Lighthouse,_Accra_(P1100267).jpg",
-    "w": 2800,
-    "h": 3734,
-    "lic": "CC BY-SA 4.0",
-    "art": "Matti Blume",
-    "desc": "Jamestown Lighthouse"
+    "f": "MosselkotterYE71.JPG",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC0",
+    "art": "Hortensja Bukietowa",
+    "desc": "A ship for fishing mussels in the port of Yerseke, the Netherlands."
    },
    {
-    "f": "Jamestown_Lighthouse,_Accra.jpg",
-    "w": 2988,
-    "h": 5312,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kwabenabaop",
-    "desc": "This is an image with the theme \"Health and Wellness in Africa\" from:"
+    "f": "MosselkotterYE41.JPG",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC0",
+    "art": "Hortensja Bukietowa",
+    "desc": "A ship for fishing mussels in the port of Yerseke, the Netherlands."
    },
    {
-    "f": "Jamestown_Lighthouse_(Accra,_Ghana_2017).jpg",
-    "w": 2803,
-    "h": 4205,
-    "lic": "CC BY-SA 2.0",
-    "art": "Dan Sloan",
-    "desc": "Lighthouse in Accra, capital of Ghana"
+    "f": "Mosselveiling2.JPG",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC0",
+    "art": "Hortensja Bukietowa",
+    "desc": "The building of the mussel auction in the haven of Yerseke, the Netherlands."
    },
    {
-    "f": "Accra_lighthouse_(3345139835).jpg",
-    "w": 1944,
-    "h": 2592,
-    "lic": "CC BY 2.0",
-    "art": "bagaball",
-    "desc": "Accra lighthouse"
+    "f": "MosselkotterYE24.JPG",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC0",
+    "art": "Hortensja Bukietowa",
+    "desc": "A ship for fishing mussels in the port of Yerseke, the Netherlands."
    },
    {
-    "f": "Lighthouse_at_Jamestown_Accra.jpg",
-    "w": 2304,
-    "h": 1728,
-    "lic": "CC BY-SA 3.0",
-    "art": "Adotey Hoffman",
-    "desc": "Lighthouse at Jamestown Accra"
+    "f": "MosselkottersYE63enYE76.JPG",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC0",
+    "art": "Hortensja Bukietowa",
+    "desc": "Ships for fishing mussels in the post of Yerseke, the Netherlands."
    },
    {
-    "f": "Lighthouse_at_Jamestown,_Accra.jpg",
-    "w": 2304,
-    "h": 1728,
-    "lic": "CC BY-SA 3.0",
-    "art": "Adotey Hoffman",
-    "desc": "Lighthouse at Jamestown in Accra"
+    "f": "DeltaMossel1.JPG",
+    "w": 3648,
+    "h": 2288,
+    "lic": "CC0",
+    "art": "Hortensja Bukietowa",
+    "desc": "A refrigeration truck for transporting mussels."
    },
    {
-    "f": "Jamestown_View_from_Lighthouse_2011_B003.jpg",
-    "w": 4608,
-    "h": 3072,
-    "lic": "CC BY 2.0",
-    "art": "Mike Norton (on Flickr)",
-    "desc": "View of Jamestown (Accra, Ghana) from the lighthouse"
+    "f": "Mosselveiling1.JPG",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC0",
+    "art": "Hortensja Bukietowa",
+    "desc": "The building in Yerseke (the Netherlands) where the auction of mussels takes place."
    },
    {
-    "f": "Jamestown_Light_House,_Accra.jpg",
-    "w": 1921,
-    "h": 1453,
-    "lic": "CC BY-SA 3.0",
-    "art": "Livinba",
-    "desc": "It is one of the oldest structural monuments found along the coast of Accra in Ghana."
+    "f": "Verse_mosselen.JPG",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC0",
+    "art": "Hortensja Bukietowa",
+    "desc": "Blue mussels from Yerseke, the Netherlands"
    },
    {
-    "f": "Jamestown_Lighthouse_Tower.jpg",
+    "f": "Gegratineerde_mosselen.jpg",
     "w": 1920,
-    "h": 2560,
-    "lic": "CC BY-SA 4.0",
-    "art": "Jemima2019",
-    "desc": "Light House Tower at James Town, Ghana"
+    "h": 1920,
+    "lic": "CC BY-SA 3.0",
+    "art": "Takeaway",
+    "desc": "Gegratineerde mosselen (mussels gratin) at a restaurant in Yerseke, Zeeland. The mussels are first cooked and then put under the grill with grated cheese (here "
    }
   ]
  },
- "r9zig-0": {
-  "q": "Fiat Tagliero",
+ "r10mou-2": {
+  "q": "Rue des Bouchers Brussels",
   "c": [
    {
-    "f": "Fiat_tagliero,_08.JPG",
-    "w": 2648,
-    "h": 1624,
-    "lic": "CC BY-SA 3.0",
-    "art": "sailko",
-    "desc": "Fiat tagliero, 08.JPG"
-   },
-   {
-    "f": "Fiat_Tagliero_Building.jpg",
-    "w": 1024,
-    "h": 768,
-    "lic": "CC BY 2.0",
-    "art": "David Stanley",
-    "desc": "The futuristic Fiat Tagliero Building (1938) in Asmara, Eritrea. It was built to resemble an aircraft."
-   },
-   {
-    "f": "Fiat_Tagliero_petrol_station_in_Asmara.jpg",
-    "w": 3872,
-    "h": 2592,
-    "lic": "CC BY-SA 4.0",
-    "art": "JanNeysan",
-    "desc": "Fiat Tagliero petrol station in Asmara"
-   },
-   {
-    "f": "Fiat_Tagliero_building_in_Asmara.jpg",
-    "w": 4928,
-    "h": 3264,
-    "lic": "CC BY-SA 4.0",
-    "art": "Martin Schibbye",
-    "desc": "Futurist Fiat Tagliero garage with gravity-defying concrete cantilevered wings, extending 15 metres either side without the support of pillars."
-   },
-   {
-    "f": "Fiat_Tagliero_Building_-_2008-10-30.jpg",
-    "w": 2592,
-    "h": 1944,
-    "lic": "Public domain",
-    "art": "Voice of Clam",
-    "desc": "Fiat Tagliero Building, Asmara, Eritrea, built in 1938 Беларуская (тарашкевіца): Сьпіс аб’ектаў Сусьветнай спадчыны ЮНЭСКО ў Эрытрэі: Fiat Tagliero Български: Ф"
-   },
-   {
-    "f": "Fiat_tagliero,_14.JPG",
-    "w": 3456,
-    "h": 2304,
-    "lic": "CC BY-SA 3.0",
-    "art": "sailko",
-    "desc": "Fiat tagliero, 14.JPG"
-   },
-   {
-    "f": "Fiat_tagliero,_06.JPG",
-    "w": 2304,
-    "h": 3456,
-    "lic": "CC BY-SA 3.0",
-    "art": "sailko",
-    "desc": "Fiat tagliero, 06.JPG"
-   },
-   {
-    "f": "Fiat_tagliero,_11.JPG",
-    "w": 3456,
-    "h": 2304,
-    "lic": "CC BY-SA 3.0",
-    "art": "sailko",
-    "desc": "Fiat tagliero, 11.JPG"
-   },
-   {
-    "f": "Fiat_tagliero,_12.JPG",
-    "w": 2304,
-    "h": 3456,
-    "lic": "CC BY-SA 3.0",
-    "art": "sailko",
-    "desc": "Fiat tagliero, 12.JPG"
-   },
-   {
-    "f": "Fiat_tagliero,_04.JPG",
-    "w": 3304,
-    "h": 1912,
-    "lic": "CC BY-SA 3.0",
-    "art": "sailko",
-    "desc": "Fiat tagliero, 04.JPG"
-   },
-   {
-    "f": "Fiat_tagliero,_00.JPG",
-    "w": 3456,
-    "h": 2304,
-    "lic": "CC BY-SA 3.0",
-    "art": "sailko",
-    "desc": "Fiat tagliero, 00.JPG"
-   },
-   {
-    "f": "Fiat_tagliero,_10,2.JPG",
-    "w": 3260,
-    "h": 2304,
-    "lic": "CC BY-SA 3.0",
-    "art": "sailko",
-    "desc": "Fiat tagliero, 10,2.JPG"
-   }
-  ]
- },
- "r9zig-1": {
-  "q": "Asmara cathedral",
-  "c": [
-   {
-    "f": "Asmara_Montage.jpg",
-    "w": 1267,
-    "h": 2007,
-    "lic": "CC BY-SA 4.0",
-    "art": "Jeff531",
-    "desc": "Clockwise from top: cityscape, Zerai Deres Square, bus terminal and Kidane Mehret Cathedral, University of Asmara training center, Fiat Tagliero Building, Churc"
-   },
-   {
-    "f": "Asmara,_chiesa_greco_ortodossa_01.JPG",
-    "w": 2304,
-    "h": 3456,
-    "lic": "CC BY 3.0",
-    "art": "Sailko",
-    "desc": "Buildings in Asmara"
-   },
-   {
-    "f": "Enda_Mariam_Cathedral,_Asmara_02.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Codas",
-    "desc": "Enda Mariam Cathedral, Asmara"
-   },
-   {
-    "f": "Enda_Mariam_Cathedral,_Asmara_06.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Codas",
-    "desc": "Enda Mariam Cathedral, Asmara"
-   },
-   {
-    "f": "Asmara,_chiesa_greco_ortodossa_02.JPG",
-    "w": 3456,
-    "h": 2304,
-    "lic": "CC BY 3.0",
-    "art": "Sailko",
-    "desc": "Buildings in Asmara"
-   },
-   {
-    "f": "Asmara,_chiesa_greco_ortodossa_03.JPG",
-    "w": 3456,
-    "h": 2304,
-    "lic": "CC BY 3.0",
-    "art": "Sailko",
-    "desc": "Buildings in Asmara"
-   },
-   {
-    "f": "Enda_Mariam_Cathedral,_Asmara_05.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Codas",
-    "desc": "Enda Mariam Cathedral, Asmara"
-   },
-   {
-    "f": "Enda_Mariam_Cathedral,_Asmara_04.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Codas",
-    "desc": "Enda Mariam Cathedral, Asmara"
-   },
-   {
-    "f": "Enda_Mariam_Cathedral,_Asmara_01.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Codas",
-    "desc": "Enda Mariam Cathedral, Asmara"
-   },
-   {
-    "f": "Enda_Mariam_Cathedral,_Asmara_03.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Codas",
-    "desc": "Enda Mariam Cathedral, Asmara"
-   },
-   {
-    "f": "Roman_Catholic_Cathedral_of_Asmara_0001.jpg",
-    "w": 1728,
-    "h": 2304,
-    "lic": "CC BY 2.0",
-    "art": "meg and rahul",
-    "desc": "Church of Our Lady of the Rosary in Asmara, main church of Latin-Rite Catholics. Good: view of gorgeous church and Asmara skyline. Bad: living across the street"
-   },
-   {
-    "f": "St.Joseph's_Cathedral_Asmara,_Eritrea_(30740941256).jpg",
-    "w": 4560,
-    "h": 3420,
-    "lic": "CC BY-SA 2.0",
-    "art": "Clay Gilliland from Chandler, U.S.A.",
-    "desc": "St. Joseph's Cathedral is a large Revival First Romanesque style cathedral in the centre of the city of Asmara, Eritrea. It was built in 1922 by the colonial au"
-   }
-  ]
- },
- "r9zig-2": {
-  "q": "Berbere",
-  "c": [
-   {
-    "f": "Berberespice.jpg",
-    "w": 1964,
-    "h": 1396,
-    "lic": "CC BY 3.0",
-    "art": "Badagnani",
-    "desc": "Ethiopian berbere. Photo taken in Kent, Ohio with a Panasonic Lumix digital camera (model DMC-LS75)."
-   },
-   {
-    "f": "BerbereRedPeppers.JPG",
-    "w": 2816,
-    "h": 1872,
-    "lic": "CC BY-SA 3.0",
-    "art": "Gyrofrog",
-    "desc": "Red peppers drying, in preparation for making berbere. \"Berbere\" is the name of both the spice mixture and the chili pepper."
-   },
-   {
-    "f": "BerbereOtherIngredients.JPG",
-    "w": 2592,
-    "h": 1944,
-    "lic": "CC BY-SA 3.0",
-    "art": "Joe Castleman (Gyrofrog)",
-    "desc": "Spices in preparation for making berbere. Clockwise from top left: nej asmud (\"white pepper;\" ajwain or possibly radhuni), korarima, tikur asmud (\"black pepper;"
-   },
-   {
-    "f": "BerbereChoppedRedPeppers.jpg",
-    "w": 2816,
-    "h": 1872,
-    "lic": "CC BY-SA 3.0",
-    "art": "Gyrofrog",
-    "desc": "Dried red peppers, chopped and laid out for further drying, in preparation for making berbere. \"Berbere\" is the name of both the spice mixture and the chili pep"
-   },
-   {
-    "f": "Berberic_painter_drawing_a_bookmark,_Ouarzazate,_Morocco_v2.jpg",
-    "w": 3888,
-    "h": 5184,
-    "lic": "CC BY-SA 4.0",
-    "art": "Petar Milošević",
-    "desc": "Berberic painter drawing a bookmark, Ouarzazate, Morocco"
-   },
-   {
-    "f": "Swimming_pool_of_the_Berbere_Palace_Hotel,_Ouarzazate,_Morocco.jpg",
-    "w": 6016,
-    "h": 4016,
-    "lic": "CC0",
-    "art": "Mustang Joe",
-    "desc": "Berbere Palace Hotel"
-   },
-   {
-    "f": "Kuno_Brinks,_Les_bijoux_berbères,_1937,_gravure,_326_x_220_mm,_Kersten_74.jpg",
-    "w": 1482,
-    "h": 2196,
-    "lic": "CC BY-SA 4.0",
-    "art": "Farbenklang | Erven Kuno Brinks",
-    "desc": "Kuno Brinks, Les bijoux berbères, 1937, gravure, 326 x 220 mm, Kersten 74"
-   },
-   {
-    "f": "Bijouxtraditionnel.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "BENAISSAAMINE",
-    "desc": "bijoux traditionnels algeriennes 12/06/2021"
-   },
-   {
-    "f": "PXL_20230825_130949704.jpg",
-    "w": 4032,
-    "h": 2268,
-    "lic": "CC BY-SA 4.0",
-    "art": "Arthuro3.0",
-    "desc": "Thizmarines vue latérale"
-   },
-   {
-    "f": "Precious_opal_(Berbere_Hill,_Ethiopia)_71_-_53321590166.jpg",
-    "w": 1974,
-    "h": 2395,
-    "lic": "CC BY 2.0",
-    "art": "James St. John",
-    "desc": "A mineral is a naturally-occurring, solid, inorganic, crystalline substance having a fairly definite chemical composition and having fairly definite physical pr"
-   },
-   {
-    "f": "Precious_opal_(Berbere_Hill,_Ethiopia)_58_-_53321790833.jpg",
-    "w": 1865,
-    "h": 2669,
-    "lic": "CC BY 2.0",
-    "art": "James St. John",
-    "desc": "A mineral is a naturally-occurring, solid, inorganic, crystalline substance having a fairly definite chemical composition and having fairly definite physical pr"
-   },
-   {
-    "f": "Precious_opal_(Berbere_Hill,_Ethiopia)_60_-_53321908679.jpg",
-    "w": 1581,
-    "h": 1831,
-    "lic": "CC BY 2.0",
-    "art": "James St. John",
-    "desc": "A mineral is a naturally-occurring, solid, inorganic, crystalline substance having a fairly definite chemical composition and having fairly definite physical pr"
-   }
-  ]
- },
- "r9amo-0": {
-  "q": "Tonle Sap floating village",
-  "c": [
-   {
-    "f": "The_floating_village-Tonle_Sap_lake.jpg",
-    "w": 3968,
-    "h": 2232,
-    "lic": "CC BY 2.0",
-    "art": "David Sim",
-    "desc": "The floating village, Tonle Sap lake, near Siem Reap, Cambodia"
-   },
-   {
-    "f": "Floating_school_at_Tonle_Sap.jpg",
-    "w": 3924,
-    "h": 2616,
-    "lic": "CC0",
-    "art": "RoadTripWarrior",
-    "desc": "A picture of a floating school in the Tonle Sap village in Cambodia"
-   },
-   {
-    "f": "Floating_village_on_the_Tonlé_Sap_3.jpg",
-    "w": 5184,
-    "h": 3888,
-    "lic": "CC BY-SA 4.0",
-    "art": "Christophe95",
-    "desc": "A floating village on the Tonlé Sap seen from a boat going from Chong Khneas‎ to Battambang."
-   },
-   {
-    "f": "Floating_village_on_the_Tonlé_Sap_5.jpg",
-    "w": 4588,
-    "h": 3304,
-    "lic": "CC BY-SA 4.0",
-    "art": "Christophe95",
-    "desc": "A floating village on the Tonlé Sap seen from a boat going from Chong Khneas‎ to Battambang."
-   },
-   {
-    "f": "Floating_village_on_the_Tonlé_Sap_4.jpg",
-    "w": 4848,
-    "h": 3085,
-    "lic": "CC BY-SA 4.0",
-    "art": "Christophe95",
-    "desc": "A floating village on the Tonlé Sap seen from a boat going from Chong Khneas‎ to Battambang."
-   },
-   {
-    "f": "046_Tonle_Sap_Village_Scene.jpg",
-    "w": 3072,
-    "h": 2304,
-    "lic": "CC BY-SA 3.0",
-    "art": "Anandajoti",
-    "desc": "Tonle Sap: Village Scene"
-   },
-   {
-    "f": "Cambodia_-_Tonle_Sap_-_018_Village_Scene_(8584702672).jpg",
-    "w": 3072,
-    "h": 2304,
-    "lic": "CC BY 2.0",
-    "art": "Photo Dharma from Penang, Malaysia",
-    "desc": "018 Village Scene at Tonle Sap Photograph of the Tonle Sap, a combined lake and river system in Cambodia taken by Anandajoti."
-   },
-   {
-    "f": "Floating_village_on_the_Tonlé_Sap.jpg",
-    "w": 4077,
-    "h": 2884,
-    "lic": "CC BY-SA 4.0",
-    "art": "Christophe95",
-    "desc": "A floating village on the Tonlé Sap seen from a boat going from Chong Khneas‎ to Battambang."
-   },
-   {
-    "f": "052_Tonle_Sap_Village_Scene.jpg",
-    "w": 3072,
-    "h": 2304,
-    "lic": "CC BY-SA 3.0",
-    "art": "Anandajoti",
-    "desc": "Tonle Sap: Village Scene"
-   },
-   {
-    "f": "Cambodia_-_Tonle_Sap_-_001_Village_Scene_(8584675656).jpg",
-    "w": 3072,
-    "h": 2304,
-    "lic": "CC BY 2.0",
-    "art": "Photo Dharma from Penang, Malaysia",
-    "desc": "001 Village Scene at Tonle Sap Photograph of the Tonle Sap, a combined lake and river system in Cambodia taken by Anandajoti."
-   },
-   {
-    "f": "Floating_Village_centre._Tonle_Sap_-_panoramio.jpg",
-    "w": 3600,
-    "h": 2024,
-    "lic": "CC BY 3.0",
-    "art": "jokertrekker",
-    "desc": "Floating Village centre. Tonle Sap"
-   },
-   {
-    "f": "Tonlé_Sap_Floating_Village_(6202037541).jpg",
-    "w": 2848,
-    "h": 4288,
-    "lic": "CC BY 2.0",
-    "art": "Jorge Láscar from Australia",
-    "desc": "The Tonlé Sap is a combined lake and river system of major importance to Cambodia. The Tonlé Sap is the largest freshwater lake in South East Asia and is an eco"
-   }
-  ]
- },
- "r9amo-1": {
-  "q": "Amok trey",
-  "c": [
-   {
-    "f": "2016_Phnom_Penh,_Amok_trey_(02).jpg",
-    "w": 4375,
-    "h": 2917,
-    "lic": "CC BY-SA 4.0",
-    "art": "Marcin Konsek",
-    "desc": "Amok trey - traditional dish of Cambodian cuisine. Phnom Penh, Cambodia."
-   },
-   {
-    "f": "Amok_trey.jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY 2.0",
-    "art": "David Jones",
-    "desc": "Amok is a traditional Cambodian curry."
-   },
-   {
-    "f": "2016_Phnom_Penh,_Amok_trey_(01).jpg",
-    "w": 3918,
-    "h": 2532,
-    "lic": "CC BY-SA 4.0",
-    "art": "Marcin Konsek",
-    "desc": "Amok trey - traditional dish of Cambodian cuisine. Phnom Penh, Cambodia."
-   },
-   {
-    "f": "Fish_Amok.jpg",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC BY-SA 2.0",
-    "art": "Marie",
-    "desc": "Fish Amok."
-   },
-   {
-    "f": "Elephant_Walk_Amok_Royal.jpg",
-    "w": 2256,
-    "h": 1496,
-    "lic": "CC BY 2.0",
-    "art": "snowpea&amp;bokchoi",
-    "desc": "A spicy, coconut-milk based seafood dish presented in a banana leaf cup."
-   },
-   {
-    "f": "Fish_Amok-_Khmer_specialty.jpg",
-    "w": 3888,
-    "h": 2592,
-    "lic": "CC BY 2.0",
-    "art": "Ben Yapp",
-    "desc": "Fish Amok- Khmer specialty."
-   },
-   {
-    "f": "Fish_Amok_with_Rice.jpg",
-    "w": 3456,
-    "h": 2304,
-    "lic": "CC0",
-    "art": "sharonang",
-    "desc": "Fish amok with white rice in banana leaves, pictured in Siem Reap, 2015"
-   },
-   {
-    "f": "Amok_Cambodian_curry.jpg",
-    "w": 1620,
-    "h": 1080,
-    "lic": "CC BY 2.5",
-    "art": "Mat Connolley (Matnkat)",
-    "desc": "Amok, a typical Cambodian dish steamed in a banana leaf"
-   },
-   {
-    "f": "Tasty_fish_amok_in_a_coconut_(15941045359).jpg",
-    "w": 3840,
-    "h": 2160,
-    "lic": "CC BY-SA 2.0",
-    "art": "yashima from Karlsruhe, Germany",
-    "desc": "Fish amok in a coconut in Siem Reap, Cambodia."
-   },
-   {
-    "f": "Cambodian_Fish_Amok.jpg",
-    "w": 800,
-    "h": 594,
-    "lic": "CC BY-SA 3.0",
-    "art": "Stefan Fussan",
-    "desc": "Cambodian Fish Amok"
-   },
-   {
-    "f": "Amok_with_fish_(8259154034).jpg",
-    "w": 5472,
-    "h": 3648,
-    "lic": "CC BY 2.0",
-    "art": "eric yeargan",
-    "desc": "Amok with fish in Siem Reap, Cambodia."
-   },
-   {
-    "f": "Amok_fish_and_grilled_beef_skewer.jpg",
-    "w": 4312,
-    "h": 2866,
-    "lic": "CC BY-SA 4.0",
-    "art": "PIERRE ANDRE LECLERCQ",
-    "desc": "Amok fish and grilled beef skewer"
-   }
-  ]
- },
- "r9amo-2": {
-  "q": "Kampong Phluk",
-  "c": [
-   {
-    "f": "03-Kampong_Phluk-nX-1.jpg",
-    "w": 5246,
-    "h": 3497,
-    "lic": "CC BY-SA 4.0",
-    "art": "PsamatheM",
-    "desc": "Stilt houses in Kampong Phluk floating village, Cambodia"
-   },
-   {
-    "f": "03-Kampong_Phluk-nX-3.jpg",
-    "w": 5461,
-    "h": 3641,
-    "lic": "CC BY-SA 4.0",
-    "art": "PsamatheM",
-    "desc": "Stilt houses in Kampong Phluk floating village, Cambodia"
-   },
-   {
-    "f": "03-Kampong_Phluk-nX-2.jpg",
-    "w": 5371,
-    "h": 3581,
-    "lic": "CC BY-SA 4.0",
-    "art": "PsamatheM",
-    "desc": "Stilt houses in Kampong Phluk floating village, Cambodia"
-   },
-   {
-    "f": "03-Kampong_Phluk-nX-10.jpg",
-    "w": 5472,
-    "h": 3648,
-    "lic": "CC BY-SA 4.0",
-    "art": "PsamatheM",
-    "desc": "Stilt houses in Kampong Phluk floating village, Cambodia"
-   },
-   {
-    "f": "03-Kampong_Phluk-nX-11.jpg",
-    "w": 5375,
-    "h": 3583,
-    "lic": "CC BY-SA 4.0",
-    "art": "PsamatheM",
-    "desc": "Stilt houses in Kampong Phluk floating village, Cambodia"
-   },
-   {
-    "f": "03-Kampong_Phluk-nX-12.jpg",
-    "w": 5211,
-    "h": 3474,
-    "lic": "CC BY-SA 4.0",
-    "art": "PsamatheM",
-    "desc": "Stilt houses in Kampong Phluk floating village, Cambodia"
-   },
-   {
-    "f": "03-Kampong_Phluk-nX-13.jpg",
-    "w": 5221,
-    "h": 3481,
-    "lic": "CC BY-SA 4.0",
-    "art": "PsamatheM",
-    "desc": "Stilt houses in Kampong Phluk floating village, Cambodia"
-   },
-   {
-    "f": "03-Kampong_Phluk-nX-14.jpg",
-    "w": 5472,
-    "h": 3648,
-    "lic": "CC BY-SA 4.0",
-    "art": "PsamatheM",
-    "desc": "Stilt houses in Kampong Phluk floating village, Cambodia"
-   },
-   {
-    "f": "03-Kampong_Phluk-nX-15.jpg",
-    "w": 5472,
-    "h": 3648,
-    "lic": "CC BY-SA 4.0",
-    "art": "PsamatheM",
-    "desc": "Stilt houses in Kampong Phluk floating village, Cambodia"
-   },
-   {
-    "f": "03-Kampong_Phluk-nX-16.jpg",
-    "w": 5472,
-    "h": 3648,
-    "lic": "CC BY-SA 4.0",
-    "art": "PsamatheM",
-    "desc": "Stilt houses in Kampong Phluk floating village, Cambodia"
-   },
-   {
-    "f": "03-Kampong_Phluk-nX-17.jpg",
-    "w": 5472,
-    "h": 3648,
-    "lic": "CC BY-SA 4.0",
-    "art": "PsamatheM",
-    "desc": "Stilt houses in Kampong Phluk floating village, Cambodia"
-   },
-   {
-    "f": "03-Kampong_Phluk-nX-18.jpg",
-    "w": 4799,
-    "h": 3199,
-    "lic": "CC BY-SA 4.0",
-    "art": "PsamatheM",
-    "desc": "Stilt houses in Kampong Phluk floating village, Cambodia"
-   }
-  ]
- },
- "r9bar-0": {
-  "q": "Cedar-Riverside Minneapolis",
-  "c": [
-   {
-    "f": "Cedar-Riverside_(Metro_Transit_station).JPG",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY-SA 3.0",
-    "art": "Gobonobo",
-    "desc": "The Cedar-Riverside station of the Hiawatha Line in Minneapolis, Minnesota, USA."
-   },
-   {
-    "f": "Cedar_Riverside_Station_extension.jpg",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY 3.0",
-    "art": "Bobamnertiopsis",
-    "desc": "A photo of the in-progress extension of the Cedar/Riverside station of the Hiawatha Line LRT, in Minneapolis, Minnesota. Facing southward."
-   },
-   {
-    "f": "Cedar-Riverside_Metro_Transit_light_rail_station.jpg",
-    "w": 2368,
-    "h": 3200,
-    "lic": "CC BY-SA 4.0",
-    "art": "Runner1928",
-    "desc": "METRO Blue Line, Minneapolis"
-   },
-   {
-    "f": "Cedar-Riverside_light_rail_platform.jpg",
-    "w": 2448,
-    "h": 3264,
-    "lic": "CC BY-SA 3.0",
-    "art": "Runner1928",
-    "desc": "Minneapolis Minnesota"
-   },
-   {
-    "f": "Cedar-Riverside_and_Saint_Paul_skyline_seen_from_the_Foshay_Tower_observation_deck,_May_2018.jpg",
-    "w": 7360,
-    "h": 4140,
-    "lic": "CC BY 2.0",
-    "art": "Fibonacci Blue",
-    "desc": "May 10, 2018 Minneapolis, Minnesota This is the Cedar-Riverside neighborhood in Minneapolis. Downtown St. Paul can be seen in the distance on the left. 2018-05-"
-   },
-   {
-    "f": "Minneapolis_neighborhood_Cedar-Riverside_(52085658744).jpg",
-    "w": 7372,
-    "h": 4147,
-    "lic": "CC BY 2.0",
-    "art": "Fibonacci Blue from Minnesota, USA",
-    "desc": "Palmer's Bar. The neighborhood of Cedar-Riverside is in the University community. Minneapolis is split into 11 communities which are split into 85+ neighborhood"
-   },
-   {
-    "f": "Metro_Transit_light_rail_station_at_Cedar-Riverside.jpg",
-    "w": 2448,
-    "h": 3264,
-    "lic": "CC BY-SA 3.0",
-    "art": "Runner1928",
-    "desc": "Minneapolis Minnesota"
-   },
-   {
-    "f": "Minneapolis_neighborhood_Cedar-Riverside_(52085659244).jpg",
-    "w": 7370,
-    "h": 4916,
-    "lic": "CC BY 2.0",
-    "art": "Fibonacci Blue from Minnesota, USA",
-    "desc": "Cedar Avenue. The neighborhood of Cedar-Riverside is in the University community. Minneapolis is split into 11 communities which are split into 85+ neighborhood"
-   },
-   {
-    "f": "Minneapolis_neighborhood_Cedar-Riverside_(52085437063).jpg",
-    "w": 4620,
-    "h": 4620,
-    "lic": "CC BY 2.0",
-    "art": "Fibonacci Blue from Minnesota, USA",
-    "desc": "Annie Young Meadow. The neighborhood of Cedar-Riverside is in the University community. Minneapolis is split into 11 communities which are split into 85+ neighb"
-   },
-   {
-    "f": "Minneapolis_neighborhood_Cedar-Riverside_(52084375617).jpg",
-    "w": 7372,
-    "h": 4920,
-    "lic": "CC BY 2.0",
-    "art": "Fibonacci Blue from Minnesota, USA",
-    "desc": "Annie Young Meadow stairs. The neighborhood of Cedar-Riverside is in the University community. Minneapolis is split into 11 communities which are split into 85+"
-   },
-   {
-    "f": "Minneapolis_neighborhood_Cedar-Riverside_(52084377697).jpg",
-    "w": 7370,
-    "h": 4916,
-    "lic": "CC BY 2.0",
-    "art": "Fibonacci Blue from Minnesota, USA",
-    "desc": "The neighborhood of Cedar-Riverside is in the University community. Minneapolis is split into 11 communities which are split into 85+ neighborhoods. My goal in "
-   },
-   {
-    "f": "Minneapolis_neighborhood_Cedar-Riverside_(52085409911).jpg",
-    "w": 6317,
-    "h": 4216,
-    "lic": "CC BY 2.0",
-    "art": "Fibonacci Blue from Minnesota, USA",
-    "desc": "Riverside Park. The neighborhood of Cedar-Riverside is in the University community. Minneapolis is split into 11 communities which are split into 85+ neighborho"
-   }
-  ]
- },
- "r9bar-1": {
-  "q": "Somali food rice banana",
-  "c": []
- },
- "r9bar-2": {
-  "q": "Mogadishu",
-  "c": [
-   {
-    "f": "A_man_carries_a_huge_hammerhead_through_the_streets_of_Mogadishu.jpg",
-    "w": 5000,
-    "h": 3333,
-    "lic": "CC BY-SA 4.0",
-    "art": "Marco Gualazzini",
-    "desc": "This is an image of \"African people at work\" from"
-   },
-   {
-    "f": "Mogadishu_Beach.jpg",
-    "w": 7360,
-    "h": 4912,
-    "lic": "CC0",
-    "art": "Atmis Somalia",
-    "desc": "Soldiers of ATMIS and Somalia Navy and Coast Guard conduct drills aboard a patrol speed boat on the Indian Ocean in Mogadishu, on 21 May 2023."
-   },
-   {
-    "f": "Mogadishu_sailors.png",
-    "w": 570,
-    "h": 570,
-    "lic": "CC BY-SA 4.0",
-    "art": "Mogadishu Adventure",
-    "desc": "Somali sailors of the Hirab Imamate in Mogadishu"
-   },
-   {
-    "f": "Mogadishu_and_suburbs.png",
-    "w": 2517,
-    "h": 1547,
-    "lic": "CC BY 2.0",
-    "art": "OpenStreetMap",
-    "desc": "Map of Mogadishu including its suburbs"
-   },
-   {
-    "f": "A_busy_street_in_Mogadishu_1.jpg",
-    "w": 3680,
-    "h": 2456,
-    "lic": "CC0",
-    "art": "Atmis Somalia",
-    "desc": "An ATMIS Formed Police Unit (FPU) officer keeps watch on a busy street in Mogadishu, during a patrol on 22 August 2022."
-   },
-   {
-    "f": "A_busy_street_in_Mogadishu_2.jpg",
-    "w": 2304,
-    "h": 1728,
-    "lic": "CC0",
-    "art": "Atmis Somalia",
-    "desc": "An NFPU-12 personnel on duty."
-   },
-   {
-    "f": "Mogadishu_Somalia_1938.webp",
-    "w": 1140,
-    "h": 744,
-    "lic": "Public domain",
-    "art": "Italian Tourist Association",
-    "desc": "Old map of Mogadishu Somalia from 1938"
-   },
-   {
-    "f": "Mogadishu.png",
-    "w": 1024,
-    "h": 1024,
-    "lic": "CC BY 4.0",
-    "art": "AMISOM, Welimo28, AU-UN IST / STUART PRICE.",
-    "desc": "Collage of Mogadishu"
-   },
-   {
-    "f": "Pictures_from_an_armed_convoy_trip_in_Mogadishu.jpg",
-    "w": 886,
-    "h": 587,
-    "lic": "CC BY 2.0",
-    "art": "CT Snow",
-    "desc": "Mogadishu skyline at the time of UNOSOM (according to uploader on flickr, All of my pictures in Somalia were taken between when I arrived in 1993 and when left "
-   },
-   {
-    "f": "A_busy_street_in_Mogadishu.jpg",
-    "w": 3680,
-    "h": 2456,
-    "lic": "CC0",
-    "art": "Atmis Somalia",
-    "desc": "An ATMIS Formed Police Unit (FPU) officer stands on guard along a busy street in Mogadishu, on 22 August 2022."
-   },
-   {
-    "f": "Mogadishucapital.jpg",
-    "w": 1024,
-    "h": 680,
-    "lic": "CC BY-SA 4.0",
-    "art": "Maxamed qalid",
-    "desc": "Mogadishu Somalia"
-   },
-   {
-    "f": "Mogadishu_NASA.JPG",
-    "w": 3032,
-    "h": 2008,
-    "lic": "Public domain",
-    "art": "Image courtesy of the Image Science &amp; Analysis Laboratory, NASA Johnson Spac",
-    "desc": "Satellite picture of Mogadishu, Somalia"
-   }
-  ]
- },
- "r9chi-0": {
-  "q": "Punta del Este",
-  "c": [
-   {
-    "f": "19°_International_Jazz_Festival_of_Punta_del_Este_-_150111-1924-jikatu_(16077494677).jpg",
-    "w": 1999,
-    "h": 2999,
-    "lic": "CC BY-SA 2.0",
-    "art": "Jimmy Baikovicius from Montevideo, Uruguay",
-    "desc": "19º FESTIVAL INTERNACIONAL DE JAZZ DE PUNTA DEL ESTE Luis Perdomo Cuarteto Johnattan Blake / batería Hans Glawischnig /bajo Luis Perdomo / piano Mark Shim / sax"
-   },
-   {
-    "f": "Panorama_Punta_Drone_-_200510-0899-jikatu-Pano.jpg",
-    "w": 7731,
-    "h": 2950,
-    "lic": "CC BY-SA 2.0",
-    "art": "Jimmy Baikovicius",
-    "desc": "Punta del Este, Maldonado, Uruguay Camera: FC2103 Focal Length: 4.5 mm Exposure: ¹⁄₁₂₀ sec at f/2.8 ISO: ISO 100"
-   },
-   {
-    "f": "Larus_dominicanus_at_Punta_del_Este_3.jpg",
-    "w": 3732,
-    "h": 2011,
-    "lic": "CC BY-SA 4.0",
-    "art": "Boaventuravinicius",
-    "desc": "Larus dominicanus at Punta del Este, Uruguay"
-   },
-   {
-    "f": "Larus_dominicanus_at_Punta_del_Este_1.jpg",
-    "w": 1808,
-    "h": 1999,
-    "lic": "CC BY-SA 4.0",
-    "art": "Boaventuravinicius",
-    "desc": "Larus dominicanus at Punta del Este, Uruguay"
-   },
-   {
-    "f": "Larus_dominicanus_at_Punta_del_Este_2.jpg",
-    "w": 3667,
-    "h": 2029,
-    "lic": "CC BY-SA 4.0",
-    "art": "Boaventuravinicius",
-    "desc": "Larus dominicanus at Punta del Este, Uruguay"
-   },
-   {
-    "f": "Larus_dominicanus_at_Punta_del_Este_4.jpg",
-    "w": 3586,
-    "h": 2550,
-    "lic": "CC BY-SA 4.0",
-    "art": "Boaventuravinicius",
-    "desc": "Larus dominicanus at Punta del Este, Uruguay"
-   },
-   {
-    "f": "Cityscape_Punta_del_Este_-_200131-0255-jikatu.jpg",
-    "w": 2999,
-    "h": 1840,
-    "lic": "CC BY-SA 2.0",
-    "art": "Jimmy Baikovicius",
-    "desc": "Maldonado, Uruguay Camera: FC2103 Focal Length: 4.5 mm Exposure: ¹⁄₅₀ sec at f/2.8 ISO: ISO 100"
-   },
-   {
-    "f": "Bus_in_Punta_del_Este_I.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY 4.0",
-    "art": "JacobinoWunsh",
-    "desc": "Bus in Punta del Este"
-   },
-   {
-    "f": "Punta_del_Este_Skyline_-_200120-0171-jikatu-Pano.jpg",
-    "w": 8013,
-    "h": 2213,
-    "lic": "CC BY-SA 2.0",
-    "art": "Jimmy Baikovicius",
-    "desc": "Maldonado, Uruguay 7 RAW photos for pano. Camera: FC2103 Focal Length: 4.5 mm Exposure: 0.4 sec at f/2.8 ISO: ISO 100"
-   },
-   {
-    "f": "Aerial_Photography_of_Punta_del_Este_from_Mavic_Air_-_200112-0110-jikatu-Pano.jpg",
-    "w": 5881,
-    "h": 2388,
-    "lic": "CC BY-SA 2.0",
-    "art": "Jimmy Baikovicius",
-    "desc": "Maldonado, Uruguay Camera: FC2103 Focal Length: 4.5 mm Exposure: ⅓ sec at f/2.8 ISO: ISO 100"
-   },
-   {
-    "f": "Rambla_Lorenzo_Batlle,_Punta_del_Este.jpg",
-    "w": 3023,
-    "h": 2268,
-    "lic": "CC BY 4.0",
-    "art": "JacobinoWunsh",
-    "desc": "Rambla Lorenzo Batlle, Punta del Este"
-   },
-   {
-    "f": "Vista_aérea_de_Punta_del_Este_-_0353FMHE.tif",
-    "w": 7200,
-    "h": 5449,
-    "lic": "Public domain",
-    "art": "",
-    "desc": "Vista aérea de Punta del Este. Departamento de Maldonado."
-   }
-  ]
- },
- "r9chi-1": {
-  "q": "Uruguay cattle",
-  "c": []
- },
- "r9chi-2": {
-  "q": "Mate Uruguay",
-  "c": [
-   {
-    "f": "Erva_mate_chimarrao_in_big_cuia.jpg",
-    "w": 1600,
-    "h": 1600,
-    "lic": "CC BY-SA 4.0",
-    "art": "ChimaAddicted",
-    "desc": "Mate chimarrão zaparzone metodą \"invertido\", czyli w sposób odwrócony. Najpierw nalana została woda, potem nasypany został susz. Cuia i wielka bombilla (tzw. bo"
-   },
-   {
-    "f": "Cultura_del_mate_en_Uruguay2.jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 4.0",
-    "art": "Diosverde",
-    "desc": "Muestra espontanea de termos mates y bombillas a la entrada de Un museo en uruguay."
-   },
-   {
-    "f": "Cultura_del_mate_en_Uruguay.jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 4.0",
-    "art": "Diosverde",
-    "desc": "Spontaneus display of mates in Uruguay."
-   },
-   {
-    "f": "Mate_case_from_Uruguay.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY 4.0",
-    "art": "Misterneedlemouse",
-    "desc": "Uruguayan mate (gourd) and leather case worn with use."
-   },
-   {
-    "f": "Mates_hístoricos_de_uruguay.jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 4.0",
-    "art": "Diosverde",
-    "desc": "Excibition of historical matés in Uruguay"
-   },
-   {
-    "f": "MatesDeMartes_o_Terchimas.jpg",
-    "w": 3024,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Arcstur",
-    "desc": "mate de algarrobo con yerba uruguaya"
-   },
-   {
-    "f": "Mates_de_Martes_en_la_ventana.jpg",
-    "w": 3024,
-    "h": 3024,
-    "lic": "CC BY 4.0",
-    "art": "Arcstur",
-    "desc": "mate geométrico de algarrobo con yerba uruguaya, en la ventana con lluvia"
-   },
-   {
-    "f": "Chimarrão_do_Gaúcho.jpg",
-    "w": 5333,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Cesar Vieira",
-    "desc": "bebida característica da cultura do Cone Sul de origem indígena"
-   },
-   {
-    "f": "MateArgent.jpg",
-    "w": 1932,
-    "h": 2576,
-    "lic": "Public domain",
-    "art": "Lembeye",
-    "desc": "Mates argentins"
-   },
-   {
-    "f": "Mate_amargo_-_Manuel_Collazo_Castro_(MNAV_ni1018).jpg",
-    "w": 934,
-    "h": 1100,
-    "lic": "Public domain",
-    "art": "Manuel Collazo Castro",
-    "desc": "\"Mate amargo\". Grabado de Manuel Collazo Castro, en el acervo del Museo Nacional de Artes Visuales (MNAV), Uruguay. 30 x 25 cm."
-   },
-   {
-    "f": "Mate_santafesino.jpg",
-    "w": 576,
-    "h": 960,
-    "lic": "CC BY-SA 4.0",
-    "art": "AnaMa79",
-    "desc": "Foto de mate en una radio."
-   },
-   {
-    "f": "Tazza_di_mate.jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY-SA 4.0",
-    "art": "Spinoziano",
-    "desc": "Una tazza da tè contenente del mate"
-   }
-  ]
- },
- "r9dom-0": {
-  "q": "Kunta Kinteh Island",
-  "c": [
-   {
-    "f": "Kunta_Kinteh_Island_seen_from_Albadar_beach.jpg",
-    "w": 4640,
-    "h": 3480,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kenneth Aitchison",
-    "desc": "Kunta Kinteh Island, in River Gambia. Seen from beach at Albadar in early morning with boats in foreground and cattle on pier."
-   },
-   {
-    "f": "James_Island_and_Fort_Gambia.jpg",
-    "w": 1200,
-    "h": 786,
-    "lic": "Public domain",
-    "art": "Justly Watson, director engineer - upload by Atamari on 2005-03-18",
-    "desc": "James island and his fort in Gambia"
-   },
-   {
-    "f": "Sketch_of_James_Island,_Gambia.png",
-    "w": 2580,
-    "h": 1301,
-    "lic": "Public domain",
-    "art": "Francis Moore",
-    "desc": "A sketch of James Island from the North North West perspective, from Francis Moore's book 'Travels into the inlands of Africa', published in 1738."
-   },
-   {
-    "f": "James_Island_(4383604654).jpg",
-    "w": 1727,
-    "h": 1139,
-    "lic": "CC BY-SA 2.0",
-    "art": "Leonora (Ellie) Enking from East Preston, United Kingdom",
-    "desc": "I was looking for shells ..."
-   },
-   {
-    "f": "James_Island_(4383602938).jpg",
-    "w": 1733,
-    "h": 1139,
-    "lic": "CC BY-SA 2.0",
-    "art": "Leonora (Ellie) Enking from East Preston, United Kingdom",
-    "desc": "James Island"
-   },
-   {
-    "f": "Baobabs_on_James_Island_(4383600924).jpg",
-    "w": 1733,
-    "h": 1139,
-    "lic": "CC BY-SA 2.0",
-    "art": "Leonora (Ellie) Enking from East Preston, United Kingdom",
-    "desc": "James Island is an island in the Gambia River, 30km from the river mouth and near Juffureh in the country of The Gambia. It contains a fort known as Fort James."
-   },
-   {
-    "f": "James_Island_(23786141712).jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY 2.0",
-    "art": "Tjeerd Wiersma from Amsterdam, The Netherlands",
-    "desc": "James Island"
-   },
-   {
-    "f": "Mangroves_on_James_Island_(4382845009).jpg",
-    "w": 1733,
-    "h": 1139,
-    "lic": "CC BY-SA 2.0",
-    "art": "Leonora (Ellie) Enking from East Preston, United Kingdom",
-    "desc": "Mangroves on James Island"
-   },
-   {
-    "f": "Baobabs_on_James_Island_(4382843899).jpg",
-    "w": 1733,
-    "h": 1139,
-    "lic": "CC BY-SA 2.0",
-    "art": "Leonora (Ellie) Enking from East Preston, United Kingdom",
-    "desc": "Baobabs on James Island"
-   },
-   {
-    "f": "Mangroves_on_James_Island_(4128557131).jpg",
-    "w": 692,
-    "h": 584,
-    "lic": "CC BY-SA 2.0",
-    "art": "Leonora (Ellie) Enking from East Preston, United Kingdom",
-    "desc": "Mangroves on James Island"
-   },
-   {
-    "f": "Our_boat_off_James_Island_(4382844151).jpg",
-    "w": 1733,
-    "h": 1139,
-    "lic": "CC BY-SA 2.0",
-    "art": "Leonora (Ellie) Enking from East Preston, United Kingdom",
-    "desc": "I think the tree was a baobab."
-   },
-   {
-    "f": "Ilha_de_James_e_duas_vistas_do_forte_no_rio_Gâmbia_em_1732,_Leipzig,_1748,_vol._II,_n.º_33.jpg",
-    "w": 2841,
-    "h": 3059,
-    "lic": "Public domain",
-    "art": "Unknown artistUnknown artist",
-    "desc": "At the top, a plan of James Island, now Kunta Kinteh Island, in the Gambia River. Below are views of the fort from the north-east and north-north-west. The plan"
-   }
-  ]
- },
- "r9dom-1": {
-  "q": "Juffureh",
-  "c": [
-   {
-    "f": "276206988_54225a471c_o.jpg",
-    "w": 1600,
-    "h": 1066,
-    "lic": "CC BY 2.0",
-    "art": "N3ddo! from MILAN, ITALY",
-    "desc": "The Albreda-Jufureh archway"
-   },
-   {
-    "f": "Never_Again,_Albreda_Juffureh_2.jpg",
-    "w": 4928,
-    "h": 3264,
-    "lic": "CC BY 2.0",
-    "art": "jbdodane",
-    "desc": "20130530-DSC_8809"
-   },
-   {
-    "f": "GambiaRoots024_(5418464600).jpg",
-    "w": 3937,
-    "h": 2951,
-    "lic": "CC BY 2.0",
-    "art": "tjabeljan",
-    "desc": "GambiaRoots024"
-   },
-   {
-    "f": "Juffure_(4382825705).jpg",
-    "w": 1727,
-    "h": 1139,
-    "lic": "CC BY-SA 2.0",
-    "art": "Leonora (Ellie) Enking from East Preston, United Kingdom",
-    "desc": "Juffure"
-   },
-   {
-    "f": "Juffure_(4382820829).jpg",
-    "w": 1733,
-    "h": 1139,
-    "lic": "CC BY-SA 2.0",
-    "art": "Leonora (Ellie) Enking from East Preston, United Kingdom",
-    "desc": "Juffure"
-   },
-   {
-    "f": "GambiaRoots022_(5417857585).jpg",
+    "f": "Rue_des_Bouchers.jpg",
     "w": 4000,
     "h": 3000,
+    "lic": "CC BY 3.0",
+    "art": "Rex",
+    "desc": "Rue des Bouchers / Beenhouwersstraat, Brussels, Belgium"
+   },
+   {
+    "f": "Brussels_-_Rue_des_Bouchers_Beenhouwersstraat_-_20050616.jpg",
+    "w": 960,
+    "h": 1280,
+    "lic": "CC BY-SA 3.0",
+    "art": "Denis Jacquerye",
+    "desc": "Rue des Bouchers Beenhouwersstraat, Brussels - 2005"
+   },
+   {
+    "f": "Brussels_'petite_rue_des_Bouchers'_-_panoramio.jpg",
+    "w": 3061,
+    "h": 1613,
+    "lic": "CC BY-SA 3.0",
+    "art": "charles lecompte",
+    "desc": "Brussels 'petite rue des Bouchers'"
+   },
+   {
+    "f": "Brussels_Rue_des_Bouchers_67_Beenhouwerstraat_2013-07.jpg",
+    "w": 2304,
+    "h": 3456,
+    "lic": "CC BY-SA 3.0",
+    "art": "Zinneke",
+    "desc": "This is a photo of a monument in Brussels, number:"
+   },
+   {
+    "f": "Brussels_Rue_des_Bouchers_34_Beenhouwerstraat_2013-07.jpg",
+    "w": 2304,
+    "h": 3456,
+    "lic": "CC BY-SA 3.0",
+    "art": "Zinneke",
+    "desc": "This is a photo of a monument in Brussels, number:"
+   },
+   {
+    "f": "Brussels_Rue_des_Bouchers_36_Beenhouwerstraat_2013-07.jpg",
+    "w": 2304,
+    "h": 3456,
+    "lic": "CC BY-SA 3.0",
+    "art": "Zinneke",
+    "desc": "This is a photo of a monument in Brussels, number:"
+   },
+   {
+    "f": "Rue_des_Bouchers_Nr_1.jpg",
+    "w": 1200,
+    "h": 1600,
     "lic": "CC BY 2.0",
-    "art": "tjabeljan",
-    "desc": "GambiaRoots022"
+    "art": "Björn Laczay from Moosburg, Germany",
+    "desc": "Rue des Bouchers à BruxellesRue des Bouchers Nr. 1"
    },
    {
-    "f": "Juffure_016_(4383584074).jpg",
-    "w": 1733,
-    "h": 1139,
-    "lic": "CC BY-SA 2.0",
-    "art": "Leonora (Ellie) Enking from East Preston, United Kingdom",
-    "desc": "Juffure_016"
+    "f": "Brussels_Rue_des_Bouchers_34-36_Beenhouwerstraat_2013-07.jpg",
+    "w": 2304,
+    "h": 3456,
+    "lic": "CC BY-SA 3.0",
+    "art": "Zinneke",
+    "desc": "This is a photo of a monument in Brussels, number:"
    },
    {
-    "f": "20130530-DSC_8810_(8929696179).jpg",
-    "w": 4928,
+    "f": "Rue_des_Bouchers_photo_1.jpg",
+    "w": 2448,
     "h": 3264,
-    "lic": "CC BY 2.0",
-    "art": "jbdodane",
-    "desc": "20130530-DSC_8810"
-   },
-   {
-    "f": "Juffure_008_(4383581564).jpg",
-    "w": 1733,
-    "h": 1139,
-    "lic": "CC BY-SA 2.0",
-    "art": "Leonora (Ellie) Enking from East Preston, United Kingdom",
-    "desc": "Juffure_008"
-   },
-   {
-    "f": "GambiaRoots014_(5417848623).jpg",
-    "w": 2895,
-    "h": 3867,
-    "lic": "CC BY 2.0",
-    "art": "tjabeljan",
-    "desc": "GambiaRoots014"
-   },
-   {
-    "f": "Берег_реки_Гамбия.jpg",
-    "w": 1024,
-    "h": 768,
     "lic": "CC BY-SA 4.0",
-    "art": "Catauggie",
-    "desc": "Берег реки Гамбия с лодками"
+    "art": "Ludwig DUPAS",
+    "desc": "Rue des Bouchers."
    },
    {
-    "f": "GambiaRoots003_(5417835947).jpg",
-    "w": 4000,
-    "h": 1971,
-    "lic": "CC BY 2.0",
-    "art": "tjabeljan",
-    "desc": "GambiaRoots003"
-   }
-  ]
- },
- "r9dom-2": {
-  "q": "Gambia fishing boats beach",
-  "c": [
-   {
-    "f": "Fishing_Boats_on_the_Beach,_Jaffureh,_The_Gambia.jpg",
-    "w": 4176,
-    "h": 2784,
-    "lic": "CC BY-SA 4.0",
-    "art": "Nsoderblom",
-    "desc": "These small pirogues are used all across West Africa for fishing, mostly at sea. These along the riverbank in The Gambia are close enough to the wide mouth of t"
-   },
-   {
-    "f": "Fishing_boat,_Tanji,_The_Gambia_(15600641374).jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY 2.0",
-    "art": "Mark Hodson Photos",
-    "desc": "Fishing boat, Tanji, The Gambia"
-   },
-   {
-    "f": "Getting_in_the_catch,_The_Gambia_(47524216832).jpg",
-    "w": 4242,
-    "h": 2480,
-    "lic": "CC BY 2.0",
-    "art": "Mike McBey",
-    "desc": "A stroll along the beach in this small West African country brought me to a group of locals transferring their fishing catch to land. 1984. The Gambia is a form"
-   },
-   {
-    "f": "Little_anglingboat_Gambia.jpg",
-    "w": 1027,
-    "h": 1103,
+    "f": "Rue_des_Bouchers_Brussels.jpg",
+    "w": 1164,
+    "h": 1752,
     "lic": "CC BY-SA 3.0",
-    "art": "Peter van der Sluijs",
-    "desc": "Little angling boat in Gambia"
+    "art": "MouseLord",
+    "desc": ""
    },
    {
-    "f": "GambiaTanji001_(30440026223).jpg",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC BY 2.0",
-    "art": "tjabeljan",
-    "desc": "GambiaTanji001"
-   }
-  ]
- },
- "r9dou-0": {
-  "q": "Trinidad Carnival",
-  "c": [
-   {
-    "f": "Orange_Carnival_Masqueraders_in_Trinidad.jpg",
-    "w": 800,
-    "h": 600,
-    "lic": "CC BY 2.0",
-    "art": "Jean-Marc /Jo BeLo/Jhon-John from Caracas, Venezuela",
-    "desc": "Carnival Masqueraders in Trinidad and Tobago"
-   },
-   {
-    "f": "Trinidad_Carnival-4003.jpg",
-    "w": 2848,
-    "h": 4272,
-    "lic": "CC BY-SA 4.0",
-    "art": "Idobi",
-    "desc": "Junior Parade, Trinidad &amp; Tobago"
-   },
-   {
-    "f": "Trinidad_Carnival-4093.jpg",
-    "w": 3127,
-    "h": 2848,
-    "lic": "CC BY-SA 4.0",
-    "art": "Idobi",
-    "desc": "Junior Parade, Trinidad &amp; Tobago Carnival"
-   },
-   {
-    "f": "Trinidad_Carnival-5492.jpg",
-    "w": 2639,
-    "h": 3959,
-    "lic": "CC BY-SA 4.0",
-    "art": "Idobi",
-    "desc": "Parade of the Bands, Trinidad &amp; Tobago Carnival"
-   },
-   {
-    "f": "Trinidad_Carnival-5327.jpg",
-    "w": 1452,
-    "h": 2178,
-    "lic": "CC BY-SA 4.0",
-    "art": "Idobi",
-    "desc": "Parade of the Bands, Trinidad &amp; Tobago Carnival"
-   },
-   {
-    "f": "Trinidad_Carnival-5387.jpg",
-    "w": 2848,
-    "h": 4272,
-    "lic": "CC BY-SA 4.0",
-    "art": "Idobi",
-    "desc": "Trinidad &amp; Tobago Carnival"
-   },
-   {
-    "f": "Trinidad_Carnival-5553.jpg",
-    "w": 1517,
-    "h": 1896,
-    "lic": "CC BY-SA 4.0",
-    "art": "Idobi",
-    "desc": "Parade of the Bands, Trinidad &amp; Tobago Carnival"
-   },
-   {
-    "f": "Trinidad_Carnival-4130.jpg",
-    "w": 2694,
-    "h": 4041,
-    "lic": "CC BY-SA 4.0",
-    "art": "Idobi",
-    "desc": "Junior Parade, Trinidad &amp; Tobago Carnival"
-   },
-   {
-    "f": "Trinidad_Carnival-4867.jpg",
-    "w": 2848,
-    "h": 4272,
-    "lic": "CC BY-SA 4.0",
-    "art": "Idobi",
-    "desc": "J'ouvert, Trinidad &amp; Tobago Carnival"
-   },
-   {
-    "f": "Trinidad_Carnival-5485.jpg",
-    "w": 2563,
-    "h": 3844,
-    "lic": "CC BY-SA 4.0",
-    "art": "Idobi",
-    "desc": "Parade of the Bands, Trinidad &amp; Tobago"
-   },
-   {
-    "f": "Trinidad_Carnival-5654.jpg",
-    "w": 2848,
-    "h": 4272,
-    "lic": "CC BY-SA 4.0",
-    "art": "Idobi",
-    "desc": "Parade of the Bands, Trinidad &amp; Tobago Carnival"
-   },
-   {
-    "f": "Trinidad_Carnival-5003.jpg",
-    "w": 2848,
-    "h": 4272,
-    "lic": "CC BY-SA 4.0",
-    "art": "Idobi",
-    "desc": "Carnival Monday, Trinidad &amp; Tobago"
-   }
-  ]
- },
- "r9dou-1": {
-  "q": "Steelpan",
-  "c": [
-   {
-    "f": "Steelpan_Instruments_at_Trinidad_and_Tobago_Carnival.jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kip1234",
-    "desc": "Steelpan Instruments at Trinidad and Tobago Carnival"
-   },
-   {
-    "f": "Steelpan.jpeg",
-    "w": 3376,
-    "h": 5984,
-    "lic": "CC BY-SA 4.0",
-    "art": "Aldric B.",
-    "desc": "Tenor or Soprano steelpan"
-   },
-   {
-    "f": "Funeral_day_Steelasophical_Steel_Band.jpg",
-    "w": 982,
-    "h": 1048,
-    "lic": "CC BY-SA 4.0",
-    "art": "Steelasophical",
-    "desc": "Steelasophical steel pannist is a professional music service based in the UK providing music for furneral days"
-   },
-   {
-    "f": "Pan_player.jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY-SA 3.0",
-    "art": "Shanel",
-    "desc": "A steelpan player on High Street in Trinidad and Tobago"
-   },
-   {
-    "f": "Presentacion_Musical_riba_Steelpan,_Open_Monumentendag_2025,_San_Nicolas_Aruba.jpg",
-    "w": 3000,
-    "h": 4000,
-    "lic": "CC BY 4.0",
-    "art": "Ginelly.Q",
-    "desc": "Presentacion Musical riba Steelpan, Open Monumentendag 2025, San Nicolas Aruba"
-   },
-   {
-    "f": "Steam-boiling_green_asparagus.jpg",
-    "w": 3284,
-    "h": 3864,
-    "lic": "CC0",
-    "art": "W.carter",
-    "desc": "Steam-boiling green asparagus (Asparagus officinalis) in a stainless steel pot in Tuntorp, Brastad, Lysekil Municipality, Sweden. By not submerging the whole as"
-   },
-   {
-    "f": "Steelpan_-_MIM_PHX_(2022-04-06_03.01.50_by_Terry_Ballard).jpg",
-    "w": 6960,
-    "h": 4640,
-    "lic": "CC BY 2.0",
-    "art": "Terry Ballard from Merrick, New York, USA",
-    "desc": "Steelpan - MIM PHX (2022-04-06 03.01.50 by Terry Ballard)"
-   },
-   {
-    "f": "Geëmailleerde_steelpan_met_giettuit_-_INDUS_V09422.JPG",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC0",
-    "art": "",
-    "desc": "Geëmailleerde steelpan met giettuit"
-   },
-   {
-    "f": "Geëmailleerde_steelpan_met_giettuit_-_INDUS_V08154.JPG",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC0",
-    "art": "",
-    "desc": "Geëmailleerde steelpan met giettuit"
-   },
-   {
-    "f": "Steelpan_performance_at_Osu_Summer_Festival.jpg",
-    "w": 1785,
-    "h": 1338,
-    "lic": "CC BY-SA 4.0",
-    "art": "KKPCW",
-    "desc": "名古屋市中区の大須商店街で毎年夏に行われる「大須夏まつり」で行われたスティールパンの演奏。"
-   },
-   {
-    "f": "Steelasophical_Gary_Trotman_Steelpan_soloist.jpg",
-    "w": 1099,
-    "h": 1099,
-    "lic": "CC BY-SA 4.0",
-    "art": "Steelasophical",
-    "desc": "we bring the Caribbean to you."
-   },
-   {
-    "f": "Arpad,steelpan,malibu.jpg",
-    "w": 560,
-    "h": 842,
-    "lic": "CC BY-SA 4.0",
-    "art": "ScribeWiki",
-    "desc": "Solo Steel Drummer Chris Arpad, pictured with steel pan in Malibu, CA."
-   }
-  ]
- },
- "r9dou-2": {
-  "q": "Doubles Trinidad",
-  "c": [
-   {
-    "f": "FOOD_Doubles_2.jpg",
-    "w": 4320,
-    "h": 3240,
-    "lic": "CC BY-SA 4.0",
-    "art": "Grueslayer",
-    "desc": "Doubles. Food court in a mall in Frederick Street, Port of Spain, Trinidad."
-   },
-   {
-    "f": "Wrapped_doubles_on_a_plate.jpg",
+    "f": "Rue_de_Bouchers_-_Brussels,_Belgium_-_panoramio.jpg",
     "w": 1137,
-    "h": 1056,
-    "lic": "CC0",
-    "art": "999real",
-    "desc": "wrapped doubles on a plate"
-   },
-   {
-    "f": "Debe_doubles_-_Trinidad_&_Tobago.jpg",
-    "w": 3354,
-    "h": 1887,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kalamazadkhan",
-    "desc": "The popular \"Debe Doubles\" strip is home to several vendors who sell doubles, saheena, biganie, pholourie and kachourie ... fried street foods of East Indian or"
-   },
-   {
-    "f": "Doubles_vendor_-_Trinidad_&_Tobago.jpg",
-    "w": 3539,
-    "h": 1991,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kalamazadkhan",
-    "desc": "Doubles vendors are found just about everywhere in Trinidad and Tobago. Doubles are the most popular street food in the country."
-   },
-   {
-    "f": "Doubles_vendor_-_Debe,_Trinidad_&_Tobago.jpg",
-    "w": 2959,
-    "h": 1664,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kalamazadkhan",
-    "desc": "The popular \"Debe Doubles\" strip is home to several vendors who sell doubles, saheena, biganie, pholourie and kachourie ... fried street foods of East Indian or"
-   },
-   {
-    "f": "Ali's_Doubles_-_Vistabella,_Trinidad_&Tobago.jpg",
-    "w": 4053,
-    "h": 2280,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kalamazadkhan",
-    "desc": "Ali's Doubles Vistabella - the headquarters of Ali's Doubles (Doye Ali) in San Fernando."
-   },
-   {
-    "f": "Ali's_Doubles_-_San_Fernando,_Trinidad_&_Tobago.jpg",
-    "w": 4125,
-    "h": 2375,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kalamazadkhan",
-    "desc": "Ali's Doubles in Vistabella, San Fernando, Proprietor is Doye Ali. Besides doubles they also sell aloo pies, roti etc."
-   },
-   {
-    "f": "Doubles_(Food)_2,_Trinidad_&_Tobago.jpg",
-    "w": 2272,
     "h": 1704,
     "lic": "CC BY-SA 3.0",
-    "art": "Kalamazadkhan",
-    "desc": "Doubles is a popular fast food in Trinidad"
+    "art": "Sergey Ashmarin",
+    "desc": "Rue de Bouchers / Brussels, Belgium"
    },
    {
-    "f": "Doubles_(Food),_Trinidad_&_Tobago.jpg",
-    "w": 2272,
-    "h": 1704,
-    "lic": "CC BY-SA 3.0",
-    "art": "Kalamazadkhan",
-    "desc": "Waiting to buy Doubles and Aloo pies"
-   },
+    "f": "Rue_des_Bouchers_(3488824244).jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY 2.0",
+    "art": "Leandro Neumann Ciuffo",
+    "desc": "Famosa rua de restaurantes em Bruxelas, onde a especialidade é lagosta e mexilhões."
+   }
+  ]
+ },
+ "r10pal-0": {
+  "q": "Vailima",
+  "c": [
    {
-    "f": "Doubles_Vendor,_Debe_Market,_Trinidad_and_Tobago.JPG",
-    "w": 2988,
-    "h": 2390,
-    "lic": "CC BY-SA 3.0",
-    "art": "Kalamazadkhan",
-    "desc": "Popular \"street foods\" include doubles, saheena, aloo pies, kuchorie, baiganie, pholourie ... These are cooked on the spot or made at home and then sold from ca"
-   },
-   {
-    "f": "Deen's_Doubles_-_Santa_Cruz,_Trinidad,_West_Indies.jpg",
-    "w": 4300,
-    "h": 2419,
+    "f": "Vailima_Botanical_Garden_Entrance.jpg",
+    "w": 3138,
+    "h": 3024,
     "lic": "CC BY-SA 4.0",
-    "art": "Kalamazadkhan",
-    "desc": "Deen's Doubles - the \"First Family\" in the history of this popular street food. The Deen family started their doubles business in Princes Town, Trinidad and Tob"
+    "art": "Tom Ackroyd",
+    "desc": "Vailima Botanical Garden entrance, Samoa"
    },
    {
-    "f": "Doubles_01.jpg",
+    "f": "Villa_Vailima,_Samoa.jpg",
+    "w": 5184,
+    "h": 2401,
+    "lic": "CC BY-SA 4.0",
+    "art": "Tom Ackroyd",
+    "desc": "Villa Vailima, Samoa"
+   },
+   {
+    "f": "Villa_Vailima,_Samoa_02.jpg",
+    "w": 5184,
+    "h": 2258,
+    "lic": "CC BY-SA 4.0",
+    "art": "Tom Ackroyd",
+    "desc": "Villa Vailima, Samoa"
+   },
+   {
+    "f": "Aglaia_samoensis,_Vailima_Botanical_Garden,_2026-10-14_06.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Tom Ackroyd",
+    "desc": "Aglaia samoensis, also known as Laga'ali, at Vailima Botanical Garden, Samoa."
+   },
+   {
+    "f": "Micromelum_minutum,_Vailima_Botanical_Garden,_2026-10-13_03.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Tom Ackroyd",
+    "desc": "Micromelum minutum, also known as talafalu, Vailima Botanical Garden, Samoa"
+   },
+   {
+    "f": "Aglaia_samoensis,_Vailima_Botanical_Garden,_2026-10-14_04.jpg",
+    "w": 3456,
+    "h": 5184,
+    "lic": "CC BY-SA 4.0",
+    "art": "Tom Ackroyd",
+    "desc": "Aglaia samoensis, also known as Laga'ali, at Vailima Botanical Garden, Samoa."
+   },
+   {
+    "f": "Cordyline_fruticosa,_CHOGM_Garden,_Vailima,_2026-10-14_05.jpg",
+    "w": 5184,
+    "h": 2960,
+    "lic": "CC BY-SA 4.0",
+    "art": "Tom Ackroyd",
+    "desc": "Cordyline fruticosa, also known as lau tī, also known as palm lily, at the CHOGM Garden, Vailima, Samoa"
+   },
+   {
+    "f": "Colubrina_asiatica,_Vailima_Botanical_Garden,_2026-10-14_04.jpg",
+    "w": 1856,
+    "h": 5184,
+    "lic": "CC BY-SA 4.0",
+    "art": "Tom Ackroyd",
+    "desc": "Colubrina asiatica, also known as Faso, Vailima Botanical Garden"
+   },
+   {
+    "f": "Samoa_endemic_orchid,_Vailima_Botanical_Garden_Nursery,_2026-10-14_04.jpg",
+    "w": 3456,
+    "h": 5184,
+    "lic": "CC BY-SA 4.0",
+    "art": "Tom Ackroyd",
+    "desc": "Samoa endemic orchid, Vailima Botanical Garden Nursery, Samoa"
+   },
+   {
+    "f": "Aglaia_samoensis,_Vailima_Botanical_Garden,_2026-10-14_03.jpg",
+    "w": 2128,
+    "h": 5184,
+    "lic": "CC BY-SA 4.0",
+    "art": "Tom Ackroyd",
+    "desc": "Aglaia samoensis, also known as Laga'ali, at Vailima Botanical Garden, Samoa."
+   },
+   {
+    "f": "Aglaia_samoensis,_Vailima_Botanical_Garden,_2026-10-14_05.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Tom Ackroyd",
+    "desc": "Aglaia samoensis, also known as Laga'ali, at Vailima Botanical Garden, Samoa."
+   },
+   {
+    "f": "Vailima_Botanical_Garden_drive_entrance.jpg",
+    "w": 2817,
+    "h": 2936,
+    "lic": "CC BY-SA 4.0",
+    "art": "Tom Ackroyd",
+    "desc": "Vailima Botanical Garden drive entrance, Samoa"
+   }
+  ]
+ },
+ "r10pal-1": {
+  "q": "Samoa taro",
+  "c": [
+   {
+    "f": "WOHLTMANN(1904)_p114_Taro-Feld_bei_Apia.jpg",
+    "w": 997,
+    "h": 781,
+    "lic": "Public domain",
+    "art": "WOHLTMANN, Ferdinand (1857-1919)",
+    "desc": "Taro-Feld bei Apia, Samoa"
+   },
+   {
+    "f": "Pig_on_the_Samoan_Umu.jpg",
+    "w": 2406,
+    "h": 1656,
+    "lic": "CC BY 2.0",
+    "art": "Neil",
+    "desc": "Pig on the umu. Umu is the Samoan oven which is a fire with lava rocks, and food is put on to it to cook it. The food is then covered with banana leaves and it "
+   },
+   {
+    "f": "Agricultural_Research_And_The_Rural_Views_In_Agriuculture_Of_Western_Samoa(1)_=_西サモアの農業研究と農業の風景（１）_(36554883592).jpg",
+    "w": 4416,
+    "h": 3072,
+    "lic": "CC BY 2.0",
+    "art": "JIRCAS Library from Tsukuba, Japan",
+    "desc": "JIRCAS Photo Archive &lt;a href=\"https://www.jircas.go.jp/ja/database/photoarchive\" rel=\"nofollow\"&gt;www.jircas.go.jp/ja/database/photoarchive&lt;/a&gt; Author"
+   },
+   {
+    "f": "Pago_Pago_-_Breadfruit_and_Taro.jpg",
+    "w": 2428,
+    "h": 2166,
+    "lic": "CC BY-SA 4.0",
+    "art": "P. Hughes",
+    "desc": "Breadfruit and Taro, Marketplace, Pago Pago, American Samoa"
+   }
+  ]
+ },
+ "r10pal-2": {
+  "q": "Palusami",
+  "c": [
+   {
+    "f": "Laulau.jpg",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC BY 2.0",
+    "art": "Neeta Lind",
+    "desc": "Lau Lau with fried rice, bean sprouts and dark green salad"
+   },
+   {
+    "f": "Hawaiian-dishes-01.jpg",
     "w": 3648,
     "h": 2736,
     "lic": "CC BY 2.0",
-    "art": "Gary Soup",
-    "desc": "Doubles, a Trinidad sandwich"
-   }
-  ]
- },
- "r9kab-0": {
-  "q": "Bamiyan valley",
-  "c": []
- },
- "r9kab-1": {
-  "q": "Kabuli palaw",
-  "c": []
- },
- "r9kab-2": {
-  "q": "Kabul",
-  "c": [
-   {
-    "f": "8-Subh.jpg",
-    "w": 1839,
-    "h": 2471,
-    "lic": "CC BY-SA 3.0",
-    "art": "Ahmed-Najib-Biabani-Ibrahimkhel",
-    "desc": "4 Taraf is the Afghan Newspaper from Kabul"
+    "art": "takaokun",
+    "desc": "Some Hawaiian dishes. From top left, clockwise: tripe stew, rice, opihi poke, laulau, squid luau, pipikaula shortribs, kalua pig, and poi in the center."
    },
    {
-    "f": "Abadee.jpg",
-    "w": 2056,
-    "h": 3137,
-    "lic": "CC BY-SA 3.0",
-    "art": "Ahmed-Najib-Biabani-Ibrahimkhel",
-    "desc": "Abadee is the Afghan Newspaper from Kabul"
-   },
-   {
-    "f": "Afghan_National_Police_officer_Sahab_Shak,_right,_inspects_a_vehicle_for_drugs,_weapons_and_other_illegal_materials_at_a_routine_checkpoint_in_northern_Kabul,_Afghanistan,_as_coalition_advisers_with_Task_Force_120401-N-VN372-003.jpg",
-    "w": 1500,
-    "h": 2100,
-    "lic": "Public domain",
-    "art": "MC1 Chris Fahey",
-    "desc": "Afghan National Police officer Sahab Shak, right, inspects a vehicle for drugs, weapons and other illegal materials at a routine checkpoint in northern Kabul, A"
-   },
-   {
-    "f": "Afghan_National_Civil_Orcer_Police_get_new_uniforms_(4856630055).jpg",
-    "w": 2144,
-    "h": 1424,
-    "lic": "CC BY-SA 2.0",
-    "art": "NATO Training Mission-Afghanistan",
-    "desc": "KABUL, Afghanistan -- Two members of the Afghan National Civil Order Police 2nd Kandak 1st Brigade discuss the new uniform they were issued Aug. 3, 2010. The br"
-   },
-   {
-    "f": "ANCOP_issued_new_uniforms_(4857248182).jpg",
-    "w": 1424,
-    "h": 2144,
-    "lic": "CC BY-SA 2.0",
-    "art": "NATO Training Mission-Afghanistan",
-    "desc": "KABUL, Afghanistan -- The Afghan National Civil Order Police Sergeant Major and the commander of ANCOP 2nd Kandak, 1st Brigade, inspect the new ANCOP uniform Au"
-   },
-   {
-    "f": "Afghan_National_Civil_Orcer_Police_get_new_uniforms_(4856629025).jpg",
-    "w": 2144,
-    "h": 1424,
-    "lic": "CC BY-SA 2.0",
-    "art": "NATO Training Mission-Afghanistan",
-    "desc": "KABUL, Afghanistan -- A member of the Afghan National Civil Order Police assists a friend with attaching patches to the new ANCOP uniform Aug. 3, 2010. The new "
-   },
-   {
-    "f": "Afghan_National_Civil_Orcer_Police_get_new_uniforms_(4856629387).jpg",
-    "w": 2144,
-    "h": 1424,
-    "lic": "CC BY-SA 2.0",
-    "art": "NATO Training Mission-Afghanistan",
-    "desc": "KABUL, Afghanistan -- A member of the Afghan National Civil Order Police attaches nametapes to a new uniform Aug. 3, 2010. The 2nd Kandak, 1st Brigade is the fi"
-   },
-   {
-    "f": "Afghan_National_Police_officers_in_training_(4535247322).jpg",
-    "w": 2400,
-    "h": 1594,
-    "lic": "CC BY-SA 2.0",
-    "art": "NATO Training Mission-Afghanistan",
-    "desc": "Kabul - Afghan National Police cadets run through the an obstacle course at the Afghan National Police Academy, Kabul, April 19, 2010. Traditional ANPA training"
-   },
-   {
-    "f": "Afghan_National_Civil_Order_Police_prepare_for_operations_in_Afghanistan._(4530205145).jpg",
-    "w": 1000,
-    "h": 664,
-    "lic": "Public domain",
-    "art": "NATO Training Mission-Afghanistan",
-    "desc": "Kabul - Col. Kuhda yar Toutatakhil, Afghan National Civil Order Police finance officer, briefs another ANCOP officer on special incentive pay and benefits in Ka"
-   },
-   {
-    "f": "Afghan_locals_stand_near_shops_in_a_bazaar_in_Kabul,_Afghanistan,_March_11,_2009._(U.S._Army_photo_by_Staff_Sgt._James_Fidel_-_Released)_090311-A-AZ411-078.jpg",
-    "w": 4288,
-    "h": 2848,
-    "lic": "Public domain",
-    "art": "Courtesy Photo",
-    "desc": "Afghan locals stand near shops in a bazaar in Kabul, Afghanistan, March 11, 2009. (U.S. Army photo by Staff Sgt. James Fidel / Released)."
-   },
-   {
-    "f": "Afghan_Youth_Get_Their_Kicks_From_Indiana_Soldier_DVIDS276973.jpg",
-    "w": 3872,
-    "h": 2592,
-    "lic": "Public domain",
-    "art": "Capt. Christopher Neeley",
-    "desc": "First Lt. Andy Mapes of Auburn, Ind., 38th Infantry Division, Indiana National Guard, and Musafer, Director of the Hoot Khel Youths Confederate of Kabul, Afghan"
-   },
-   {
-    "f": "Afghan_police_and_US_Soldiers_partner_to_provide_aid_to_flood_victims_DVIDS322627.jpg",
-    "w": 2144,
-    "h": 1424,
-    "lic": "Public domain",
-    "art": "Capt. Anthony Deiss",
-    "desc": "One-hundred fifty families of the Dasht Barchi village receive shelters and food supplies during a humanitarian aid drop, Sept. 23, in Kabul, Afghanistan, from "
-   }
-  ]
- },
- "r9kho-0": {
-  "q": "Khor Virap Ararat",
-  "c": [
-   {
-    "f": "Monasterio_Khor_Virap,_Armenia,_2016-10-01,_DD_25.jpg",
-    "w": 8525,
-    "h": 4360,
+    "f": "Luaulau.png",
+    "w": 1536,
+    "h": 1059,
     "lic": "CC BY-SA 4.0",
-    "art": "Diego Delso",
-    "desc": "View of Khor Virap, an Armenian monastery and one of the most visited pilgrimage sites in Armenia located in the Ararat plain with Mount Ararat in the backgroun"
+    "art": "Chedlund808",
+    "desc": "luau and laulau"
    },
    {
-    "f": "Khor_Virap_Monastery_and_Mount_Ararat,_Armenia.jpg",
-    "w": 3504,
+    "f": "Laulau_unwrapped_with_coconut_cream_and_onions.jpg",
+    "w": 2029,
+    "h": 1231,
+    "lic": "CC BY-SA 4.0",
+    "art": "Chedlund808",
+    "desc": "unwrapped laulau"
+   },
+   {
+    "f": "Lau_lau.jpg",
+    "w": 2825,
+    "h": 2201,
+    "lic": "CC BY 2.0",
+    "art": "arnold | inuyaki",
+    "desc": "Lau lau, a traditional hawaiian dish."
+   },
+   {
+    "f": "Pig_on_the_Samoan_Umu.jpg",
+    "w": 2406,
+    "h": 1656,
+    "lic": "CC BY 2.0",
+    "art": "Neil",
+    "desc": "Pig on the umu. Umu is the Samoan oven which is a fire with lava rocks, and food is put on to it to cook it. The food is then covered with banana leaves and it "
+   }
+  ]
+ },
+ "r10pel-0": {
+  "q": "Lake Baikal winter",
+  "c": [
+   {
+    "f": "Lake_Baikal_in_winter.jpg",
+    "w": 7360,
+    "h": 4912,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sergey Pesterev",
+    "desc": "Frozen lake Baikal near Olkhon island."
+   },
+   {
+    "f": "Baikal_ice_on_sunset.jpg",
+    "w": 11447,
+    "h": 4711,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sergey Pesterev",
+    "desc": "Lake Baikal in winter. Ice ridges near Olkhon island in Pribaikalsky National Park."
+   },
+   {
+    "f": "Panorama_of_lake_Baikal.jpg",
+    "w": 15145,
+    "h": 6445,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sergey Pesterev",
+    "desc": "The first ice on Lake Baikal, seen from Olkhon Island. The area shown is the deepest part of the lake at more than 1600 meters."
+   },
+   {
+    "f": "Russia,_Irkutsk,_Lake_Baikal_2023_-_SS.jpg",
+    "w": 1172,
+    "h": 1758,
+    "lic": "CC BY-SA 4.0",
+    "art": "Svetlana Sibiryakova",
+    "desc": "Lake Baikal in Irkutsk, Russia"
+   },
+   {
+    "f": "Frozen_Lake_Baikal_in_the_Middle_of_a_Siberian_Winter_(CIRA_2024-01-29).png",
+    "w": 1920,
+    "h": 1080,
+    "lic": "Public domain",
+    "art": "JPSS imagery: CSU/CIRA &amp; NOAA/NESDIS",
+    "desc": "Frozen Lake Baikal in the Middle of a Siberian Winter"
+   },
+   {
+    "f": "Frozen_Lake_Baikal_in_the_Middle_of_a_Siberian_Winter_(CIRA_2024-01-29_-_labels).gif",
+    "w": 1920,
+    "h": 1080,
+    "lic": "Public domain",
+    "art": "JPSS imagery: CSU/CIRA &amp; NOAA/NESDIS",
+    "desc": "Frozen Lake Baikal in the Middle of a Siberian Winter"
+   },
+   {
+    "f": "Frozen_Lake_Baikal_in_the_Middle_of_a_Siberian_Winter_(CIRA_2024-01-29_-_nolabels).gif",
+    "w": 1920,
+    "h": 1080,
+    "lic": "Public domain",
+    "art": "JPSS imagery: CSU/CIRA &amp; NOAA/NESDIS",
+    "desc": "Frozen Lake Baikal in the Middle of a Siberian Winter"
+   },
+   {
+    "f": "FMIB_46534_Lake_Baikal_in_Winter.jpeg",
+    "w": 1306,
+    "h": 939,
+    "lic": "Public domain",
+    "art": "Raymond L. Newcomb",
+    "desc": "Lake Baikal in Winter Subject: Lakes--Russia, Baikal, Lake (Russia) Geographic Subject: Russia--Lake Baikal Tag: Limnology"
+   },
+   {
+    "f": "Lake_Baikal_frozen_surface_in_winter.jpg",
+    "w": 2500,
+    "h": 1669,
+    "lic": "CC BY 4.0",
+    "art": "TomZelinsky",
+    "desc": "Frozen surface of Lake Baikal covered with snow and ice during winter. The photo was taken in February during a winter expedition. Documented as part of a perso"
+   },
+   {
+    "f": "Ice_Melting_on_Lake_Baikal_-_NASA_Earth_Observatory.jpg",
+    "w": 720,
+    "h": 720,
+    "lic": "CC BY 2.0",
+    "art": "NASA's Earth Observatory",
+    "desc": "To download the full resolution and other files go to: earthobservatory.nasa.gov/IOTD/view.php?id=77871&amp;src=... For several months each year, Russia’s Lake "
+   },
+   {
+    "f": "Siberia,_Ice_Yachting_on_Lake_Baikal_(NBY_444231).jpg",
+    "w": 3600,
     "h": 2334,
+    "lic": "Public domain",
+    "art": "Unknown authorUnknown author",
+    "desc": "Siberia, Ice Yachting on Lake Baikal"
+   },
+   {
+    "f": "Ogoy_island_in_winter.jpg",
+    "w": 7238,
+    "h": 4831,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sergey Pesterev",
+    "desc": "Ogoy Island in winter, Lake Baikal, Pribaikalsky National Park, Russia."
+   }
+  ]
+ },
+ "r10pel-1": {
+  "q": "Trans-Siberian railway",
+  "c": [
+   {
+    "f": "The_iron_bridge_on_stone_pillars._Ural._Trans-Siberian_Railroad.jpg",
+    "w": 1024,
+    "h": 875,
+    "lic": "Public domain",
+    "art": "Sergei Prokudin-Gorskii",
+    "desc": "Metal Truss Railroad Bridge (Kama River, near Perm city). Early color photograph from Russia, created by Sergei Mikhailovich Prokudin-Gorskii as part of his wor"
+   },
+   {
+    "f": "Furniture_of_the_Trans-Mongolian_Railway_dining_car.jpg",
+    "w": 2138,
+    "h": 1413,
+    "lic": "CC BY 4.0",
+    "art": "Pierre André Leclercq",
+    "desc": "Furniture of the Trans-Mongolian Railway dining car Ulaanbaatar Railway"
+   },
+   {
+    "f": "Trans-Siberian_Railway_(Fabergé_egg).jpg",
+    "w": 5216,
+    "h": 2934,
+    "lic": "Public domain",
+    "art": "Maxim Sinelshchikov",
+    "desc": "Gift of Emperator Nicholas II to Empress Alexandra Feodorovna for Easter of 1900. St. Petersburger 1900. House of Faberge. Gold, platinum, silver, \"rose\" cut di"
+   },
+   {
+    "f": "Trans_Siberian_railway_Tajshet.jpg",
+    "w": 1784,
+    "h": 1208,
+    "lic": "Public domain",
+    "art": "Brams, scannet photo.",
+    "desc": "Tajshet at the Trans-Siberian railway."
+   },
+   {
+    "f": "Trans-Siberian_Railway_(Faberge_egg)_01_by_shakko.jpg",
+    "w": 3072,
+    "h": 2304,
     "lic": "CC BY-SA 3.0",
-    "art": "Andrew Behesnilian (MrAndrew47)",
-    "desc": "Khor Virap monastery in Armenia with Mount Ararat in the Background. Taken with a Canon 30D and Canon 100mm f/2.8 USM lens."
+    "art": "shakko",
+    "desc": "Транссибирская магистраль, яйцо Фаберже"
    },
    {
-    "f": "Mount_Ararat_and_the_Araratian_plain_(cropped).jpg",
-    "w": 6060,
-    "h": 2041,
+    "f": "Trans-Siberian_Railway_(Faberge_egg)_02_by_shakko.jpg",
+    "w": 1714,
+    "h": 1427,
+    "lic": "CC BY-SA 3.0",
+    "art": "shakko",
+    "desc": "Транссибирская магистраль, яйцо Фаберже"
+   },
+   {
+    "f": "Russia_stamp_Trans_Siberian_Railway_2002_12r.jpg",
+    "w": 1122,
+    "h": 894,
+    "lic": "Public domain",
+    "art": "Processed by Andrei Sdobnikov",
+    "desc": "Stamps of Russia. The 100th anniversary of the MainTrans-Siberian railway (1937-2000), 2002"
+   },
+   {
+    "f": "A_Larger_Trans-Siberian_Rail_Station.jpg",
+    "w": 4368,
+    "h": 2912,
+    "lic": "CC BY 2.0",
+    "art": "miketnorton",
+    "desc": "Tran-Siberian Rail Station"
+   },
+   {
+    "f": "WW2_USSR_Express_train-ticket_used_by_Jews_travelling_on_the_Trans-Siberian_Railway.jpg",
+    "w": 2069,
+    "h": 1417,
+    "lic": "Public domain",
+    "art": "Huddyhuddy",
+    "desc": "WW2 USSR Express train-ticket used by Jews travelling on the Trans-Siberian Railway."
+   },
+   {
+    "f": "Faberge_egg_1900_train_transsib.jpg",
+    "w": 3264,
+    "h": 1536,
     "lic": "CC BY-SA 4.0",
-    "art": "Սէրուժ Ուրիշեան (Serouj Ourishian)",
-    "desc": "Ağrı Dağı on the center left can be seen the historic Khor Virap monastery. (Stitched from two images.)"
+    "art": "Sergey Korneev",
+    "desc": "Транссибирская магистраль (яйцо Фаберже)"
    },
    {
-    "f": "2014_Prowincja_Ararat,_Chor_Wirap_(12).jpg",
-    "w": 3924,
-    "h": 2921,
+    "f": "Trans-Siberian_Railway_route.png",
+    "w": 1200,
+    "h": 647,
+    "lic": "CC BY-SA 3.0",
+    "art": "Russia_edcp_location_map.svg: Uwe Dedering derivative work: ויקיג'אנקי",
+    "desc": "Trans-Siberian Railway route"
+   },
+   {
+    "f": "ТЭП10-186_спереди.jpg",
+    "w": 2048,
+    "h": 3072,
     "lic": "CC BY-SA 4.0",
-    "art": "Marcin Konsek",
-    "desc": "This is a photo of a monument in Armenia identified by the ID"
+    "art": "Peter Kersten",
+    "desc": "Diesel locomotive TEP10-186. Transsiberian railway"
+   }
+  ]
+ },
+ "r10pel-2": {
+  "q": "Pelmeni",
+  "c": [
+   {
+    "f": "Pelmeni_Russian.jpg",
+    "w": 2592,
+    "h": 1760,
+    "lic": "CC BY 2.0",
+    "art": "Eugene Kim @ Flickr",
+    "desc": "Пельмени"
    },
    {
-    "f": "Mount_Ararat_and_Khor_Virap,_Ararat_Plain,_Armenia.jpg",
-    "w": 4577,
-    "h": 3264,
-    "lic": "CC BY 4.0",
-    "art": "Vyacheslav Argenberg",
-    "desc": "Mount Ararat and Khor Virap. Ararat Plain, Armenia."
-   },
-   {
-    "f": "Khor_Virap_Monastery_2,_Ararat_Plain,_Armenia.jpg",
-    "w": 4450,
-    "h": 3264,
-    "lic": "CC BY 4.0",
-    "art": "Vyacheslav Argenberg",
-    "desc": "Khor Virap Armenian monastery. Ararat Plain, Armenia."
-   },
-   {
-    "f": "Khor_Virap_Monastery,_Ararat_Plain,_Armenia.jpg",
+    "f": "Russian_Pelmeni_(Dumplings),_Rostov-on-Don,_Russia.jpg",
     "w": 4912,
     "h": 3264,
     "lic": "CC BY 4.0",
     "art": "Vyacheslav Argenberg",
-    "desc": "Khor Virap Armenian monastery. Ararat Plain, Armenia."
+    "desc": "Russian-American-Israeli mix in one composition. Pelmeni belong to the family of dumplings. The Russian Ural region seems to be the origin place of the pelmeni."
    },
    {
-    "f": "Monasterio_Khor_Virap,_Armenia,_2016-10-01,_DD_26.jpg",
-    "w": 8416,
-    "h": 3562,
-    "lic": "CC BY-SA 4.0",
-    "art": "Diego Delso",
-    "desc": "Khor Virap Monastery EN view, Armenia, with Mount Ararat and Little Ararat in the background, taken from street S-2-45"
+    "f": "Moscow,_Vkusvill_chicken_pelmeni_Feb.2025.jpg",
+    "w": 3032,
+    "h": 4042,
+    "lic": "Public domain",
+    "art": "Retired electrician",
+    "desc": "Chicken pelmeni, Vkusvill private label (420R or 4.5EUR per 800g - somewhat above the market average)"
    },
    {
-    "f": "Monasterio_Khor_Virap,_Armenia,_2016-10-01,_DD_07.jpg",
-    "w": 7698,
-    "h": 4619,
+    "f": "Pelmeni_at_White_Nights,_Beijing_(20201023131607).jpg",
+    "w": 4032,
+    "h": 2688,
     "lic": "CC BY-SA 4.0",
-    "art": "Diego Delso",
-    "desc": "Khor Virap Monastery, Armenia"
+    "art": "N509FZ",
+    "desc": "Russian-style dumplings for CNY25, dipped in cream (but not sour at all)."
    },
    {
-    "f": "2014_Prowincja_Ararat,_Chor_Wirap_(07).jpg",
-    "w": 2912,
-    "h": 4368,
-    "lic": "CC BY-SA 4.0",
-    "art": "Marcin Konsek",
-    "desc": "This is a photo of a monument in Armenia identified by the ID"
+    "f": "Pelmeni.jpg",
+    "w": 1722,
+    "h": 1497,
+    "lic": "CC BY-SA 3.0",
+    "art": "Bernd Hutschenreuther",
+    "desc": "Pelmeni"
    },
    {
-    "f": "2014_Prowincja_Ararat,_Chor_Wirap_(04).jpg",
-    "w": 2515,
-    "h": 3861,
+    "f": "Пельмени_жареные.jpg",
+    "w": 4114,
+    "h": 2904,
     "lic": "CC BY-SA 4.0",
-    "art": "Marcin Konsek",
-    "desc": "This is a photo of a monument in Armenia identified by the ID"
+    "art": "Pannet",
+    "desc": "Пельмени жареные"
    },
    {
-    "f": "2014_Prowincja_Ararat,_Chor_Wirap_(14).jpg",
-    "w": 2418,
-    "h": 4489,
+    "f": "Siberian_Pelmeni.png",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC0",
+    "art": "Funknendai",
+    "desc": "Siberian Pelmeni served at Moscow on the Hill in Minnesota, USA."
+   },
+   {
+    "f": "Pelmeni,_Novosibirsk_02.jpg",
+    "w": 4040,
+    "h": 3030,
     "lic": "CC BY-SA 4.0",
-    "art": "Marcin Konsek",
-    "desc": "This is a photo of a monument in Armenia identified by the ID"
+    "art": "К.Артём.1",
+    "desc": "Pelmeni in Novosibirsk."
+   },
+   {
+    "f": "Pelmeni,_Novosibirsk_05.jpg",
+    "w": 4023,
+    "h": 3017,
+    "lic": "CC BY-SA 4.0",
+    "art": "К.Артём.1",
+    "desc": "Pelmeni in Novosibirsk."
+   },
+   {
+    "f": "Pelmeni,_Novosibirsk_03.jpg",
+    "w": 3537,
+    "h": 2604,
+    "lic": "CC BY-SA 4.0",
+    "art": "К.Артём.1",
+    "desc": "Pelmeni in Novosibirsk."
+   },
+   {
+    "f": "Pelmeni,_Novosibirsk_07.jpg",
+    "w": 3947,
+    "h": 2895,
+    "lic": "CC BY-SA 4.0",
+    "art": "К.Артём.1",
+    "desc": "Pelmeni in Novosibirsk."
+   },
+   {
+    "f": "Pelmeni,_Novosibirsk_04.jpg",
+    "w": 4096,
+    "h": 3021,
+    "lic": "CC BY-SA 4.0",
+    "art": "К.Артём.1",
+    "desc": "Pelmeni in Novosibirsk."
    }
   ]
  },
- "r9kho-1": {
-  "q": "Lake Sevan Sevanavank",
-  "c": []
- },
- "r9kho-2": {
-  "q": "Khorovats",
+ "r10pep-0": {
+  "q": "Alfombras Antigua Guatemala",
   "c": [
    {
-    "f": "Khorovats_in_the_making.jpg",
-    "w": 3024,
-    "h": 4032,
+    "f": "Antigua_Guatemala_Alfombras_Viernes_Santo_1981_06.jpg",
+    "w": 4018,
+    "h": 5928,
     "lic": "CC BY-SA 4.0",
-    "art": "Narek Avetisyan /Narek75/",
-    "desc": "Khorovats"
+    "art": "Infrogmation",
+    "desc": "Holy Week in Antigua Guatemala. Street carpets of colored sawdust, flowers, and pine-needles. This one photographed Good Friday 1981. Rich man's carpet of fresh"
    },
    {
-    "f": "Khorovats_in_Sevan.jpg",
-    "w": 2048,
-    "h": 1367,
-    "lic": "CC BY-SA 2.0",
-    "art": "2colored",
-    "desc": "Traditional Armenian barbecue Khorovats being grilled in Sevan."
+    "f": "Antigua_Guatemala_Alfombras_Viernes_Santo_1981_08.jpg",
+    "w": 3997,
+    "h": 5933,
+    "lic": "CC BY-SA 4.0",
+    "art": "Infrogmation",
+    "desc": "Holy Week in Antigua Guatemala. Street carpets of colored sawdust, flowers, and pine-needles. This one photographed Good Friday 1981. This one made of pine need"
    },
    {
-    "f": "Armenian_Cool_Ass_Khorovats.JPG",
+    "f": "Antigua_Guatemala_Alfombras_Viernes_Santo_1981_02.jpg",
+    "w": 4019,
+    "h": 5942,
+    "lic": "CC BY-SA 4.0",
+    "art": "Infrogmation",
+    "desc": "Holy Week in Antigua Guatemala. Street carpets of colored sawdust, flowers, and pine-needles. This one photographed Good Friday 1981."
+   },
+   {
+    "f": "Antigua_Guatemala_Alfombras_Viernes_Santo_1981_01.jpg",
+    "w": 3972,
+    "h": 5899,
+    "lic": "CC BY-SA 4.0",
+    "art": "Infrogmation",
+    "desc": "Holy Week in Antigua Guatemala. Street carpets of colored sawdust, flowers, and pine-needles. This one photographed Good Friday 1981."
+   },
+   {
+    "f": "Antigua_Guatemala_Alfombras_Viernes_Santo_1981_11.jpg",
+    "w": 5974,
+    "h": 4145,
+    "lic": "CC BY-SA 4.0",
+    "art": "Infrogmation",
+    "desc": "Holy Week in Antigua Guatemala. Street carpets of colored sawdust, flowers, and pine-needles. This one photographed Good Friday 1981."
+   },
+   {
+    "f": "Semana_Santa_en_Antigua_Guatemala_1981_-_Alfombras_15.jpg",
+    "w": 4019,
+    "h": 5915,
+    "lic": "CC BY-SA 4.0",
+    "art": "Infrogmation",
+    "desc": "Holy Week in Antigua Guatemala, 1981. Carpets of colored sawdust, flowers, and pine-needles, made early in the morning for processions to walk through later in "
+   },
+   {
+    "f": "Antigua_Guatemala_Alfombras_Viernes_Santo_1981_04.jpg",
+    "w": 5942,
+    "h": 4162,
+    "lic": "CC BY-SA 4.0",
+    "art": "Infrogmation",
+    "desc": "Holy Week in Antigua Guatemala. Street carpets of colored sawdust, flowers, and pine-needles. This one photographed Good Friday 1981."
+   },
+   {
+    "f": "Antigua_Guatemala_Alfombras_Viernes_Santo_1981_05.jpg",
+    "w": 3997,
+    "h": 5901,
+    "lic": "CC BY-SA 4.0",
+    "art": "Infrogmation",
+    "desc": "Holy Week in Antigua Guatemala. Street carpets of colored sawdust, flowers, and pine-needles. This one photographed Good Friday 1981."
+   },
+   {
+    "f": "Antigua_Guatemala_Alfombras_Viernes_Santo_1981_09.jpg",
+    "w": 5940,
+    "h": 4160,
+    "lic": "CC BY-SA 4.0",
+    "art": "Infrogmation",
+    "desc": "Holy Week in Antigua Guatemala. Street carpets of colored sawdust, flowers, and pine-needles. This one photographed Good Friday 1981. Rich man's alfombra of fre"
+   },
+   {
+    "f": "Antigua_Guatemala_Alfombras_Viernes_Santo_1981_07.jpg",
+    "w": 4121,
+    "h": 5928,
+    "lic": "CC BY-SA 4.0",
+    "art": "Infrogmation",
+    "desc": "Holy Week in Antigua Guatemala. Street carpets of colored sawdust, flowers, and pine-needles. This one photographed Good Friday 1981."
+   },
+   {
+    "f": "Antigua_Guatemala_Alfombras_Viernes_Santo_1981_10.jpg",
+    "w": 5906,
+    "h": 4158,
+    "lic": "CC BY-SA 4.0",
+    "art": "Infrogmation",
+    "desc": "Holy Week in Antigua Guatemala. Street carpets of colored sawdust, flowers, and pine-needles. This one photographed Good Friday 1981. Modest alfombra mostly pin"
+   },
+   {
+    "f": "Antigua_Guatemala_Alfombras_Viernes_Santo_1981_03.jpg",
+    "w": 5873,
+    "h": 4102,
+    "lic": "CC BY-SA 4.0",
+    "art": "Infrogmation",
+    "desc": "Holy Week in Antigua Guatemala. Street carpets of colored sawdust, flowers, and pine-needles. This one photographed Good Friday 1981. Drunken man walking on sid"
+   }
+  ]
+ },
+ "r10pep-1": {
+  "q": "Volcan de Fuego",
+  "c": [
+   {
+    "f": "View_from_Volcano_Pacaya,_Guatemala.jpg",
+    "w": 4882,
+    "h": 2746,
+    "lic": "CC BY-SA 4.0",
+    "art": "Christopher Crouzet",
+    "desc": "For the easy hike it requires, Volcano Pacaya, Guatemala, offers more than a rewarding view over volcanoes Fuego, Acatenango and Agua. This photo was taken from"
+   },
+   {
+    "f": "Volcán_de_Fuego_and_Acatenango.jpg",
     "w": 1600,
     "h": 1200,
     "lic": "CC BY-SA 4.0",
-    "art": "Narek75",
-    "desc": "Armenian Khorovats (barbecue)."
+    "art": "Scottydude",
+    "desc": "Photo of Volcán de Fuego (left) and Volcán de Agua (right). Volcán Acatenango lies hidden behind the Volcán de Agua."
    },
    {
-    "f": "Barbecue_Armenian.jpg",
-    "w": 1600,
-    "h": 679,
+    "f": "130303_volcan_de_fuego_luis_figueroa.JPG",
+    "w": 2816,
+    "h": 2112,
     "lic": "CC BY-SA 3.0",
-    "art": "Violettarmenia",
-    "desc": "Armenian best barbecue"
+    "art": "Luisfi",
+    "desc": "Fuego volcano, Guatemala"
    },
    {
-    "f": "Khorovats_in_Gyumri.jpg",
-    "w": 1880,
-    "h": 2248,
+    "f": "Volcan_de_Fuego_y_Acatenango.jpg",
+    "w": 1024,
+    "h": 585,
+    "lic": "CC BY 2.0",
+    "art": "Javier Ruata",
+    "desc": "Volcan de Fuego (left) and Acatenango (right) in Guatemala. Picture taken from the highway."
+   },
+   {
+    "f": "Volcan_de_Fuego_in_Guatemala_-_Eruption_at_night.jpg",
+    "w": 2899,
+    "h": 2901,
+    "lic": "CC BY-SA 3.0",
+    "art": "Kieran Wood (University of Bristol) (https://imaggeo.egu.eu/user/drkieranwood/)",
+    "desc": "The regular night time show of activity from Volcán de Fuego in Guatemala. Credit: Kieran Wood (distributed via imaggeo.egu.eu)."
+   },
+   {
+    "f": "Volcan_de_fuego_aug_8th_2007.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "Public domain",
+    "art": "Lcpons",
+    "desc": "Volcán de Fuego, Guatemala. Erupcion 8 aug07"
+   },
+   {
+    "f": "In_Antigua_Guatemala-Volcan_de_Fuego_(6849909334).jpg",
+    "w": 2121,
+    "h": 1414,
+    "lic": "CC BY-SA 2.0",
+    "art": "Murray Foubister",
+    "desc": "in Antigua Guatemala-Volcan de Fuego"
+   },
+   {
+    "f": "2007_Volcan_de_Fuego.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 3.0",
+    "art": "Simon Burchell",
+    "desc": "Fuego volcano, from the Pacific coastal plain of Guatemala."
+   },
+   {
+    "f": "Volcán_de_Fuego_2009-11-28.jpg",
+    "w": 2304,
+    "h": 1536,
+    "lic": "CC BY 2.0",
+    "art": "Librex",
+    "desc": "Active Volcan Fuego as seen from Antigua, Guatemala"
+   },
+   {
+    "f": "Volcan_Fuego,_Agua_y_Acatenango_desde_Pacaya_-_panoramio.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 3.0",
+    "art": "ogwen",
+    "desc": "Volcán Fuego, Acatenango y volcán de Agua, desde Pacaya"
+   },
+   {
+    "f": "091119_volcan_de_fuego.JPG",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC BY-SA 3.0",
+    "art": "Luisfi",
+    "desc": "Fuego volcano with fumes, to the right: Acatenango volcano, Guatemala"
+   },
+   {
+    "f": "Volcán_de_Fuego,_Guatemala_by_Planet_Labs.jpg",
+    "w": 6476,
+    "h": 4857,
     "lic": "CC BY-SA 4.0",
-    "art": "Armineaghayan",
-    "desc": "Khorovats in Gyumri"
+    "art": "Planet Labs, Inc.",
+    "desc": "Volcán de Fuego, Guatemala January 25, 2017 Volcán de Fuego—an active stratovolcano of Central America—issues an ashy plume that looms over the surrounding town"
+   }
+  ]
+ },
+ "r10pep-2": {
+  "q": "Pepian Guatemala",
+  "c": [
+   {
+    "f": "Mbappe_Messi_Neymar.jpg",
+    "w": 3204,
+    "h": 2700,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bigmatbasket",
+    "desc": "Kylian Mbappé, Lionel Messi et Neymar au retour des vestiaires pour commencer le deuxième mi-temps du match contre l'Olympique de Marseille, le 24 octobre 2021 "
    },
    {
-    "f": "Khorovats_on_the_table.jpg",
+    "f": "Pepián_Guatemala.jpg",
+    "w": 3872,
+    "h": 2592,
+    "lic": "CC BY 2.0",
+    "art": "Josué Goge from Guatemala",
+    "desc": "Olla de pepián, aún en el fuego, pero ya listo para ser servido"
+   },
+   {
+    "f": "Cocinando_El_Pepian.jpg",
+    "w": 2896,
+    "h": 1944,
+    "lic": "CC BY 2.0",
+    "art": "erwin.flores69",
+    "desc": "Cocinando El Pepian"
+   },
+   {
+    "f": "Catalinos_Restaurant_New_Orleans_October_2018_Pepian.jpg",
+    "w": 5184,
+    "h": 3888,
+    "lic": "CC BY-SA 4.0",
+    "art": "Infrogmation of New Orleans",
+    "desc": "Catalinos Guatemalan Restaurant, Maple Street, New Orleans, Louisiana. Pepian, chicken and mirliton dish. Photo by Infrogmation of New Orleans, 11 October 2018."
+   },
+   {
+    "f": "MyPlate_gov_Cultural_Food_(20241025-USDA-FNS-UNK-0077).jpg",
+    "w": 3301,
+    "h": 2475,
+    "lic": "Public domain",
+    "art": "USDAgov",
+    "desc": "Spiced Chicken Stew | Pepián de Pollo, A hearty stew made with chicken and vegetables cooked in a thick red sauce. This Guatemalan dish goes back to the 16th ce"
+   }
+  ]
+ },
+ "r10sal-0": {
+  "q": "Mocha Yemen",
+  "c": [
+   {
+    "f": "Mokha3.jpg",
+    "w": 1274,
+    "h": 936,
+    "lic": "CC BY 3.0",
+    "art": "Gomtu",
+    "desc": "A mosque in Mocha, Yemen, 1996"
+   },
+   {
+    "f": "Siege_of_Mocha_(Yemen)_1737.jpg",
+    "w": 1247,
+    "h": 927,
+    "lic": "Public domain",
+    "art": "P.-F. Guyot Desfontaines, 1739",
+    "desc": "Siege of Mocha (Yemen) by the French fleet commanded by de la Garde-Jazier, January and February 1737. Engraving contained in the account of the expedition sent"
+   },
+   {
+    "f": "Plan_du_port_de_Mocha_au_Yemen_en_1737.jpg",
+    "w": 1257,
+    "h": 899,
+    "lic": "Public domain",
+    "art": "AnonymousUnknown author",
+    "desc": "Titre exact : Plan de la rade et ville de Moka mise à contribution par les vaisseaux et troupes de la compagnie des Indes de France commandées par Mr. Delagarde"
+   },
+   {
+    "f": "Mocha_Turkish_governor_villa.jpg",
+    "w": 1202,
+    "h": 874,
+    "lic": "Public domain",
+    "art": "Unknown. Albumen photograph from the late 19th century.",
+    "desc": "Villa of the Turkish governor of Mocha. Albumen photograph from the late 19th century."
+   },
+   {
+    "f": "Banquete_do_governador_de_Moca,_Leipzig,_1748,_vol._I,_n.º_31.jpg",
+    "w": 2000,
+    "h": 2178,
+    "lic": "Public domain",
+    "art": "Unknown artistUnknown artist",
+    "desc": "Banquet given by the governor of Mocha, Yemen. The guests sit on the floor around a stack of serving dishes. The binder’s list specifies page 766. In this copy "
+   },
+   {
+    "f": "Mocha_Red_Sea_-_panoramio.jpg",
+    "w": 1280,
+    "h": 1024,
+    "lic": "CC BY-SA 3.0",
+    "art": "tower10",
+    "desc": "Mocha Red Sea"
+   },
+   {
+    "f": "AMH-8086-KB_Reception_given_by_the_governor_of_Mocca.jpg",
+    "w": 1763,
+    "h": 2400,
+    "lic": "Public domain",
+    "art": "Charles-Nicolas Cochin / Jakob van der Schley / Pieter de Hondt",
+    "desc": "Reception given by the governor of Mocca. Festin du Gouverneur de Mocka / Gasterye van den Goeverneur van Mokha. It is not known when the visit took place, or t"
+   },
+   {
+    "f": "Town_of_Mocha,_in_Olfert_Dapper_Wellcome_L0011011.jpg",
+    "w": 1460,
+    "h": 1268,
+    "lic": "CC BY 4.0",
+    "art": "",
+    "desc": "Town of Mocha, in Olfert Dapper Rare Books Keywords: Olfert Dapper"
+   },
+   {
+    "f": "Vu_de_Mocha_depuis_la_mer_en_1737.jpg",
+    "w": 3023,
+    "h": 813,
+    "lic": "Public domain",
+    "art": "AnonymousUnknown author",
+    "desc": "Titre exact : Vue de Moka du coté de la mer. Dessin publié en 1737 après un expédition militaire française contre ce port. Actuellement au Yemen."
+   },
+   {
+    "f": "Henry_Salt_-_View_from_the_factory_at_Mocha,_Plate_1.jpg",
+    "w": 1200,
+    "h": 976,
+    "lic": "Public domain",
+    "art": "William Angus / After Henry Salt",
+    "desc": "Plate 1, View from the factory at Mocha. Hand coloured. Engraved by W. Angus after a picture by H. Salt, from George Viscount Valentia's 'Voyages and Travels to"
+   },
+   {
+    "f": "Henry_Salt_-_Watch_Tower_between_Mocha_and_Musa_-_British_Library_11001505303_2d1ebac7a0_3k.jpg",
+    "w": 3072,
+    "h": 2274,
+    "lic": "Public domain",
+    "art": "John Landseer / After Henry Salt",
+    "desc": "Plate 19. \"Watch tower between Mocha and Musa\", London: William Miller, 1 May 1809. Engraved by Landseer after a picture by H. Salt, from George Viscount Valent"
+   },
+   {
+    "f": "Illustrations_de_Abrégé_de_l'histoire_générale_des_voyages_-_Bénard,_grav._;_Jean-François_de_La_Harpe,_aut._du_texte_-_btv1b23007141_(006_of_102).jpg",
+    "w": 885,
+    "h": 1536,
+    "lic": "Public domain",
+    "art": "Benard (1...-.... ; lithographe). Graveur",
+    "desc": "Banquet given by the governor of Mocha, Yemen."
+   }
+  ]
+ },
+ "r10sal-1": {
+  "q": "Old city of Sanaa",
+  "c": [
+   {
+    "f": "Old_City_Of_Sanaa_(95129511).jpeg",
+    "w": 2048,
+    "h": 1349,
+    "lic": "CC BY-SA 3.0",
+    "art": "Hamza Shiban",
+    "desc": "500px provided description: Old City Of Sanaa [#city ,#cityscape ,#ancient ,#Yemen]"
+   },
+   {
+    "f": "Old_City_Market,_Sanaa_(10035332343).jpg",
+    "w": 6016,
+    "h": 4016,
+    "lic": "CC BY-SA 2.0",
+    "art": "Rod Waddington from Kergunyah, Australia",
+    "desc": "Yemen"
+   },
+   {
+    "f": "Old_Sanaa,_Yemen_(10732756906).jpg",
+    "w": 4016,
+    "h": 5789,
+    "lic": "CC BY-SA 2.0",
+    "art": "Rod Waddington from Kergunyah, Australia",
+    "desc": "مدينة صنعاء القديمة"
+   },
+   {
+    "f": "Sanaa_Yemen_2013_old_city_001.jpg",
+    "w": 4016,
+    "h": 6016,
+    "lic": "CC BY-SA 2.0",
+    "art": "Rod Waddington",
+    "desc": "Buildings of Old Sana'a"
+   },
+   {
+    "f": "Sanaa-old-1962.jpg",
+    "w": 960,
+    "h": 682,
+    "lic": "Public domain",
+    "art": "العمري",
+    "desc": "Old Sana'a in 1962"
+   },
+   {
+    "f": "Old_City,_Sanaá,_Yemen_(16481016932).jpg",
+    "w": 3851,
+    "h": 5592,
+    "lic": "CC BY-SA 2.0",
+    "art": "Rod Waddington from Kergunyah, Australia",
+    "desc": "Old City, Sanaá, Yemen"
+   },
+   {
+    "f": "منطقة_السايلة_والمباني_التاريخية_في_صنعاء_القديمة_غسقاً،_اليمن_o_The_Saylah_and_historic_buildings_in_Old_Sana'a_at_dusk,_Yemen.jpg",
+    "w": 3456,
+    "h": 4608,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ayah Alakwaa",
+    "desc": "A wide-angle shot documenting the \"Saylah\" (the famous stone flood channel) weaving through the Old City of Sana'a, showing evening traffic and historic buildin"
+   },
+   {
+    "f": "زقاق_ضيق_في_صنعاء_القديمة،_اليمن_oA_narrow_alleyway_in_the_Old_City_of_Sana'a,_Yemen.jpg",
+    "w": 1080,
+    "h": 1900,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ayah Alakwaa",
+    "desc": "​A striking perspective shot through a narrow historic alleyway in Old Sana'a, emphasizing the verticality and ancient textures of the buildings, inviting the v"
+   },
+   {
+    "f": "Al-Abhar_Quarter,_Sanaa.jpg",
+    "w": 2333,
+    "h": 3416,
+    "lic": "CC BY-SA 2.0",
+    "art": "Rod Waddington",
+    "desc": "Building in the Old City of Sanaa, listed as UNESCO World Heritage, Yemen"
+   },
+   {
+    "f": "Old_city_of_Sana'a_(10874148435).jpg",
+    "w": 3000,
+    "h": 1688,
+    "lic": "CC BY 2.0",
+    "art": "Julian-G. Albert",
+    "desc": "Old city of Sana'a"
+   },
+   {
+    "f": "المنازل_البرجية_التقليدية_في_صنعاء_القديمة_وقت_الغروب،_اليمن_Traditional_tower_houses_in_the_Old_City_of_Sana'a_at_sunset,_Yemen.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ayah Alakwaa",
+    "desc": "​A breathtaking shot of a unique tower house in the historic Old City of Sana'a at sunset. The colored Qamariya windows glow with interior light, reflecting the"
+   },
+   {
+    "f": "تفاصيل_سور_صنعاء_القديمة_التاريخي_والبيوت_البرجية،_اليمن_Historical_wall_and_tower_houses_of_the_Old_City_of_Sana'a,_Yemen.jpg",
+    "w": 1080,
+    "h": 2220,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ayah Alakwaa",
+    "desc": "​A close perspective highlighting the defensive features of Old Sana'a's mud wall and circular tower, flanked by a traditional tower house adorned with intricat"
+   }
+  ]
+ },
+ "r10sal-2": {
+  "q": "Saltah",
+  "c": [
+   {
+    "f": "Saltah_gif.gif",
+    "w": 600,
+    "h": 1067,
+    "lic": "CC BY-SA 4.0",
+    "art": "967Bytes",
+    "desc": "An animated picture of Saltah"
+   },
+   {
+    "f": "Saltah.jpg",
+    "w": 2988,
+    "h": 3215,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rania al-Bahara",
+    "desc": "Saltah in Virginia"
+   },
+   {
+    "f": "Saltahs_Road_-_Plymouth_Citybus_701_(AU62DWC).JPG",
+    "w": 1366,
+    "h": 820,
+    "lic": "CC BY-SA 4.0",
+    "art": "Geof Sheppard",
+    "desc": "A Plymouth Citybus 'Orange Flash' service from Ernesettle climbs Saltahs Road into the city centre. The MAN EcoCity is fleet number 702 and carris registration "
+   },
+   {
+    "f": "2018_at_Saltash_station_-_platform_1.JPG",
+    "w": 1366,
+    "h": 910,
+    "lic": "CC BY-SA 4.0",
+    "art": "Geof Sheppard",
+    "desc": "Platform 1 at Saltahs is used by trains towards Liskeard and Penzance."
+   },
+   {
+    "f": "Saltash_-_fGWR_150238_down_service.JPG",
+    "w": 1366,
+    "h": 910,
+    "lic": "CC BY-SA 4.0",
+    "art": "Geof Sheppard",
+    "desc": "Great Western Railway 'Sprinter' 150238 calls at Saltahs with a local service to Penzance."
+   },
+   {
+    "f": "Saltash_Road,_Plymouth_-_Go_Cornwall_Bus_510_(WF63LYU)_rear.JPG",
+    "w": 1366,
+    "h": 1024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Geof Sheppard",
+    "desc": "Go Cornwall Bus' 510 (an Enviro400 registered WA70DYJ) climbs Saltahs Road as it arrives in Plymouth on a Transport for Cornwall service."
+   }
+  ]
+ },
+ "r10sar-0": {
+  "q": "Merry Cemetery Sapanta",
+  "c": [
+   {
+    "f": "RO_MM_Sapanta_merry_cemetery_3.jpg",
+    "w": 3553,
+    "h": 2516,
+    "lic": "CC BY-SA 3.0",
+    "art": "Andrei Stroe",
+    "desc": "Crosses in the Merry Cemetery in Săpânţa, Romania"
+   },
+   {
+    "f": "RO_MM_Sapanta_merry_cemetery_2.jpg",
+    "w": 3872,
+    "h": 2592,
+    "lic": "CC BY-SA 3.0",
+    "art": "Andrei Stroe",
+    "desc": "Crosses in the merry cemetery in Săpânţa, Romania"
+   },
+   {
+    "f": "RO_MM_Sapanta_merry_cemetery_1.jpg",
+    "w": 3872,
+    "h": 2592,
+    "lic": "CC BY-SA 3.0",
+    "art": "Andrei Stroe",
+    "desc": "Crosses in the merry cemetery in Săpânţa, Maramureş County, Romania"
+   },
+   {
+    "f": "Merry_Cemetery_-_Sapanta_-_Romania_01.jpg",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY-SA 3.0",
+    "art": "Adam Jones Adam63",
+    "desc": "The \"Merry Cemetery,\" Sapanta, Romania. June 2007. \"Sapanta's Merry Cemetery was the creation of Ioan Stan Patras, a simple wood sculptor who, in 1935, started "
+   },
+   {
+    "f": "Merry_Cemetery_-_Sapanta_-_Romania_02.jpg",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY-SA 3.0",
+    "art": "Adam Jones Adam63",
+    "desc": "The \"Merry Cemetery,\" Sapanta, Romania. June 2007. \"Sapanta's Merry Cemetery was the creation of Ioan Stan Patras, a simple wood sculptor who, in 1935, started "
+   },
+   {
+    "f": "Merry_Cemetery_-_Sapanta_-_Romania_03.jpg",
+    "w": 2304,
+    "h": 3072,
+    "lic": "CC BY-SA 3.0",
+    "art": "Adam Jones Adam63",
+    "desc": "The \"Merry Cemetery,\" Sapanta, Romania. June 2007."
+   },
+   {
+    "f": "Merry_Cemetery-_Sapanta_Village.jpg",
+    "w": 1536,
+    "h": 2048,
+    "lic": "CC BY-SA 3.0 ro",
+    "art": "Viorel Petcu",
+    "desc": "Each wooden cross is using specific design and is highly decorated with traditional engravings. The blue color is predominant and the blue varuiant was specific"
+   },
+   {
+    "f": "Merry_Cemetery,_Sapanta,_Romania-_Detail.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 3.0 ro",
+    "art": "Viorel Petcu",
+    "desc": "Detail of Merry Cemetery in Sapanta Village, Maramures county, Romania, highlighting the specific blue color found on each cross and engraving art. The blue nua"
+   },
+   {
+    "f": "Crosses_at_Merry_Cemetery_-_Sapanta_Village,_Romania.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 3.0 ro",
+    "art": "Viorel Petcu",
+    "desc": "Cross at Merry Cemetery - Sapanta Village, each cross has depicted an image characteristic for the life of the burried person together with a short description,"
+   },
+   {
+    "f": "Merry_Cemetery,_Sapanta,_Maramures,_Romania.jpg",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 4.0",
+    "art": "Avramescu Marius",
+    "desc": "Merry Cemetery, Sapanta, Maramures, Romania"
+   },
+   {
+    "f": "Merry_Cemetery,_Săpânța,_2017.jpg",
+    "w": 6016,
+    "h": 3992,
+    "lic": "CC0",
+    "art": "DimiTalen",
+    "desc": "Merry Cemetery, Săpânța, 2017"
+   },
+   {
+    "f": "Sapanta_Cemetery07.JPG",
+    "w": 933,
+    "h": 700,
+    "lic": "Public domain",
+    "art": "Roamata",
+    "desc": "Săpânţa Cemetery, Maramureş County, Romania"
+   }
+  ]
+ },
+ "r10sar-1": {
+  "q": "Mamaliga",
+  "c": [
+   {
+    "f": "Mamaliga.jpg",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC BY-SA 3.0",
+    "art": "",
+    "desc": ""
+   },
+   {
+    "f": "Mamaliga_right.jpg",
+    "w": 2567,
+    "h": 1119,
+    "lic": "Public domain",
+    "art": "Victor (comradevik)",
+    "desc": "Mamaliga, Romanian dish"
+   },
+   {
+    "f": "Mamaliga_Moldova.jpg",
+    "w": 2000,
+    "h": 2000,
+    "lic": "Public domain",
+    "art": "",
+    "desc": ""
+   },
+   {
+    "f": "Mamaliga_bucatarie_moldoveneasca.jpg",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ion.bostan",
+    "desc": "Mamaliga bucatarie moldoveneasca"
+   },
+   {
+    "f": "Mamaliga_brinza_shkvarki.jpg",
+    "w": 1400,
+    "h": 1400,
+    "lic": "Public domain",
+    "art": "User:Zserghei",
+    "desc": "Мамалыга с брынзой и шкварками, Молдавская кухня"
+   },
+   {
+    "f": "Saramură_de_somn_cu_mămăligă.jpg",
+    "w": 1480,
+    "h": 1219,
+    "lic": "CC0",
+    "art": "AncaMosoiu",
+    "desc": "Saramură de somn cu mămăligă"
+   },
+   {
+    "f": "Sarmale_with_mamaligă.jpg",
+    "w": 1800,
+    "h": 1200,
+    "lic": "CC BY-SA 3.0",
+    "art": "Nicubunu",
+    "desc": "Traditional Romanian dish: sarmale with cream, mămăligă, smoked meat and hot peppers."
+   },
+   {
+    "f": "Chicken_dish_with_mamaliga.jpg",
+    "w": 4400,
+    "h": 3248,
+    "lic": "CC BY-SA 4.0",
+    "art": "Tiia Monto",
+    "desc": "Chicken, vegetables and mamaliga in a restaurant, Bucharest."
+   },
+   {
+    "f": "Mămăligă_-_rumänischer_Maisbrei_(47981522151).jpg",
+    "w": 4032,
+    "h": 2688,
+    "lic": "CC BY 2.0",
+    "art": "dronepicr",
+    "desc": "Bukarest Essen"
+   },
+   {
+    "f": "Stavride.png",
+    "w": 1960,
+    "h": 1451,
+    "lic": "CC0",
+    "art": "AncaMosoiu",
+    "desc": "Stavrizi pe plită și mămăligă"
+   },
+   {
+    "f": "Păstrăv.png",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC0",
+    "art": "AncaMosoiu",
+    "desc": "Păstrăv la grătar servit cu mămăligă"
+   },
+   {
+    "f": "Spring_-_29_(2011)._(27919284641).jpg",
+    "w": 600,
+    "h": 800,
+    "lic": "CC BY-SA 2.0",
+    "art": "Radu Chibzii from Chisinau, Republic of Moldova",
+    "desc": "Spring - 29 (2011)."
+   }
+  ]
+ },
+ "r10sar-2": {
+  "q": "Sarmale",
+  "c": []
+ },
+ "r10smo-0": {
+  "q": "Rugbrod",
+  "c": [
+   {
+    "f": "Liver_pate_on_bread.jpg",
+    "w": 2130,
+    "h": 1392,
+    "lic": "CC BY-SA 3.0",
+    "art": "User KennethJ on en.wikipedia",
+    "desc": "Picture of Danish rye bread (rugbrød) and baguette bread slices, both with liver paté."
+   },
+   {
+    "f": "Flickr_-_cyclonebill_-_Rugbrød_med_makrel_i_tomat.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 2.0",
+    "art": "cyclonebill",
+    "desc": "Rugbrød med makrel i tomat"
+   },
+   {
+    "f": "Flickr_-_cyclonebill_-_Rugbrød,_bolle,_frikadeller,_spegepølse,_camembert_og_øl.jpg",
+    "w": 1632,
+    "h": 1224,
+    "lic": "CC BY-SA 2.0",
+    "art": "cyclonebill",
+    "desc": "Rugbrød, bolle, frikadeller, spegepølse, camembert og øl"
+   },
+   {
+    "f": "Rugbrød_med_spegepølse.jpg",
+    "w": 4096,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "RhinoMind",
+    "desc": "A loaf of Rugbrød and a salami."
+   },
+   {
+    "f": "Rugbrød_med_spegepølse_01.jpg",
+    "w": 4096,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "RhinoMind",
+    "desc": "A loaf of Rugbrød and a salami."
+   },
+   {
+    "f": "Rugbrød.JPG",
+    "w": 1291,
+    "h": 816,
+    "lic": "CC BY-SA 3.0",
+    "art": "No machine-readable author provided. Sten assumed (based on copyright claims).",
+    "desc": "Homemade ryebread. Denmark 2005. Photo: Sten Porse"
+   },
+   {
+    "f": "Rugbrød_med_spegepølse_02.jpg",
+    "w": 4096,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "RhinoMind",
+    "desc": "A loaf of Rugbrød and a salami."
+   },
+   {
+    "f": "Kernerugbrød_med_sesam.jpg",
+    "w": 4096,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "RhinoMind",
+    "desc": "Whole-grain Rugbrød with sesame seeds."
+   },
+   {
+    "f": "Fiskedelle_&_rugbrød.jpg",
     "w": 4032,
     "h": 3024,
     "lic": "CC BY-SA 4.0",
-    "art": "Narek75",
-    "desc": "Khorovats"
+    "art": "Orf3us",
+    "desc": "Fiskefrikadelle og rugbrød fra Kutteren HM800 Jammerbugt, Havnepromenaden ved Havnegade, København"
    },
    {
-    "f": "Armenian_kebab_in_Stepanakert_(Artsakh).jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC0",
-    "art": "Benoît Prieur",
-    "desc": "Armenian kebab in‎ Stepanakert (Artsakh)."
-   },
-   {
-    "f": "Armenian_khorovats_barbecue_on_grill.jpg",
-    "w": 4032,
-    "h": 1960,
+    "f": "Kernerugbrød_med_sesam_02.jpg",
+    "w": 4096,
+    "h": 3072,
     "lic": "CC BY-SA 4.0",
-    "art": "Armineaghayan",
-    "desc": "Armenian khorovats barbecue on grill"
+    "art": "RhinoMind",
+    "desc": "A loaf of Rugbrød with sesame seeds."
    },
    {
-    "f": "Potatoes_and_Mushrooms_for_Khorovats.jpg",
-    "w": 3264,
-    "h": 2448,
+    "f": "Rugbrød_med_tomat_(4606077419).jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "CC BY-SA 2.0",
+    "art": "cyclonebill from Copenhagen, Denmark",
+    "desc": "Rugbrød med tomat (Rye bread with tomato)"
+   },
+   {
+    "f": "Kernerugbrød_med_sesam_03.jpg",
+    "w": 4096,
+    "h": 3072,
     "lic": "CC BY-SA 4.0",
-    "art": "Narek75",
-    "desc": "Potatoes and Mushrooms for making khorovats"
-   },
+    "art": "RhinoMind",
+    "desc": "A loaf of Rugbrød with sesame seeds."
+   }
+  ]
+ },
+ "r10smo-1": {
+  "q": "Smorrebrod",
+  "c": [
    {
-    "f": "Armenian_khorovats_barbecue_on_grill_թ.jpg",
-    "w": 3804,
-    "h": 1960,
+    "f": "Smørrebrød_in_Copenhagen_01.jpg",
+    "w": 5472,
+    "h": 3648,
     "lic": "CC BY-SA 4.0",
-    "art": "Armineaghayan",
-    "desc": "Armenian khorovats barbecue on grill"
+    "art": "Kritzolina",
+    "desc": "Smørrebrød in Copenhagen - one with Avocado and one with potatoes"
    },
    {
-    "f": "Grillart-armenisch.JPG",
-    "w": 2592,
-    "h": 1944,
-    "lic": "Public domain",
-    "art": "Boonekamp at de.wikipedia",
-    "desc": "Das armenische Grillen am Spieß mit vorher eingelegten aufgespießten Fleischstücken bietet den Vorteil, dass das Grillgut saftiger bleibt als die deutsche Art d"
+    "f": "Smørrebrød_med_tatar_og_hønsesalat_(5485563164).jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "CC BY-SA 2.0",
+    "art": "cyclonebill from Copenhagen, Denmark",
+    "desc": "Smørrebrød med tatar og hønsesalat (Smørre bread with Tartar and chicken salad)"
    },
    {
-    "f": "Garni_-_Armenia_(2912078422).jpg",
-    "w": 3164,
-    "h": 2109,
+    "f": "Norwegian.food-Smørbrød-01.jpg",
+    "w": 2112,
+    "h": 2816,
     "lic": "CC BY 2.0",
-    "art": "Rita Willaert from 9890 Gavere, Belgium",
-    "desc": "Garni - Armenia"
+    "art": "by Seansie",
+    "desc": "Smørbrød, Norwegian open sandwich"
+   },
+   {
+    "f": "Lunch_at_BROR_Specialkaffehus_2023-08-18.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC0",
+    "art": "Andy Li",
+    "desc": "Both dishes are \"SMORREBROD\" - \"Open-faced sandwiches on Organic Sourdough, Nordic Seeded Rye, or Gluten-free\". top: \"BANANA\" - \"PEANUT BUTTER, BANANA, HEMP SEE"
+   },
+   {
+    "f": "Smørrebrød_at_Kastrup_IMG_8275_C.JPG",
+    "w": 2876,
+    "h": 1861,
+    "lic": "CC BY-SA 3.0",
+    "art": "Anneli Salo",
+    "desc": "Danish open sandwiches (smørrebrød) at a cafe at Kastrup Airport in Denmark"
+   },
+   {
+    "f": "Smørrebrød_on_table.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY 3.0",
+    "art": "Nillerdk",
+    "desc": "Several Danish open sandwiches (smørrebrød) on a table."
+   },
+   {
+    "f": "Smørrebrød_1.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY 3.0",
+    "art": "Nillerdk",
+    "desc": "Danish open sandwich (smørrebrød) on dark rye bread (almost covered) with xxx meat, iceberg salad, cucumber, danish remoulade, garden cress, danish roasted onio"
+   },
+   {
+    "f": "Smørrebrød_2.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY 3.0",
+    "art": "Nillerdk",
+    "desc": "Danish open sandwich (smørrebrød) on dark rye bread (completely covered) with rullepølse (lit. rolled sausage, a spiced meat roll), salad, cucumber, meat jelly,"
+   },
+   {
+    "f": "Smørrebrød_5.jpg",
+    "w": 2001,
+    "h": 1917,
+    "lic": "CC BY 3.0",
+    "art": "Nillerdk",
+    "desc": "Danish open sandwich (smørrebrød) on dark rye bread (almost covered) with ham, salad, cucumber, æggestand (scrambled eggs and milk baked in oven), garden crest "
+   },
+   {
+    "f": "Smörrenröd,_June_2025.jpg",
+    "w": 2268,
+    "h": 3026,
+    "lic": "CC0",
+    "art": "Christoffre",
+    "desc": "Smørrebrød from Kullängs Påtår, Falkenberg, Sweden. Left: minced beef patty with bacon mayonnaise. Right: breaded plaice with remoulade sauce."
+   },
+   {
+    "f": "Smorrebrod.jpg",
+    "w": 3264,
+    "h": 2176,
+    "lic": "CC BY-SA 2.0",
+    "art": "Flickr user: Thomas Angermann Copenhagen, Denmark https://www.flickr.com/people/",
+    "desc": "Frokost, Location: Copenhagen Cuisine: Denmark"
+   },
+   {
+    "f": "Smørrebrød_3.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY 3.0",
+    "art": "Nillerdk",
+    "desc": "Danish open sandwich (smørrebrød) on dark rye bread (completely covered) with xxx meat, salad, cucumber, peberrodssalat (horseradish-cream-sugar-lime spread), g"
+   }
+  ]
+ },
+ "r10smo-2": {
+  "q": "Tivoli Gardens",
+  "c": [
+   {
+    "f": "Fountain_in_Tivoli_Gardens,_Copenhagen,_20220618_1307_7156.jpg",
+    "w": 5048,
+    "h": 3601,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jakub Hałun",
+    "desc": "Fountain in Tivoli Gardens, Copenhagen"
+   },
+   {
+    "f": "Tivoli_Garden_Easter.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sailing10",
+    "desc": "The amusement park, Tivoli Gardens, in Copenhagen, Denmark decorated for Easter."
+   },
+   {
+    "f": "Tivoli_Gardens_Entrance_Copenhagen.jpg",
+    "w": 4896,
+    "h": 3672,
+    "lic": "CC BY-SA 4.0",
+    "art": "Vintage Fan 5678",
+    "desc": "Tivoli Gardens Entrance Copenhagen."
+   },
+   {
+    "f": "Nymphaea_Laydekeri_Purpurata_(park_Tivoli).jpg",
+    "w": 2304,
+    "h": 2181,
+    "lic": "CC BY-SA 4.0",
+    "art": "Petar Milošević",
+    "desc": "Nymphaea Laydekeri Purpurata, Tivoli parc, Ljubljana, Slovenia."
+   },
+   {
+    "f": "Tivoli_Promenade.jpg",
+    "w": 5712,
+    "h": 4284,
+    "lic": "CC BY-SA 4.0",
+    "art": "Derek Williams",
+    "desc": "Tivoli Promenade"
+   },
+   {
+    "f": "Tivoli_Entrance_Copenhagen.jpg",
+    "w": 5712,
+    "h": 4284,
+    "lic": "CC BY-SA 4.0",
+    "art": "Derek Williams",
+    "desc": "Tivoli Entrance Copenhagen"
+   },
+   {
+    "f": "Tivoli_Lake_Parterrehaven.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sintakso",
+    "desc": "Parterrehaven garden in Tivoli in Copenhagen, Denmark"
+   },
+   {
+    "f": "Tivoli_Gardens_3.jpg",
+    "w": 5464,
+    "h": 3640,
+    "lic": "CC BY 4.0",
+    "art": "European Commission",
+    "desc": "Tivoli Gardens"
+   },
+   {
+    "f": "Tivoli_Gardens_2.jpg",
+    "w": 5464,
+    "h": 3640,
+    "lic": "CC BY 4.0",
+    "art": "European Commission",
+    "desc": "Tivoli Gardens"
+   },
+   {
+    "f": "Entrance_to_Tivoli.jpg",
+    "w": 1080,
+    "h": 1440,
+    "lic": "CC BY-SA 4.0",
+    "art": "Lee Vilenski",
+    "desc": "Entrance to amusement park, Tivoli"
+   },
+   {
+    "f": "Tivoli_Copenhagen.jpg",
+    "w": 4080,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jonaseckerbom",
+    "desc": "Tivoli Copenhagen"
+   },
+   {
+    "f": "CopenhagenTivoliEntrance.jpg",
+    "w": 1600,
+    "h": 900,
+    "lic": "CC BY-SA 3.0",
+    "art": "Elgaard",
+    "desc": "The main entrance to the amusement park Tivoli seen from Axeltorv in Copenhagen."
+   }
+  ]
+ },
+ "r10sop-0": {
+  "q": "Trinidad Jesuit mission Paraguay",
+  "c": [
+   {
+    "f": "General_view_of_the_Jesuit_mission_of_La_Santísima_Trinidad_de_Paraná,_Paraguay.jpg",
+    "w": 4117,
+    "h": 2735,
+    "lic": "CC BY-SA 4.0",
+    "art": "Josep M. Gracia",
+    "desc": "General view of the archaeological site of the Jesuit mission of La Santísima Trinidad de Paraná, Paraguay."
+   },
+   {
+    "f": "Jesuit_Missions_of_La_Santísima_Trinidad_-_panoramio.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 3.0",
+    "art": "ogwen",
+    "desc": "Jesuit Missions of La Santísima Trinidad, Paraguay"
+   },
+   {
+    "f": "Jesuit_Missions_of_La_Santísima_Trinidad_-_panoramio_(3).jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 3.0",
+    "art": "ogwen",
+    "desc": "Jesuit Missions of La Santísima Trinidad, Paraguay"
+   },
+   {
+    "f": "La_Santísima_Trinidad_de_Paraná_-_Church_ruins.jpg",
+    "w": 5613,
+    "h": 3581,
+    "lic": "CC BY 4.0",
+    "art": "P. Hughes",
+    "desc": "Main church ruins at the Jesuit Mission of La Santísima Trinidad de Paraná, Paraguay"
+   },
+   {
+    "f": "Jesuit_Missions_of_La_Santísima_Trinidad_-_panoramio_(5).jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 3.0",
+    "art": "ogwen",
+    "desc": "Jesuit Missions of La Santísima Trinidad, Paraguay"
+   },
+   {
+    "f": "Jesuit_Missions_of_La_Santísima_Trinidad_-_panoramio_(2).jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 3.0",
+    "art": "ogwen",
+    "desc": "Jesuit Missions of La Santísima Trinidad, Paraguay"
+   },
+   {
+    "f": "Jesuit_Missions_of_La_Santísima_Trinidad_-_panoramio_(1).jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 3.0",
+    "art": "ogwen",
+    "desc": "Jesuit Missions of La Santísima Trinidad, Paraguay"
+   },
+   {
+    "f": "Jesuit_Missions_of_La_Santísima_Trinidad_-_panoramio_(4).jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 3.0",
+    "art": "ogwen",
+    "desc": "Jesuit Missions of La Santísima Trinidad, Paraguay"
+   },
+   {
+    "f": "Jesuit_Missions_of_La_Santísima_Trinidad_-_panoramio_(6).jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 3.0",
+    "art": "ogwen",
+    "desc": "Jesuit Missions of La Santísima Trinidad, Paraguay"
+   },
+   {
+    "f": "Corn_near_the_Jesuit_Missions_in_Paraguay.JPG",
+    "w": 3456,
+    "h": 5184,
+    "lic": "CC BY-SA 3.0 nl",
+    "art": "Lars Curfs (Grashoofd)",
+    "desc": "Corn plants near the Jesuit Missions of La Santísima Trinidad de Paraná and Jesús de Tavarangue, Paraguay"
+   },
+   {
+    "f": "Horse_near_Jesuit_Missions_of_La_Santísima_Trinidad_de_Paraná_and_Jesús_de_Tavarangue.JPG",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 3.0 nl",
+    "art": "Lars Curfs (Grashoofd)",
+    "desc": "Nice little horsey near Jesuit Missions of La Santísima Trinidad de Paraná and Jesús de Tavarangue."
+   },
+   {
+    "f": "J37_730_Jesús_de_Tavarangüe,_colegio.jpg",
+    "w": 5599,
+    "h": 3821,
+    "lic": "CC BY-SA 4.0",
+    "art": "Falk2",
+    "desc": "Von Norden, vom Westflügel des Kreuzganges sind nur die Gründungen vorhanden."
+   }
+  ]
+ },
+ "r10sop-1": {
+  "q": "Chipa",
+  "c": [
+   {
+    "f": "Chipa_Paraguay.jpg",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ekem at English Wikipedia",
+    "desc": "Typical Paraguayan chipas"
+   },
+   {
+    "f": "Chipa_manduví.png",
+    "w": 997,
+    "h": 767,
+    "lic": "CC BY-SA 4.0",
+    "art": "Overkill53",
+    "desc": "Chipa Manduví, a traditional paraguayan food."
+   },
+   {
+    "f": "Chipa_Chutita.png",
+    "w": 1065,
+    "h": 762,
+    "lic": "CC BY-SA 4.0",
+    "art": "Overkill53",
+    "desc": "Chipa Chutita, a traditional paraguayan food"
+   },
+   {
+    "f": "Chipa_so'o.jpg",
+    "w": 827,
+    "h": 765,
+    "lic": "CC BY-SA 4.0",
+    "art": "Overkill53",
+    "desc": "Chipa so'o is a paraguayan food made of corn flour, meat, eggs, lemon and pork fat"
+   },
+   {
+    "f": "Chipa_Guazú_(plato).jpg",
+    "w": 1280,
+    "h": 768,
+    "lic": "CC BY 3.0",
+    "art": "Horacio Cambeiro",
+    "desc": "Chipa guazú es una torta de maíz o pastel de choclo cocida al horno o tatacuá, y constituye una de las 70 variedades identificadas de chipa, comida originaria d"
+   },
+   {
+    "f": "Chipa_Guazú_(presentación).jpg",
+    "w": 1032,
+    "h": 774,
+    "lic": "CC BY 3.0",
+    "art": "Horacio Cambeiro",
+    "desc": "Chipa guazú es una torta de maíz o pastel de choclo cocida al horno o tatacuá, y constituye una de las 70 variedades identificadas de chipa, comida originaria d"
+   },
+   {
+    "f": "Chipa_Guazú_(estilo_argentino).jpg",
+    "w": 1032,
+    "h": 774,
+    "lic": "CC BY 3.0",
+    "art": "Horacio Cambeiro",
+    "desc": "Chipa guazú es una torta de maíz o pastel de choclo cocida al horno o tatacuá, y constituye una de las 70 variedades identificadas de chipa, comida originaria d"
+   },
+   {
+    "f": "Baked_chipa_guazú.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Amambay T",
+    "desc": "Ove baked chipa guasu"
+   },
+   {
+    "f": "Chipa_(tamaño_pequeño).jpg",
+    "w": 615,
+    "h": 682,
+    "lic": "CC BY-SA 4.0",
+    "art": "Edipo yocasta",
+    "desc": "Northeastern argentine chipa."
+   },
+   {
+    "f": "Paraguayan_chipa_guazú.jpg",
+    "w": 4253,
+    "h": 3190,
+    "lic": "CC BY-SA 4.0",
+    "art": "Amambay T",
+    "desc": "Chipa guazu served with salad"
+   },
+   {
+    "f": "Chipa_Pirú.jpg",
+    "w": 2272,
+    "h": 1704,
+    "lic": "CC BY-SA 3.0",
+    "art": "José Antonio Galeano",
+    "desc": "Chipa Pirú"
+   },
+   {
+    "f": "Chipa_131443.jpg",
+    "w": 1600,
+    "h": 900,
+    "lic": "CC BY-SA 4.0",
+    "art": "Cmasi",
+    "desc": "Chipa is the most typical food from Paraguay"
+   }
+  ]
+ },
+ "r10sop-2": {
+  "q": "Sopa paraguaya",
+  "c": [
+   {
+    "f": "Sopa_paraguaya_(porción_de_bandeja).jpg",
+    "w": 4032,
+    "h": 2268,
+    "lic": "CC BY-SA 4.0",
+    "art": "Tubby3",
+    "desc": "Sopa paraguaya"
+   },
+   {
+    "f": "Sopa_Ryguasu.png",
+    "w": 1640,
+    "h": 1029,
+    "lic": "CC BY-SA 4.0",
+    "art": "Overkill53",
+    "desc": "Sopa paraguaya with chicken"
+   },
+   {
+    "f": "Sopa_paraguaya_(servida_en_tabla_de_madera).jpg",
+    "w": 4032,
+    "h": 2268,
+    "lic": "CC BY-SA 4.0",
+    "art": "Horacio Cambeiro",
+    "desc": "Sopa paraguaya servida en tabla de madera."
+   },
+   {
+    "f": "Sopa_paraguaya_cortada_en_porciones.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 3.0",
+    "art": "Horacio Cambeiro",
+    "desc": "A plate of traditional sopa paraguaya cut into square portions, served on a white dish in a buffet setting. The image shows the spongy texture and the character"
+   },
+   {
+    "f": "Sopa_paraguaya_(horneada).jpg",
+    "w": 16320,
+    "h": 12240,
+    "lic": "CC BY 4.0",
+    "art": "Horacio Cambeiro",
+    "desc": "Sopa paraguaya (horneada)."
+   },
+   {
+    "f": "Preparation_of_Paraguayan_sopa_paraguaya_with_ground_corn_and_cheese_in_Capioví,_Misiones,_Argentina.jpg",
+    "w": 3904,
+    "h": 2328,
+    "lic": "CC BY-SA 3.0",
+    "art": "Horacio Cambeiro",
+    "desc": "Preparation of sopa paraguaya, a traditional Paraguayan savory corn dish also popular in northeastern Argentina. The photograph shows a stage of preparation in "
+   },
+   {
+    "f": "Sopa_paraguaya_(ración).jpg",
+    "w": 4032,
+    "h": 2268,
+    "lic": "CC BY-SA 4.0",
+    "art": "Horacio Cambeiro",
+    "desc": "Sopa paraguaya (ración) hecha en la Provincia de Misiones, Argentina."
+   },
+   {
+    "f": "Sopa_paraguaya_(al_horno).jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY 4.0",
+    "art": "Horacio Cambeiro",
+    "desc": "Sopa paraguaya (horneada)."
+   },
+   {
+    "f": "Sopa_paraguaya_(porciones).jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY 4.0",
+    "art": "Horacio Cambeiro",
+    "desc": "Sopa paraguaya (porciones)."
+   },
+   {
+    "f": "Sopa_paraguaya_(porción_tradicional).jpg",
+    "w": 4000,
+    "h": 2716,
+    "lic": "CC BY 3.0",
+    "art": "Horacio Cambeiro",
+    "desc": "Sopa paraguaya (porción tradicional) hecha en (Autoservicio \"Super-Mix\" Anexo: Panadería) ciudad de Capioví, Provincia de Misiones, Argentina."
+   },
+   {
+    "f": "Sopa_paraguaya_(estilo_Nordeste_argentino).jpg",
+    "w": 960,
+    "h": 1280,
+    "lic": "CC BY 3.0",
+    "art": "Horacio Cambeiro",
+    "desc": "La sopa paraguaya es un plato típico de la gastronomía de Paraguay y de la gastronomía del Nordeste argentino, producto del sincretismo guaraní y español. Los g"
+   },
+   {
+    "f": "Sopa_paraguaya_en_porción_individual_(20537).jpg",
+    "w": 3700,
+    "h": 3000,
+    "lic": "CC BY-SA 3.0",
+    "art": "Horacio Cambeiro",
+    "desc": "Sopa paraguaya en porción individual"
    }
   ]
  }
