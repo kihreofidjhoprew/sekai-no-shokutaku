@@ -1,309 +1,1548 @@
 {
- "r6xpon-0": {
-  "q": "Congo River Kinshasa",
+ "r7cac-0": {
+  "q": "Cidade Velha Cape Verde",
+  "c": []
+ },
+ "r7cac-1": {
+  "q": "Mindelo street",
   "c": [
    {
-    "f": "Congo_River_from_Kinshasa_in_Democratic_Republic_of_the_Congo_(DRC).jpg",
+    "f": "Rainbow_pedestrian_crossing_in_Mindelo,_Cape_Verde.jpg",
+    "w": 4032,
+    "h": 2268,
+    "lic": "CC BY-SA 4.0",
+    "art": "Waldyrious",
+    "desc": "Rainbow pedestrian crossing in Mindelo, Cape Verde"
+   },
+   {
+    "f": "Rua_Argelia_Mindelo,_Sao_Vicente.JPG",
+    "w": 2288,
+    "h": 1712,
+    "lic": "CC BY-SA 4.0",
+    "art": "Herbert wie",
+    "desc": "Rua Argelia in Mindelo, Sao Vicente"
+   },
+   {
+    "f": "Rua_de_Coco_Mindelo,_Sao_Vicente.JPG",
+    "w": 2288,
+    "h": 1712,
+    "lic": "CC BY-SA 4.0",
+    "art": "Herbert wie",
+    "desc": "Rua de Coco in Mindelo, Sao Vicente"
+   },
+   {
+    "f": "Praia_da_Laginha,_Mindelo,_São_Vicente,_Cape_Verde,_2025.jpg",
+    "w": 2250,
+    "h": 1500,
+    "lic": "CC BY-SA 4.0",
+    "art": "VanSky Studio",
+    "desc": "A woman standing on the shore of Praia da Laginha, the town beach of Mindelo on the island of São Vicente, Cape Verde."
+   },
+   {
+    "f": "Stone_cross_in_Mindelo_(2).jpg",
+    "w": 3185,
+    "h": 4993,
+    "lic": "CC BY-SA 4.0",
+    "art": "Tournasol7",
+    "desc": "Stone cross at Praça de São João Evangelista in Mindelo, municipality of Vila do Conde, Porto district, Portugal"
+   },
+   {
+    "f": "Stone_cross_in_Mindelo_(1).jpg",
+    "w": 2999,
+    "h": 4502,
+    "lic": "CC BY-SA 4.0",
+    "art": "Tournasol7",
+    "desc": "Stone cross at Praça de São João Evangelista in Mindelo, municipality of Vila do Conde, Porto district, Portugal"
+   },
+   {
+    "f": "Praia_do_Mindelo_-_Portugal_(50550491611).jpg",
+    "w": 3861,
+    "h": 2552,
+    "lic": "CC BY-SA 2.0",
+    "art": "Vitor Oliveira from Torres Vedras, PORTUGAL",
+    "desc": "Praia do Mindelo - Portugal 🇵🇹"
+   },
+   {
+    "f": "Mansa_Floating_Hub_Mindelo,_Cabo_Verde.jpg",
     "w": 2048,
     "h": 1536,
     "lic": "CC BY-SA 4.0",
-    "art": "EdwinAlden.1995",
-    "desc": "From my vantage point in Kinshasa, which is situated in the Democratic Republic of the Congo (DRC), I was able to capture a breathtaking view of the magnificent"
+    "art": "Herbert wie",
+    "desc": "this floating cultural center consists of three buildings, of different sizes, housing a large multipurpose room, a professional recording studio and a service "
    },
    {
-    "f": "A_view_of_Congo_River_from_Kinshasa,_Democratic_Republic_of_the_Congo_(DRC).jpg",
+    "f": "Mercado_Municipal_Mindelo_Cabo_Verde.jpg",
     "w": 2048,
     "h": 1536,
     "lic": "CC BY-SA 4.0",
-    "art": "EdwinAlden.1995",
-    "desc": "The Congo River is the second-longest river in Africa, and its beauty is truly awe-inspiring. The view of the river from Kinshasa, the capital city of the Democ"
+    "art": "Herbert wie",
+    "desc": "the municipal market hall of Mindelo"
    },
    {
-    "f": "Terrace_view_of_Congo_River_&_Onatra_Port-_Kinshasa,_DRC.jpg",
-    "w": 1270,
-    "h": 846,
-    "lic": "CC BY-SA 4.0",
-    "art": "Rahul Tilak",
-    "desc": "This is an image with the theme \"Africa on the Move or Transport\" from: Democratic Republic of the Congo"
+    "f": "Reserva_Ornitológica_de_Mindelo_(15361188962).jpg",
+    "w": 640,
+    "h": 640,
+    "lic": "CC BY-SA 2.0",
+    "art": "Miguel Maia from Vila do Conde, Portugal",
+    "desc": "cada vez falta menos mas… trabalham tão devagar…"
    },
    {
-    "f": "View_of_Kinshasa,_with_Pool_de_Malebo_on_the_Congo_River_in_the_background.jpg",
-    "w": 2672,
-    "h": 1928,
+    "f": "Praia_do_Mindelo_-_Portugal_(50549758813).jpg",
+    "w": 3888,
+    "h": 2592,
+    "lic": "CC BY-SA 2.0",
+    "art": "Vitor Oliveira from Torres Vedras, PORTUGAL",
+    "desc": "Praia do Mindelo - Portugal 🇵🇹"
+   },
+   {
+    "f": "Praia_do_Mindelo_-_Portugal_(50549758863).jpg",
+    "w": 3861,
+    "h": 2552,
+    "lic": "CC BY-SA 2.0",
+    "art": "Vitor Oliveira from Torres Vedras, PORTUGAL",
+    "desc": "Praia do Mindelo - Portugal 🇵🇹"
+   }
+  ]
+ },
+ "r7cac-2": {
+  "q": "Cachupa",
+  "c": [
+   {
+    "f": "Cachupa_2.jpg",
+    "w": 3264,
+    "h": 2448,
     "lic": "Public domain",
-    "art": "Zaire National Tourism Office",
-    "desc": "View of Kinshasa, with Pool de Malebo on the Congo River in the background"
+    "art": "Xandu",
+    "desc": "Cachupa"
    },
    {
-    "f": "Fleuve_Congo_Kinshasa_9.JPG",
-    "w": 3960,
-    "h": 2031,
+    "f": "Cachupa_frita.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY 3.0",
+    "art": "Adriao",
+    "desc": "\"Cachupa frita\" (fried \"Cachupa\"), a dish from Cape Verde."
+   },
+   {
+    "f": "Cachupa_em_Sal_Rei.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY 3.0",
+    "art": "Adriao",
+    "desc": "Cachupa at Sal Rei, Cape Verde."
+   },
+   {
+    "f": "Cachupa_guisada_com_peixe.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY 3.0",
+    "art": "Adriao",
+    "desc": "Fried cachupa with fried fish, a dish from Cape Verde."
+   },
+   {
+    "f": "São_Filipe-Légumes_pour_cachupa_(1).jpg",
+    "w": 2705,
+    "h": 2705,
     "lic": "CC BY-SA 3.0",
-    "art": "Serein",
-    "desc": "On the banks of Congo River, in Kinshasa"
+    "art": "Ji-Elle",
+    "desc": "Marché de São Filipe (île de Fogo, Cap-Vert) : légumes pour la cachupa"
    },
    {
-    "f": "Bridge_over_the_Congo_River._The_Bridge_helps_you_cross_over_from_Kinshasa_to_Brazzaville.jpg",
-    "w": 1040,
-    "h": 780,
+    "f": "São_Filipe-Marchande_de_légumes.jpg",
+    "w": 2736,
+    "h": 3648,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ji-Elle",
+    "desc": "Marché de São Filipe (île de Fogo, Cap-Vert) : légumes pour la cachupa"
+   },
+   {
+    "f": "WiKi_CachupaEu.jpg",
+    "w": 1000,
+    "h": 666,
+    "lic": "CC BY 4.0",
+    "art": "Photograph Henryk Kotowski",
+    "desc": "Traditional meal from Cape Verde islands called cachupa as cooked in Europe on canned corn."
+   },
+   {
+    "f": "Качупа_-_традиционално_јадење_од_Зеленортски_острови.jpg",
+    "w": 3468,
+    "h": 4624,
     "lic": "CC BY-SA 4.0",
-    "art": "Rahul Tilak",
-    "desc": "Le pont 15 Aout (La Corniche) at Brzzaville, Congo Brazzaville (not Kinshasa!)"
-   },
+    "art": "TravelerMK",
+    "desc": "Cachupa - a dish of corn, beans, blood sausage and egg"
+   }
+  ]
+ },
+ "r7cha-0": {
+  "q": "Vilakazi Street Soweto",
+  "c": [
    {
-    "f": "Kinshasa-De_Matonge_au_fleuve_Congo©Marie-Françoise_Plissart.jpg",
-    "w": 1683,
-    "h": 1122,
+    "f": "Sowetostreet.jpg",
+    "w": 1134,
+    "h": 1235,
     "lic": "CC BY-SA 4.0",
-    "art": "Marie-Françoise Plissart(Mfplissart)",
-    "desc": "Mosaïque ville de Kinshasa, RDC"
+    "art": "Khajitdadddy",
+    "desc": "Street in soweto"
    },
    {
-    "f": "Rafting_on_the_Congo_River.jpg",
+    "f": "Vilakazi_street_performer.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY 4.0",
+    "art": "Fata)(Morgana",
+    "desc": "This is an image with the theme \"Rites and Rituals\" from:"
+   },
+   {
+    "f": "Vilakazi_street_performers.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY 4.0",
+    "art": "Fata)(Morgana",
+    "desc": "This is an image with the theme \"Rites and Rituals\" from:"
+   },
+   {
+    "f": "Couché_du_soleil_à_Soweto_07.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC0",
+    "art": "Yasield",
+    "desc": "Visite à Vilakazi street"
+   },
+   {
+    "f": "Couché_du_soleil_à_Soweto_01.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC0",
+    "art": "Yasield",
+    "desc": "Visite à Vilakazi street"
+   },
+   {
+    "f": "Couché_du_soleil_à_Soweto_11.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC0",
+    "art": "Yasield",
+    "desc": "Visite à Vilakazi street"
+   },
+   {
+    "f": "Couché_du_soleil_à_Soweto_05.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC0",
+    "art": "Yasield",
+    "desc": "Visite à Vilakazi street"
+   },
+   {
+    "f": "Couché_du_soleil_à_Soweto_06.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC0",
+    "art": "Yasield",
+    "desc": "Visite à Vilakazi street"
+   },
+   {
+    "f": "Couché_du_soleil_à_Soweto_12.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC0",
+    "art": "Yasield",
+    "desc": "Visite à Vilakazi street"
+   },
+   {
+    "f": "Couché_du_soleil_à_Soweto_03.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC0",
+    "art": "Yasield",
+    "desc": "Visite à Vilakazi street"
+   },
+   {
+    "f": "Couché_du_soleil_à_Soweto_02.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC0",
+    "art": "Yasield",
+    "desc": "Visite à Vilakazi street"
+   },
+   {
+    "f": "Couché_du_soleil_à_Soweto_08.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC0",
+    "art": "Yasield",
+    "desc": "Visite à Vilakazi street"
+   }
+  ]
+ },
+ "r7cha-1": {
+  "q": "Witwatersrand gold mine headframe",
+  "c": []
+ },
+ "r7cha-2": {
+  "q": "Pap and chakalaka",
+  "c": [
+   {
+    "f": "Chakalaka.jpg",
+    "w": 2112,
+    "h": 2816,
+    "lic": "CC BY 2.0",
+    "art": "philipp from cape town, south africa",
+    "desc": "Chakalaka."
+   },
+   {
+    "f": "Not_even_the_sun_can_stop_him_from_selling_his_Chakalaka_03.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Justina Panduleni",
+    "desc": "This is an image with the theme \"Africa Creates\" from: Namibia"
+   },
+   {
+    "f": "Not_even_the_sun_can_stop_him_from_selling_his_Chakalaka_01.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Justina Panduleni",
+    "desc": "This is an image with the theme \"Africa Creates\" from: Namibia"
+   },
+   {
+    "f": "Not_even_the_sun_can_stop_him_from_selling_his_Chakalaka_02.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Justina Panduleni",
+    "desc": "This is an image with the theme \"Africa Creates\" from: Namibia"
+   },
+   {
+    "f": "Putu_pap_and_beans_with_chakalaka.JPG",
+    "w": 4608,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Lucinda jolly",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Chakalaka1.jpg",
+    "w": 768,
+    "h": 1280,
+    "lic": "CC BY-SA 4.0",
+    "art": "Peter Mfulo",
+    "desc": "Chaka Laka"
+   },
+   {
+    "f": "Chakalaka_meal.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Original flame",
+    "desc": "Serve chakalaka with meat"
+   },
+   {
+    "f": "Chakalaka_vegetable.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Original flame",
+    "desc": "Prepare chakalaka"
+   },
+   {
+    "f": "Woman_Beginning_the_Beer_Brewing_Process.png",
+    "w": 923,
+    "h": 1144,
+    "lic": "CC BY-SA 4.0",
+    "art": "hillaryshort.wordpress",
+    "desc": "Craft Beer Making"
+   }
+  ]
+ },
+ "r7chi-0": {
+  "q": "Matonge Ixelles",
+  "c": [
+   {
+    "f": "Ixelles_Matonge.jpg",
+    "w": 3024,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "BiiJii",
+    "desc": "Rue Francart, quartier \"Matonge\" à Bruxelles"
+   },
+   {
+    "f": "Bruxelles_Matonge_en_Couleurs_2009_002.jpg",
+    "w": 2494,
+    "h": 1866,
+    "lic": "CC BY-SA 3.0",
+    "art": "Varech",
+    "desc": "La fête Matonge en Couleurs 2009 à Ixelles, Bruxelles, Belgique."
+   },
+   {
+    "f": "Symbio_office_in_Galerie_Matonge,_Chaussée_de_Wavre,_Ixelles,_2012.jpg",
+    "w": 1174,
+    "h": 1765,
+    "lic": "CC0",
+    "art": "DimiTalen",
+    "desc": "Symbio office in Galerie Matonge, Chaussée de Wavre, Ixelles, 2012"
+   },
+   {
+    "f": "Nouvelle_alliance.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "BiiJii",
+    "desc": "Fresque dans le quartier Matongué (Ixelles, Bruxelles, Belgique)"
+   },
+   {
+    "f": "Monde_Paix.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "BiiJii",
+    "desc": "Rue Francart, quartier \"Matonge\" à Bruxelles"
+   },
+   {
+    "f": "L'amour_plus_fort_que_tout.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "BiiJii",
+    "desc": "Fresque dans le quartier Matongué (Ixelles, Bruxelles, Belgique)"
+   },
+   {
+    "f": "Berceau_Humanité.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "BiiJii",
+    "desc": "Rue Francart, quartier \"Matonge\" à Bruxelles"
+   },
+   {
+    "f": "Galerie_Matonge_(Ixelles).jpg",
+    "w": 4096,
+    "h": 3072,
+    "lic": "CC0",
+    "art": "Mellonne",
+    "desc": "Galerie Matonge (Ixelles) Entree chaussée de Wavre"
+   },
+   {
+    "f": "Galerie_Matonge_(Ixelles)_1.jpg",
+    "w": 3072,
+    "h": 4096,
+    "lic": "CC0",
+    "art": "Mellonne",
+    "desc": "Galerie Matonge, intérieur"
+   },
+   {
+    "f": "Galerie_Matonge_(Ixelles)_2.jpg",
+    "w": 3072,
+    "h": 4096,
+    "lic": "CC0",
+    "art": "Mellonne",
+    "desc": "Galerie Matonge à Ixelles, vue intérieure"
+   },
+   {
+    "f": "Bruxelles_Matonge_en_Couleurs_2009_001.jpg",
+    "w": 2608,
+    "h": 1952,
+    "lic": "CC BY-SA 3.0",
+    "art": "Varech",
+    "desc": "La fête Matonge en Couleurs 2009 à Ixelles, Bruxelles, Belgique."
+   },
+   {
+    "f": "Matonge.jpg",
+    "w": 2576,
+    "h": 1932,
+    "lic": "CC BY-SA 2.5",
+    "art": "Finne Boonen",
+    "desc": "The painting representing the African community near the Naamse Poort - Chéri Samba Porte de Namur, porte de l'amour?"
+   }
+  ]
+ },
+ "r7chi-1": {
+  "q": "Brazzaville Congo River rapids",
+  "c": []
+ },
+ "r7chi-2": {
+  "q": "Kwanga manioc",
+  "c": [
+   {
+    "f": "Kikwanga_(chikwangue)_à_la_façon_de_la_RDC_mais_sans_sauce_et_coupé.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Lyokoï",
+    "desc": "Baton de kikwanga (chikwangue) coupé en morceau et sans sauce."
+   },
+   {
+    "f": "Tchikwange.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC0",
+    "art": "Edsonasante",
+    "desc": "Chikwangue (kwanga), a traditional Congolese food made from fermented cassava, commonly consumed in the Democratic Republic of the Congo."
+   },
+   {
+    "f": "Kuanga.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC0",
+    "art": "Edsonasante",
+    "desc": "Chikwangue (kwanga), a traditional Congolese food made from fermented cassava, commonly consumed in the Democratic Republic of the Congo."
+   },
+   {
+    "f": "Kwanga.jpg",
+    "w": 4596,
+    "h": 3070,
+    "lic": "CC BY-SA 4.0",
+    "art": "OussamaHamama",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Image_de_manioc.jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY-SA 4.0",
+    "art": "Steve Dieu-veil",
+    "desc": "Chikwangue or chikuangue (kuanga in Lingala and Kikongo) – also called cassava stick or cassava bread. It is a traditional dish from the Congo River basin, cons"
+   },
+   {
+    "f": "Cassava_Bread_-_cassava_cooked_in_leaf_wrap_(Kwanga,_Chikwangue).jpg",
+    "w": 924,
+    "h": 818,
+    "lic": "CC BY-SA 4.0",
+    "art": "T.K. Naliaka",
+    "desc": "A stack of fully-cooked, leaf-wrapped packets as sold on the street, also with the leaves unwrapped to show the ready-to-eat cassava 'bread.' If kept in the coo"
+   },
+   {
+    "f": "Chikwangue_-_cooked_cassava,_showing_detail_of_popular_leaves_for_wrapping.jpg",
+    "w": 888,
+    "h": 732,
+    "lic": "CC BY-SA 4.0",
+    "art": "T.K. Naliaka",
+    "desc": "A cooked chikwangue, purchased from a Congo street vendor. Chikwangue is a popular starchy food from a recipe for cooking a roll of cassava dough (oftentimes ca"
+   },
+   {
+    "f": "Cassava_flour_-_rolling_dough.jpg",
+    "w": 962,
+    "h": 729,
+    "lic": "CC BY-SA 4.0",
+    "art": "T.K. Naliaka",
+    "desc": "Cassava flour wetted and pounded in a mortar, partially cooked, then kneaded together with a portion of uncooked dough is now formed into rolls that will be wra"
+   },
+   {
+    "f": "Lyon_7e_-_Restaurant_Africana,_michoui_de_bœuf_et_son_accompagnement_de_chicouangue.jpg",
+    "w": 4128,
+    "h": 3096,
+    "lic": "CC0",
+    "art": "Romainbehar",
+    "desc": "Michoui de bœuf et son accompagnement de chicouangue."
+   },
+   {
+    "f": "Chikwouangue.JPG",
+    "w": 1839,
+    "h": 3251,
+    "lic": "CC0",
+    "art": "Benoît Prieur",
+    "desc": "Chikwouangue (chikwangue), photographié aux boucheries André, à Rillieux-la-Pape (OpenFoodFacts)."
+   },
+   {
+    "f": "Cassava_flour_-_roll_of_dough_on_leaf_wrap.jpg",
+    "w": 921,
+    "h": 720,
+    "lic": "CC BY-SA 4.0",
+    "art": "T.K. Naliaka",
+    "desc": "Cassava flour with added water and pounded in a mortar, partially cooked, then kneaded together with a portion of uncooked dough is now formed into rolls that w"
+   },
+   {
+    "f": "Moambe_-_noix_de_palme_sauce_with_chicken.jpg",
+    "w": 904,
+    "h": 720,
+    "lic": "CC BY-SA 4.0",
+    "art": "T.K. Naliaka",
+    "desc": "Moambe sauce, here covering chicken, popular across central Africa. Crushing cooked, fresh pulp from the fruits of the oil palm, Elaeis guineensis and adding wa"
+   }
+  ]
+ },
+ "r7dho-0": {
+  "q": "Aapravasi Ghat",
+  "c": [
+   {
+    "f": "Apravasi_Ghat_Mauritius_02.jpg",
+    "w": 6720,
+    "h": 4480,
+    "lic": "CC BY-SA 4.0",
+    "art": "Suyash Dwivedi",
+    "desc": "Aapravasi Ghat and Museum, Mauritius"
+   },
+   {
+    "f": "Aapravasi_Ghat_Museum,_Mauritius_(41).jpg",
+    "w": 6720,
+    "h": 4480,
+    "lic": "CC BY-SA 4.0",
+    "art": "Suyash Dwivedi",
+    "desc": "Aapravasi Ghat Museum, Mauritius"
+   },
+   {
+    "f": "Aapravasi_ghat_museum,_Port_Louis,_Mauritius.jpg",
+    "w": 4632,
+    "h": 2608,
+    "lic": "CC BY-SA 3.0",
+    "art": "आशीष भटनागर",
+    "desc": "Aapravasi ghat museum, Port Louis, Mauritius"
+   },
+   {
+    "f": "Aapravasi_Ghat_latrines.jpg",
+    "w": 800,
+    "h": 600,
+    "lic": "CC BY-SA 2.0",
+    "art": "Avinash Meetoo",
+    "desc": "Latrines at Aapravasi Ghat in Mauritius."
+   },
+   {
+    "f": "Aapravasi_Ghat_2019-09-27_(4).jpg",
+    "w": 5120,
+    "h": 3840,
+    "lic": "CC BY-SA 4.0",
+    "art": "Z thomas",
+    "desc": "Eingang zum Weltkutturerbe Aapravasi Ghat in Port Louis, Mauritius"
+   },
+   {
+    "f": "Aapravasi_Ghat_2019-09-27_(2).jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 4.0",
+    "art": "Z thomas",
+    "desc": "Eingang zum Weltkutturerbe Aapravasi Ghat in Port Louis, Mauritius"
+   },
+   {
+    "f": "Old_monument_at_Aapravasi_ghat_museum,_Port_Louis,_Mauritius.jpg",
+    "w": 4632,
+    "h": 2608,
+    "lic": "CC BY-SA 3.0",
+    "art": "आशीष भटनागर",
+    "desc": "Old monument at Aapravasi ghat museum, Port Louis, Mauritius"
+   },
+   {
+    "f": "Aapravasi_Ghat_Museum,_Mauritius_(59).jpg",
+    "w": 6720,
+    "h": 4480,
+    "lic": "CC BY-SA 4.0",
+    "art": "Suyash Dwivedi",
+    "desc": "Aapravasi Ghat Museum, Mauritius"
+   },
+   {
+    "f": "Aapravasi_Ghat_2019-09-27_(5).jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 4.0",
+    "art": "Z thomas",
+    "desc": "Eingang zum Weltkutturerbe Aapravasi Ghat in Port Louis, Mauritius"
+   },
+   {
+    "f": "Historic_collection_at_Aapravasi_ghat_museum,_Port_Louis,_Mauritius.jpg",
+    "w": 2608,
+    "h": 4632,
+    "lic": "CC BY-SA 3.0",
+    "art": "आशीष भटनागर",
+    "desc": "Historic collection at Aapravasi ghat museum, Port Louis, Mauritius"
+   },
+   {
+    "f": "Aapravasi_Ghat_Museum,_Mauritius_(3).jpg",
+    "w": 6720,
+    "h": 4480,
+    "lic": "CC BY-SA 4.0",
+    "art": "Suyash Dwivedi",
+    "desc": "Aapravasi Ghat Museum, Mauritius"
+   },
+   {
+    "f": "Aapravasi_Ghat_Museum,_Mauritius_(31).jpg",
+    "w": 4480,
+    "h": 6720,
+    "lic": "CC BY-SA 4.0",
+    "art": "Suyash Dwivedi",
+    "desc": "Aapravasi Ghat Museum, Mauritius"
+   }
+  ]
+ },
+ "r7dho-1": {
+  "q": "Port Louis central market",
+  "c": [
+   {
+    "f": "Mauritius_-_Port_Louis_(Central_Market)_(17118303459).jpg",
+    "w": 4016,
+    "h": 6016,
+    "lic": "CC BY-SA 2.0",
+    "art": "Didier Baertschiger from Genève, Suisse",
+    "desc": "Mauritius - Port Louis (Central Market)"
+   },
+   {
+    "f": "Central_market,_Port_Louis,_Mauritius_1960s.jpg",
+    "w": 3822,
+    "h": 2507,
+    "lic": "CC BY-SA 4.0",
+    "art": "Oderuth",
+    "desc": "The old market in the 1960s"
+   },
+   {
+    "f": "Herbal_tisanes_for_several_ailments_on_sale_at_the_Central_Market,_Port_Louis,_Mauritius.jpg",
+    "w": 3888,
+    "h": 2592,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sushil Dawka",
+    "desc": "This is an image with the theme \"Health and Wellness in Africa\" from:"
+   },
+   {
+    "f": "(Covers_to)_Compagnie_universelle_du_Canal_maritime_de_Suez_-_Carte_de_l'isthme._dresse_sous_la_direction_de_Mr._Voisin_(IA_dr_covers-to-compagnie-universelle-du-canal-maritime-de-suez-carte-de-lis-13106001).jpg",
+    "w": 3631,
+    "h": 6004,
+    "lic": "Public domain",
+    "art": "Voisin, Francois Philippe, 1821-1918 Schièble, Erhard (1821 - 1880) Compagnie un",
+    "desc": "Zoomable full resolution image available at davidrumsey.com.This image 13106.001 is a part of image group 13106.000.Chromolithograph map, on sheet 119x81, secti"
+   },
+   {
+    "f": "Compagnie_universelle_du_Canal_maritime_de_Suez_-_Carte_de_l'isthme._dresse_sous_la_direction_de_Mr._Voisin_(IA_dr_compagnie-universelle-du-canal-maritime-de-suez-carte-de-listhme-dresse-13106002).jpg",
+    "w": 1161,
+    "h": 1536,
+    "lic": "Public domain",
+    "art": "Voisin, Francois Philippe, 1821-1918 Schièble, Erhard (1821 - 1880) Compagnie un",
+    "desc": "Zoomable full resolution image available at davidrumsey.com.This image 13106.002 is a part of image group 13106.000.Chromolithograph map, on sheet 119x81, secti"
+   }
+  ]
+ },
+ "r7dho-2": {
+  "q": "Sugarcane field Mauritius",
+  "c": []
+ },
+ "r7ful-0": {
+  "q": "Ful medames cart Cairo",
+  "c": [
+   {
+    "f": "Open_kitchen_and_automobiles_in_Cairo.jpg",
+    "w": 1920,
+    "h": 2560,
+    "lic": "CC BY 2.0",
+    "art": "Atsuto from Japan",
+    "desc": "Open kitchen and automobiles in Cairo."
+   },
+   {
+    "f": "A_Barrow_Restaurant._(1911)_-_TIMEA_(cropped).jpg",
+    "w": 1021,
+    "h": 635,
+    "lic": "CC BY-SA 2.5",
+    "art": "Sladen, Douglas Brooke Wheelton, 1856-1947",
+    "desc": "A man is selling some food from a cart to a veiled woman. Black-and-white photograph."
+   },
+   {
+    "f": "A_Barrow_Restaurant._(1911)_-_TIMEA.jpg",
+    "w": 1024,
+    "h": 700,
+    "lic": "CC BY-SA 2.5",
+    "art": "Sladen, Douglas Brooke Wheelton, 1856-1947",
+    "desc": "A man is selling some food from a cart to a veiled woman. Black-and-white photograph."
+   },
+   {
+    "f": "Flickr_-_Bakar_88_-_So,_you_are_in_Egypt_-))_-_يبقي_أنت_أكيد_في_مصر_-)).jpg",
+    "w": 1024,
+    "h": 819,
+    "lic": "CC BY 2.0",
+    "art": "Andrew A. Shenouda from Cairo, Egypt",
+    "desc": "The bean seller is so kind with the donkey. When he pass there in the morning, he let the donkey make his sound instead of the seller. He always cares about his"
+   }
+  ]
+ },
+ "r7ful-1": {
+  "q": "Ta'ameya Egypt",
+  "c": []
+ },
+ "r7ful-2": {
+  "q": "Al-Muizz Street Cairo",
+  "c": [
+   {
+    "f": "Boys_playing_street_football_in_Egypt.jpg",
+    "w": 2958,
+    "h": 1929,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mohamed Hozyen Ahmed",
+    "desc": "Children playing street football in Egypt, one of the most famous games in Africa. Location: Al-Mu'izz Street, at the exterior of Al-Hakim mosque - Camera locat"
+   },
+   {
+    "f": "Egypt,_Cairo,_Muizz_Market_Street,_Islamic_Cairo.jpg",
+    "w": 3072,
+    "h": 2048,
+    "lic": "CC BY 4.0",
+    "art": "Vyacheslav Argenberg",
+    "desc": "Cairo, Egypt: Cairo locals walk the market street of Islamic Cairo. The area around Muizz Street contains many historical buildings ranging from Fatimid, Ayyubi"
+   },
+   {
+    "f": "Islamic-cairo-street.jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY 2.0",
+    "art": "Joonas Plaan from Tallinn, Estonia",
+    "desc": "Muizz Street in the old Islamic Cairo district. Mashrabiya (wooden grilles) on balcony windows. The Sabil of Abd al-Rahman Katkhuda is in backround."
+   },
+   {
+    "f": "Madrasa_of_al-Nasir_Muhammad_-_Muizz_Street_Cairo_(1).jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY 3.0 pl",
+    "art": "Radosław Botev",
+    "desc": "Madrasa of al-Nasir Muhammad, Muizz Street, Cairo, Egypt"
+   },
+   {
+    "f": "Madrasa_of_al-Nasir_Muhammad_-_Muizz_Street_Cairo_(2).jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY 3.0 pl",
+    "art": "Radosław Botev",
+    "desc": "Madrasa of al-Nasir Muhammad, Muizz Street, Cairo, Egypt"
+   },
+   {
+    "f": "Al_Qasby_Alley_at_the_corner_with_Muizz_Street_02.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY 4.0",
+    "art": "Marsupium",
+    "desc": "Al Qasby Alley at the corner with Muizz Street in Islamic Cairo, Egypt"
+   },
+   {
+    "f": "Muizz_Street_between_Al_Mousky_Street_and_Qalawun_complex_06.jpg",
+    "w": 3000,
+    "h": 4000,
+    "lic": "CC BY 4.0",
+    "art": "Marsupium",
+    "desc": "Muizz Street between Al Mousky Street and Qalawun complex in Islamic Cairo, Egypt"
+   },
+   {
+    "f": "Al_Qasby_Alley_at_the_corner_with_Muizz_Street_01.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY 4.0",
+    "art": "Marsupium",
+    "desc": "Al Qasby Alley at the corner with Muizz Street in Islamic Cairo, Egypt"
+   },
+   {
+    "f": "Muizz_Street_between_Al_Mousky_Street_and_Qalawun_complex_01.jpg",
+    "w": 3000,
+    "h": 4000,
+    "lic": "CC BY 4.0",
+    "art": "Marsupium",
+    "desc": "Muizz Street between Al Mousky Street and Qalawun complex in Islamic Cairo, Egypt"
+   },
+   {
+    "f": "Muizz_Street_between_Al_Mousky_Street_and_Qalawun_complex_05.jpg",
+    "w": 3000,
+    "h": 4000,
+    "lic": "CC BY 4.0",
+    "art": "Marsupium",
+    "desc": "Muizz Street between Al Mousky Street and Qalawun complex in Islamic Cairo, Egypt"
+   },
+   {
+    "f": "Muizz_Street_between_Al_Mousky_Street_and_Qalawun_complex_02.jpg",
+    "w": 3000,
+    "h": 4000,
+    "lic": "CC BY 4.0",
+    "art": "Marsupium",
+    "desc": "Muizz Street between Al Mousky Street and Qalawun complex in Islamic Cairo, Egypt"
+   },
+   {
+    "f": "Muizz_Street_between_Al_Mousky_Street_and_Qalawun_complex_03.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY 4.0",
+    "art": "Marsupium",
+    "desc": "Muizz Street between Al Mousky Street and Qalawun complex in Islamic Cairo, Egypt"
+   }
+  ]
+ },
+ "r7har-0": {
+  "q": "Chebakia",
+  "c": [
+   {
+    "f": "Chebakia.jpg",
+    "w": 1976,
+    "h": 1862,
+    "lic": "CC BY-SA 3.0",
+    "art": "Indif",
+    "desc": "Chebakia, pâtisserie marocaine"
+   },
+   {
+    "f": "Pâtisserie_marocaine_013.JPG",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 3.0",
+    "art": "Arnaud 25",
+    "desc": "Pastries of Morocco"
+   },
+   {
+    "f": "Ary-chebbaqiya_tot_seu.jpg",
+    "w": 2256,
+    "h": 1496,
+    "lic": "CC BY-SA 4.0",
+    "art": "Lucyin",
+    "desc": "chebbakiya"
+   },
+   {
+    "f": "Ary-chebbaqiya_assîtêye.jpg",
+    "w": 2256,
+    "h": 1496,
+    "lic": "CC BY-SA 4.0",
+    "art": "Lucyin",
+    "desc": "ene assîtêye di \"chebbakiyas\""
+   },
+   {
+    "f": "PikiWiki_Israel_49804_mimouna_celebrations.jpg",
+    "w": 5312,
+    "h": 2988,
+    "lic": "CC BY 2.5",
+    "art": "לליב גל",
+    "desc": "Mimouna celebrations"
+   },
+   {
+    "f": "Fes-Morocco_08.jpg",
+    "w": 3984,
+    "h": 2656,
+    "lic": "CC BY-SA 4.0",
+    "art": "Werner100359",
+    "desc": "Visit in Fes December,27th 2019 to January 1st,2020"
+   },
+   {
+    "f": "Griwech_(ou_griouech,_ou_griwèche).jpg",
+    "w": 4248,
+    "h": 3174,
+    "lic": "CC BY-SA 4.0",
+    "art": "Opsylac",
+    "desc": "Griwech : North African pastry that is braided, soaked in honey and sprinkled with sesame seeds."
+   },
+   {
+    "f": "Griouech_tressée_(griwesh,_griwèche).jpg",
+    "w": 4368,
+    "h": 2885,
+    "lic": "CC BY-SA 4.0",
+    "art": "Opsylac",
+    "desc": "Griouech algérienne (pâtisserie) en forme de tresse."
+   },
+   {
+    "f": "Makroudh_Pâtisserie_tunisienne_12.jpg",
+    "w": 4477,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Zeinebtakouti",
+    "desc": "Spécialité de la ville de Kairouan (Tunisie)"
+   },
+   {
+    "f": "Ary_chebbakiya_bouchnikha_بو_شنيخة.jpg",
+    "w": 2256,
+    "h": 1496,
+    "lic": "CC BY-SA 4.0",
+    "art": "Lucyin",
+    "desc": "påstaedjreye marokinne lomêye بو شنيخة (bo chnikha) sorlon l' flormint a grinnes del plante do minme no (Visnaga daucoides)"
+   },
+   {
+    "f": "Ary_bouchnikha_بو_شنيخة_deus_sinses.jpg",
+    "w": 2256,
+    "h": 1496,
+    "lic": "CC BY-SA 4.0",
+    "art": "Lucyin",
+    "desc": "påstaedjreye marokinne lomêye بو شنيخة (bo chnikha) sorlon l' flormint a grinnes del plante do minme no (Visnaga daucoides) (a droete sol foto)"
+   },
+   {
+    "f": "Ary_bouchnikha_بو_شنيخة_deus_sinses_sicrijhaedje.jpg",
+    "w": 1484,
+    "h": 1432,
+    "lic": "CC BY-SA 4.0",
+    "art": "Lucyin",
+    "desc": "påstaedjreye marokinne lomêye بو شنيخة (bo chnikha) sorlon l' flormint a grinnes del plante do minme no (Visnaga daucoides)"
+   }
+  ]
+ },
+ "r7har-1": {
+  "q": "Jemaa el-Fnaa storyteller",
+  "c": [
+   {
+    "f": "Storytellers_in_Jemaa_el-Fnaa_(Marrakech,_Morocco)_(15722800436).jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC0",
+    "art": "Carlos ZGZ from Paris, France",
+    "desc": "This is a FREE photo! Yes, all the photos in my gallery are free! :) You can download it at full resolution (check the “all sizes” option) and do whatever you w"
+   }
+  ]
+ },
+ "r7har-2": {
+  "q": "Ramadan iftar Morocco",
+  "c": []
+ },
+ "r7kap-0": {
+  "q": "Katutura Windhoek",
+  "c": []
+ },
+ "r7kap-1": {
+  "q": "Single Quarters market Katutura",
+  "c": []
+ },
+ "r7kap-2": {
+  "q": "Independence Memorial Museum Windhoek",
+  "c": [
+   {
+    "f": "Namibia_2017-06_(001)_Lederschurz_der_San.jpg",
+    "w": 2862,
+    "h": 4526,
+    "lic": "Public domain",
+    "art": "Kürschner (talk) 07:35, 28 June 2017 (UTC)",
+    "desc": "Independence Memorial Museum, Windhoek, Namibia: Antilopenleder/fell-Schurz der San."
+   },
+   {
+    "f": "Unabhängigkeits-Gedenkmuseum_Windhoek,_Luftaufnahme_(2017).jpg",
+    "w": 4928,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "Olga Ernst &amp; Hp.Baumeler",
+    "desc": "Independence Memorial Museum Windhoek, Aerial view (2017)"
+   },
+   {
+    "f": "Windhuk_Christuskirche_&_Independence_Memorial_Museum_1.jpg",
+    "w": 4564,
+    "h": 3410,
+    "lic": "CC BY-SA 4.0",
+    "art": "Zairon",
+    "desc": "Christ Church &amp; Independence Memorial Museum, Windhoek, Region of Khomas, Namibia"
+   },
+   {
+    "f": "Windhuk_Christuskirche_&_Independence_Memorial_Museum_2.jpg",
+    "w": 4542,
+    "h": 3380,
+    "lic": "CC BY-SA 4.0",
+    "art": "Zairon",
+    "desc": "Christ Church &amp; Independence Memorial Museum, Windhoek, Region of Khomas, Namibia"
+   },
+   {
+    "f": "Windhuk_Christuskirche_&_Independence_Memorial_Museum_3.jpg",
+    "w": 3448,
+    "h": 4144,
+    "lic": "CC BY-SA 4.0",
+    "art": "Zairon",
+    "desc": "Christ Church &amp; Independence Memorial Museum, Windhoek, Region of Khomas, Namibia"
+   }
+  ]
+ },
+ "r7kel-0": {
+  "q": "Black Star Gate Accra",
+  "c": []
+ },
+ "r7kel-1": {
+  "q": "Osu Oxford Street Accra",
+  "c": [
+   {
+    "f": "Oxford_Street,_Korle-Klottey_(P1090853).jpg",
+    "w": 4203,
+    "h": 3152,
+    "lic": "CC BY-SA 4.0",
+    "art": "Matti Blume",
+    "desc": "Street scene on Oxford Street, Osu"
+   },
+   {
+    "f": "Oxford_Street,_Korle-Klottey_(P1090851).jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Matti Blume",
+    "desc": "Pharmacy on Oxford Street in Osu"
+   },
+   {
+    "f": "Oxford_Street,_Korle-Klottey_(P1090854).jpg",
+    "w": 3665,
+    "h": 2443,
+    "lic": "CC BY-SA 4.0",
+    "art": "Matti Blume",
+    "desc": "Petrol station on Oxford Street, Osu"
+   },
+   {
+    "f": "Oxford_Street_Accra_2015_B001c.jpg",
+    "w": 1080,
+    "h": 1080,
+    "lic": "CC BY 2.0",
+    "art": "MinaLegend (= Mina Legnered on Flickr)",
+    "desc": "Original caption: \"The Oxford Street in Accra.\" (The contemporary Cantonments Road is the former Oxord Steet.)"
+   },
+   {
+    "f": "Oxford_Street,_Korle-Klottey_(P1090855).jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Matti Blume",
+    "desc": "Petrol station on Oxford Street, Osu"
+   },
+   {
+    "f": "Oxford_Street,_Korle-Klottey_(P1090849).jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Matti Blume",
+    "desc": "Street in Osu"
+   },
+   {
+    "f": "Oxford_Street,_Korle-Klottey_(P1100503).jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Matti Blume",
+    "desc": ""
+   },
+   {
+    "f": "Real_estate_building_at_Osu.jpg",
+    "w": 4020,
+    "h": 6036,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kwameghana",
+    "desc": "This is an image with the theme \"Home + Habitat in Africa\" from:"
+   },
+   {
+    "f": "MTN_MoMo_stand,_Korle-Klottey_(P1090857).jpg",
+    "w": 3456,
+    "h": 4608,
+    "lic": "CC BY-SA 4.0",
+    "art": "Matti Blume",
+    "desc": "MTN Mobile Money agent stand in Osu"
+   },
+   {
+    "f": "Frankies_Hotel,_Korle-Klottey_(P1100233).jpg",
+    "w": 3456,
+    "h": 4608,
+    "lic": "CC BY-SA 4.0",
+    "art": "Matti Blume",
+    "desc": "Frankie’s Hotel, Osu, Greater Accra"
+   },
+   {
+    "f": "Mercedes_300_SL,_Korle-Klottey_(P1100504).jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Matti Blume",
+    "desc": "Osu"
+   },
+   {
+    "f": "A_young_man_selling_sunglasses.jpg",
+    "w": 2160,
+    "h": 3840,
+    "lic": "CC BY-SA 4.0",
+    "art": "Shahadusadik",
+    "desc": "This is a Ghanaian young man selling sunglasses at Osu Oxford street in Accra"
+   }
+  ]
+ },
+ "r7kel-2": {
+  "q": "Red red Ghana beans",
+  "c": [
+   {
+    "f": "Gari_and_Beans_with_Red_Red_and_Eg.jpg",
+    "w": 1920,
+    "h": 2560,
+    "lic": "CC BY-SA 4.0",
+    "art": "Iamrobotboy",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Beans,_gari,_red_oil_and_ripe_plantain.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kwameghana",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Red_red_and_ripe_plantain.jpg",
+    "w": 563,
+    "h": 1000,
+    "lic": "CC BY-SA 4.0",
+    "art": "daSupremo",
+    "desc": "Beans and fried plantain"
+   },
+   {
+    "f": "Beans_and_red_oil.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kwameghana",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Rice_and_beans_stew.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kwameghana",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Beans_with_Fried_Plantain.jpg",
+    "w": 4698,
+    "h": 3356,
+    "lic": "CC BY-SA 4.0",
+    "art": "Flixtey",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Beans,_Palm_oil,_Gari_and_Fried_Plantains.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 4.0",
+    "art": "Enock4seth",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Ghanaian_Beans,_plantain_(non-sweet_banana)_and_chicken.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 2.0",
+    "art": "Hiroo Yamagata",
+    "desc": "Ghanaian style cooked Beans, Plantain (non-sweet banana) and Chicken, cuisine dish food, in Ghana."
+   },
+   {
+    "f": "Beans.jpg",
+    "w": 960,
+    "h": 960,
+    "lic": "CC BY 3.0",
+    "art": "Kwabena",
+    "desc": "Beans with fried plantain and gari"
+   },
+   {
+    "f": "Gari_and_Beans.JPG",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bonnahjnr",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Local_Ghanaian_Food,_Beans_and_Plantain.jpg",
+    "w": 4608,
+    "h": 2592,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mwintirew",
+    "desc": "Beans and plantain also known as \"Red Red\" or \"Gob3\" is a popular Ghanaian bean and fish stew served with fried ripe plantain and often accompanied with gari, f"
+   },
+   {
+    "f": "Yo_ke_Gari_in_leaves.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kwameghana",
+    "desc": "This is an image of food from"
+   }
+  ]
+ },
+ "r7maf-0": {
+  "q": "Kaolack peanut",
+  "c": []
+ },
+ "r7maf-1": {
+  "q": "Dakar-Niger railway",
+  "c": []
+ },
+ "r7maf-2": {
+  "q": "Niger River Bamako",
+  "c": [
+   {
+    "f": "Dan_Flore_Bamako-Mali-Boat-on-the-Niger-River-and-King-Fahd-Bridge.jpg",
+    "w": 3624,
+    "h": 1992,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dan Flore",
+    "desc": "Taken in Bamako, Mali in May 2009."
+   },
+   {
+    "f": "Bamako-Le_Niger_(AOF).jpg",
+    "w": 1626,
+    "h": 1052,
+    "lic": "Public domain",
+    "art": "François-Edmond Fortier (1862-1928)",
+    "desc": "*François-Edmond Fortier, Bamako. Le Niger. Afrique Occidentale - Soudan."
+   },
+   {
+    "f": "Fleuve_Niger_-_Environs_de_Bamako,_MALI.jpg",
     "w": 5184,
     "h": 3456,
     "lic": "CC BY-SA 4.0",
-    "art": "Cethuyghe",
-    "desc": "A small heron is chilling on a natural raft on the Congo River, drifting past the large city of Kinshasa"
+    "art": "Carolinerre",
+    "desc": "This is an image with the theme \"Africa on the Move or Transport\" from: Mali"
    },
    {
-    "f": "Sun_Set_by_the_Congo_River-1_-_Kinshasa,_DRC.jpg",
-    "w": 1273,
-    "h": 855,
+    "f": "Pont_des_Martyrs_Bamako_(cropped).jpg",
+    "w": 4442,
+    "h": 2498,
     "lic": "CC BY-SA 4.0",
-    "art": "Rahul Tilak",
-    "desc": "This is an image with the theme \"Africa on the Move or Transport\" from: Democratic Republic of the Congo"
+    "art": "Gregor Rom",
+    "desc": "Pont des Martyrs across river Niger in Bamako"
    },
    {
-    "f": "Sun_Set_by_the_Congo_River-2_-_Kinshasa,_DRC.jpg",
-    "w": 1272,
-    "h": 856,
+    "f": "Bamako_ACI_2000_Aeriel.jpg",
+    "w": 5172,
+    "h": 2906,
     "lic": "CC BY-SA 4.0",
-    "art": "Rahul Tilak",
-    "desc": "This is an image with the theme \"Africa on the Move or Transport\" from: Democratic Republic of the Congo"
+    "art": "Mark Fischer",
+    "desc": "This is an image with the theme \"Home + Habitat in Africa\" from:"
    },
    {
-    "f": "Sun_Set_by_the_Congo_River-5_-_Kinshasa,_DRC.jpg",
-    "w": 1268,
-    "h": 856,
+    "f": "Bamako_at_Night_(45407846292).jpg",
+    "w": 4855,
+    "h": 3237,
+    "lic": "CC BY-SA 2.0",
+    "art": "Mark Fischer",
+    "desc": "The view from the ACI 2000 neighborhood south over the Niger River and the Badalabougou neighborhood of Bamako, Mali."
+   },
+   {
+    "f": "EntryCiteNiger.jpg",
+    "w": 4896,
+    "h": 3672,
     "lic": "CC BY-SA 4.0",
-    "art": "Rahul Tilak",
-    "desc": "This is an image with the theme \"Africa on the Move or Transport\" from: Democratic Republic of the Congo"
+    "art": "GMason",
+    "desc": "bridge at th entry of the Cité du Niger in Bamako"
    },
    {
-    "f": "Fleuve_Congo_Kinshasa_8.JPG",
-    "w": 4000,
-    "h": 2664,
-    "lic": "CC BY-SA 3.0",
-    "art": "Serein",
-    "desc": "Banks of Congo River in Kinshasa"
-   }
-  ]
- },
- "r6xrhu-0": {
-  "q": "Dig for Victory poster",
-  "c": [
-   {
-    "f": "INF3-95_Food_Production_Dig_for_Victory_Artist_Mary_Tunbridge.jpg",
-    "w": 2382,
-    "h": 3600,
-    "lic": "Public domain",
-    "art": "Mary Tunbridge",
-    "desc": ""
-   },
-   {
-    "f": "INF3-96_Food_Production_Dig_for_Victory_Artist_Peter_Fraser.jpg",
-    "w": 2456,
-    "h": 3580,
-    "lic": "Public domain",
-    "art": "Peter Fraser",
-    "desc": ""
-   },
-   {
-    "f": "Dig_for_Victory_For_Their_Sake_--_Grow_Your_Own_Vegetables_-_DPLA_-_c40638b923ec6126a089af45a758ab8c.jpg",
-    "w": 3000,
-    "h": 4538,
-    "lic": "Public domain",
-    "art": "",
-    "desc": "Booted leg stepping on a spade shovel sinking into the ground. Children's faces as background. 51-3083."
-   },
-   {
-    "f": "Dig_Down_Deep_For_Victory_1942_-_NARA_-_534049.jpg",
-    "w": 2205,
-    "h": 3000,
-    "lic": "Public domain",
-    "art": "Unknown authorUnknown author or not provided",
-    "desc": ""
-   },
-   {
-    "f": "The_Royal_Exchange_in_London_in_use_as_a_Ministry_of_Information_'special_poster_site'_with_a_'Dig_for_Victory_banner'_across_the_entrance_in_1940._D1494.jpg",
-    "w": 2387,
-    "h": 1772,
-    "lic": "Public domain",
-    "art": "Ministry of Information Photo Division Photographer",
-    "desc": "The Royal Exchange in London in use as a Ministry of Information 'special poster site' with a 'Dig for Victory banner' across the entrance in 1940. A view of th"
-   },
-   {
-    "f": "INF3-98_Food_Production_Dig_for_Plenty_Artist_Le_Bon.jpg",
-    "w": 2416,
-    "h": 3640,
-    "lic": "Public domain",
-    "art": "Mary Le Bon",
-    "desc": ""
-   },
-   {
-    "f": "Memory_of_Victory,_1925.jpg",
-    "w": 773,
-    "h": 1008,
-    "lic": "Public domain",
-    "art": "Hasan Sabri",
-    "desc": "Hatıra-i Zafer (Memory of Victory) by Hasan Sabri in 1925. Commander-in-Chief Mustafa Kemal Pasha (Atatürk) at the top, and other generals at the below, left to"
-   },
-   {
-    "f": "New_York,_New_York._Workers'_bookshop_in_a_building_on_13th_Street_8d08139v.jpg",
-    "w": 1024,
-    "h": 795,
-    "lic": "Public domain",
-    "art": "Marjory Collins",
-    "desc": "Title: New York, New York. Workers' bookshop in a building on 13th Street between University Place and Broadway, which is the headquarters of the Communist part"
-   },
-   {
-    "f": "Ministry_of_Information_Campaign_Posters,_UK,_1942_D12032.jpg",
-    "w": 769,
-    "h": 800,
-    "lic": "Public domain",
-    "art": "Ministry of Information Photo Division Photographer",
-    "desc": "Ministry of Information Campaign Posters, UK, 1942 A car travels past a row of Ministry of Information posters, somewhere in Britain. Left to right, the posters"
-   },
-   {
-    "f": "Ministry_of_Information_Campaign_Posters,_London,_UK,_1940_D1497.jpg",
-    "w": 5622,
-    "h": 3726,
-    "lic": "Public domain",
-    "art": "Ministry of Information Photo Division Photographer",
-    "desc": "Ministry of Information Campaign Posters, London, UK, 1940 A view of Marble Arch in London, which is used as a Ministry of Information 'special poster site'. On"
-   },
-   {
-    "f": "Ministry_of_Information_Campaign_Posters,_London,_UK,_1940_D650A.jpg",
-    "w": 800,
-    "h": 586,
-    "lic": "Public domain",
-    "art": "Ministry of Information Photo Division Photographer",
-    "desc": "Ministry of Information Campaign Posters, London, UK, 1940 A civilian walks past a large horizontal 'Dig for Victory' poster, which can be seen on railings some"
-   },
-   {
-    "f": "Ministry_of_Information_posters_on_display_in_a_British_street_during_1942._D12029.jpg",
-    "w": 1772,
-    "h": 1810,
-    "lic": "Public domain",
-    "art": "Ministry of Information Photo Division Photographer",
-    "desc": "Ministry of Information posters on display in a British street during 1942. A row of Ministry of Information posters on a wall somewhere in Britain. Left to rig"
-   }
-  ]
- },
- "r6xtuc-0": {
-  "q": "cassava roots harvest Brazil",
-  "c": []
- },
- "r6xbas-0": {
-  "q": "Tetouan medina",
-  "c": [
-   {
-    "f": "Tetouan_Old_Medina_streets.jpg",
-    "w": 2448,
-    "h": 3264,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ideophagous",
-    "desc": "Tetouan Old Medina streets"
-   },
-   {
-    "f": "Tetouan_Old_Medina_streets_2.jpg",
-    "w": 3060,
-    "h": 4080,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ideophagous",
-    "desc": "Tetouan Old Medina streets"
-   },
-   {
-    "f": "Tetouan,_near_the_Medina_and_Qasba.jpg",
-    "w": 4080,
-    "h": 3060,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ideophagous",
-    "desc": "Tetouan, near the Medina and Qasba"
-   },
-   {
-    "f": "Tetouan_Old_Medina_streets_6.jpg",
-    "w": 2448,
-    "h": 3264,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ideophagous",
-    "desc": "Tetouan Old Medina streets"
-   },
-   {
-    "f": "Tetouan_Old_Medina_streets_5.jpg",
-    "w": 3060,
-    "h": 4080,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ideophagous",
-    "desc": "Tetouan Old Medina streets"
-   },
-   {
-    "f": "Tetouan_Old_Medina_streets_4.jpg",
-    "w": 4080,
-    "h": 3060,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ideophagous",
-    "desc": "Tetouan Old Medina streets"
-   },
-   {
-    "f": "Tetouan,_near_the_Medina_and_Qasba_2.jpg",
+    "f": "Statue_de_la_maternité_-_Cité_du_Niger_-_Bamako.jpg",
     "w": 3264,
     "h": 2448,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ideophagous",
-    "desc": "Tetouan, near the Medina and Qasba"
+    "lic": "Public domain",
+    "art": "Rgaudin",
+    "desc": "Statue de la maternité - Cité du Niger - Bamako, Mali"
    },
    {
-    "f": "Tetouan,_near_the_Medina_and_Qasba_4.jpg",
-    "w": 2448,
-    "h": 3264,
+    "f": "SwimmingPoolInCiteNiger.jpg",
+    "w": 4896,
+    "h": 3672,
     "lic": "CC BY-SA 4.0",
-    "art": "Ideophagous",
-    "desc": "Tetouan, near the Medina and Qasba"
+    "art": "GMason",
+    "desc": "swimming pool in a typical Cité du Niger residency"
    },
    {
-    "f": "Tetouan_Old_Medina_streets_3.jpg",
-    "w": 2448,
-    "h": 3264,
+    "f": "PontCiteDuNiger.jpg",
+    "w": 4896,
+    "h": 3672,
     "lic": "CC BY-SA 4.0",
-    "art": "Ideophagous",
-    "desc": "Tetouan Old Medina streets"
+    "art": "GMason",
+    "desc": "western bridge on the Cité du Niger"
    },
    {
-    "f": "Tetouan,_near_the_Medina_and_Qasba_3.jpg",
-    "w": 3060,
-    "h": 4080,
+    "f": "StatueCiteNigerBamako.jpg",
+    "w": 3672,
+    "h": 4896,
     "lic": "CC BY-SA 4.0",
-    "art": "Ideophagous",
-    "desc": "Tetouan, near the Medina and Qasba"
+    "art": "GMason",
+    "desc": "Statue in the Cité du Niger, Bamako"
    },
    {
-    "f": "Tetouan,_near_the_Medina_and_Qasba_8.jpg",
-    "w": 3060,
-    "h": 4080,
+    "f": "ContrastsinCiteNiger.jpg",
+    "w": 4896,
+    "h": 3672,
     "lic": "CC BY-SA 4.0",
-    "art": "Ideophagous",
-    "desc": "Tetouan, near the Medina and Qasba"
-   },
-   {
-    "f": "Tetouan,_near_the_Medina_and_Qasba_5.jpg",
-    "w": 3060,
-    "h": 4080,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ideophagous",
-    "desc": "Tetouan, near the Medina and Qasba"
+    "art": "GMason",
+    "desc": "shelter contrasting with a nice house in Cité du Niger"
    }
   ]
+ },
+ "r7mal-0": {
+  "q": "Stellenbosch Cape Dutch",
+  "c": [
+   {
+    "f": "Satellite_image_of_Cape_peninsula.jpg",
+    "w": 2184,
+    "h": 1377,
+    "lic": "Public domain",
+    "art": "NASA",
+    "desc": "PIA04961: Cape Town, South Africa, Perspective View, Landsat Image over SRTM Elevation. Cape Town and the Cape of Good Hope, South Africa, appear in the foregro"
+   },
+   {
+    "f": "Stellenbosch_Part_II_-_Stellenbosch3758.jpg",
+    "w": 5292,
+    "h": 3528,
+    "lic": "CC0",
+    "art": "lumoplank",
+    "desc": "A Dutch Reformed church building dating to 1840, with a Cape Dutch gabled façade and a separate bell tower structure."
+   },
+   {
+    "f": "Administrative_centres_of_Dutch_Cape_Colony.png",
+    "w": 1986,
+    "h": 685,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ariel196",
+    "desc": "The four regions and administrative centres of Dutch Cape Colony at the eve of British occupation 1795/96: Cape Town (green), Stellenbosch (orange), Swellendam "
+   },
+   {
+    "f": "The_Dutch_Colony_of_the_Cape_of_Good_Hope_by_William_Faden,_1795.jpg",
+    "w": 2089,
+    "h": 3100,
+    "lic": "Public domain",
+    "art": "William Faden",
+    "desc": "An excellent example of the second edition of Faden’s map, originally published in 1782. The map covers the region from Klipping Island and St. Helen’s Bay in t"
+   },
+   {
+    "f": "The_Dutch_Colony_of_the_Cape_of_Good_Hope_by_William_Faden,_1795,_crop.jpg",
+    "w": 1409,
+    "h": 1059,
+    "lic": "Public domain",
+    "art": "William Faden",
+    "desc": "An excellent example of the second edition of Faden’s map, originally published in 1782. The map covers the region from Klipping Island and St. Helen’s Bay in t"
+   },
+   {
+    "f": "Stellenbosch_Great_Drakenstein_Mountians_and_DeZalze_Golf_Estate.jpg",
+    "w": 8725,
+    "h": 1984,
+    "lic": "CC BY-SA 4.0",
+    "art": "SkyPixels",
+    "desc": "The Stellenbosch mountains form a link in the chain of mountains along the south coast of the Western Cape, to the southern tip of Africa (Agulhas). The Stellen"
+   },
+   {
+    "f": "Kapkolonie_1795.jpg",
+    "w": 1000,
+    "h": 876,
+    "lic": "CC BY-SA 3.0",
+    "art": "User:Roxanna",
+    "desc": "The four regions and administrative centres of Dutch Cape Colony at the eve of British occupation 1795/96: Cape Town (green), Stellenbosch (orange), Swellendam "
+   },
+   {
+    "f": "Power_Magazine_Gable,_Stellenbosch.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Martinvl",
+    "desc": "Gable of the Powder Magazine at Stellenbosch, South Africa, built by the Dutch East India Company (VOC) in 1777. The \"C\" above the VOC monogram identifies the \""
+   },
+   {
+    "f": "47_Dorp_Street,_Stellenbosch.jpg",
+    "w": 1200,
+    "h": 931,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ossewa",
+    "desc": "This property originally formed part of the farm Vredenlust which was granted to Christoffel Henske in 1781. This cottage is one of a row of six similar semi-de"
+   },
+   {
+    "f": "Cape_Town_2012_05_13_0271_(7179911151).jpg",
+    "w": 3872,
+    "h": 2592,
+    "lic": "CC BY-SA 2.0",
+    "art": "Harvey Barrison from Massapequa, NY, USA",
+    "desc": "Paarl derived from Parel, meaning Pearl in Dutch is a town in the Western Cape province of South Africa. Its the third oldest European settlement after Cape Tow"
+   },
+   {
+    "f": "50_Dorp_Street,_Stellenbosch.jpg",
+    "w": 983,
+    "h": 1200,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ossewa",
+    "desc": "This imposing architectural complex consists of a Cape-Dutch house which was erected in about 1815 and a double-storeyed annex which dates back to about 1960. T"
+   },
+   {
+    "f": "Divisional_Council_Building_in_Stellenbosch.JPG",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 3.0",
+    "art": "HelenOnline",
+    "desc": "The Stellenbosch office of the Cape Winelands District Municipality at 46 Alexander Street is a modern building in the Cape Dutch Revival style protected to pre"
+   }
+  ]
+ },
+ "r7mal-1": {
+  "q": "Franschhoek",
+  "c": [
+   {
+    "f": "Franschhoek_2022_03.jpg",
+    "w": 13992,
+    "h": 3686,
+    "lic": "CC BY-SA 4.0",
+    "art": "TapticInfo",
+    "desc": "Franschhoek, Western Cape, South Africa in 2022"
+   },
+   {
+    "f": "Franschhoek_2022_17.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "TapticInfo",
+    "desc": "Franschhoek, Western Cape, South Africa in 2022"
+   },
+   {
+    "f": "Franschhoek_2022_20.jpg",
+    "w": 3428,
+    "h": 2656,
+    "lic": "CC BY-SA 4.0",
+    "art": "TapticInfo",
+    "desc": "Franschhoek, Western Cape, South Africa in 2022"
+   },
+   {
+    "f": "Franschhoek_2022_01.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "TapticInfo",
+    "desc": "Franschhoek, Western Cape, South Africa in 2022"
+   },
+   {
+    "f": "Franschhoek_2022_16.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "TapticInfo",
+    "desc": "Franschhoek, Western Cape, South Africa in 2022"
+   },
+   {
+    "f": "Franschhoek_2022_11.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "TapticInfo",
+    "desc": "Franschhoek, Western Cape, South Africa in 2022"
+   },
+   {
+    "f": "Franschhoek_2022_10.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "TapticInfo",
+    "desc": "Franschhoek, Western Cape, South Africa in 2022"
+   },
+   {
+    "f": "Franschhoek_2022_08.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "TapticInfo",
+    "desc": "Franschhoek, Western Cape, South Africa in 2022"
+   },
+   {
+    "f": "Franschhoek_2022_05.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "TapticInfo",
+    "desc": "Franschhoek, Western Cape, South Africa in 2022"
+   },
+   {
+    "f": "Franschhoek_2022_04.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "TapticInfo",
+    "desc": "Franschhoek, Western Cape, South Africa in 2022"
+   },
+   {
+    "f": "Franschhoek_2022_14.jpg",
+    "w": 10392,
+    "h": 3822,
+    "lic": "CC BY-SA 4.0",
+    "art": "TapticInfo",
+    "desc": "Franschhoek, Western Cape, South Africa in 2022"
+   },
+   {
+    "f": "Franschhoek_2022_22.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "TapticInfo",
+    "desc": "Franschhoek, Western Cape, South Africa in 2022"
+   }
+  ]
+ },
+ "r7mal-2": {
+  "q": "Custard pudding South Africa",
+  "c": []
  }
 }
