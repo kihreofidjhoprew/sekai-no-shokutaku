@@ -1,2003 +1,1464 @@
 {
- "r1kib-0": {
-  "q": "kibbeh mortar",
-  "c": []
- },
- "r1kib-1": {
-  "q": "Zgharta",
+ "r2pas-0": {
+  "q": "Mapuche ruka",
   "c": [
    {
-    "f": "La_route_principale_à_Zghorta.jpg",
-    "w": 2665,
-    "h": 1774,
-    "lic": "CC BY-SA 4.0",
-    "art": "Canaïma",
-    "desc": "La route principale à Zghorta"
-   },
-   {
-    "f": "Logo_For_Zgharta_(Lebanon).png",
-    "w": 1499,
-    "h": 1499,
-    "lic": "Public domain",
-    "art": "For Zgharta",
-    "desc": "Logo For Zgharta (Lebanon)."
-   },
-   {
-    "f": "Logo_Zgharta_Channel_(Lebanon)_2020.jpg",
-    "w": 1000,
-    "h": 1000,
-    "lic": "Public domain",
-    "art": "Zgharta Channel (Lebanon)",
-    "desc": "Logo Zgharta Channel (Lebanon) 2020."
-   },
-   {
-    "f": "Sede_de_Ogero_(Líbano)_en_Zgharta_2025.jpg",
-    "w": 3060,
-    "h": 4080,
-    "lic": "CC BY-SA 4.0",
-    "art": "AbchyZa22",
-    "desc": "Sede de Ogero (Líbano) en Zgharta de 2025."
-   },
-   {
-    "f": "Old_Mill_of_Zgharta.jpg",
-    "w": 3456,
-    "h": 3347,
-    "lic": "CC BY-SA 4.0",
-    "art": "Michelsawan",
-    "desc": "An old water mill in Zgharta north Lebanon"
-   },
-   {
-    "f": "Zgharta.jpg",
-    "w": 1944,
-    "h": 1296,
-    "lic": "CC BY 2.0",
-    "art": "Mar Sharb",
-    "desc": "Zgharta"
-   },
-   {
-    "f": "Indian_troops_in_Lebanon_1942.jpg",
-    "w": 644,
-    "h": 639,
-    "lic": "Public domain",
-    "art": "No. 1 Army Film and Photo Section, Army Film and Photographic Unit (Photographer",
-    "desc": "Original wartime caption. The Pipe Band of one of the Indian Mule Pack Companies going through Zgharta, the largest Christian village in the Lebanon. The inhabi"
-   },
-   {
-    "f": "Fotografía_Iglesia_de_San_Juan_Bautista_(Zgharta,_Líbano).jpg",
-    "w": 3060,
-    "h": 4080,
-    "lic": "CC BY-SA 4.0",
-    "art": "AbchyZa22",
-    "desc": "Fotografía Iglesia de San Juan Bautista (Zgharta, Líbano)."
-   },
-   {
-    "f": "Fotografía_de_la_Iglesia_de_San_Antonio_de_Padua_(Zgharta,_Líbano).jpg",
-    "w": 3060,
-    "h": 4080,
-    "lic": "CC BY-SA 4.0",
-    "art": "AbchyZa22",
-    "desc": "Fotografía de la Iglesia de San Antonio de Padua (Zgharta, Líbano)."
-   },
-   {
-    "f": "Salim_Bey_Karam_Family_1.jpg",
-    "w": 913,
-    "h": 685,
-    "lic": "CC BY-SA 4.0",
-    "art": "Saroufim1",
-    "desc": "Salim Bey Karam Family"
-   },
-   {
-    "f": "2020-21_Nejmeh_vs_Salam_Zgharta_15.jpg",
-    "w": 1280,
-    "h": 853,
-    "lic": "CC BY 4.0",
-    "art": "Mohammad Moussa",
-    "desc": "2020-21 Lebanese Premier League, Nejmeh vs Salam Zgharta"
-   },
-   {
-    "f": "2020-21_Nejmeh_vs_Salam_Zgharta_18.jpg",
-    "w": 1280,
-    "h": 1216,
-    "lic": "CC BY 4.0",
-    "art": "Mohammad Moussa",
-    "desc": "2020-21 Lebanese Premier League, Nejmeh vs Salam Zgharta"
-   }
-  ]
- },
- "r1kib-2": {
-  "q": "Ehden Lebanon",
-  "c": [
-   {
-    "f": "Ehden_Panoramic_2.jpg",
-    "w": 11947,
-    "h": 2735,
-    "lic": "CC BY-SA 4.0",
-    "art": "Paul saad",
-    "desc": "the Village of ehden north of lebanon"
-   },
-   {
-    "f": "Town_of_Ehden_in_Lebanon_-_circa_1940.jpg",
-    "w": 2270,
-    "h": 1500,
-    "lic": "Public domain",
-    "art": "Aussie~mobs",
-    "desc": "From an album of photos from the Middle East during WW2. Album belonged to Australian soldier Donald Hambleton Johnson. Contributed by his daughter Cecily Johns"
-   },
-   {
-    "f": "072_1942_-_Lions_at_the_Gates_of_Ehden,_Lebanon.jpg",
-    "w": 1761,
-    "h": 1080,
-    "lic": "CC BY 2.0",
-    "art": "Tom Beazley, published by aussiejeff",
-    "desc": "072 1942 - Lions at the Gates of Ehden, Lebanon"
-   },
-   {
-    "f": "Ehden_Panoramic.jpg",
-    "w": 13195,
-    "h": 4258,
-    "lic": "CC BY-SA 4.0",
-    "art": "Paul saad",
-    "desc": "the Village of ehden north of lebanon, Mount Lebanon mountains."
-   },
-   {
-    "f": "Horsh_Ehden_(2001)_08.jpg",
-    "w": 1071,
-    "h": 718,
-    "lic": "CC BY-SA 4.0",
-    "art": "LBM1948",
-    "desc": "Flowering planta; Ehden Forest, Lebanon"
-   },
-   {
-    "f": "Logo_Hotel_Ehden_(Lebanon).png",
-    "w": 800,
-    "h": 798,
-    "lic": "Public domain",
-    "art": "Hotel Ehden",
-    "desc": "Logo Hotel Ehden."
-   },
-   {
-    "f": "Abies_cilicica_in_Ehden_cedar_reserve.jpg",
-    "w": 1536,
-    "h": 2048,
-    "lic": "CC BY-SA 3.0",
-    "art": "Elie plus",
-    "desc": "Abies cilicica (Cilician Fir) in the Horsh Ehden Nature Reserve, Lebanon."
-   },
-   {
-    "f": "Horsh_Ehden_(2001)_07.jpg",
-    "w": 1071,
-    "h": 718,
-    "lic": "CC BY-SA 4.0",
-    "art": "LBM1948",
-    "desc": "Flowerings white asphodels [Asphodelus albus]; Ehden Forest, Lebanon"
-   },
-   {
-    "f": "Monastère_Saint-Jacques_l'Abyssin,_Ehden,_Liban.jpg",
-    "w": 1200,
-    "h": 1600,
-    "lic": "CC BY-SA 4.0",
-    "art": "GLaTrace",
-    "desc": "Photo du monastère de Saint-Jacques l'Abyssin, Ehden, Liban"
-   },
-   {
-    "f": "Ehden_6-5-2011.jpg",
-    "w": 1500,
-    "h": 2000,
-    "lic": "CC BY-SA 3.0",
-    "art": "Sadekjaber",
-    "desc": "Cedrus libani var. libani (Lebanon Cedar) in the Horsh Ehden Nature Reserve, in the Mount Lebanon Range, northern Lebanon."
-   },
-   {
-    "f": "Horsh_Ehden_(2001)_02.jpg",
-    "w": 1045,
-    "h": 674,
-    "lic": "CC BY-SA 4.0",
-    "art": "LBM1948",
-    "desc": "Ehden Forest, Lebanon"
-   },
-   {
-    "f": "Horsh_Ehden_(2001)_03.jpg",
-    "w": 1071,
-    "h": 707,
-    "lic": "CC BY-SA 4.0",
-    "art": "LBM1948",
-    "desc": "Ehden Forest, Lebanon"
-   }
-  ]
- },
- "r1kot-0": {
-  "q": "Charles XII of Sweden portrait",
-  "c": [
-   {
-    "f": "Karl_XII,_1682-1718,_kung_av_Sverige_(Niclas_Lafrensen_d.ä.)_-_Nationalmuseum_-_16138.tif",
-    "w": 2126,
-    "h": 2852,
-    "lic": "Public domain",
-    "art": "After David von Krafft",
-    "desc": "Kopia"
-   },
-   {
-    "f": "Karel_XII_(1682-1718),_koning_van_Zweden_Rijksmuseum_SK-A-982.jpeg",
-    "w": 2024,
-    "h": 2564,
-    "lic": "Public domain",
-    "art": "AnonymousUnknown author",
-    "desc": "Portret van Karel XII, koning van Zweden. Ten halven lijve, staand, met de linkerhand in de zij. Kopie door een onbekende naar het origineel van David von Kraff"
-   },
-   {
-    "f": "Karl_XII,_1682-1718,_kung_av_Sverige_(Henrik_August_Ankarcrona)_-_Nationalmuseum_-_39164.tif",
-    "w": 2465,
-    "h": 3431,
-    "lic": "Public domain",
-    "art": "After Johann Heinrich Wedekind",
-    "desc": "Kopia"
-   },
-   {
-    "f": "Three_children_of_Charles_XI_of_Sweden,_Charles_XII_also_Carl_of_Sweden,_Swedish,_Karl_XII_-_Nationalmuseum_-_39472.tif",
-    "w": 2099,
-    "h": 2405,
-    "lic": "Public domain",
-    "art": "David Klöcker Ehrenstrahl",
-    "desc": ""
-   },
-   {
-    "f": "Charles_VII_of_Sweden.jpg",
-    "w": 881,
-    "h": 1276,
-    "lic": "CC BY-SA 4.0",
-    "art": "Axel Sparre",
-    "desc": "Portrait of Charles VII of Sweden by Axel Sparre"
-   },
-   {
-    "f": "Karl_(Charles)_XII_of_Sweden_(3x4_cropped).png",
-    "w": 613,
-    "h": 817,
-    "lic": "Public domain",
-    "art": "Unidentified painter",
-    "desc": ""
-   },
-   {
-    "f": "Charles_XII_Bible_(1703)_-_portrait_of_Charles_XII.jpg",
-    "w": 2500,
-    "h": 3423,
-    "lic": "CC0",
-    "art": "",
-    "desc": "Charles XII Bible (1703) - portrait of Charles XII"
-   },
-   {
-    "f": "Bonnart,_Robert_-_Charles_XII_of_Sweden_-_Gothenburg_Museum_of_Art_-_G_KPL_476.tif",
-    "w": 3400,
-    "h": 4620,
-    "lic": "CC BY 4.0",
-    "art": "Robert Bonnart",
-    "desc": ""
-   },
-   {
-    "f": "Charles_XII_Bible_(1709)_-_portrait_of_Charles_XII.jpg",
-    "w": 851,
-    "h": 1080,
-    "lic": "Public domain",
-    "art": "",
-    "desc": "Charles XII Bible (1709) - portrait of Charles XII"
-   },
-   {
-    "f": "David_Klöcker_Ehrenstrahl_-_Charles_XII_of_Sweden_1697.jpg",
-    "w": 2475,
-    "h": 2953,
-    "lic": "Public domain",
-    "art": "David Klöcker Ehrenstrahl",
-    "desc": "Portrait of Carl XII of Sweden (1682-1718)"
-   },
-   {
-    "f": "Carl_XII_of_Sweden,_engraving.jpg",
-    "w": 709,
-    "h": 1258,
+    "f": "Ruca_Mapuche_1930.jpg",
+    "w": 1932,
+    "h": 1336,
     "lic": "Public domain",
     "art": "Unknown authorUnknown author",
-    "desc": "Карл XII Правитель Швеции.Carl XII the lord of Sweden"
+    "desc": "Ruca (mapudungun: ruka, 'casa' )? es el nombre de la vivienda tradicional de los mapuches, un pueblo que habita en Chile y Argentina."
    },
    {
-    "f": "Johann_Heinrich_Wedekind_—_Portrait_of_king_Charles_XII_of_Sweden_(first_quarter_of_XVIII_century).webp",
-    "w": 657,
-    "h": 891,
-    "lic": "Public domain",
-    "art": "Johann Heinrich Wedekind",
-    "desc": "Portrait of king Charles XII of Sweden (first quarter of XVIII century) by Johann Heinrich Wedekind."
-   }
-  ]
- },
- "r1kot-1": {
-  "q": "Bender fortress",
-  "c": [
-   {
-    "f": "Bender_Fortress._South_side_03.JPG",
-    "w": 3200,
-    "h": 2400,
-    "lic": "CC BY-SA 3.0",
-    "art": "Ivo Kruusamägi",
-    "desc": "South side of the Bender Fortress"
+    "f": "Ruka.jpg",
+    "w": 680,
+    "h": 1020,
+    "lic": "CC BY-SA 2.0",
+    "art": "jovengandalf",
+    "desc": "Ruca (del mapudungun ruka, \"casa\") es el nombre de la vivienda tradicional de los mapuches, un pueblo que habita en Chile y Argentina."
    },
    {
-    "f": "Bender_Fortress._South_tower_03.JPG",
-    "w": 2400,
-    "h": 3200,
-    "lic": "CC BY-SA 3.0",
-    "art": "Ivo Kruusamägi",
-    "desc": "South tower of Bender Fortress from the southern wall."
-   },
-   {
-    "f": "Bender_Fortress._Northern_side_02.JPG",
-    "w": 3200,
-    "h": 2400,
-    "lic": "CC BY-SA 3.0",
-    "art": "Ivo Kruusamägi",
-    "desc": "Northern side of Bender Fortress."
-   },
-   {
-    "f": "Bender_Dniester_Bridge.JPG",
-    "w": 2700,
-    "h": 1800,
-    "lic": "CC BY-SA 4.0",
-    "art": "Julian Nyča",
-    "desc": "Bahnbrücke über den Dnister in Bender, Transnistrien. Im Hintergrund die Festung."
-   },
-   {
-    "f": "Cetatea_Tighina_2021.jpg",
-    "w": 4160,
-    "h": 2340,
-    "lic": "CC BY-SA 4.0",
-    "art": "Helgie12",
-    "desc": "Tighina Fortress. South side. September 2021."
-   },
-   {
-    "f": "Bender_Fortress_1940.jpg",
-    "w": 2095,
-    "h": 1608,
-    "lic": "CC BY 4.0",
-    "art": "Margaret Bourke-White",
-    "desc": "Bender Fortress Citadel in 1940"
-   },
-   {
-    "f": "Bender_Fortress_sunflowers.jpg",
-    "w": 1016,
-    "h": 762,
-    "lic": "CC BY-SA 4.0",
-    "art": "",
-    "desc": "Bender Fortress"
-   },
-   {
-    "f": "Bender_fortress_inside.jpg",
-    "w": 2044,
-    "h": 1287,
-    "lic": "CC BY-SA 3.0",
-    "art": "Vadim Tolbatov",
-    "desc": "Bender Fortress"
-   },
-   {
-    "f": "Bender_Fortress_1928.jpg",
-    "w": 3000,
-    "h": 1413,
-    "lic": "CC BY 4.0",
-    "art": "",
-    "desc": "Bender Fortress Citadel in 1928"
-   },
-   {
-    "f": "Bender_Fortress_Citadel.jpg",
-    "w": 2044,
-    "h": 1086,
-    "lic": "CC BY-SA 3.0",
-    "art": "Vadim Tolbatov",
-    "desc": "Inside of the Bender Fortress' citadel"
-   },
-   {
-    "f": "Bender_Fortress._Courtyard_08.JPG",
-    "w": 3200,
-    "h": 2400,
-    "lic": "CC BY-SA 3.0",
-    "art": "Ivo Kruusamägi",
-    "desc": "Courtyard of Bender Fortress."
-   },
-   {
-    "f": "Bender_Fortress._Courtyard_07.JPG",
-    "w": 3200,
-    "h": 2400,
-    "lic": "CC BY-SA 3.0",
-    "art": "Ivo Kruusamägi",
-    "desc": "Courtyard of Bender Fortress."
-   }
-  ]
- },
- "r1kot-2": {
-  "q": "IKEA restaurant",
-  "c": [
-   {
-    "f": "IKEA_Restaurant_(Novosibirsk).jpg",
-    "w": 3088,
-    "h": 1744,
-    "lic": "CC BY-SA 4.0",
-    "art": "К.Артём.1",
-    "desc": "Restaurant IKEA in Novosibirsk"
-   },
-   {
-    "f": "IKEA._Customer's_restaurant_-_panoramio.jpg",
+    "f": "Ruka_(14670454404).jpg",
     "w": 2048,
     "h": 1536,
-    "lic": "CC BY 3.0",
-    "art": "valeriy.dmitriev",
-    "desc": "IKEA. Customer's restaurant"
+    "lic": "CC BY-SA 2.0",
+    "art": "order_242 from Chile",
+    "desc": "A Ruka, a Mapuche hut in Chile."
    },
    {
-    "f": "IKEA_Restaurant_in_Coquitlam.jpg",
+    "f": "Ruka_(14486108170).jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 2.0",
+    "art": "order_242 from Chile",
+    "desc": "Ruka"
+   },
+   {
+    "f": "Una_ruka.jpg",
+    "w": 2193,
+    "h": 1729,
+    "lic": "Public domain",
+    "art": "Odber Heffer",
+    "desc": "Una ruka mapuche a finales del siglo XIX."
+   }
+  ]
+ },
+ "r2pas-1": {
+  "q": "Claudio Gay",
+  "c": []
+ },
+ "r2pas-2": {
+  "q": "Pomaire",
+  "c": [
+   {
+    "f": "Venta_de_Artesanía_en_Pomaire,_Chile_-_A741221.jpg",
+    "w": 5390,
+    "h": 4198,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rjcastillo",
+    "desc": "Sale of Crafts in Pomaire, Chile."
+   },
+   {
+    "f": "Restaurant_Nativo,_Pomaire,_Chile_-_A741222.jpg",
+    "w": 4946,
+    "h": 3744,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rjcastillo",
+    "desc": "Restaurant Nativo, Pomaire, Chile."
+   },
+   {
+    "f": "Empanada_típica_de_Pomaire,_Chile_-_A741218.jpg",
+    "w": 5309,
+    "h": 3539,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rjcastillo",
+    "desc": "Empanada típica de Pomaire, Chile."
+   },
+   {
+    "f": "Pomaire_20210213.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Aeveraal",
+    "desc": "Restaurante en el centro de Pomaire"
+   },
+   {
+    "f": "Pomaire_106.jpg",
     "w": 2272,
     "h": 1704,
     "lic": "CC BY-SA 3.0",
-    "art": "Shwangtianyuan（王天源）",
-    "desc": "IKEA Restuarant in Coquitlam, British Columbia, Canada."
+    "art": "Penarc",
+    "desc": "Virgin Maria, Pomaire (Chile)"
    },
    {
-    "f": "20220111_Restaurant_at_IKEA_Zhengzhou.jpg",
-    "w": 1800,
-    "h": 1200,
-    "lic": "CC BY-SA 4.0",
-    "art": "Windmemories",
-    "desc": "Temporarily closed due to outbreak of COVID-19..."
+    "f": "Artesano,_Pomaire..JPG",
+    "w": 3872,
+    "h": 2592,
+    "lic": "CC BY-SA 3.0",
+    "art": "Trinidadvj",
+    "desc": "Artesano armando vasijas de greda para luego esmaltar."
    },
    {
-    "f": "Restaurant_at_IKEA_Xihongmen_(20150423113349).jpg",
-    "w": 3264,
-    "h": 2278,
-    "lic": "CC BY-SA 4.0",
-    "art": "N509FZ",
-    "desc": "Probably the best witness of Sino-Swedish friendship is IKEA, especially its restaurants. Some head for IKEA just for a meal at its restaurant...and this phenom"
+    "f": "Cochon_pomaire_108.jpg",
+    "w": 2272,
+    "h": 1704,
+    "lic": "CC BY-SA 3.0",
+    "art": "Penarc",
+    "desc": "Chanchito de greda, Pomaire (Chile)"
    },
    {
-    "f": "Ikea_Renton_Restaurant_(33064245455).jpg",
-    "w": 5184,
-    "h": 3456,
+    "f": "Alfarería_de_Pomaire,_Chile.jpg",
+    "w": 6016,
+    "h": 4016,
     "lic": "CC BY-SA 2.0",
-    "art": "Atomic Taco from Seattle, WA, USA",
-    "desc": "On grand opening day of the new Renton store"
+    "art": "Vocería de Gobierno",
+    "desc": "En el marco del Día del Dirigente, el Ministro, Jaime Bellolio, Visita a Mujeres Alfareras en Pomaire"
    },
    {
-    "f": "Ikea_Renton_Restaurant_(33064247245).jpg",
-    "w": 5184,
-    "h": 3456,
-    "lic": "CC BY-SA 2.0",
-    "art": "Atomic Taco from Seattle, WA, USA",
-    "desc": "On grand opening day of the new Renton store"
-   },
-   {
-    "f": "IKEA_Restaurant_&_Café_and_Hot_Dogs.jpg",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY 2.0",
-    "art": "nyuhuhuu",
-    "desc": "Két virsli mustárral"
-   },
-   {
-    "f": "Restaurant_at_IKEA_Beijing_Xihongmen_Store_(20200729180924).jpg",
-    "w": 3997,
-    "h": 2665,
+    "f": "Calle_San_Antonio_en_Pomaire_comuna_de_Melipilla.JPG",
+    "w": 4608,
+    "h": 3072,
     "lic": "CC BY-SA 4.0",
-    "art": "N509FZ",
-    "desc": "Back to normal...?"
+    "art": "Marco Antonio Correa Flores",
+    "desc": "Calle San Antonio en Pomaire comuna de Melipilla región Metropolitana Chile"
    },
    {
-    "f": "Restaurant_entrance_at_IKEA_Beijing_Xihongmen_Store_(20200729180907).jpg",
-    "w": 3954,
-    "h": 2636,
+    "f": "Artesanía_de_greda_en_Pomaire_01.JPG",
+    "w": 3072,
+    "h": 4608,
     "lic": "CC BY-SA 4.0",
-    "art": "N509FZ",
-    "desc": "IKEA knows that a number of customers would only use their restaurants without buying anything else..."
+    "art": "Marco Antonio Correa Flores",
+    "desc": "Artesanía de greda en Pomaire"
    },
    {
-    "f": "Restaurant_counters_at_IKEA_Beijing_Xihongmen_Store_(20200729181031).jpg",
-    "w": 3997,
-    "h": 2665,
-    "lic": "CC BY-SA 4.0",
-    "art": "N509FZ",
-    "desc": "Some meaty things..."
-   },
-   {
-    "f": "Restaurant_counters_at_IKEA_Beijing_Xihongmen_Store_(20200729181019).jpg",
-    "w": 3997,
-    "h": 2665,
-    "lic": "CC BY-SA 4.0",
-    "art": "N509FZ",
-    "desc": "Ordering area here."
-   }
-  ]
- },
- "r1lap-0": {
-  "q": "Land diving Pentecost",
-  "c": [
-   {
-    "f": "Pentecost_Land_Diving_II.JPG",
-    "w": 4256,
-    "h": 2832,
-    "lic": "CC BY-SA 4.0",
-    "art": "Choguet",
-    "desc": "Pentecost Land Diving, photo by Christopher Hogue Thompson"
-   },
-   {
-    "f": "Pentecost_Land_Diving.JPG",
-    "w": 4256,
-    "h": 2832,
-    "lic": "CC BY-SA 4.0",
-    "art": "Choguet",
-    "desc": "Land Diving -- Pentecost Island, photo by Christopher Hogue Thompson"
-   },
-   {
-    "f": "Pentecost_Land_Diving.png",
-    "w": 738,
-    "h": 808,
-    "lic": "CC BY-SA 4.0",
-    "art": "Choguet",
-    "desc": "Pentecost Land Diving, photo by Christopher Hogue Thompson"
-   },
-   {
-    "f": "Pentecost_Land_Diving_III.JPG",
-    "w": 4256,
-    "h": 2832,
-    "lic": "CC BY-SA 4.0",
-    "art": "Choguet",
-    "desc": "Pentecost Land Diving, photo by Christopher Hogue Thompson"
-   },
-   {
-    "f": "Pentecost_Land_Diving_Tower_(44000224140).jpg",
-    "w": 768,
-    "h": 1024,
-    "lic": "CC BY 2.0",
-    "art": "David Stanley from Nanaimo, Canada",
-    "desc": "Between April and June men and boys on South Pentecost Island, Republic of Vanuatu, South Pacific, dive from 30-meter towers to ensure a good yam harvest. This "
-   },
-   {
-    "f": "Landdiving1.jpg",
-    "w": 1024,
-    "h": 727,
-    "lic": "CC BY-SA 2.0",
-    "art": "Paul Stein from New Jersey, USA",
-    "desc": "The Tower, Pentecost Island Vanuatu 1992"
-   },
-   {
-    "f": "Landdiving2.jpg",
-    "w": 1024,
-    "h": 690,
-    "lic": "CC BY-SA 2.0",
-    "art": "Paul Stein from New Jersey, USA",
-    "desc": "Caught in flight, a boy jumping from a lower platform of a tower during a festival on Pentecost Island. Pentecost Island Vanuatu 1992"
-   },
-   {
-    "f": "Landdiving6.jpg",
-    "w": 1024,
-    "h": 682,
-    "lic": "CC BY-SA 2.0",
-    "art": "Paul Stein from New Jersey, USA",
-    "desc": "A boy getting ready to jump, Pentecost Island Vanuatu 1992 Jumping from the tower is a rite of passage for boys. The men jump from higher platforms during the c"
-   },
-   {
-    "f": "Landdiving3.jpg",
-    "w": 1024,
-    "h": 696,
-    "lic": "CC BY-SA 2.0",
-    "art": "Paul Stein from New Jersey, USA",
-    "desc": "The Village Chief is preparing for the jump"
-   },
-   {
-    "f": "Land_Diver_(31947765978).jpg",
-    "w": 1024,
-    "h": 768,
-    "lic": "CC BY 2.0",
-    "art": "David Stanley from Nanaimo, Canada",
-    "desc": "Between April and June men on South Pentecost Island, Republic of Vanuatu, South Pacific, dive from 30-meter towers with liana vines strapped to their ankles to"
-   },
-   {
-    "f": "Landdiving7.jpg",
-    "w": 1024,
-    "h": 690,
-    "lic": "CC BY-SA 2.0",
-    "art": "Paul Stein from New Jersey, USA",
-    "desc": "Pentecost Island had a yearly ritual where the men jump from a tower with vines attached to their legs. \"The N'gol ceremony began centuries ago when a beaten wo"
-   },
-   {
-    "f": "Landdiving5.jpg",
-    "w": 1024,
-    "h": 683,
-    "lic": "CC BY-SA 2.0",
-    "art": "Paul Stein from New Jersey, USA",
-    "desc": "Softening the ground for a safe landing, Pentecost Island Vanuatu"
-   }
-  ]
- },
- "r1lap-1": {
-  "q": "Port Vila market",
-  "c": [
-   {
-    "f": "Port_Vila_market.jpg",
-    "w": 1024,
-    "h": 631,
-    "lic": "CC BY 2.0",
-    "art": "Phillip Capper from Wellington, New Zealand",
-    "desc": "Port Vila's Central Market."
-   },
-   {
-    "f": "Port_Vila_market,_Vanuatu,_Nov._2006_-_Flickr_-_PhillipC.jpg",
-    "w": 3454,
-    "h": 2235,
-    "lic": "CC BY 2.0",
-    "art": "Phillip Capper from Wellington, New Zealand",
-    "desc": "Port Vila market, Vanuatu, Nov. 2006"
-   },
-   {
-    "f": "Bananas_at_the_Market_Port_Vila_(4273974772).jpg",
-    "w": 559,
-    "h": 1024,
-    "lic": "CC BY 2.0",
-    "art": "Katia de la Luz",
-    "desc": "Bananas and banana leaves form a colourful partnership at the market in central Port Vila"
-   },
-   {
-    "f": "Yams_at_Market_Port_Vila_(4273975974).jpg",
-    "w": 1024,
-    "h": 768,
-    "lic": "CC BY 2.0",
-    "art": "Katia de la Luz",
-    "desc": "Yam...lap lap...sweet potato and bananas ready to go...amidst the hustle and bustle of the fruit and vegetable market in the centre of Port Vila..."
-   },
-   {
-    "f": "Port_Vila_-_The_market_-_panoramio.jpg",
-    "w": 1024,
-    "h": 768,
-    "lic": "CC BY 3.0",
-    "art": "Jean Van Jean",
-    "desc": "Port Vila - The market"
-   },
-   {
-    "f": "Port_Vila_market,_Vanuatu,_23_November_2006_-_Flickr_-_PhillipC.jpg",
-    "w": 3627,
-    "h": 2236,
-    "lic": "CC BY 2.0",
-    "art": "Phillip Capper from Wellington, New Zealand",
-    "desc": "Port Vila market, Vanuatu, 23 November 2006"
-   },
-   {
-    "f": "Port_Vila_-_The_market_house_-_panoramio.jpg",
-    "w": 3264,
+    "f": "Empanada_de_kilo,_Pomaire,_Chile.JPG",
+    "w": 2448,
     "h": 2448,
-    "lic": "CC BY 3.0",
-    "art": "Jean Van Jean",
-    "desc": "Port Vila - The market house"
+    "lic": "CC BY-SA 4.0",
+    "art": "Johanna R R",
+    "desc": "Typical giant empanada in Pomaire, Chile. Weight: 1 kilo"
    },
    {
-    "f": "Port_Vila_-_the_market_house_-_panoramio.jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY 3.0",
-    "art": "Jean Van Jean",
-    "desc": "Port Vila - the market house"
-   },
-   {
-    "f": "Port_Vila_market,_Vanuatu,_1_June_2006_-_Flickr_-_PhillipC.jpg",
-    "w": 2266,
-    "h": 1710,
-    "lic": "CC BY 2.0",
-    "art": "Phillip Capper from Wellington, New Zealand",
-    "desc": "Port Vila market, Vanuatu, 1 June 2006"
-   },
-   {
-    "f": "Port_Vila_market,_Vanuatu,_2_June_2006_-_Flickr_-_PhillipC.jpg",
-    "w": 2769,
-    "h": 2056,
-    "lic": "CC BY 2.0",
-    "art": "Phillip Capper from Wellington, New Zealand",
-    "desc": "Port Vila market, Vanuatu, 2 June 2006"
-   },
-   {
-    "f": "Port_Vila_-_The_Market_House_-_panoramio.jpg",
-    "w": 1920,
-    "h": 1080,
-    "lic": "CC BY 3.0",
-    "art": "Jean Van Jean",
-    "desc": "Port Vila - The Market House"
-   },
-   {
-    "f": "Port_Vila_-_The_Tourist_market_-_panoramio.jpg",
-    "w": 1024,
-    "h": 768,
-    "lic": "CC BY 3.0",
-    "art": "Jean Van Jean",
-    "desc": "Port Vila - The Tourist market"
+    "f": "Su_empanada_de_1kg_(Pomaire)_-_Flickr_-_madhseason.jpg",
+    "w": 612,
+    "h": 612,
+    "lic": "CC0",
+    "art": "madhseason from Santiago, CHILE",
+    "desc": "Su empanada de 1kg (Pomaire)"
    }
   ]
  },
- "r1lau-0": {
-  "q": "sablefish",
+ "r2poi-0": {
+  "q": "Kanti temple Papeete",
   "c": [
    {
-    "f": "Sablefish_(Anoplopoma_fimbria)_01.jpg",
-    "w": 1468,
-    "h": 828,
+    "f": "Temple_kanti.jpg",
+    "w": 1280,
+    "h": 960,
     "lic": "CC BY-SA 4.0",
-    "art": "Bloopityboop",
-    "desc": "At a T&amp;T supermarket"
+    "art": "Saga70",
+    "desc": "Temple Kanti"
    },
    {
-    "f": "Sablefish_(Anoplopoma_fimbria)_02.jpg",
-    "w": 1468,
-    "h": 828,
+    "f": "Temple_chinois_Kanti_de_Tahiti.jpg",
+    "w": 3918,
+    "h": 2612,
     "lic": "CC BY-SA 4.0",
-    "art": "Bloopityboop",
-    "desc": "At a T&amp;T supermarket"
+    "art": "Garegnani Denis",
+    "desc": "Unique temple chinois sur Tahiti"
+   }
+  ]
+ },
+ "r2poi-1": {
+  "q": "roulottes Papeete",
+  "c": [
+   {
+    "f": "Food_a_les_Roulottes_-_panoramio.jpg",
+    "w": 2112,
+    "h": 2816,
+    "lic": "CC BY 3.0",
+    "art": "Peter Gill / UK",
+    "desc": "Food a les Roulottes"
    },
    {
-    "f": "Sablefish_(Anoplopoma_fimbria)_03.jpg",
-    "w": 1467,
-    "h": 828,
-    "lic": "CC BY-SA 4.0",
-    "art": "Bloopityboop",
-    "desc": "At a T&amp;T supermarket"
+    "f": "More_barbecue_stalls_(not_roulottes)_-_panoramio.jpg",
+    "w": 2816,
+    "h": 2112,
+    "lic": "CC BY 3.0",
+    "art": "Peter Gill / UK",
+    "desc": "More barbecue stalls (not roulottes)"
    },
    {
-    "f": "Meal_of_prepared_sablefish.jpg",
+    "f": "Firing_up_the_barbie_under_the_spit-roast_hog_at_Les_Roulottes_-_panoramio.jpg",
+    "w": 2816,
+    "h": 2112,
+    "lic": "CC BY 3.0",
+    "art": "Peter Gill / UK",
+    "desc": "Firing up the barbie under the spit-roast hog at Les Roulottes"
+   },
+   {
+    "f": "Early_evening_before_the_crowds_descend_to_feast_at_Les_Roulottes_-_panoramio.jpg",
+    "w": 2816,
+    "h": 2112,
+    "lic": "CC BY 3.0",
+    "art": "Peter Gill / UK",
+    "desc": "Early evening before the crowds descend to feast at Les Roulottes"
+   },
+   {
+    "f": "Early_diners_at_Les_Roulottes_-_the_smell_of_cooking_food_is_heavenly_-_panoramio.jpg",
+    "w": 2816,
+    "h": 2112,
+    "lic": "CC BY 3.0",
+    "art": "Peter Gill / UK",
+    "desc": "Early diners at Les Roulottes - the smell of cooking food is heavenly"
+   },
+   {
+    "f": "Getting_Busy_-_Saturday_Evening_amidst_the_Roulotte_-_panoramio.jpg",
+    "w": 2816,
+    "h": 2112,
+    "lic": "CC BY 3.0",
+    "art": "Peter Gill / UK",
+    "desc": "Getting Busy - Saturday Evening amidst the Roulotte"
+   }
+  ]
+ },
+ "r2pup-0": {
+  "q": "Joya de Cerén",
+  "c": [
+   {
+    "f": "Ceren_01.jpg",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY-SA 2.0",
+    "art": "daggerquill",
+    "desc": "Remains of Maya village of Joya de Ceren buried by volcanic eruption around A.D. 600"
+   },
+   {
+    "f": "Ceren_02.jpg",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY-SA 2.0",
+    "art": "daggerquill",
+    "desc": "Remains of maya village of Joya de Ceren buried by volcano eruption around A.D. 600"
+   },
+   {
+    "f": "ES_Joya_Ceren_05_2012_Panorama_Area_1_1494.JPG",
+    "w": 6179,
+    "h": 1400,
+    "lic": "CC BY-SA 3.0",
+    "art": "Mariordo (Mario Roberto Duran Ortiz)",
+    "desc": "Panoramic view Area 1. Remains of maya village of Joya de Cerén buried by volcano eruption around A.D. 600 (El Salvador)."
+   },
+   {
+    "f": "ES_Joya_Ceren_05_2012Estructura_9_Area_2_Tamazcal_wide_angle_1476.JPG",
+    "w": 2100,
+    "h": 1400,
+    "lic": "CC BY-SA 3.0",
+    "art": "Mariordo (Mario Roberto Duran Ortiz)",
+    "desc": "Panoramic view of the Tamazcal (Structure 9) excavated at Area 2. Remains of maya village of Joya de Cerén buried by volcano eruption around A.D. 600 (El Salvad"
+   },
+   {
+    "f": "ES_Joya_Ceren_05_2012_Panorama_Area_1_1498.JPG",
+    "w": 3652,
+    "h": 1400,
+    "lic": "CC BY-SA 3.0",
+    "art": "Mariordo (Mario Roberto Duran Ortiz)",
+    "desc": "Panoramic view Area 1. Remains of maya village of Joya de Cerén buried by volcano eruption around A.D. 600 (El Salvador)."
+   },
+   {
+    "f": "ES_Joya_Ceren_05_2012_Estructura_9_Area_2_Tamazcal_wide_angle_1479.JPG",
+    "w": 2100,
+    "h": 1398,
+    "lic": "CC BY-SA 3.0",
+    "art": "Mariordo (Mario Roberto Duran Ortiz)",
+    "desc": "Panoramic view of the Tamazcal (Structure 9) excavated at Area 2. Remains of maya village of Joya de Cerén buried by volcano eruption around A.D. 600 (El Salvad"
+   },
+   {
+    "f": "ES_Joya_Ceren_05_2012_Estructura_9_Area_2_Tamazcal_1478.JPG",
+    "w": 2100,
+    "h": 1400,
+    "lic": "CC BY-SA 3.0",
+    "art": "Mariordo (Mario Roberto Duran Ortiz)",
+    "desc": "Tamazcal (Structure 9) excavated at Area 2. Remains of maya village of Joya de Cerén buried by volcano eruption around A.D. 600 (El Salvador)."
+   },
+   {
+    "f": "ES_Joya_Ceren_05_2012_Panorama_Area_1_1512.JPG",
+    "w": 6179,
+    "h": 1400,
+    "lic": "CC BY-SA 3.0",
+    "art": "Mariordo (Mario Roberto Duran Ortiz)",
+    "desc": "Panoramic view Area 1. Remains of maya village of Joya de Cerén buried by volcano eruption around A.D. 600 (El Salvador)."
+   },
+   {
+    "f": "ES_Joya_Ceren_05_2012_Estructura_9_Area_2_Tamazcal_1482.JPG",
+    "w": 2104,
+    "h": 1400,
+    "lic": "CC BY-SA 3.0",
+    "art": "Mariordo (Mario Roberto Duran Ortiz)",
+    "desc": "Tamazcal (Structure 9) excavated at Area 2. Remains of maya village of Joya de Cerén buried by volcano eruption around A.D. 600 (El Salvador)."
+   },
+   {
+    "f": "ES_Joya_Ceren_05_2012_Estructura_9_Area_2_Tamazcal_1475.JPG",
+    "w": 2104,
+    "h": 1400,
+    "lic": "CC BY-SA 3.0",
+    "art": "Mariordo (Mario Roberto Duran Ortiz)",
+    "desc": "Tamazcal (Structure 9) excavated at Area 2. Remains of maya village of Joya de Cerén buried by volcano eruption around A.D. 600 (El Salvador)."
+   },
+   {
+    "f": "ES_05_2012_Torogoz_in_Joya_de_Ceren_1464.jpg",
+    "w": 1200,
+    "h": 800,
+    "lic": "CC BY-SA 3.0",
+    "art": "Mariordo (Mario Roberto Durán Ortiz)",
+    "desc": "Torogoz - Turquoise-browed Motmot (Eumomota superciliosa) - on top of structure 4, area 3, Joya de Cerén archaeological site. The torogoz is El Salvador's natio"
+   },
+   {
+    "f": "ES_Joya_Ceren_structure_4_Area_3_05_2012_1462.JPG",
+    "w": 2100,
+    "h": 1400,
+    "lic": "CC BY-SA 3.0",
+    "art": "Mariordo (Mario Roberto Durán Ortiz)",
+    "desc": "Remains of maya village of Joya de Cerén buried by volcano eruption around A.D. 600 (El Salvador). Shown structure 4 at Area 3. A torogoz bird - Turquoise-browe"
+   }
+  ]
+ },
+ "r2pup-1": {
+  "q": "Olocuilta",
+  "c": [
+   {
+    "f": "Olocuilta,_pupuserias,_del_noche.jpg",
+    "w": 3457,
+    "h": 2593,
+    "lic": "CC0",
+    "art": "Ll1324",
+    "desc": "Pupuserías de Olocuilta, La Paz, El Salvador, vistas del noche"
+   },
+   {
+    "f": "Pupuserías_in_Olocuilta_at_night.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "PizzaKing13",
+    "desc": "Pupuserías in Olocuilta at night"
+   },
+   {
+    "f": "Olocuilta_stores.jpg",
+    "w": 4032,
+    "h": 2268,
+    "lic": "CC BY 4.0",
+    "art": "Busition",
+    "desc": "View of stores in Olocuilta, El Salvador on July 27, 2024 8:39 CST"
+   },
+   {
+    "f": "Pupusas_Olocuilta_SV.jpg",
+    "w": 2816,
+    "h": 2112,
+    "lic": "CC BY 2.5",
+    "art": "User:Jorobeq",
+    "desc": ""
+   },
+   {
+    "f": "Pupusas_olocuilta_el_salvador_2012.jpg",
+    "w": 3013,
+    "h": 2250,
+    "lic": "CC0",
+    "art": "Ll1324",
+    "desc": "Pupusas, made in Olocuilta, La Paz, El Salvador. Note the way they are served here for an individual person is typical of pupuserias en El Salvador, i.e. plasti"
+   },
+   {
+    "f": "Olocuilta,_El_Salvador_-_panoramio.jpg",
+    "w": 2160,
+    "h": 1440,
+    "lic": "CC BY-SA 3.0",
+    "art": "PABLO NUÑEZ",
+    "desc": "Olocuilta, El Salvador"
+   },
+   {
+    "f": "Olocuilta,_El_Salvador_-_panoramio_(3).jpg",
+    "w": 2160,
+    "h": 1440,
+    "lic": "CC BY-SA 3.0",
+    "art": "PABLO NUÑEZ",
+    "desc": "Olocuilta, El Salvador"
+   },
+   {
+    "f": "Olocuilta,_El_Salvador_-_panoramio_(2).jpg",
+    "w": 2160,
+    "h": 1440,
+    "lic": "CC BY-SA 3.0",
+    "art": "PABLO NUÑEZ",
+    "desc": "Olocuilta, El Salvador"
+   },
+   {
+    "f": "Olocuilta,_El_Salvador_-_panoramio_(1).jpg",
+    "w": 2160,
+    "h": 1440,
+    "lic": "CC BY-SA 3.0",
+    "art": "PABLO NUÑEZ",
+    "desc": "Olocuilta, El Salvador"
+   },
+   {
+    "f": "Dos_Pupusas_en_El_Salvador.jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC0",
+    "art": "Ll1324",
+    "desc": "Dos pupusas, salvadoreñas, en Olocuilta, El Salvador"
+   },
+   {
+    "f": "Encurtido_de_cebolla_para_pupusas.jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC0",
+    "art": "Ll1324",
+    "desc": "Curtido for pupusas, made of onions, chillies, and carrots (not all encurtido is made of cabbage). This is in a pupusería in Olocuilta, El Salvador"
+   },
+   {
+    "f": "Pupusas_en_comal.JPG",
     "w": 4608,
     "h": 3456,
     "lic": "CC BY-SA 4.0",
-    "art": "Whoisjohngalt",
-    "desc": "A restaurant prepared meal of Alaskan sablefish."
-   },
-   {
-    "f": "Lingcod_with_sablefish_in_mouth.jpg",
-    "w": 5344,
-    "h": 3006,
-    "lic": "CC BY-SA 4.0",
-    "art": "IGTaylor",
-    "desc": "Lingcod (Ophiodon elongatus) caught in a bottom trawl survey off the coast of Oregon with a small, partially-digested Sablefish (Anoplopoma fimbria) in its mout"
-   },
-   {
-    "f": "Tenualosa_ilisha_(ইলিশ),_taken_from_Chandpur_Fish_Market_(4).jpg",
-    "w": 4160,
-    "h": 3120,
-    "lic": "CC BY-SA 4.0",
-    "art": "Nahid Sultan This work was made by Nahid Sultan and released under the license(s",
-    "desc": "Tenualosa ilisha, taken from Chandpur Fish Market."
-   },
-   {
-    "f": "USS_Sablefish_(SS-303)_underway_in_the_1950s.jpg",
-    "w": 976,
-    "h": 680,
-    "lic": "Public domain",
-    "art": "U.S. Navy",
-    "desc": "The U.S. Navy submarine USS Sablefish (SS-303) underway between 1951 and 1960 while fitted with a new streamlined sail."
-   },
-   {
-    "f": "Sablefish_(Anoplopoma_fimbria)_01_(cropped).jpg",
-    "w": 1216,
-    "h": 611,
-    "lic": "CC BY-SA 4.0",
-    "art": "Bloopityboop",
-    "desc": "At a T&amp;T supermarket"
-   },
-   {
-    "f": "Sablefish_resting_on_sediment.jpg",
-    "w": 2560,
-    "h": 1920,
-    "lic": "Public domain",
-    "art": "Rick Starr, NOAA/CBNMS",
-    "desc": "A sablefish, Anoplopoma fimbria, on soft bottom habitat at 302 meters (991 ft) in Cordell Bank National Marine Sanctuary. The red spots in the photo are lasers "
-   },
-   {
-    "f": "Black_Cod_Sablefish_Sorting_wc8.jpg",
-    "w": 2400,
-    "h": 1800,
-    "lic": "CC BY-SA 4.0",
-    "art": "Gillfoto",
-    "desc": "Black Cod weighed and sorted at Taku Smokeries, Juneau, Alaska."
-   },
-   {
-    "f": "USS_Sablefish_(SS-303)_at_Chicago_c1961.jpg",
-    "w": 1317,
-    "h": 888,
-    "lic": "Public domain",
-    "art": "U.S. Navy",
-    "desc": "The U.S. Navy submarine USS Sablefish (SS-303) at Chicago, Illinois (USA), circa in 1961. The destroyer escort USS Daniel A. Joy (DE-585) is partly visible in t"
-   },
-   {
-    "f": "Sake-Soy_Marinated_Sablefish_(3466997813).jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 2.0",
-    "art": "Mack Male from Edmonton, AB, Canada",
-    "desc": "Sake-Soy Marinated Sablefish"
+    "art": "JMRAFFi",
+    "desc": "Pupusas de arroz en comal de barro, Olocuilta"
    }
   ]
  },
- "r1lau-1": {
-  "q": "Helena's Hawaiian Food",
+ "r2ren-0": {
+  "q": "Nasi Padang restaurant",
   "c": [
    {
-    "f": "Helena's_Hawaiian_Food.jpg",
-    "w": 3264,
-    "h": 2448,
+    "f": "Nasi_Padang_dishes_at_Simpang_Raya_Jam_Gadang_Restaurant_-_Guguk_Panjang,_Bukit_Tinggi,_West_Sumatra.jpg",
+    "w": 5120,
+    "h": 2880,
     "lic": "CC BY-SA 4.0",
-    "art": "LittleT889",
-    "desc": "Helena's Hawaiian Food"
+    "art": "Firzafp",
+    "desc": "Nasi Padang dishes in Simpang Raya Jam Gadang Restaurant that have been provided by the waiter to the consumer's table in each plates."
    },
    {
-    "f": "SNAP_recipients_by_County.png",
-    "w": 24113,
-    "h": 13191,
-    "lic": "CC0",
-    "art": "Wikideas1",
-    "desc": "SNAP recipients by County. Some County data is missing and is blank and the background gray."
-   }
-  ]
- },
- "r1lau-2": {
-  "q": "Kalihi Honolulu",
-  "c": [
-   {
-    "f": "Honolulu-Kalihi-fire-station.JPG",
-    "w": 1988,
-    "h": 1470,
-    "lic": "Public domain",
-    "art": "Joel Bradshaw",
-    "desc": "Kalihi Fire Station, 1742 North King Street, Honolulu, Hawaii, on National Register of Historic Places"
-   },
-   {
-    "f": "The_Seed_Sculpture,_Wallace_Rider_Farrington_High_School,_King_Street,_Kalihi,_Honolulu,_HI.jpg",
-    "w": 3684,
-    "h": 2763,
-    "lic": "CC BY-SA 2.0",
-    "art": "Warren LeMay",
-    "desc": "Originally built in 1938-1939 with assistance from the New Deal-era Public Works Administration (PWA), the main building of Wallace Rider Farrington High School"
-   },
-   {
-    "f": "Kalihi_Catholic_Mission_Church,_photograph_by_Brother_Bertram.jpg",
-    "w": 728,
-    "h": 576,
-    "lic": "Public domain",
-    "art": "Gabriel Bertram Bellinghausen",
-    "desc": "Title: C.M. Church - Kalihi Creator: Brother Bertram Subjects: Kalihi ; Churches ; Buildings ; People ; Plants"
-   },
-   {
-    "f": "Grave_of_Joseph_Kahahawai_Jr.,_at_Puea_Cemetery_in_Kalihi,_Honolulu.png",
-    "w": 1282,
-    "h": 854,
-    "lic": "CC BY-SA 4.0",
-    "art": "Takahaha",
-    "desc": "This is a photo of the grave of Joseph Kahahawai at Puea Cemetery in Kalihi, Honolulu"
-   },
-   {
-    "f": "Sign,_Wallace_Rider_Farrington_High_School,_King_Street,_Kalihi,_Honolulu,_HI.jpg",
-    "w": 2944,
-    "h": 3926,
-    "lic": "CC BY-SA 2.0",
-    "art": "w_lemay",
-    "desc": "Originally built in 1938-1939 with assistance from the New Deal-era Public Works Administration (PWA), the main building of Wallace Rider Farrington High School"
-   },
-   {
-    "f": "Kalihi_Valley_(2),_photograph_by_Brother_Bertram.jpg",
-    "w": 717,
-    "h": 563,
-    "lic": "Public domain",
-    "art": "Gabriel Bertram Bellinghausen",
-    "desc": "Title: Kalihi Valley Creator: Brother Bertram Subjects: Honolulu; Valleys; Mountains; Plants; Streams Island: Oahu City: Honolulu"
-   },
-   {
-    "f": "Kalihi_Valley_(3),_photograph_by_Brother_Bertram.jpg",
-    "w": 715,
-    "h": 571,
-    "lic": "Public domain",
-    "art": "Gabriel Bertram Bellinghausen",
-    "desc": "Title: Kalihi Valley Creator: Brother Bertram Subjects: Honolulu; Valleys; Mountains; Plants; Streams; Buildings Island: Oahu City: Honolulu"
-   },
-   {
-    "f": "Wallace_Rider_Farrington_High_School,_King_Street,_Kalihi,_Honolulu,_HI_-_52130325638.jpg",
-    "w": 3892,
-    "h": 2919,
-    "lic": "CC BY-SA 2.0",
-    "art": "w_lemay",
-    "desc": "Originally built in 1938-1939 with assistance from the New Deal-era Public Works Administration (PWA), the main building of Wallace Rider Farrington High School"
-   },
-   {
-    "f": "Wallace_Rider_Farrington_High_School,_King_Street,_Kalihi,_Honolulu,_HI_-_52130797890.jpg",
-    "w": 2919,
-    "h": 3893,
-    "lic": "CC BY-SA 2.0",
-    "art": "w_lemay",
-    "desc": "Originally built in 1938-1939 with assistance from the New Deal-era Public Works Administration (PWA), the main building of Wallace Rider Farrington High School"
-   },
-   {
-    "f": "Wallace_Rider_Farrington_High_School,_King_Street,_Kalihi,_Honolulu,_HI_-_52129280622.jpg",
-    "w": 3883,
-    "h": 2912,
-    "lic": "CC BY-SA 2.0",
-    "art": "w_lemay",
-    "desc": "Originally built in 1938-1939 with assistance from the New Deal-era Public Works Administration (PWA), the main building of Wallace Rider Farrington High School"
-   },
-   {
-    "f": "Wallace_Rider_Farrington_High_School,_King_Street,_Kalihi,_Honolulu,_HI_-_52129274802.jpg",
-    "w": 3864,
-    "h": 2898,
-    "lic": "CC BY-SA 2.0",
-    "art": "w_lemay",
-    "desc": "Originally built in 1938-1939 with assistance from the New Deal-era Public Works Administration (PWA), the main building of Wallace Rider Farrington High School"
-   },
-   {
-    "f": "Wallace_Rider_Farrington_High_School,_King_Street,_Kalihi,_Honolulu,_HI_-_52130794230.jpg",
-    "w": 3766,
-    "h": 2824,
-    "lic": "CC BY-SA 2.0",
-    "art": "w_lemay",
-    "desc": "Originally built in 1938-1939 with assistance from the New Deal-era Public Works Administration (PWA), the main building of Wallace Rider Farrington High School"
-   }
-  ]
- },
- "r1lomo-0": {
-  "q": "Chinese coolies Peru",
-  "c": [
-   {
-    "f": "Enslaved_Chinese_coolie_in_Peru_1881.jpg",
-    "w": 876,
-    "h": 1467,
-    "lic": "Public domain",
-    "art": "unknown (Life time: not available)",
-    "desc": "Enslaved Chinese were liberated by the invading Chilean army by 1881, many coolies joined the Chilean army to take revenge of their enslavement."
-   },
-   {
-    "f": "MACAO.jpg",
-    "w": 7081,
-    "h": 4837,
-    "lic": "Public domain",
-    "art": "John Thomson",
-    "desc": "John Thomson: MACAO, in ancient times a small island off the mainland of Hiang-shan in the Kwang-tung Province, has since been united to the coast by a sand-bar"
-   }
-  ]
- },
- "r1lomo-1": {
-  "q": "Barrio Chino Lima",
-  "c": [
-   {
-    "f": "Barrio_Chino_de_Lima_2023.jpg",
-    "w": 2250,
-    "h": 3292,
-    "lic": "CC BY-SA 4.0",
-    "art": "Epidemia2023x",
-    "desc": "El Barrio Chino en septiembre del año 2023, ubicado en el distrito del Cercado de Lima"
-   },
-   {
-    "f": "Barrio_Chino_en_Año_Nuevo.jpg",
-    "w": 4160,
-    "h": 3120,
-    "lic": "CC BY-SA 4.0",
-    "art": "Rdrg109",
-    "desc": "Barrio Chino un día antes de Año Nuevo."
-   },
-   {
-    "f": "Barrio_Chino_fotografiado_desde_el_Mercado_Central_1.jpg",
-    "w": 3120,
-    "h": 4160,
-    "lic": "CC BY-SA 4.0",
-    "art": "Rdrg109",
-    "desc": "La imagen fue tomada desde el segundo piso del Mercado Central."
-   },
-   {
-    "f": "Barrio_Chino_200502.jpg",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC0",
-    "art": "Daniel Lobo",
-    "desc": "Barrio Chino"
-   },
-   {
-    "f": "Barrio_Chino,_Lima_District_15001,_Peru_-_panoramio.jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY-SA 3.0",
-    "art": "Yullinori",
-    "desc": "Barrio Chino, Lima District 15001, Peru"
-   },
-   {
-    "f": "Barrio_chino_-_70209990.jpg",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC0",
-    "art": "Daniel Lobo",
-    "desc": "Barrio chino"
-   },
-   {
-    "f": "Entrada_al_barrio_chino_en_lima,_perú_-_panoramio.jpg",
-    "w": 3488,
-    "h": 2616,
-    "lic": "CC BY-SA 3.0",
-    "art": "lilapagola",
-    "desc": "entrada al barrio chino en lima, perú"
-   },
-   {
-    "f": "Barrio_Chino_-_Lima,_Peru.jpg",
-    "w": 960,
-    "h": 640,
-    "lic": "CC BY-SA 3.0",
-    "art": "Ianyou78",
-    "desc": "Chinatown Lima, Peru."
-   },
-   {
-    "f": "Barrio_chino.jpg",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC0",
-    "art": "Daniel Lobo",
-    "desc": "Barrio chino"
-   },
-   {
-    "f": "Mercado_central_y_barrio_chino.jpg",
-    "w": 1200,
-    "h": 1600,
-    "lic": "CC0",
-    "art": "Daniel Lobo",
-    "desc": "Lima Chinatown y Central Market in Lima"
-   },
-   {
-    "f": "Chifa_barrio_chino.jpg",
-    "w": 1677,
-    "h": 2981,
-    "lic": "CC BY-SA 2.0",
-    "art": "Mike",
-    "desc": "Sights around Lima, Peru"
-   },
-   {
-    "f": "Mediterráneo_local_express_Barrio_Chino_de_Lima.jpg",
-    "w": 3840,
+    "f": "Nasi_Padang_Pak_Nurdin.jpg",
+    "w": 3949,
     "h": 3072,
-    "lic": "CC BY-SA 3.0",
-    "art": "LLs",
-    "desc": "Mediterráneo local express Barrio Chino de Lima."
-   }
-  ]
- },
- "r1lur-0": {
-  "q": "Ningxia Night Market",
-  "c": [
-   {
-    "f": "Ningxia_Night_Market_20250520.jpg",
-    "w": 6209,
-    "h": 4141,
-    "lic": "CC BY-SA 2.0",
-    "art": "迷惘的人生",
-    "desc": "Ningxia Night Market 20250520"
-   },
-   {
-    "f": "NingXia_Road_(NingXia_Night_Market),_Taipei_(at_PingYang_Street).jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY 4.0",
-    "art": "Kiyoteru Awaji",
-    "desc": "​台北市大同區寧夏夜市寧夏路於平陽街口"
-   },
-   {
-    "f": "202608_Ningxia_Road_Night_Market_03.jpg",
-    "w": 5861,
-    "h": 3806,
     "lic": "CC BY-SA 4.0",
-    "art": "Jonashtand",
-    "desc": "Ningxia Road Night Market"
+    "art": "D.W. Fisher-Freberg",
+    "desc": "Nasi Padang spread at Pak Nurdin, Pekanbaru."
    },
    {
-    "f": "202608_Ningxia_Road_Night_Market_06.jpg",
-    "w": 4000,
-    "h": 6000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Jonashtand",
-    "desc": "Ningxia Road Night Market"
+    "f": "Nasi_padang_dishes.JPG",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY 3.0",
+    "art": "Midori",
+    "desc": "Hidangan di rumah makan Padang, Nusa Dua, Bali"
    },
    {
-    "f": "202608_Ningxia_Road_Night_Market_02.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Jonashtand",
-    "desc": "Ningxia Road Night Market"
-   },
-   {
-    "f": "202608_Ningxia_Road_Night_Market_05.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Jonashtand",
-    "desc": "Ningxia Road Night Market"
-   },
-   {
-    "f": "202608_Ningxia_Road_Night_Market_07.jpg",
-    "w": 5838,
-    "h": 3779,
-    "lic": "CC BY-SA 4.0",
-    "art": "Jonashtand",
-    "desc": "Ningxia Road Night Market"
-   },
-   {
-    "f": "202608_Ningxia_Road_Night_Market_04.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Jonashtand",
-    "desc": "Ningxia Road Night Market"
-   },
-   {
-    "f": "202608_Ningxia_Road_Night_Market_01.jpg",
-    "w": 4000,
-    "h": 6000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Jonashtand",
-    "desc": "Ningxia Road Night Market"
-   },
-   {
-    "f": "Ningxia_Night_Market_2022.jpg",
-    "w": 5956,
-    "h": 3971,
-    "lic": "CC BY 2.0",
-    "art": "Ji Soo Song",
-    "desc": "Ningxia Night Market"
-   },
-   {
-    "f": "Ningxia_Night_Market_and_Loving_Kindness_Animal_Hospital_at_night_20231027.jpg",
-    "w": 2232,
-    "h": 3968,
-    "lic": "CC BY-SA 4.0",
-    "art": "Bahnfrend",
-    "desc": "​臺北市寧夏夜市燈箱與慈愛動物醫院台北總院夜景。"
-   },
-   {
-    "f": "Formosa_Chang_Gourmet_Culture_Hall_and_Ningxia_Night_Market_(27401306939).jpg",
-    "w": 3968,
-    "h": 2232,
-    "lic": "CC BY-SA 2.0",
-    "art": "Felix Filnkoessl",
-    "desc": "​鬍鬚張美食文化館與寧夏夜市攤商暮色。"
-   }
-  ]
- },
- "r1lur-1": {
-  "q": "takuan pickled radish",
-  "c": [
-   {
-    "f": "Takuan.jpg",
-    "w": 1024,
-    "h": 729,
-    "lic": "CC BY-SA 3.0",
-    "art": "Alice Wiegand, (Lyzzy)",
-    "desc": "Takuan, japanese pickle made of white radish"
-   },
-   {
-    "f": "Takuan_by_-puamelia-.jpg",
-    "w": 1280,
-    "h": 960,
-    "lic": "CC BY-SA 2.0",
-    "art": "puamelia",
-    "desc": "Takuan"
-   },
-   {
-    "f": "Takuan_by_Heroic_Beer_near_Eiheiji,_Fukui.jpg",
+    "f": "Nasi_Padang_Simpang_Raya.jpg",
     "w": 768,
     "h": 1024,
-    "lic": "CC BY 2.0",
-    "art": "Heroic Beer from near Eiheiji (temple), Fukui",
-    "desc": "Takuan, or pickled daikon (Japanese radish), in a shop near Eiheiji Temple.沢庵"
-   },
-   {
-    "f": "Hamamatsu_Gyōza_002.jpg",
-    "w": 4288,
-    "h": 2848,
-    "lic": "CC0",
-    "art": "Ocdp",
-    "desc": "典型的な浜松餃子の参考画像 浜松市「浜太郎」の浜松餃子定食"
-   },
-   {
-    "f": "Hamamatsu_Gyōza_001.jpg",
-    "w": 4288,
-    "h": 2848,
-    "lic": "CC0",
-    "art": "Ocdp",
-    "desc": "典型的な浜松餃子の参考画像 浜松市「浜太郎」の浜松餃子定食"
-   },
-   {
-    "f": "Chunjang_danmuji_yangpa_kimchi.jpg",
-    "w": 3024,
-    "h": 3024,
-    "lic": "CC BY 2.0",
-    "art": "chomjong",
-    "desc": "Chunjang (sweet wheat sauce), danmuji (yellow pickled radish), raw onions, and kimchi"
-   },
-   {
-    "f": "Komaki_20211216-01.jpg",
-    "w": 5504,
-    "h": 3096,
     "lic": "CC BY-SA 4.0",
-    "art": "円周率３パーセント",
-    "desc": "餃子の王将小牧二重堀店（愛知県小牧市二重堀）"
+    "art": "D.W. Fisher-Freberg",
+    "desc": "Nasi Padang served at Simpang Raya, Padang."
    },
    {
-    "f": "Katsutoji.takatsuki.tdy.jpg",
-    "w": 4032,
-    "h": 3024,
+    "f": "Nasi_Padang,_2010.jpg",
+    "w": 1426,
+    "h": 1005,
+    "lic": "CC BY 2.0",
+    "art": "Graham Hills",
+    "desc": "Nasi Padang, in einem Restaurant in Jakarta, Indonesien."
+   },
+   {
+    "f": "Waiter_at_a_Padang_restaurant.jpg",
+    "w": 1426,
+    "h": 951,
+    "lic": "CC BY-SA 2.0",
+    "art": "Betari Ratih",
+    "desc": "Waiter at a Padang restaurant"
+   },
+   {
+    "f": "Nasi_Padang.jpg",
+    "w": 3264,
+    "h": 1840,
     "lic": "CC BY-SA 4.0",
-    "art": "沢庵師匠",
-    "desc": "カレー味のカツとじ。大阪府高槻市にて"
+    "art": "Rahma Yulia Sari",
+    "desc": "Nasi Padang, Talago Sari"
    },
    {
-    "f": "Iburigakko_sliced.jpg",
-    "w": 4080,
+    "f": "Nasi_Kapau.JPG",
+    "w": 2268,
+    "h": 1475,
+    "lic": "CC BY-SA 3.0",
+    "art": "Gunawan Kartapranata",
+    "desc": "The array dishes of Nasi Kapau Sabana-bana, a Minangkabau Bukittinggi cuisine in Senen, Central Jakarta."
+   },
+   {
+    "f": "Nasi_kapau_Uni_Lis.jpg",
+    "w": 960,
+    "h": 540,
+    "lic": "CC BY-SA 4.0",
+    "art": "Silvita Irayanti",
+    "desc": "Nasi kapau adolah makanan urang awak."
+   },
+   {
+    "f": "Nasi_Kapau_Selera_Minang.jpg",
+    "w": 4811,
+    "h": 3453,
+    "lic": "CC BY-SA 4.0",
+    "art": "Erisonjkambari",
+    "desc": "Nasi kapau adalah nasi ramas khas nagari Kapau, Tilatang Kamang, Kabupaten Agam, Sumatera Barat, terdiri dari nasi, sambal, dan lauk pauk khas Kapau, gulai sayu"
+   },
+   {
+    "f": "Nasi_Ramas_(dgn_Ayam_Panggang)_di_Batin_Minang_-_Jambi_City,_JA_(5_May,_2023).jpg",
+    "w": 2200,
+    "h": 1240,
+    "lic": "CC BY-SA 4.0",
+    "art": "Firzafp",
+    "desc": "Nasi Ramas dengan Ayam Panggang di Batin Minang"
+   },
+   {
+    "f": "NasiRamas.JPG",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC BY-SA 3.0",
+    "art": "Sakurai Midori",
+    "desc": "Nasi Ramas (Nasi Padang) from Padang restaurant with chicken curry and jackfruit curry."
+   }
+  ]
+ },
+ "r2ren-1": {
+  "q": "Pagaruyung Palace",
+  "c": [
+   {
+    "f": "IMG-20180819-WA0198.jpg",
+    "w": 1280,
+    "h": 851,
+    "lic": "CC BY-SA 4.0",
+    "art": "Husnaini Shamanta",
+    "desc": "Ranah Minang Maimbau Pulang"
+   },
+   {
+    "f": "House_custom.jpg",
+    "w": 3096,
+    "h": 4128,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mahaniaprl",
+    "desc": "Ranah adat minang Pagaruyung"
+   },
+   {
+    "f": "Best_view_of_kingdom.jpg",
+    "w": 3096,
+    "h": 4128,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mahaniaprl",
+    "desc": "Rumah adat pagaruyung"
+   },
+   {
+    "f": "Front_of_house_custom.jpg",
+    "w": 3935,
     "h": 3072,
     "lic": "CC BY-SA 4.0",
-    "art": "Asamboi",
-    "desc": "Slices of iburigakko, a preparation of smoked and pickled radish from Akita prefecture, Japan."
+    "art": "Mahaniaprl",
+    "desc": "Rumah adat pagaruyung"
    },
    {
-    "f": "Takuan_ingredients.png",
-    "w": 1080,
-    "h": 1300,
+    "f": "Dispar_Istana_baso.jpg",
+    "w": 855,
+    "h": 570,
     "lic": "CC BY-SA 4.0",
-    "art": "GeoO",
-    "desc": "Takuan ingredients. The visual was created on the basis of free images."
+    "art": "Official Website of West Sumatra Indonesia's Province",
+    "desc": "Istano Basa Pagaruyung"
    },
    {
-    "f": "Nabeyaki_ramen_01.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY 4.0",
-    "art": "ノボホショコロトソ",
-    "desc": "鍋焼きラーメン（がろ〜）"
-   },
-   {
-    "f": "Takuan_by_mdid.jpg",
-    "w": 1024,
-    "h": 768,
-    "lic": "CC BY 2.0",
-    "art": "mdid",
-    "desc": "沢庵漬け、たくあん、たくわんPickled Daikon"
-   }
-  ]
- },
- "r1mol-0": {
-  "q": "Al-Hakim Mosque Cairo",
-  "c": [
-   {
-    "f": "Karoleen_Eckerbert_-_Al-Hakim_Mosque_Cairo_Egypt_2012_04.JPG",
-    "w": 2736,
-    "h": 3648,
-    "lic": "CC BY-SA 3.0",
-    "art": "Jinxey",
-    "desc": "Al-Hakim Mosque, Cairo, Egypt 2012."
-   },
-   {
-    "f": "Karoleen_Eckerbert_-_Al-Hakim_Mosque_Cairo_Egypt_2012_03.JPG",
-    "w": 2736,
-    "h": 3648,
-    "lic": "CC BY-SA 3.0",
-    "art": "Jinxey",
-    "desc": "Al-Hakim Mosque, Cairo, Egypt 2012."
-   },
-   {
-    "f": "Karoleen_Eckerbert_-_Al-Hakim_Mosque_Cairo_Egypt_2012_01.JPG",
-    "w": 2736,
-    "h": 3648,
-    "lic": "CC BY-SA 3.0",
-    "art": "Jinxey",
-    "desc": "Al-Hakim Mosque, Cairo, Egypt 2012."
-   },
-   {
-    "f": "Mosque_of_Sultan_al-Hakim,_Cairo_-_MET_DP-13897-115.jpg",
-    "w": 1628,
-    "h": 3904,
-    "lic": "CC0",
-    "art": "Joseph-Philibert Girault de Prangey",
-    "desc": "photograph"
-   },
-   {
-    "f": "Karoleen_Eckerbert_-_Al-Hakim_Mosque_Cairo_Egypt_2012_02.JPG",
-    "w": 2736,
-    "h": 3648,
-    "lic": "CC BY-SA 3.0",
-    "art": "Jinxey",
-    "desc": "Al-Hakim Mosque, Cairo, Egypt 2012."
-   },
-   {
-    "f": "Al-Hakim_Mosque_in_Cairo.jpg",
-    "w": 1228,
-    "h": 1818,
-    "lic": "CC BY-SA 4.0",
-    "art": "Bekriah Mawasi",
-    "desc": "Al-Hakim Mosque"
-   },
-   {
-    "f": "Al-Hakim_Mosque,_Cairo.JPG",
-    "w": 3091,
-    "h": 2048,
-    "lic": "CC BY-SA 4.0",
-    "art": "Toitovna",
-    "desc": "Interior of the al-Hakim mosque in Khan el-Khalili, Cairo, Egypt"
-   },
-   {
-    "f": "Al-Hakim_Mosque_courtyard_2019_Cairo_Egypt.jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY 3.0 pl",
-    "art": "Radosław Botev",
-    "desc": "Courtyard of Al-Hakim Mosque, Cairo, Egypt"
-   },
-   {
-    "f": "Outside_of_Al-Hakim_Mosque.jpg",
-    "w": 1023,
-    "h": 690,
-    "lic": "CC0",
-    "art": "Francisco Anzola",
-    "desc": "Al-Hakim Mosque in Cairo, Egypt."
-   },
-   {
-    "f": "Al-Hakim_Mosque_main_entrance_2019_Cairo_Egypt.jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY 3.0 pl",
-    "art": "Radosław Botev",
-    "desc": "The main entrance to Al-Hakim Mosque in Cairo, Egypt"
-   },
-   {
-    "f": "The_Mosque_of_al-Hakim_bi-Amr_Allah_(also_known_as_Al-Anwar)_is_one_of_the_most_magnificent,_expansive,_and_historically_rich_monuments_in_Islamic_Cairo_19.jpg",
-    "w": 2592,
-    "h": 4608,
-    "lic": "CC BY-SA 4.0",
-    "art": "CumaliOnal",
-    "desc": "Various documentary photographs of the historic Mosque of al-Hakim bi-Amr Allah (al-Hakim Mosque / Al-Anwar). Located on Al-Muizz li-Din Allah Street, immediate"
-   },
-   {
-    "f": "The_Mosque_of_al-Hakim_bi-Amr_Allah_(also_known_as_Al-Anwar)_is_one_of_the_most_magnificent,_expansive,_and_historically_rich_monuments_in_Islamic_Cairo_01.jpg",
-    "w": 2592,
-    "h": 4608,
-    "lic": "CC BY-SA 4.0",
-    "art": "CumaliOnal",
-    "desc": "Various documentary photographs of the historic Mosque of al-Hakim bi-Amr Allah (al-Hakim Mosque / Al-Anwar). Located on Al-Muizz li-Din Allah Street, immediate"
-   }
-  ]
- },
- "r1mol-1": {
-  "q": "Mokattam",
-  "c": [
-   {
-    "f": "Mokattam_Plateau.JPG",
-    "w": 4320,
-    "h": 2166,
-    "lic": "CC BY-SA 3.0",
-    "art": "Faris knight",
-    "desc": "الهضبة العليا بالمقطم"
-   },
-   {
-    "f": "Mokattam_Neighborhood.JPG",
-    "w": 3881,
-    "h": 2564,
-    "lic": "CC BY-SA 3.0",
-    "art": "Faris knight",
-    "desc": "بداية حي المقطم"
-   },
-   {
-    "f": "Mokattam_district_map,_Cairo.jpg",
-    "w": 1130,
-    "h": 800,
-    "lic": "Public domain",
-    "art": "Cairo Governorate",
-    "desc": "Diatrixt map showing shiakha subdivisions"
-   },
-   {
-    "f": "Mokattam_Corniche_01.jpg",
-    "w": 4896,
-    "h": 3672,
-    "lic": "CC BY-SA 4.0",
-    "art": "Wilrooij",
-    "desc": "Sunset from the corniche in Mokattam (Cairo)"
-   },
-   {
-    "f": "Mokattam_Corniche_02.jpg",
-    "w": 4896,
-    "h": 3672,
-    "lic": "CC BY-SA 4.0",
-    "art": "Wilrooij",
-    "desc": "View from the corniche in Mokattam (Cairo)"
-   },
-   {
-    "f": "Mokattam_district_map,_Cairo-ar.jpg",
-    "w": 1130,
-    "h": 800,
-    "lic": "Public domain",
-    "art": "Bassem Fleifel",
-    "desc": "خريطة تُصوِّر حيّ المُقطَّم في القاهرة وتقسيماته."
-   },
-   {
-    "f": "Mokattam_(1878)_-_TIMEA.jpg",
-    "w": 1024,
-    "h": 613,
-    "lic": "CC BY-SA 2.5",
-    "art": "Fiedler, Bernhard",
-    "desc": "Mokattam rising in the distance past a road."
-   },
-   {
-    "f": "Mosque_in_Mokattam,_Cairo.JPG",
-    "w": 4666,
-    "h": 3264,
-    "lic": "CC BY-SA 3.0",
-    "art": "Faris El-Gwely",
-    "desc": "Al Quds (Jerusalem) Mosque, Mokattam District, Cairo, Egypt."
-   },
-   {
-    "f": "Fossil_Limestone,_with_Shells,_from_Mokattam_(1878)_-_TIMEA.jpg",
-    "w": 909,
-    "h": 714,
-    "lic": "CC BY-SA 2.5",
-    "art": "Strassberger, B.",
-    "desc": "A limestone fossil of a shell, from Mokattam."
-   },
-   {
-    "f": "Cairo--Gebel_Mokattam_(63)_(n.d.)_-_front_-_TIMEA.jpg",
-    "w": 1024,
-    "h": 554,
-    "lic": "CC BY-SA 2.5",
-    "art": "Lehnert &amp; Landrock",
-    "desc": "Low-lying, domed ruins in desert; weathered rock behind"
-   },
-   {
-    "f": "Un_coin_du_Mokatam.jpg",
-    "w": 1215,
-    "h": 705,
-    "lic": "Public domain",
-    "art": "Palmieri, André",
-    "desc": "A corner of Mokattam"
-   },
-   {
-    "f": "CAIRE_Vue_generale_et_Mokattam_(n.d.)_-_front_-_TIMEA.jpg",
-    "w": 1024,
-    "h": 667,
-    "lic": "CC BY-SA 2.5",
-    "art": "Unknown authorUnknown author",
-    "desc": "Aerial view of a city, with a large mosque on the left"
-   }
-  ]
- },
- "r1mum-0": {
-  "q": "mumu Papua New Guinea",
-  "c": [
-   {
-    "f": "A_Mumu_in_Papua_New_Guinea.jpg",
-    "w": 3000,
-    "h": 4000,
-    "lic": "CC0",
-    "art": "Jay Evennett",
-    "desc": "The national dish of Papua New Guinea. The mumu being prepared"
-   },
-   {
-    "f": "Papua_New_Guinea_1991-026_Preparing_the_Mumu_for_the_Wedding_Feast_E.B.C._Swiss_missiion_Church,_Kasena_,_Asaro,_E.H.P_(33351378990).jpg",
-    "w": 6296,
-    "h": 4256,
-    "lic": "CC BY-SA 2.0",
-    "art": "Brian ireland",
-    "desc": "Eastern Highlands Province"
-   },
-   {
-    "f": "Papua_New_Guinea_1991-029_Preparing_the_Mumu_for_the_Wedding_Feast_E.B.C._Swiss_missiion_Church,_Kasena_,_Asaro,_E.H.P_(32923568213).jpg",
-    "w": 6464,
-    "h": 4304,
-    "lic": "CC BY-SA 2.0",
-    "art": "Brian ireland",
-    "desc": "Mumu is like a Hungy. In this case it is a pig cooked in the ground under a lot of banan leaves"
-   },
-   {
-    "f": "A_traditional_Papua_New_Guinean_mumu.jpg",
+    "f": "Batusangkar_2022_Bennylin_33.jpg",
     "w": 3000,
     "h": 4000,
     "lic": "CC BY-SA 4.0",
-    "art": "Jay Evennett",
-    "desc": "Preparation of the national dish of Papua New Guinea"
+    "art": "bennylin",
+    "desc": "Batusangkar tahun 2022"
+   },
+   {
+    "f": "Batusangkar_2022_Bennylin_34.jpg",
+    "w": 3000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "bennylin",
+    "desc": "Batusangkar tahun 2022"
+   },
+   {
+    "f": "Batusangkar_2022_Bennylin_35.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "bennylin",
+    "desc": "Batusangkar tahun 2022"
+   },
+   {
+    "f": "Batusangkar_2022_Bennylin_36.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "bennylin",
+    "desc": "Batusangkar tahun 2022"
+   },
+   {
+    "f": "Batusangkar_2022_Bennylin_37.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "bennylin",
+    "desc": "Batusangkar tahun 2022"
+   },
+   {
+    "f": "Batusangkar_2022_Bennylin_38.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "bennylin",
+    "desc": "Batusangkar tahun 2022"
+   },
+   {
+    "f": "Batusangkar_2022_Bennylin_39.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "bennylin",
+    "desc": "Batusangkar tahun 2022"
    }
   ]
  },
- "r1mum-1": {
-  "q": "Mount Hagen show",
+ "r2rom-0": {
+  "q": "zebu Madagascar",
   "c": [
    {
-    "f": "Mount_Hagen_Cultural_Show,_Papua_New_Guinea,_2009.jpg",
-    "w": 3168,
-    "h": 4752,
-    "lic": "CC BY-SA 3.0",
-    "art": "Yves Picq",
-    "desc": "Mount Hagen Cultural Show, Papua New Guinea"
+    "f": "Zebu_in_Nosy-Be,_Madagascar.jpg",
+    "w": 4096,
+    "h": 3072,
+    "lic": "CC0",
+    "art": "Liorsh7",
+    "desc": "A herd of Zebu, taken in Nosy-Be, Madagascar"
    },
    {
-    "f": "Mt_Hagen_Cultural_Show_PNG_2008.jpg",
+    "f": "Madagascar._Zébus_à_Antsirabe.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC0",
+    "art": "Andopascalou",
+    "desc": "Madagascar. Zébus à Antsirabe"
+   },
+   {
+    "f": "Zebu_(Ox)_Cart_in_Antananarivo,_Madagascar.jpg",
+    "w": 1368,
+    "h": 1026,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sarvesh Lutchmun",
+    "desc": "Zebu (Ox) Carts is a common means of transport, carrying building materials and goods in Madagascar. On the right of the picture, a human cart is awaiting its t"
+   },
+   {
+    "f": "Zebu_Ponwar.jpg",
+    "w": 3456,
+    "h": 2304,
+    "lic": "CC0",
+    "art": "Andrianarivelo Rotsy Fitiavana",
+    "desc": "Zebu de Madagascar"
+   },
+   {
+    "f": "Malagasy_tomb_with_zebu_horns.jpg",
+    "w": 2112,
+    "h": 1452,
+    "lic": "CC BY-SA 3.0",
+    "art": "Moongateclimber",
+    "desc": "Malagasy tomb decorated with zebu horns, Reserve of Berenty, South Madagascar."
+   },
+   {
+    "f": "Zebu_Market_Ambalavao_Madagascar.jpg",
     "w": 1200,
     "h": 800,
+    "lic": "CC BY-SA 4.0",
+    "art": "JialiangGao www.peace-on-earth.org",
+    "desc": "Madagascar's largest zebu market at Ambalavao."
+   },
+   {
+    "f": "Zebus-ambositra-madagascar-2006.jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC0",
+    "art": "Benoît Prieur",
+    "desc": "Troupeau de zébus, à proximité d'Ambositra, Madagascar, 2006."
+   },
+   {
+    "f": "Zebu_of_Madagascar_001.jpg",
+    "w": 3072,
+    "h": 1728,
     "lic": "CC BY-SA 3.0",
-    "art": "Jialiang Gao (peace-on-earth.org)",
-    "desc": "Mt Hagen Cultural Show, one of the largest annual cultural events held in Papua New Guinea"
+    "art": "Alex Dunkel (Visionholder)",
+    "desc": "Zebu in Madagascar Photo taken in a small village somewhere near Beloha"
    },
    {
-    "f": "(Mount_Hagen_cultural_show_in_Papua_New_Guinea)_-_DPLA_-_1d81bea7b7e15e3e36681c88e3dfbc3f.jpg",
-    "w": 1500,
-    "h": 2234,
-    "lic": "CC BY 4.0",
-    "art": "Carlquist, Sherwin John, 1930-2021",
-    "desc": "Photograph of a female performer at a Mount Hagen cultural show in Papua New Guinea. The photograph features the performer dressed in traditional tribal costume"
+    "f": "Zébus_de_Madagascar_01.jpg",
+    "w": 2408,
+    "h": 1744,
+    "lic": "CC BY-SA 3.0",
+    "art": "Bernard Gagnon",
+    "desc": "Zebus at Ambatolampy market, Madagascar"
    },
    {
-    "f": "(Mount_Hagen_cultural_show_in_Papua_New_Guinea)_-_DPLA_-_6b637b431fc6fb711b7ce6bfd4c0e92c.jpg",
-    "w": 1500,
-    "h": 2237,
-    "lic": "CC BY 4.0",
-    "art": "Carlquist, Sherwin John, 1930-2021",
-    "desc": "Photograph of performers at a Mount Hagen cultural show in Papua New Guinea. The photograph features two tribal performers dressed in traditional tribal costume"
+    "f": "Zebu_cart.jpg",
+    "w": 1458,
+    "h": 972,
+    "lic": "CC BY-SA 4.0",
+    "art": "Joséphine Lamé",
+    "desc": "This is an image with the theme \"Africa on the Move or Transport\" from: Madagascar"
    },
    {
-    "f": "(Mount_Hagen_cultural_show_in_Papua_New_Guinea)_-_DPLA_-_71fc5e53d6c7260785622a2eaf10b642.jpg",
-    "w": 1500,
-    "h": 1010,
-    "lic": "CC BY 4.0",
-    "art": "Carlquist, Sherwin John, 1930-2021",
-    "desc": "Photograph of tribal performers at Mount Hagen cultural show in Papua New Guinea. The photograph features three female performers dressed in traditional tribal "
+    "f": "Zebu_en_aluminium_de_Madagascar_1.jpg",
+    "w": 3690,
+    "h": 2657,
+    "lic": "CC BY-SA 3.0",
+    "art": "Lionel Allorge",
+    "desc": "Aluminum zebu from Madagascar."
    },
    {
-    "f": "(Mount_Hagen_cultural_show_in_Papua_New_Guinea)_-_DPLA_-_4d5984e556a57ca49a252e03ef49c319.jpg",
-    "w": 1500,
-    "h": 2244,
-    "lic": "CC BY 4.0",
-    "art": "Carlquist, Sherwin John, 1930-2021",
-    "desc": "Photograph of male performer at a Mount Hagen cultural show in Papua New Guinea. The performer is dressed in traditional tribal costume, is wearing a white clay"
-   },
-   {
-    "f": "(Mount_Hagen_cultural_show_in_Papua_New_Guinea)_-_DPLA_-_b9cdb88827e088577c37a24397fde560.jpg",
-    "w": 1500,
-    "h": 2233,
-    "lic": "CC BY 4.0",
-    "art": "Carlquist, Sherwin John, 1930-2021",
-    "desc": "Photograph of tribal performers at Mount Hagen cultural show in Papua New Guinea. Two female performers sit on a bench in a sheltered structure. Both are minima"
-   },
-   {
-    "f": "(Mount_Hagen_cultural_show_in_Papua_New_Guinea)_-_DPLA_-_7857cec288cce6e6407b34026296b200.jpg",
-    "w": 1500,
-    "h": 1006,
-    "lic": "CC BY 4.0",
-    "art": "Carlquist, Sherwin John, 1930-2021",
-    "desc": "Photograph of tribal performers, holding a spear-like objects, at Mount Hagen cultural show in Papua New Guinea. A large group of tribal performers are dressed "
-   },
-   {
-    "f": "Sing_Sing_Women_(48859002581).jpg",
-    "w": 4076,
-    "h": 2825,
-    "lic": "CC BY 2.0",
-    "art": "gailhampshire from Cradley, Malvern, U.K",
-    "desc": "Mount Hagen Show 2019 Papua New Guinea"
-   },
-   {
-    "f": "Skeletal_make-up_(48858999981).jpg",
-    "w": 3789,
-    "h": 2974,
-    "lic": "CC BY 2.0",
-    "art": "gailhampshire from Cradley, Malvern, U.K",
-    "desc": "Mount Hagen Show 2019 Papua New Guinea"
-   },
-   {
-    "f": "Outdoor_Darts_(48859004451).jpg",
-    "w": 4302,
-    "h": 2848,
-    "lic": "CC BY 2.0",
-    "art": "gailhampshire from Cradley, Malvern, U.K",
-    "desc": "Mount Hagen Show 2019 Papua New Guinea"
-   },
-   {
-    "f": "Old_and_new_customs_(48858998176).jpg",
-    "w": 3987,
-    "h": 2793,
-    "lic": "CC BY 2.0",
-    "art": "gailhampshire from Cradley, Malvern, U.K",
-    "desc": "Mount Hagen Show 2019 Papua New Guinea"
+    "f": "Zebu_drawn_cart_in_Madagascar.JPG",
+    "w": 4288,
+    "h": 2416,
+    "lic": "CC BY-SA 4.0",
+    "art": "Smiley.toerist",
+    "desc": "Wagen getrokken door zebu´s in de Madagascar hoogvlakte. Langs de N7."
    }
   ]
  },
- "r1mus-0": {
-  "q": "taboon oven",
+ "r2rom-1": {
+  "q": "rice terraces Madagascar",
   "c": [
    {
-    "f": "Taboon_Kufr_Jammal.jpg",
+    "f": "Madagascar_-_rice_terraces.jpg",
+    "w": 4320,
+    "h": 2432,
+    "lic": "CC BY-SA 3.0",
+    "art": "User:Hardscarf",
+    "desc": "Rijstterrassen aan de weg tussen Ranomafana en Isalo"
+   },
+   {
+    "f": "Madagascar_-_rice_terraces_(2).jpg",
+    "w": 4320,
+    "h": 2432,
+    "lic": "CC BY-SA 3.0",
+    "art": "User:Hardscarf",
+    "desc": "Rijstterrassen in het Centraal Hoogland van Madagaskar"
+   },
+   {
+    "f": "Madagascar_-_Rice_paddy.jpg",
+    "w": 1071,
+    "h": 1600,
+    "lic": "CC BY 2.0",
+    "art": "Jean-Louis Vandevivère from Paris, France",
+    "desc": "Rizière jeunes plants"
+   },
+   {
+    "f": "Rice_Paddys,_Madagascar_(3953823380).jpg",
+    "w": 1944,
+    "h": 2592,
+    "lic": "CC BY-SA 2.0",
+    "art": "Antony Stanley from Gloucester, UK",
+    "desc": "Rice Paddys, Madagascar"
+   },
+   {
+    "f": "Rice_Paddys,_Madagascar_(3953822014).jpg",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 2.0",
+    "art": "Antony Stanley from Gloucester, UK",
+    "desc": "Rice Paddys, Madagascar"
+   },
+   {
+    "f": "Madagascar_Landscape_(4041896065).jpg",
     "w": 2048,
     "h": 1536,
-    "lic": "Public domain",
-    "art": "No machine-readable author provided. Jak assumed (based on copyright claims).",
-    "desc": "Taboon, Kufr Jammal, Palestine."
-   },
-   {
-    "f": "Village_oven.JPG",
-    "w": 4249,
-    "h": 3357,
-    "lic": "Public domain",
-    "art": "American Colony (Jerusalem). Photo Dept., photographer.",
-    "desc": "Costumes, characters and ceremonies, etc. Village oven."
-   },
-   {
-    "f": "Tabun_-_2.jpg",
-    "w": 4704,
-    "h": 3319,
-    "lic": "Public domain",
-    "art": "Gustaf Dalman",
-    "desc": "Tabun oven set against backdrop showing a straw-woven plate and dough-kneading bowl (from the Museum of the Palestine Institute, Jerusalem)"
-   },
-   {
-    "f": "Flickr_-_archer10_(Dennis)_-_Egypt-4B-012.jpg",
-    "w": 960,
-    "h": 1280,
     "lic": "CC BY-SA 2.0",
-    "art": "Dennis G. Jarvis",
-    "desc": "Oven they use to bake bread etc. Valley of the Kings, Egypt"
+    "art": "Antony Stanley from Gloucester, UK",
+    "desc": "Madagascar Landscape"
    },
    {
-    "f": "Four_tabouna_Kairouan.jpg",
-    "w": 1536,
-    "h": 2048,
+    "f": "Madagascar_Landscape_(4041892387).jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 2.0",
+    "art": "Antony Stanley from Gloucester, UK",
+    "desc": "Madagascar Landscape"
+   },
+   {
+    "f": "Rice_paddies._(4353653452).jpg",
+    "w": 1830,
+    "h": 963,
     "lic": "CC BY 2.0",
-    "art": "Nafaa",
-    "desc": "Four à tabouna photographié sur la route de Kairouan"
+    "art": "gailhampshire from Cradley, Malvern, U.K",
+    "desc": "Rice paddies."
    },
    {
-    "f": "Lachish_(997009323508205171.jpg",
-    "w": 1314,
-    "h": 1922,
-    "lic": "CC BY 4.0",
-    "art": "Boris Carmi",
-    "desc": "Lakhish (Moshav) (Israel)Jews, Moroccan Israel"
+    "f": "Village_Sunrise,_Madagascar_(20942004544).jpg",
+    "w": 6011,
+    "h": 4012,
+    "lic": "CC BY-SA 2.0",
+    "art": "Rod Waddington",
+    "desc": "Madagascar"
    },
    {
-    "f": "Lachish_(997009323502705171.jpg",
-    "w": 1297,
-    "h": 1322,
-    "lic": "CC BY 4.0",
-    "art": "Boris Carmi",
-    "desc": "Lakhish (Moshav) (Israel)Jews, Moroccan Israel"
+    "f": "Piétinage_(4990813646).jpg",
+    "w": 1024,
+    "h": 686,
+    "lic": "CC BY-SA 2.0",
+    "art": "Paolo Crosetto from Roma - Torino, Italia",
+    "desc": "Piétinage"
    },
    {
-    "f": "PikiWiki_Israel_78656_tabun_in_nabi_rubin.jpg",
-    "w": 4000,
-    "h": 2801,
-    "lic": "CC BY 2.5",
-    "art": "ישראל פרקר Israel Preker",
-    "desc": "Tabun in Nabi Rubin"
+    "f": "Malagasy_Children_(3953824848).jpg",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 2.0",
+    "art": "Antony Stanley from Gloucester, UK",
+    "desc": "Malagasy Children"
    },
    {
-    "f": "Villageoven.JPG",
-    "w": 2656,
-    "h": 3577,
-    "lic": "Public domain",
-    "art": "American Colony (Jerusalem). Photo Dept., photographer.",
-    "desc": "Costumes, characters, etc. Village oven."
+    "f": "Malagasy_Children_(3954753849).jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 2.0",
+    "art": "Antony Stanley from Gloucester, UK",
+    "desc": "Malagasy Children"
+   }
+  ]
+ },
+ "r2rop-0": {
+  "q": "Tenerife La Laguna",
+  "c": [
+   {
+    "f": "Catedral_de_San_Cristóbal_de_La_Laguna,_Tenerife,_España,_2022-01-07,_DD,_DD_85-87_HDR.jpg",
+    "w": 4540,
+    "h": 7322,
+    "lic": "CC BY-SA 4.0",
+    "art": "Diego Delso",
+    "desc": "Reredos of the Cathedral of San Cristóbal de La Laguna, Tenerife, Spain. The reredos is the biggest in the Canary Islands and was built between 1709 and 1715. I"
    },
    {
-    "f": "Lachish_(997009323501605171.jpg",
-    "w": 1322,
-    "h": 1297,
-    "lic": "CC BY 4.0",
-    "art": "Boris Carmi",
-    "desc": "Lakhish (Moshav) (Israel)Jews, Moroccan Israel"
+    "f": "Catedral_de_San_Cristóbal_de_La_Laguna,_Tenerife,_España,_2022-01-07,_DD,_DD_102-104_HDR.jpg",
+    "w": 7405,
+    "h": 5293,
+    "lic": "CC BY-SA 4.0",
+    "art": "Diego Delso",
+    "desc": "Cathedral of San Cristóbal de La Laguna, Tenerife, Spain"
    },
    {
-    "f": "Tabun_of_Palestine_-_1935.jpg",
-    "w": 1244,
-    "h": 802,
-    "lic": "Public domain",
-    "art": "Gustaf Dalman",
-    "desc": "Illustration of baking ovens (tabun, etc.) used in Palestine before 1935"
+    "f": "Catedral_de_San_Cristóbal_de_La_Laguna,_Tenerife,_España,_2022-01-07,_DD,_DD_73-75_HDR.jpg",
+    "w": 7050,
+    "h": 5732,
+    "lic": "CC BY-SA 4.0",
+    "art": "Diego Delso",
+    "desc": "Cathedral of San Cristóbal de La Laguna, Tenerife, Spain"
    },
    {
-    "f": "טאבון_ביתי_.jpg",
+    "f": "Catedral_de_San_Cristóbal_de_La_Laguna,_Tenerife,_España,_2022-01-07,_DD,_DD_70-72_HDR.jpg",
+    "w": 7510,
+    "h": 5168,
+    "lic": "CC BY-SA 4.0",
+    "art": "Diego Delso",
+    "desc": "Cathedral of San Cristóbal de La Laguna, Tenerife, Spain"
+   },
+   {
+    "f": "Parroquia_de_la_Concepción,_San_Cristóbal_de_La_Laguna,_Tenerife,_España,_2022-01-07,_DD,_DD_108-110_HDR.jpg",
+    "w": 7615,
+    "h": 5077,
+    "lic": "CC BY-SA 4.0",
+    "art": "Diego Delso",
+    "desc": "Immaculate Conception Church, San Cristóbal de La Laguna, Tenerife, Spain. The site of the church was established by the conqueror Alonso Fernández de Lugo afte"
+   },
+   {
+    "f": "Edificio_en_la_calle_Obispo_Rey_Redondo,_51,_San_Cristóbal_de_La_Laguna,_Tenerife,_España,_2012-12-15,_DD_01.jpg",
+    "w": 2442,
+    "h": 4484,
+    "lic": "CC BY-SA 3.0",
+    "art": "Diego Delso",
+    "desc": "Building in the street Obispo Rey Redondo, 51, San Cristóbal de La Laguna, Tenerife, Spain"
+   },
+   {
+    "f": "Central_de_Telefónica,_San_Cristóbal_de_La_Laguna,_Tenerife,_España,_2012-12-15,_DD_02.jpg",
+    "w": 1796,
+    "h": 3244,
+    "lic": "CC BY-SA 3.0",
+    "art": "Diego Delso",
+    "desc": "Telefónica central office, San Cristóbal de La Laguna, Tenerife, Spain"
+   },
+   {
+    "f": "Ermita_de_San_Miguel,_San_Cristóbal_de_La_Laguna,_Tenerife,_España,_2012-12-15,_DD_01.jpg",
+    "w": 2825,
+    "h": 2800,
+    "lic": "CC BY-SA 3.0",
+    "art": "Diego Delso",
+    "desc": "Hermitage of Saint Michael, San Cristóbal de La Laguna, Tenerife, Spain"
+   },
+   {
+    "f": "Edificio_de_servicios_al_alumnado,_Universidad_de_La_Laguna,_Tenerife,_España,_2012-12-15,_DD_03.jpg",
+    "w": 2761,
+    "h": 3608,
+    "lic": "CC BY-SA 3.0",
+    "art": "Diego Delso",
+    "desc": "Central building, University of La Laguna, San Cristóbal de La Laguna, Tenerife, Spain"
+   },
+   {
+    "f": "At_La_Laguna_2021_005.jpg",
     "w": 4032,
     "h": 3024,
     "lic": "CC BY-SA 4.0",
-    "art": "Asafa01",
-    "desc": "תנור עשוי תערובת קרקע חרסיתית וחול"
+    "art": "Photograph by Mike Peel (www.mikepeel.net).",
+    "desc": "At La Laguna 2021."
+   },
+   {
+    "f": "Parroquia_de_la_Concepción,_San_Cristóbal_de_La_Laguna,_Tenerife,_España,_2022-01-07,_DD,_DD_114-116_HDR.jpg",
+    "w": 3979,
+    "h": 7173,
+    "lic": "CC BY-SA 4.0",
+    "art": "Diego Delso",
+    "desc": "Immaculate Conception Church, San Cristóbal de La Laguna, Tenerife, Spain"
+   },
+   {
+    "f": "San_Cristóbal_de_La_Laguna_(Tenerife,_Spain),_Parque_Rural_de_Anaga_--_2026_--_5586.jpg",
+    "w": 7728,
+    "h": 5152,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dietmar Rabich",
+    "desc": "Laurel trees in the Anaga Rural Park (Parque Rural de Anaga), San Cristóbal de La Laguna, Tenerife, Spain"
    }
   ]
  },
- "r1mus-1": {
-  "q": "olive harvest Palestine",
+ "r2rop-1": {
+  "q": "Cuban cattle farm",
   "c": [
    {
-    "f": "Olive_harvest.jpg",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY-SA 3.0",
-    "art": "Orrling",
-    "desc": "Israeli and palestinian olive harvesters in the village of Qafin, northern West Bank, Palestine"
-   },
-   {
-    "f": "Olive_Harvest.jpg",
-    "w": 960,
-    "h": 720,
-    "lic": "CC BY-SA 3.0",
-    "art": "Aallen",
-    "desc": "Olive picking at Marda Farm"
-   },
-   {
-    "f": "زيتون_رومي_أخضر.jpg",
-    "w": 3000,
-    "h": 3834,
+    "f": "McKinney_Stables,_Cuba,_New_York_-_20200719.jpg",
+    "w": 3747,
+    "h": 2248,
     "lic": "CC BY-SA 4.0",
-    "art": "M sh شراونة محمد",
-    "desc": "زيتون رومي أخضر، فلسطين"
-   },
+    "art": "Andre Carrotflower",
+    "desc": "The McKinney Stables of Empire City Farms, 105 South Street, Cuba, New York, July 2020. A work of Buffalo-based architect John H. Coxhead, this enormous horse b"
+   }
+  ]
+ },
+ "r2sam-0": {
+  "q": "ginseng field Korea",
+  "c": [
    {
-    "f": "Palestinian_farmer_plants_olive_trees_in_Beit_Omman_(2010).jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY-SA 2.0",
-    "art": "Palestine Solidarity Project",
-    "desc": "Palestinian farmer plants olive trees in Beit Omman. (2010)"
-   },
+    "f": "Ginseng_is_good_for_you_-_panoramio.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY 3.0",
+    "art": "Schölla Schwarz",
+    "desc": "Ginseng is good for you"
+   }
+  ]
+ },
+ "r2sam-1": {
+  "q": "Korean summer boknal",
+  "c": []
+ },
+ "r2sch-0": {
+  "q": "Joseph Radetzky portrait",
+  "c": [
    {
-    "f": "Picking_olives_in_Palestine.jpg",
-    "w": 2853,
-    "h": 3625,
+    "f": "Field_Marshal_Count_Johann_Joseph_Wenzel_Radetzky_of_Radetz,_full-length_portrait_(by_Georg_Decker).jpg",
+    "w": 1934,
+    "h": 2641,
     "lic": "Public domain",
-    "art": "Frank and Frances Carpenter Collection",
-    "desc": "Title: Palestine--Picking olives Abstract: People with ladders at olive trees and people picking olives off the ground. Physical description: 1 photographic pri"
+    "art": "Georg Decker",
+    "desc": "Field Marshal Count Johann Joseph Wenzel Radetzky of Radetz, (1766-1858), large stately portrait, full-length portrait of the field marshal in uniform with meda"
    },
    {
-    "f": "زيتون_نبالي_محسن.jpg",
-    "w": 3000,
-    "h": 3355,
-    "lic": "CC BY-SA 4.0",
-    "art": "M sh شراونة محمد",
-    "desc": "Improved Nabali Olive"
+    "f": "Konrad_Grob_Porträt_Joseph_Graf_Radetzky_1850s_ubs_G_0942_III.jpg",
+    "w": 1500,
+    "h": 2093,
+    "lic": "Public domain",
+    "art": "Konrad Grob",
+    "desc": "Joseph Graf Radetzky, Lithographie"
    },
    {
-    "f": "زيتون_نبالي_بلدي_أخضر.jpg",
-    "w": 2998,
-    "h": 3951,
-    "lic": "CC BY-SA 4.0",
-    "art": "M sh شراونة محمد",
-    "desc": "زيتون نبالي بلدي أو رومي أخضر، من أفضل أنواع الزيتون في فلسطين، يستخدم غالباً لعمل مخلل أو كبيس أو رصيص"
+    "f": "Feldmarschall_Radetzky_zu_Pferd,_Litho.jpg",
+    "w": 1638,
+    "h": 2470,
+    "lic": "Public domain",
+    "art": "Franz Empfinger (gest. vor 1900)",
+    "desc": "Johann Joseph WEnzel Radetzky von Radetz (1766-1858), k. k. Feldmarschall. Lithographie von Franz Empfinger um 1850."
    },
    {
-    "f": "Two_women_working_at_olive_tree_season.jpg",
-    "w": 2856,
-    "h": 3595,
-    "lic": "CC BY-SA 4.0",
-    "art": "همام فؤاد",
-    "desc": "This media has been taken in the country: Palestine"
+    "f": "Radetzky_1857.jpg",
+    "w": 1637,
+    "h": 2109,
+    "lic": "Public domain",
+    "art": "Maurizio Lotze",
+    "desc": "Field Marshal Count Johann Joseph Wenzel Radetzky von Radetz in 1857, roughly one year before his death."
    },
    {
-    "f": "زيتون_النبالي_المحسن.jpg",
-    "w": 3000,
-    "h": 3409,
-    "lic": "CC BY-SA 4.0",
-    "art": "M sh شراونة محمد",
-    "desc": "Improved Nabali Olive"
+    "f": "Feldmarschall_Radetzky,_PA03695.jpg",
+    "w": 1348,
+    "h": 2278,
+    "lic": "Public domain",
+    "art": "Wolf, Georg (German printmaker, draughtsman, 1820-1857/77) (artist) (graphic art",
+    "desc": "TitleFeldmarschall RadetzkyContributorRadetzky von Radetz, Joseph (1766-1858) (depicted)Wolf, Georg (German printmaker, draughtsman, 1820-1857/77) (artist) (gra"
    },
    {
-    "f": "زيتون_الـسُّري_(الصُّري)_الفلسطيني.jpg",
-    "w": 3000,
-    "h": 3078,
-    "lic": "CC BY-SA 4.0",
-    "art": "M sh شراونة محمد",
-    "desc": "Palestinian Suri Olive"
+    "f": "Josef_Graf_Radetzky_Lithographie.jpg",
+    "w": 2657,
+    "h": 3549,
+    "lic": "Public domain",
+    "art": "Template:August Strixner (*1820)",
+    "desc": "Feldmarschall Josef Graf Radetzky, kolorierte Lithographie, gedruckt bei J. Rauh, 45 x 35 cm"
    },
    {
-    "f": "زيتون_اخضر.jpg",
-    "w": 3000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "M sh شراونة محمد",
-    "desc": "زيتون نبالي بلدي أو رومي أخضر معد للكبيس، فلسطين"
+    "f": "Albrecht_Adam_-_Feldmarschall_Joseph_Wenzel_Graf_Radetzky_zu_Pferd_-_WAF_11_-_Bavarian_State_Painting_Collections.jpg",
+    "w": 768,
+    "h": 627,
+    "lic": "Public domain",
+    "art": "Albrecht Adam",
+    "desc": ""
    },
    {
-    "f": "زيتون_الـسُّري_(الصُّري).jpg",
-    "w": 3000,
-    "h": 3361,
-    "lic": "CC BY-SA 4.0",
-    "art": "M sh شراونة محمد",
-    "desc": "Palestinian Suri Olive"
+    "f": "Portret_van_Josef_Wenzel_Radetzky_von_Radetz,_RP-P-1908-5173.jpg",
+    "w": 2248,
+    "h": 3286,
+    "lic": "CC0",
+    "art": "Rijksmuseum",
+    "desc": "IdentificatieTitel(s): Portret van Josef Wenzel Radetzky von RadetzObjecttype: prent boekillustratie Objectnummer: RP-P-1908-5173Opschriften / Merken: verzamela"
+   },
+   {
+    "f": "Portrait_of_Field_Marshal_Johann_Josef_Wenzel_Graf_Radetzky_von_Radetz_(by_Georg_Decker)_-_Heeresgeschichtliches_Museum.jpg",
+    "w": 1326,
+    "h": 1629,
+    "lic": "Public domain",
+    "art": "Georg Decker",
+    "desc": ""
+   },
+   {
+    "f": "Feld-Maréchal_Joseph-Wenceslas,_comte_Radetzky,_PPG3900.jpg",
+    "w": 3899,
+    "h": 5676,
+    "lic": "CC0",
+    "art": "Morin, Edmond (Le Havre, 26–03–1824 - Sceaux, 18–08–1882), graveur",
+    "desc": "Auteur(s): Morin, Edmond (Le Havre, 26–03–1824 - Sceaux, 18–08–1882), graveur Linton, Henri Duff (Londres, 1815 - 18–06–1899), graveur Date de production: En 18"
+   },
+   {
+    "f": "Franz_Eybl_(1806-1880)_-_Porträt_des_Grafen_Radetzky_-_0793_-_Führermuseum.jpg",
+    "w": 2008,
+    "h": 2653,
+    "lic": "Public domain",
+    "art": "Franz Eybl",
+    "desc": ""
+   },
+   {
+    "f": "Radetzky_vor_Mailand_1848_(by_Albrecht_Adam).jpg",
+    "w": 1250,
+    "h": 928,
+    "lic": "Public domain",
+    "art": "Albrecht Adam",
+    "desc": "Radetzky vor Mailand 1848 (by Albrecht Adam)."
    }
   ]
  },
- "r1ndo-0": {
-  "q": "Ngondo Douala",
+ "r2sch-1": {
+  "q": "Katharina Prato",
   "c": [
    {
-    "f": "Ngondo_2026_Douala_10.jpg",
-    "w": 750,
-    "h": 1000,
-    "lic": "CC0",
-    "art": "EbelleMarcel",
-    "desc": "Ngondo 2026 Douala Cameroun"
+    "f": "Katharina_Otte.jpg",
+    "w": 1921,
+    "h": 1180,
+    "lic": "CC BY-SA 3.0",
+    "art": "Alexander Siebelt",
+    "desc": "Katharina Otte beim Empfang der Olympioniken 2012 in Hamburg"
    },
    {
-    "f": "Ngondo_2026_Douala_20.jpg",
-    "w": 750,
-    "h": 1000,
-    "lic": "CC0",
-    "art": "EbelleMarcel",
-    "desc": "Ngondo 2026 Douala Cameroun"
-   },
-   {
-    "f": "Ngondo_2026_Douala_36.jpg",
-    "w": 750,
-    "h": 1000,
-    "lic": "CC0",
-    "art": "EbelleMarcel",
-    "desc": "Ngondo 2026 Douala Cameroun"
-   },
-   {
-    "f": "Fanfare_du_Festival_NGONDO_2026_à_Douala_(75665).jpg",
-    "w": 4032,
-    "h": 1960,
-    "lic": "CC0",
-    "art": "Fanny MVOMO",
-    "desc": "Festival du NGONDO 2026"
-   },
-   {
-    "f": "Fanfare_du_Festival_NGONDO_2026_à_Douala_(53131).jpg",
-    "w": 4032,
-    "h": 1960,
-    "lic": "CC0",
-    "art": "Fanny MVOMO",
-    "desc": "Festival du NGONDO 2026"
-   },
-   {
-    "f": "Fanfare_du_Festival_NGONDO_2026_à_Douala_(40053).jpg",
-    "w": 4032,
-    "h": 1960,
-    "lic": "CC0",
-    "art": "Fanny MVOMO",
-    "desc": "Festival du NGONDO 2026"
-   },
-   {
-    "f": "Ngondo_2026_Douala_15.jpg",
-    "w": 750,
-    "h": 1000,
-    "lic": "CC0",
-    "art": "EbelleMarcel",
-    "desc": "Ngondo 2026 Douala Cameroun"
-   },
-   {
-    "f": "Fanfare_du_Festival_NGONDO_2026_à_Douala_(13809).jpg",
-    "w": 4032,
-    "h": 1960,
-    "lic": "CC0",
-    "art": "Fanny MVOMO",
-    "desc": "Festival du NGONDO 2026"
-   },
-   {
-    "f": "Fanfare_du_Festival_NGONDO_2026_à_Douala_(87973).jpg",
-    "w": 4032,
-    "h": 1960,
-    "lic": "CC0",
-    "art": "Fanny MVOMO",
-    "desc": "Festival du NGONDO 2026"
-   },
-   {
-    "f": "Fanfare_du_Festival_NGONDO_2026_à_Douala_(95201).jpg",
-    "w": 4032,
-    "h": 1960,
-    "lic": "CC0",
-    "art": "Fanny MVOMO",
-    "desc": "Festival du NGONDO 2026"
-   },
-   {
-    "f": "Fanfare_du_Festival_NGONDO_2026_à_Douala_(98997).jpg",
-    "w": 4032,
-    "h": 1960,
-    "lic": "CC0",
-    "art": "Fanny MVOMO",
-    "desc": "Festival du NGONDO 2026"
-   },
-   {
-    "f": "Fanfare_du_Festival_NGONDO_2026_à_Douala_(66884).jpg",
-    "w": 4032,
-    "h": 1960,
-    "lic": "CC0",
-    "art": "Fanny MVOMO",
-    "desc": "Festival du NGONDO 2026"
-   }
-  ]
- },
- "r1ndo-1": {
-  "q": "Douala city",
-  "c": [
-   {
-    "f": "Patineur_à_Douala_31.jpg",
-    "w": 4928,
+    "f": "Lesezeichen_und_Widmungsgedicht_in_der_\"Süddeutschen_Küche\"_von_1929,_Verlagsbuchhandlung_Styria.jpg",
+    "w": 2448,
     "h": 3264,
     "lic": "CC BY-SA 4.0",
-    "art": "Photokadaffi",
-    "desc": "This is an image with the theme \"Play\" from: Cameroon"
+    "art": "Kyselakproject",
+    "desc": "Widmungsgedicht von Eduard Christian, enthalten in der Styria Ausgabe von 1929"
    },
    {
-    "f": "WIKI_Loves_Africa_2022_KHOMBISA_PHOTO_House_in_Douala_Cameroon.jpg",
-    "w": 726,
-    "h": 896,
+    "f": "Ausgabe_von_1861.jpg",
+    "w": 4032,
+    "h": 3024,
     "lic": "CC BY-SA 4.0",
-    "art": "Khombisa",
-    "desc": "This is an image with the theme \"Home + Habitat in Africa\" from:"
+    "art": "Marcammann",
+    "desc": "von Katharina Prato die Süddeutsche Küche"
    },
    {
-    "f": "Mairie_de_Douala_5_e.jpg",
-    "w": 3835,
-    "h": 2229,
+    "f": "Original_Ausgabe_1861.jpg",
+    "w": 3024,
+    "h": 4032,
     "lic": "CC BY-SA 4.0",
-    "art": "Minette Lontsie",
-    "desc": "Doula V City hall, located in Bonamoussadi Douala"
+    "art": "Marcammann",
+    "desc": "Kochbuch der Katharina Prato"
    },
    {
-    "f": "Mairie_de_Douala_V.jpg",
-    "w": 8000,
-    "h": 6000,
+    "f": "Katharina_Otte_2.jpg",
+    "w": 1605,
+    "h": 1008,
+    "lic": "CC BY-SA 3.0",
+    "art": "Alexander Siebelt",
+    "desc": "Katharina Otte beim Empfang der Olympioniken 2012 in Hamburg"
+   },
+   {
+    "f": "SONY_DSC_(4812514633).jpg",
+    "w": 3509,
+    "h": 2337,
+    "lic": "CC BY 2.0",
+    "art": "fourthandfifteen",
+    "desc": "SONY DSC"
+   },
+   {
+    "f": "WCT_2010_China_v_Germany_075_(4791048032).jpg",
+    "w": 2137,
+    "h": 1958,
+    "lic": "CC BY 2.0",
+    "art": "fourthandfifteen",
+    "desc": "WCT 2010 China v Germany 075"
+   },
+   {
+    "f": "Argentina_vs_Alemania_-_Semifinal.jpg",
+    "w": 1280,
+    "h": 853,
+    "lic": "CC BY-SA 2.0",
+    "art": "Luis Oviedo Ortiz",
+    "desc": "Argentina vs Germany - Semifinal"
+   },
+   {
+    "f": "Fra_Bartolomeo_002.jpg",
+    "w": 1576,
+    "h": 2453,
+    "lic": "Public domain",
+    "art": "Fra Bartolomeo",
+    "desc": ""
+   },
+   {
+    "f": "Fra_bartolomeo,_matrimonio_mistico_di_s._caterina_da_siena,_1511,_da_s.marco_a_fi,_03.JPG",
+    "w": 2388,
+    "h": 3390,
+    "lic": "CC BY-SA 3.0",
+    "art": "Sailko",
+    "desc": "Pittura italiana del Cinquecento, Louvre"
+   },
+   {
+    "f": "Fra_bartolomeo,_matrimonio_mistico_di_s._caterina_da_siena,_1511,_da_s.marco_a_fi,_05.JPG",
+    "w": 2736,
+    "h": 3648,
+    "lic": "CC BY-SA 3.0",
+    "art": "Sailko",
+    "desc": "Pittura italiana del Cinquecento, Louvre"
+   },
+   {
+    "f": "Fra_Bartolomeo_005.jpg",
+    "w": 885,
+    "h": 1000,
+    "lic": "Public domain",
+    "art": "Fra Bartolomeo",
+    "desc": "sacra conversazione mystic marriage of Saint Catherine of Siena"
+   }
+  ]
+ },
+ "r2uga-0": {
+  "q": "maize flour Kenya",
+  "c": [
+   {
+    "f": "Ugali,_Maini_and_Sukuma_managu.jpg",
+    "w": 2080,
+    "h": 4160,
     "lic": "CC BY-SA 4.0",
-    "art": "Minette Lontsie",
-    "desc": "Douala V city hall in Bonamoussadi"
+    "art": "Harmon Mutunga",
+    "desc": "This is an image with the theme \"Health and Wellness in Africa\" from:"
    },
    {
-    "f": "City_Hall_Douala_III_Logbaba.jpg",
-    "w": 8000,
-    "h": 6000,
+    "f": "Traditional_wooden_mortar.jpg",
+    "w": 1920,
+    "h": 4160,
     "lic": "CC BY-SA 4.0",
-    "art": "Serieminou",
-    "desc": "Mairie hotel de ville de Logbaba"
+    "art": "Re-sendings",
+    "desc": "This is an image with the theme \"Rites and Rituals\" from:"
    },
    {
-    "f": "Douala_2003_34.jpg",
-    "w": 1693,
-    "h": 1118,
-    "lic": "CC BY-SA 3.0",
-    "art": "Iolanda Pensa",
-    "desc": "Bessengue City, Bessengue, Douala, November 2003. An art project curated by ArtBakery and involving the artists Goddy Leye, James Beckett, Hartanto, Jesus Palom"
+    "f": "Women_happily_showing_off_their_ugali.JPG",
+    "w": 4320,
+    "h": 3240,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ahero dala",
+    "desc": "This is an image of food from"
    },
    {
-    "f": "Bessengue_City_Douala_11.JPG",
-    "w": 3088,
+    "f": "Samwan0594.jpg",
+    "w": 1536,
     "h": 2048,
-    "lic": "CC BY-SA 3.0",
-    "art": "Courtesy Ginette Daleu, digitalization Marta Pucciarelli",
-    "desc": "Bessengue City, Bessengue, Douala, November 2003. An art project curated by ArtBakery and involving the artists Goddy Leye, James Beckett, Hartanto, Jesus Palom"
+    "lic": "CC BY-SA 4.0",
+    "art": "Samwan31",
+    "desc": "This is an image of Cultural Fashion or Adornment from"
    },
    {
-    "f": "Bessengue_City_Douala_05.JPG",
-    "w": 3088,
-    "h": 2048,
-    "lic": "CC BY-SA 3.0",
-    "art": "Courtesy Ginette Daleu, digitalization Marta Pucciarelli",
-    "desc": "Bessengue City, Bessengue, Douala, November 2003. An art project curated by ArtBakery and involving the artists Goddy Leye, James Beckett, Hartanto, Jesus Palom"
+    "f": "Oxfam_East_Africa_-_“I_never_want_to_send_my_children_to_bed_hungry_again”_–_Monica_Rogers.jpg",
+    "w": 4320,
+    "h": 3240,
+    "lic": "CC BY 2.0",
+    "art": "Oxfam East Africa",
+    "desc": "When Monica’s husband started having seizures and could not continue with his job as a construction worker, life became really hard as he was the sole provider "
    },
    {
-    "f": "Bessengue_City_Douala_02.JPG",
-    "w": 3088,
-    "h": 2048,
-    "lic": "CC BY-SA 3.0",
-    "art": "Courtesy Ginette Daleu, digitalization Marta Pucciarelli",
-    "desc": "Bessengue City, Bessengue, Douala, November 2003. An art project curated by ArtBakery and involving the artists Goddy Leye, James Beckett, Hartanto, Jesus Palom"
+    "f": "Ugali_preparation.jpg",
+    "w": 1428,
+    "h": 1037,
+    "lic": "CC BY-SA 4.0",
+    "art": "P.thapa57",
+    "desc": "This is an image of food from"
    },
    {
-    "f": "Bessengue_City_Douala_16.JPG",
-    "w": 3088,
-    "h": 2048,
-    "lic": "CC BY-SA 3.0",
-    "art": "Courtesy Ginette Daleu, digitalization Marta Pucciarelli",
-    "desc": "Bessengue City, Bessengue, Douala, November 2003. An art project curated by ArtBakery and involving the artists Goddy Leye, James Beckett, Hartanto, Jesus Palom"
+    "f": "Amy_officers_after_training.jpg",
+    "w": 780,
+    "h": 1040,
+    "lic": "CC BY-SA 4.0",
+    "art": "Isukha",
+    "desc": "This is an image of \"African people at work\" from"
    },
    {
-    "f": "Bessengue_City_Douala_12.JPG",
-    "w": 3088,
-    "h": 2048,
-    "lic": "CC BY-SA 3.0",
-    "art": "Courtesy Ginette Daleu, digitalization Marta Pucciarelli",
-    "desc": "Bessengue City, Bessengue, Douala, November 2003. An art project curated by ArtBakery and involving the artists Goddy Leye, James Beckett, Hartanto, Jesus Palom"
+    "f": "Ugali_and_cabbage.jpg",
+    "w": 2183,
+    "h": 1912,
+    "lic": "CC BY 2.0",
+    "art": "Mark Skipper",
+    "desc": "Uglai and cabbage. Ugali (also sometimes called sima or posho) is a cornmeal product and a staple starch component of many African meals, especially in Southern"
    },
    {
-    "f": "Bessengue_City_Douala_01.JPG",
-    "w": 3088,
-    "h": 2048,
+    "f": "Pweza_and_Ugali.JPG",
+    "w": 1024,
+    "h": 683,
+    "lic": "CC BY-SA 4.0",
+    "art": "LifeinMombasa",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Pap_man.jpg",
+    "w": 1032,
+    "h": 581,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bastapak",
+    "desc": "This is an image of food from"
+   }
+  ]
+ },
+ "r2uga-1": {
+  "q": "Vasco da Gama pillar Malindi",
+  "c": [
+   {
+    "f": "Vasco_da_Gama_Pillar_cross_Malindi.jpg",
+    "w": 1625,
+    "h": 1413,
+    "lic": "CC BY-SA 4.0",
+    "art": "Evan T Jones",
+    "desc": "Cross on the Vasco da Gama Pillar in Malindi, Kenya, Displays the Portuguese Coat of Arms."
+   },
+   {
+    "f": "Pillar_of_Vasco_da_Gama.jpg",
+    "w": 1984,
+    "h": 1488,
     "lic": "CC BY-SA 3.0",
-    "art": "Courtesy Ginette Daleu, digitalization Marta Pucciarelli",
-    "desc": "Bessengue City, Bessengue, Douala, November 2003. An art project curated by ArtBakery and involving the artists Goddy Leye, James Beckett, Hartanto, Jesus Palom"
+    "art": "Mgiganteus",
+    "desc": "Vasco da Gama Pillar, Malindi on the Kenyan coast"
+   },
+   {
+    "f": "Vasco_da_Gama_pillar.jpg",
+    "w": 3000,
+    "h": 3501,
+    "lic": "CC BY 4.0",
+    "art": "Ichumar",
+    "desc": "A historical Vasco da Gama pillar built in 1498 in Malindi Kenya"
+   },
+   {
+    "f": "Pillar_of_Vasco_da_Gama_02.JPG",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ruslik0",
+    "desc": "Pillar of Vasco da Gama in Malindi, Kenya"
+   },
+   {
+    "f": "Pillar_of_Vasco_da_Gama_01.JPG",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ruslik0",
+    "desc": "Pillar of Vasco da Gama in Malindi, Kenya"
+   },
+   {
+    "f": "Malindi_-_Blick_über_den_Hafen_bis_zum_Vasco_da_Gama_Kreuz.jpg",
+    "w": 1500,
+    "h": 1000,
+    "lic": "CC BY-SA 3.0",
+    "art": "www.malindi.info Copyright © by F. Fritzsche",
+    "desc": "Malindi Harbour and Vasco da Gama Pillar"
+   },
+   {
+    "f": "Pillar_of_Vasco_da_Gama_03.JPG",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ruslik0",
+    "desc": "Vasco da Gama Pillar in Malindi on the Kenyan coast"
+   },
+   {
+    "f": "Malindi_-_Vasco_da_Gama_Kreuz_(Denkmal)_bei_Ebbe.jpg",
+    "w": 1500,
+    "h": 1000,
+    "lic": "CC BY-SA 3.0",
+    "art": "www.malindi.info Copyright © by F. Fritzsche",
+    "desc": "Vasco da Gama Pillar in Malindi on the Kenyan coast – low tide"
+   },
+   {
+    "f": "Vasco_da_Gama_Pillar_viewed_from_the_rocky_shore.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Lebu Ayiga",
+    "desc": "This is an image with the theme \"Rites and Rituals\" from:"
+   },
+   {
+    "f": "Vasco_da_Gama_Pillar_Melinda_chart_1873.jpg",
+    "w": 1968,
+    "h": 1490,
+    "lic": "Public domain",
+    "art": "George K Gordon (Sub Lieutenant)",
+    "desc": "Detail from Plan of Malindi in Kenya undertaken by George K Gordon (Sub Lieutenant) under Captain George Malcolm, HMS Briton (Royal Navy), 29 April 1873. The ma"
+   },
+   {
+    "f": "Vasco_da_Gama_pillar_2012-09-29_17-29-48.jpg",
+    "w": 4288,
+    "h": 3216,
+    "lic": "CC BY-SA 3.0",
+    "art": "pkithome",
+    "desc": "Vasco da Gama Pillar in Malindi on the Kenyan coast"
+   },
+   {
+    "f": "AFR_V4_D459_Malindi_and_Vasco_de_Gama's_pillar.png",
+    "w": 1728,
+    "h": 2064,
+    "lic": "Public domain",
+    "art": "Élisee Reclus, Translated by Augustus Henry Keane, 1833-1912",
+    "desc": "Malindi and Vasco de Gama's pillar"
+   }
+  ]
+ },
+ "r2buc-0": {
+  "q": "Yule log burning tradition",
+  "c": [
+   {
+    "f": "Badnjak_-_Trogir,_Croatia.jpg",
+    "w": 545,
+    "h": 726,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nhscare0",
+    "desc": "Two badnjak logs lit up on Christmas Eve (one carved with a cross) as is tradition in Trogir."
+   }
+  ]
+ },
+ "r2buc-1": {
+  "q": "rue de Buci Paris",
+  "c": [
+   {
+    "f": "P1130317_Paris_VI_rue_de_Buci_n°12_rwk.JPG",
+    "w": 1522,
+    "h": 2000,
+    "lic": "CC BY 3.0",
+    "art": "Mbzt",
+    "desc": "Rue de Buci (n°12) - Paris VI"
+   },
+   {
+    "f": "P1130318_Paris_VI_rue_de_Buci_n°12_rwk.JPG",
+    "w": 1508,
+    "h": 2000,
+    "lic": "CC BY 3.0",
+    "art": "Mbzt",
+    "desc": "Rue de Buci (n°12) - Paris VI"
+   },
+   {
+    "f": "Rue_de_Buci,_Paris_6_October_2017_01.jpg",
+    "w": 5184,
+    "h": 3492,
+    "lic": "CC0",
+    "art": "Ali Sabbagh",
+    "desc": "IMG_3988"
+   },
+   {
+    "f": "Plaque_Rue_Buci_-_Paris_VI_(FR75)_-_2021-07-29_-_1.jpg",
+    "w": 2865,
+    "h": 2607,
+    "lic": "CC BY-SA 4.0",
+    "art": "Chabe01",
+    "desc": "Plaque de la rue de Buci, Paris."
+   },
+   {
+    "f": "Rue_de_Buci,_Paris_6_October_2017_02.jpg",
+    "w": 4846,
+    "h": 3231,
+    "lic": "CC0",
+    "art": "Ali Sabbagh",
+    "desc": "IMG_3985"
+   },
+   {
+    "f": "Le_Conti,_1_rue_de_Buci,_Paris_6e.jpg",
+    "w": 3648,
+    "h": 3960,
+    "lic": "CC BY-SA 4.0",
+    "art": "Celette",
+    "desc": "Le Conti, 1 rue de Buci (Paris, 6e)."
+   },
+   {
+    "f": "Rue_de_Buci_(Paris)_2012-09-20.jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY 2.0",
+    "art": "Guilhem Vellut from Rueil-Malmaison, France",
+    "desc": "Paris"
+   },
+   {
+    "f": "P1090385_Paris_VI_rue_de_Buci_n°28_rwk.JPG",
+    "w": 2000,
+    "h": 1490,
+    "lic": "CC BY 3.0",
+    "art": "Mbzt",
+    "desc": "Rue de Buci (n°28) - Paris VI"
+   },
+   {
+    "f": "P1130320_Paris_VI_rue_de_Buci_n°28-30_rwk.JPG",
+    "w": 2000,
+    "h": 1903,
+    "lic": "CC BY 3.0",
+    "art": "Mbzt",
+    "desc": "Rue de Buci n°28, 30 - Paris VI"
+   },
+   {
+    "f": "P1090384_Paris_VI_rue_de_Buci_n°30_rwk.JPG",
+    "w": 1501,
+    "h": 2000,
+    "lic": "CC BY 3.0",
+    "art": "Mbzt",
+    "desc": "Rue de Buci (n°30) - Paris VI"
+   },
+   {
+    "f": "Terrace_cafe,_Rue_de_Buci,_Paris_July_2010.jpg",
+    "w": 2302,
+    "h": 1573,
+    "lic": "CC BY 2.0",
+    "art": "zoetnet",
+    "desc": "Terrace cafe, Rue de Buci, Paris, France."
+   },
+   {
+    "f": "P1130322_Paris_VI_rue_de_Buci_n°30_rwk.JPG",
+    "w": 2000,
+    "h": 1896,
+    "lic": "CC BY 3.0",
+    "art": "Mbzt",
+    "desc": "Rue de Buci (n°30) - Paris VI"
    }
   ]
  }
