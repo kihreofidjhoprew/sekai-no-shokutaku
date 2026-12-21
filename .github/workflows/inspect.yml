@@ -12,26 +12,5 @@ jobs:
           lftp --env-password -u ${{ secrets.FTP_USERNAME }} ${{ secrets.FTP_SERVER }} -e "set ftp:ssl-force true; set ftp:ssl-protect-data true; cls -la www > /tmp/ls.txt; bye"
           echo "files: $(wc -l < /tmp/ls.txt)"
           grep -iE 'index|htaccess|^d|dish\.css' /tmp/ls.txt || true
-          echo ---- HEAD
-          curl -sI https://tabisurukitchen.com/ | head -20
-          echo ---- root title
-          curl -s https://tabisurukitchen.com/ | grep -o '～[^<]*皿～' | head -2
-          echo ---- index.html title
-          curl -s https://tabisurukitchen.com/index.html | grep -o '～[^<]*皿～' | head -2
-          echo ---- headers html
-          curl -sI https://tabisurukitchen.com/tessa.html | grep -i cache
-          echo ---- counter
-          curl -s -A "Mozilla/5.0 test" "https://tabisurukitchen.com/count.php?id=larb&inc=0"; echo; curl -s -A "Mozilla/5.0 test" "https://tabisurukitchen.com/rank.php"
-          echo ---- webp
-          curl -sI "https://tabisurukitchen.com/pepian.webp" | grep -iE "^HTTP|content-type|content-length"
-          curl -s "https://tabisurukitchen.com/pepian.html" | grep -o 'src="[^"]*pepian[^"]*"' | head -3
-          echo ---- sitemap check
-          for ua in "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" "curl/8"; do echo "UA: $ua"; curl -s -o /tmp/sm.xml -D - -A "$ua" https://tabisurukitchen.com/sitemap.xml | grep -iE "^HTTP|content-type|content-length|x-robots|location"; head -c 300 /tmp/sm.xml; echo; grep -c "<loc>" /tmp/sm.xml; done
-          curl -s https://tabisurukitchen.com/robots.txt
-          curl -sI http://sekainoshokutaku.sakura.ne.jp/sitemap.xml | grep -iE "^HTTP|location"
-          xmllint --noout /tmp/sm.xml && echo XML_OK
-          grep -iE "sitemap|deny|googlebot" /tmp/ls.txt || true
-          lftp --env-password -u ${{ secrets.FTP_USERNAME }} ${{ secrets.FTP_SERVER }} -e "set ftp:ssl-force true; set ftp:ssl-protect-data true; cat www/.htaccess; bye" 2>&1 | head -40 || true
-          echo ---- redirect check
-          for u in https://sekainoshokutaku.sakura.ne.jp/larb.html http://sekainoshokutaku.sakura.ne.jp/larb.html https://www.tabisurukitchen.com/larb.html http://www.tabisurukitchen.com/ http://tabisurukitchen.com/larb.html https://tabisurukitchen.com/larb.html https://sekainoshokutaku.sakura.ne.jp/google95e57173abe8005d.html https://tabisurukitchen.com/google95e57173abe8005d.html; do echo "== $u"; curl -s -o /dev/null -D - "$u" | grep -iE "^HTTP|^location"; done
-          lftp --env-password -u ${{ secrets.FTP_USERNAME }} ${{ secrets.FTP_SERVER }} -e "set ftp:ssl-force true; set ftp:ssl-protect-data true; cat www/.htaccess; bye" 2>&1 | head -12
+          grep -iE 'soupjoumou|cotechino|blackbun' /tmp/ls.txt || echo "NOT ON SERVER"
+          for u in soupjoumou.html cotechino.html blackbun.html soupjoumou.jpg feijoada.html; do echo "== $u"; curl -s -o /tmp/b -w "%{http_code} %{size_download}\n" https://tabisurukitchen.com/$u; grep -o '<title>[^<]*' /tmp/b | head -1; done
