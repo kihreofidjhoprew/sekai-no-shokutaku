@@ -1,1 +1,128 @@
-[{"f": "KOCIS_Korea_Snowfall_in_Gyeongbokgung_07_(11318846906).jpg", "out": "img/hist/patjuk.jpg", "mode": "wide", "fx": 0.5, "fy": 0.5}]
+[
+ {
+  "f": "Patjuk.jpg",
+  "out": "img/patjuk.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "KOCIS_Korea_Snowfall_in_Gyeongbokgung_07_(11318846906).jpg",
+  "out": "img/hist/patjuk.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Patjuk_(red_bean_porridge).jpg",
+  "out": "img/inl/patjuk-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Ondol_Chimneys_behind_the_Winter_Office_of_Gyeongbokgung_IMG_2061.jpg",
+  "out": "img/inl/patjuk-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Korean_red_bean_porridge-Patjuk-01.jpg",
+  "out": "img/inl/patjuk-3.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Danpatjuk.jpg",
+  "out": "img/inl/patjuk-4.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Şah_plov_2.jpg",
+  "out": "img/shahplov.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Azerbaijani_plov.JPG",
+  "out": "img/hist/shahplov.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Aserbaidschanischen_Safran_Plov_(1).jpg",
+  "out": "img/inl/shahplov-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Aserbaidschanischen_Plov_Garnir.JPG",
+  "out": "img/inl/shahplov-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Lavash_cooking.jpg",
+  "out": "img/inl/shahplov-3.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Nowruz_bonfire.jpg",
+  "out": "img/inl/shahplov-4.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Cioppino_from_Della_Terra_(Los_Angeles),_July_2022_(1).jpg",
+  "out": "img/cioppino.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "SF_Cioppino_03of9_(8735186267).jpg",
+  "out": "img/hist/cioppino.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "SF_Cioppino_01of9_(8736305170).jpg",
+  "out": "img/inl/cioppino-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Dungeness_crab._San_Mateo_County,_CA._2024-08-25.jpg",
+  "out": "img/inl/cioppino-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "SF_Cioppino_02of9_(8735186331).jpg",
+  "out": "img/inl/cioppino-3.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "San_Francisco_in_ruin_edit2.jpg",
+  "out": "img/inl/cioppino-4.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ }
+]
