@@ -1,203 +1,1055 @@
 {
- "r5yvin-0": {
-  "q": "Panaji Goa",
+ "r6mor-0": {
+  "q": "vin jaune clavelin",
+  "c": []
+ },
+ "r6mor-1": {
+  "q": "Château-Chalon",
   "c": [
    {
-    "f": "Panaji_-_Church_of_Our_Lady_of_the_Immaculate_Conception_-_Mary.jpg",
-    "w": 4672,
-    "h": 7008,
+    "f": "Blason_Château-Chalon.svg",
+    "w": 600,
+    "h": 660,
+    "lic": "CC BY-SA 3.0",
+    "art": "Chatsam",
+    "desc": "blason de la comune de Château-Chalon : de gueules au lion d’or accompagné de trois tours d’argent maçonnées de sable rangées en chef"
+   },
+   {
+    "f": "Panorama_from_Chateau-Chalon_1.jpg",
+    "w": 12792,
+    "h": 4778,
     "lic": "CC BY-SA 4.0",
-    "art": "Ingo Mehling",
-    "desc": "Panaji, Goa - Church of Our Lady of the Immaculate Conception - Statue of Mary"
+    "art": "Einaz80",
+    "desc": "Panoramic view from Château-Chalon looking north-west (Jura, Bourgogne-Franche-Comté, France)"
    },
    {
-    "f": "Panaji,_Goa,_India,_Fishing_boats,_Mandovi_River.jpg",
-    "w": 3072,
-    "h": 2048,
-    "lic": "CC BY 4.0",
-    "art": "Vyacheslav Argenberg",
-    "desc": "Panaji and its fine location at the mouth of the broad Mandovi River. Panaji, Panjim, Goa, India."
-   },
-   {
-    "f": "Panaji,_Goa,_India,_Sunset,_Mandovi_River.jpg",
-    "w": 3072,
-    "h": 2048,
-    "lic": "CC BY 4.0",
-    "art": "Vyacheslav Argenberg",
-    "desc": "Panaji and its fine location at the mouth of the broad Mandovi River. Panaji, Panjim, Goa, India."
-   },
-   {
-    "f": "Panaji,_Goa,_India,_Arabain_Sea,_Mandovi_River.jpg",
-    "w": 3072,
-    "h": 2048,
-    "lic": "CC BY 4.0",
-    "art": "Vyacheslav Argenberg",
-    "desc": "Panaji and its fine location at the mouth of the broad Mandovi River. Panaji, Panjim, Goa, India."
-   },
-   {
-    "f": "Panaji,_Goa,_India,_Our_Lady_of_the_Immaculate_Conception_Church_at_night.jpg",
-    "w": 3072,
-    "h": 2048,
-    "lic": "CC BY 4.0",
-    "art": "Vyacheslav Argenberg",
-    "desc": "The colonial Portuguese Baroque style church was first built in 1541. Statue of Virgin Mary in front and the bell tower on top. Panjim, Goa, India."
-   },
-   {
-    "f": "Our_Lady_of_the_Immaculate_Conception_Church,_Panaji_at_night.jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY 4.0",
-    "art": "ArBay11",
-    "desc": "Our Lady of the Immaculate Conception Church glowing beneath the night sky in Panaji, Goa."
-   },
-   {
-    "f": "At_the_ferry_jetty_leading_to_Panjim_(Pon'nje,_officially_Panaji)_in_Goa_08.jpg",
-    "w": 4160,
-    "h": 3120,
+    "f": "Panorama_from_Chateau-Chalon_2.jpg",
+    "w": 11847,
+    "h": 4706,
     "lic": "CC BY-SA 4.0",
-    "art": "Fredericknoronha",
-    "desc": "At the ferry jetty leading to Panjim (Pon'nje, officially Panaji) in Goa"
+    "art": "Einaz80",
+    "desc": "Panoramic view from Château-Chalon looking west (Jura, Bourgogne-Franche-Comté, France)"
    },
    {
-    "f": "At_the_ferry_jetty_leading_to_Panjim_(Pon'nje,_officially_Panaji)_in_Goa_07.jpg",
-    "w": 4160,
-    "h": 3120,
+    "f": "Vue_de_Chateau-Chalon_1.jpg",
+    "w": 8064,
+    "h": 6048,
     "lic": "CC BY-SA 4.0",
-    "art": "Fredericknoronha",
-    "desc": "At the ferry jetty leading to Panjim (Pon'nje, officially Panaji) in Goa"
+    "art": "Einaz80",
+    "desc": "Exploring the charming village of Château-Chalon (Jura, Bourgogne-Franche-Comté, France)"
    },
    {
-    "f": "At_the_ferry_jetty_leading_to_Panjim_(Pon'nje,_officially_Panaji)_in_Goa_03.jpg",
-    "w": 4160,
-    "h": 3120,
+    "f": "Vue_de_Chateau-Chalon_2.jpg",
+    "w": 6178,
+    "h": 4634,
     "lic": "CC BY-SA 4.0",
-    "art": "Fredericknoronha",
-    "desc": "At the ferry jetty leading to Panjim (Pon'nje, officially Panaji) in Goa"
+    "art": "Einaz80",
+    "desc": "Exploring the charming village of Château-Chalon (Jura, Bourgogne-Franche-Comté, France)"
    },
    {
-    "f": "At_the_ferry_jetty_leading_to_Panjim_(Pon'nje,_officially_Panaji)_in_Goa_06.jpg",
-    "w": 4160,
-    "h": 3120,
+    "f": "Vue_de_Chateau-Chalon_3.jpg",
+    "w": 6048,
+    "h": 8064,
     "lic": "CC BY-SA 4.0",
-    "art": "Fredericknoronha",
-    "desc": "At the ferry jetty leading to Panjim (Pon'nje, officially Panaji) in Goa"
+    "art": "Einaz80",
+    "desc": "Exploring the charming village of Château-Chalon (Jura, Bourgogne-Franche-Comté, France)"
    },
    {
-    "f": "At_the_ferry_jetty_leading_to_Panjim_(Pon'nje,_officially_Panaji)_in_Goa_10.jpg",
-    "w": 4160,
-    "h": 3120,
-    "lic": "CC BY-SA 4.0",
-    "art": "Fredericknoronha",
-    "desc": "At the ferry jetty leading to Panjim (Pon'nje, officially Panaji) in Goa"
-   },
-   {
-    "f": "At_the_ferry_jetty_leading_to_Panjim_(Pon'nje,_officially_Panaji)_in_Goa_05.jpg",
-    "w": 4160,
-    "h": 3120,
-    "lic": "CC BY-SA 4.0",
-    "art": "Fredericknoronha",
-    "desc": "At the ferry jetty leading to Panjim (Pon'nje, officially Panaji) in Goa"
+    "f": "Ruines_de_l'abbaye_de_Château-Chalon_-_dessin_-_btv1b7743184n.jpg",
+    "w": 2048,
+    "h": 2677,
+    "lic": "Public domain",
+    "art": "",
+    "desc": "Sujet : Falaises Château-Chalon (Jura, France) Jura (massif) Abbaye de Château-Chalon Paysages -- 19e siècle Référence bibliographique : Destailleur Province, t"
    }
   ]
  },
- "r5yvin-1": {
-  "q": "Brick Lane",
+ "r6pon-0": {
+  "q": "cassava leaves mortar",
   "c": [
    {
-    "f": "123_Brick_Lane_(5438159345).jpg",
-    "w": 2592,
-    "h": 3888,
-    "lic": "CC BY 2.0",
-    "art": "Garry Knight from London, England",
-    "desc": "A good landmark for orientation in Brick Lane."
-   },
-   {
-    "f": "133_Brick_Lane,_London,_UK_-_panoramio_(557).jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY 3.0",
-    "art": "Tabraiz Feham",
-    "desc": "London, UK 133 Brick Lane"
-   },
-   {
-    "f": "136_Brick_Lane,_London,_UK_-_panoramio_(558).jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY 3.0",
-    "art": "Tabraiz Feham",
-    "desc": "London, UK"
-   },
-   {
-    "f": "162_Brick_Lane_(49870550002).jpg",
-    "w": 5038,
-    "h": 3359,
-    "lic": "CC BY 2.0",
-    "art": "Nickolay Romensky from London, UK",
-    "desc": "162 Brick Lane"
-   },
-   {
-    "f": "114_-_122,_Brick_Lane_E1_6RL.jpg",
-    "w": 3504,
-    "h": 2336,
+    "f": "Saka-saka_-_cassava_leaves_in_mortar_and_pestle.jpg",
+    "w": 796,
+    "h": 883,
     "lic": "CC BY-SA 4.0",
-    "art": "Hjamesberglen",
-    "desc": "114-122, Brick Lane .mw-parser-output .messagebox{margin:4px 0;width:auto;border-collapse:collapse;border:2px solid var(--border-color-progressive,#6485d1);back"
+    "art": "T.K. Naliaka",
+    "desc": "Fresh cassava leaves contain cyanide so they must be soaked and rinsed multiple times to leech it out, discarding the rinse water after each rinse and squeezing"
    },
    {
-    "f": "2015_Graffiti_Big.jpg",
-    "w": 3648,
-    "h": 5472,
+    "f": "Cassava_flour_-_dough_from_mortar.jpg",
+    "w": 868,
+    "h": 730,
+    "lic": "CC BY-SA 4.0",
+    "art": "T.K. Naliaka",
+    "desc": "After pounding in a wooden mortar with a pestle to blend dry cassava flour and water to form a soft dough, half is removed to cook to produce a stiffer dough. T"
+   },
+   {
+    "f": "Saka-saka_-_pounded_and_cooked_cassava_leaves.jpg",
+    "w": 851,
+    "h": 791,
+    "lic": "CC BY-SA 4.0",
+    "art": "T.K. Naliaka",
+    "desc": "Soaked, rinsed, then pounded with a wood mortar and pestle, shown a serving bowl with cooked green cassava (manioc) leaves cooked together with a type of Africa"
+   },
+   {
+    "f": "Cassava_flour_-_roll_of_dough_on_leaf_wrap.jpg",
+    "w": 921,
+    "h": 720,
+    "lic": "CC BY-SA 4.0",
+    "art": "T.K. Naliaka",
+    "desc": "Cassava flour with added water and pounded in a mortar, partially cooked, then kneaded together with a portion of uncooked dough is now formed into rolls that w"
+   },
+   {
+    "f": "Cassava_flour_-_dry_and_dough_compared.jpg",
+    "w": 960,
+    "h": 720,
+    "lic": "CC BY-SA 4.0",
+    "art": "T.K. Naliaka",
+    "desc": "Cassava flour before and after pounding with a mortar and pestle with added water to form a soft dough. The dry flour is granular, the pounded dough is smooth. "
+   },
+   {
+    "f": "Cassava_flour_-_rolling_dough.jpg",
+    "w": 962,
+    "h": 729,
+    "lic": "CC BY-SA 4.0",
+    "art": "T.K. Naliaka",
+    "desc": "Cassava flour wetted and pounded in a mortar, partially cooked, then kneaded together with a portion of uncooked dough is now formed into rolls that will be wra"
+   }
+  ]
+ },
+ "r6pon-1": {
+  "q": "Kinshasa boulevard",
+  "c": []
+ },
+ "r6rhu-0": {
+  "q": "forced rhubarb shed",
+  "c": [
+   {
+    "f": "Rhubarb_forcing_shed_at_Carlton.jpg",
+    "w": 1280,
+    "h": 959,
+    "lic": "CC BY-SA 2.0",
+    "art": "Alan Murray-Rust",
+    "desc": "Rhubarb forcing shed at Carlton"
+   }
+  ]
+ },
+ "r6rhu-1": {
+  "q": "rationing poster Britain",
+  "c": []
+ },
+ "r6tuc-0": {
+  "q": "tipiti manioc press",
+  "c": []
+ },
+ "r6tuc-1": {
+  "q": "Círio de Nazaré Belém",
+  "c": [
+   {
+    "f": "Catedral_Metropolitana_de_Belém_-_local_de_início_do_Círio_de_Nazaré,_Belém-PA,_Brasil.jpg",
+    "w": 2475,
+    "h": 1677,
+    "lic": "CC BY-SA 4.0",
+    "art": "Lgjunior",
+    "desc": "Catedral Metropolitana de Belém, local de início do Círio de Nazaré, Belém-PA, Brasil Vista da Praça"
+   },
+   {
+    "f": "Círio_de_Nazaré_4.jpg",
+    "w": 600,
+    "h": 900,
     "lic": "CC BY 2.0",
-    "art": "KylaBorg",
-    "desc": "Artist: unknown, 80 Brick Lane, London"
+    "art": "Papy Leite",
+    "desc": "Círio de Nazaré 2010. Belém, Pará"
    },
    {
-    "f": "2015_Graffiti_IMG_3359.jpg",
-    "w": 3648,
-    "h": 5472,
+    "f": "Círio_de_Nazaré_2010._Belém,_Pará_(5073631261).jpg",
+    "w": 600,
+    "h": 814,
     "lic": "CC BY 2.0",
-    "art": "KylaBorg",
-    "desc": "Artist: unknown, Brick Lane, London"
+    "art": "Papy Leite from Belém-Pará, Brasil",
+    "desc": "Círio de Nazaré 2010. Belém, Pará"
    },
    {
-    "f": "2015_Graffiti_In_the_name_of_art.jpg",
+    "f": "Círio_de_Nazaré_2010._Belém,_Pará_(5074229030).jpg",
+    "w": 600,
+    "h": 706,
+    "lic": "CC BY 2.0",
+    "art": "Papy Leite from Belém-Pará, Brasil",
+    "desc": "Círio de Nazaré 2010. Belém, Pará"
+   },
+   {
+    "f": "Círio_de_Nazaré_(4580029176).jpg",
+    "w": 1575,
+    "h": 1197,
+    "lic": "CC BY 2.0",
+    "art": "Celso Abreu from Belém, Brasil",
+    "desc": "Círio de Nazaré"
+   },
+   {
+    "f": "Círio_de_Nazaré_2010._Belém,_Pará_(5073630491).jpg",
+    "w": 600,
+    "h": 841,
+    "lic": "CC BY 2.0",
+    "art": "Papy Leite from Belém-Pará, Brasil",
+    "desc": "Círio de Nazaré 2010. Belém, Pará"
+   },
+   {
+    "f": "Círio_de_Nazaré_2010._Belém,_Pará_(5073630045).jpg",
+    "w": 800,
+    "h": 710,
+    "lic": "CC BY 2.0",
+    "art": "Papy Leite from Belém-Pará, Brasil",
+    "desc": "Círio de Nazaré 2010. Belém, Pará"
+   },
+   {
+    "f": "Círio_de_Nazaré_2014_(36)_(15333885467).jpg",
+    "w": 3264,
+    "h": 4928,
+    "lic": "CC BY 2.0",
+    "art": "Celso Abreu from Belém, Brasil",
+    "desc": "Círio de Nazaré 2014 (36)"
+   },
+   {
+    "f": "Círio_de_Nazaré_2014_(11)_(15334114007).jpg",
+    "w": 4928,
+    "h": 3264,
+    "lic": "CC BY 2.0",
+    "art": "Celso Abreu from Belém, Brasil",
+    "desc": "Círio de Nazaré 2014 (11)"
+   },
+   {
+    "f": "Círio_de_Nazaré_2014_(45)_(15497263446).jpg",
+    "w": 3264,
+    "h": 4928,
+    "lic": "CC BY 2.0",
+    "art": "Celso Abreu from Belém, Brasil",
+    "desc": "Círio de Nazaré 2014 (45)"
+   },
+   {
+    "f": "Círio_de_Nazaré_2014_(14)_(15334091627).jpg",
+    "w": 4928,
+    "h": 3264,
+    "lic": "CC BY 2.0",
+    "art": "Celso Abreu from Belém, Brasil",
+    "desc": "Círio de Nazaré 2014 (14)"
+   },
+   {
+    "f": "Círio_de_Nazaré_2014_(19)_(15517473291).jpg",
+    "w": 4928,
+    "h": 3264,
+    "lic": "CC BY 2.0",
+    "art": "Celso Abreu from Belém, Brasil",
+    "desc": "Círio de Nazaré 2014 (19)"
+   }
+  ]
+ },
+ "r6all-0": {
+  "q": "Grand-Bassam colonial building",
+  "c": [
+   {
+    "f": "Colonial_building,_Grand_Bassam.jpg",
+    "w": 5504,
+    "h": 8256,
+    "lic": "CC BY-SA 4.0",
+    "art": "Milequem Diarassouba",
+    "desc": "Colonial building, Grand Bassam"
+   },
+   {
+    "f": "Another_view_of_the_first_colonial_hospital_of_Ivory_Coast_(Grand-Bassam).jpg",
+    "w": 3468,
+    "h": 4624,
+    "lic": "CC BY-SA 4.0",
+    "art": "Faltu234",
+    "desc": "Grand-Bassam Urban Dispensary"
+   }
+  ]
+ },
+ "r6all-1": {
+  "q": "plantain market Africa",
+  "c": [
+   {
+    "f": "Plantain_seller_in_the_market.jpg",
+    "w": 1908,
+    "h": 4032,
+    "lic": "CC0",
+    "art": "Adesolive",
+    "desc": "Plantain seller in the market"
+   },
+   {
+    "f": "Plantain_ar_Bakin_Dogo_market_Kaduna_03.jpg",
+    "w": 4160,
+    "h": 3120,
+    "lic": "CC BY-SA 4.0",
+    "art": "Weyham",
+    "desc": "Plantain ar Bakin Dogo market Kaduna"
+   },
+   {
+    "f": "Plantain_ar_Bakin_Dogo_market_Kaduna_02.jpg",
+    "w": 4160,
+    "h": 3120,
+    "lic": "CC BY-SA 4.0",
+    "art": "Weyham",
+    "desc": "Plantain ar Bakin Dogo market Kaduna"
+   },
+   {
+    "f": "Alade_Plantain_Market.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ei'eke",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Plantain_ar_Bakin_Dogo_market_Kaduna_01.jpg",
+    "w": 4160,
+    "h": 3120,
+    "lic": "CC BY-SA 4.0",
+    "art": "Weyham",
+    "desc": "Plantain ar Bakin Dogo market Kaduna"
+   },
+   {
+    "f": "Dry_Plantain_ar_Bakin_Dogo_market_Kaduna_04.jpg",
+    "w": 4160,
+    "h": 3120,
+    "lic": "CC BY-SA 4.0",
+    "art": "Weyham",
+    "desc": "Dry Plantain ar Bakin Dogo market Kaduna"
+   },
+   {
+    "f": "PLANTAIN_SECTION_OF_MARKET.jpg",
+    "w": 4592,
+    "h": 2016,
+    "lic": "CC BY-SA 4.0",
+    "art": "Obihoja",
+    "desc": "a section selling plantain in local market"
+   },
+   {
+    "f": "Plantain_Seller_at_the_Market.jpg",
+    "w": 3072,
+    "h": 4096,
+    "lic": "CC BY-SA 4.0",
+    "art": "Johnnybam",
+    "desc": "This is an image with the theme \"Rites and Rituals\" from:"
+   },
+   {
+    "f": "Plantain-Sellers.jpg",
+    "w": 1206,
+    "h": 893,
+    "lic": "CC BY-SA 4.0",
+    "art": "Henry Ojonugwa",
+    "desc": "This image was uploaded as part of Wiki Loves Africa 2025 photographic contest."
+   },
+   {
+    "f": "Plantain_Delivery.jpg",
     "w": 5472,
     "h": 3648,
-    "lic": "CC BY 2.0",
-    "art": "KylaBorg",
-    "desc": "Artist: various including Savant, Quendo, Brick Lane, London"
+    "lic": "CC BY 4.0",
+    "art": "BishopNana",
+    "desc": "Man delivering plantain to a seller in the market"
    },
    {
-    "f": "2015_Graffiti_IMG_3361.jpg",
+    "f": "Banane_plantain_au_marché.jpg",
+    "w": 5569,
+    "h": 3713,
+    "lic": "CC BY-SA 4.0",
+    "art": "BorisAhonon",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "A_plantain_seller_transporting_his_goods.jpg",
+    "w": 3120,
+    "h": 4160,
+    "lic": "CC BY-SA 4.0",
+    "art": "Tolatheart",
+    "desc": "This is an image with the theme \"Health and Wellness in Africa\" from:"
+   }
+  ]
+ },
+ "r6att-0": {
+  "q": "cassava tubers",
+  "c": []
+ },
+ "r6att-1": {
+  "q": "garba attiéké thon",
+  "c": [
+   {
+    "f": "Attiéké_au_poisson_grillée.JPG",
+    "w": 768,
+    "h": 576,
+    "lic": "CC BY-SA 4.0",
+    "art": "Papischou",
+    "desc": "Différence avec le Garba : les condiments et surtout le poisson qui n'est pas du thon."
+   },
+   {
+    "f": "Vente_de_garba_à_Yamoussoukro_01.jpg",
+    "w": 5626,
+    "h": 3751,
+    "lic": "CC BY-SA 4.0",
+    "art": "BorisAhonon",
+    "desc": "This is an image with the theme \"Farm to Plate\" from:"
+   },
+   {
+    "f": "Thon_frit.jpg",
+    "w": 960,
+    "h": 1280,
+    "lic": "CC BY-SA 4.0",
+    "art": "Traorejci",
+    "desc": "La consommation du poisson thon est très prisée en Côte d'Ivoire. Il se mange bien avec le garba(attiéké)."
+   },
+   {
+    "f": "Le_Garba.jpg",
+    "w": 1080,
+    "h": 927,
+    "lic": "CC0",
+    "art": "Didierwiki",
+    "desc": "Une photo du Garba (Attiéké + Poisson Thon + Piment+ Oignon + Tomate) prise lors du projet Wikivoyage 2024"
+   },
+   {
+    "f": "APF_+_Brochette.JPG",
+    "w": 3456,
+    "h": 2304,
+    "lic": "CC BY-SA 4.0",
+    "art": "Papischou",
+    "desc": "Attiéké Poisson Fumé différent du célèbre Garba qui est lui constitué de poisson Thon."
+   }
+  ]
+ },
+ "r6bas-0": {
+  "q": "Alhambra Granada",
+  "c": [
+   {
+    "f": "Alhambra_in_the_evening.jpg",
+    "w": 4563,
+    "h": 1614,
+    "lic": "Public domain",
+    "art": "Jebulon",
+    "desc": "The Alhambra (The Red) in the evening light, Granada, Spain. View from mirador San Nicolas."
+   },
+   {
+    "f": "Pavillon_Cour_des_Lions_Alhambra_Granada_Spain.jpg",
+    "w": 2155,
+    "h": 3012,
+    "lic": "CC0",
+    "art": "Jebulon",
+    "desc": "A pavilion in the restored Court of the Lions (August 2012). The polished marble floor reflects the blue of the sky. Alhambra, Granada, Spain."
+   },
+   {
+    "f": "Stucco_ceiling,_Patio_de_los_Leones,_Alhambra,_Granada,_Spain,_crop.jpg",
+    "w": 2628,
+    "h": 2640,
+    "lic": "CC0",
+    "art": "Jebulon",
+    "desc": "Stucco ceiling, Patio de los Leones, Alhambra, Andalusia, Granada, Spain,"
+   },
+   {
+    "f": "Window,_Nasrid_motto,_Cuarto_Dorado,_Alhambra,_Granada,_Spain.jpg",
+    "w": 3620,
+    "h": 5040,
+    "lic": "CC0",
+    "art": "Jebulon",
+    "desc": "Window and stuccos (Nasrid motto:Wa lā gāliba illā-llāh (ولا غالب إلا الله),) in the \"Cuarto Dorado\", Nasrid Palaces, Alhambra, Granada, Andalusia, Spain."
+   },
+   {
+    "f": "Patio_de_los_Arrayanes_detail_Alhambra_Granada_Spain.jpg",
+    "w": 3019,
+    "h": 2053,
+    "lic": "CC0",
+    "art": "Jebulon",
+    "desc": "Patio de los Arrayanes (Court of the Myrtles), detail, Alhambra, Granada, Spain."
+   },
+   {
+    "f": "Dawn_Charles_V_Palace_Alhambra_Granada_Andalusia_Spain.jpg",
+    "w": 4592,
+    "h": 3056,
+    "lic": "CC0",
+    "art": "Jebulon",
+    "desc": "Dawn on Charles V Palace in Alhambra, Granada, Andalusia (Spain)."
+   },
+   {
+    "f": "Alhambra_Granada_Spain.jpg",
+    "w": 4446,
+    "h": 2192,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mgimelfarb",
+    "desc": "Alhambra in Granada, Spain."
+   },
+   {
+    "f": "Alcazaba,_Alhambra,_Granada,_Spain.jpg",
+    "w": 4592,
+    "h": 3056,
+    "lic": "CC0",
+    "art": "Jebulon",
+    "desc": "Alcazaba, Alhambra, Granada, Spain"
+   },
+   {
+    "f": "Walls_Towers_Alhambra_Granada_Spain.jpg",
+    "w": 3011,
+    "h": 2004,
+    "lic": "CC0",
+    "art": "Jebulon",
+    "desc": "Towers, walls, gardens of the Alhambra, as seen from the Generalife, Granada, Spain."
+   },
+   {
+    "f": "Alcazaba_of_the_Alhambra._Granada._Spain.jpg",
+    "w": 11137,
+    "h": 4009,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ввласенко",
+    "desc": "Alcazaba of the Alhambra. Granada. Spain"
+   },
+   {
+    "f": "Alhambra_detail.jpg",
+    "w": 3007,
+    "h": 2038,
+    "lic": "CC0",
+    "art": "Jebulon",
+    "desc": "The Alhambra, detail. Granada, Spain."
+   },
+   {
+    "f": "Dusk_Charles_V_Palace_Alhambra_Granada_Andalusia_Spain.jpg",
+    "w": 4592,
+    "h": 2697,
+    "lic": "CC0",
+    "art": "Jebulon",
+    "desc": "La Alhambra, detail, at dusk. Granada, Andalusia, Spain."
+   }
+  ]
+ },
+ "r6bas-1": {
+  "q": "warka pastry Morocco",
+  "c": []
+ },
+ "r6baz-0": {
+  "q": "barley field",
+  "c": [
+   {
+    "f": "Barley_in_Slovenia.jpg",
+    "w": 1374,
+    "h": 1996,
+    "lic": "CC BY-SA 3.0",
+    "art": "Lucash",
+    "desc": "Four-row barley"
+   },
+   {
+    "f": "Barley_field_1.jpg",
+    "w": 2240,
+    "h": 4608,
+    "lic": "CC BY-SA 4.0",
+    "art": "Melsj",
+    "desc": "Barley field"
+   },
+   {
+    "f": "Barley_field_2.jpg",
+    "w": 2240,
+    "h": 4608,
+    "lic": "CC BY-SA 4.0",
+    "art": "Melsj",
+    "desc": "Barley field"
+   },
+   {
+    "f": "Barley_field_3.jpg",
+    "w": 4608,
+    "h": 2240,
+    "lic": "CC BY-SA 4.0",
+    "art": "Melsj",
+    "desc": "Barley field"
+   },
+   {
+    "f": "Barley_field,_Ehrenbach,_detail.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC0",
+    "art": "Gerda Arendt",
+    "desc": "Barley field, Ehrenbach, detail"
+   },
+   {
+    "f": "Barley_field,_Ehrenbach.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Gerda Arendt",
+    "desc": "Barley field in evening sun, Idstein-Ehrenbach"
+   },
+   {
+    "f": "Barley_field_-_geograph.org.uk_-_6700228.jpg",
+    "w": 1024,
+    "h": 684,
+    "lic": "CC BY-SA 2.0",
+    "art": "N Chadwick",
+    "desc": "Barley field"
+   },
+   {
+    "f": "Barley_field,_Ehrenbach,_evening_sun.jpg",
+    "w": 3000,
+    "h": 2250,
+    "lic": "CC0",
+    "art": "Gerda Arendt",
+    "desc": "Barley field, Ehrenbach, evening sun"
+   },
+   {
+    "f": "Barley_field,_Ehrenbach,_from_trail.jpg",
+    "w": 3822,
+    "h": 2860,
+    "lic": "CC0",
+    "art": "Gerda Arendt",
+    "desc": "Barley field, Ehrenbach, from trail"
+   },
+   {
+    "f": "Field_of_barley_-_geograph.org.uk_-_7938089.jpg",
+    "w": 1024,
+    "h": 684,
+    "lic": "CC BY-SA 2.0",
+    "art": "N Chadwick",
+    "desc": "Field of barley"
+   },
+   {
+    "f": "Field_of_Barley_-_geograph.org.uk_-_6899734.jpg",
+    "w": 3107,
+    "h": 3200,
+    "lic": "CC BY-SA 2.0",
+    "art": "Jim Smillie",
+    "desc": "Field of Barley"
+   },
+   {
+    "f": "Field_with_barley_-_geograph.org.uk_-_6526978.jpg",
+    "w": 2000,
+    "h": 1065,
+    "lic": "CC BY-SA 2.0",
+    "art": "Trevor Littlewood",
+    "desc": "Field with barley"
+   }
+  ]
+ },
+ "r6baz-1": {
+  "q": "Tripoli Libya Martyrs Square",
+  "c": [
+   {
+    "f": "The_Green_Square_at_Tripoli,_Libya_-_panoramio.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY 3.0",
+    "art": "Cüneyt Türksen",
+    "desc": "The Green Square at Tripoli, Libya"
+   },
+   {
+    "f": "Tripoli,_Piazza_Italia_1960.jpg",
+    "w": 1150,
+    "h": 790,
+    "lic": "Public domain",
+    "art": "Unknown authorUnknown author",
+    "desc": "Tripoli, Piazza Italia 1960"
+   },
+   {
+    "f": "Tripoli_Castle_&_Teatro_Miramare.jpg",
+    "w": 1234,
+    "h": 802,
+    "lic": "Public domain",
+    "art": "not mentioned",
+    "desc": "A circa 1940-1955 photograph of Italian Libya era Tripoli, from the Tripoli Bay harbour The Ottoman era Red Castle (Tripoli Castle museum) is on the right, and "
+   },
+   {
+    "f": "Martyrs_Square_Tripoli_Libya_at_night_with_historic_buildings.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mrewa ab",
+    "desc": "Night view of Martyrs Square in Tripoli, Libya, showing historic buildings illuminated at night, tall columns, and people walking in the square."
+   },
+   {
+    "f": "Libia-Tripoli-1935-lungomare-Conte-Volpi.jpg",
+    "w": 1653,
+    "h": 1067,
+    "lic": "Public domain",
+    "art": "Albertomos",
+    "desc": "The Conte Volpi Corniche in Tripoli, Italian Libya, in a 1935 postcard. The entrance to Green Square is on right, with the Teatro Miramare behind. The old shore"
+   },
+   {
+    "f": "Green_Square,_located_near_the_waterfront_in_Tripoli.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "Public domain",
+    "art": "Jaw101ie",
+    "desc": "Green Square, located near the waterfront in Tripoli."
+   },
+   {
+    "f": "Martyr's_Square_in_Libya.jpg",
+    "w": 3457,
+    "h": 2110,
+    "lic": "CC BY-SA 4.0",
+    "art": "Lojain HB",
+    "desc": "Tripoli"
+   },
+   {
+    "f": "Les_habitants_de_Tripoli_unissent_leur_force_pour_reconstruire_la_ville_(6127623567).jpg",
+    "w": 800,
+    "h": 600,
+    "lic": "CC BY 2.0",
+    "art": "Magharebia",
+    "desc": "[Essam Mohamed] Scores of Libyans converged on Tripoli's Martyrs' Square to show support for the national football team."
+   },
+   {
+    "f": "Known_during_Gadhafi’s_time_as_Green_Square_and_during_Italian_colonial_rule_as_Piazza_Italia,_Martyrs’_Square_was_the_site_of_intense_protests_that_ultimately_led_to_the_revolution_that_toppled_the_leader_-_Tripoli,_Libya_in_2014.jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY 2.0",
+    "art": "U.S. Institute of Peace",
+    "desc": "Known during Gadhafi’s time as Green Square and during Italian colonial rule as Piazza Italia, Martyrs’ Square isn’t always this peaceful. It was the site of in"
+   },
+   {
+    "f": "Martyrs_Square_Tripoli_at_night_with_two_Libyan_flags_and_crowd.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mrewa ab",
+    "desc": "Night scene at Martyrs Square in Tripoli, Libya, with two large Libyan flags waving in front of a historic building illuminated at night and a crowd gathering b"
+   },
+   {
+    "f": "Green_Square_Tripoli.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 2.0",
+    "art": "David Holt",
+    "desc": "Martyrs' Square Tripoli"
+   },
+   {
+    "f": "Martyrs’_Square,_Tripoli.jpg",
+    "w": 1179,
+    "h": 1435,
+    "lic": "CC BY-SA 4.0",
+    "art": "Alkhnsaa",
+    "desc": "Gentle hands, peaceful wings , Martyrs’ Square, Tripoli."
+   }
+  ]
+ },
+ "r6boe-0": {
+  "q": "Voortrekker Monument",
+  "c": [
+   {
+    "f": "Voortrekker_Monument.jpg",
+    "w": 1536,
+    "h": 2048,
+    "lic": "Public domain",
+    "art": "John Walker, Images of Africa Taken from de-Wikipedia, where it had been uploade",
+    "desc": "The Voortrekker Monument outside Pretoria was completed in 1949. Inside is a marble frieze containing 27 panels commemorating events of the Great Trek in which "
+   },
+   {
+    "f": "Voortrekker_Monument_By_Sara_Buijskes_1949.jpg",
+    "w": 3269,
+    "h": 4019,
+    "lic": "Public domain",
+    "art": "Sara Buijskes",
+    "desc": "\"Voortrekker Monument 1949\" By Sara Buijskes"
+   },
+   {
+    "f": "The_Voortrekker_Monument.png",
+    "w": 5139,
+    "h": 1208,
+    "lic": "CC BY-SA 4.0",
+    "art": "Voortrekker Monument",
+    "desc": "Visit the iconic Voortrekker Monument"
+   },
+   {
+    "f": "South_africa_Voortrekker_Monument_green.png",
+    "w": 981,
+    "h": 597,
+    "lic": "Public domain",
+    "art": "J. Prentice &amp; W. Coetzer, scanned by RokTheCroat",
+    "desc": "Postage stamp depicting the Voortrekker monument"
+   },
+   {
+    "f": "Pretoria_Voortrekker_Monument_seen_from_the_northeast.jpg",
+    "w": 4000,
+    "h": 5824,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ymblanter",
+    "desc": "Voortrekker Monument seen from the northeast, Pretoria, Gauteng, South Africa"
+   },
+   {
+    "f": "Pretoria_Voortrekker_Monument_Vachellia_sieberiana_next_to_the_chapel.jpg",
+    "w": 5700,
+    "h": 3736,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ymblanter",
+    "desc": "Vachellia sieberiana next to the chapel, Voortrekker Monument, Pretoria, Gauteng, South Africa"
+   },
+   {
+    "f": "Pretoria_Voortrekker_Monument_Chapel_seen_from_the_north.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ymblanter",
+    "desc": "Voortrekker Monument Chapel seen from the north, Pretoria, Gauteng, South Africa"
+   },
+   {
+    "f": "Pretoria_Voortrekker_Monument_seen_from_the_bottom_of_the_stairs.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ymblanter",
+    "desc": "Voortrekker Monument seen from the bottom of the stairs, Pretoria, Gauteng, South Africa"
+   },
+   {
+    "f": "Pretoria_Voortrekker_Monument_seen_from_Skool_op_Wiele.jpg",
+    "w": 4000,
+    "h": 6000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ymblanter",
+    "desc": "Voortrekker Monument seen from Skool op Wiele, Pretoria, Gauteng, South Africa"
+   },
+   {
+    "f": "Pretoria_View_of_Central_Pretoria_from_the_bottom_of_the_Voortrekker_Monument_staircase.jpg",
+    "w": 5880,
+    "h": 3952,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ymblanter",
+    "desc": "View of Central Pretoria from the bottom of the Voortrekker Monument staircase, Pretoria, Gauteng, South Africa"
+   },
+   {
+    "f": "Pretoria_Voortrekker_Monument_seen_from_the_top_section_of_the_stairs.jpg",
+    "w": 4000,
+    "h": 6000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ymblanter",
+    "desc": "Voortrekker Monument seen from the top section of the stairs, Pretoria, Gauteng, South Africa"
+   },
+   {
+    "f": "Pretoria_Voortrekker_Monument_seen_from_the_northern_gate_of_Fort_Schanskop.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ymblanter",
+    "desc": "Voortrekker Monument seen from the northern gate of Fort Schanskop, Pretoria, Gauteng, South Africa"
+   }
+  ]
+ },
+ "r6boe-1": {
+  "q": "boerewors roll",
+  "c": [
+   {
+    "f": "Boerewors_rolls_with_homemade_tomato_relish._Yum..jpg",
+    "w": 563,
+    "h": 557,
+    "lic": "CC BY-SA 2.0",
+    "art": "Raoul Snyman from Cape Town, South Africa",
+    "desc": "Boerewors rolls with homemade tomato relish. Yum."
+   },
+   {
+    "f": "Boerewors_roll_with_fries_-_African_Chow_2024-01-18.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC0",
+    "art": "Andy Li",
+    "desc": "Description on menu: Boerewors: Grilled traditional beef sausage Boerewors roll: in a soft bun with sauteed onions"
+   },
+   {
+    "f": "Selling_Boerewors_Rolls.jpg",
+    "w": 3463,
+    "h": 2534,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ossewa",
+    "desc": "Boerewors rolls sold from a catering trailer in Lynnwood Manor, Pretoria, South Africa"
+   }
+  ]
+ },
+ "r6bri-0": {
+  "q": "Medina of Tunis souk",
+  "c": [
+   {
+    "f": "Souk_Esserairia_,_la_médina_de_Tunis.jpg",
+    "w": 1632,
+    "h": 916,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sami Mlouhi",
+    "desc": "la médina de Tunis"
+   },
+   {
+    "f": "Souq_in_the_Medina_of_Tunis_02.jpg",
     "w": 3648,
     "h": 5472,
-    "lic": "CC BY 2.0",
-    "art": "KylaBorg",
-    "desc": "Artist: unknown, Brick Lane, London"
+    "lic": "CC BY-SA 4.0",
+    "art": "Kritzolina",
+    "desc": "Souq in the Medina of Tunis"
    },
    {
-    "f": "2010-06-06_Spreading_the_word.jpg",
-    "w": 3669,
-    "h": 2446,
-    "lic": "CC BY-SA 2.0",
-    "art": "Mario Sánchez Prada",
-    "desc": "Brick Lane, London, June 2010"
+    "f": "Souk_el_berka_Tunis_01.JPG",
+    "w": 4112,
+    "h": 2472,
+    "lic": "CC BY-SA 4.0",
+    "art": "Youssefbensaad",
+    "desc": "Souk el Berka à Tunis"
    },
    {
-    "f": "2010-06-06_street_vendors_cooking_Takoyaki_at_Brick_Lane,_London.jpg",
+    "f": "Souk_el_berka_Tunis_03.JPG",
+    "w": 4288,
+    "h": 3216,
+    "lic": "CC BY-SA 4.0",
+    "art": "Youssefbensaad",
+    "desc": "Souk el Berka à Tunis"
+   },
+   {
+    "f": "Souk_el_berka_Tunis_04.JPG",
+    "w": 4288,
+    "h": 3216,
+    "lic": "CC BY-SA 4.0",
+    "art": "Youssefbensaad",
+    "desc": "Souk el Berka à Tunis"
+   },
+   {
+    "f": "Impasse_EL_Oukela,_Souk_El_Bey,_Tunis_2012.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 3.0",
+    "art": "Wael Ghabara",
+    "desc": "Impasse El Oukala - Souk El Bey - Medina - Tunis."
+   },
+   {
+    "f": "Souk_El_Attarine,_la_médina_de_Tunis.jpg",
+    "w": 1632,
+    "h": 916,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sami Mlouhi",
+    "desc": "la médina de Tunis"
+   },
+   {
+    "f": "Petit_Souk_des_chechias,_la_médina_de_Tunis.jpg",
+    "w": 1632,
+    "h": 916,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sami Mlouhi",
+    "desc": "la médina de Tunis"
+   },
+   {
+    "f": "Souk_de_la_laine_,_la_médina_de_Tunis.jpg",
+    "w": 1632,
+    "h": 916,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sami Mlouhi",
+    "desc": "la médina de Tunis"
+   },
+   {
+    "f": "Souk_el_berka_Tunis_02.JPG",
     "w": 3888,
-    "h": 2592,
-    "lic": "CC BY-SA 2.0",
-    "art": "Mario Sánchez Prada",
-    "desc": "Brick Lane, London, June 2010"
+    "h": 2912,
+    "lic": "CC BY-SA 4.0",
+    "art": "Youssefbensaad",
+    "desc": "Souk el Berka à Tunis"
    },
    {
-    "f": "2010-06-06_Nice_open_air_restaurant.jpg",
-    "w": 3888,
-    "h": 2592,
-    "lic": "CC BY-SA 2.0",
-    "art": "Mario Sánchez Prada",
-    "desc": "Brick Lane, London, June 2010"
+    "f": "Tunis_Bab_Souk_Lakmech.jpg",
+    "w": 2304,
+    "h": 3072,
+    "lic": "Public domain",
+    "art": "Rais67",
+    "desc": "Medina Bab Souk Lakmech"
+   },
+   {
+    "f": "Tomb_of_the_Unknown_Soldier_Souk_Es_Sekajine_Tunis_15082020_005.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Yamen",
+    "desc": "Tomb of the Unknown Soldier, Souk Es Sekajine, Medina of Tunis"
+   }
+  ]
+ },
+ "r6bri-1": {
+  "q": "Vieux-Port Marseille",
+  "c": [
+   {
+    "f": "Marseille_Vieux_Port_Night.jpg",
+    "w": 8836,
+    "h": 2425,
+    "lic": "CC BY-SA 3.0",
+    "art": "Benh LIEU SONG",
+    "desc": "Old harbour of Marseille, at night, seen from the Pharo park. This picture is a mosaic of 4 landscape pictures taken at 59mm (35mm equiv.), f/8.0, 10 sec and IS"
+   },
+   {
+    "f": "Vieux-Port_de_Marseille,_France.jpg",
+    "w": 5873,
+    "h": 3818,
+    "lic": "CC BY-SA 4.0",
+    "art": "Clément Bardot",
+    "desc": "Old Port of Marseille, France"
+   },
+   {
+    "f": "Marseille_Old_Port.jpg",
+    "w": 5173,
+    "h": 2000,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ingo Mehling",
+    "desc": "vieux port de Marseille"
+   },
+   {
+    "f": "Marseille_vieux_port_pano.jpg",
+    "w": 5461,
+    "h": 2316,
+    "lic": "CC BY-SA 4.0",
+    "art": "Velvet",
+    "desc": "View of Vieux-Port, Marseille"
+   },
+   {
+    "f": "The_old_Port_(Vieux_Port)_of_Marseille_During_early_spring_days.jpg",
+    "w": 2592,
+    "h": 1936,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kdeifalla2026",
+    "desc": "The old Port (Vieux Port) in Marseille in the natural Harbour in the heart of the city, which represent with it’s multiples varieties including the different si"
+   },
+   {
+    "f": "The_old_Port_(Vieux_Port)_of_Marseille.jpg",
+    "w": 2592,
+    "h": 1936,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kdeifalla2026",
+    "desc": "The old Port of Marseille (Vieux Port) representing the heart of the city, with multiple different sized fishing boats and Yachts and with the surrounding Hotel"
+   },
+   {
+    "f": "Marseille_le_vieux_port.jpg",
+    "w": 4624,
+    "h": 3468,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jiròni Picas",
+    "desc": "Marseilles, Provence (Occitania), Old Port with at the back the basilica Notre-Dame de la Garde, April 1, 2023"
+   },
+   {
+    "f": "Vieux-Port_Marseille.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC0",
+    "art": "DanielMichaelPerry",
+    "desc": "Old port (Vieux-Port) in Marseille in the south of France. Image taken near the Vieux-Port Metro station on Quai des Belges."
+   },
+   {
+    "f": "Vieux-Port_(Marseille)_abc3.jpg",
+    "w": 3864,
+    "h": 2946,
+    "lic": "CC BY-SA 4.0",
+    "art": "Patafisik",
+    "desc": "Vieux-Port (Marseille)"
+   },
+   {
+    "f": "Vieux-Port_(Marseille)_abc7.jpg",
+    "w": 2004,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Patafisik",
+    "desc": "Vieux-Port (Marseille)"
+   },
+   {
+    "f": "Marseille_Vieux-Port_20.jpg",
+    "w": 4586,
+    "h": 3302,
+    "lic": "CC BY-SA 4.0",
+    "art": "Zairon",
+    "desc": "Old Port, Marseille, Department of Bouches-du-Rhône, Region of Provence-Alpes-Côte d'Azur, France"
+   },
+   {
+    "f": "Marseille_Vieux-Port_49.jpg",
+    "w": 4442,
+    "h": 2916,
+    "lic": "CC BY-SA 4.0",
+    "art": "Zairon",
+    "desc": "Old Port, Marseille, Department of Bouches-du-Rhône, Region of Provence-Alpes-Côte d'Azur, France"
    }
   ]
  }
