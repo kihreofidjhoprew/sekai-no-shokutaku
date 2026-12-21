@@ -1,444 +1,1694 @@
 {
- "patjuk-0": {
-  "q": "Patjuk",
+ "s11lah-0": {
+  "q": "Lahmacun oven",
   "c": [
    {
-    "f": "Patjuk_(red_bean_porridge).jpg",
-    "w": 2000,
-    "h": 1600,
-    "lic": "CC BY-SA 2.0 kr",
-    "art": "국립국어원",
-    "desc": "Patjuk (red bean porridge)"
-   },
-   {
-    "f": "Korean_red_bean_porridge-Patjuk-01.jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY 2.0",
-    "art": "taylorandayumi",
-    "desc": "Patjuk, or Korean red bean porridge, a sweet stew made with red beans and rice balls. Washed down with a sweet rice drink."
-   },
-   {
-    "f": "Patjuk.jpg",
-    "w": 4800,
-    "h": 3897,
+    "f": "Turkish_Lahmacun_Baked_in_a_Stone_Oven.jpg",
+    "w": 1080,
+    "h": 1350,
     "lic": "CC0",
-    "art": "wizdata",
-    "desc": "Patjuk"
+    "art": "Polatovic",
+    "desc": "Lahmacun is a traditional Turkish flatbread topped with minced meat, vegetables, and spices. Usually baked in a stone oven, it is a staple of Turkish cuisine of"
    },
    {
-    "f": "Korean_redbean_porridge,_patjuk.jpg",
-    "w": 832,
-    "h": 1000,
-    "lic": "CC BY-SA 2.0",
-    "art": "Korea.net / Korean Culture and Information Service",
-    "desc": "Korean redbean porridge, patjuk"
-   },
-   {
-    "f": "Cuisine_of_North_Korea_03.jpg",
-    "w": 800,
-    "h": 1200,
-    "lic": "CC BY-SA 3.0",
-    "art": "Suez (sophia)",
-    "desc": "North Korean meal, with rice, kimchi, dumplings, red bean soup, eggs, seaweed and cucumbers"
-   },
-   {
-    "f": "Danpatjuk.jpg",
-    "w": 2000,
-    "h": 1453,
-    "lic": "CC BY-SA 2.0 kr",
-    "art": "국립국어원",
-    "desc": "Danpatjuk"
-   }
-  ]
- },
- "patjuk-1": {
-  "q": "Dongji patjuk",
-  "c": []
- },
- "patjuk-2": {
-  "q": "Red bean porridge Korea",
-  "c": [
-   {
-    "f": "Patjuk_(red_bean_porridge).jpg",
-    "w": 2000,
-    "h": 1600,
-    "lic": "CC BY-SA 2.0 kr",
-    "art": "국립국어원",
-    "desc": "Patjuk (red bean porridge)"
-   },
-   {
-    "f": "Korean_red_bean_porridge-Patjuk-01.jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY 2.0",
-    "art": "taylorandayumi",
-    "desc": "Patjuk, or Korean red bean porridge, a sweet stew made with red beans and rice balls. Washed down with a sweet rice drink."
-   }
-  ]
- },
- "patjuk-3": {
-  "q": "Saealsim",
-  "c": []
- },
- "patjuk-4": {
-  "q": "Gyeongbokgung winter",
-  "c": [
-   {
-    "f": "Korea-Gyeongbokgung-guard-winter-01.jpg",
-    "w": 768,
-    "h": 1024,
-    "lic": "CC BY 2.0",
-    "art": "by nakedsky",
-    "desc": "Guards at Gyeongbokgung (royal palace of Joseon dynasty) in Seoul, South Korea"
-   },
-   {
-    "f": "Ondol_Chimneys_behind_the_Winter_Office_of_Gyeongbokgung_IMG_2061.jpg",
-    "w": 4416,
-    "h": 3312,
-    "lic": "CC BY-SA 4.0",
-    "art": "G41rn8",
-    "desc": "Ondol ch8mneys behind the Winter Office of Gyeongbokgung."
-   },
-   {
-    "f": "Korea-Seoul-Gyeongbokgung-Palace_guard_in_winter-02.jpg",
-    "w": 1536,
-    "h": 2048,
-    "lic": "CC BY-SA 3.0",
-    "art": "Romain (2009) at w:Picasa",
-    "desc": "Moi avec un garde impassible"
-   },
-   {
-    "f": "Korea-Seoul-Gyeongbokgung-Palace_guard_in_winter-01.jpg",
-    "w": 2304,
-    "h": 3072,
-    "lic": "CC BY-SA 3.0",
-    "art": "Romain (2009) at w:Picasa",
-    "desc": "Portrait d'un garde, me fait un peu penser à mathieu madec"
-   },
-   {
-    "f": "Korea-Gyeongbokgung-guard-winter-02.jpg",
-    "w": 768,
-    "h": 1024,
-    "lic": "CC BY 2.0",
-    "art": "by nakedsky",
-    "desc": "Guards at Gyeongbokgung (royal palace of Joseon dynasty) in Seoul, South Korea"
-   },
-   {
-    "f": "KOCIS_Korea_Snowfall_in_Gyeongbokgung_25_(11318894574).jpg",
-    "w": 5388,
-    "h": 3300,
-    "lic": "CC BY-SA 2.0",
-    "art": "Korea.net / Korean Culture and Information Service (Jeon Han)",
-    "desc": "A Morning’s Snowfall in Seoul December 11, 2013. Gyeongbokgung Palace, Jongno-gu, Seoul Ministry of Culture, Sports and Tourism Korean Culture and Information S"
-   },
-   {
-    "f": "KOCIS_Korea_Snowfall_in_Gyeongbokgung_14_(11318929223).jpg",
-    "w": 5104,
-    "h": 3179,
-    "lic": "CC BY-SA 2.0",
-    "art": "Korea.net / Korean Culture and Information Service (Jeon Han)",
-    "desc": "A Morning’s Snowfall in Seoul December 11, 2013. Gyeongbokgung Palace, Jongno-gu, Seoul Ministry of Culture, Sports and Tourism Korean Culture and Information S"
-   },
-   {
-    "f": "KOCIS_Korea_Snowfall_in_Gyeongbokgung_19_(11318862306).jpg",
-    "w": 5580,
-    "h": 3696,
-    "lic": "CC BY-SA 2.0",
-    "art": "Korea.net / Korean Culture and Information Service (Jeon Han)",
-    "desc": "A Morning’s Snowfall in Seoul December 11, 2013. Gyeongbokgung Palace, Jongno-gu, Seoul Ministry of Culture, Sports and Tourism Korean Culture and Information S"
-   },
-   {
-    "f": "KOCIS_Korea_Snowfall_in_Gyeongbokgung_21_(11318863746).jpg",
-    "w": 3691,
-    "h": 5350,
-    "lic": "CC BY-SA 2.0",
-    "art": "Korea.net / Korean Culture and Information Service (Jeon Han)",
-    "desc": "A Morning’s Snowfall in Seoul December 11, 2013. Gyeongbokgung Palace, Jongno-gu, Seoul Ministry of Culture, Sports and Tourism Korean Culture and Information S"
-   },
-   {
-    "f": "KOCIS_Korea_Snowfall_in_Gyeongbokgung_16_(11318886254).jpg",
-    "w": 3381,
-    "h": 5293,
-    "lic": "CC BY-SA 2.0",
-    "art": "Korea.net / Korean Culture and Information Service (Jeon Han)",
-    "desc": "A Morning’s Snowfall in Seoul December 11, 2013. Gyeongbokgung Palace, Jongno-gu, Seoul Ministry of Culture, Sports and Tourism Korean Culture and Information S"
-   },
-   {
-    "f": "KOCIS_Korea_Snowfall_in_Gyeongbokgung_07_(11318846906).jpg",
-    "w": 4864,
-    "h": 3176,
-    "lic": "CC BY-SA 2.0",
-    "art": "Korea.net / Korean Culture and Information Service (Jeon Han)",
-    "desc": "A Morning’s Snowfall in Seoul December 11, 2013. Gyeongbokgung Palace, Jongno-gu, Seoul Ministry of Culture, Sports and Tourism Korean Culture and Information S"
-   },
-   {
-    "f": "KOCIS_Korea_Snowfall_in_Gyeongbokgung_26_(11318869776).jpg",
-    "w": 3840,
-    "h": 5760,
-    "lic": "CC BY-SA 2.0",
-    "art": "Korea.net / Korean Culture and Information Service (Jeon Han)",
-    "desc": "A Morning’s Snowfall in Seoul December 11, 2013. Gyeongbokgung Palace, Jongno-gu, Seoul Ministry of Culture, Sports and Tourism Korean Culture and Information S"
-   }
-  ]
- },
- "patjuk-5": {
-  "q": "Korean red beans",
-  "c": []
- },
- "shahplov-0": {
-  "q": "Shah plov",
-  "c": []
- },
- "shahplov-1": {
-  "q": "Azerbaijani plov",
-  "c": [
-   {
-    "f": "Azerbaijani_plov.JPG",
-    "w": 4607,
-    "h": 2926,
-    "lic": "CC BY-SA 3.0",
-    "art": "Urek Meniashvili",
-    "desc": "Azerbaijani plov"
-   },
-   {
-    "f": "Aserbaidschanischen_Plov_Garnir.JPG",
-    "w": 4928,
-    "h": 3264,
-    "lic": "CC BY-SA 3.0",
-    "art": "User:MrArifnajafov",
-    "desc": "Azərbaycanda plovun 200 növü var və plov Azərbaycan mətbəxinin şahı sayılır. Mal əti, şabalıd, qaysı qurusu, albuxaradan hazırlanmış aş qarası"
-   },
-   {
-    "f": "Aserbaidschanischen_Safran_Plov_(1).jpg",
-    "w": 2907,
-    "h": 1649,
-    "lic": "CC BY-SA 3.0",
-    "art": "User:MrArifnajafov",
-    "desc": "Azərbaycanda plovun 200 növü var və plov Azərbaycan mətbəxinin şahı sayılır. Düyü aşsüzənlə süzüldükdən sonra aş qazanına yığılır"
-   },
-   {
-    "f": "Şah_plov_2.jpg",
-    "w": 718,
-    "h": 950,
-    "lic": "CC BY-SA 4.0",
-    "art": "لاله171",
-    "desc": "Şah plov Milli mətbəx"
-   },
-   {
-    "f": "Aserbaidschanischen_Safran_Plov_(3).jpg",
-    "w": 3648,
-    "h": 2736,
-    "lic": "CC BY-SA 3.0",
-    "art": "User:MrArifnajafov",
-    "desc": "Azərbaycanda plovun 200 növü var və plov Azərbaycan mətbəxinin şahı sayılır."
-   },
-   {
-    "f": "Aserbaidschanischen_Plov_Garnir_(Rind).JPG",
-    "w": 4928,
-    "h": 3264,
-    "lic": "CC BY-SA 3.0",
-    "art": "User:MrArifnajafov",
-    "desc": "Azərbaycanda plovun 200 növü var və plov Azərbaycan mətbəxinin şahı sayılır. Mal ətindən hazırlanmış aş qarası"
-   },
-   {
-    "f": "Aserbaidschanischen_Safran_Plov_(2).jpg",
-    "w": 3480,
-    "h": 2736,
-    "lic": "CC BY-SA 3.0",
-    "art": "User:MrArifnajafov",
-    "desc": "Azərbaycanda plovun 200 növü var və plov Azərbaycan mətbəxinin şahı sayılır. Düyüyə zəfəranın əlavə olunması."
-   },
-   {
-    "f": "Shireen_Pulao_(Shirin_Plov).JPG",
-    "w": 4896,
-    "h": 3672,
-    "lic": "CC0",
-    "art": "Miansari66",
-    "desc": "Shirin Polo, Shirin Polow, Shireen Pulao, Shirin Plov, شیریں پلاؤ"
-   },
-   {
-    "f": "Aserbaidschanischen_Plov_Garnir_(Hänchen).jpg",
-    "w": 4696,
-    "h": 3216,
-    "lic": "CC BY-SA 3.0",
-    "art": "User:MrArifnajafov",
-    "desc": "Azərbaycanda plovun 200 növü var və plov Azərbaycan mətbəxinin şahı sayılır. Toyuğun döş ətindən hazırlanmış aş qarası"
-   },
-   {
-    "f": "Lobya-çilov_plov.jpg",
-    "w": 1016,
-    "h": 1280,
-    "lic": "CC BY-SA 4.0",
-    "art": "Sefer azeri",
-    "desc": "Lobya-çilov plov"
-   },
-   {
-    "f": "04-09-12-Schaupflügen-Fahrenwalde-RalfR-IMG_1232.jpg",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY-SA 2.5",
-    "art": "Ralf Roletschek",
-    "desc": "Farmer plowing at plowing competition 2004 in Fahrenwalde, Mecklenburg-Vorpommern, Germany"
-   },
-   {
-    "f": "Girl_serving_dishes_from_the_cuisine_of_Azerbaijan.jpg",
+    "f": "Lahmacun2x4.jpg",
     "w": 2560,
     "h": 1920,
     "lic": "CC BY-SA 4.0",
     "art": "E4024",
-    "desc": "Adolescent girl in her national costume serving dishes from the cuisine of Azerbaijan at a food and culture market in Ankara. I tried the \"şirin plov\" (sweet ri"
+    "desc": "In Turkey they serve lahmacun generally entirely or cut in two, so that the client can make a \"dürüm\" or two, filling the lahmacun with -generally- parsley leav"
+   },
+   {
+    "f": "Meat_pizza.jpg",
+    "w": 2048,
+    "h": 1371,
+    "lic": "CC BY-SA 2.0",
+    "art": "Alpha from Melbourne, Australia",
+    "desc": "Craving a good Lebanese lahmacun, also known as a Lebanese pizza or Manakish, we head to A1 Bakery, home of good Lebanese bread. A-1 Bakery (03) 9386 0440 643-6"
    }
   ]
  },
- "shahplov-2": {
-  "q": "Icheri Sheher Baku",
-  "c": []
- },
- "shahplov-3": {
-  "q": "Novruz Azerbaijan",
+ "s11lah-1": {
+  "q": "Ayran",
   "c": [
    {
-    "f": "Novruz_holiday_1.jpg",
-    "w": 908,
-    "h": 1208,
+    "f": "Naneli_ayran_-_Dara.jpg",
+    "w": 3456,
+    "h": 5184,
+    "lic": "CC0",
+    "art": "Hamdigumus",
+    "desc": "Ayran with mint - Dara"
+   },
+   {
+    "f": "Ayran._Dnipro.jpg",
+    "w": 3783,
+    "h": 2838,
+    "lic": "CC BY-SA 4.0",
+    "art": "Alex Blokha",
+    "desc": "Ayran"
+   },
+   {
+    "f": "Ayran_in_a_beer_glass.jpg",
+    "w": 1920,
+    "h": 2560,
+    "lic": "CC BY-SA 4.0",
+    "art": "E4024",
+    "desc": "Ayran in a beer glass, Ankara."
+   },
+   {
+    "f": "Dough_(ayran_)_dei_Qashqai_in_Iran.jpg",
+    "w": 3000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Marcuscalabresus",
+    "desc": "Dough (ayran ) dei Qashqai in Iran"
+   },
+   {
+    "f": "Ayran_and_social_responsability.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 4.0",
+    "art": "E4024",
+    "desc": "Ayran and social responsability: Ayran (yogurt drink) container in Turkey with a solidarity message on autism."
+   },
+   {
+    "f": "Some_ayran_in_copper_cups.jpg",
+    "w": 3020,
+    "h": 2081,
+    "lic": "CC BY-SA 2.0",
+    "art": "bnhsu",
+    "desc": "Bakır maşrapa içine konularak servis edilen ayran."
+   },
+   {
+    "f": "Ayran_az.JPG",
+    "w": 2272,
+    "h": 1704,
+    "lic": "Public domain",
+    "art": "Ds02006 (talk) 13:14, 28 September 2008 (UTC)",
+    "desc": "Придорожная точка по продаже айрана. Азербайджан"
+   },
+   {
+    "f": "Zutaten_für_Ayran-Herstellung.jpg",
+    "w": 1984,
+    "h": 1312,
     "lic": "CC BY-SA 3.0",
-    "art": "Gulustan",
-    "desc": "Celebrating Novruz Bayram by young Azerbaijanis wearing traditional costumes in Baku, Azerbaijan."
+    "art": "Manfred&amp;Barbara Aulbach",
+    "desc": "Ingredients for production of ayran: fat yoghurt, sparkling mineral water, ice cubes, peppermint leaf. - Our recipe (in German) you can find here: http://aulbac"
    },
    {
-    "f": "Azerbaijan_Nowruz_collage.jpg",
-    "w": 2000,
-    "h": 2000,
+    "f": "Ayran._Dnipro_(cropped).jpg",
+    "w": 2751,
+    "h": 806,
     "lic": "CC BY-SA 4.0",
-    "art": "Abutalub",
-    "desc": "Azerbaijan Nowruz collage"
+    "art": "Alex Blokha",
+    "desc": "Ayran"
    },
    {
-    "f": "The_message_of_congratulation_from_Ilham_Aliyev_to_the_people_of_Azerbaijan_on_the_Novruz_holiday_01.jpg",
-    "w": 1960,
-    "h": 1287,
-    "lic": "CC BY 4.0",
-    "art": "Press Service of the President of the Republic of Azerbaijan",
-    "desc": "The message of congratulation from Ilham Aliyev to the people of Azerbaijan on the Novruz holiday"
+    "f": "Selbst_gemachter_Ayran_im_original-türkischen_Glas.jpg",
+    "w": 1312,
+    "h": 1984,
+    "lic": "CC BY-SA 3.0",
+    "art": "Manfred&amp;Barbara Aulbach",
+    "desc": "Home made Ayran in a turkish drinking glass. We use special fat greek yoghurt as main ingredient. - Our recipe (in German) you can find here: http://aulbach-rez"
    },
    {
-    "f": "The_message_of_congratulation_from_Ilham_Aliyev_to_the_people_of_Azerbaijan_on_the_Novruz_holiday_05.jpg",
-    "w": 1833,
-    "h": 1292,
-    "lic": "CC BY 4.0",
-    "art": "Press Service of the President of the Republic of Azerbaijan",
-    "desc": "The message of congratulation from Ilham Aliyev to the people of Azerbaijan on the Novruz holiday"
-   },
-   {
-    "f": "The_message_of_congratulation_from_Ilham_Aliyev_to_the_people_of_Azerbaijan_on_the_Novruz_holiday_02.jpg",
-    "w": 1003,
-    "h": 1292,
-    "lic": "CC BY 4.0",
-    "art": "Press Service of the President of the Republic of Azerbaijan",
-    "desc": "The message of congratulation from Ilham Aliyev to the people of Azerbaijan on the Novruz holiday"
-   },
-   {
-    "f": "The_message_of_congratulation_from_Ilham_Aliyev_to_the_people_of_Azerbaijan_on_the_Novruz_holiday_07.jpg",
-    "w": 1960,
-    "h": 1245,
-    "lic": "CC BY 4.0",
-    "art": "Press Service of the President of the Republic of Azerbaijan",
-    "desc": "The message of congratulation from Ilham Aliyev to the people of Azerbaijan on the Novruz holiday"
-   },
-   {
-    "f": "Novruz_girl.jpg",
-    "w": 1836,
-    "h": 4080,
+    "f": "Ajran.jpg",
+    "w": 960,
+    "h": 1280,
     "lic": "CC BY-SA 4.0",
-    "art": "Rustamovaf",
-    "desc": "Spring Novruz holiday celebrating in Azerbaijan"
+    "art": "Messir",
+    "desc": "Пластиковая бутылка айрана со специями на столе кафе \"Станция\" на Витебском проспекте рядом со станцией метро Купчино в квартале Интуит. Санкт-Петербург"
    },
    {
-    "f": "The_message_of_congratulation_from_Ilham_Aliyev_to_the_people_of_Azerbaijan_on_the_Novruz_holiday_04.jpg",
-    "w": 1854,
-    "h": 1292,
-    "lic": "CC BY 4.0",
-    "art": "Press Service of the President of the Republic of Azerbaijan",
-    "desc": "The message of congratulation from Ilham Aliyev to the people of Azerbaijan on the Novruz holiday"
-   },
-   {
-    "f": "Nowruz_bonfire.jpg",
-    "w": 3629,
-    "h": 2500,
+    "f": "Köpüklü_ayran_(Foamy_ayran).jpg",
+    "w": 1920,
+    "h": 2560,
     "lic": "CC BY-SA 4.0",
-    "art": "G.Fargana",
-    "desc": "This media has been taken in the country: Azerbaijan"
-   },
-   {
-    "f": "The_message_of_congratulation_from_Ilham_Aliyev_to_the_people_of_Azerbaijan_on_the_Novruz_holiday_06.jpg",
-    "w": 1857,
-    "h": 1292,
-    "lic": "CC BY 4.0",
-    "art": "Press Service of the President of the Republic of Azerbaijan",
-    "desc": "The message of congratulation from Ilham Aliyev to the people of Azerbaijan on the Novruz holiday"
-   },
-   {
-    "f": "The_message_of_congratulation_from_Ilham_Aliyev_to_the_people_of_Azerbaijan_on_the_Novruz_holiday_03.jpg",
-    "w": 1869,
-    "h": 1292,
-    "lic": "CC BY 4.0",
-    "art": "Press Service of the President of the Republic of Azerbaijan",
-    "desc": "The message of congratulation from Ilham Aliyev to the people of Azerbaijan on the Novruz holiday"
-   },
-   {
-    "f": "The_message_of_congratulation_from_Ilham_Aliyev_to_the_people_of_Azerbaijan_on_the_Novruz_holiday_08.jpg",
-    "w": 1960,
-    "h": 1135,
-    "lic": "CC BY 4.0",
-    "art": "Press Service of the President of the Republic of Azerbaijan",
-    "desc": "The message of congratulation from Ilham Aliyev to the people of Azerbaijan on the Novruz holiday"
+    "art": "E4024",
+    "desc": "Ayran con espumitas de crema de leche de la cocina turca."
    }
   ]
  },
- "shahplov-4": {
-  "q": "Lavash Azerbaijan",
+ "s11moq-0": {
+  "q": "Panelas de barro Goiabeiras",
   "c": [
    {
-    "f": "Lavash_cooking.jpg",
-    "w": 3762,
-    "h": 2544,
-    "lic": "CC BY-SA 4.0",
-    "art": "G.Fargana",
-    "desc": "This media has been taken in the country: Azerbaijan"
+    "f": "VitorJubini_PaneleirasdeGoiabeiras_Vitoria_ES_(40735316325).jpg",
+    "w": 4961,
+    "h": 3307,
+    "lic": "Public domain",
+    "art": "MTur Destinos",
+    "desc": "Pottery in Vitória, Espírito Santo, Brazil. Capixaba pans, specially panelas de barro, are made with black clay and glazed with mangrove tree sap. After they ar"
    },
    {
-    "f": "Azerbaijan-Pomegranate_Festival,_making_lavash_bread_(e-citizen).jpg",
+    "f": "Ofício_das_paneleiras_de_goiabeiras_Vitória_7.jpg",
+    "w": 1200,
+    "h": 1600,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rafael Deminicis",
+    "desc": "Ofício que é reconhecido como patrimônio cultural imaterial pelo IPHAN. Cultural propertyGoiabeiras Paneleiras Shed, Vitória, Espírito Santo, BrazilQ114284671"
+   },
+   {
+    "f": "Associação_das_Paneleiras_de_Goiabeiras_1.jpg",
+    "w": 3096,
+    "h": 4128,
+    "lic": "CC BY-SA 4.0",
+    "art": "Arinegf",
+    "desc": "As paneleiras de Goiabeiras são artesãs que fabricam panelas de barro à mão, em Vitória, no Espírito Santo. A tradição é transmitida de geração em geração e é c"
+   },
+   {
+    "f": "Galpão_das_Paneleiras_de_Goiabeiras_Vitória.jpg",
+    "w": 1087,
+    "h": 775,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rafael Deminicis",
+    "desc": "Local da produção das Panelas de Goiabeiras, do ofício que é reconhecido como patrimônio cultural imateria pelo IPHAN. Cultural propertyGoiabeiras Paneleiras Sh"
+   },
+   {
+    "f": "Ofício_das_paneleiras_de_goiabeiras_Vitória_2.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rafael Deminicis",
+    "desc": "Ofício que é reconhecido como patrimônio cultural imaterial pelo IPHAN. Cultural propertyGoiabeiras Paneleiras Shed, Vitória, Espírito Santo, BrazilQ114284671"
+   },
+   {
+    "f": "Ofício_das_paneleiras_de_goiabeiras_Vitória_5.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rafael Deminicis",
+    "desc": "Ofício que é reconhecido como patrimônio cultural imaterial pelo IPHAN. Cultural propertyGoiabeiras Paneleiras Shed, Vitória, Espírito Santo, BrazilQ114284671"
+   },
+   {
+    "f": "Ofício_das_paneleiras_de_goiabeiras_Vitória1_6.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rafael Deminicis",
+    "desc": "Ofício que é reconhecido como patrimônio cultural imaterial pelo IPHAN. Cultural propertyGoiabeiras Paneleiras Shed, Vitória, Espírito Santo, BrazilQ114284671"
+   },
+   {
+    "f": "Ofício_das_paneleiras_de_goiabeiras_Vitória_3.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rafael Deminicis",
+    "desc": "Ofício que é reconhecido como patrimônio cultural imaterial pelo IPHAN. Cultural propertyGoiabeiras Paneleiras Shed, Vitória, Espírito Santo, BrazilQ114284671"
+   },
+   {
+    "f": "Ofício_das_paneleiras_de_goiabeiras_Vitória_1.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rafael Deminicis",
+    "desc": "Ofício que é reconhecido como patrimônio cultural imaterial pelo IPHAN. Cultural propertyGoiabeiras Paneleiras Shed, Vitória, Espírito Santo, BrazilQ114284671"
+   },
+   {
+    "f": "Ofício_das_paneleiras_de_goiabeiras_Vitória_4.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rafael Deminicis",
+    "desc": "Ofício que é reconhecido como patrimônio cultural imaterial pelo IPHAN. Cultural propertyGoiabeiras Paneleiras Shed, Vitória, Espírito Santo, BrazilQ114284671"
+   }
+  ]
+ },
+ "s11moq-1": {
+  "q": "Festa de Iemanjá Salvador",
+  "c": [
+   {
+    "f": "Festa_de_Iemanjá_2019_by_Kátia_C._Oliveira_037.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ajmcbarreto",
+    "desc": "imagens diversas capturadas durante a festa de Iemanjá, bairro do iIo Vermelho, Salvador - BA, em 2 de fevereiro de 2019."
+   },
+   {
+    "f": "Festa_de_Iemanjá_2019_by_Kátia_C._Oliveira_090.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ajmcbarreto",
+    "desc": "imagens diversas capturadas durante a festa de Iemanjá, bairro do iIo Vermelho, Salvador - BA, em 2 de fevereiro de 2019."
+   },
+   {
+    "f": "Festa_de_Iemanjá_2019_by_Kátia_C._Oliveira_020.jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ajmcbarreto",
+    "desc": "imagens diversas capturadas durante a festa de Iemanjá, bairro do iIo Vermelho, Salvador - BA, em 2 de fevereiro de 2019."
+   },
+   {
+    "f": "Festa_de_Iemanjá_2019_by_Kátia_C._Oliveira_103.jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ajmcbarreto",
+    "desc": "imagens diversas capturadas durante a festa de Iemanjá, bairro do iIo Vermelho, Salvador - BA, em 2 de fevereiro de 2019."
+   },
+   {
+    "f": "Festa_de_Iemanjá_2019_by_Kátia_C._Oliveira_044.jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ajmcbarreto",
+    "desc": "imagens diversas capturadas durante a festa de Iemanjá, bairro do iIo Vermelho, Salvador - BA, em 2 de fevereiro de 2019."
+   },
+   {
+    "f": "Festa_de_Iemanjá_2019_by_Kátia_C._Oliveira_100.jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ajmcbarreto",
+    "desc": "imagens diversas capturadas durante a festa de Iemanjá, bairro do iIo Vermelho, Salvador - BA, em 2 de fevereiro de 2019."
+   },
+   {
+    "f": "Festa_de_Iemanjá_2019_by_Kátia_C._Oliveira_089.jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ajmcbarreto",
+    "desc": "imagens diversas capturadas durante a festa de Iemanjá, bairro do iIo Vermelho, Salvador - BA, em 2 de fevereiro de 2019."
+   },
+   {
+    "f": "Festa_de_Iemanjá_2019_by_Kátia_C._Oliveira_084.jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ajmcbarreto",
+    "desc": "imagens diversas capturadas durante a festa de Iemanjá, bairro do iIo Vermelho, Salvador - BA, em 2 de fevereiro de 2019."
+   },
+   {
+    "f": "Festa_de_Iemanjá_2019_by_Kátia_C._Oliveira_046.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ajmcbarreto",
+    "desc": "imagens diversas capturadas durante a festa de Iemanjá, bairro do iIo Vermelho, Salvador - BA, em 2 de fevereiro de 2019."
+   },
+   {
+    "f": "Festa_de_Iemanjá_2019_by_Kátia_C._Oliveira_109.jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ajmcbarreto",
+    "desc": "imagens diversas capturadas durante a festa de Iemanjá, bairro do iIo Vermelho, Salvador - BA, em 2 de fevereiro de 2019."
+   },
+   {
+    "f": "Festa_de_Iemanjá_2019_by_Kátia_C._Oliveira_076.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ajmcbarreto",
+    "desc": "imagens diversas capturadas durante a festa de Iemanjá, bairro do iIo Vermelho, Salvador - BA, em 2 de fevereiro de 2019."
+   },
+   {
+    "f": "Festa_de_Iemanjá_2019_by_Kátia_C._Oliveira_110.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ajmcbarreto",
+    "desc": "imagens diversas capturadas durante a festa de Iemanjá, bairro do iIo Vermelho, Salvador - BA, em 2 de fevereiro de 2019."
+   }
+  ]
+ },
+ "s11mse-0": {
+  "q": "Msemen",
+  "c": [
+   {
+    "f": "Msemmem.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC0",
+    "art": "Popo le Chien",
+    "desc": "Msemmems en train de cuire."
+   },
+   {
+    "f": "Smen_msemmen.jpg",
+    "w": 2256,
+    "h": 1496,
+    "lic": "CC BY-SA 3.0",
+    "art": "Lucyin",
+    "desc": "مسمّن (sôte di galete å boure), avou do سمن (seur boure) so l'assîte"
+   },
+   {
+    "f": "Msemmen.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC0",
+    "art": "Popo le Chien",
+    "desc": "Une msemmen marocaine"
+   },
+   {
+    "f": "Messemen_kabyle.jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "Amemzrane",
+    "desc": ""
+   },
+   {
+    "f": "Msemmen-Ghrayef.jpg",
+    "w": 2816,
+    "h": 2112,
+    "lic": "CC BY-SA 3.0",
+    "art": "Indif",
+    "desc": "Assortiment de msemmen (ou ghrayef)"
+   },
+   {
+    "f": "Rghaif_(detalle).jpg",
+    "w": 3888,
+    "h": 2592,
+    "lic": "CC BY-SA 3.0",
+    "art": "Tamorlan",
+    "desc": "Detalle de un Rghaif"
+   },
+   {
+    "f": "Msemmen.JPG",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY-SA 4.0",
+    "art": "Juan Emilio Prades Bel",
+    "desc": "El msemmem es un pan plano muy fino, elaborado con harina de trigo y elaborado con muy poca levadura. Originario de Marruecos. También se toma en forma de pasta"
+   },
+   {
+    "f": "Msemmen_(_réalisées_par_Hadni_S_).jpg",
+    "w": 2592,
+    "h": 2592,
+    "lic": "CC BY-SA 4.0",
+    "art": "Tililen84",
+    "desc": "Msemmen de forme carrée ( réalisées par Hadni S )"
+   },
+   {
+    "f": "طبق_المسمن.jpg",
+    "w": 2048,
+    "h": 2048,
+    "lic": "CC BY-SA 4.0",
+    "art": "Muhammed amine benloulou",
+    "desc": "المْسمْن أو الملوي، أو الرغايف حسب كل منطقة، هو أحد أشهر فطائر المطبخ المغاربي"
+   },
+   {
+    "f": "A_woman_from_Morocco_prepares_Msemen.jpg",
+    "w": 1728,
+    "h": 1728,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mounir Neddi",
+    "desc": "سيدة من المغرب اثناء اعدادها لوجبة لمسمن أو الملوي"
+   },
+   {
+    "f": "Moroccan_msemen_stuffed_with_cheese_and_luncheon_meat_with_tea_glass.jpg",
+    "w": 2809,
+    "h": 2859,
+    "lic": "CC BY-SA 4.0",
+    "art": "الحمازي",
+    "desc": "​طبق مسمن مغربي محشو بالجبن واللانشون (الكاشير)، يظهر في الصورة مقسوماً ومقدماً فوق صينية بسيطة، وإلى جانبه كأس زجاجي من الشاي المغربي (أتاي) ذي رغوة خفيفة في ج"
+   },
+   {
+    "f": "Msammen.jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 3.0",
+    "art": "50musta",
+    "desc": "msammen e un tipo di pane a piadina molto popolare in marocco"
+   }
+  ]
+ },
+ "s11mse-1": {
+  "q": "Chouara tannery Fes",
+  "c": [
+   {
+    "f": "Leather_tanning,_Fes.jpg",
+    "w": 2288,
+    "h": 1712,
+    "lic": "CC BY-SA 3.0",
+    "art": "Bernard Gagnon",
+    "desc": "Leather tanning, Fes, Morocco."
+   },
+   {
+    "f": "Chouara_Tannery,_Fes_(8947682350).jpg",
+    "w": 3872,
+    "h": 2592,
+    "lic": "CC BY 2.0",
+    "art": "just_a_cheeseburger",
+    "desc": "When the dying process has been completed the hides are dried on the roofs."
+   },
+   {
+    "f": "Chouara_Tannery_-_154_-_Marokko_Handybilder_2018_-_Fes_(27347707917).jpg",
+    "w": 7100,
+    "h": 3942,
+    "lic": "CC BY-SA 2.0",
+    "art": "Uwe Brodrecht",
+    "desc": "154 - Marokko Handybilder 2018 - Fes"
+   },
+   {
+    "f": "Chouara_Tannery_-_156_-_Marokko_Handybilder_2018_-_Fes_(41497450044).jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 2.0",
+    "art": "Uwe Brodrecht",
+    "desc": "156 - Marokko Handybilder 2018 - Fes"
+   },
+   {
+    "f": "Chouara_Tannery_-_153_-_Marokko_Handybilder_2018_-_Fes_(42218570701).jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 2.0",
+    "art": "Uwe Brodrecht",
+    "desc": "153 - Marokko Handybilder 2018 - Fes"
+   },
+   {
+    "f": "Chouara_Tannery_-_155_-_Marokko_Handybilder_2018_-_Fes_(27347719327).jpg",
+    "w": 6462,
+    "h": 3781,
+    "lic": "CC BY-SA 2.0",
+    "art": "Uwe Brodrecht",
+    "desc": "155 - Marokko Handybilder 2018 - Fes"
+   },
+   {
+    "f": "Fez_Chouara_Tannery_(54239949701).jpg",
+    "w": 5966,
+    "h": 3977,
+    "lic": "CC BY 2.0",
+    "art": "Jorge Franganillo",
+    "desc": "Fez (Morocco)"
+   },
+   {
+    "f": "Fez_Chouara_Tannery_(54238811661).jpg",
+    "w": 5763,
+    "h": 3842,
+    "lic": "CC BY 2.0",
+    "art": "Jorge Franganillo",
+    "desc": "Fez (Morocco)"
+   },
+   {
+    "f": "Fez_Chouara_Tannery_(54259975625).jpg",
+    "w": 5488,
+    "h": 3658,
+    "lic": "CC BY 2.0",
+    "art": "Jorge Franganillo",
+    "desc": "Fez (Morocco)"
+   },
+   {
+    "f": "Fez_Chouara_Tannery_(54238811596).jpg",
+    "w": 5216,
+    "h": 3476,
+    "lic": "CC BY 2.0",
+    "art": "Jorge Franganillo",
+    "desc": "Fez (Morocco)"
+   },
+   {
+    "f": "Fez_Chouara_Tannery_(54237913722).jpg",
+    "w": 5464,
+    "h": 3641,
+    "lic": "CC BY 2.0",
+    "art": "Jorge Franganillo",
+    "desc": "Fez (Morocco)"
+   },
+   {
+    "f": "Men_dyeing_leather_in_the_the_old_town_of_Fès,_Morocco.jpg",
+    "w": 3000,
+    "h": 2000,
+    "lic": "CC BY 2.0",
+    "art": "Ralf Steinberger",
+    "desc": "The Chouara leather tanneries in Fes el Bali."
+   }
+  ]
+ },
+ "s11qur-0": {
+  "q": "Qurutob",
+  "c": [
+   {
+    "f": "Kurutob_Tajikistan.JPG",
+    "w": 4928,
+    "h": 3264,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ibrahim Rustamov",
+    "desc": "Kurutob (Qurutob) one of the national meals in Tajikistan"
+   },
+   {
+    "f": "Tajik_qurutob_with_meat.png",
+    "w": 1408,
+    "h": 1117,
+    "lic": "CC0",
+    "art": "Zosya95",
+    "desc": "Tajik qurutob with meat"
+   },
+   {
+    "f": "Курутоб.jpg",
+    "w": 736,
+    "h": 920,
+    "lic": "CC0",
+    "art": "Muhammad 9009",
+    "desc": "Kurutob"
+   },
+   {
+    "f": "Kurutob_eating_with_hands.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 3.0",
+    "art": "Zlerman",
+    "desc": "Qurutob: eating the traditional way with one's hands"
+   },
+   {
+    "f": "Курутоб_с_мясом.jpg",
+    "w": 736,
+    "h": 981,
+    "lic": "CC0",
+    "art": "Muhammad 9009",
+    "desc": "Kurutob with meat"
+   },
+   {
+    "f": "Qurut_2.jpg",
+    "w": 3072,
+    "h": 4096,
+    "lic": "CC BY-SA 4.0",
+    "art": "Shavkat Kholov",
+    "desc": "A type of food product, the main ingredient of which is milk"
+   },
+   {
+    "f": "UrgutGus_(19)_Qurut.jpg",
+    "w": 3120,
+    "h": 4160,
+    "lic": "CC BY-SA 4.0",
+    "art": "Muxriddin Azimov",
+    "desc": "Takhtaqoracha pass, Urgut district. It is made from cow's and goat's milk"
+   },
+   {
+    "f": "Шакароб,_курутоб.jpg",
+    "w": 2268,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sammmsammm212",
+    "desc": "This photo has been taken in the country: Tajikistan"
+   },
+   {
+    "f": "Шакароб,_курутоб_с_острым_перцом.jpg",
+    "w": 2268,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sammmsammm212",
+    "desc": "This photo has been taken in the country: Tajikistan"
+   },
+   {
+    "f": "Qurutob_-_Nationalgericht_Tadschikistan.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Schokifaktor",
+    "desc": "Qurutob - Nationalgericht Tadschikistan"
+   }
+  ]
+ },
+ "s11qur-1": {
+  "q": "Pamir Highway",
+  "c": [
+   {
+    "f": "Pamir_Highway_Route.jpg",
+    "w": 1052,
+    "h": 1066,
+    "lic": "Public domain",
+    "art": "Derived from CIA map by Bantman at en.wikipedia, transferred to Commons by User:",
+    "desc": "Map showing the route of the Pamir Highway through Afghanistan, Uzbekistan, Tajikistan, and Kyrgyzstan."
+   },
+   {
+    "f": "Border_Pamir_highway_China.jpg",
+    "w": 5184,
+    "h": 3888,
+    "lic": "CC0",
+    "art": "Benoît Vicart",
+    "desc": "The Pamir Highway in Tadjikistan, with on the left the fence marking the border with China."
+   },
+   {
+    "f": "Pamir_Highway-1.jpg",
+    "w": 5184,
+    "h": 3888,
+    "lic": "CC0",
+    "art": "Benoît Vicart",
+    "desc": "The Pamir Highway close to Ak-Baital Pass (4 655m)"
+   },
+   {
+    "f": "Pamir_Highway_Truck_and_Panj.jpg",
+    "w": 3882,
+    "h": 2588,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kondephy",
+    "desc": "in between Qal'ai Khumb and Khorugh (view towards Khorugh)"
+   },
+   {
+    "f": "Border_Pamir_Highway.jpg",
+    "w": 5184,
+    "h": 3888,
+    "lic": "CC0",
+    "art": "Benoît Vicart",
+    "desc": "The chinese border fence, seen from the Pamir Highway (tadjikistan)"
+   },
+   {
+    "f": "Pamir_Highway_bei_Murghob.jpg",
+    "w": 4344,
+    "h": 3008,
+    "lic": "CC BY-SA 4.0",
+    "art": "Leon petrosyan",
+    "desc": "Pamir Highway near Murghob"
+   },
+   {
+    "f": "Pamir_highway_along_Obinhingou_river.jpg",
+    "w": 4300,
+    "h": 2978,
+    "lic": "CC BY-SA 4.0",
+    "art": "Leon petrosyan",
+    "desc": "Pamir highway along Obinhingou river"
+   },
+   {
+    "f": "Panj_Valley_Pamir.jpg",
+    "w": 4128,
+    "h": 2322,
+    "lic": "CC0",
+    "art": "Benoît Vicart",
+    "desc": "Panj valley and Pamir Highway seen from afghanese side"
+   },
+   {
+    "f": "Pamir_highway,_Wakhan_valley_01.jpg",
     "w": 3648,
     "h": 2736,
-    "lic": "CC BY-SA 3.0",
-    "art": "Moonsun1981",
-    "desc": "Pomegranate Festival is an annual cultural festival that is held in Goychay, Azerbaijan. Women are making lavash bread."
+    "lic": "CC BY-SA 4.0",
+    "art": "Papouten",
+    "desc": "Carretera M41, o carretera del Pamir, entre Murghab y Vrang (Вранг), en agosto del año 2015. El tramo estaba sin asfaltar y con una pendiente considerable."
    },
    {
-    "f": "Bazar_of_Tiflis_-_A_'lavash'_bakery_(de_Baye).JPG",
-    "w": 1006,
-    "h": 691,
-    "lic": "Public domain",
-    "art": "Joseph de Baye",
-    "desc": "Bazar of Tiflis - A 'lavash' bakery"
-   },
-   {
-    "f": "Stamps_of_Azerbaijan,_2019-1527-1532.jpg",
-    "w": 960,
-    "h": 926,
-    "lic": "Public domain",
-    "art": "Post of Azerbaijan / Azermarka",
-    "desc": "Novruz Celebration-2019 Date of issue:19 mart 2019 Catalog number: 1527-1532 Small sheet of 6 stamps Sheet size: 114x110 mm Stamp size: 28x40 mm Stamps included"
-   },
-   {
-    "f": "Azerbaijan-Pomegranate_Festival_woman_in_national_costumes_(e-citizen).jpg",
+    "f": "Pamir_highway,_Wakhan_valley_03.jpg",
     "w": 3648,
-    "h": 2291,
-    "lic": "CC BY-SA 3.0",
-    "art": "Moonsun1981",
-    "desc": "Pomegranate Festival is an annual cultural festival that is held in Goychay, Azerbaijan. Women are making lavash bread."
+    "h": 2736,
+    "lic": "CC BY-SA 4.0",
+    "art": "Papouten",
+    "desc": "Carretera M41, o carretera del Pamir, entre Murghab y Vrang (Вранг), en agosto del año 2015. El tramo estaba sin asfaltar y con una pendiente considerable."
    },
+   {
+    "f": "Pamir_highway,_Wakhan_valley_02.jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 4.0",
+    "art": "Papouten",
+    "desc": "Carretera M41, o carretera del Pamir, entre Murghab y Vrang (Вранг), en agosto del año 2015. El tramo estaba sin asfaltar y con una pendiente considerable."
+   },
+   {
+    "f": "Pic_Lénine.jpg",
+    "w": 5184,
+    "h": 3888,
+    "lic": "CC0",
+    "art": "Benoît Vicart",
+    "desc": "Lenin peak over the Pamir Highway, Kirghizistan"
+   }
+  ]
+ },
+ "s11tor-0": {
+  "q": "Betanzos",
+  "c": [
+   {
+    "f": "Betanzos,_Bolivia1.JPG",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 3.0",
+    "art": "Grullab",
+    "desc": "The \"feria de la papa\" (potato party) in Betanzos, Potosí, Bolivia on 20 of may 2007."
+   },
+   {
+    "f": "Globo_de_Betanzos,_aerostato_de_papel._Betanzos,_Galicia,_España.jpg",
+    "w": 4896,
+    "h": 3672,
+    "lic": "CC BY-SA 4.0",
+    "art": "CARLOS TEIXIDOR CADENAS",
+    "desc": "Inflado del globo junto al campanario de la iglesia de Santo Domingo, de Betanzos."
+   },
+   {
+    "f": "Betanzos_desde_el_puente_viejo,_o_Ponte_Vella._Galicia,_España.jpg",
+    "w": 4896,
+    "h": 3672,
+    "lic": "CC BY-SA 4.0",
+    "art": "CARLOS TEIXIDOR CADENAS",
+    "desc": "Por el puente viejo de Betanzos pasan los peregrinos que se dirigen a Santiago de Compostela. El camino inglés de Santiago continúa entrando a la ciudad por la "
+   },
+   {
+    "f": "Grupo_de_gaitas_en_las_fiestas_de_San_Roque._Ciudad_de_Betanzos._Galicia,_España.jpg",
+    "w": 4896,
+    "h": 3672,
+    "lic": "CC BY-SA 4.0",
+    "art": "CARLOS TEIXIDOR CADENAS",
+    "desc": "Fiestas patronales en honor a San Roque."
+   },
+   {
+    "f": "Río_Mandeo,_en_Betanzos._Provincia_de_La_Coruña._España.jpg",
+    "w": 4896,
+    "h": 3672,
+    "lic": "CC BY-SA 4.0",
+    "art": "CARLOS TEIXIDOR CADENAS",
+    "desc": "El río Mandeo junto al campo de Os Caneiros."
+   },
+   {
+    "f": "Iglesia_parroquial_de_Santa_María_del_Azogue,_en_la_ciudad_de_Betanzos._Galicia,_España.jpg",
+    "w": 4896,
+    "h": 3672,
+    "lic": "CC BY-SA 4.0",
+    "art": "CARLOS TEIXIDOR CADENAS",
+    "desc": "Estilo gótico, del siglo XIV. Iglesia Parroquial de Santa María de Azogue. Monumento Nacional y Bien de Interés Cultural."
+   },
+   {
+    "f": "Gaiteros_del_Concello_de_Betanzos._Ciudad_de_Betanzos,_Galicia,_España.jpg",
+    "w": 4896,
+    "h": 3672,
+    "lic": "CC BY-SA 4.0",
+    "art": "CARLOS TEIXIDOR CADENAS",
+    "desc": "Gaiteros del Concello de Betanzos. Fiestas de San Roque, 2019. Escuela de folclore. Grupo de gaitas."
+   },
+   {
+    "f": "Tortilla_de_patata_típica_de_Betanzos.jpg",
+    "w": 1960,
+    "h": 4032,
+    "lic": "CC0",
+    "art": "Bea.miau",
+    "desc": "Tortilla de patata al estilo de Betanzos: sin cebolla y muy poco cuajada pero con las patatas bien hechas. Se hace todos los años una fiesta en la localidad que"
+   },
+   {
+    "f": "Betanzos,_San_Francisco_01-01a.JPG",
+    "w": 4272,
+    "h": 2848,
+    "lic": "Public domain",
+    "art": "http://gl.wikipedia.org/w/index.php?title=User:Lameiro",
+    "desc": "Igrexa de San Francisco (Betanzos, A Coruña)."
+   },
+   {
+    "f": "Iglesia_parroquial_de_Santiago._Ciudad_de_Betanzos._Galicia,_España.jpg",
+    "w": 4896,
+    "h": 3672,
+    "lic": "CC BY-SA 4.0",
+    "art": "CARLOS TEIXIDOR CADENAS",
+    "desc": "Iglesia gótica del siglo XIV. Portada en estilo de transición entre el románico y el gótico."
+   },
+   {
+    "f": "La_Piedad,_Iglesia_de_San_Francisco_(Betanzos).jpg",
+    "w": 2953,
+    "h": 3936,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jl FilpoC",
+    "desc": "Pietá. Talla en piedra calcárea policromada, escuela flamenca (s. XV)"
+   },
+   {
+    "f": "Casa_Núñez_(en_el_centro)._Betanzos,_Galicia,_España.jpg",
+    "w": 4896,
+    "h": 3672,
+    "lic": "CC BY-SA 4.0",
+    "art": "CARLOS TEIXIDOR CADENAS",
+    "desc": "La Casa Núñez es sede de la Fundación Centro Internacional de la Estampa Contemporánea (CIEC), donde se realizan talleres de grabado, de diferentes técnicas (xi"
+   }
+  ]
+ },
+ "s11tor-1": {
+  "q": "Pintxos San Sebastián",
+  "c": [
+   {
+    "f": "Pintxos_en_Donostia.jpg",
+    "w": 4813,
+    "h": 3213,
+    "lic": "CC0",
+    "art": "Nicolas Vigier",
+    "desc": "Pintxos en Donostia"
+   },
+   {
+    "f": "Pintxos_de_Donostia.jpg",
+    "w": 1999,
+    "h": 1871,
+    "lic": "CC BY-SA 3.0",
+    "art": "Gordito1869",
+    "desc": "Pintxos de Donostia (San Sebastian, Spanien) Datum: 14.08.2007 Quelle: selbst erstelltes Privatfoto Urheber: Michael Pfeiffer"
+   },
+   {
+    "f": "Pintxos_Donostia_2014_9_7_modified.JPG",
+    "w": 2736,
+    "h": 2736,
+    "lic": "CC BY-SA 4.0",
+    "art": "Gordito1869",
+    "desc": "Típico bar de pintxos en Donostia-San Sebastián"
+   },
+   {
+    "f": "Typische_Altstadtbar_von_Donostia_San_Sebastian,_Spanien.jpg",
+    "w": 4272,
+    "h": 2856,
+    "lic": "CC BY-SA 4.0",
+    "art": "Gordito1869",
+    "desc": "Typical old town bar in Donostia San Sebastian, Spain"
+   },
+   {
+    "f": "Pintxos_en_Donostia_-_001.jpg",
+    "w": 4807,
+    "h": 3209,
+    "lic": "CC0",
+    "art": "Nicolas Vigier",
+    "desc": "Pintxos en Donostia"
+   },
+   {
+    "f": "Barra_de_pintxos_Donosti_03.JPG",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Basotxerri",
+    "desc": "Barra de pinchos en un bar de Donostia-San Sebastián, País Vasco, España"
+   },
+   {
+    "f": "Barra_de_pintxos_Donosti_04.JPG",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Basotxerri",
+    "desc": "Barra de pinchos en un bar de Donostia-San Sebastián, País Vasco, España"
+   },
+   {
+    "f": "Pintxos_Donostia_2014_6.JPG",
+    "w": 2736,
+    "h": 3648,
+    "lic": "CC BY 3.0",
+    "art": "Gordito1869",
+    "desc": "Typische Theke in einer Altstadtbar von Donostia - San Sebastian (im Hintergrund: traditioneller Ausschank von Sidra aus großer Höhe) Datum: 09.05.2014 Urheber:"
+   },
+   {
+    "f": "Barra_de_pintxos_Donosti_05.JPG",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Basotxerri",
+    "desc": "Barra de pinchos en un bar de Donostia-San Sebastián, País Vasco, España"
+   },
+   {
+    "f": "Pintxos_Donostia_2014_9_13.JPG",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 4.0",
+    "art": "Gordito1869",
+    "desc": "Typische Pintxosbar in Donostia - San Sebastian Datum: 05.05.2014 Urheber: M. Pfeiffer alias Gordito1869 Quelle: Privates Fotoarchiv des Urhebers"
+   },
+   {
+    "f": "Pintxos_Donostia_2014.JPG",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY 3.0",
+    "art": "Gordito1869",
+    "desc": "Pintxos in einer Altstadtbar (Bar Zeruko) von Donostia San Sebastian (span. Baskenland) Datum: 09.05.2014 Urheber: M. Pfeiffer alias Gordito1869 Quelle: Private"
+   },
+   {
+    "f": "Barra_de_pintxos_Donosti_02.JPG",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Basotxerri",
+    "desc": "Barra de pinchos en un bar de Donostia-San Sebastián, País Vasco, España"
+   }
+  ]
+ },
+ "s11whi-0": {
+  "q": "Galaxias maculatus",
+  "c": [
+   {
+    "f": "Galaxias_maculatus.jpg",
+    "w": 693,
+    "h": 572,
+    "lic": "CC BY-SA 3.0",
+    "art": "Lycaon.cl",
+    "desc": "Galaxias maculatus"
+   },
+   {
+    "f": "Galaxias_maculatus_345174159.jpg",
+    "w": 2048,
+    "h": 1153,
+    "lic": "CC BY 4.0",
+    "art": "Peter Hancock",
+    "desc": "Common Galaxias (Galaxias maculatus) in New Zealand"
+   },
+   {
+    "f": "Galaxias_maculatus_244002359.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY 4.0",
+    "art": "Katherin Solis-Lufí",
+    "desc": "Common Galaxias (Galaxias maculatus) in Chile"
+   },
+   {
+    "f": "Galaxias_maculatus_93227124.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY 4.0",
+    "art": "Mark Roper",
+    "desc": "Common Galaxias (Galaxias maculatus) in New Zealand"
+   },
+   {
+    "f": "Galaxias_maculatus_175954942.jpg",
+    "w": 2048,
+    "h": 1366,
+    "lic": "CC BY 4.0",
+    "art": "Shaun Lee",
+    "desc": "Common Galaxias (Galaxias maculatus) in New Zealand"
+   },
+   {
+    "f": "Galaxias_maculatus_164369042.jpg",
+    "w": 2048,
+    "h": 1365,
+    "lic": "CC BY 4.0",
+    "art": "Oscar Dove",
+    "desc": "Common Galaxias (Galaxias maculatus)"
+   },
+   {
+    "f": "Galaxias_maculatus_Map.jpg",
+    "w": 812,
+    "h": 607,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ubs6u!d-pongsakorn",
+    "desc": "Galaxias maculatus Map"
+   },
+   {
+    "f": "Galaxias_maculatus_MAP.jpg",
+    "w": 1060,
+    "h": 558,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ubs6u!d-pongsakorn",
+    "desc": "Galaxias maculatus MAP"
+   },
+   {
+    "f": "Branquia_de_pez_Galaxias_maculatus_vista_con_luz_polarizada.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Brandon Antonio Segura Torres &amp; Priscilla Vieto Bonilla",
+    "desc": "Gill of the fish Galaxias maculatus viewed under polarized light"
+   },
+   {
+    "f": "Inanga.jpg",
+    "w": 7346,
+    "h": 4900,
+    "lic": "CC BY-SA 4.0",
+    "art": "Shaun Lee",
+    "desc": "Photographed in Selwyn Bush, Auckland New Zealand"
+   },
+   {
+    "f": "Tunnel_Creek_Track_MRD_18.jpg",
+    "w": 3495,
+    "h": 2344,
+    "lic": "CC BY 4.0",
+    "art": "Mike Dickison",
+    "desc": "Īnanga (Galaxias maculatus) in Tunnel Creek. The Tunnel Creek Track runs just over 2 km from a car park at the end of a forestry road in Saltwater Forest, Westl"
+   },
+   {
+    "f": "Frank_Clarke_-_Galaxias_maculatus_(Inanga).jpg",
+    "w": 2709,
+    "h": 1735,
+    "lic": "Public domain",
+    "art": "Frank Edward Clarke",
+    "desc": "Night trout by Frasnk Clarke. Now described as Galaxias maculatus (Inanga)."
+   }
+  ]
+ },
+ "s11whi-1": {
+  "q": "Hokitika beach",
+  "c": [
+   {
+    "f": "Beach_in_Hokitika,_West_Coast,_New_Zealand.jpg",
+    "w": 5459,
+    "h": 3129,
+    "lic": "CC BY-SA 4.0",
+    "art": "Michal Klajban",
+    "desc": "Beach in Hokitika, West Coast, New Zealand"
+   },
+   {
+    "f": "Hokitika_Beach_MRD.jpg",
+    "w": 3971,
+    "h": 2940,
+    "lic": "CC BY 4.0",
+    "art": "Mike Dickison",
+    "desc": "Hokitika Beach, West Coast, New Zealand"
+   },
+   {
+    "f": "Hokitika_Beach_Armchair_MRD_WCWPAL_01.jpg",
+    "w": 768,
+    "h": 1024,
+    "lic": "CC BY 4.0",
+    "art": "Mike Dickison",
+    "desc": "Hokitika Beach Armchair, a 2005 concrete sculpture by Veronika Maser on the waterfront of Hokitika, New Zealand"
+   },
+   {
+    "f": "Hokitika_Beach_Sunset_MRD.jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC BY 4.0",
+    "art": "Mike Dickison",
+    "desc": "Sunset over the Tasman Sea at Hokitika Beach, Hokitika, New Zealand."
+   },
+   {
+    "f": "Hokitika_Beach_Storm_MRD_02.jpg",
+    "w": 4024,
+    "h": 3018,
+    "lic": "CC BY 4.0",
+    "art": "Mike Dickison",
+    "desc": "The seawall at Hokitika Beach with summer stormclouds gathering."
+   },
+   {
+    "f": "Hokitika_Beach_Stone_MRD.jpg",
+    "w": 768,
+    "h": 1024,
+    "lic": "CC BY 4.0",
+    "art": "Mike Dickison",
+    "desc": "Stone slab and driftwood sculpture on Hokitika Beach, West Coast, New Zealand"
+   },
+   {
+    "f": "Hokitika_Beach_Storm_MRD_01.jpg",
+    "w": 4019,
+    "h": 2681,
+    "lic": "CC BY 4.0",
+    "art": "Mike Dickison",
+    "desc": "The seawall at Hokitika Beach with summer stormclouds gathering."
+   },
+   {
+    "f": "Hokitika_Beach_Armchair_MRD_WCWPAL_02.jpg",
+    "w": 1034,
+    "h": 759,
+    "lic": "CC BY 4.0",
+    "art": "Mike Dickison",
+    "desc": "Hokitika Beach Armchair, a 2005 concrete sculpture by Veronika Maser on the waterfront of Hokitika, New Zealand"
+   },
+   {
+    "f": "Hokitika_Beach_Armchair_MRD_WCWPAL_06.jpg",
+    "w": 768,
+    "h": 1024,
+    "lic": "CC BY 4.0",
+    "art": "Mike Dickison",
+    "desc": "Hokitika Beach Armchair, a 2005 concrete sculpture by Veronika Maser on the waterfront of Hokitika, New Zealand"
+   },
+   {
+    "f": "Hokitika_Beach_Armchair_MRD_WCWPAL_05.jpg",
+    "w": 768,
+    "h": 1024,
+    "lic": "CC BY 4.0",
+    "art": "Mike Dickison",
+    "desc": "Hokitika Beach Armchair, a 2005 concrete sculpture by Veronika Maser on the waterfront of Hokitika, New Zealand"
+   },
+   {
+    "f": "Hokitika_Beach_Armchair_MRD_WCWPAL_07.jpg",
+    "w": 768,
+    "h": 1024,
+    "lic": "CC BY 4.0",
+    "art": "Mike Dickison",
+    "desc": "Hokitika Beach Armchair, a 2005 concrete sculpture by Veronika Maser on the waterfront of Hokitika, New Zealand"
+   },
+   {
+    "f": "Hokitika_Beach_Armchair_MRD_WCWPAL_04.jpg",
+    "w": 768,
+    "h": 1024,
+    "lic": "CC BY 4.0",
+    "art": "Mike Dickison",
+    "desc": "Hokitika Beach Armchair, a 2005 concrete sculpture by Veronika Maser on the waterfront of Hokitika, New Zealand"
+   }
+  ]
+ },
+ "s11ban-0": {
+  "q": "Silletero Medellín",
+  "c": [
+   {
+    "f": "Monumento_a_los_Silleteros_en_Santa_Elena_(Medellín).jpg",
+    "w": 2304,
+    "h": 3072,
+    "lic": "CC BY-SA 3.0",
+    "art": "Angel ortiz serrano",
+    "desc": "SANTA ELENA ANTIOQUIA"
+   },
+   {
+    "f": "Alumbrados_En_La_Playa-Papa_Noel_Silletero-Medellin(1).JPG",
+    "w": 1200,
+    "h": 1600,
+    "lic": "Public domain",
+    "art": "SajoR",
+    "desc": "Alumbrados Navideños en la Avenida La Playa 2006, Papá Noel entre la oriental y la playa, Medellín, Colombia,"
+   },
+   {
+    "f": "Cuando_pasa_un_silletero,_es_medellin_el_que_pasa.jpg",
+    "w": 5226,
+    "h": 3484,
+    "lic": "CC0",
+    "art": "Mariaalejandragallego",
+    "desc": "The flower fair in Medellin is a fundamental cultural element to maintain a close connection between the city and the countryside. starring the emblematic sille"
+   },
+   {
+    "f": "Alumbrados_En_La_Playa-Papa_Noel_Silletero-Medellin(2).JPG",
+    "w": 1200,
+    "h": 1600,
+    "lic": "Public domain",
+    "art": "SajoR",
+    "desc": "Alumbrados Navideños en la Avenida La Playa 2006, Papá Noel entre la oriental y la playa, Medellín, Colombia,"
+   },
+   {
+    "f": "Desfile_de_Silleteros2007-(40)Medellin.JPG",
+    "w": 2272,
+    "h": 1704,
+    "lic": "CC BY-SA 2.5",
+    "art": "SajoR",
+    "desc": "Desfile de Silleteros 2007, (silleta publicitaria) silletas expuestas después del desfile. Medellín, Colombia."
+   },
+   {
+    "f": "Desfile_de_Silleteros2007-(43)Medellin.JPG",
+    "w": 1704,
+    "h": 2272,
+    "lic": "CC BY-SA 2.5",
+    "art": "SajoR",
+    "desc": "Desfile de Silleteros 2007, silletas expuestas después del desfile. Medellín, Colombia."
+   },
+   {
+    "f": "Desfile_de_Silleteros2007-(28)Medellin.JPG",
+    "w": 1704,
+    "h": 2272,
+    "lic": "CC BY-SA 2.5",
+    "art": "SajoR",
+    "desc": "Desfile de Silleteros 2007, silletas expuestas después del desfile. Medellín, Colombia."
+   },
+   {
+    "f": "Desfile_de_Silleteros2007-(16)Medellin.JPG",
+    "w": 1704,
+    "h": 2272,
+    "lic": "CC BY-SA 2.5",
+    "art": "SajoR",
+    "desc": "Desfile de Silleteros 2007, silletas expuestas después del desfile. Medellín, Colombia."
+   },
+   {
+    "f": "Desfile_de_Silleteros2007-(45)Medellin.JPG",
+    "w": 1704,
+    "h": 2272,
+    "lic": "CC BY-SA 2.5",
+    "art": "SajoR",
+    "desc": "Desfile de Silleteros 2007, silletas expuestas después del desfile. Medellín, Colombia."
+   },
+   {
+    "f": "Desfile_de_Silleteros2007-(32)Medellin.JPG",
+    "w": 2272,
+    "h": 1704,
+    "lic": "CC BY-SA 2.5",
+    "art": "SajoR",
+    "desc": "Desfile de Silleteros 2007, silletas expuestas después del desfile. Medellín, Colombia."
+   },
+   {
+    "f": "Desfile_de_Silleteros2007-(30)Medellin.JPG",
+    "w": 1704,
+    "h": 2272,
+    "lic": "CC BY-SA 2.5",
+    "art": "SajoR",
+    "desc": "Desfile de Silleteros 2007 (una de las silletas ganadoras), silletas expuestas después del desfile. Medellín, Colombia."
+   },
+   {
+    "f": "Desfile_de_Silleteros2007-(2)Medellin.JPG",
+    "w": 1704,
+    "h": 2272,
+    "lic": "CC BY-SA 2.5",
+    "art": "SajoR",
+    "desc": "Desfile de Silleteros 2007, silletas expuestas después del desfile. Medellín, Colombia."
+   }
+  ]
+ },
+ "s11ban-1": {
+  "q": "Arriero Antioquia",
+  "c": [
+   {
+    "f": "Lipaugus_weberi_(Chestnut-capped_Piha)_-_Arriero_Antioqueño_(6929394022).jpg",
+    "w": 812,
+    "h": 572,
+    "lic": "CC BY-SA 2.0",
+    "art": "Andres Cuervo",
+    "desc": "This nice cloud forest cotinga was discovered in the mountains of Anorí, Colombia in March 1999 by a group Colombian biology students from Universidad de Antioq"
+   },
+   {
+    "f": "Foto_C_(136030343).jpeg",
+    "w": 1365,
+    "h": 2048,
+    "lic": "CC BY 3.0",
+    "art": "Jose Diez",
+    "desc": "500px provided description: Foto C [#city ,#mountains ,#street ,#travel ,#mountain ,#colombia ,#andes ,#old man ,#street photography ,#antioquia ,#paisa ,#arrie"
+   },
+   {
+    "f": "Bandeja_paisa_(5082434401).jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "CC BY 2.0",
+    "art": "Jorge Láscar from Australia",
+    "desc": "Bandeja paisa, (Spanish for \"Paisa Platter\") also known as bandeja de arriero, bandeja montañera, or bandeja antioqueña, is a typical fusion cuisine Colombian d"
+   }
+  ]
+ },
+ "s11dam-0": {
+  "q": "Swagman",
+  "c": [
+   {
+    "f": "Elderly_swagman.jpg",
+    "w": 1274,
+    "h": 1753,
+    "lic": "Public domain",
+    "art": "Unknown authorUnknown author",
+    "desc": "An elderly swagman."
+   },
+   {
+    "f": "Sundowner_postcard_1904.jpg",
+    "w": 964,
+    "h": 1502,
+    "lic": "Public domain",
+    "art": "Unknown authorUnknown author",
+    "desc": "Postcard reproduction of an Australian postcard, depicting an old itinerant worker with \"swag\" (bedroll) across his back and tucker bag in front. His trousers a"
+   },
+   {
+    "f": "Welsh_Swagman_drinking_fountain.jpg",
+    "w": 1944,
+    "h": 2592,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bjenks",
+    "desc": "The Welsh Swagman Drinking Fountain commemorates Joseph Jenkins, and marks the centenary of his departure to Wales after 25 years in central Victoria. It is als"
+   },
+   {
+    "f": "Welsh_Swagman_plaque_at_Maldon_Station.jpg",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bjenks",
+    "desc": "The Welsh Swagman Drinking Fountain commemorates Joseph Jenkins, and marks the centenary of his departure to Wales after 25 years in central Victoria. It is als"
+   },
+   {
+    "f": "Swagman_float.jpg",
+    "w": 1024,
+    "h": 705,
+    "lic": "CC BY 2.0",
+    "art": "Emily",
+    "desc": "Swagman float at the Adelaide Christmas Pageant."
+   },
+   {
+    "f": "A_Swagman_(2715952698).jpg",
+    "w": 600,
+    "h": 765,
+    "lic": "CC BY 2.0",
+    "art": "Photographic Collection from Australia",
+    "desc": "A Sundowner, Riverina District Dated: by 11/05/1908 Digital ID: 14086_a005_a005SZ847000022r Rights: www.records.nsw.gov.au/about-us/rights-and-permissions We'd "
+   },
+   {
+    "f": "Portrait_of_a_Swagman_(Lindt,_1887).jpg",
+    "w": 3664,
+    "h": 5000,
+    "lic": "Public domain",
+    "art": "John William Lindt",
+    "desc": "Studio portrait depicting a swagman"
+   },
+   {
+    "f": "Swagman.jpg",
+    "w": 2567,
+    "h": 1896,
+    "lic": "CC0",
+    "art": "Ralph Snowball",
+    "desc": "Swagman seated, n.d."
+   },
+   {
+    "f": "Linton_Swagman_Statue.JPG",
+    "w": 3592,
+    "h": 2488,
+    "lic": "CC BY-SA 3.0",
+    "art": "Mattinbgn",
+    "desc": "A statue of a swagman in front of the former en:Shire of Grenville offices at en:Linton, Victoria"
+   },
+   {
+    "f": "Samford_Australia_Day_Swagman-2_(12145615064).jpg",
+    "w": 2160,
+    "h": 1460,
+    "lic": "CC BY-SA 2.0",
+    "art": "Sheba_Also 43,000 photos",
+    "desc": "Samford Australia Day Swagman"
+   },
+   {
+    "f": "Winton's_Jolly_Swagman_statue_in_August_1972.jpg",
+    "w": 1572,
+    "h": 1050,
+    "lic": "CC BY 2.0",
+    "art": "kenhodge13",
+    "desc": "Winton's Jolly Swagman statue in August 1972."
+   },
+   {
+    "f": "Child_dressed_in_swagman_costume(GN04009).jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC0",
+    "art": "State Government Photographer",
+    "desc": ""
+   }
+  ]
+ },
+ "s11dam-1": {
+  "q": "Bush camp fire Australia",
+  "c": [
+   {
+    "f": "Group_of_people,_seated_-_NMA-11960.jpg",
+    "w": 1268,
+    "h": 958,
+    "lic": "Public domain",
+    "art": "Herbert Basedow",
+    "desc": "Basedow photographed this group of people at Mount Currie, to the north-west of the Olgas (Kuta Tjuta), in 1926. On this trip Basedow's party were travelling by"
+   },
+   {
+    "f": "Attack_on_Store_Dray_(BM_2016,2036.2).jpg",
+    "w": 1000,
+    "h": 815,
+    "lic": "Public domain",
+    "art": "After: Samuel Thomas Gill Printed by: Hamel &amp; Ferguson",
+    "desc": "Aboriginal men in bush preparing to attack two European men camped nearby. Aboriginal men are holding spears and clubs. European men are beside a fire with a bi"
+   },
+   {
+    "f": "Portrait_of_Mrs._Christina_Patterson_Robinson,_J.P.jpg",
+    "w": 4630,
+    "h": 6000,
+    "lic": "Public domain",
+    "art": "Poulsen Studios",
+    "desc": "Activities: President of the King George V. Memorial Home Committee, President of the Christmas Tree Committee for Incapacitated and Wounded Sailors' and Soldie"
+   },
+   {
+    "f": "Come_with_me_to_Uluru_Kata_Tjuta_National_Park.png",
+    "w": 1066,
+    "h": 1066,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sparklelarkle",
+    "desc": "For my 50th birthday and my youngest daughters 21st birthday i wanted to do something uniquely Australian. Together we went on a 10 day swag trip to uluru. Slee"
+   },
+   {
+    "f": "Archer_camping_area_in_Mount_Mee_forest,_D'Aguilar_National_Park_(9321439004).jpg",
+    "w": 1200,
+    "h": 800,
+    "lic": "CC BY-SA 2.0",
+    "art": "Tatters ✾ from Brisbane, Australia",
+    "desc": "Natural bush setting near Neurum creek. Open fires are allowed in the fireplaces (normally fire is not allowed in National parks in Queensland), and you have to"
+   }
+  ]
+ },
+ "s11man-0": {
+  "q": "Manakish",
+  "c": [
+   {
+    "f": "Israeli_zaatar_manakeesh.jpg",
+    "w": 2816,
+    "h": 1926,
+    "lic": "CC BY-SA 3.0",
+    "art": "Nsaum75",
+    "desc": "Manakeesh prepared with za'atar from a Palestinian bakery."
+   },
+   {
+    "f": "Manaqish.jpg",
+    "w": 978,
+    "h": 720,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mervat Salman",
+    "desc": "Thyme manaqish"
+   },
+   {
+    "f": "Za'atar_with_labneh_manakish_at_Agasi,_Lajpat_Nagar,_Delhi_(2025-08-13).jpg",
+    "w": 4096,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Contrapunctus-1",
+    "desc": "A Lebanese pizza-like dish with labneh (strained yogurt) instead of cheese, generously sprinkled with a green za'atar spice blend and served on a wooden plate."
+   },
+   {
+    "f": "Manakish_Za'atar.jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 2.0",
+    "art": "myahya",
+    "desc": "Mankish or Manaeesh (Arabic: مناقيش; sometimes called معجنات, ma-ujna'at, \"pastry\")"
+   },
+   {
+    "f": "Za'atar_with_cheese_manakish_at_Agasi,_Lajpat_Nagar,_Delhi_(2025-10-04).jpg",
+    "w": 4096,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Contrapunctus-1",
+    "desc": "A Lebanese pizza-like dish with cheese and a generous sprinkling of za'atar spice blend, served on a wooden plate."
+   },
+   {
+    "f": "Zaatar_Mankousheh.jpg",
+    "w": 2953,
+    "h": 1969,
+    "lic": "CC BY-SA 4.0",
+    "art": "Elie.ghob",
+    "desc": "Mankousheh"
+   },
+   {
+    "f": "Manakish_@_Marina_Café_@_Evening_@_Abu_Dhabi_(16042146541).jpg",
+    "w": 3968,
+    "h": 2976,
+    "lic": "CC BY 2.0",
+    "art": "Guilhem Vellut from Annecy, France",
+    "desc": "Abu Dhabi, UAE."
+   },
+   {
+    "f": "Za'atar_bread.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 2.0",
+    "art": "",
+    "desc": ""
+   },
+   {
+    "f": "Meat_pizza.jpg",
+    "w": 2048,
+    "h": 1371,
+    "lic": "CC BY-SA 2.0",
+    "art": "Alpha from Melbourne, Australia",
+    "desc": "Craving a good Lebanese lahmacun, also known as a Lebanese pizza or Manakish, we head to A1 Bakery, home of good Lebanese bread. A-1 Bakery (03) 9386 0440 643-6"
+   },
+   {
+    "f": "Savoury_pies,_Chez_le_Libanais,_75006_Paris,_March_2009_001.jpg",
+    "w": 4288,
+    "h": 2412,
+    "lic": "CC BY 2.0",
+    "art": "Serge Melki from Indianapolis, USA",
+    "desc": "Chez le Libanais, 35 Rue Saint-André des Arts, 75006 Paris, France."
+   },
+   {
+    "f": "Zaatar_pizza_and_Cheese_pie.jpg",
+    "w": 2048,
+    "h": 1371,
+    "lic": "CC BY-SA 2.0",
+    "art": "Alpha from Melbourne, Australia",
+    "desc": "Lebanese bread."
+   },
+   {
+    "f": "Manakeesh_at_the_Folklife_Festival.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ser Amantio di Nicolao",
+    "desc": "Smithsonian Folklife Festival - taken on July 3, 2022"
+   }
+  ]
+ },
+ "s11man-1": {
+  "q": "Lebanese bakery",
+  "c": [
+   {
+    "f": "Zeit_^_Zaatar_Lebanese_Bakery,_Uxbridge_Road_-_geograph.org.uk_-_7883784.jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 2.0",
+    "art": "David Hawgood",
+    "desc": "Zeit &amp; Zaatar Lebanese Bakery, Uxbridge Road"
+   },
+   {
+    "f": "Australian_Army_21st_Field_Bakery,_Auger_Barracks_(originally_built_in_1931_by_Vichy_French),_Tripoli,_Lebanon_(20302383601).jpg",
+    "w": 2394,
+    "h": 1497,
+    "lic": "CC BY 2.0",
+    "art": "aussiejeff from Wodonga, VIC, Australia",
+    "desc": "Taken in Nov 1942 by Dvr Tom Beazley"
+   },
+   {
+    "f": "Australian_Army_21st_Field_Bakery,_Auger_Barracks_(originally_built_in_1931_by_Vichy_French),_Tripoli,_Lebanon_(20270175036).jpg",
+    "w": 2095,
+    "h": 1326,
+    "lic": "CC BY 2.0",
+    "art": "aussiejeff from Wodonga, VIC, Australia",
+    "desc": "Taken in Nov 1942 by Dvr Tom Beazley"
+   },
+   {
+    "f": "Kunafi_-_close-up_-_Oasis_Bakery_AUD4.jpg",
+    "w": 2048,
+    "h": 1371,
+    "lic": "CC BY-SA 2.0",
+    "art": "avlxyz",
+    "desc": "Kunafi - wikipedia A layer of thick, rich, custardy cheese that was sandwiched between \"wire kadayif\" pastry, like thin vermicelli. The filling was nice, but th"
+   },
+   {
+    "f": "Lebanon_patisserie,_Paris_23_May_2014.jpg",
+    "w": 4668,
+    "h": 3092,
+    "lic": "CC BY 2.0",
+    "art": "David McSpadden from Daly City, United States",
+    "desc": "Lebanon patisserie, 58 Avenue Daumesnil, Paris."
+   },
+   {
+    "f": "Harissa_Slice_AUD1.50,_Aniseed_Sesame_Cookie_AUD1,_Cheese_and_Jam_Cigar_AUD4_-_Oasis_Bakery_(4823411848).jpg",
+    "w": 2048,
+    "h": 1371,
+    "lic": "CC BY-SA 2.0",
+    "art": "Alpha from Melbourne, Australia",
+    "desc": "Licorice used to be th eonly thing I wouldn't eat, but these Aniseed and Sesame Cookies might change that! I've had Italian cookies flavoured with aniseed and f"
+   },
+   {
+    "f": "Droubi’s.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "EvanCarroll",
+    "desc": "Droubi’s (restaurant in Houston, Texas, USA)"
+   },
+   {
+    "f": "Droubi’s_(34141).jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "EvanCarroll",
+    "desc": "Droubi’s (restaurant in Houston, Texas, USA)"
+   },
+   {
+    "f": "Droubi’s_(32184).jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "EvanCarroll",
+    "desc": "Droubi’s (restaurant in Houston, Texas, USA)"
+   },
+   {
+    "f": "Meat_pizza.jpg",
+    "w": 2048,
+    "h": 1371,
+    "lic": "CC BY-SA 2.0",
+    "art": "Alpha from Melbourne, Australia",
+    "desc": "Craving a good Lebanese lahmacun, also known as a Lebanese pizza or Manakish, we head to A1 Bakery, home of good Lebanese bread. A-1 Bakery (03) 9386 0440 643-6"
+   },
+   {
+    "f": "Ibrik_(dzsezve)_and_pot.jpg",
+    "w": 2048,
+    "h": 1371,
+    "lic": "CC BY-SA 2.0",
+    "art": "Alpha",
+    "desc": "&lt;a href=\"http://en.wikipedia.org/wiki/Arabic_coffee\" rel=\"nofollow\"&gt;Lebanese Coffee - wikipedia&lt;/a&gt; Strong coffee, medium sweet. Julia remarked that"
+   },
+   {
+    "f": "Zaatar_pizza_and_Cheese_pie.jpg",
+    "w": 2048,
+    "h": 1371,
+    "lic": "CC BY-SA 2.0",
+    "art": "Alpha from Melbourne, Australia",
+    "desc": "Lebanese bread."
+   }
+  ]
+ },
+ "s11qut-0": {
+  "q": "Qutab",
+  "c": [
+   {
+    "f": "Qutab_pişəndən_sonra.jpg",
+    "w": 3264,
+    "h": 1836,
+    "lic": "CC BY-SA 4.0",
+    "art": "Abutalub",
+    "desc": "Qutab pişəndən sonra"
+   },
+   {
+    "f": "Dargah_of_Hazrat_Qutab_ud_Din_Bakhtiyar_Kaki.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Zuck28",
+    "desc": "Annual urs celebration at the Dargah"
+   },
+   {
+    "f": "Azerbaijani_national_dish_Qutab_with_herbs.jpg",
+    "w": 1832,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "Interfase",
+    "desc": "Azerbaijani national dish Qutab with herbs."
+   },
+   {
+    "f": "Azerbaijani_national_dish_Qutab_with_meat.jpg",
+    "w": 3264,
+    "h": 1832,
+    "lic": "CC BY-SA 4.0",
+    "art": "Interfase",
+    "desc": "Azerbaijani national dish Qutab with meat."
+   },
+   {
+    "f": "Qutab_illustration.png",
+    "w": 1920,
+    "h": 1920,
+    "lic": "CC0",
+    "art": "Lapahafffe",
+    "desc": "Illustration of a Qutab, an Azerbaijani pastry."
+   },
+   {
+    "f": "Qutab_Minar_in_Delhi.jpg",
+    "w": 2776,
+    "h": 1824,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jan Kranendonk (https://www.jankranendonk.nl)",
+    "desc": "Qutab Minar in Delhi"
+   },
+   {
+    "f": "Azerbaijani_national_dish_Qutab.jpg",
+    "w": 3264,
+    "h": 1832,
+    "lic": "CC BY-SA 4.0",
+    "art": "Interfase",
+    "desc": "Azerbaijani national dish Qutab with meat."
+   },
+   {
+    "f": "Qutub_Minar_or_Qutb_Minar_or_Qutab_Minar_1.jpg",
+    "w": 2970,
+    "h": 3960,
+    "lic": "CC BY-SA 4.0",
+    "art": "Virusism",
+    "desc": "Qutab Minar is a rising, 73-meter-high victory tower constructed in 1193 by Qutab-ud-din Aibak soon after the destruction of Delhi's last Hindu dynasty. The tow"
+   },
+   {
+    "f": "Qutub_Minar_or_Qutb_Minar_or_Qutab_Minar_7.jpg",
+    "w": 4160,
+    "h": 3120,
+    "lic": "CC BY-SA 4.0",
+    "art": "Virusism",
+    "desc": "Qutab Minar is a rising, 73-meter-high victory tower constructed in 1193 by Qutab-ud-din Aibak soon after the destruction of Delhi's last Hindu dynasty. The tow"
+   },
+   {
+    "f": "Qutub_Minar_or_Qutb_Minar_or_Qutab_Minar_5.jpg",
+    "w": 2980,
+    "h": 3974,
+    "lic": "CC BY-SA 4.0",
+    "art": "Virusism",
+    "desc": "Qutab Minar is a rising, 73-meter-high victory tower constructed in 1193 by Qutab-ud-din Aibak soon after the destruction of Delhi's last Hindu dynasty. The tow"
+   },
+   {
+    "f": "Qutub_Minar_or_Qutb_Minar_or_Qutab_Minar_3.jpg",
+    "w": 1920,
+    "h": 1080,
+    "lic": "CC BY-SA 4.0",
+    "art": "Virusism",
+    "desc": "Qutab Minar is a rising, 73-meter-high victory tower constructed in 1193 by Qutab-ud-din Aibak soon after the destruction of Delhi's last Hindu dynasty. The tow"
+   },
+   {
+    "f": "Qutub_Minar_or_Qutb_Minar_or_Qutab_Minar_4.jpg",
+    "w": 2976,
+    "h": 3967,
+    "lic": "CC BY-SA 4.0",
+    "art": "Virusism",
+    "desc": "Qutab Minar is a rising, 73-meter-high victory tower constructed in 1193 by Qutab-ud-din Aibak soon after the destruction of Delhi's last Hindu dynasty. The tow"
+   }
+  ]
+ },
+ "s11qut-1": {
+  "q": "Saj bread Azerbaijan",
+  "c": [
    {
     "f": "Azərbaycan_Lavaşı.jpg",
     "w": 5320,
@@ -446,349 +1696,6 @@
     "lic": "CC BY-SA 4.0",
     "art": "ElxanQəniyev",
     "desc": "Azərbaycan mətbəxinə xas lavaş"
-   },
-   {
-    "f": "Ladies_who_bake_pita_bread.jpg",
-    "w": 3000,
-    "h": 2012,
-    "lic": "CC BY-SA 4.0",
-    "art": "G.Fargana",
-    "desc": "Tarekama Wednesday Folklore Festival. Agsu, Azerbaijan"
-   },
-   {
-    "f": "Azerbaijani_lyulya_kebab.jpg",
-    "w": 1682,
-    "h": 2314,
-    "lic": "CC BY-SA 4.0",
-    "art": "Rt788",
-    "desc": "Lyulya kebab served in lavash, and with fried tomatoes, pomegranate grains, onion and lemon pieces."
-   },
-   {
-    "f": "Lavash.jpg",
-    "w": 1024,
-    "h": 683,
-    "lic": "CC BY-SA 3.0",
-    "art": "Gaeser",
-    "desc": "Lavash (Persian: لواش, Armenian: լավաշ, Georgian: ლავაში, Azerbaijanian: lavaş, from Turkish: lavaş; also known as lahvash or cracker bread) a soft, thin flatbr"
-   }
-  ]
- },
- "shahplov-5": {
-  "q": "Sheki Khan Palace",
-  "c": []
- },
- "cioppino-0": {
-  "q": "Cioppino",
-  "c": [
-   {
-    "f": "Cioppino.jpg",
-    "w": 800,
-    "h": 600,
-    "lic": "CC BY-SA 2.0",
-    "art": "Kelly Sue DeConnick",
-    "desc": "Cioppino"
-   },
-   {
-    "f": "Cioppino_from_Della_Terra_(Los_Angeles),_July_2022_(1).jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC0",
-    "art": "Benoît Prieur",
-    "desc": "Cioppino from Della Terra (Los Angeles), July 2022"
-   },
-   {
-    "f": "Cioppino_from_Della_Terra_(Los_Angeles),_July_2022_(2).jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC0",
-    "art": "Benoît Prieur",
-    "desc": "Cioppino from Della Terra (Los Angeles), July 2022"
-   },
-   {
-    "f": "Cioppino_from_Della_Terra_(Los_Angeles),_July_2022_(3).jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC0",
-    "art": "Benoît Prieur",
-    "desc": "Cioppino from Della Terra (Los Angeles), July 2022"
-   },
-   {
-    "f": "Cioppino_à_l'italienne.jpg",
-    "w": 800,
-    "h": 600,
-    "lic": "CC BY 2.0",
-    "art": "mari",
-    "desc": "Cioppino à l'italienne"
-   },
-   {
-    "f": "SF_Cioppino_03of9_(8735186267).jpg",
-    "w": 1024,
-    "h": 672,
-    "lic": "CC BY 2.0",
-    "art": "Breville USA",
-    "desc": "SF_Cioppino_03of9"
-   },
-   {
-    "f": "SF_Cioppino_08of9_(8736304814).jpg",
-    "w": 1024,
-    "h": 683,
-    "lic": "CC BY 2.0",
-    "art": "Breville USA",
-    "desc": "SF_Cioppino_08of9"
-   },
-   {
-    "f": "SF_Cioppino_09of9_(8735185963).jpg",
-    "w": 1024,
-    "h": 639,
-    "lic": "CC BY 2.0",
-    "art": "Breville USA",
-    "desc": "SF_Cioppino_09of9"
-   },
-   {
-    "f": "SF_Cioppino_01of9_(8736305170).jpg",
-    "w": 1024,
-    "h": 717,
-    "lic": "CC BY 2.0",
-    "art": "Breville USA",
-    "desc": "SF_Cioppino_01of9"
-   },
-   {
-    "f": "SF_Cioppino_05of9_(8736304920).jpg",
-    "w": 777,
-    "h": 1024,
-    "lic": "CC BY 2.0",
-    "art": "Breville USA",
-    "desc": "SF_Cioppino_05of9"
-   },
-   {
-    "f": "SF_Cioppino_02of9_(8735186331).jpg",
-    "w": 1024,
-    "h": 658,
-    "lic": "CC BY 2.0",
-    "art": "Breville USA",
-    "desc": "SF_Cioppino_02of9"
-   },
-   {
-    "f": "SF_Cioppino_06of9_(8735186079).jpg",
-    "w": 1024,
-    "h": 694,
-    "lic": "CC BY 2.0",
-    "art": "Breville USA",
-    "desc": "SF_Cioppino_06of9"
-   }
-  ]
- },
- "cioppino-1": {
-  "q": "Fisherman's Wharf San Francisco",
-  "c": []
- },
- "cioppino-2": {
-  "q": "Dungeness crab",
-  "c": [
-   {
-    "f": "Dungeness_crab_face_closeup.jpg",
-    "w": 4200,
-    "h": 2874,
-    "lic": "CC BY 2.0",
-    "art": "Kevin Cole from Pacific Coast, USA (en:User:Kevinlcole)",
-    "desc": "Portrait of a Dungeness crab (Cancer magister). 40D with 100-400L+25mm extension tube."
-   },
-   {
-    "f": "DungenessCrab.jpg",
-    "w": 3000,
-    "h": 1994,
-    "lic": "Public domain",
-    "art": "Dan Boone",
-    "desc": "a dungeness crab"
-   },
-   {
-    "f": "Dungeness_crab_on_Christmas_Eve_-_2022_-_Sarah_Stierch.jpg",
-    "w": 1200,
-    "h": 1600,
-    "lic": "CC BY 4.0",
-    "art": "Missvain",
-    "desc": "Dungeness crab from Washington state at a Christmas Eve dinner in Sonoma, California."
-   },
-   {
-    "f": "Dungeness_crab.jpg",
-    "w": 2268,
-    "h": 3024,
-    "lic": "CC BY 4.0",
-    "art": "צבוע לבנה",
-    "desc": "Dungeness crab in tank at restaurant"
-   },
-   {
-    "f": "Dungeness_Crab_47.jpg",
-    "w": 2288,
-    "h": 1712,
-    "lic": "CC BY-SA 4.0",
-    "art": "Gillfoto",
-    "desc": "Dungeness crab by Handtrollers Beach - Southeast Alaska."
-   },
-   {
-    "f": "Spud_Point_Crab_Company_-_February_2024_-_Sarah_Stierch_01.jpg",
-    "w": 3024,
-    "h": 3024,
-    "lic": "CC BY 4.0",
-    "art": "Missvain",
-    "desc": "Dungeness crab cocktail at Spud Point Crab Company"
-   },
-   {
-    "f": "Dungeness_crab._San_Mateo_County,_CA._2024-08-25.jpg",
-    "w": 5472,
-    "h": 3648,
-    "lic": "CC BY-SA 4.0",
-    "art": "Lukehewitt",
-    "desc": "Dungeness crab in the sand"
-   },
-   {
-    "f": "Dungeness_Crab_-_Flickr_-_brewbooks.jpg",
-    "w": 4608,
-    "h": 3007,
-    "lic": "CC BY-SA 2.0",
-    "art": "brewbooks from near Seattle, USA",
-    "desc": "Dungeness Crab Cancer magister Moving through Eelgrass Seen at intertidal zone of Golden Gardens Park, Seattle Washington during -3.6 foot low tide sea20160606 "
-   },
-   {
-    "f": "Ocean_Shores_WA-_dungeness_crab_die_off.jpg",
-    "w": 4096,
-    "h": 3072,
-    "lic": "CC BY 4.0",
-    "art": "Thayne Tuason",
-    "desc": "Ocean Shores WA- dungeness crab die off. Some people might contend they were just \"molting\", but these crabs looked mostly dead to me and not just a bunch of em"
-   },
-   {
-    "f": "Dungeness_crab._San_Mateo_County._2024-08-27.jpg",
-    "w": 5472,
-    "h": 3648,
-    "lic": "CC BY-SA 4.0",
-    "art": "Lukehewitt",
-    "desc": "Dungeness crab on the sand"
-   },
-   {
-    "f": "Dungeness_crab._San_Mateo_County._2024-08-25.jpg",
-    "w": 5472,
-    "h": 3648,
-    "lic": "CC BY-SA 4.0",
-    "art": "Lukehewitt",
-    "desc": "Dungeness crab on the sand"
-   },
-   {
-    "f": "Dungeness_crab._San_Mateo_County._2024-08-26.jpg",
-    "w": 5472,
-    "h": 3648,
-    "lic": "CC BY-SA 4.0",
-    "art": "Lukehewitt",
-    "desc": "Dungeness crab on the sand"
-   }
-  ]
- },
- "cioppino-3": {
-  "q": "North Beach San Francisco",
-  "c": []
- },
- "cioppino-4": {
-  "q": "Sourdough bread San Francisco",
-  "c": []
- },
- "cioppino-5": {
-  "q": "1906 San Francisco earthquake",
-  "c": [
-   {
-    "f": "Sanfranciscoearthquake1906.jpg",
-    "w": 1408,
-    "h": 1090,
-    "lic": "Public domain",
-    "art": "",
-    "desc": "San Francisco, California, United States. Smoldering after the 1906 earthquake, called the Friscoquake. Taken from the tower of the Union Ferry Building. Market"
-   },
-   {
-    "f": "Post-and-Grant-Avenue-Look.jpg",
-    "w": 2367,
-    "h": 1500,
-    "lic": "Public domain",
-    "art": "Chadwick, H. D",
-    "desc": "San Francisco Earthquake of 1906: Ruins in vicinity of Post and Grant Avenue. Looking northeast."
-   },
-   {
-    "f": "San_Francisco_in_ruin_edit2.jpg",
-    "w": 7000,
-    "h": 2748,
-    "lic": "Public domain",
-    "art": "George R. Lawrence (1869-1938), George R. Lawrence Co.",
-    "desc": "San Francisco lies in ruins on May 28, 1906, about six weeks after the 1906 San Francisco earthquake and fire. It was taken from a camera suspended on a kite, p"
-   },
-   {
-    "f": "San_Francisco_City_Hall_1906-04-20.jpg",
-    "w": 1400,
-    "h": 1000,
-    "lic": "Public domain",
-    "art": "Walter Curran Mendenhall",
-    "desc": "San Francisco City Hall ruins on April 20, 1906 — after the April 18 1906 San Francisco Earthquake, California."
-   },
-   {
-    "f": "Sfearthquake3b.jpg",
-    "w": 2269,
-    "h": 1693,
-    "lic": "Public domain",
-    "art": "Original Photographer: Chadwick, H. D. (US Gov War Department. Office of the Chi",
-    "desc": "San Francisco Mission District burning in the aftermath of the San Francisco Earthquake of 1906."
-   },
-   {
-    "f": "Mussel_Rock_landslide_due_to_1906_San_Francisco_Earthquake.jpg",
-    "w": 4408,
-    "h": 2462,
-    "lic": "Public domain",
-    "art": "US Geological Survey",
-    "desc": "Landslide on steep hillside near Mussel Rock due to the 1906 San Francisco earthquake. This photograph was taken by the US Geological Survey in 1906, and it was"
-   },
-   {
-    "f": "19060419_San_Francisco_Earthquake_-_The_New_York_Times.jpg",
-    "w": 2500,
-    "h": 1025,
-    "lic": "Public domain",
-    "art": "The New York Times (U.S., 1906)",
-    "desc": "Newspaper headline (The New York Times, April 19, 1906) describing the 1906 San Francisco earthquake"
-   },
-   {
-    "f": "Rockfalls_between_San_Francisco_and_Mussel_Rock_after_1906_earthquake.jpg",
-    "w": 4363,
-    "h": 2723,
-    "lic": "Public domain",
-    "art": "US Geological Survey",
-    "desc": "Rockfalls along coastal bluffs between Ocean Avenue, San Francisco, and Mussel Rock caused by the 1906 San Francisco earthquake. This photograph was taken by th"
-   },
-   {
-    "f": "San_Francisco_1906_earthquake_shacks_Presidio.jpg",
-    "w": 3847,
-    "h": 2885,
-    "lic": "CC BY 4.0",
-    "art": "Elena.laps",
-    "desc": "Preserved 1906 earthquake shacks located in The Presidio in San Francisco, behind the Old Post Hospital. These shacks provided housing to San Francisco resident"
-   },
-   {
-    "f": "Chinatown_after_San_Francisco_Earthquake_1906.jpg",
-    "w": 1778,
-    "h": 1324,
-    "lic": "Public domain",
-    "art": "Edith Irvine",
-    "desc": "There are bed frames and some columns of bricks standing on the left and right of the photograph amidst debris and rubble from crumbled homes. There is a large,"
-   },
-   {
-    "f": "Surviving_San_Francisco_earthquake_shack_on_Bocana_street.jpg",
-    "w": 2467,
-    "h": 3289,
-    "lic": "CC BY 4.0",
-    "art": "Elena.laps",
-    "desc": "One of a number of surviving earthquake shacks from the San Francisco 1906 earthquake and fire located in the Bernal Heights neighborhood. Shacks provided relie"
-   },
-   {
-    "f": "Surviving_San_Francisco_earthquake_shack_on_Moultrie_Street.jpg",
-    "w": 2675,
-    "h": 3567,
-    "lic": "CC BY 4.0",
-    "art": "Elena.laps",
-    "desc": "One of a number of surviving earthquake shacks from the San Francisco 1906 earthquake and fire located in the Bernal Heights neighborhood. Shacks provided relie"
    }
   ]
  }
