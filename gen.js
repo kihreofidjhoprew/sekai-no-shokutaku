@@ -399,8 +399,9 @@ s=s.replace('</head>',()=>'<style>'+fs.readFileSync(path.join(__dirname,'bright.
 require('./sidepages.inc.js')({D,REG,fs,path,OUT});
 const XM_IDS=require('./xmas.inc.js')({D,FLG,SITE,BASE,abs,esc,jsonld,flagH,fs,path,OUT});
 const NY_IDS=require('./newyear.inc.js')({D,FLG,SITE,BASE,abs,esc,jsonld,flagH,fs,path,OUT});
+const SL_IDS=require('./slavery.inc.js')({D,FLG,SITE,BASE,abs,esc,jsonld,flagH,fs,path,OUT});
 const ART=require('./articles.inc.js')({D,SITE,BASE,abs,esc,jsonld,fs,path,OUT});
-require('./features.inc.js')({D,SITE,BASE,abs,esc,jsonld,fs,path,OUT,XM_IDS,NY_IDS,GLN:GL.length,ART});
+require('./features.inc.js')({D,SITE,BASE,abs,esc,jsonld,fs,path,OUT,XM_IDS,NY_IDS,SL_IDS,GLN:GL.length,ART});
 s=s.replace(/href="#list">料理一覧</g,'href="list.html">料理一覧<');
 {
 // 料理一覧だけのページ(list.html)
@@ -415,7 +416,7 @@ fs.writeFileSync(path.join(OUT,'list.html'),L);
 fs.writeFileSync(path.join(OUT,'index.html'),s);
 
 if(BASE){
-  const urls=['','list.html','features.html','christmas.html','newyear.html','glossary.html','credits.html',...ART.map(a=>a.file),...D.map(d=>`dishes/${d.id}.html`)];
+  const urls=['','list.html','features.html','christmas.html','slavery.html','newyear.html','glossary.html','credits.html',...ART.map(a=>a.file),...D.map(d=>`dishes/${d.id}.html`)];
   fs.writeFileSync(path.join(OUT,'sitemap.xml'),`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u=>{const dd=D.find(x=>u==='dishes/'+x.id+'.html');const lm=dd&&dd.ad?dd.ad:new Date().toISOString().slice(0,10);return`<url><loc>${abs(u)}</loc><lastmod>${lm}</lastmod></url>`}).join('\n')}\n</urlset>\n`);
   fs.writeFileSync(path.join(OUT,'robots.txt'),`User-agent: *\nAllow: /\nDisallow: /count.php\nDisallow: /rank.php\nSitemap: ${abs('sitemap.xml')}\n`);
 }

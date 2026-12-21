@@ -1,11 +1,14 @@
 // 特集をまとめたページ(features.html)を作る。gen.js から読み込む。
-module.exports=({D,SITE,BASE,abs,esc,jsonld,fs,path,OUT,XM_IDS,NY_IDS,GLN,ART=[]})=>{
+module.exports=({D,SITE,BASE,abs,esc,jsonld,fs,path,OUT,XM_IDS,NY_IDS,SL_IDS=[],GLN,ART=[]})=>{
 const by=Object.fromEntries(D.map(d=>[d.id,d]));
 const pic=ids=>ids.filter(id=>by[id]).slice(0,4).map(id=>`<img src="img/${id}.jpg" alt="${esc(by[id].n)}" width="300" height="300" loading="lazy">`).join('');
 const BIG=[
  {h:'christmas.html',bg:'stollen',kick:'12月の特集',t:'世界のクリスマス料理',n:XM_IDS.length+'皿',
   p:'シュトーレンやパネットーネのような冬のお菓子、ウクライナや北欧のイブの食卓、真夏の南半球やフィリピンのごちそうまで。世界のクリスマスに並ぶ料理を集めました。',
   pics:['stollen','panettone','lechon','kutia'],col:'#2f4a37'},
+ {h:'slavery.html',bg:'jerk',kick:'歴史の特集',t:'世界の奴隷ごはん',n:SL_IDS.length+'皿',
+  p:'ハイチのスープ・ジュムー、アメリカ南部のガンボ、ジャマイカのジャークチキン。奴隷貿易と奴隷制の歴史の中で、奴隷にされた人々が生み、守ってきた料理を集めました。',
+  pics:['soupjoumou','hoppinjohn','jerk','moqueca'],col:'#3a2a1e'},
  {h:'newyear.html',bg:'jiaozi',kick:'年末年始の特集',t:'世界の正月料理',n:NY_IDS.length+'皿',
   p:'日本のおせち、韓国のトックク、中国の水餃子、オランダのオリボーレン、ギリシャの硬貨入りケーキ。1月1日の新年と旧正月、春分の新年に食べる料理を紹介します。',
   pics:['osechi','tteokguk','jiaozi','oliebollen'],col:'#2b3a55'}
@@ -17,8 +20,8 @@ const SMALL=[
  ['index.html#new','chickenrice','新着の料理','','毎日少しずつ追加している料理を、新しい順に紹介します。'],
  ['list.html','tagine','料理一覧',`${D.length}皿`,'地域や国から、すべての料理を探せます。']
 ];
-const ttl=`特集一覧|世界のクリスマス料理・正月料理ほか - ${SITE}`;
-const dsc=`世界のクリスマス料理、世界の正月料理など、季節やテーマごとに世界の料理をまとめた特集の一覧です。`;
+const ttl=`特集一覧|世界のクリスマス料理・奴隷ごはん・正月料理ほか - ${SITE}`;
+const dsc=`世界のクリスマス料理、世界の奴隷ごはん、世界の正月料理など、季節やテーマごとに世界の料理をまとめた特集の一覧です。`;
 const ld={'@context':'https://schema.org','@type':'ItemList',name:'特集',itemListElement:BIG.map((b,i)=>({'@type':'ListItem',position:i+1,name:b.t,url:abs(b.h)}))};
 const html=`<!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">

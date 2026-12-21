@@ -5,7 +5,7 @@ const by=Object.fromEntries(D.map(d=>[d.id,d]));
 const mo=new Date().getMonth()+1,dd=new Date().getDate();
 const XM=(mo===11&&dd>=15)||(mo===12&&dd<=25),NY=(mo===12)||(mo<=2);
 const L=document.createElement('nav');L.id='sidel';L.className='side-col';L.setAttribute('aria-label','サイドメニュー');
-L.innerHTML=`<p class="sh2">特集</p><ul><li><a href="features.html">特集一覧</a></li>${XM?'<li><a href="christmas.html">世界のクリスマス料理</a></li>':''}${NY?'<li><a href="newyear.html">世界の正月料理</a></li>':''}<li><a href="glossary.html">食材・スパイス辞典</a></li></ul>
+L.innerHTML=`<p class="sh2">特集</p><ul><li><a href="features.html">特集一覧</a></li>${XM?'<li><a href="christmas.html">世界のクリスマス料理</a></li>':''}${NY?'<li><a href="newyear.html">世界の正月料理</a></li>':''}<li><a href="slavery.html">世界の奴隷ごはん</a></li><li><a href="glossary.html">食材・スパイス辞典</a></li></ul>
 <p class="sh2">探す</p><ul><li><a href="#area">地図から探す</a></li><li><a href="#genre">ジャンルから探す</a></li><li><a href="#pick">人気ランキング</a></li><li><a href="#rank">激辛・30分の料理</a></li><li><a href="#new">新着の料理</a></li><li><a href="list.html">料理一覧</a></li></ul>
 <p class="sh2">地域・国から探す</p><div id="sideTabs"></div>`;
 const newest=[...D].sort((x,y)=>(y.no||0)-(x.no||0)).slice(0,5);
