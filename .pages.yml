@@ -120,6 +120,7 @@ content:
             - { value: shakshuka, label: "シャクシューカ(チュニジア)" }
             - { value: chakhchoukha, label: "シャフシューハ(アルジェリア)" }
             - { value: sharkchutney, label: "シャーク・チャツネ(セーシェル)" }
+            - { value: shahplov, label: "シャー・プロフ(アゼルバイジャン)" }
             - { value: stollen, label: "シュトーレン(ドイツ)" }
             - { value: kottbullar, label: "ショットブラール(スウェーデン)" }
             - { value: shorsheilish, label: "ショルシェ・イリシュ(バングラデシュ)" }
@@ -152,6 +153,7 @@ content:
             - { value: chakalaka, label: "チャカラカ(南アフリカ)" }
             - { value: japchae, label: "チャプチェ(韓国)" }
             - { value: churros, label: "チュロス(チュロス・コン・チョコラテ)(スペイン)" }
+            - { value: cioppino, label: "チョッピーノ(アメリカ(カリフォルニア州))" }
             - { value: chilicrab, label: "チリクラブ(シンガポール)" }
             - { value: chiliconcarne, label: "チリ・コン・カルネ(アメリカ(テキサス州))" }
             - { value: chilesennogada, label: "チレス・エン・ノガダ(メキシコ(プエブラ))" }
@@ -167,6 +169,7 @@ content:
             - { value: tomyum, label: "トムヤムクン(タイ)" }
             - { value: tortilla, label: "トルティージャ・デ・パタタス(スペイン)" }
             - { value: tresleches, label: "トレス・レチェス(ニカラグア)" }
+            - { value: patjuk, label: "トンジ・パッチュク(冬至の小豆粥)(韓国)" }
             - { value: to, label: "トー(ブルキナファソ)" }
             - { value: domoda, label: "ドモダ(ガンビア)" }
             - { value: draniki, label: "ドラニキ(ベラルーシ)" }
