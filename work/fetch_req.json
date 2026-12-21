@@ -1,126 +1,154 @@
 [
  {
-  "f": "Patjuk.jpg",
-  "out": "img/patjuk.jpg",
-  "mode": "square",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "KOCIS_Korea_Snowfall_in_Gyeongbokgung_07_(11318846906).jpg",
-  "out": "img/hist/patjuk.jpg",
+  "f": "Lahmacun2x4.jpg",
+  "out": "img/inl/lahmacun-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Patjuk_(red_bean_porridge).jpg",
-  "out": "img/inl/patjuk-1.jpg",
+  "f": "Some_ayran_in_copper_cups.jpg",
+  "out": "img/inl/lahmacun-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Ondol_Chimneys_behind_the_Winter_Office_of_Gyeongbokgung_IMG_2061.jpg",
-  "out": "img/inl/patjuk-2.jpg",
+  "f": "VitorJubini_PaneleirasdeGoiabeiras_Vitoria_ES_(40735316325).jpg",
+  "out": "img/inl/moqueca-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Korean_red_bean_porridge-Patjuk-01.jpg",
-  "out": "img/inl/patjuk-3.jpg",
+  "f": "Festa_de_Iemanjá_2019_by_Kátia_C._Oliveira_037.jpg",
+  "out": "img/inl/moqueca-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Danpatjuk.jpg",
-  "out": "img/inl/patjuk-4.jpg",
+  "f": "Msemmen.jpg",
+  "out": "img/inl/msemen-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Şah_plov_2.jpg",
-  "out": "img/shahplov.jpg",
-  "mode": "square",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Azerbaijani_plov.JPG",
-  "out": "img/hist/shahplov.jpg",
+  "f": "Msemmem.jpg",
+  "out": "img/inl/msemen-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Aserbaidschanischen_Safran_Plov_(1).jpg",
-  "out": "img/inl/shahplov-1.jpg",
+  "f": "Chouara_Tannery,_Fes_(8947682350).jpg",
+  "out": "img/inl/msemen-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Aserbaidschanischen_Plov_Garnir.JPG",
-  "out": "img/inl/shahplov-2.jpg",
+  "f": "Kurutob_Tajikistan.JPG",
+  "out": "img/inl/qurutob-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Lavash_cooking.jpg",
-  "out": "img/inl/shahplov-3.jpg",
+  "f": "Kurutob_eating_with_hands.jpg",
+  "out": "img/inl/qurutob-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Nowruz_bonfire.jpg",
-  "out": "img/inl/shahplov-4.jpg",
+  "f": "Pamir_Highway-1.jpg",
+  "out": "img/inl/qurutob-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Cioppino_from_Della_Terra_(Los_Angeles),_July_2022_(1).jpg",
-  "out": "img/cioppino.jpg",
-  "mode": "square",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "SF_Cioppino_03of9_(8735186267).jpg",
-  "out": "img/hist/cioppino.jpg",
+  "f": "Betanzos_desde_el_puente_viejo,_o_Ponte_Vella._Galicia,_España.jpg",
+  "out": "img/inl/tortilla-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "SF_Cioppino_01of9_(8736305170).jpg",
-  "out": "img/inl/cioppino-1.jpg",
+  "f": "Pintxos_en_Donostia.jpg",
+  "out": "img/inl/tortilla-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Dungeness_crab._San_Mateo_County,_CA._2024-08-25.jpg",
-  "out": "img/inl/cioppino-2.jpg",
+  "f": "Galaxias_maculatus_345174159.jpg",
+  "out": "img/inl/whitebait-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "SF_Cioppino_02of9_(8735186331).jpg",
-  "out": "img/inl/cioppino-3.jpg",
+  "f": "Beach_in_Hokitika,_West_Coast,_New_Zealand.jpg",
+  "out": "img/inl/whitebait-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "San_Francisco_in_ruin_edit2.jpg",
-  "out": "img/inl/cioppino-4.jpg",
+  "f": "Bandeja_paisa_(5082434401).jpg",
+  "out": "img/inl/bandejapaisa-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Cuando_pasa_un_silletero,_es_medellin_el_que_pasa.jpg",
+  "out": "img/inl/bandejapaisa-4.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Elderly_swagman.jpg",
+  "out": "img/inl/damper-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Archer_camping_area_in_Mount_Mee_forest,_D'Aguilar_National_Park_(9321439004).jpg",
+  "out": "img/inl/damper-4.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Manakish_Za'atar.jpg",
+  "out": "img/inl/manakish-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Za'atar_with_cheese_manakish_at_Agasi,_Lajpat_Nagar,_Delhi_(2025-10-04).jpg",
+  "out": "img/inl/manakish-3.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Azerbaijani_national_dish_Qutab_with_herbs.jpg",
+  "out": "img/inl/qutab-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Qutab_pişəndən_sonra.jpg",
+  "out": "img/inl/qutab-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
