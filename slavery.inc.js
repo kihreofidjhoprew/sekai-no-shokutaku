@@ -53,8 +53,9 @@ ${jsonld(ld)}
 <main class="wrap">
 <p class="crumb" style="font-size:13px;margin:14px 0"><a href="index.html">${SITE}</a> › <a href="features.html">特集</a> › 世界の奴隷ごはん</p>
 <section class="xhero"><div class="in"><div><span class="kick">歴史の特集</span><h1>世界の奴隷ごはん</h1>
-<p>16世紀から19世紀にかけて、1000万人をこえるアフリカの人々が、奴隷として大西洋を渡る船に乗せられました。砂糖やコーヒーの農園で働かされた人々は、限られた食材と故郷の知恵で、自分たちの料理をつくり、守り、子や孫へ伝えていきました。</p>
-<p>このサイトで紹介している料理の中から、奴隷貿易と奴隷制の歴史と深く結びついた${ids.length}皿を集めました。おいしさの奥にある物語も、あわせて読んでみてください。</p></div>
+<p>やあ、社会の奴隷くん達！ 今日も働いているかい？ 満員電車に揺られ、上司の顔色をうかがい、昼ごはんはコンビニのおにぎり。わかる、わかるよ。</p>
+<p>でも、ちょっとだけ時計の針を戻してみよう。16世紀から19世紀にかけて、1000万人をこえるアフリカの人々が、本物の奴隷として大西洋を渡る船に乗せられた。給料なし、有給なし、辞表も出せない。砂糖やコーヒーの農園で働かされた彼らは、主人が捨てた豚の足や、故郷から持ち込んだ豆や野菜で、自分たちの料理をつくり、守り、子や孫へと伝えていった。</p>
+<p>その料理がいま、ハイチやブラジルやアメリカ南部で「国の味」と呼ばれている。というわけで今夜は、残業帰りの胃袋に、歴史のずっしり重い${ids.length}皿をどうぞ。読み終わるころには、明日の満員電車がほんの少しだけ、ありがたく思えるかもしれない。</p></div>
 <div class="pics">${['soupjoumou','hoppinjohn','jerk','moqueca'].map(id=>`<img src="img/${id}.jpg" alt="${esc(by[id].n)}" width="300" height="300">`).join('')}</div></div></section>
 <nav class="xnav" aria-label="特集の目次">${SEC.map(s=>`<a href="#${s[0]}">${s[1]}(${s[3].length})</a>`).join('')}</nav>
 ${SEC.map(s=>`<section class="xsec" id="${s[0]}"><h2>${s[1]}</h2><p>${s[2]}</p><div class="xg">${s[3].map(id=>card(by[id])).join('')}</div></section>`).join('\n')}
