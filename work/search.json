@@ -1,245 +1,1347 @@
 {
- "r9xbar-0": {
-  "q": "Somali cuisine",
-  "c": []
- },
- "r9xbar-1": {
-  "q": "Bariis iskukaris",
+ "n22sta-0": {
+  "q": "Leidens Ontzet",
   "c": [
    {
-    "f": "Somalicamelmeat.jpg",
-    "w": 2592,
-    "h": 1936,
-    "lic": "CC BY 2.0",
-    "art": "Richard Faulder",
-    "desc": "A Somali camel meat dish."
+    "f": "Afbraak_kermis_Leidens_Ontzet_(2024).jpg",
+    "w": 3880,
+    "h": 2910,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sneeuwvlakte",
+    "desc": "Demolition of the fairground on the occasion of Leidens Ontzet. There's a lot of trash."
    },
    {
-    "f": "SOMALI_FAVORITE_MAIN_FOOD.jpg",
-    "w": 2528,
-    "h": 1422,
+    "f": "Kermis_en_feest_Leidens_Ontzet.jpg",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 3.0",
+    "art": "Biccie",
+    "desc": "Zicht vanaf de Blauwpoortsbrug op kermis en feest ter gelegenheid van Leidens Ontzet"
+   },
+   {
+    "f": "Leidens_Ontzet_2021.jpg",
+    "w": 4608,
+    "h": 3456,
     "lic": "CC BY-SA 4.0",
-    "art": "Naimaisse",
-    "desc": "SOMALI FAVORITE MAIN FOOD"
+    "art": "Sneeuwvlakte",
+    "desc": "Funfair during Leidens Ontzet 2021."
+   },
+   {
+    "f": "Leidens_Ontzet_2021-4.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sneeuwvlakte",
+    "desc": "Funfair during Leidens Ontzet 2021."
+   },
+   {
+    "f": "Leidens_Ontzet_2021-5.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sneeuwvlakte",
+    "desc": "Funfair during Leidens Ontzet 2021."
+   },
+   {
+    "f": "Leidens_Ontzet_2021-6.jpg",
+    "w": 3456,
+    "h": 4608,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sneeuwvlakte",
+    "desc": "Funfair during Leidens Ontzet 2021."
+   },
+   {
+    "f": "Leidens_Ontzet_2021-3.jpg",
+    "w": 3456,
+    "h": 4608,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sneeuwvlakte",
+    "desc": "Funfair during Leidens Ontzet 2021."
+   },
+   {
+    "f": "Leidens_Ontzet_2021-2.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sneeuwvlakte",
+    "desc": "Funfair during Leidens Ontzet 2021."
+   },
+   {
+    "f": "Leidens_ontzet_(1476633856).jpg",
+    "w": 1024,
+    "h": 685,
+    "lic": "CC BY 2.0",
+    "art": "FaceMePLS from The Hague, The Netherlands",
+    "desc": "Gedurende de 80 jarige oorlog (1568-1648) werd Leiden belegerd door de Spanjaarden. In de nacht van 2 op 3 oktober 1574 werd de stad door de Geuzen ontzet. Dit "
+   },
+   {
+    "f": "Leidens_ontzet_(1475779957).jpg",
+    "w": 1024,
+    "h": 685,
+    "lic": "CC BY 2.0",
+    "art": "FaceMePLS from The Hague, The Netherlands",
+    "desc": "Gedurende de 80 jarige oorlog (1568-1648) werd Leiden belegerd door de Spanjaarden. In de nacht van 2 op 3 oktober 1574 werd de stad door de Geuzen ontzet. Dit "
+   },
+   {
+    "f": "Leidens_ontzet_(1475779555).jpg",
+    "w": 1024,
+    "h": 685,
+    "lic": "CC BY 2.0",
+    "art": "FaceMePLS from The Hague, The Netherlands",
+    "desc": "Gedurende de 80 jarige oorlog (1568-1648) werd Leiden belegerd door de Spanjaarden. In de nacht van 2 op 3 oktober 1574 werd de stad door de Geuzen ontzet. Dit "
+   },
+   {
+    "f": "Leidens_ontzet_(1475779221).jpg",
+    "w": 1024,
+    "h": 685,
+    "lic": "CC BY 2.0",
+    "art": "FaceMePLS from The Hague, The Netherlands",
+    "desc": "Gedurende de 80 jarige oorlog (1568-1648) werd Leiden belegerd door de Spanjaarden. In de nacht van 2 op 3 oktober 1574 werd de stad door de Geuzen ontzet. Dit "
    }
   ]
  },
- "r9xbar-2": {
-  "q": "Somali spaghetti",
+ "n22sta-1": {
+  "q": "Hutspot",
   "c": [
    {
-    "f": "Chicknspag.jpg",
-    "w": 3008,
-    "h": 2000,
+    "f": "Hutspot_in_pan.JPG",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 3.0",
+    "art": "",
+    "desc": ""
+   },
+   {
+    "f": "Hutspot_ingredients.png",
+    "w": 1485,
+    "h": 1788,
+    "lic": "CC BY-SA 4.0",
+    "art": "GeoO",
+    "desc": "Hutspot ingredients. The visual was created on the basis of free images."
+   },
+   {
+    "f": "Hutspot_met_stooflap_op_bord.JPG",
+    "w": 739,
+    "h": 591,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ellywa",
+    "desc": "Hutspot on a plate with gravy and stew beef. This variant has potatoes directly mashed through and winter carrots have been used."
+   },
+   {
+    "f": "2015_0330_Hutspot_karbonade.jpg",
+    "w": 2560,
+    "h": 2285,
+    "lic": "CC BY-SA 4.0",
+    "art": "Takeaway",
+    "desc": "Hutspot, a traditional meal in the Netherlands, is a mash of potatoes, onion, and carrot, which have first been boiled together. Here it is served with ribkarbo"
+   },
+   {
+    "f": "Dutch_military_combat_rations,_Hutspot_with_klapstuk.JPG",
+    "w": 2678,
+    "h": 1624,
+    "lic": "CC BY-SA 4.0",
+    "art": "RenseNBM",
+    "desc": "Dutch military combat rations, Hutspot with klapstuk, 600 gram, Koen Visser"
+   },
+   {
+    "f": "De_Spaanse_kookpot_van_Leiden,_1574,_RP-P-OB-79.597.jpg",
+    "w": 3836,
+    "h": 6024,
+    "lic": "CC0",
+    "art": "Rijksmuseum",
+    "desc": "IdentificatieTitel(s): De Spaanse kookpot van Leiden, 1574Objecttype: prent historisch objectvoorstelling Objectnummer: RP-P-OB-79.597Catalogusreferentie: FMH 6"
+   },
+   {
+    "f": "Koningin_Juliana_,_Prins_Bernhard_en_Prinses_Beatrix_bij_viering_ontzet_van_Leid,_Bestanddeelnr_927-4897.jpg",
+    "w": 2426,
+    "h": 3665,
+    "lic": "CC0",
+    "art": "Rob Mieremet / Anefo",
+    "desc": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : [ onbekend ] Beschrijving : koningin Juliana , Prins Bernhard en Prinses Beatrix bij viering ontze"
+   },
+   {
+    "f": "Koningin_Juliana_,_Prins_Bernhard_en_Prinses_Beatrix_bij_viering_ontzet_van_Leid,_Bestanddeelnr_927-4896.jpg",
+    "w": 3665,
+    "h": 2426,
+    "lic": "CC0",
+    "art": "Rob Mieremet / Anefo",
+    "desc": "Collectie / Archief : Fotocollectie Anefo Reportage / Serie : [ onbekend ] Beschrijving : koningin Juliana , Prins Bernhard en Prinses Beatrix bij viering ontze"
+   },
+   {
+    "f": "Hutspot_(1_de_Beste),_Hillegersberg,_Rotterdam_(2023)_02.jpg",
+    "w": 4032,
+    "h": 2268,
+    "lic": "CC BY-SA 4.0",
+    "art": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 Intern",
+    "desc": "Bags of hutspot for sale inside of a small local Dirk van den Broek-branded supermarket, that is located in the Rotterdammer neighbourhood of Oud-Hillegersberg,"
+   },
+   {
+    "f": "Hutspot_(1_de_Beste),_Hillegersberg,_Rotterdam_(2023)_01.jpg",
+    "w": 4032,
+    "h": 2268,
+    "lic": "CC BY-SA 4.0",
+    "art": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 Intern",
+    "desc": "Bags of hutspot for sale inside of a small local Dirk van den Broek-branded supermarket, that is located in the Rotterdammer neighbourhood of Oud-Hillegersberg,"
+   },
+   {
+    "f": "Cornelis_Joppenszn._met_de_hutspot,_Objectnr_PV_PV29044.jpg",
+    "w": 1424,
+    "h": 2148,
+    "lic": "CC0",
+    "art": "Holvast, Jan (Primaire vervaardiger)",
+    "desc": "Titel: Cornelis Joppenszn. met de hutspotCollectie: Erfgoed Leiden en OmstrekenMakers: Holvast, Jan (Primaire vervaardiger) Rechthebbende: Historische Verenigin"
+   },
+   {
+    "f": "Groenteman_kookt_hutspot_voor_de_buurt._Mevrouw_Houwers_overhandigt_de_oorkonde_voor_hygiëne_aan_groenteman_De_Vos._NL-HlmNHA_54031784.JPG",
+    "w": 2142,
+    "h": 1533,
+    "lic": "CC0",
+    "art": "Boer, Poppe de",
+    "desc": "Collectie Collectie Fotoburo de Boer Inventarisnummer NL-HlmNHA_54031784NL-HlmNHA_1478_33936K Beschrijving Groenteman kookt hutspot voor de buurt. Mevrouw Houwe"
+   }
+  ]
+ },
+ "n22sta-2": {
+  "q": "Boerenkool",
+  "c": [
+   {
+    "f": "Boerenkool_met_worst.jpg",
+    "w": 4160,
+    "h": 3120,
+    "lic": "CC BY-SA 4.0",
+    "art": "Amin",
+    "desc": "Boerenkool met worst"
+   },
+   {
+    "f": "Boerenkool.jpg",
+    "w": 1223,
+    "h": 1168,
+    "lic": "CC BY-SA 3.0",
+    "art": "Rasbak",
+    "desc": "Curly kale (Boerenkool)"
+   },
+   {
+    "f": "Boerenkool_stamppot.jpg",
+    "w": 1996,
+    "h": 1338,
+    "lic": "CC BY-SA 3.0",
+    "art": "M.Minderhoud",
+    "desc": "Boerenkool met worst"
+   },
+   {
+    "f": "Boerenkool_stamppot_with_turkey_ham_instead_of_bacon.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "GrammarFascist",
+    "desc": "Boerenkool stamppot, or mashed potatoes with kale, a non-traditional version of a traditional Dutch meal. The traditional bacon accompaniment has been replaced "
+   },
+   {
+    "f": "Boerenkool_met_worst_en_mosterd.jpeg",
+    "w": 735,
+    "h": 599,
     "lic": "CC BY-SA 2.0",
-    "art": "stu_spivack",
-    "desc": "Chicken and spaghetti served at a Somali restaurant."
+    "art": "FotoosVanRobin from Netherlands",
+    "desc": "Boerenkoolstampot met worst en mosterd"
    },
    {
-    "f": "BaastoSuugo.jpg",
-    "w": 2683,
-    "h": 2471,
+    "f": "Boerenkool_stamppot_with_turkey_ham_instead_of_bacon_2.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "GrammarFascist",
+    "desc": "Boerenkool stamppot, or mashed potatoes with kale, a non-traditional version of a traditional Dutch meal. The traditional bacon accompaniment has been replaced "
+   },
+   {
+    "f": "CSA-Red-Russian-Kale.jpg",
+    "w": 4890,
+    "h": 3360,
     "lic": "Public domain",
-    "art": "U.S. Department of Agriculture",
-    "desc": "Pasta with Sauce | Baasto iyo Suugo, This pasta dish is a staple in many Somali households. It is topped with a rich, spiced beef sugo (tomato sauce) and made w"
+    "art": "Evan-Amos",
+    "desc": "A bundle of rhubarb, from an organic food co-op."
+   },
+   {
+    "f": "Brassica_-_Gardenology.org-IMG_0606_bbg09.jpg",
+    "w": 1200,
+    "h": 1600,
+    "lic": "CC BY-SA 3.0",
+    "art": "Raffi Kojian",
+    "desc": "This photo is from Gardenology.org and is available under CC-BY-SA 3.0 license. If you use it, please include attribution to Gardenology.org, with a link if the"
+   },
+   {
+    "f": "Brassica_oleracea_var._sabellica_'Scarlet'_2019-04-06_02.jpg",
+    "w": 3214,
+    "h": 4286,
+    "lic": "CC BY-SA 4.0",
+    "art": "Agnieszka Kwiecień, Nova",
+    "desc": "Brassica oleracea var. sabellica 'Scarlet', plant cultivated in Wrocław University Botanical Garden, Wrocław, Poland."
+   },
+   {
+    "f": "Market_at_Hildegardplatz_in_Kempten_06.jpg",
+    "w": 3648,
+    "h": 5472,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kritzolina",
+    "desc": "Kale for sale at Hildegardplatz in Kempten"
+   },
+   {
+    "f": "Grünkohlfeld_bei_Gottlieben_TG_(Bodensee).jpg",
+    "w": 3840,
+    "h": 2880,
+    "lic": "CC BY-SA 4.0",
+    "art": "JoachimKohler-HB",
+    "desc": "Grünkohlfeld bei Gottlieben, Kt. Thurgau. Auch am Bodensee (hier: Untersee) wird inzwischen die \"Oldenburger Palme\" angebaut und als \"Federkohl\" bezeichnet."
+   },
+   {
+    "f": "Col_Kale.jpg",
+    "w": 5184,
+    "h": 3888,
+    "lic": "CC BY-SA 4.0",
+    "art": "Juan Emilio Prades Bel",
+    "desc": "Col Kale en un huerto familiar (España)."
    }
   ]
  },
- "r9xkab-0": {
-  "q": "Kabuli pulao",
+ "n22ban-0": {
+  "q": "Cai Rang floating market",
   "c": [
    {
-    "f": "Kabuli_Pulao.JPG",
-    "w": 2816,
-    "h": 2112,
-    "lic": "CC0",
-    "art": "Miansari66",
-    "desc": "Afghani Pulao"
-   },
-   {
-    "f": "Afghani_Pulao_1.JPG",
-    "w": 2816,
-    "h": 2112,
-    "lic": "CC0",
-    "art": "Miansari66",
-    "desc": "Afghani Pulao"
-   },
-   {
-    "f": "Afghani_Pulao.JPG",
-    "w": 2816,
-    "h": 2112,
-    "lic": "CC0",
-    "art": "Miansari66",
-    "desc": "Afghani Pulao/Kabuli Pulao"
-   },
-   {
-    "f": "Afghani_Pualo_2.JPG",
-    "w": 2816,
-    "h": 2112,
-    "lic": "CC0",
-    "art": "Miansari66",
-    "desc": "Kabuli Pullao"
-   },
-   {
-    "f": "Afghani_Palaw.JPG",
-    "w": 5184,
-    "h": 3456,
-    "lic": "CC BY-SA 3.0",
-    "art": "ANBI",
-    "desc": "افغان پلو"
-   },
-   {
-    "f": "Afghan_Palaw.JPG",
-    "w": 5184,
-    "h": 3456,
-    "lic": "CC BY-SA 3.0",
-    "art": "ANBI",
-    "desc": "افغان پلو"
-   },
-   {
-    "f": "Afghan_dishes.JPG",
-    "w": 5184,
-    "h": 3456,
-    "lic": "CC BY-SA 3.0",
-    "art": "ANBI",
-    "desc": "افغاني خواړه"
-   },
-   {
-    "f": "Qabooli_(Kabooli).JPG",
-    "w": 2816,
-    "h": 2112,
-    "lic": "CC0",
-    "art": "Miansari66",
-    "desc": "Kabooli, Qabooli, Kabooli Biryani, Kabooli Pulao, Qabooli Biryani, Qabooli Pulao,Qabooli Pilao"
-   },
-   {
-    "f": "Qabuli_palao_(rice_with_carrots_&_raisins)_with_lamb_-_Afghanistan_-_04272008.jpg",
-    "w": 2592,
-    "h": 1944,
-    "lic": "CC BY 2.0",
-    "art": "Chen Zhao",
-    "desc": "Qabuli palao (rice with carrots and raisins) with lamb, a specialty dish in Afghanistan."
-   },
-   {
-    "f": "20240809_Kabab_koobideh_&_Kabuli_Pulao_Restaurant_Safrani_Berlin_anagoria.jpg",
-    "w": 11595,
-    "h": 8696,
-    "lic": "CC BY-SA 4.0",
-    "art": "Anagoria",
-    "desc": "Kabab koobideh (kofta kabab made from ground lamb, mixed with ground pepper and chopped onions) with Kabuli Pulao (steamed rice mixed with caramelized carrots a"
-   },
-   {
-    "f": "Kebuli_rice_spices.jpg",
-    "w": 2309,
-    "h": 2740,
-    "lic": "CC BY-SA 4.0",
-    "art": "Buhadram",
-    "desc": "a product containing spices to make Kebuli rice"
-   },
-   {
-    "f": "ShinwariSpot.jpg",
-    "w": 710,
-    "h": 578,
-    "lic": "CC BY-SA 4.0",
-    "art": "Zekemzai",
-    "desc": "Shinwari Spot Restaurant and BBQ is the best restaurant in Charsadda. They serve Kabuli Pulao, seekh kabob. For tourists it is a Must-go place. The price are ve"
-   }
-  ]
- },
- "r9xkab-1": {
-  "q": "Bamiyan Buddhas",
-  "c": []
- },
- "r9xkab-2": {
-  "q": "Afghan raisins",
-  "c": [
-   {
-    "f": "Afghan_workers_sort_through_raisins_(4382102563).jpg",
-    "w": 2235,
-    "h": 1559,
-    "lic": "Public domain",
-    "art": "NATO Training Mission-Afghanistan SSGT Sarah Brown",
-    "desc": "100222-F-1020B-054 Kandahar, Afghanistan Afghan workers sort through raisins for the evening meal at the Kandahar Regional Military Training Center, Camp Hero, "
-   },
-   {
-    "f": "Haft_Mewa_Afghan_Dish.jpg",
-    "w": 3023,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Waleedkabul",
-    "desc": "Seven Fruit (Farsi: Haft Mewa) Compote is made of seven different dry fruits and nuts: In this photo fruits are: Raisin, Pistachio, Walnut, Apricot, Oleaster (P"
-   },
-   {
-    "f": "Qabuli_palao_(rice_with_carrots_&_raisins)_with_lamb_-_Afghanistan_-_04272008.jpg",
-    "w": 2592,
-    "h": 1944,
-    "lic": "CC BY 2.0",
-    "art": "Chen Zhao",
-    "desc": "Qabuli palao (rice with carrots and raisins) with lamb, a specialty dish in Afghanistan."
-   },
-   {
-    "f": "Afghan_women_start_small_business,_aid_in_COIN_operations_DVIDS477195.jpg",
-    "w": 3582,
-    "h": 2874,
-    "lic": "Public domain",
-    "art": "Staff Sgt. Rebecca Petrie",
-    "desc": "Lt. Col. Joel Jeffers, a civil affairs officer from the 4th Expeditionary Sustainment Command receives gifts from Fatima, a local business owner, Oct. 19, durin"
-   },
-   {
-    "f": "Haft_Mewa.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ahmad Waleed",
-    "desc": "Haft Mewa (Seven Fruit Compote) is a specialty of Nowruz in Afghanistan. It is made of seven different fruits (in this photo: raisin, dried apricot, oleaster, w"
-   },
-   {
-    "f": "Haft_Mewa_compote.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Waleedkabul",
-    "desc": "Seven Fruit (Farsi: Haft Mewa) Compote is made of seven different dry fruits and nuts: In this photo fruits are: Raisin, Pistachio, Walnut, Apricot, Oleaster (P"
-   },
-   {
-    "f": "Haft_Mewa_Nawruz_Afg.jpg",
-    "w": 2837,
-    "h": 2127,
-    "lic": "CC BY-SA 4.0",
-    "art": "Waleedkabul",
-    "desc": "Haft Mewa is a Farsi word and literally means seven-fruits compote. It is a delicacy prepared for the Nawruz celebration in major parts of Afghanistan. It is be"
-   },
-   {
-    "f": "Haft_Mewa_Nawruz.jpg",
-    "w": 2160,
-    "h": 3840,
-    "lic": "CC BY-SA 4.0",
-    "art": "Waleedkabul",
-    "desc": "Haft Mewa is a Farsi word and literally means seven-fruits syrup. It is a delicacy prepared for the Nawruz celebration in major parts of Afghanistan. It is beli"
-   },
-   {
-    "f": "Haft_Mewa_Afg.jpg",
+    "f": "Cai_Rang_Floating_Market_1.jpg",
     "w": 4032,
     "h": 3024,
     "lic": "CC BY-SA 4.0",
-    "art": "Waleedkabul",
-    "desc": "Haft Mewa is a Farsi word and literally means seven-fruits syrup. It is a delicacy prepared for the Nawruz celebration in major parts of Afghanistan. It is beli"
+    "art": "Christophe95",
+    "desc": "Cai Rang Floating Market near Can Tho."
    },
    {
-    "f": "Quabili_pallaw_(4415947640).jpg",
-    "w": 2376,
+    "f": "Cai_Rang_Floating_Market_5.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Christophe95",
+    "desc": "Cai Rang Floating Market near Can Tho."
+   },
+   {
+    "f": "Cai_Rang_Floating_Market_4.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Christophe95",
+    "desc": "Cai Rang Floating Market near Can Tho."
+   },
+   {
+    "f": "Cai_Rang_Floating_Market_3.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Christophe95",
+    "desc": "Cai Rang Floating Market near Can Tho."
+   },
+   {
+    "f": "Cai_Rang_Floating_Market_2.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Christophe95",
+    "desc": "Cai Rang Floating Market near Can Tho."
+   },
+   {
+    "f": "Cai_Rang_Floating_Market_7.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Christophe95",
+    "desc": "Cai Rang Floating Market near Can Tho."
+   },
+   {
+    "f": "Cai_Rang_Floating_Market_6.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Christophe95",
+    "desc": "Cai Rang Floating Market near Can Tho."
+   },
+   {
+    "f": "Cai_Rang_Floating_Market_8.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Christophe95",
+    "desc": "Cai Rang Floating Market near Can Tho."
+   },
+   {
+    "f": "Cai_Rang_floating_market_(15886375226).jpg",
+    "w": 4183,
+    "h": 2776,
+    "lic": "CC BY-SA 2.0",
+    "art": "Jean-Marc Astesana from Voisins le Bretonneux, France",
+    "desc": "Mekong"
+   },
+   {
+    "f": "Cai_Rang_floating_market_(15724707578).jpg",
+    "w": 4672,
+    "h": 3104,
+    "lic": "CC BY-SA 2.0",
+    "art": "Jean-Marc Astesana from Voisins le Bretonneux, France",
+    "desc": "Mekong"
+   },
+   {
+    "f": "Cai_Rang_floating_market,_Can_Tho_(46061353692).jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY-SA 2.0",
+    "art": "Isabell Schulz",
+    "desc": "Cai Rang floating market, Can Tho"
+   },
+   {
+    "f": "Cai_Rang_floating_market,_Can_Tho_(44294953560).jpg",
+    "w": 3648,
+    "h": 5472,
+    "lic": "CC BY-SA 2.0",
+    "art": "Isabell Schulz",
+    "desc": "Cai Rang floating market, Can Tho"
+   }
+  ]
+ },
+ "n22ban-1": {
+  "q": "Banh xeo",
+  "c": [
+   {
+    "f": "Crispy_Vietnamese_Pancake_(Banh_Xeo)_-_Xin_Chao,_Eastbourne_2026-08-14_(1).jpg",
+    "w": 8160,
+    "h": 6144,
+    "lic": "CC0",
+    "art": "Andy Li",
+    "desc": "Description on menu: The name refers to the loud sound of rice batter pouring in the hot pan. Crispy rice pancake with Chicken OR Prawns, Vietnamese mushroom, b"
+   },
+   {
+    "f": "Crispy_Vietnamese_Pancake_(Banh_Xeo)_-_Xin_Chao,_Eastbourne_2026-08-14_(2).jpg",
+    "w": 8160,
+    "h": 6144,
+    "lic": "CC0",
+    "art": "Andy Li",
+    "desc": "Description on menu: The name refers to the loud sound of rice batter pouring in the hot pan. Crispy rice pancake with Chicken OR Prawns, Vietnamese mushroom, b"
+   },
+   {
+    "f": "Bánh_xèo_1.jpg",
+    "w": 2289,
     "h": 1584,
     "lic": "CC BY-SA 2.0",
-    "art": "Kent Wang from London, United Kingdom",
-    "desc": "Lamb under a mound of pallaw, topped with carrot strips and raisins. Decent. Raisins are a nice touch."
+    "art": "Kent Wang from Austin, TX",
+    "desc": "A bánh xèo."
    },
    {
-    "f": "Hrs_200111095a_hr_-_Humrat.jpg",
-    "w": 1652,
-    "h": 689,
+    "f": "Bánh_xèo_with_pork_sausage_and_shrimp_served_with_various_garnishes.jpg",
+    "w": 4096,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ser Amantio di Nicolao",
+    "desc": "At Pho Number 1 Authentic Vietnamese Restaurant in Springfield, Virginia"
+   },
+   {
+    "f": "Bánh_xèo_with_nước_mắm.jpg",
+    "w": 1000,
+    "h": 667,
+    "lic": "CC BY-SA 2.0",
+    "art": "Vivian D Nguyen",
+    "desc": "Bánh xèo pancake with nước mắm sauce"
+   },
+   {
+    "f": "Crispy_Vietnamese_crepes,_banh_xeo_with_vegetables.jpg",
+    "w": 600,
+    "h": 900,
+    "lic": "CC BY 2.0",
+    "art": "HungryHuy",
+    "desc": "www.hungryhuy.com You are free to: Share — copy and redistribute the material on your website in any format. Adapt — remix, transform, and build upon the materi"
+   },
+   {
+    "f": "Banh_Xeo,_Eden_Center.jpg",
+    "w": 1719,
+    "h": 1145,
+    "lic": "CC BY 2.0",
+    "art": "Flickr user: freshcrackedpepper https://www.flickr.com/people/24997828@N06/",
+    "desc": "Field trip to Eden Center, Falls Church VA. For more like this, see [1] Location: Falls Church Cuisine: Vietnam"
+   },
+   {
+    "f": "Side_dishes_for_Banh_Xeo_at_Tay_Ho_in_2014.jpg",
+    "w": 3552,
+    "h": 2000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Vuong Tri Binh",
+    "desc": "Side dishes for Banh Xeo at Tay Ho in 2014."
+   },
+   {
+    "f": "Truita_Vietnamita.jpg",
+    "w": 4624,
+    "h": 3472,
+    "lic": "CC BY-SA 4.0",
+    "art": "Francesc Fort",
+    "desc": "Truita estil Vietnam"
+   },
+   {
+    "f": "Crispy_yellow_vietnamese_savory_crepes,_banh_xeo.jpg",
+    "w": 600,
+    "h": 900,
+    "lic": "CC BY 2.0",
+    "art": "HungryHuy",
+    "desc": "www.hungryhuy.com You are free to: Share — copy and redistribute the material on your website in any format. Adapt — remix, transform, and build upon the materi"
+   },
+   {
+    "f": "Bánh_xèo_nhân_Mực,_Nha_Trang.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 3.0",
+    "art": "vi:User:ASM~viwiki",
+    "desc": "en:Bánh xèo made with cuttlefish"
+   },
+   {
+    "f": "Bánh_xèo.jpg",
+    "w": 2032,
+    "h": 1524,
     "lic": "Public domain",
-    "art": "USDOD",
-    "desc": "More than 1.2 million yellow-plastic-bagged Humanitarian Daily Ration packets have been airdropped over Afghanistan in the past month. A display of a typical pa"
+    "art": "DuyTran16 at English Wikipedia",
+    "desc": "Bánh xèo"
+   }
+  ]
+ },
+ "n22ban-2": {
+  "q": "Banh khoai Hue",
+  "c": []
+ },
+ "n22buf-0": {
+  "q": "Anchor Bar Buffalo",
+  "c": [
+   {
+    "f": "AnchorBar.jpg",
+    "w": 1638,
+    "h": 1044,
+    "lic": "CC BY-SA 2.5",
+    "art": "Darmon",
+    "desc": "w:Anchor Bar located north of downtown w:Buffalo, New York. This is the place where w:Buffalo wings were first made."
+   },
+   {
+    "f": "Anchor_Bar_(Buffalo,_New_York)_002.jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 3.0",
+    "art": "Leonard J. DeFrancisci",
+    "desc": "Anchor Bar, 1047 Main Street, Buffalo, New York."
+   },
+   {
+    "f": "Anchor_Bar.jpg",
+    "w": 1024,
+    "h": 767,
+    "lic": "CC BY-SA 2.0",
+    "art": "Olaf Gradin",
+    "desc": "The Anchor Bar."
+   },
+   {
+    "f": "Buffalo_wings.jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "CC BY 2.0",
+    "art": "John Tornow",
+    "desc": "A bowl of chicken (Buffalo) wings and celery."
+   },
+   {
+    "f": "Anchor_Bar_Buffalo_Wings_6of7_(8735165943).jpg",
+    "w": 1024,
+    "h": 677,
+    "lic": "CC BY 2.0",
+    "art": "Breville USA",
+    "desc": "Anchor Bar Buffalo Wings 6of7"
+   },
+   {
+    "f": "Anchor_Bar_Buffalo_Wings_2of7_(8735166039).jpg",
+    "w": 1024,
+    "h": 641,
+    "lic": "CC BY 2.0",
+    "art": "Breville USA",
+    "desc": "Anchor Bar Buffalo Wings 2of7"
+   },
+   {
+    "f": "Anchor_Bar_Buffalo_Wings_3of7_(8735165997).jpg",
+    "w": 1024,
+    "h": 692,
+    "lic": "CC BY 2.0",
+    "art": "Breville USA",
+    "desc": "Anchor Bar Buffalo Wings 3of7"
+   },
+   {
+    "f": "Anchor_Bar_Buffalo_Wings_4of7_(8736284384).jpg",
+    "w": 802,
+    "h": 1024,
+    "lic": "CC BY 2.0",
+    "art": "Breville USA",
+    "desc": "Anchor Bar Buffalo Wings 4of7"
+   },
+   {
+    "f": "Anchor_Bar_Buffalo_Wings_5of7_(8735166025).jpg",
+    "w": 1024,
+    "h": 739,
+    "lic": "CC BY 2.0",
+    "art": "Breville USA",
+    "desc": "Anchor Bar Buffalo Wings 5of7"
+   },
+   {
+    "f": "Anchor_Bar_Buffalo_Wings_7of7_(8735165951).jpg",
+    "w": 1024,
+    "h": 786,
+    "lic": "CC BY 2.0",
+    "art": "Breville USA",
+    "desc": "Anchor Bar Buffalo Wings 7of7"
+   },
+   {
+    "f": "Anchor_Bar_Buffalo_Wings_1of7_(8735166051).jpg",
+    "w": 1024,
+    "h": 649,
+    "lic": "CC BY 2.0",
+    "art": "Breville USA",
+    "desc": "Anchor Bar Buffalo Wings 1of7"
+   },
+   {
+    "f": "Buffalo_-_Wings_at_Airport_Anchor_Bar.jpg",
+    "w": 1939,
+    "h": 1660,
+    "lic": "CC BY-SA 2.0",
+    "art": "Flickr user: Andrew Nash Vienna https://www.flickr.com/people/andynash/",
+    "desc": "Buffalo Wings - Hot!, Chicken wings at Anchor Bar in Buffalo-Niagara Airport. Location: Buffalo Cuisine: the United States"
+   }
+  ]
+ },
+ "n22buf-1": {
+  "q": "Buffalo wings",
+  "c": [
+   {
+    "f": "Homemade_buffalo_wings.jpg",
+    "w": 800,
+    "h": 600,
+    "lic": "CC BY 2.0",
+    "art": "stef yau",
+    "desc": "A plate of home-made buffalo wings."
+   },
+   {
+    "f": "Buffalo_Burgers_Buffalo_Chicken_Wings_(36082467922).jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 2.0",
+    "art": "Willis Lam",
+    "desc": "July 29th is National Chicken Wing Day"
+   },
+   {
+    "f": "Coast_Guard_buffalo_chicken_wings.jpg",
+    "w": 2848,
+    "h": 4288,
+    "lic": "Public domain",
+    "art": "Coast Guard photo/ Petty Officer 2nd Class Jetta H. Disco",
+    "desc": "Chief Warrant Officer Antonio Pariga, U.S. Coast Guard Cutter Bertholf’s temporarily assigned Supply Officer, prepares spicy Buffalo wings during morale night S"
+   },
+   {
+    "f": "Buffalo_wings-01.jpg",
+    "w": 961,
+    "h": 646,
+    "lic": "CC BY 2.0",
+    "art": "Clotee Pridgen Allochuku",
+    "desc": "Buffalo Wings mit Dip-Sauce und Staudensellerie."
+   },
+   {
+    "f": "Buffalo_-_Wings_at_Airport_Anchor_Bar.jpg",
+    "w": 1939,
+    "h": 1660,
+    "lic": "CC BY-SA 2.0",
+    "art": "Flickr user: Andrew Nash Vienna https://www.flickr.com/people/andynash/",
+    "desc": "Buffalo Wings - Hot!, Chicken wings at Anchor Bar in Buffalo-Niagara Airport. Location: Buffalo Cuisine: the United States"
+   },
+   {
+    "f": "Buffalo_Wings_at_Concert_-_Sarah_Stierch.jpg",
+    "w": 2816,
+    "h": 2112,
+    "lic": "CC BY 4.0",
+    "art": "Sarah Stierch",
+    "desc": "Buffalo wings at a buffet."
+   },
+   {
+    "f": "Buffalo_Wild_Wings_–_New_Caney,_Texas.jpg",
+    "w": 8688,
+    "h": 5792,
+    "lic": "CC BY-SA 4.0",
+    "art": "InspireBrands",
+    "desc": "Inspire Brands"
+   },
+   {
+    "f": "Colts_tailgate_party_at_Bullseye_Event_Center_-_10-29-2023_-_Sarah_Stierch_12.jpg",
+    "w": 5712,
+    "h": 4284,
+    "lic": "CC BY 4.0",
+    "art": "Missvain",
+    "desc": "Buffalo wings and mac and cheese at the Colts tailgate party at Bullseye Event Center"
+   },
+   {
+    "f": "Buffalo_Wings_(8779045398).jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY 2.0",
+    "art": "Eugene Kim from San Francisco, USA",
+    "desc": "Buffalo Wings"
+   },
+   {
+    "f": "2019-02-25_19_28_57_Honey-bbq_buffalo_wings_at_the_Applebee's_in_Fair_Lakes,_Fairfax_County,_Virginia.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Famartin",
+    "desc": "Honey-bbq buffalo wings at the Applebee's in Fair Lakes, Fairfax County, Virginia"
+   },
+   {
+    "f": "Buffalo_Wings_(6676460575).jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY 2.0",
+    "art": "Charli Lopez from Rochester, USA",
+    "desc": "Effortlessly uploaded by &lt;a href=\"http://www.eye.fi\" rel=\"noreferrer nofollow\"&gt;Eye-Fi&lt;/a&gt;"
+   },
+   {
+    "f": "Anchor_Bar_Buffalo_Wings_3of7_(8735165997).jpg",
+    "w": 1024,
+    "h": 692,
+    "lic": "CC BY 2.0",
+    "art": "Breville USA",
+    "desc": "Anchor Bar Buffalo Wings 3of7"
+   }
+  ]
+ },
+ "n22buf-2": {
+  "q": "Buffalo City Hall",
+  "c": [
+   {
+    "f": "View_of_Buffalo_City_Hall_(cropped).jpg",
+    "w": 2006,
+    "h": 2033,
+    "lic": "CC BY 2.0",
+    "art": "xiquinhosilva",
+    "desc": "A view of Buffalo City Hall from Niagara Square, Buffalo, NY. The McKinley Monument is visible in the foreground."
+   },
+   {
+    "f": "Buffalo_December_2024_44_(Buffalo_City_Hall).jpg",
+    "w": 4000,
+    "h": 6000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Michael Barera",
+    "desc": "Buffalo City Hall in Buffalo, New York (United States)."
+   },
+   {
+    "f": "Buffalo_December_2024_41_(Buffalo_City_Hall).jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Michael Barera",
+    "desc": "Buffalo City Hall in Buffalo, New York (United States)."
+   },
+   {
+    "f": "Buffalo_December_2024_47_(Buffalo_City_Hall).jpg",
+    "w": 4000,
+    "h": 6000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Michael Barera",
+    "desc": "Buffalo City Hall in Buffalo, New York (United States)."
+   },
+   {
+    "f": "Buffalo_City_Hall_tower_NY_2025-09-08_18-08-46_1.jpg",
+    "w": 3072,
+    "h": 4080,
+    "lic": "CC BY 4.0",
+    "art": "G. Edward Johnson",
+    "desc": "The tower on Buffalo City Hall as seen from the corner of South Elmwood Avenue and Perkins Drive. 65 Niagara Square, Buffalo, New York 14202."
+   },
+   {
+    "f": "Main_area_Buffalo_City_Hall_NY_2025-09-08_15-55-05_1.jpg",
+    "w": 3072,
+    "h": 4080,
+    "lic": "CC BY 4.0",
+    "art": "G. Edward Johnson",
+    "desc": "The main entry hall with an information desk in the middle. 65 Niagara Square, Buffalo, New York 14202."
+   },
+   {
+    "f": "Buffalo_December_2024_46_(Buffalo_City_Hall_and_McKinley_Monument).jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Michael Barera",
+    "desc": "The McKinley Monument and Buffalo City Hall in Buffalo, New York (United States)."
+   },
+   {
+    "f": "Windows_on_Buffalo_entry_Buffalo_City_Hall_NY_2025-09-08_15-46-08.jpg",
+    "w": 4080,
+    "h": 2295,
+    "lic": "CC BY 4.0",
+    "art": "G. Edward Johnson",
+    "desc": "\"Welcome to Windows on Buffalo\" The main entry area at the top of the elevators for the Buffalo City Hall observation deck. 65 Niagara Square, Buffalo, New York"
+   },
+   {
+    "f": "Elevator_interior_Buffalo_City_Hall_NY_2025-09-09_09-55-06_1.jpg",
+    "w": 3072,
+    "h": 4080,
+    "lic": "CC BY 4.0",
+    "art": "G. Edward Johnson",
+    "desc": "The interior of the elevator at Buffalo City Hall. 65 Niagara Square, Buffalo, New York 14202."
+   },
+   {
+    "f": "Buffalo_City_Hall,_Buffalo,_NY_-_IMG_3745.JPG",
+    "w": 2448,
+    "h": 3264,
+    "lic": "Public domain",
+    "art": "Daderot",
+    "desc": "Buffalo City Hall, Buffalo, New York, USA."
+   },
+   {
+    "f": "Buffalo_December_2024_45_(Buffalo_City_Hall_and_McKinley_Monument).jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Michael Barera",
+    "desc": "The McKinley Monument and Buffalo City Hall in Buffalo, New York (United States)."
+   },
+   {
+    "f": "City_Hall_and_Monument_Buffalo_NY_2025-09-09_09-51-33.jpg",
+    "w": 5344,
+    "h": 5344,
+    "lic": "CC BY 4.0",
+    "art": "G. Edward Johnson",
+    "desc": "The McKinley Monument in Niagara Square and behind it, Buffalo City Hall Niagara Square, Buffalo, New York 14202."
+   }
+  ]
+ },
+ "n22chi-0": {
+  "q": "Chiles en nogada",
+  "c": [
+   {
+    "f": "Chiles_en_nogada_La_Ópera_CDMX_01.jpg",
+    "w": 4160,
+    "h": 2336,
+    "lic": "CC BY-SA 4.0",
+    "art": "Correogsk",
+    "desc": "Chiles en nogada (September 2019), at restaurant La Ópera, 5 de Mayo avenue, Historic Center of Mexico City."
+   },
+   {
+    "f": "Chiles_en_Nogada_estilo_Orizaba_01.jpg",
+    "w": 4096,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Isaacvp",
+    "desc": "Chiles en Nogada estilo Orizaba"
+   },
+   {
+    "f": "Chile_en_nogada_de_Calpan.jpg",
+    "w": 960,
+    "h": 720,
+    "lic": "CC BY-SA 4.0",
+    "art": "Fraguando",
+    "desc": "Chile en nogada de la Feria de Calpan, 2013."
+   },
+   {
+    "f": "Chile_en_nogada_in_Mexico_City.jpg",
+    "w": 2956,
+    "h": 2956,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jj saezdeo",
+    "desc": "This photo has been taken in the country: Mexico"
+   },
+   {
+    "f": "2017_Chiles_en_Nogada_Mexican_food.jpg",
+    "w": 3600,
+    "h": 2400,
+    "lic": "CC BY-SA 4.0",
+    "art": "Julián Monge-Nájera",
+    "desc": "Chiles en Nogada Mexican food"
+   },
+   {
+    "f": "Chiles_en_nogada,_caseros,_México_6.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Petrvs III",
+    "desc": "This dish is called \"chiles en nogada\", it is a traditional Mexican dish of the season, it is offered between August-September, the present is homemade and prep"
+   },
+   {
+    "f": "Chiles_en_nogada,_caseros,_México_2E.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Petrvs III",
+    "desc": "This dish is called \"chiles en nogada\", it is a traditional Mexican dish of the season, it is offered between August-September, the present is homemade and prep"
+   },
+   {
+    "f": "Chiles_en_nogada,_caseros,_México_2C.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Petrvs III",
+    "desc": "This dish is called \"chiles en nogada\", it is a traditional Mexican dish of the season, it is offered between August-September, the present is homemade and prep"
+   },
+   {
+    "f": "Chiles_en_nogada,_caseros,_México,_1B.jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "Petrvs III",
+    "desc": "This dish is called \"chiles en nogada\", it is a traditional Mexican dish of the season, it is offered between August-September, the present is homemade and prep"
+   },
+   {
+    "f": "Chile_en_nogada.jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC BY 2.0",
+    "art": "Arturo Sánchez",
+    "desc": "Chiles en nogada is a dish from Mexican cuisine. The name comes from the Spanish word for the walnut tree, nogal. It consists of poblano chiles filled with \"pic"
+   },
+   {
+    "f": "Chiles_en_nogada,_caseros,_México_3B.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Petrvs III",
+    "desc": "This dish is called \"chiles en nogada\", it is a traditional Mexican dish of the season, it is offered between August-September, the present is homemade and prep"
+   },
+   {
+    "f": "Chiles_en_nogada,_caseros,_México_2B.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Petrvs III",
+    "desc": "This dish is called \"chiles en nogada\", it is a traditional Mexican dish of the season, it is offered between August-September, the present is homemade and prep"
+   }
+  ]
+ },
+ "n22chi-1": {
+  "q": "Talavera Puebla",
+  "c": [
+   {
+    "f": "Talavera_in_Puebla.jpg",
+    "w": 4517,
+    "h": 2181,
+    "lic": "CC BY-SA 4.0",
+    "art": "ROberto Carlos Román Don",
+    "desc": "Talavera from Puebla, Mexico"
+   },
+   {
+    "f": "Talavera_Frog.jpg",
+    "w": 2374,
+    "h": 2767,
+    "lic": "CC BY-SA 4.0",
+    "art": "PLBechly",
+    "desc": "Large 32\" Talavera Frog"
+   },
+   {
+    "f": "Talavera_con_Dulces_típicos_de_Puebla.jpg",
+    "w": 1280,
+    "h": 993,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ana Karen2626",
+    "desc": "Talavera de Puebla"
+   },
+   {
+    "f": "Artesanías_de_Puebla,_México.JPG",
+    "w": 5158,
+    "h": 3343,
+    "lic": "CC BY-SA 4.0",
+    "art": "Adrián Cerón",
+    "desc": "Artesanías de Puebla, México"
+   },
+   {
+    "f": "Talavera_poblana.jpg",
+    "w": 3072,
+    "h": 2048,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rick-Al-Fo",
+    "desc": "Tradicional talavera poblana."
+   },
+   {
+    "f": "Fundación_de_Puebla,_talavera_poblana.JPG",
+    "w": 555,
+    "h": 777,
+    "lic": "CC BY-SA 4.0",
+    "art": "Gustavo Velarde",
+    "desc": "Mosaico de talavera que representa la fundación de Puebla, en la iglesia de la Santísima Trinidad"
+   },
+   {
+    "f": "Talavera.jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 4.0",
+    "art": "Wotancito",
+    "desc": "Talavera en Puebla"
+   },
+   {
+    "f": "TalaveraTrayMAPDF.JPG",
+    "w": 2279,
+    "h": 2378,
+    "lic": "CC BY-SA 4.0",
+    "art": "AlejandroLinaresGarcia",
+    "desc": "Talavera serving tray from the Uriarte workshop in Puebla Mexico designed by Marcela Lobo on display at the Museum of Artes Populares in Mexico City"
+   },
+   {
+    "f": "Flores_de_Cempasúchil_con_pedasería_de_Talavera.jpg",
+    "w": 5184,
+    "h": 3009,
+    "lic": "CC BY-SA 4.0",
+    "art": "TonyMYM",
+    "desc": "Una cama de Cempasúchil con talavera tradicional poblana."
+   },
+   {
+    "f": "PlatePueblaMAPDF.JPG",
+    "w": 2348,
+    "h": 2165,
+    "lic": "CC BY-SA 4.0",
+    "art": "AlejandroLinaresGarcia",
+    "desc": "18th century blue/white Puebla plate on display at the Museum of Artes Populares in Mexico City"
+   },
+   {
+    "f": "Anonymous_-_Puebla_Kitchen_-_Google_Art_Project.jpg",
+    "w": 4652,
+    "h": 2886,
+    "lic": "Public domain",
+    "art": "Anonymous – Painter Details on Google Art Project",
+    "desc": ""
+   },
+   {
+    "f": "TalaveraWashBasinsMAPDF.JPG",
+    "w": 3285,
+    "h": 2125,
+    "lic": "CC BY-SA 4.0",
+    "art": "AlejandroLinaresGarcia",
+    "desc": "Talavery pottery washbasins from Puebla on display at the Museum of Artes Populares in Mexico City"
+   }
+  ]
+ },
+ "n22chi-2": {
+  "q": "Puebla Cathedral",
+  "c": [
+   {
+    "f": "Catedral_de_Puebla,_México,_2013-10-11,_DD_06.JPG",
+    "w": 2955,
+    "h": 3896,
+    "lic": "CC BY-SA 3.0",
+    "art": "Diego Delso",
+    "desc": "Puebla Cathedral, Mexico"
+   },
+   {
+    "f": "Catedral_de_Puebla,_México,_2013-10-11,_DD_05.JPG",
+    "w": 2734,
+    "h": 2523,
+    "lic": "CC BY-SA 3.0",
+    "art": "Diego Delso",
+    "desc": "Puebla Cathedral, Mexico"
+   },
+   {
+    "f": "Catedral_de_Puebla,_México,_2013-10-11,_DD_17.JPG",
+    "w": 2589,
+    "h": 2929,
+    "lic": "CC BY-SA 3.0",
+    "art": "Diego Delso",
+    "desc": "In the foreground the baroque style St Michael fountain, located in the Main Square of Puebla, dates from 1777. In the background the spectacular Cathedral, bui"
+   },
+   {
+    "f": "Catedral_de_Puebla_-_amaneciendo.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Juan Carlos Fonseca Mata",
+    "desc": "Cathedral of Puebla located at the historic center of Puebla de los Ángeles, Mexico."
+   },
+   {
+    "f": "Catedral_de_Puebla_(fachada),_nov22.jpg",
+    "w": 7643,
+    "h": 5817,
+    "lic": "CC BY-SA 4.0",
+    "art": "Juan Carlos Fonseca Mata",
+    "desc": "Catedral Basílica de Puebla. Puebla, México."
+   },
+   {
+    "f": "Catedral_Basílica_de_Puebla_(México).jpg",
+    "w": 3195,
+    "h": 2416,
+    "lic": "CC BY-SA 4.0",
+    "art": "Juan Carlos Fonseca Mata",
+    "desc": "Catedral Basílica de Puebla. Puebla, México."
+   },
+   {
+    "f": "Catedral_puebla_(1).jpg",
+    "w": 6144,
+    "h": 8160,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ferfive",
+    "desc": "Photographs of the Cathedral of Our Lady of the Immaculate Conception of Puebla, located on the main square (Zócalo) of Puebla de Zaragoza, Puebla, Mexico."
+   },
+   {
+    "f": "Catedral_de_Puebla_de_costado.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY 4.0",
+    "art": "Reeeegina26",
+    "desc": "Una fotografía del costado de la catedral de la ciudad de Puebla."
+   },
+   {
+    "f": "Catedral_puebla_(10).jpg",
+    "w": 6144,
+    "h": 8160,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ferfive",
+    "desc": "Photographs of the Cathedral of Our Lady of the Immaculate Conception of Puebla, located on the main square (Zócalo) of Puebla de Zaragoza, Puebla, Mexico."
+   },
+   {
+    "f": "Catedral_puebla_(2).jpg",
+    "w": 6144,
+    "h": 8160,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ferfive",
+    "desc": "Photographs of the Cathedral of Our Lady of the Immaculate Conception of Puebla, located on the main square (Zócalo) of Puebla de Zaragoza, Puebla, Mexico."
+   },
+   {
+    "f": "Catedral_puebla_(3).jpg",
+    "w": 6144,
+    "h": 8160,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ferfive",
+    "desc": "Photographs of the Cathedral of Our Lady of the Immaculate Conception of Puebla, located on the main square (Zócalo) of Puebla de Zaragoza, Puebla, Mexico."
+   },
+   {
+    "f": "Altar_Mayor_de_la_Catedral_de_Puebla_(detalle).jpg",
+    "w": 2445,
+    "h": 3261,
+    "lic": "CC BY-SA 4.0",
+    "art": "Juan Carlos Fonseca Mata",
+    "desc": "Altar Mayor de la Catedral Basílica de Puebla. Puebla, México."
+   }
+  ]
+ },
+ "n22cra-0": {
+  "q": "Chilli crab",
+  "c": [
+   {
+    "f": "Chilli_crab-02.jpg",
+    "w": 876,
+    "h": 584,
+    "lic": "CC BY-SA 2.0",
+    "art": "megawatts86",
+    "desc": "Chilli crab"
+   },
+   {
+    "f": "Chilli_crab-03.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 2.0",
+    "art": "Yuhui",
+    "desc": "At Uncle Leong's Seafood Restaurant"
+   },
+   {
+    "f": "Chilli_crab-01.jpg",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY-SA 2.0",
+    "art": "Dekcuf",
+    "desc": "You cannot ever be in Singapore and not try the chilli crab! It's amazingingly delicious!"
+   },
+   {
+    "f": "Chilli_Crab.JPG",
+    "w": 1557,
+    "h": 1008,
+    "lic": "CC BY 2.5",
+    "art": "Terence Ong",
+    "desc": "Chilli crab."
+   },
+   {
+    "f": "Crab_Sauce_with_Bun.jpg",
+    "w": 3840,
+    "h": 2160,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mokkie",
+    "desc": "Crab Sauce with Bun"
+   },
+   {
+    "f": "Chili_crab_zz.jpg",
+    "w": 567,
+    "h": 552,
+    "lic": "CC BY-SA 3.0",
+    "art": "chensiyuan",
+    "desc": "Chili Crab."
+   },
+   {
+    "f": "Singaporean_chili_crab_(made_with_mud_crab).jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Zheng Zhou",
+    "desc": "Singaporean chili crab (made with mud crab)"
+   },
+   {
+    "f": "Soft_shell_crab_tempura,_mango,_lemongrass_&_ancho_chilli_salsa,_coriander_-_English's_of_Brighton_2025-07-29.jpg",
+    "w": 8160,
+    "h": 6144,
+    "lic": "CC0",
+    "art": "Andy Li",
+    "desc": "Soft shell crab tempura, mango, lemongrass &amp; ancho chilli salsa, coriander"
+   },
+   {
+    "f": "Kerala_Chilli_Crab.jpg",
+    "w": 1600,
+    "h": 1025,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sudiptorana",
+    "desc": "Kerala Chilli Crab a South Indian food preparation at Tamarind restaurant."
+   },
+   {
+    "f": "Crab_roll_-_Brighton_Smokehouse_2025-08-09.jpg",
+    "w": 8160,
+    "h": 6144,
+    "lic": "CC0",
+    "art": "Andy Li",
+    "desc": "Description on menu: \"Served in a ciabatta roll w/ sweet chilli mayo + salad\""
+   },
+   {
+    "f": "Crab_curry_or_Nandu_Kulambu.jpg",
+    "w": 987,
+    "h": 778,
+    "lic": "CC BY-SA 4.0",
+    "art": "Gems Keerthiga",
+    "desc": "This sea food recipe is a spicy dish made in chettinad cuisine. This recipe is taken during when infected by common cold. The ingredients used in this recipe ar"
+   },
+   {
+    "f": "Small_crab_chatni_-_Digha_-_west_Bengal_-_1.jpg",
+    "w": 960,
+    "h": 1280,
+    "lic": "CC BY-SA 4.0",
+    "art": "Atasi M.Roy",
+    "desc": "Small crab is consumed in costal part of West Bengal.To prepare this take a pan add one tea spoon mustard oil after heating add little mustard seeds, 2 dried re"
+   }
+  ]
+ },
+ "n22cra-1": {
+  "q": "Black pepper crab Singapore",
+  "c": [
+   {
+    "f": "Black_pepper_crab,_New_Ubin_Seafood,_Singapore_-_20150424.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Smuconlaw.",
+    "desc": "A dish of black pepper crab from New Ubin Seafood restaurant at Block 27 Sin Ming Road, #01-174, Singapore."
+   },
+   {
+    "f": "Black_pepper_crab_and_Tiger_beer.JPG",
+    "w": 2272,
+    "h": 1704,
+    "lic": "CC0",
+    "art": "PookieFugglestein",
+    "desc": "Classic Singapore dish of black pepper crab and Tiger beer"
+   },
+   {
+    "f": "Long_Beach_Seafood.jpg",
+    "w": 4032,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Long Beach Seafood",
+    "desc": "Creator of the Original &amp; Best Black Pepper Crab"
+   }
+  ]
+ },
+ "n22cra-2": {
+  "q": "Hawker centre Singapore",
+  "c": [
+   {
+    "f": "Singapore_Hawker_Alexandra_Food_Centre.jpg",
+    "w": 4000,
+    "h": 1800,
+    "lic": "CC BY-SA 4.0",
+    "art": "Exec8",
+    "desc": "Singapore Hawker Alexandra Food Centre"
+   },
+   {
+    "f": "Woodleigh_Village_Hawker_Centre,_exterior.jpg",
+    "w": 3885,
+    "h": 2914,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kbseah",
+    "desc": "Woodleigh Village Hawker Centre, located in a mixed use building in Woodleigh, Singapore, viewed from across pedestrian bridge"
+   },
+   {
+    "f": "Woodleigh_Village_Hawker_Centre,_interior.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kbseah",
+    "desc": "Food stalls at Woodleigh Village Hawker Centre, located in a mixed use building in Woodleigh, Singapore"
+   },
+   {
+    "f": "Woodleigh_Village_Hawker_Centre,_exterior_(46714).jpg",
+    "w": 3833,
+    "h": 2875,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kbseah",
+    "desc": "Woodleigh Village Hawker Centre, located in a mixed use building in Woodleigh, Singapore, viewed from across pedestrian bridge"
+   },
+   {
+    "f": "Margaret_Drive_Hawker_Centre,_exterior.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kbseah",
+    "desc": "Margaret Drive Hawker Centre, a hawker centre in Singapore"
+   },
+   {
+    "f": "Margaret_Drive_Hawker_Centre,_exterior_(32492).jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kbseah",
+    "desc": "Margaret Drive Hawker Centre, a hawker centre in Singapore"
+   },
+   {
+    "f": "One_Punggol_Hawker_Centre_(57892).jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kbseah",
+    "desc": "One Punggol Hawker Centre, a hawker centre located in a multipurpose community building in Singapore"
+   },
+   {
+    "f": "Singapore-Hawker_Centre-1973-74-WUS08221.jpg",
+    "w": 5745,
+    "h": 3830,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rainer Halama",
+    "desc": "Singapore-Hawker Centre in 1973/74"
+   },
+   {
+    "f": "Margaret_Drive_Hawker_Centre,_ground_floor.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kbseah",
+    "desc": "Margaret Drive Hawker Centre, a hawker centre in Singapore"
+   },
+   {
+    "f": "Singapore-Hawker_Centre.1973-74-WUS08151.jpg",
+    "w": 5859,
+    "h": 3906,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rainer Halama",
+    "desc": "Singapore - Hawker Centre - 1973/74"
+   },
+   {
+    "f": "Margaret_Drive_Hawker_Centre,_interior,_second_floor.jpg",
+    "w": 3000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kbseah",
+    "desc": "Margaret Drive Hawker Centre, a hawker centre in Singapore"
+   },
+   {
+    "f": "Bukit_Canberra_Hawker_Centre_(83435).jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kbseah",
+    "desc": "Bukit Canberra Hawker Centre, a hawker centre in Singapore."
    }
   ]
  }
