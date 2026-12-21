@@ -12,5 +12,9 @@ jobs:
           lftp --env-password -u ${{ secrets.FTP_USERNAME }} ${{ secrets.FTP_SERVER }} -e "set ftp:ssl-force true; set ftp:ssl-protect-data true; cls -la www > /tmp/ls.txt; bye"
           echo "files: $(wc -l < /tmp/ls.txt)"
           grep -iE 'index|htaccess|^d|dish\.css' /tmp/ls.txt || true
-          grep -iE 'soupjoumou|cotechino|blackbun' /tmp/ls.txt || echo "NOT ON SERVER"
-          for u in soupjoumou.html cotechino.html blackbun.html soupjoumou.jpg feijoada.html; do echo "== $u"; curl -s -o /tmp/b -w "%{http_code} %{size_download}\n" https://tabisurukitchen.com/$u; grep -o '<title>[^<]*' /tmp/b | head -1; done
+          set +e
+          for t in A AAAA NS TXT SOA CNAME; do echo "== $t"; dig +short tabisurukitchen.com $t; done
+          echo "== www"; dig +short www.tabisurukitchen.com
+          echo "== NS@8.8.8.8"; dig tabisurukitchen.com @8.8.8.8 | grep -E "status|ANSWER|AUTHORITY" ; dig +trace tabisurukitchen.com | tail -15
+          echo "== whois"; sudo apt-get install -y -qq whois >/dev/null 2>&1; whois tabisurukitchen.com | grep -iE "expir|status|name server" | head
+          echo "== sakura"; curl -s -o /dev/null -w "%{http_code}\n" http://sekainoshokutaku.sakura.ne.jp/soupjoumou.html
