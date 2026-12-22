@@ -1,1627 +1,1804 @@
 {
- "s12tou-0": {
-  "q": "Passenger pigeon",
+ "s13tre-0": {
+  "q": "Masaya volcano",
   "c": [
    {
-    "f": "Passenger_Pigeon_coloured.jpg",
-    "w": 1600,
-    "h": 2134,
-    "lic": "CC BY-SA 4.0",
-    "art": "Hogyncymru",
-    "desc": "Image of an adult female passenger pigeon, digitally enhanced and coloured by Welsh artist; Rhŷn Williams"
-   },
-   {
-    "f": "Passenger_pigeon_stereo_photo_front.tif",
-    "w": 5842,
-    "h": 2916,
-    "lic": "Public domain",
-    "art": "Eugene S. M. Haines",
-    "desc": "Stereo photo of mounted passenger pigeons and other birds"
-   },
-   {
-    "f": "Passenger_pigeon_stereo_photo_back.tif",
-    "w": 5823,
-    "h": 2916,
-    "lic": "Public domain",
-    "art": "Eugene S. M. Haines",
-    "desc": "Stereo photo of mounted passenger pigeons and other birds (back side)"
-   },
-   {
-    "f": "Passenger_pigeon_pelvis.jpg",
-    "w": 922,
-    "h": 580,
-    "lic": "CC BY-SA 4.0",
-    "art": "Skye McDavid",
-    "desc": "Passenger pigeon Ectopistes migratorius pelvis, NYSM VP 9965, New York State Museum, Albany, NY. From the Dutchess Quarry Caves, a Latest Pleistocene Paleoindig"
-   },
-   {
-    "f": "Passenger_pigeon_humerus.jpg",
-    "w": 1140,
-    "h": 697,
-    "lic": "CC BY-SA 4.0",
-    "art": "Skye McDavid",
-    "desc": "Passenger Pigeon Ectopistes migratorius humerus, NYSM VP 5981, New York State Museum, Albany, NY. From the Dutchess Quarry Caves, a Latest Pleistocene Paleoindi"
-   },
-   {
-    "f": "Passenger_pigeon_shoot.jpg",
-    "w": 4294,
-    "h": 3165,
-    "lic": "Public domain",
-    "art": "Smith Bennett[1]",
-    "desc": "Passenger pigeon flock being hunted in Louisiana. The Illustrated Shooting and Dramatic News."
-   },
-   {
-    "f": "Passenger_pigeon_tarsometatarsus.jpg",
-    "w": 548,
-    "h": 689,
-    "lic": "CC BY 4.0",
-    "art": "Skye McDavid",
-    "desc": "Passenger pigeon Ectopistes migratorius tarsometatarsus, NYSM VP 9492, New York State Museum, Albany, NY. From the Dutchess Quarry Caves, a Latest Pleistocene P"
-   },
-   {
-    "f": "Passenger_pigeon_6.jpg",
-    "w": 862,
-    "h": 827,
-    "lic": "CC BY 2.5",
-    "art": "James St. John",
-    "desc": "Original photo by taken by James St. John at the Field Museum of Natural History, Chicago, Illinois, USA. This version has a white background."
-   },
-   {
-    "f": "Ithaca_Guns_passenger_pigeon_ad.jpg",
-    "w": 1612,
-    "h": 2677,
-    "lic": "Public domain",
-    "art": "Ithaca Gun Company/Louis Agassiz Fuertes",
-    "desc": "Ithaca Guns ad with passenger pigeons"
-   },
-   {
-    "f": "Martha_last_passenger_pigeon_1912.jpg",
-    "w": 1587,
-    "h": 2206,
-    "lic": "Public domain",
-    "art": "Enno Meyer",
-    "desc": "Martha the last passenger pigeon."
-   },
-   {
-    "f": "Passenger_Pigeon_Profile_View_with_Shadow.jpg",
-    "w": 3329,
-    "h": 3619,
-    "lic": "Public domain",
-    "art": "J.G. Hubbard",
-    "desc": "Profile view of a passenger pigeon. Part of a group of pigeons that lived in captivity in the aviary of Professor C.O. Whitman, professor of Zoology at the Univ"
-   },
-   {
-    "f": "Passenger_Pigeon_memorial_at_Cincinnati_Zoo.jpg",
-    "w": 1836,
-    "h": 3264,
-    "lic": "CC BY 4.0",
-    "art": "William Tuttle",
-    "desc": "Passenger Pigeon memorials (statue and plaque) at Cincinnati Zoo. The Plaque reads \"The memorial, sponsored by the Langdon Club, is dedicated to “Martha”' Septe"
-   }
-  ]
- },
- "s12tou-1": {
-  "q": "Lac Saint-Jean",
-  "c": [
-   {
-    "f": "Lac_St-Jean_71.94640W_48.69243N.jpg",
-    "w": 1280,
-    "h": 986,
-    "lic": "Public domain",
-    "art": "NASA WorldWind",
-    "desc": "Lac Saint Jean, Quebec, Canada"
-   },
-   {
-    "f": "Geologic_History_Lac_Saint_Jean.jpg",
-    "w": 1839,
-    "h": 2708,
-    "lic": "CC0",
-    "art": "Paul H.",
-    "desc": "Schematic geologic cross section of Lac Saint Jean and enclosing Saguenay Graben illustrating the major stages in their geologic developement"
-   },
-   {
-    "f": "Île_Connelly_sur_le_lac_Saint-Jean,_Saint-Gédéon,_Québec,_Canada.jpg",
-    "w": 8192,
-    "h": 4608,
-    "lic": "CC BY 4.0",
-    "art": "Maxime Laterreur",
-    "desc": "Île Connelly on Lake Saint-Jean, Saint-Gédéon, Quebec, Canada"
-   },
-   {
-    "f": "Plage_Taillon,_située_sur_les_rives_du_lac_Saint-Jean,_dans_le_parc_national_de_la_Pointe-Taillon,_au_Saguenay–Lac-Saint-Jean,_Québec,_Canada.jpg",
-    "w": 8160,
-    "h": 4590,
-    "lic": "CC BY 4.0",
-    "art": "Maxime Laterreur",
-    "desc": "Plage Taillon, située sur les rives du lac Saint-Jean, dans le parc national de la Pointe-Taillon, au Saguenay–Lac-Saint-Jean, Québec, Canada."
-   },
-   {
-    "f": "Pointe-Taillon-Embouchure_de_la_rivière_Taillon_et_plage_en_2022.jpg",
-    "w": 2842,
-    "h": 1151,
-    "lic": "CC BY-SA 4.0",
-    "art": "1234HUGO",
-    "desc": "Magnificent natural beach on the northeast shore of Lac Saint-Jean in Taillon Park."
-   },
-   {
-    "f": "Lac_Simard,_Saint-Félix-d'Otis,_Québec,_Canada2.jpg",
-    "w": 8192,
-    "h": 4608,
-    "lic": "CC BY 4.0",
-    "art": "Maxime Laterreur",
-    "desc": "Lac Simard, Saint-Félix-d'Otis, Quebec, Canada. This is a small, wild, heart-shaped lake. In the foreground, you can see the outlet of Lac Simard; in the middle"
-   },
-   {
-    "f": "Vue_aérienne_du_marais_le_Rigolet_à_Métabetchouan–Lac-à-la-Croix,_en_bordure_du_lac_Saint-Jean,_Québec,_Canada.jpg",
-    "w": 8192,
-    "h": 4608,
-    "lic": "CC BY 4.0",
-    "art": "Maxime Laterreur",
-    "desc": "Vue aérienne du marais le Rigolet à Métabetchouan–Lac-à-la-Croix, en bordure du lac Saint-Jean, Québec, Canada"
-   },
-   {
-    "f": "Lac_Simard,_Saint-Félix-d'Otis,_Québec,_Canada.jpg",
-    "w": 8192,
-    "h": 4608,
-    "lic": "CC BY 4.0",
-    "art": "Maxime Laterreur",
-    "desc": "Lac Simard, Saint-Félix-d'Otis, Quebec, Canada. This is a small, wild, heart-shaped lake. In the foreground, you can see the outlet of Lac Simard; in the middle"
-   },
-   {
-    "f": "Bateau_naviguant_sur_le_Lac-Saint-Jean_(Québec).jpg",
-    "w": 3308,
-    "h": 2591,
-    "lic": "Public domain",
-    "art": "Unknown authorUnknown author",
-    "desc": "Images tirées des fonds de la société d'histoire du Lac-Saint-Jean."
-   },
-   {
-    "f": "Ville_fantôme_de_Val-Jalbert.jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY 4.0",
-    "art": "Mathieu BROSSAIS",
-    "desc": "Ville fantôme de Val-Jalbert (Québec), la rivière Ouiatchouan et le lac Saint-Jean"
-   },
-   {
-    "f": "Vue_aérienne_du_marais_le_Rigolet_à_Métabetchouan–Lac-à-la-Croix,_en_bordure_du_lac_Saint-Jean,_Québec,_Canada_3.jpg",
-    "w": 8192,
-    "h": 6144,
-    "lic": "CC BY 4.0",
-    "art": "Maxime Laterreur",
-    "desc": "Vue aérienne du marais le Rigolet à Métabetchouan–Lac-à-la-Croix, en bordure du lac Saint-Jean, Québec, Canada"
-   },
-   {
-    "f": "Lac_Saint-Jean.jpg",
-    "w": 2080,
-    "h": 1349,
-    "lic": "CC BY-SA 3.0",
-    "art": "Chicoutimi",
-    "desc": "Le Lac Saint-Jean vu de Saint-Gédéon"
-   }
-  ]
- },
- "s12che-0": {
-  "q": "Pat's King of Steaks",
-  "c": [
-   {
-    "f": "Pat's_King_of_Steaks_(Philadelphia,_Pennsylvania)_001_crop.jpg",
-    "w": 3057,
-    "h": 1562,
-    "lic": "CC BY-SA 3.0",
-    "art": "Leonard J. DeFrancisci",
-    "desc": "Pat's King of Steaks, 1237 East Passyunk Avenue, Philadelphia, Pennsylvania. Photograph taken at the corner of South 9th Street and Wharton Street."
-   },
-   {
-    "f": "Pat's_King_of_Steaks_(Philadelphia,_Pennsylvania)_001.jpg",
-    "w": 3648,
-    "h": 2736,
-    "lic": "CC BY-SA 3.0",
-    "art": "Leonard J. DeFrancisci",
-    "desc": "Pat's King of Steaks, 1237 East Passyunk Avenue, Philadelphia, Pennsylvania. Photograph taken at the corner of South 9th Street and Wharton Street."
-   },
-   {
-    "f": "Pats_King_of_Steaks_2023_jeh.jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Jim.henderson",
-    "desc": "Looking south on a sunny midday."
-   },
-   {
-    "f": "Pat's_King_of_Steaks.jpg",
-    "w": 3456,
-    "h": 2304,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ben Franske",
-    "desc": "Pat's King of Steaks in South Philadelphia, Pennsylvania."
-   },
-   {
-    "f": "Pat_S_King_Of_Steaks_(103680593).jpeg",
-    "w": 1536,
-    "h": 2048,
-    "lic": "CC BY 3.0",
-    "art": "Jason Knauer",
-    "desc": "500px provided description: You don't need lots of neon when you are the best. [#fast food ,#g12 ,#grease ,#Pennsylvania ,#Philadelphia ,#March ,#Cheesesteak]"
-   },
-   {
-    "f": "Pats_King_of_Steaks_(3022132828).jpg",
-    "w": 768,
-    "h": 1024,
+    "f": "Masaya_Volcano_(40405656870).jpg",
+    "w": 2592,
+    "h": 3888,
     "lic": "CC BY-SA 2.0",
-    "art": "Doug Kerr from Albany, NY, United States",
-    "desc": "Pat's King of Steaks in Philadelphia."
+    "art": "Dr. Alexey Yakovlev",
+    "desc": "Masaya, Nicaragua - Masaya, Nicaragua - smoke with a strong smell of sulphur."
    },
    {
-    "f": "Pats_King_of_Steaks_(3022132782).jpg",
-    "w": 1024,
-    "h": 768,
-    "lic": "CC BY-SA 2.0",
-    "art": "Doug Kerr from Albany, NY, United States",
-    "desc": "Pat's King of Steaks in Philadelphia."
-   },
-   {
-    "f": "Pats_steaks_philadelphia.jpg",
-    "w": 2448,
-    "h": 3264,
+    "f": "Masaya_Volcano_-_crater.jpg",
+    "w": 4618,
+    "h": 3464,
     "lic": "CC BY-SA 4.0",
-    "art": "Ii2nmd",
-    "desc": "Pats steaks"
+    "art": "Leon petrosyan",
+    "desc": "Masaya Volcano - crater"
    },
    {
-    "f": "PatsSteaks.jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY-SA 3.0",
-    "art": "Msc44 at English Wikipedia",
-    "desc": "Photographed January 21, 2005. Pat's King of Steaks."
-   },
-   {
-    "f": "Philly041907-002-PatsKingofSteaks.jpg",
-    "w": 3072,
-    "h": 2304,
-    "lic": "CC BY 3.0",
-    "art": "Bobak Ha'Eri",
-    "desc": "en:Pat's King of Steaks at dusk, Philadelphia, Pennsylvania."
-   },
-   {
-    "f": "PatsAtNight.jpg",
-    "w": 800,
-    "h": 600,
-    "lic": "CC BY-SA 3.0",
-    "art": "Msc44 at English Wikipedia",
-    "desc": "Photographed on December 5, 2005. Pat's King of Steaks, the self proclaimed \"King of Steaks,\" is open at many hours of the night."
-   },
-   {
-    "f": "Pats_King_of_Steaks_(3021300537).jpg",
-    "w": 1024,
-    "h": 768,
-    "lic": "CC BY-SA 2.0",
-    "art": "Doug Kerr from Albany, NY, United States",
-    "desc": "How to order at Pat's King of Steaks in Philadelphia."
-   }
-  ]
- },
- "s12che-1": {
-  "q": "Geno's Steaks",
-  "c": [
-   {
-    "f": "Genos_Steaks.JPG",
-    "w": 3116,
-    "h": 2325,
-    "lic": "CC BY-SA 2.5",
-    "art": "J.reed.",
-    "desc": "Geno's Steaks in Philadephia"
-   },
-   {
-    "f": "Geno's_Steaks_-_panoramio.jpg",
-    "w": 993,
-    "h": 768,
-    "lic": "CC BY 3.0",
-    "art": "Dameon Hudson",
-    "desc": "Geno's Steaks"
-   },
-   {
-    "f": "Geno's_Steaks.jpg",
-    "w": 2304,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ben Franske",
-    "desc": "Geno's Steaks in South Philadelphia, Pennsylvania."
-   },
-   {
-    "f": "Geno_S_Steaks_(103680591).jpeg",
-    "w": 1536,
-    "h": 2048,
-    "lic": "CC BY 3.0",
-    "art": "Jason Knauer",
-    "desc": "500px provided description: The \"other guy\" at the corner of 9th and Passyunk. [#fast food ,#g12 ,#grease ,#Pennsylvania ,#Philadelphia ,#March ,#Cheesesteak]"
-   },
-   {
-    "f": "Genos_Steaks_(3022132882).jpg",
-    "w": 1024,
-    "h": 768,
-    "lic": "CC BY-SA 2.0",
-    "art": "Doug Kerr from Albany, NY, United States",
-    "desc": "Geno's Steaks, or as I like to call it, \"Steak Vegas\", in Philadelphia."
-   },
-   {
-    "f": "Genos_Steaks_(3021300465).jpg",
-    "w": 768,
-    "h": 1024,
-    "lic": "CC BY-SA 2.0",
-    "art": "Doug Kerr from Albany, NY, United States",
-    "desc": "Geno's Steaks, or as I like to call it, \"Steak Vegas\", in Philadelphia."
-   },
-   {
-    "f": "Genoa_steaks_philadelphia.jpg",
-    "w": 2448,
-    "h": 3264,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ii2nmd",
-    "desc": "Genoa steaks"
-   },
-   {
-    "f": "Philly041907-004-GenosSteaks.jpg",
-    "w": 2144,
+    "f": "Masaya_volcano_in_Nicaragua_-_2013-01-11.jpg",
+    "w": 2784,
     "h": 1568,
-    "lic": "CC BY 3.0",
-    "art": "Bobak Ha'Eri",
-    "desc": "Geno's Steaks at dusk, Philadelphia, Pennsylvania."
-   },
-   {
-    "f": "Geno's.jpg",
-    "w": 1024,
-    "h": 850,
-    "lic": "CC BY-SA 3.0",
-    "art": "Jason Lynch",
-    "desc": "Geno's Steaks in south Philadelphia."
-   },
-   {
-    "f": "Geno's_Steaks_-_panoramio_(1).jpg",
-    "w": 1600,
-    "h": 542,
-    "lic": "CC BY 3.0",
-    "art": "Dameon Hudson",
-    "desc": "Geno's Steaks"
-   },
-   {
-    "f": "Geno's_Steaks_October_2025.jpg",
-    "w": 4608,
-    "h": 2072,
-    "lic": "CC0",
-    "art": "Wobbanight",
-    "desc": "Famous restaurant in south Philadelphia"
-   },
-   {
-    "f": "Genosday_1.jpg",
-    "w": 1504,
-    "h": 1000,
-    "lic": "Public domain",
-    "art": "Jay Donahue",
-    "desc": "Geno's Steaks in Philadephia"
-   }
-  ]
- },
- "s12lan-0": {
-  "q": "Lángos",
-  "c": [
-   {
-    "f": "Lángos,_13_December_2023.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "SonoGrazy",
-    "desc": "Lángos preparato a Budapest nel 2023"
-   },
-   {
-    "f": "Hungarian_Lángos.jpg",
-    "w": 5312,
-    "h": 3984,
-    "lic": "CC BY-SA 4.0",
-    "art": "MichalPL",
-    "desc": "Lángos"
-   },
-   {
-    "f": "The_last_Lángos.jpg",
-    "w": 3648,
-    "h": 2736,
-    "lic": "CC BY-SA 4.0",
-    "art": "Elekes Andor",
-    "desc": "The last Lángos. On the 28th of February, 2020. Retro Lángos Büfé closing."
-   },
-   {
-    "f": "Langos_Eger_Hungary.jpg",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "sikeri",
-    "desc": "Langos Eger Hungary"
-   },
-   {
-    "f": "Lángos_groß.jpg",
-    "w": 2976,
-    "h": 2141,
-    "lic": "CC BY-SA 3.0",
-    "art": "Kobako",
-    "desc": "Lángos"
-   },
-   {
-    "f": "Langos_with_prawns.JPG",
-    "w": 2592,
-    "h": 1944,
-    "lic": "CC BY-SA 3.0",
-    "art": "Niklas Henriksson",
-    "desc": "Home made langos with prawn and caviar."
-   },
-   {
-    "f": "Langø_-_lystbådehavnen.JPG",
-    "w": 2592,
-    "h": 1944,
-    "lic": "CC BY-SA 3.0",
-    "art": "Hubertus45",
-    "desc": "The yacht habour \"Langø Lystbådehavn\" at the fishing village \"Langø\" located on the island Lolland im east Denmark."
-   },
-   {
-    "f": "Gedenktafel_Józsa_Lángos,_Szent_Borbála_Straße,_2021_Tatabánya-Óváros.jpg",
-    "w": 1972,
-    "h": 1576,
-    "lic": "CC BY-SA 3.0",
-    "art": "Globetrotter19",
-    "desc": "'Árkád' building. A three storey residential building with a arcade extension, shops services Plaque to Józsa Lángos is on its facade - c. 3-7 Szent Borbála Str"
-   },
-   {
-    "f": "Az_utolsó_lángosra_várva.jpg",
-    "w": 3648,
-    "h": 2736,
-    "lic": "CC BY-SA 4.0",
-    "art": "Elekes Andor",
-    "desc": "Retro Lángos Büfé."
-   },
-   {
-    "f": "Frankfurt_Mainfest_2025_-_(lángos).jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Dr. Thomas Liptak",
-    "desc": "Frankfurt am Main: de:Mainfest (de:Lángos-Stand)"
-   },
-   {
-    "f": "Lángos_ingredients.png",
-    "w": 1485,
-    "h": 1788,
-    "lic": "CC BY-SA 4.0",
-    "art": "GeoO",
-    "desc": "Lángos ingredients. The visual was created on the basis of free images."
-   },
-   {
-    "f": "Last_countdown.jpg",
-    "w": 2905,
-    "h": 2549,
-    "lic": "CC BY-SA 4.0",
-    "art": "Elekes Andor",
-    "desc": "Last countdown on the 28th of February, 2020. Buldózer Party crew."
-   }
-  ]
- },
- "s12lan-1": {
-  "q": "Balaton beach",
-  "c": [
-   {
-    "f": "Balaton._Beach_in_Balatonföldvár.jpg",
-    "w": 3456,
-    "h": 2304,
-    "lic": "CC BY-SA 4.0",
-    "art": "Pudelek",
-    "desc": "Beach in Balatonföldvár, Hungary"
-   },
-   {
-    "f": "Balaton_-_beach_in_Balatonföldvár.JPG",
-    "w": 2592,
-    "h": 1944,
-    "lic": "CC BY-SA 3.0",
-    "art": "Pudelek (Marcin Szala)",
-    "desc": "Beach in Balatonföldvár, Hungary"
-   },
-   {
-    "f": "Wodzisław_Śląski,_Balaton,_plaża.jpg",
-    "w": 1779,
-    "h": 1001,
-    "lic": "CC BY-SA 4.0",
-    "art": "Bartłomiej Wieczorek",
-    "desc": "The beach at the Balaton water reservoir in Wodzisław Śląski, Poland"
-   },
-   {
-    "f": "Balaton_-_Fonyod_beach_-_panoramio.jpg",
-    "w": 1280,
-    "h": 960,
-    "lic": "CC BY-SA 3.0",
-    "art": "Andrzej Harassek",
-    "desc": "Balaton - Fonyod beach"
-   },
-   {
-    "f": "Man_in_Lake_Balaton_Fortepan_15356.jpg",
-    "w": 1127,
-    "h": 944,
-    "lic": "CC BY-SA 3.0",
-    "art": "FOTO:Fortepan — ID 15356: Adományozó/Donor: Pálfi Balázs. archive copy at the Wa",
-    "desc": "Location: Hungary, Lake Balaton"
-   },
-   {
-    "f": "View_of_Lake_Balaton_from_Siófok_2010.jpg",
-    "w": 9016,
-    "h": 2773,
-    "lic": "CC BY-SA 3.0",
-    "art": "Gothika",
-    "desc": "A Balaton Siófoknál"
-   },
-   {
-    "f": "Balaton,_Tihany_2.jpg",
-    "w": 2592,
-    "h": 1944,
-    "lic": "CC BY-SA 4.0",
-    "art": "Christo",
-    "desc": "Balaton, Tihany"
-   },
-   {
-    "f": "Hungary,_Lake_Balaton_Fortepan_8633.jpg",
-    "w": 2882,
-    "h": 2046,
-    "lic": "CC BY-SA 3.0",
-    "art": "FOTO:Fortepan — ID 8633: Adományozó/Donor: Saly Noémi.",
-    "desc": "Location: Hungary, Lake Balaton"
-   },
-   {
-    "f": "Balatonboglár,_Balaton,_170.jpg",
-    "w": 4288,
-    "h": 2848,
-    "lic": "CC BY-SA 4.0",
-    "art": "Christo",
-    "desc": "Balatonboglár, Balaton"
-   },
-   {
-    "f": "Balatonlelle,_Balaton,_11.jpg",
-    "w": 4288,
-    "h": 2848,
-    "lic": "CC BY-SA 4.0",
-    "art": "Christo",
-    "desc": "Balatonlelle, Balaton"
-   },
-   {
-    "f": "Balatonaliga,_Balaton,_28.jpg",
-    "w": 4288,
-    "h": 2848,
-    "lic": "CC BY-SA 4.0",
-    "art": "Christo",
-    "desc": "Balatonaliga, Balaton"
-   },
-   {
-    "f": "Balatonboglár,_Balaton,_142.jpg",
-    "w": 2848,
-    "h": 4288,
-    "lic": "CC BY-SA 4.0",
-    "art": "Christo",
-    "desc": "Balatonboglár, Balaton"
-   }
-  ]
- },
- "s12lob-0": {
-  "q": "Lobiani",
-  "c": [
-   {
-    "f": "Lobiani,_Restaurant_Aragvi.jpg",
-    "w": 5184,
-    "h": 3456,
     "lic": "CC BY-SA 2.0",
-    "art": "Sandra C from Canada",
-    "desc": "Aragvi 832 Sheppard Ave W, Toronto"
+    "art": "inga (lil'latvian on Flickr) https://www.flickr.com/people/ingalatvia/",
+    "desc": "Masaya volcano in Nicaragua."
    },
    {
-    "f": "Georgian_cuisine_(33309208688).jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY 2.0",
-    "art": "Gigi Griffis from Full-Time Traveler",
-    "desc": "You may use this photo free IF you link back to &lt;a href=\"http://viciousfoodie.com\" rel=\"noreferrer nofollow\"&gt;viciousfoodie.com&lt;/a&gt;. Links MUST be do"
-   },
-   {
-    "f": "Georgian_cuisine_(32242676327).jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY 2.0",
-    "art": "Gigi Griffis from Full-Time Traveler",
-    "desc": "You may use this photo free IF you link back to &lt;a href=\"http://viciousfoodie.com\" rel=\"noreferrer nofollow\"&gt;viciousfoodie.com&lt;/a&gt;. Links MUST be do"
-   },
-   {
-    "f": "Georgian_cuisine_(40219718923).jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY 2.0",
-    "art": "Gigi Griffis from Full-Time Traveler",
-    "desc": "You may use this photo free IF you link back to &lt;a href=\"http://viciousfoodie.com\" rel=\"noreferrer nofollow\"&gt;viciousfoodie.com&lt;/a&gt;. Links MUST be do"
-   },
-   {
-    "f": "Lobiani_-_bean-filled_bread.jpg",
-    "w": 960,
-    "h": 742,
+    "f": "Masaya_volcano_crater_and_lava_glow,_2003._Nicaragua.jpg",
+    "w": 1680,
+    "h": 2240,
     "lic": "CC BY-SA 4.0",
-    "art": "Eka Samkharadze",
-    "desc": "ლობიანი"
-   }
-  ]
- },
- "s12lob-1": {
-  "q": "Qvevri",
-  "c": []
- },
- "s12men-0": {
-  "q": "Menemen",
-  "c": [
-   {
-    "f": "Menemen,_İzmir,_Turkey.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 3.0",
-    "art": "Ahmet Gürsakal",
-    "desc": "Menemen Republic Square"
+    "art": "DavidMPyle",
+    "desc": "The pit crater of Masaya volcano, Nicaragua, in 2003. Glow from an open vent to the magma below; fume of volcanic acid sulphate droplets."
    },
    {
-    "f": "Turkish_egg_dish_Menemen.jpg",
-    "w": 752,
-    "h": 599,
-    "lic": "CC BY-SA 4.0",
-    "art": "E4024",
-    "desc": "Menemen"
-   },
-   {
-    "f": "Neon_Teikhos'un_Keçileri,_İzmir_-_Menemen_Yanık_Köy.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ferit BAYCUMAN",
-    "desc": "Neon Teikhos'un Keçileri, İzmir - Menemen Yanık Köy Neon Teikhos Antik Kenti... Doğa Köy - Yanık Köy"
-   },
-   {
-    "f": "Menemen_Emiralem_Strawberry.jpg",
-    "w": 2048,
-    "h": 1152,
-    "lic": "CC BY-SA 4.0",
-    "art": "Samizambak",
-    "desc": "Menemen Emiralem Çileği"
-   },
-   {
-    "f": "Çiğli-Foça_Road,_Kubilay_Cd.jpg",
-    "w": 3840,
-    "h": 2160,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ayratayrat",
-    "desc": "Çiğli-Foça Road, Kubilay Cd."
-   },
-   {
-    "f": "Menemen_Gediz_Bridge.jpg",
-    "w": 2048,
-    "h": 1152,
-    "lic": "CC BY-SA 4.0",
-    "art": "B'Tian P. Dorsam",
-    "desc": "The old Menemen Gediz Bridge."
-   },
-   {
-    "f": "Menemen_Gediz_2.jpg",
-    "w": 2048,
-    "h": 1152,
-    "lic": "CC BY-SA 4.0",
-    "art": "B'Tian P. Dorsam",
-    "desc": "The Menemen Gediz Bridge."
-   },
-   {
-    "f": "Menemen_in_pan.jpg",
-    "w": 4608,
+    "f": "Masaya_Volcano_(40405656890).jpg",
+    "w": 3888,
     "h": 2592,
-    "lic": "CC BY-SA 4.0",
-    "art": "FakirNL",
-    "desc": "Menemen (Turkish breakfast dish with eggs in spicy tomato sauce) in a pan"
+    "lic": "CC BY-SA 2.0",
+    "art": "Dr. Alexey Yakovlev",
+    "desc": "Masaya, Nicaragua - smoke with a strong smell of sulphur."
    },
    {
-    "f": "Menemen_and_ayran.jpg",
+    "f": "Masaya_volcano_in_Nicaragua_-_2013-01-11_B.jpg",
     "w": 2560,
     "h": 1920,
-    "lic": "CC BY-SA 4.0",
-    "art": "E4024",
-    "desc": "\"Menemen\" is both a sunday breakfast or brunch item in Turkey and a small lunch at the same time. When it is eaten in breakfast is generally accompanied by tea,"
+    "lic": "CC BY-SA 2.0",
+    "art": "inga (lil'latvian on Flickr) https://www.flickr.com/people/ingalatvia/",
+    "desc": "Masaya volcano in Nicaragua."
    },
    {
-    "f": "Çiğli-Foça_Road,_Kubilay_Cd_2.jpg",
-    "w": 3840,
-    "h": 2160,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ayratayrat",
-    "desc": "Çiğli-Foça Road, Kubilay Cd"
+    "f": "Crater_of_Masaya_Volcano_,_Nicaragua_-_panoramio.jpg",
+    "w": 2032,
+    "h": 1524,
+    "lic": "CC BY 3.0",
+    "art": "belemita@gmail.com",
+    "desc": "Crater of Masaya Volcano , Nicaragua"
    },
    {
-    "f": "Menemen_with_cheese.jpg",
-    "w": 2560,
-    "h": 1920,
+    "f": "Pele's_hair,_Santiago_Crater,_Nindiri_Volcano,_Masaya_Volcano_National_Park,_Nicaragua.jpg",
+    "w": 2988,
+    "h": 5312,
     "lic": "CC BY-SA 4.0",
-    "art": "E4024",
-    "desc": "Menemen with cheese in an Ankara bistro. The menemen was good enough, the cheese addition is dull."
+    "art": "Pi3.124",
+    "desc": "Pele's hair, Santiago Crater, Nindiri Volcano, Masaya Volcano National Park, Nicaragua"
    },
    {
-    "f": "Menemen_in_a_sahan.jpg",
-    "w": 2560,
-    "h": 1920,
-    "lic": "CC BY-SA 4.0",
-    "art": "E4024",
-    "desc": "\"Menemen\" (Turkish dish whose basic ingredients are eggs and tomatoes) in a \"sahan\" (copper cooking pan with two handles)."
+    "f": "Nicaragua_-_Masaya_Volcano_National_Park_-_panoramio_(1).jpg",
+    "w": 3648,
+    "h": 2056,
+    "lic": "CC BY 3.0",
+    "art": "randreu",
+    "desc": "Nicaragua - Masaya Volcano National Park"
+   },
+   {
+    "f": "Nicaragua_-_Masaya_Volcano_National_Park_-_panoramio.jpg",
+    "w": 3648,
+    "h": 2056,
+    "lic": "CC BY 3.0",
+    "art": "randreu",
+    "desc": "Nicaragua - Masaya Volcano National Park"
+   },
+   {
+    "f": "Nicaragua_-_Masaya_Volcano_National_Park,_MAE_XI_-_panoramio.jpg",
+    "w": 3648,
+    "h": 2056,
+    "lic": "CC BY 3.0",
+    "art": "randreu",
+    "desc": "Nicaragua - Masaya Volcano National Park, MAE XI"
+   },
+   {
+    "f": "Volcán_Masaya_crater_-_Nicaragua.jpg",
+    "w": 2848,
+    "h": 2134,
+    "lic": "CC BY 2.0",
+    "art": "Adalberto Hernandez Vega",
+    "desc": "Masaya, Nicaragua"
    }
   ]
  },
- "s12men-1": {
-  "q": "Simit",
+ "s13tre-1": {
+  "q": "Tres leches cake",
   "c": [
    {
-    "f": "Simit-2x.JPG",
+    "f": "Tres_leches_cake.jpg",
     "w": 2560,
     "h": 1920,
-    "lic": "CC BY-SA 3.0",
+    "lic": "CC BY-SA 2.0",
     "art": "",
     "desc": ""
    },
    {
-    "f": "Simit,_salah_satu_roti_khas_Turki.jpg",
-    "w": 591,
-    "h": 1280,
-    "lic": "CC0",
-    "art": "Tianadara",
-    "desc": "Simit, salah satu roti khas Turki"
-   },
-   {
-    "f": "Simit_(rectangular).jpg",
-    "w": 2560,
-    "h": 1920,
-    "lic": "CC BY-SA 4.0",
-    "art": "E4024",
-    "desc": "Simit (almost rectangular) in Turkey. Nowadays, the traditional round form is not an unchangeable element of simit, as they also make triangular and even heart-"
-   },
-   {
-    "f": "SİMİT.jpg",
-    "w": 3048,
-    "h": 4064,
-    "lic": "CC0",
-    "art": "NGAÏPORO GAËTAN ROCH",
-    "desc": "Simit is a traditional Turkish bread in the shape of a ring, covered with roasted sesame seeds and baked to a golden color."
-   },
-   {
-    "f": "Simits_on_a_street_stand_in_Istanbul.jpg",
-    "w": 6568,
-    "h": 4568,
-    "lic": "CC BY-SA 4.0",
-    "art": "Miomir Magdevski",
-    "desc": "Simits on a street stand for food sales"
-   },
-   {
-    "f": "Simit_vendor_next_to_checkpoint,_Nicosia.jpg",
-    "w": 1200,
-    "h": 756,
-    "lic": "CC BY-SA 4.0",
-    "art": "Nicosia Turkish Municipality",
-    "desc": "Simit vendor next to checkpoint, Nicosia"
-   },
-   {
-    "f": "Infotafel_Simit_20220816_HOF00799_RAW-Export.png",
-    "w": 6336,
-    "h": 9504,
-    "lic": "CC BY 4.0",
-    "art": "Foto: PantheraLeo1359531 Tafel: unbekannt (wenn bekannt, bitte nachtragen)",
-    "desc": "Information board about the Turkish sesame curl Simit. The board is located at the intersection of Karolinenstraße/Karlstraße."
-   },
-   {
-    "f": "Баварски_ѓевреци.jpg",
-    "w": 4624,
-    "h": 3468,
-    "lic": "CC BY-SA 4.0",
-    "art": "Тиверополник",
-    "desc": "Баварски ѓевреци"
-   },
-   {
-    "f": "Охридски_варен_ѓеврек.jpg",
-    "w": 4624,
-    "h": 3468,
-    "lic": "CC BY-SA 4.0",
-    "art": "Тиверополник",
-    "desc": "Охридски варен ѓеврек"
-   },
-   {
-    "f": "\"Simit,\"_a_Traditional_Turkish_Street_Food_16.11.2026.jpg",
-    "w": 3072,
-    "h": 4080,
-    "lic": "CC BY 4.0",
-    "art": "Wiki leylek",
-    "desc": "\"Simit,\" a traditional Turkish street food."
-   },
-   {
-    "f": "Seyyar_Simit_Arabası_İstanbul_29-02-2025.jpg",
-    "w": 3456,
-    "h": 4608,
-    "lic": "CC BY-SA 4.0",
-    "art": "Wiki leylek",
-    "desc": "Turkish Simit Seller"
-   },
-   {
-    "f": "Ayşe_Kadın_Simit_Fırını.JPG",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Sadrettin",
-    "desc": "Ayşe Kadın Simit Fırını"
-   }
-  ]
- },
- "s12tte-0": {
-  "q": "Gungjung tteokbokki",
-  "c": []
- },
- "s12tte-1": {
-  "q": "Bunsik",
-  "c": [
-   {
-    "f": "Korean_fishcake_bunsik_eoumuk_01.jpg",
-    "w": 1166,
-    "h": 1600,
-    "lic": "CC0",
-    "art": "Hankook12",
-    "desc": "bunsik eoumuk"
-   },
-   {
-    "f": "Korean_fishcake_bunsik_eoumuk_02.jpg",
-    "w": 1060,
-    "h": 1600,
-    "lic": "CC0",
-    "art": "Hankook12",
-    "desc": "bunsik eoumuk"
-   },
-   {
-    "f": "Bunsik_stall.jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 2.0",
-    "art": "Jens Ohlig",
-    "desc": "Bunsik stall with twigim (fritters), sundae (blood sausage), tteok-bokki (stir-fried rice cakes), and eomuk-kkochi (fish cake skewers)"
-   },
-   {
-    "f": "Tteokbokki_Bunsik_Korean_food_01.jpg",
-    "w": 1246,
-    "h": 1600,
-    "lic": "CC0",
-    "art": "Hankook12",
-    "desc": "Tteokbokki Bunsik Korean food"
-   },
-   {
-    "f": "Tteokbokki_Bunsik_Korean_food_02.jpg",
-    "w": 1615,
-    "h": 1600,
-    "lic": "CC0",
-    "art": "Hankook12",
-    "desc": "Tteokbokki Bunsik Korean food"
-   },
-   {
-    "f": "Korean.snack-Tteokbokki-Mandu-01.jpg",
-    "w": 3008,
-    "h": 2008,
-    "lic": "CC BY-SA 2.0",
-    "art": "by 南宮博士",
-    "desc": "Tteokbokki, hot and spicy rice cake in Korean cuisine"
-   },
-   {
-    "f": "2020-03-11_12.23.44_분식집.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC0",
-    "art": "MatthieuRicard",
-    "desc": "bunsikjib"
-   },
-   {
-    "f": "2020-03-11_12.24.50_분식집.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC0",
-    "art": "MatthieuRicard",
-    "desc": "bunsikjib"
-   },
-   {
-    "f": "Bibimbap,_Joayo_Bunsik,_Galeria_Handlowa_Madison,_Gdaňsk_-_Śródmieście,_Pomořské_vojvodství,_Polsko,_2026.jpg",
+    "f": "Tres_leches_cake,_Germany.jpg",
     "w": 4000,
     "h": 3000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Fry72 (Karel Frydrýšek)",
-    "desc": "Bibimbap, Joayo Bunsik, Galeria Handlowa Madison, Gdaňsk - Śródmieście, Pomořské vojvodství, Polsko, 2026"
-   },
-   {
-    "f": "Bunsik,_Nellie_-_DPLA_-_3bc5e45866c158f4b56ca0e6ce071aae.jpg",
-    "w": 1596,
-    "h": 1014,
-    "lic": "Public domain",
-    "art": "U.S. District Court for the Southern District of New York. 1814",
-    "desc": ""
-   },
-   {
-    "f": "Seoul_Bunsik_Tunjungan_64.jpg",
-    "w": 3264,
-    "h": 4896,
-    "lic": "CC BY-SA 4.0",
-    "art": "Liannnsy",
-    "desc": "Outlet Seoul Bunsik di jl. Tunjungan"
-   },
-   {
-    "f": "LogoSeoulBunsik.png",
-    "w": 1994,
-    "h": 1618,
     "lic": "CC BY 4.0",
-    "art": "Seoul Bunsik ID",
-    "desc": "Logo Seoul Bunsik"
-   }
-  ]
- },
- "s12ant-0": {
-  "q": "Señor de los Milagros procesión",
-  "c": [
-   {
-    "f": "Procesión_del_Señor_de_los_Milagros_del_distrito_de_Ate.jpg",
-    "w": 4284,
-    "h": 5712,
-    "lic": "CC BY-SA 4.0",
-    "art": "Amaico",
-    "desc": "Procesión del Señor de los Milagros del distrito de Ate donde se ve a la Virgen de la Nube"
+    "art": "Struppig taucher",
+    "desc": "This image depicts a piece of tres leches cake with topping"
    },
    {
-    "f": "Procesión_del_Señor_de_los_Milagros_de_Barranco.jpg",
-    "w": 960,
-    "h": 720,
-    "lic": "CC BY-SA 3.0",
-    "art": "Mililo2012",
-    "desc": "Cientos de fieles acompañan al Señor en su Llegada a la Parroquia de los Padres Oblatos 2011"
-   },
-   {
-    "f": "Procesión_Señor_de_los_Milagros_Lunahuana_2026_09.jpg",
-    "w": 4240,
-    "h": 2832,
-    "lic": "CC BY-SA 4.0",
-    "art": "Futuropopular",
-    "desc": "Procesión Señor de los Milagros Lunahuana 2026"
-   },
-   {
-    "f": "Procesión_Señor_de_los_Milagros_Lunahuana_2026_21.jpg",
-    "w": 4240,
-    "h": 2832,
-    "lic": "CC BY-SA 4.0",
-    "art": "Futuropopular",
-    "desc": "Procesión Señor de los Milagros Lunahuana 2026"
-   },
-   {
-    "f": "Procesión_Señor_de_los_Milagros_Lunahuana_2026_15.jpg",
-    "w": 4240,
-    "h": 2832,
-    "lic": "CC BY-SA 4.0",
-    "art": "Futuropopular",
-    "desc": "Procesión Señor de los Milagros Lunahuana 2026"
-   },
-   {
-    "f": "Procesión_Señor_de_los_Milagros_Lunahuana_2026_08.jpg",
-    "w": 4240,
-    "h": 2832,
-    "lic": "CC BY-SA 4.0",
-    "art": "Futuropopular",
-    "desc": "Procesión Señor de los Milagros Lunahuana 2026"
-   },
-   {
-    "f": "Procesión_Señor_de_los_Milagros_Lunahuana_2026_02.jpg",
-    "w": 4240,
-    "h": 2832,
-    "lic": "CC BY-SA 4.0",
-    "art": "Futuropopular",
-    "desc": "Procesión Señor de los Milagros Lunahuana 2026"
-   },
-   {
-    "f": "Procesión_Señor_de_los_Milagros_Lunahuana_2026_12.jpg",
-    "w": 4240,
-    "h": 2832,
-    "lic": "CC BY-SA 4.0",
-    "art": "Futuropopular",
-    "desc": "Procesión Señor de los Milagros Lunahuana 2026"
-   },
-   {
-    "f": "Procesión_Señor_de_los_Milagros_Lunahuana_2026_19.jpg",
-    "w": 4240,
-    "h": 2832,
-    "lic": "CC BY-SA 4.0",
-    "art": "Futuropopular",
-    "desc": "Procesión Señor de los Milagros Lunahuana 2026"
-   },
-   {
-    "f": "Procesión_Señor_de_los_Milagros_Lunahuana_2026_07.jpg",
-    "w": 4240,
-    "h": 2832,
-    "lic": "CC BY-SA 4.0",
-    "art": "Futuropopular",
-    "desc": "Procesión Señor de los Milagros Lunahuana 2026"
-   },
-   {
-    "f": "Procesión_Señor_de_los_Milagros_Lunahuana_2026_11.jpg",
-    "w": 4240,
-    "h": 2832,
-    "lic": "CC BY-SA 4.0",
-    "art": "Futuropopular",
-    "desc": "Procesión Señor de los Milagros Lunahuana 2026"
-   },
-   {
-    "f": "Procesión_Señor_de_los_Milagros_Lunahuana_2026_06.jpg",
-    "w": 2832,
-    "h": 4240,
-    "lic": "CC BY-SA 4.0",
-    "art": "Futuropopular",
-    "desc": "Procesión Señor de los Milagros Lunahuana 2026"
-   }
-  ]
- },
- "s12ant-1": {
-  "q": "Anticuchos",
-  "c": [
-   {
-    "f": "Sliced-up_anticuchos_on_a_plate.jpg",
-    "w": 2533,
-    "h": 1281,
-    "lic": "CC0",
-    "art": "Ser Amantio di Nicolao",
-    "desc": "Sliced-up anticuchos on a plate"
-   },
-   {
-    "f": "Anticuchos_on_a_skewer,_Raices_Peruvian_Cuisine.jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC0",
-    "art": "Ser Amantio di Nicolao",
-    "desc": "Anticuchos on a skewer"
-   },
-   {
-    "f": "Anticucho_del_Perú.JPG",
-    "w": 2560,
-    "h": 1920,
-    "lic": "CC BY-SA 3.0",
-    "art": "No machine-readable author provided. Manuel González Olaechea assumed (based on ",
-    "desc": "Description: Peruvian cuisine Name: Anticucho Country : Peru Photographer: © Manuel González Olaechea y Franco Shot date : February, 10th , 2007"
-   },
-   {
-    "f": "Anticuchos_-_Flickr_-_rvcolmenares.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY-SA 2.0",
-    "art": "Rosa Virginia Colmenares from Santiago, Chile",
-    "desc": "Anticuchos"
-   },
-   {
-    "f": "Cochabamba_-_Bolivia_-_Salay_dancers_eating_anticuchos.jpg",
-    "w": 762,
-    "h": 1041,
-    "lic": "CC BY-SA 4.0",
-    "art": "Guillotinado",
-    "desc": "Danzarines de salay compartiendo un anticucho después de la entrada del Corso de Corsos del carnaval cochabambino 2026"
-   },
-   {
-    "f": "Anticuchos!.JPG",
-    "w": 4752,
-    "h": 3168,
-    "lic": "CC BY-SA 4.0",
-    "art": "Isabel Saavedra Fierro",
-    "desc": "Comida deliciosamente típica Chilena!!!"
-   },
-   {
-    "f": "Anticuchos!!!.jpg",
-    "w": 2160,
-    "h": 3840,
-    "lic": "CC BY-SA 4.0",
-    "art": "Salome22081983",
-    "desc": "Los anticuchos son trozos de carne ensartadas en un fierro delgado, el cual se asa en la parrilla. Los anticuchos llevan carne de vacuno, trozos de cebolla, lon"
-   },
-   {
-    "f": "Anticuchos_de_Corazon.jpg",
-    "w": 3120,
-    "h": 4160,
-    "lic": "CC0",
-    "art": "August Dominus",
-    "desc": "peruansko jelo anticuchos de corazon, posluženo u restoranu u Arequipi"
-   },
-   {
-    "f": "Anticuchos_en_Lima.jpg",
-    "w": 3456,
-    "h": 5184,
-    "lic": "CC BY 2.0",
-    "art": "Heather Sperling",
-    "desc": "Anticuchos at Mistura"
-   },
-   {
-    "f": "Anticuchos_01.JPG",
-    "w": 4608,
-    "h": 3072,
-    "lic": "CC BY-SA 4.0",
-    "art": "Marco Antonio Correa Flores",
-    "desc": "Anticuchos en la parrilla"
-   },
-   {
-    "f": "Anticuchos_(3551951757).jpg",
-    "w": 667,
-    "h": 1000,
-    "lic": "CC BY 2.0",
-    "art": "Jennifer Woodard Maderazo from Barcelona, Spain",
-    "desc": "at La Mar. &lt;a href=\"http://www.yelp.com/biz/la-mar-cebicheria-peruana-san-francisco-2\" rel=\"noreferrer nofollow\"&gt;www.yelp.com/biz/la-mar-cebicheria-peruan"
-   },
-   {
-    "f": "Anticuchos_y_mollejitas.jpg",
-    "w": 800,
-    "h": 600,
-    "lic": "CC BY 2.0",
-    "art": "Jorge Gobbi",
-    "desc": "El plato de anticuchos y mollejitas que comí en Puro Corazón, un restaurante en San Miguel, Lima, que se especializa en platos basados en corazón de vaca. En el"
-   }
-  ]
- },
- "s12chi-0": {
-  "q": "Chili queens San Antonio",
-  "c": [
-   {
-    "f": "West_elevation_-_San_Antonio_City_Hall,_Military_Plaza,_San_Antonio,_Bexar_County,_TX_HABS_TEX,15-SANT,29-4.tif",
-    "w": 5000,
-    "h": 3608,
-    "lic": "Public domain",
-    "art": "",
-    "desc": "Kramer, Otto; Maverick, Maury"
-   },
-   {
-    "f": "East_and_south_elevations_-_San_Antonio_City_Hall,_Military_Plaza,_San_Antonio,_Bexar_County,_TX_HABS_TEX,15-SANT,29-1.tif",
-    "w": 5000,
-    "h": 3968,
-    "lic": "Public domain",
-    "art": "",
-    "desc": "Kramer, Otto; Maverick, Maury"
-   },
-   {
-    "f": "East_and_north_elevations_-_San_Antonio_City_Hall,_Military_Plaza,_San_Antonio,_Bexar_County,_TX_HABS_TEX,15-SANT,29-2.tif",
-    "w": 5000,
-    "h": 4001,
-    "lic": "Public domain",
-    "art": "",
-    "desc": "Kramer, Otto; Maverick, Maury"
-   },
-   {
-    "f": "East_and_south_elevations_-_San_Antonio_City_Hall,_Military_Plaza,_San_Antonio,_Bexar_County,_TX_HABS_TEX,15-SANT,29-5.tif",
-    "w": 5000,
-    "h": 3610,
-    "lic": "Public domain",
-    "art": "",
-    "desc": "Kramer, Otto; Maverick, Maury"
-   },
-   {
-    "f": "East_and_north_elevations,_approximately_1960s_-_San_Antonio_City_Hall,_Military_Plaza,_San_Antonio,_Bexar_County,_TX_HABS_TEX,15-SANT,29-3.tif",
-    "w": 5000,
-    "h": 4014,
-    "lic": "Public domain",
-    "art": "",
-    "desc": "Kramer, Otto; Maverick, Maury"
-   },
-   {
-    "f": "East_and_south_elevations,southeast_corner_-_San_Antonio_City_Hall,_Military_Plaza,_San_Antonio,_Bexar_County,_TX_HABS_TEX,15-SANT,29-6.tif",
-    "w": 3584,
-    "h": 5000,
-    "lic": "Public domain",
-    "art": "",
-    "desc": "Kramer, Otto; Maverick, Maury"
-   }
-  ]
- },
- "s12chi-1": {
-  "q": "Terlingua",
-  "c": [
-   {
-    "f": "Terlingua_ghost_town_cemetery_gravestone.jpg",
+    "f": "Ideal_Tres_Leches_King_Cake,_New_Orleans_2026_-_in_containers.jpg",
     "w": 3024,
     "h": 4032,
     "lic": "CC BY-SA 4.0",
-    "art": "Steveprutz",
-    "desc": "Headstone and grave of James Gilbert Crate III in Terlingua, Texas."
+    "art": "Infrogmation of New Orleans",
+    "desc": "From \"Ideal\" Latin style grocery store. Available by slice, not by the full cake. Very good."
    },
    {
-    "f": "Town_of_Terlingua,_Terlingua,_Brewster_County,_TX_HABS_TEX,22-TERL,1-_(sheet_1_of_1).tif",
-    "w": 14460,
-    "h": 9632,
-    "lic": "Public domain",
-    "art": "",
-    "desc": "Perry, Howard E; Balachowski, Joseph, field team; Mathis, Pamela, field team; Lister, Douglas, field team; Wininsky, Daniel, project manager; Wininsky, Daniel J"
-   },
-   {
-    "f": "Ruins_of_homes_in_Terlingua_ghost_town_(51386294245).jpg",
-    "w": 3711,
-    "h": 2798,
-    "lic": "CC BY-SA 2.0",
-    "art": "Lars Plougmann from United States",
-    "desc": "Ruins of homes in Terlingua ghost town"
-   },
-   {
-    "f": "VIEW_OF_TERLINGUA_-_NARA_-_545895.jpg",
-    "w": 3000,
-    "h": 2035,
-    "lic": "Public domain",
-    "art": "Blair Pittman",
-    "desc": ""
-   },
-   {
-    "f": "VIEW_OF_TERLINGUA_AND_ITS_CRUMBLING_ADOBE_HOUSES_-_NARA_-_545825.jpg",
-    "w": 2029,
-    "h": 3000,
-    "lic": "Public domain",
-    "art": "Blair Pittman",
-    "desc": ""
-   },
-   {
-    "f": "ABANDONED_HOUSE_IN_TERLINGUA._TERLINGUA_HAD_A_THRIVING_MERCURY_MINE_UNTIL_THE_END_OF_WORLD_WAR_II_-_NARA_-_545810.jpg",
-    "w": 3000,
-    "h": 2048,
-    "lic": "Public domain",
-    "art": "Blair Pittman",
-    "desc": ""
-   },
-   {
-    "f": "Terlingua_Texas_historical_marker.jpg",
-    "w": 1960,
-    "h": 4032,
+    "f": "Ideal_Tres_Leches_King_Cake,_New_Orleans_2026_-_on_plate.jpg",
+    "w": 4032,
+    "h": 3024,
     "lic": "CC BY-SA 4.0",
-    "art": "Pi3.124",
-    "desc": "Terlingua Texas historical marker"
+    "art": "Infrogmation of New Orleans",
+    "desc": "From \"Ideal\" Latin style grocery store. Available by slice, not by the full cake. Very good."
    },
    {
-    "f": "Terlingua,_TX_flag.png",
-    "w": 2521,
-    "h": 1947,
+    "f": "Tres_Leches.jpg",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY 2.5",
+    "art": "User:AndonicO",
+    "desc": "A Tres leches."
+   },
+   {
+    "f": "TresLechesCake.jpg",
+    "w": 720,
+    "h": 540,
     "lic": "CC0",
-    "art": "Saintmartinball",
-    "desc": "The flag has a light orange background with a text next to the city shape that says “Chili Capital of the World.” On top of the city shape is chile and in the b"
+    "art": "Lorelei Norman (Beau002 (talk))",
+    "desc": "Tres Leches cake 2010"
    },
    {
-    "f": "Terlingua.jpg",
-    "w": 2316,
-    "h": 792,
-    "lic": "CC BY-SA 3.0",
-    "art": "GMG",
-    "desc": "This is a photo (35mm) of Maverick Mountain, approximately 4 miles east of Study Butte-Terlingua, TX - indicative of the surrounding terrain. Photo taken from T"
+    "f": "Tres_Leches_Cake_(4).jpg",
+    "w": 1024,
+    "h": 683,
+    "lic": "CC BY 2.0",
+    "art": "Hungry Dudes",
+    "desc": "Rebanada de pastel tres leches"
    },
    {
-    "f": "Terlingua_ghost_town_car.jpg",
-    "w": 6016,
-    "h": 4000,
+    "f": "Tres_leches_Peru.jpg",
+    "w": 4608,
+    "h": 3456,
     "lic": "CC BY-SA 4.0",
-    "art": "ClaudiaDurand",
-    "desc": "The rusted frame of a car abandoned in the Terlingua Ghost Town near the cluster of limestone buildings made by workers. The car is surrounded by scrubby cactus"
+    "art": "MiguelAlanCS",
+    "desc": "Torta tres leches preparada en España"
    },
    {
-    "f": "Terlingua_ghost_town_home_frame.jpg",
-    "w": 6016,
-    "h": 4000,
+    "f": "Tres_leches_cake_2025.jpg",
+    "w": 900,
+    "h": 1600,
     "lic": "CC BY-SA 4.0",
-    "art": "ClaudiaDurand",
-    "desc": "A collapsed portion of a house constructed of stacked limestone with a small window remaining, and the roof completely absent. A cactus grows inside."
+    "art": "Samizambak",
+    "desc": "Tres leches cake"
    },
    {
-    "f": "Funky_art_in_the_isolated_Terlingua_settlement,_just_north_of_Big_Bend_National_Park_in_Texas's_\"Trans-Pecos\"_region_LCCN2014631088.tif",
-    "w": 6042,
-    "h": 4279,
+    "f": "Porción_de_Tres_Leches_(Perú).JPG",
+    "w": 1600,
+    "h": 1200,
     "lic": "Public domain",
-    "art": "Carol M. Highsmith",
-    "desc": "Title: Funky art in the isolated Terlingua settlement, just north of Big Bend National Park in Texas's \"Trans-Pecos\" region Physical description: 1 photograph :"
+    "art": "Dtarazona",
+    "desc": "Una porción de la tradicional torta \"Tres Leches\", resalta el acompañamiento de canela pulverizada que se aprecia en uno de sus costados."
+   },
+   {
+    "f": "Porción_tres_leches_peru.jpg",
+    "w": 3096,
+    "h": 4128,
+    "lic": "CC BY-SA 4.0",
+    "art": "MiguelAlanCS",
+    "desc": "Una porción de torta tres leches de Perú"
+   },
+   {
+    "f": "阿根廷雲尼拿三奶蛋糕.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC0",
+    "art": "Andy Li",
+    "desc": "​阿根廷雲尼拿三奶蛋糕"
    }
   ]
  },
- "s12cur-0": {
-  "q": "Herta Heuwer",
+ "s13cev-0": {
+  "q": "Ćevabdžinica",
   "c": [
    {
-    "f": "Herta_Heuwer-Gedenkmedaille.jpg",
-    "w": 1645,
-    "h": 1607,
-    "lic": "CC BY-SA 4.0",
-    "art": "Andreas Schikora",
-    "desc": "Commemorative medal of the Berlin Mint for Herta Heuwer, the inventor of the Currywurst."
-   },
-   {
-    "f": "Plaque-commémorative-en-l’honneur-de-Herta-Heuwer.jpg",
-    "w": 1280,
-    "h": 1280,
+    "f": "Ćevabdžinica_Korzo_and_Lakišića_džamija_in_Mostar.jpg",
+    "w": 4032,
+    "h": 3024,
     "lic": "CC0",
-    "art": "Richard Mischau, Britta Mischau",
-    "desc": "commemorative plaque for Herta Heuwer"
+    "art": "Bdx",
+    "desc": "A restaurant (Ćevabdžinica Korzo) and a mosque (Lakišića džamija) in Mostar (Bosnia and Herzegovina)."
    },
    {
-    "f": "Curruwurst_Herta_Heuwer_Berlin_Charlottenburg.jpg",
-    "w": 2057,
-    "h": 1536,
+    "f": "Cevabdzinica_Zeljo.jpg",
+    "w": 1536,
+    "h": 2048,
+    "lic": "CC BY-SA 2.0",
+    "art": "Saskia van de Nieuwenhof from Edinburgh, United Kingdom",
+    "desc": "Cevabdzinica \"Zeljo\" in Sarajevo"
+   },
+   {
+    "f": "Sarajevo_Cevabdzinica-Zmaj-Stanica-Sarajevo_2011-10-31_(2).jpg",
+    "w": 3008,
+    "h": 2000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Milan Suvajac",
+    "desc": "Ćevabdžinica Zmaj Stanica Sarajevo"
+   },
+   {
+    "f": "Sarajevo_Cevabdzinica-Zmaj-Stanica-Sarajevo_2011-10-31_(5).jpg",
+    "w": 3008,
+    "h": 2000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Milan Suvajac",
+    "desc": "Ćevabdžinica Zmaj Stanica Sarajevo"
+   },
+   {
+    "f": "Sarajevo-Ferhatovic.jpg",
+    "w": 1333,
+    "h": 1000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kisanova",
+    "desc": "Bosnie-Herzégovine"
+   },
+   {
+    "f": "Cevapi_oven_(50052413728).jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY 2.0",
+    "art": "Scott Edmunds",
+    "desc": "Cevapi oven"
+   },
+   {
+    "f": "Cevabdzinica_u_Novom_Pazaru_-_panoramio.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY 3.0",
+    "art": "Mandic Milan",
+    "desc": "Cevabdzinica u Novom Pazaru"
+   },
+   {
+    "f": "Sarajevo_Cevabdzinica-Zmaj-Stanica-Sarajevo_2011-10-31.jpg",
+    "w": 3008,
+    "h": 2000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Milan Suvajac",
+    "desc": "Ćevabdžinica Zmaj Stanica Sarajevo"
+   },
+   {
+    "f": "Sarajevo_Cevabdzinica-Zmaj-Stanica-Sarajevo_2011-10-31_(4).jpg",
+    "w": 3008,
+    "h": 2000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Milan Suvajac",
+    "desc": "Ćevabdžinica Zmaj Stanica Sarajevo"
+   },
+   {
+    "f": "Sarajevo_Cevabdzinica-Zmaj-Stanica-Sarajevo_2011-10-31_(3).jpg",
+    "w": 3008,
+    "h": 2000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Milan Suvajac",
+    "desc": "Ćevabdžinica Zmaj Stanica Sarajevo"
+   },
+   {
+    "f": "Early_Morning_in_Bascarsija_(54564806901).jpg",
+    "w": 5849,
+    "h": 3897,
+    "lic": "CC BY-SA 2.0",
+    "art": "Jocelyn Erskine-Kellie from London, UK",
+    "desc": "Early Morning in Bascarsija"
+   },
+   {
+    "f": "The_best_ćevapi_in_New_York_-_panoramio.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY 3.0",
+    "art": "Alen Ištoković",
+    "desc": "The best ćevapi in New York"
+   }
+  ]
+ },
+ "s13cev-1": {
+  "q": "Kajmak",
+  "c": [
+   {
+    "f": "Kaymak_in_Turkey.jpg",
+    "w": 2560,
+    "h": 1608,
+    "lic": "CC BY-SA 4.0",
+    "art": "E4024",
+    "desc": "Turkish kaymak, used on top of many desserts of the cuisine of Turkey."
+   },
+   {
+    "f": "Kajmak_i_priganice.jpg",
+    "w": 3744,
+    "h": 2686,
+    "lic": "CC BY-SA 4.0",
+    "art": "Milica Buha",
+    "desc": "Kaymak and priganice (kind of doughnuts), traditional meal in Montenegro"
+   },
+   {
+    "f": "Kajmak_and_Pršut_from_Montenegro_02.jpg",
+    "w": 4160,
+    "h": 3120,
+    "lic": "CC BY-SA 4.0",
+    "art": "Milica Buha",
+    "desc": "Kaymak and Njeguško pršut (prosciutto) from Montenegro"
+   },
+   {
+    "f": "Kajmak_and_Pršut_from_Montenegro_01.jpg",
+    "w": 4160,
+    "h": 3120,
+    "lic": "CC BY-SA 4.0",
+    "art": "Milica Buha",
+    "desc": "Kaymak and Njeguško pršut (prosciutto) from Montenegro"
+   },
+   {
+    "f": "Kajmak_and_Pršut_from_Montenegro_03.jpg",
+    "w": 4160,
+    "h": 3120,
+    "lic": "CC BY-SA 4.0",
+    "art": "Milica Buha",
+    "desc": "Kaymak and Njeguško pršut (prosciutto) from Montenegro"
+   },
+   {
+    "f": "DulceDeLeche.jpg",
+    "w": 2136,
+    "h": 2848,
+    "lic": "CC BY 2.0",
+    "art": "audinou from Paris, France",
+    "desc": "a jar of dulce de lecheDulce de leche"
+   },
+   {
+    "f": "Iraqi_Kaymak-Mosul.jpg",
+    "w": 4000,
+    "h": 2252,
+    "lic": "CC BY-SA 4.0",
+    "art": "Abdulsalam Al Dabbagh",
+    "desc": "قيمر عراقي-الموصل"
+   },
+   {
+    "f": "Cream_Drop.jpg",
+    "w": 2592,
+    "h": 3872,
+    "lic": "CC BY 2.0",
+    "art": "Kyle May",
+    "desc": "The theme of this photo is white. Shot in RAW. Used on and off-camera strobe and reflectors. No Photoshop except to rotate and convert for Web (so painful). Thi"
+   },
+   {
+    "f": "Cevapi_with_kajmak.jpg",
+    "w": 6000,
+    "h": 4000,
     "lic": "CC BY-SA 3.0",
-    "art": "AkH 1972",
-    "desc": "Muistotaulu Berliinin Charlottenburgissa paikalla, jossa currywurstin keksijällä Herta Heuwerilla oli pikaruokakoju."
+    "art": "Fanny Schertzer",
+    "desc": "Des cevapi accompagnés de kajmak."
    },
    {
-    "f": "Gedenktafel_von_Herta_Heuwer_in_Berlin_(fern).JPG",
-    "w": 1200,
+    "f": "Kaymak_from_Montenegro_04.jpg",
+    "w": 4160,
+    "h": 3120,
+    "lic": "CC BY-SA 4.0",
+    "art": "Milica Buha",
+    "desc": "Kaymak, traditional food in Montenegro"
+   },
+   {
+    "f": "Kaymak_from_Montenegro_02.jpg",
+    "w": 4160,
+    "h": 3120,
+    "lic": "CC BY-SA 4.0",
+    "art": "Milica Buha",
+    "desc": "Kaymak, traditional food in Montenegro"
+   },
+   {
+    "f": "Kaymak_from_Montenegro_03.jpg",
+    "w": 4160,
+    "h": 3120,
+    "lic": "CC BY-SA 4.0",
+    "art": "Milica Buha",
+    "desc": "Kaymak, traditional food in Montenegro"
+   }
+  ]
+ },
+ "s13fis-0": {
+  "q": "Valle de Guadalupe vineyard",
+  "c": [
+   {
+    "f": "Grape_worker.jpg",
+    "w": 2240,
+    "h": 1680,
+    "lic": "CC BY 3.0",
+    "art": "Tomas Castelazo",
+    "desc": "Vineyard worker at Guadalupe Valley, Baja California, Mexico, where 95% of Mexican wines are produced."
+   },
+   {
+    "f": "Viñedos_Valle_de_Guadalupe_B.C.jpg",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC BY-SA 4.0",
+    "art": "JeanLLantas50",
+    "desc": "El Valle de Guadalupe equivale en extensión a dos tercios de Napa Valley y las condiciones climáticas son muy similares a las del suroeste francés"
+   },
+   {
+    "f": "Guadalupe_valley.jpg",
+    "w": 4118,
+    "h": 1877,
+    "lic": "CC BY-SA 3.0",
+    "art": "Tomascastelazo",
+    "desc": "Guadalupe Valley (Valle de Guadalupe) is Mexico´s prime wine valley, located in Ensenada, Baja California, Mexico."
+   },
+   {
+    "f": "Watching_the_Mogor_vineyard_(Unsplash).jpg",
+    "w": 5452,
+    "h": 4359,
+    "lic": "CC0",
+    "art": "Armando Castillejos acastillejos",
+    "desc": "Mogor, Mexico"
+   },
+   {
+    "f": "Hdr_Vineyard_(19455303).jpeg",
+    "w": 2048,
+    "h": 1365,
+    "lic": "CC BY 3.0",
+    "art": "Liliana Saeb",
+    "desc": "500px provided description: Hdr Vineyard [#hdr ,#mexico ,#vineyard ,#ensenada]"
+   },
+   {
+    "f": "L.A._Cetto_Winery_and_Vineyards_-_Valle_de_Guadalupe_-_Outside_Ensenada,_BC_-_Mexico_-_03_(6925024881).jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 2.0",
+    "art": "Adam Jones from Kelowna, BC, Canada",
+    "desc": "L.A. Cetto Winery and Vineyards - Valle de Guadalupe - Outside Ensenada, BC - Mexico - 03"
+   },
+   {
+    "f": "L.A._Cetto_Winery_and_Vineyards_-_Valle_de_Guadalupe_-_Outside_Ensenada,_BC_-_Mexico_-_02_(6925012683).jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 2.0",
+    "art": "Adam Jones from Kelowna, BC, Canada",
+    "desc": "L.A. Cetto Winery and Vineyards - Valle de Guadalupe - Outside Ensenada, BC - Mexico - 02"
+   },
+   {
+    "f": "L.A._Cetto_Winery_and_Vineyards_-_Valle_de_Guadalupe_-_Outside_Ensenada,_BC_-_Mexico_-_01_(6778851318).jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 2.0",
+    "art": "Adam Jones from Kelowna, BC, Canada",
+    "desc": "L.A. Cetto Winery and Vineyards - Valle de Guadalupe - Outside Ensenada, BC - Mexico - 01"
+   },
+   {
+    "f": "Carignan_vineyard.jpg",
+    "w": 3970,
+    "h": 2548,
+    "lic": "CC BY 3.0",
+    "art": "Tomascastelazo",
+    "desc": "Carignan grape vineyard in Valle de Guadalupe, Ensenada, Baja California, Mexico."
+   },
+   {
+    "f": "21_paisaje.jpg",
+    "w": 900,
     "h": 1600,
-    "lic": "CC BY-SA 3.0",
-    "art": "Jiaoe",
-    "desc": "Memorial plaque to chef Herta Heuwer (1913–1999)."
+    "lic": "CC BY 2.5",
+    "art": "camila lopez",
+    "desc": "español"
    },
    {
-    "f": "Gedenktafel_Kantstr_101_Herta_Heuwer.JPG",
-    "w": 2098,
-    "h": 1519,
-    "lic": "CC BY-SA 3.0",
-    "art": "OTFW, Berlin",
-    "desc": "Memorial plaque, Herta Heuwer, Kantstraße 101, Berlin-Charlottenburg, Germany"
+    "f": "Viñedos_in_Baja_California.jpg",
+    "w": 2716,
+    "h": 1027,
+    "lic": "CC BY 2.0",
+    "art": "Gabriel Flores Romero from Tecate, México",
+    "desc": "Vineyards in the Mexican wine region of Valle de Guadalupe in Baja California."
    },
    {
-    "f": "Gedenktafel_von_Herta_Heuwer_in_Berlin.jpg",
+    "f": "Mogor_vineyard_(21589169189).jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY 2.0",
+    "art": "T.Tseng",
+    "desc": "Deckman's en el Mogor, Valle de Guadalupe, Mexico."
+   }
+  ]
+ },
+ "s13fis-1": {
+  "q": "Baja fish taco",
+  "c": [
+   {
+    "f": "Fish_Taco_Ensenada_style.jpg",
+    "w": 3562,
+    "h": 3158,
+    "lic": "CC BY-SA 4.0",
+    "art": "Tomascastelazo",
+    "desc": "Fish Taco Ensenada style. One of the greatest street foods in the world!"
+   },
+   {
+    "f": "Baja_Style_Fish_taco,_Fried_rock_fish,_cabbage,_heirloom_tomato,_avocado,_Serrano_chile,_lime,_crema,_herbs.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY 2.0",
+    "art": "T.Tseng",
+    "desc": "Guerrilla Tacos, Los Angeles"
+   },
+   {
+    "f": "Baja_Style_Fish_taco,_Fried_rock_fish,_cabbage,_heirloom_tomato,_avocado,_Serrano_chile,_lime,_crema,_herbs_-_18511248695.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY 2.0",
+    "art": "T.Tseng",
+    "desc": "Guerrilla Tacos, Los Angeles"
+   },
+   {
+    "f": "Baja_tacos.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY 2.0",
+    "art": "T.Tseng",
+    "desc": "Ensenada's Surf N Turf Grill, El Segundo CA"
+   },
+   {
+    "f": "Tacos_de_pescado_en_Maneadero,_Ensenada,_Baja_California_01.jpg",
+    "w": 4096,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Isaacvp",
+    "desc": "Tacos de pescado en Maneadero, Ensenada, Baja California"
+   },
+   {
+    "f": "Tacos_de_pescado_en_Maneadero,_Ensenada,_Baja_California_02.jpg",
+    "w": 4096,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Isaacvp",
+    "desc": "Tacos de pescado en Maneadero, Ensenada, Baja California"
+   },
+   {
+    "f": "Tacos_de_pescado_en_Maneadero,_Ensenada,_Baja_California_04.jpg",
+    "w": 4096,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Isaacvp",
+    "desc": "Tacos de pescado en Maneadero, Ensenada, Baja California"
+   },
+   {
+    "f": "Tacos_de_pescado_en_Maneadero,_Ensenada,_Baja_California_03.jpg",
+    "w": 4096,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Isaacvp",
+    "desc": "Tacos de pescado en Maneadero, Ensenada, Baja California"
+   },
+   {
+    "f": "Tacos_de_pescado_estilo_Ensenada.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Alejandra Mendoza Santillan",
+    "desc": "Fish tacos"
+   },
+   {
+    "f": "Fish_tacos_=_yum_(121040753).jpg",
+    "w": 2240,
+    "h": 1680,
+    "lic": "CC BY-SA 2.0",
+    "art": "Tobin from Hannover, Germany",
+    "desc": "Ensenada, Baja California."
+   },
+   {
+    "f": "Making_fish_tacos_(4370777487).jpg",
+    "w": 1530,
+    "h": 1024,
+    "lic": "CC BY 2.0",
+    "art": "wisley",
+    "desc": "this is where we go for our shrimp fish tacos."
+   },
+   {
+    "f": "Tacos_de_pescado_de_un_puesto_callejero_de_Tijuana_-_2.jpg",
+    "w": 3120,
+    "h": 4160,
+    "lic": "CC BY 4.0",
+    "art": "ProtoplasmaKid",
+    "desc": "Fish tacos, served at a street stall in Tijuana, Mexico."
+   }
+  ]
+ },
+ "s13ris-0": {
+  "q": "Rice paddies Vercelli",
+  "c": [
+   {
+    "f": "Photo_Rice_weeders_transplanting_rice_seedlings_onto_paddy_fields_in_the_countryside_of_Vercelli_1953_-_Touring_Club_Italiano_1.2870.jpg",
+    "w": 1445,
+    "h": 2058,
+    "lic": "CC BY-SA 4.0",
+    "art": "Unknown authorUnknown author",
+    "desc": "Rice weeders transplanting rice seedlings onto paddy fields in the countryside of Vercelli"
+   },
+   {
+    "f": "Photo_Rice_weeders_transplanting_rice_seedlings_onto_paddy_fields_in_the_countryside_of_Vercelli_1953_-_Touring_Club_Italiano_1.2867.jpg",
+    "w": 2816,
+    "h": 1937,
+    "lic": "CC BY-SA 4.0",
+    "art": "Unknown authorUnknown author",
+    "desc": "Rice weeders transplanting rice seedlings onto paddy fields in the countryside of Vercelli"
+   },
+   {
+    "f": "Photo_Transplanting_rice_seedlings_onto_paddy_fields_in_the_countryside_of_Vercelli_1958_-_Touring_Club_Italiano_1.2864.jpg",
+    "w": 2140,
+    "h": 1500,
+    "lic": "CC BY-SA 4.0",
+    "art": "Unknown authorUnknown author",
+    "desc": "Transplanting rice seedlings onto paddy fields in the countryside of Vercelli"
+   },
+   {
+    "f": "Photo_Rice_seeds_sowing_in_the_countryside_of_Vercelli_1958_-_Touring_Club_Italiano_1.2862.jpg",
+    "w": 2911,
+    "h": 2151,
+    "lic": "CC BY-SA 4.0",
+    "art": "Unknown authorUnknown author",
+    "desc": "Rice seeds sowing in the countryside of Vercelli"
+   },
+   {
+    "f": "Photo_Rice_harvesting_in_the_countryside_of_Vercelli_1958_-_Touring_Club_Italiano_1.2899.jpg",
+    "w": 2165,
+    "h": 2856,
+    "lic": "CC BY-SA 4.0",
+    "art": "Unknown authorUnknown author",
+    "desc": "Rice harvesing in the countryside of Vercelli"
+   },
+   {
+    "f": "Photo_Preparing_for_the_sowing_of_rice_seeds_in_the_countryside_of_Vercelli_1958_-_Touring_Club_Italiano_1.2854.jpg",
+    "w": 1577,
+    "h": 2199,
+    "lic": "CC BY-SA 4.0",
+    "art": "Unknown authorUnknown author",
+    "desc": "Preparing for the sowing of rice seeds in the countryside of Vercelli: the flattening of the field"
+   },
+   {
+    "f": "Photo_Rice_treshing_in_a_farm_near_Vercelli_1958_-_Touring_Club_Italiano_1.2902.jpg",
+    "w": 2847,
+    "h": 2145,
+    "lic": "CC BY-SA 4.0",
+    "art": "Unknown authorUnknown author",
+    "desc": "Rice treshing in a farm near Vercelli"
+   },
+   {
+    "f": "The_rice_fields_near_Vercelli.jpg",
+    "w": 1024,
+    "h": 680,
+    "lic": "CC BY-SA 3.0",
+    "art": "Andreas Carter",
+    "desc": "A view of the rice fields near Vercelli (Piedmont, Italy), as seen from Rocca delle Donne."
+   },
+   {
+    "f": "Photo_Rice_treshing_1952_-_Touring_Club_Italiano_1.2903.jpg",
+    "w": 2846,
+    "h": 1951,
+    "lic": "CC BY-SA 4.0",
+    "art": "Unknown authorUnknown author",
+    "desc": "Rice treshing"
+   },
+   {
+    "f": "Photo_Rice_weeders_working_in_a_paddy_field_in_the_countryside_of_Novara_1958_-_Touring_Club_Italiano_1.2889.jpg",
+    "w": 2081,
+    "h": 1537,
+    "lic": "CC BY-SA 4.0",
+    "art": "Unknown authorUnknown author",
+    "desc": "Rice weeders working in a paddy field"
+   },
+   {
+    "f": "La_Mondina_(sans_cadre).jpg",
+    "w": 594,
+    "h": 794,
+    "lic": "CC BY-SA 2.0",
+    "art": "user:Nevertime et Argia Granuzzo from Modena",
+    "desc": "Photo d'une Mondina. Il s'agit de la photo d'une personne ayant travaillé comme mondina dans sa jeunesse. Argia Granuzzo l'a personnellement rencontrée dans sa "
+   },
+   {
+    "f": "Abbazia_Lucedio_Risaie.jpg",
+    "w": 1012,
+    "h": 671,
+    "lic": "Public domain",
+    "art": "Laurom",
+    "desc": "The Lucedio Abbey and the rice-fields around it, Trino, Vercelli, Italy"
+   }
+  ]
+ },
+ "s13ris-1": {
+  "q": "Ossobuco",
+  "c": [
+   {
+    "f": "Ossobuco.jpg",
+    "w": 900,
+    "h": 582,
+    "lic": "CC BY-SA 3.0",
+    "art": "Mogens Engelund",
+    "desc": "Well braised ossobuco made by Veal shank, white wine and different kind of herbs."
+   },
+   {
+    "f": "Ossobuco_Ávila.jpg",
+    "w": 2544,
+    "h": 3334,
+    "lic": "CC BY-SA 4.0",
+    "art": "Xemenendura",
+    "desc": "Carnicería Roal, La Torre, Ávila, España"
+   },
+   {
+    "f": "Ossobuco_in_pentola.jpg",
+    "w": 1920,
+    "h": 1080,
+    "lic": "CC BY-SA 4.0",
+    "art": "it:Lasagnolo9",
+    "desc": "Ossobuco in pentola"
+   },
+   {
+    "f": "Ossobuco_with_boiled_potatoes.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 4.0",
+    "art": "E4024",
+    "desc": "Ossobuco with boiled potatoes"
+   },
+   {
+    "f": "Ossobuco_01-03.jpg",
     "w": 1600,
     "h": 1200,
     "lic": "CC BY-SA 3.0",
-    "art": "Jiaoe",
-    "desc": "Gedenktafel für Herta Heuwer in Kantstraße 101 Berlin. Sie wird als die Erfinderin von Berliner Currywurst bekannt."
+    "art": "P.Lameiro",
+    "desc": "Cortes de xarrete en \"Ossobuco\"."
    },
    {
-    "f": "Curry_schild.jpg",
-    "w": 936,
-    "h": 714,
-    "lic": "CC BY-SA 3.0",
-    "art": "Malud (Photographer), Rainer Zenz (Enhancer)",
-    "desc": "This can be found in Charlottenburg, Berlin where Herta Heuwer is said to have invented the Currywurst"
-   }
-  ]
- },
- "s12cur-1": {
-  "q": "Currywurst",
-  "c": [
-   {
-    "f": "Curryking-4612.jpg",
-    "w": 4581,
-    "h": 3054,
+    "f": "Osteria_Epoca_Cafe_Bar,_Yeronga,_Queensland,_Ossobuco_dish.jpg",
+    "w": 2048,
+    "h": 1536,
     "lic": "CC BY-SA 4.0",
-    "art": "Superbass",
-    "desc": "Curry King extra scharf von Meica, erhitzt in der Mikrowelle und mit beiliegendem Currypulver bestreut"
+    "art": "Kgbo",
+    "desc": "Osteria Epoca Cafe Bar, Yeronga, Queensland, Ossobuco dish"
    },
    {
-    "f": "Currywurst-2024.jpg",
-    "w": 2082,
-    "h": 1475,
-    "lic": "CC BY-SA 4.0",
-    "art": "Richard Mischau, Britta Mischau",
-    "desc": "Original Berliner Currywurst"
-   },
-   {
-    "f": "Currywurst-1.jpg",
-    "w": 2586,
-    "h": 2025,
-    "lic": "CC BY-SA 3.0",
-    "art": "Rainer Z ...",
-    "desc": "Currywurst, Berlin Stil"
-   },
-   {
-    "f": "German_Currywurst_-_The_Flying_Saucer_2024-10-07.jpg",
-    "w": 8160,
-    "h": 6144,
-    "lic": "CC0",
-    "art": "Andy Li",
-    "desc": "Oktoberfest specials. Description on menu: \"Served in a bun with traditional German currywurst sauce, gherkins and crispy onion\""
-   },
-   {
-    "f": "Currywurst_hamburg.jpg",
-    "w": 3701,
-    "h": 2340,
-    "lic": "CC BY-SA 4.0",
-    "art": "Elfabso",
-    "desc": "Currywurst with french fries"
-   },
-   {
-    "f": "20220430_currywurst.jpg",
-    "w": 4032,
-    "h": 2268,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ziko van Dijk",
-    "desc": "Currywurst, as ordered in Wuppertal (NRW, Germany). With french fries on a plate."
-   },
-   {
-    "f": "Currywurst_Imbiss.jpg",
+    "f": "Ossobuco_-_os_à_moelle.JPG",
     "w": 4000,
     "h": 3000,
-    "lic": "CC BY-SA 4.0",
-    "art": "DYVER",
-    "desc": "Mit Brot &amp; Kartoffelsalat"
-   },
-   {
-    "f": "2023-01-23_Currywurst_in_Berlin.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Maksym Kozlenko",
-    "desc": "Currywurst in Berlin"
-   },
-   {
-    "f": "20221103_150533_Currywurst_im_Blätterteig.jpg",
-    "w": 4032,
-    "h": 2268,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ziko",
-    "desc": "Currywurst in flaky pastry, the Netherlands"
-   },
-   {
-    "f": "Currywurst_with_fries_at_Schindlers_Tankstelle,_Ritanlu_(20220909155157).jpg",
-    "w": 3869,
-    "h": 2579,
-    "lic": "CC BY-SA 4.0",
-    "art": "N509FZ",
-    "desc": "CNY 88. The currywurst is a fast food in Germany, but it's not the case in Beijing."
-   },
-   {
-    "f": "DB_Currywurst_Spezi_Rhine.jpg",
-    "w": 3000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "D-44203",
-    "desc": "A meal consisting of vegan currywurst and French fries in the Bordrestaurant aboard a DB ICE 1 on the Left Rhine railway."
-   },
-   {
-    "f": "DB_Currywurst_mit_Pommes.jpg",
-    "w": 3000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "D-44203",
-    "desc": "Takeaway meal from a DB Bordrestaurant: Vegan Currywurst with French fries. They are packed in cylindrical cardboard / plastic bowls and come with a wooden sing"
-   }
-  ]
- },
- "s12sat-0": {
-  "q": "Sate Madura",
-  "c": [
-   {
-    "f": "Sate_Ayam_Panggang.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Meandkancil2020",
-    "desc": "imej ini diambil dengan IPhone 7."
-   },
-   {
-    "f": "Sate_ayam_madura.jpg",
-    "w": 1080,
-    "h": 1348,
-    "lic": "CC BY-SA 4.0",
-    "art": "Icfam90",
-    "desc": "this is chicken satay from Indonesia with peanut sauce"
-   },
-   {
-    "f": "Sate_lalat_pamekasan.jpg",
-    "w": 736,
-    "h": 1308,
-    "lic": "CC BY-SA 4.0",
-    "art": "BrightJake",
-    "desc": "sate lalat makanan khas pamekasan"
-   },
-   {
-    "f": "Sate_Madura_2.jpg",
-    "w": 6240,
-    "h": 4160,
-    "lic": "CC BY-SA 4.0",
-    "art": "Alfiyah Rizzy Afdiquni",
-    "desc": "Sate Madura"
-   },
-   {
-    "f": "Sate_kacang_Madura.jpg",
-    "w": 3060,
-    "h": 4080,
-    "lic": "CC BY 4.0",
-    "art": "Bibazi",
-    "desc": "sate kacang madura"
-   },
-   {
-    "f": "Sate_Ayam_Khas_Madura.jpg",
-    "w": 2268,
-    "h": 4032,
-    "lic": "CC0",
-    "art": "Aqilla Rahmi",
-    "desc": "Sate ayam yang merupakan makanan khas Madura."
-   },
-   {
-    "f": "Sate_bakar.jpg",
-    "w": 960,
-    "h": 1280,
-    "lic": "CC BY-SA 4.0",
-    "art": "Wiwik P",
-    "desc": "Ngolah sate"
-   },
-   {
-    "f": "Satay_seller.jpg",
-    "w": 1280,
-    "h": 719,
-    "lic": "CC BY-SA 4.0",
-    "art": "Wiwik P",
-    "desc": "Satay seller in the street. Its contains lontong, peanut sauce and chicken satay"
-   },
-   {
-    "f": "Food_at_Hua_Hin_Vegan_Cafe.jpg",
-    "w": 4096,
-    "h": 3072,
-    "lic": "CC0",
-    "art": "Mx. Granger",
-    "desc": "Tofu satay, pita bread, and condiments at Hua Hin Vegan Cafe in Hua Hin, Thailand."
-   },
-   {
-    "f": "Sate_Klathak.jpg",
-    "w": 1024,
-    "h": 1024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Khuswatun",
-    "desc": "Sate klathak merupakan sate kambing muda yang ditusukkan pada jeruji-jeruji besi. Sate ini banyak dijumpai di daerah Bantul, Yogyakarta. Yang paling terkenal di"
-   },
-   {
-    "f": "Sate_Madura_1.jpg",
-    "w": 6240,
-    "h": 4160,
-    "lic": "CC BY-SA 4.0",
-    "art": "Alfiyah Rizzy Afdiquni",
-    "desc": "Sate Madura"
-   },
-   {
-    "f": "Chicken_satay_on_banana_leaf_in_Java.jpg",
-    "w": 1984,
-    "h": 1488,
     "lic": "CC BY-SA 3.0",
-    "art": "Gunawan Kartapranata",
-    "desc": "Chicken satay with lontong glutinous rice on banana leaf plate at a humble \"kakilima\" or road side chicken satay seller near Borobudur, Central Java."
+    "art": "Xfigpower",
+    "desc": "os à moelle"
+   },
+   {
+    "f": "Ossobuco_-_stu_spivack.jpg",
+    "w": 3008,
+    "h": 2000,
+    "lic": "CC BY-SA 2.0",
+    "art": "stu_spivack",
+    "desc": "Osso Buco."
+   },
+   {
+    "f": "Ossobuco_con_risotto_alla_milanese.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 4.0",
+    "art": "pier",
+    "desc": "ossobuco with risotto milanese style"
+   },
+   {
+    "f": "Redaktionsvortreffen_EuT_2_ossobuco_16.04.2011_22-59-12.2011_22-59-12.jpg",
+    "w": 3824,
+    "h": 2551,
+    "lic": "CC BY-SA 3.0",
+    "art": "Dirk Ingo Franke",
+    "desc": "Redaktionsvortreffen Essen und Trinken 2. Ossobuco."
+   },
+   {
+    "f": "Ossobuco_et_poêlée_d’haricots_verts_sautés_au_beurre_(janvier_2022).jpg",
+    "w": 3489,
+    "h": 2685,
+    "lic": "CC0",
+    "art": "Benoît Prieur",
+    "desc": "Ossobuco et poêlée d’haricots verts sautés au beurre (janvier 2022)."
+   },
+   {
+    "f": "Puesto_gastronómico_El_Chulenguito_especializado_en_choripanes_y_sándwiches_de_carne.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 3.0",
+    "art": "Horacio Cambeiro",
+    "desc": "Food stall named “El Chulenguito”, set up outdoors during a Christmas fair. Its menu includes loaded choripán (grilled sausage sandwiches), pork shoulder sandwi"
    }
   ]
  },
- "s12sat-1": {
-  "q": "Sate seller Indonesia",
+ "s13sin-0": {
+  "q": "Kamias",
   "c": [
    {
-    "f": "Pedagang_Sate_\"satay_seller\".jpg",
-    "w": 8000,
-    "h": 5212,
-    "lic": "CC BY-SA 4.0",
-    "art": "Randynovianr",
-    "desc": "The photo shows a satay trader in the old market area of ​​Tasikmalaya City who is burning satay customer orders. he sells every day from noon to evening. There"
+    "f": "Averrhoa_bilimbi_dsc03692.jpg",
+    "w": 1944,
+    "h": 2592,
+    "lic": "CC BY-SA 3.0",
+    "art": "David Monniaux",
+    "desc": "Photograph taken at the Jardin d'Éden botanical park, Saint-Gilles les Bains (commune of Saint-Paul), Réunion Island (Indian Ocean, a part of the French Republi"
    },
    {
-    "f": "Sate_seller_in_Puruih_beach.JPG",
+    "f": "Kamias_(Bilimbi)_Fruit_from_Cebu,_Philippines.jpg",
+    "w": 750,
+    "h": 562,
+    "lic": "CC0",
+    "art": "Bim24",
+    "desc": "A photo of kamias (scientifically known as Averrhoa bilimbi), a tropical fruit native to Southeast Asia, including the Philippines. Commonly found in Cebu, this"
+   },
+   {
+    "f": "3995Sliced_Kamias_and_In_shell_peanut_textures_11.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC0",
+    "art": "Judgefloro",
+    "desc": "Sliced Kamias and In shell peanut textures in the Philippines Photos taken during the 2020 coronavirus pandemic in Baliuag, Bulacan New Normal (General Communit"
+   },
+   {
+    "f": "3995Sliced_Kamias_and_In_shell_peanut_textures_10.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC0",
+    "art": "Judgefloro",
+    "desc": "Sliced Kamias and In shell peanut textures in the Philippines Photos taken during the 2020 coronavirus pandemic in Baliuag, Bulacan New Normal (General Communit"
+   },
+   {
+    "f": "3995Sliced_Kamias_and_In_shell_peanut_textures_12.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC0",
+    "art": "Judgefloro",
+    "desc": "Sliced Kamias and In shell peanut textures in the Philippines Photos taken during the 2020 coronavirus pandemic in Baliuag, Bulacan New Normal (General Communit"
+   },
+   {
+    "f": "3995Sliced_Kamias_and_In_shell_peanut_textures_09.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC0",
+    "art": "Judgefloro",
+    "desc": "Sliced Kamias and In shell peanut textures in the Philippines Photos taken during the 2020 coronavirus pandemic in Baliuag, Bulacan New Normal (General Communit"
+   },
+   {
+    "f": "3995Sliced_Kamias_and_In_shell_peanut_textures_14.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC0",
+    "art": "Judgefloro",
+    "desc": "Sliced Kamias and In shell peanut textures in the Philippines Photos taken during the 2020 coronavirus pandemic in Baliuag, Bulacan New Normal (General Communit"
+   },
+   {
+    "f": "3995Sliced_Kamias_and_In_shell_peanut_textures_15.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC0",
+    "art": "Judgefloro",
+    "desc": "Sliced Kamias and In shell peanut textures in the Philippines Photos taken during the 2020 coronavirus pandemic in Baliuag, Bulacan New Normal (General Communit"
+   },
+   {
+    "f": "3995Sliced_Kamias_and_In_shell_peanut_textures_13.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC0",
+    "art": "Judgefloro",
+    "desc": "Sliced Kamias and In shell peanut textures in the Philippines Photos taken during the 2020 coronavirus pandemic in Baliuag, Bulacan New Normal (General Communit"
+   },
+   {
+    "f": "0448jfAverrhoa_bilimbi_Kamias_Philippinesfvf_14.JPG",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Judgefloro",
+    "desc": "Averrhoa bilimbi or Kamias in Philippines in Barangay Amsic, Angeles City, Pampanga."
+   },
+   {
+    "f": "0448jfAverrhoa_bilimbi_Kamias_Philippinesfvf_13.JPG",
+    "w": 3456,
+    "h": 4608,
+    "lic": "CC BY-SA 4.0",
+    "art": "Judgefloro",
+    "desc": "Averrhoa bilimbi or Kamias in Philippines in Barangay Amsic, Angeles City, Pampanga."
+   },
+   {
+    "f": "Averrhoa_bilimbi_fruit_by_Sugeesh.jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 3.0",
+    "art": "Sugeesh",
+    "desc": "Averrhoa bilimbi fruit"
+   }
+  ]
+ },
+ "s13sin-1": {
+  "q": "Sinigang",
+  "c": [
+   {
+    "f": "Sinigang_na_Baboy.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY 2.0",
+    "art": "??? ??? from San Francisco, California, USA",
+    "desc": "A Filipino stew, using tamarind and pork. Mmmm."
+   },
+   {
+    "f": "Sinigang_na_Baboy_DSCF4234.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Joy D. Ganaden",
+    "desc": "Filipino comfort food! Made with pork ribs, vegetables, and tamarind-flavored broth, it’s hearty and delicious on its own or served with steamed rice."
+   },
+   {
+    "f": "Fish_sinigang.jpg",
+    "w": 3200,
+    "h": 2400,
+    "lic": "CC BY-SA 4.0",
+    "art": "Copperhead02",
+    "desc": "sherep"
+   },
+   {
+    "f": "Sinigang_na_bangus_at_santol_(sinigang_with_milkfish_and_santol).jpg",
+    "w": 2020,
+    "h": 2020,
+    "lic": "CC BY-SA 4.0",
+    "art": "Judgefloro",
+    "desc": "Sinigang na bangus at santol (sinigang with milkfish and santol)"
+   },
+   {
+    "f": "Sinigang_na_Baboy_with_Taro.jpg",
+    "w": 4160,
+    "h": 2340,
+    "lic": "CC BY-SA 4.0",
+    "art": "MarvinBikolano",
+    "desc": "Sinigang na Baboy with Taro has a soury flavor made from tamarind. Its has a thick texture because of taro."
+   },
+   {
+    "f": "2949Cuisine_Meals_in_Bulacan_Sinigang_01.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC0",
+    "art": "Judgefloro",
+    "desc": "Cuisine Meals in Bulacan Sinigang Photos of food cuisine in Poblacion, Baliuag, Bulacan during Timeline of the 2020 coronavirus pandemic in the Philippines 2020"
+   },
+   {
+    "f": "The_Best_Sinigang_Cuisine.jpg",
+    "w": 3286,
+    "h": 4929,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jessartcam",
+    "desc": "Sinigang na hipon is one of the best-tasting local cuisine in the Philippines. Its made of shrimp, tamarind fruit, tomato, water spinach, radish, onion, ginger "
+   },
+   {
+    "f": "2949Cuisine_Meals_in_Bulacan_Sinigang_02.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC0",
+    "art": "Judgefloro",
+    "desc": "Cuisine Meals in Bulacan Sinigang Photos of food cuisine in Poblacion, Baliuag, Bulacan during Timeline of the 2020 coronavirus pandemic in the Philippines 2020"
+   },
+   {
+    "f": "Fely_J's_Sinigang_with_Guava.jpg",
+    "w": 3776,
+    "h": 2520,
+    "lic": "CC BY 2.0",
+    "art": "Yvette Tan",
+    "desc": "Fely J's Sinigang with Guava"
+   },
+   {
+    "f": "Sinigang_ng_Bangus_18.jpg",
+    "w": 5184,
+    "h": 3888,
+    "lic": "CC BY-SA 4.0",
+    "art": "Zarate123",
+    "desc": "Sinigang ng Bangus"
+   },
+   {
+    "f": "Sinigang_na_Baka_20161229.jpg",
+    "w": 1936,
+    "h": 2592,
+    "lic": "CC BY-SA 4.0",
+    "art": "Televido",
+    "desc": "Sinigang na Baka"
+   },
+   {
+    "f": "Sinigang_ng_Bangus_19.jpg",
+    "w": 5184,
+    "h": 3888,
+    "lic": "CC BY-SA 4.0",
+    "art": "Zarate123",
+    "desc": "Sinigang ng Bangus"
+   }
+  ]
+ },
+ "s13ami-0": {
+  "q": "Royal Palaces of Abomey",
+  "c": [
+   {
+    "f": "Abomey_2006_1.jpg",
+    "w": 3008,
+    "h": 2000,
+    "lic": "CC BY-SA 2.0",
+    "art": "Joachim Huber",
+    "desc": "Abomey, Benin"
+   },
+   {
+    "f": "Royal_Palaces_of_Abomey-133476.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 3.0 igo",
+    "art": "Karalyn Monteil",
+    "desc": "Royal Palaces of Abomey"
+   },
+   {
+    "f": "Royal_Palaces_of_Abomey-133469.jpg",
+    "w": 3456,
+    "h": 4608,
+    "lic": "CC BY-SA 3.0 igo",
+    "art": "Karalyn Monteil",
+    "desc": "Royal Palaces of Abomey"
+   },
+   {
+    "f": "Royal_Palaces_of_Abomey-133471.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 3.0 igo",
+    "art": "Karalyn Monteil",
+    "desc": "Royal Palaces of Abomey"
+   },
+   {
+    "f": "Royal_Palaces_of_Abomey-133470.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 3.0 igo",
+    "art": "Karalyn Monteil",
+    "desc": "Royal Palaces of Abomey"
+   },
+   {
+    "f": "Royal_Palaces_of_Abomey-133472.jpg",
+    "w": 3456,
+    "h": 4608,
+    "lic": "CC BY-SA 3.0 igo",
+    "art": "Karalyn Monteil",
+    "desc": "Royal Palaces of Abomey"
+   },
+   {
+    "f": "Royal_Palaces_of_Abomey-133466.jpg",
+    "w": 3456,
+    "h": 4608,
+    "lic": "CC BY-SA 3.0 igo",
+    "art": "Karalyn Monteil",
+    "desc": "Royal Palaces of Abomey"
+   },
+   {
+    "f": "Royal_Palaces_of_Abomey-133467.jpg",
+    "w": 3456,
+    "h": 4608,
+    "lic": "CC BY-SA 3.0 igo",
+    "art": "Karalyn Monteil",
+    "desc": "Royal Palaces of Abomey"
+   },
+   {
+    "f": "Royal_Palaces_of_Abomey-133465.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 3.0 igo",
+    "art": "Karalyn Monteil",
+    "desc": "Royal Palaces of Abomey"
+   },
+   {
+    "f": "Royal_Palaces_of_Abomey-133492.jpg",
+    "w": 3604,
+    "h": 2942,
+    "lic": "CC BY-SA 3.0 igo",
+    "art": "Karalyn Monteil",
+    "desc": "Royal Palaces of Abomey"
+   },
+   {
+    "f": "Royal_Palaces_of_Abomey-133477.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 3.0 igo",
+    "art": "Karalyn Monteil",
+    "desc": "Royal Palaces of Abomey"
+   },
+   {
+    "f": "Royal_Palaces_of_Abomey-133478.jpg",
+    "w": 3456,
+    "h": 4608,
+    "lic": "CC BY-SA 3.0 igo",
+    "art": "Karalyn Monteil",
+    "desc": "Royal Palaces of Abomey"
+   }
+  ]
+ },
+ "s13ami-1": {
+  "q": "Vodun festival Ouidah",
+  "c": [
+   {
+    "f": "Brothers_in_Ouidah.jpg",
+    "w": 4000,
+    "h": 6000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Newdini",
+    "desc": "This is an image with the theme \"Rites and Rituals\" from:"
+   },
+   {
+    "f": "Brothers_of_Ouidah.jpg",
+    "w": 4000,
+    "h": 6000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Newdini",
+    "desc": "This is an image with the theme \"Rites and Rituals\" from:"
+   },
+   {
+    "f": "Voudou_Chile.jpg",
+    "w": 720,
+    "h": 960,
+    "lic": "CC BY-SA 4.0",
+    "art": "Prillytee",
+    "desc": "This is an image from"
+   },
+   {
+    "f": "ZO_Vodun.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Justin ABADJAYE",
+    "desc": "Followers of the divinity Fire (ZO), after prayers and invocations in front of the fetish hut on the vodoun festival square, head for the fire dance with these "
+   },
+   {
+    "f": "Vodoo_boys.png",
+    "w": 4000,
+    "h": 6000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Newdini",
+    "desc": "This is an image with the theme \"Rites and Rituals\" from:"
+   },
+   {
+    "f": "Celebrating_Voudoun_day.jpg",
+    "w": 720,
+    "h": 960,
+    "lic": "CC BY-SA 4.0",
+    "art": "Prillytee",
+    "desc": "This is an image from"
+   },
+   {
+    "f": "Voudoun_jester.jpg",
+    "w": 720,
+    "h": 960,
+    "lic": "CC BY-SA 4.0",
+    "art": "Prillytee",
+    "desc": "This is an image from"
+   },
+   {
+    "f": "Voudou.jpg",
+    "w": 720,
+    "h": 960,
+    "lic": "CC BY-SA 4.0",
+    "art": "Prillytee",
+    "desc": "This is an image from"
+   },
+   {
+    "f": "Voudoun_car.jpg",
+    "w": 960,
+    "h": 720,
+    "lic": "CC BY-SA 4.0",
+    "art": "Prillytee",
+    "desc": "This is an image from"
+   },
+   {
+    "f": "Logo_Ouidah_92_à_la_Forêt_Sacrée_de_Kpassè.jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rachad sanoussi",
+    "desc": "logo Ouidah 92 à la Forêt Sacrée de Kpassè"
+   }
+  ]
+ },
+ "s13cha-0": {
+  "q": "Aurès Mountains",
+  "c": [
+   {
+    "f": "Hammam_Essalhine_Aquae_Flaviane_Khenchela_Mont_View_2.jpg",
+    "w": 800,
+    "h": 600,
+    "lic": "CC BY 2.0",
+    "art": "Ghezal Tarek",
+    "desc": "View on Hammam Essalhine Aquae Flavianae inside the Aures."
+   },
+   {
+    "f": "Localisation_aures.svg",
+    "w": 1047,
+    "h": 544,
+    "lic": "CC BY-SA 3.0",
+    "art": "Morroco_relief_location_map.jpg: Eric Gaba (Sting - fr:Sting) derivative work: G",
+    "desc": "Blank physical map of Morocco, for geo-location purposes."
+   },
+   {
+    "f": "Ouled_Moumen_2.jpg",
+    "w": 2048,
+    "h": 643,
+    "lic": "CC BY 3.0",
+    "art": "Omar2788",
+    "desc": "ouled moumen mountains - souk ahras - Algeria"
+   },
+   {
+    "f": "O.Moumen.JPG",
+    "w": 2288,
+    "h": 1280,
+    "lic": "CC BY 3.0",
+    "art": "Omar2788",
+    "desc": "Landscape from ouled Moumen Algeria"
+   },
+   {
+    "f": "Royal_Air_Force_Operations_in_the_Middle_East_and_North_Africa,_1939-1943._CNA475.jpg",
+    "w": 1300,
+    "h": 976,
+    "lic": "Public domain",
+    "art": "Brock F J (Fg Off), Royal Air Force official photographer",
+    "desc": "Royal Air Force Operations in the Middle East and North Africa, 1939-1943. Two Douglas Boston Mark IIIs, Z2303 and Z2284, of No. 114 Squadron RAF based at Souk "
+   },
+   {
+    "f": "Entrée_des_aouras_par_le_sud.jpg",
     "w": 5184,
     "h": 3456,
     "lic": "CC BY-SA 3.0",
-    "art": "SpartacksCompatriot",
-    "desc": "Sate Padang seller in traditional cart in Puruih beach, Padang."
+    "art": "Superazzouz123",
+    "desc": "Southern Side of Aures (THAGHITH, where officially the first act of 1954th Algerian Revolution took place)"
    },
    {
-    "f": "Satay_Seller_Java.jpg",
-    "w": 1984,
-    "h": 1423,
+    "f": "Monts_ascendants_de_thaghith_ou_la_face_sud_des_aouras.jpg",
+    "w": 5184,
+    "h": 3456,
     "lic": "CC BY-SA 3.0",
-    "art": "Gunkarta Gunawan Kartapranata",
-    "desc": "A humble \"kakilima\" or road side chicken satay seller near Borobudur, Central Java."
+    "art": "Superazzouz123",
+    "desc": "THAGHITH, or southern side of El Aouras."
    },
    {
-    "f": "Chicken_satay_on_banana_leaf_in_Java.jpg",
-    "w": 1984,
-    "h": 1488,
+    "f": "Vue_sur_la_vallée_,_localisé_à_AIN_SOLTANE.JPG",
+    "w": 3456,
+    "h": 2304,
     "lic": "CC BY-SA 3.0",
-    "art": "Gunawan Kartapranata",
-    "desc": "Chicken satay with lontong glutinous rice on banana leaf plate at a humble \"kakilima\" or road side chicken satay seller near Borobudur, Central Java."
+    "art": "Ulanlen",
+    "desc": "Un rélief magiquement beau"
    },
    {
-    "f": "Satay_seller.jpg",
-    "w": 1280,
-    "h": 719,
+    "f": "Le_canyon_de_Tajmint.jpg",
+    "w": 600,
+    "h": 1000,
+    "lic": "CC BY-SA 3.0",
+    "art": "Bach05",
+    "desc": "Le canyon de Tajmint, dans les massifs des Aures, un lieu légendaire pour la guerrière bèrbère. C'est d'ici que la Kahina et ses tribus surveillaient l'arrivée "
+   },
+   {
+    "f": "من_جبال_الاوراس_بجانب_قرية_\"غزال\".jpg",
+    "w": 2048,
+    "h": 1536,
     "lic": "CC BY-SA 4.0",
-    "art": "Wiwik P",
-    "desc": "Satay seller in the street. Its contains lontong, peanut sauce and chicken satay"
+    "art": "Yassine boukhenifra",
+    "desc": ""
+   },
+   {
+    "f": "من_جبال_الاوراس_بجانب_قرية_\"غزال.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 4.0",
+    "art": "Yassine boukhenifra",
+    "desc": ""
+   },
+   {
+    "f": "من_جبال_الاوراس_بجانب_قرية_غزال.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 4.0",
+    "art": "Yassine boukhenifra",
+    "desc": ""
+   }
+  ]
+ },
+ "s13cha-1": {
+  "q": "Chakhchoukha",
+  "c": [
+   {
+    "f": "Lyon_7e_-_Restaurant_Air_du_Pays_-_Chakhchoukha_Biskra_Poulet.jpg",
+    "w": 3013,
+    "h": 2962,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sebleouf",
+    "desc": "Chakhchoukha Biskra Poulet (pâtes et poulet avec tomate, ail, coriandre et piment) ; servi au restaurant Air du Pays, rue de Marseille (Lyon 7e)."
+   },
+   {
+    "f": "Chakhchoukha9.JPG",
+    "w": 934,
+    "h": 783,
+    "lic": "CC BY-SA 3.0",
+    "art": "Xufanc",
+    "desc": "Chakhchoukha, Marqa just cooked"
+   },
+   {
+    "f": "Algerian_Chakhchoukha.jpg",
+    "w": 735,
+    "h": 909,
+    "lic": "CC0",
+    "art": "Plwnt",
+    "desc": "Algerian Chakhchoukha"
+   },
+   {
+    "f": "Lyon_7e_-_Restaurant_Air_du_Pays_-_Chakhchoukha_Biskra_Agneau.jpg",
+    "w": 4128,
+    "h": 3096,
+    "lic": "CC0",
+    "art": "Romainbehar",
+    "desc": "Chakhchoukha Biskra Agneau (pâtes et agneau avec tomate, ail, coriandre et piment)."
+   },
+   {
+    "f": "Chakhchoukha.jpg",
+    "w": 1080,
+    "h": 715,
+    "lic": "CC BY-SA 4.0",
+    "art": "Slothtysloth",
+    "desc": "Chakhchoukha Biskria served with meat and merqa"
+   },
+   {
+    "f": "Lyon_7e_-_Restaurant_Air_du_Pays_-_Chakhchoukha_Msila_(sans_viande).jpg",
+    "w": 4128,
+    "h": 3096,
+    "lic": "CC0",
+    "art": "Romainbehar",
+    "desc": "Chakhchoukha Msila (sans viande)."
+   },
+   {
+    "f": "شخشوخة_بسكرية.jpg",
+    "w": 736,
+    "h": 981,
+    "lic": "CC0",
+    "art": "Plwnt",
+    "desc": "Algerian Chakhchoukha of Biskra"
+   },
+   {
+    "f": "شخشوخة_مسيلية.jpg",
+    "w": 3968,
+    "h": 2240,
+    "lic": "CC BY-SA 4.0",
+    "art": "Spotless Mind1988",
+    "desc": "الشخشوخة المسيلية هي أكلة تقليدية خاص بسكان مدينة المسيلة بالجزائر."
+   },
+   {
+    "f": "Chakhchoukha4.JPG",
+    "w": 1109,
+    "h": 938,
+    "lic": "CC BY-SA 3.0",
+    "art": "Xufanc",
+    "desc": "Chakhchoukha. Marqa already mixed with Rougag on a plate ready to eat"
+   },
+   {
+    "f": "Chakhchoukhah.jpg",
+    "w": 827,
+    "h": 711,
+    "lic": "CC BY-SA 4.0",
+    "art": "Slothtysloth",
+    "desc": "Algerian Chakhchoukha"
+   },
+   {
+    "f": "Chakhchoukha_Biskria.jpg",
+    "w": 960,
+    "h": 639,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nassima1Nilsen",
+    "desc": "شخشوخه بسكريه بالرقاق والمرق من الخضار"
+   },
+   {
+    "f": "Green_shakshuka_from_Oren's_Hummus.jpg",
+    "w": 3000,
+    "h": 4000,
+    "lic": "CC0",
+    "art": "Yaron Koren",
+    "desc": "Green shakshuka from the restaurant Oren's Hummus in San Francisco"
+   }
+  ]
+ },
+ "s13ifi-0": {
+  "q": "Nshima",
+  "c": [
+   {
+    "f": "Nshima_and_Fish_traditionally_prepared.jpg",
+    "w": 6240,
+    "h": 4160,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mwiya5",
+    "desc": "This is an image with the theme \"Health and Wellness in Africa\" from:"
+   },
+   {
+    "f": "Ugali_and_cabbage.jpg",
+    "w": 2183,
+    "h": 1912,
+    "lic": "CC BY 2.0",
+    "art": "Mark Skipper",
+    "desc": "Uglai and cabbage. Ugali (also sometimes called sima or posho) is a cornmeal product and a staple starch component of many African meals, especially in Southern"
+   },
+   {
+    "f": "TRADITIONAL_UGALI.jpg",
+    "w": 600,
+    "h": 800,
+    "lic": "CC BY-SA 4.0",
+    "art": "Angelscodex101",
+    "desc": "This is an image with the theme \"Health and Wellness in Africa\" from:"
+   },
+   {
+    "f": "Nshima_and_mice.JPG",
+    "w": 3456,
+    "h": 2304,
+    "lic": "CC BY-SA 4.0",
+    "art": "B82mo",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Nshima_and_Beef_Relish_from_Proteas_Hotel,_Chingola,_Zambia.jpg",
+    "w": 2271,
+    "h": 1514,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kiranrad",
+    "desc": "Nshima and Beef Relish"
+   },
+   {
+    "f": "Nshima.png",
+    "w": 945,
+    "h": 630,
+    "lic": "CC BY-SA 4.0",
+    "art": "Emmanuel.rupied",
+    "desc": "Nshima"
+   },
+   {
+    "f": "Ugali_with_beef_and_sauce.JPG",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 3.0",
+    "art": "Chen Hualin",
+    "desc": "Ugali with beef and sauce, This photo has been taken by Mr.Chen Hualin in a bar inside the University of Dar es Salaam."
+   },
+   {
+    "f": "Ugali_Posho.jpg",
+    "w": 3984,
+    "h": 2656,
+    "lic": "CC0",
+    "art": "safaritravelplus",
+    "desc": "Known as Ugali in Kenya and as posho in Uganda"
+   },
+   {
+    "f": "Pweza_and_Ugali.JPG",
+    "w": 1024,
+    "h": 683,
+    "lic": "CC BY-SA 4.0",
+    "art": "LifeinMombasa",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Ugali_and_Samaki_with_some_side_of_Sukumawiki.jpg",
+    "w": 3973,
+    "h": 2481,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mvuli-Girl",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "Ugali,_beef_and_vegetables.jpg",
+    "w": 1000,
+    "h": 562,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mcokakafr",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "A_lady_cooking_Ugali.jpg",
+    "w": 4000,
+    "h": 6000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rwebogora",
+    "desc": "A lady cooking Ugali for sale at Bagamoyo bus stand in Tanzania."
+   }
+  ]
+ },
+ "s13ifi-1": {
+  "q": "Kuomboka",
+  "c": []
+ },
+ "s13iso-0": {
+  "q": "Imigongo",
+  "c": [
+   {
+    "f": "Imigongo_ibishushanyo_byubugeni.jpg",
+    "w": 645,
+    "h": 1080,
+    "lic": "CC0",
+    "art": "Ms bens",
+    "desc": "imigongo art a culture tangible art heritage which is used to show different randan history"
+   },
+   {
+    "f": "Fresque_Imigongo-Festival_international_de_géographie_2011_(2).jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ji-Elle",
+    "desc": "Fresque rwandaise Imigongo inaugurée à Saint-Dié-des-Vosges dans le cadre du 22e Festival international de géographie 2011"
+   },
+   {
+    "f": "Imigongo.1.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Rachelboo2",
+    "desc": "Imigongo for decor"
+   },
+   {
+    "f": "Imigongo_art.jpg",
+    "w": 4016,
+    "h": 6016,
+    "lic": "CC BY-SA 4.0",
+    "art": "Emile Maurice DUSENGUMUKIZA",
+    "desc": "The Imigongo art are originated in south east of Rwanda, were made in cow dang, were formed in circle, rectangle and other different shapes"
+   },
+   {
+    "f": "Imigongo_traditional_patterns_(3).jpg",
+    "w": 2586,
+    "h": 1558,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ji-Elle",
+    "desc": "Motifs géométriques traditionnels de l'art Imigongo, né à la fin du 18e s. dans la province de Kibungo (Rwanda). Panneaux installés à Saint-Dié-des-Vosges dans "
+   },
+   {
+    "f": "Imigongo_traditional_patterns_(10).jpg",
+    "w": 2828,
+    "h": 1709,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ji-Elle",
+    "desc": "Motifs géométriques traditionnels de l'art Imigongo, né à la fin du 18e s. dans la province de Kibungo (Rwanda). Panneaux installés à Saint-Dié-des-Vosges dans "
+   },
+   {
+    "f": "Imigongo_traditional_patterns_(6).jpg",
+    "w": 2659,
+    "h": 1596,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ji-Elle",
+    "desc": "Motifs géométriques traditionnels de l'art Imigongo, né à la fin du 18e s. dans la province de Kibungo (Rwanda). Panneaux installés à Saint-Dié-des-Vosges dans "
+   },
+   {
+    "f": "Imigongo_traditional_patterns_(4).jpg",
+    "w": 2986,
+    "h": 1880,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ji-Elle",
+    "desc": "Motifs géométriques traditionnels de l'art Imigongo, né à la fin du 18e s. dans la province de Kibungo (Rwanda). Panneaux installés à Saint-Dié-des-Vosges dans "
+   },
+   {
+    "f": "Imigongo_traditional_patterns_(9).jpg",
+    "w": 2908,
+    "h": 1728,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ji-Elle",
+    "desc": "Motifs géométriques traditionnels de l'art Imigongo, né à la fin du 18e s. dans la province de Kibungo (Rwanda). Panneaux installés à Saint-Dié-des-Vosges dans "
+   },
+   {
+    "f": "Imigongo_traditional_patterns_(7).jpg",
+    "w": 2723,
+    "h": 1652,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ji-Elle",
+    "desc": "Motifs géométriques traditionnels de l'art Imigongo, né à la fin du 18e s. dans la province de Kibungo (Rwanda). Panneaux installés à Saint-Dié-des-Vosges dans "
+   },
+   {
+    "f": "Imigongo_traditional_patterns_(1).jpg",
+    "w": 2831,
+    "h": 1704,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ji-Elle",
+    "desc": "Motifs géométriques traditionnels de l'art Imigongo, né à la fin du 18e s. dans la province de Kibungo (Rwanda). Panneaux installés à Saint-Dié-des-Vosges dans "
+   },
+   {
+    "f": "Imigongo_traditional_patterns_(2).jpg",
+    "w": 2720,
+    "h": 1613,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ji-Elle",
+    "desc": "Motifs géométriques traditionnels de l'art Imigongo, né à la fin du 18e s. dans la province de Kibungo (Rwanda). Panneaux installés à Saint-Dié-des-Vosges dans "
+   }
+  ]
+ },
+ "s13iso-1": {
+  "q": "Rwanda tea plantation hills",
+  "c": [
+   {
+    "f": "Hills_with_terrace_and_tea_plantations.jpg",
+    "w": 5760,
+    "h": 3840,
+    "lic": "CC BY-SA 4.0",
+    "art": "Peace Batuma",
+    "desc": "Hills with terrace and tea plantation"
+   },
+   {
+    "f": "Hills_with_terrace_and_tea_plantation.jpg",
+    "w": 5760,
+    "h": 3840,
+    "lic": "CC BY-SA 4.0",
+    "art": "Peace Batuma",
+    "desc": "Hills with terrace and tea plantation"
+   },
+   {
+    "f": "Tea_Hills_and_Blue_Skies.jpg",
+    "w": 3996,
+    "h": 2248,
+    "lic": "CC BY-SA 4.0",
+    "art": "Patricia K",
+    "desc": "Image of tea plantation in Rwanda"
+   },
+   {
+    "f": "Rwanda_,_Country_of_thousand_hill_in_Rutsiro.jpg",
+    "w": 4464,
+    "h": 2976,
+    "lic": "CC BY-SA 4.0",
+    "art": "Davyimage",
+    "desc": "Rwanda , Country of thousand hill in Rutsiro"
+   },
+   {
+    "f": "Green_Hills_in_Rwanda.jpg",
+    "w": 640,
+    "h": 776,
+    "lic": "CC BY-SA 4.0",
+    "art": "Reneplee",
+    "desc": "Simply Rwandaful"
+   },
+   {
+    "f": "Nyiragikokora_Bigogwe.jpg",
+    "w": 4496,
+    "h": 3000,
+    "lic": "CC BY 4.0",
+    "art": "Adygrafix250",
+    "desc": "In the lush, rolling hills, farmers cultivate the renowned Rwandan tea, a testament to their dedication and tradition"
+   },
+   {
+    "f": "Kitabi_-_Nyaruguru_hills.jpg",
+    "w": 3847,
+    "h": 2321,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jnshuti",
+    "desc": "Nyamagabe landscapes"
+   },
+   {
+    "f": "Hills_with_terrace.jpg",
+    "w": 5760,
+    "h": 3840,
+    "lic": "CC BY-SA 4.0",
+    "art": "Peace Batuma",
+    "desc": "Hills with terrace"
+   },
+   {
+    "f": "Ibihe_byicyayi_03.jpg",
+    "w": 3840,
+    "h": 2160,
+    "lic": "CC BY-SA 4.0",
+    "art": "Aline rw",
+    "desc": "Rwanda tea climate"
+   },
+   {
+    "f": "Beauty_of_Bigogwe_farms.jpg",
+    "w": 4496,
+    "h": 3000,
+    "lic": "CC BY 4.0",
+    "art": "Adygrafix250",
+    "desc": "Beauty of Bigogwe farms"
+   }
+  ]
+ },
+ "s13pal-0": {
+  "q": "Providence Island Monrovia",
+  "c": [
+   {
+    "f": "JOHNSTON(1907)_Providence_Island_in_Mesurado_Lagoon.jpg",
+    "w": 715,
+    "h": 611,
+    "lic": "Public domain",
+    "art": "Johnston, Harry Hamilton, Sir, 1858-1927; Royal Geographical Society (Great Brit",
+    "desc": "Providence Island in Mesurado Lagoon"
+   },
+   {
+    "f": "Providence_Island_view_of_downtown_Monrovia.jpg",
+    "w": 1080,
+    "h": 810,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jforest59",
+    "desc": "View of the Mesurado River and downtown Monrovia from Providence Island."
+   },
+   {
+    "f": "Providence_Island_monument.jpg",
+    "w": 810,
+    "h": 1080,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jforest59",
+    "desc": "The metal tree designed out of AK47 machine guns is a testimonial to the ability to resolve conflicts as a nation."
+   },
+   {
+    "f": "Providence_Island_well.jpg",
+    "w": 736,
+    "h": 782,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jforest59",
+    "desc": "An ancient water well is one of the relics from the early history of the island."
+   },
+   {
+    "f": "ASC_Leiden_-_F._van_der_Kraaij_Collection_-_05_-_032_-_A_bridge_under_construction_linking_Providence_Island_to_Claratown_-_Monrovia,_Waterside,_Montserrado,_Liberia,_1975.tiff",
+    "w": 6589,
+    "h": 4358,
+    "lic": "CC BY-SA 4.0",
+    "art": "Fred van der Kraaij",
+    "desc": "A bridge under construction linking Providence Island to Claratown (in the background) and Waterside."
+   },
+   {
+    "f": "ASC_Leiden_-_F._van_der_Kraaij_Collection_-_05_-_031_-_A_street_view_of_Waterside_with_Providence_Island_in_the_background_-_Monrovia,_Waterside,_Montserrado,_Liberia,_1976.tiff",
+    "w": 4358,
+    "h": 6589,
+    "lic": "CC BY-SA 4.0",
+    "art": "Fred van der Kraaij",
+    "desc": "A street view of Waterside with Providence Island in the background."
+   },
+   {
+    "f": "Providence_Island.jpg",
+    "w": 1080,
+    "h": 1292,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jforest59",
+    "desc": "View of the eastern side of the island from the Gabriel Tucker Bridge that serves as access to the site."
+   },
+   {
+    "f": "Mayflower_on_Providence_Island.jpg",
+    "w": 810,
+    "h": 1080,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jforest59",
+    "desc": "A monument resembling the ship \"Mayflower\" stands on the western end of the island in remembrance of the early settlers."
+   },
+   {
+    "f": "ASC_Leiden_-_F._van_der_Kraaij_Collection_-_05_-_033_-_A_close_up_of_the_bridge_under_construction_near_Providence_Island_-_Monrovia,_Montserrado,_Liberia,_1975.tif",
+    "w": 6589,
+    "h": 4358,
+    "lic": "CC BY-SA 4.0",
+    "art": "Fred van der Kraaij",
+    "desc": "A close up of the bridge under construction near Providence Island. A swamp, palm trees and an electricity pole."
+   },
+   {
+    "f": "ASC_Leiden_-_F._van_der_Kraaij_Collection_-_05_-_023_-_Waterside,_Providence_Island._The_Tucker_Bridge_-_Monrovia,_Mamba_Point,_Montserrado,_Liberia,_1975.tif",
+    "w": 6589,
+    "h": 4358,
+    "lic": "CC BY-SA 4.0",
+    "art": "Fred van der Kraaij",
+    "desc": "Waterside, Providence Island. The Tucker Bridge leading to Claratown (at the right with Freeport in the background. At the left in the background Westpoint."
+   },
+   {
+    "f": "ASC_Leiden_-_F._van_der_Kraaij_Collection_-_05_-_021_-_Providence_Island_in_the_Mesurado_river_-_Monrovia,_Mamba_Point,_Montserrado,_Liberia,_1975.tif",
+    "w": 6589,
+    "h": 4358,
+    "lic": "CC BY-SA 4.0",
+    "art": "Fred van der Kraaij",
+    "desc": "Providence Island in the Mesurado river. Swamps in the background."
+   },
+   {
+    "f": "ASC_Leiden_-_F._van_der_Kraaij_Collection_-_05_-_034_-_A_partial_view_of_Providence_Island_with_a_house_and_street_lights_-_Monrovia,_Montserrado,_Liberia,_1975.tif",
+    "w": 6589,
+    "h": 4358,
+    "lic": "CC BY-SA 4.0",
+    "art": "Fred van der Kraaij",
+    "desc": "A partial view of Providence Island with a house and street lights."
+   }
+  ]
+ },
+ "s13pal-1": {
+  "q": "Palm butter soup",
+  "c": [
+   {
+    "f": "A_prepared_dish_of_palm_butter_soup.jpg",
+    "w": 1600,
+    "h": 720,
+    "lic": "CC0",
+    "art": "Foundation Digital Schools Liberia",
+    "desc": "A prepared dish of palm butter soup"
    }
   ]
  }
