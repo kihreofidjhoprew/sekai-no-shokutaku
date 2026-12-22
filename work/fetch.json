@@ -1,26 +1,236 @@
 [
  {
-  "out": "img/inl/vasilopita-2.jpg",
-  "f": "Greek_vasilopita.JPG",
-  "lic": "Public domain",
-  "art": "Μυρμηγκάκι"
- },
- {
-  "out": "img/inl/placinta-2.jpg",
-  "f": "Plăcinta_Frățească.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Keksanda"
- },
- {
-  "out": "img/inl/judd-1.jpg",
-  "f": "Gronn,_Lëtzebuerg,_Luxembourg_-_panoramio_(12).jpg",
+  "out": "img/inl/moambadegalinha-1.jpg",
+  "f": "Moamba_traditional_dish_in_Luanda.JPG",
   "lic": "CC BY-SA 3.0",
-  "art": "de_vald"
+  "art": "Rui Gabriel Correia"
  },
  {
-  "out": "img/inl/kilishi-3.jpg",
-  "f": "Hassy's_Kilishi_stand_at_Chong_Dovetail_2024_09.jpg",
+  "out": "img/inl/moambadegalinha-2.jpg",
+  "f": "Moambe_-_noix_de_palme_sauce_with_chicken.jpg",
   "lic": "CC BY-SA 4.0",
-  "art": "Kambai Akau"
+  "art": "T.K. Naliaka"
+ },
+ {
+  "out": "img/inl/nsima-2.jpg",
+  "f": "Chambo_(tilapia)_fish,_Blantyre_market,_Malawi.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Michaelphoya"
+ },
+ {
+  "out": "img/inl/nsima-3.jpg",
+  "f": "Cichlids_in_Lake_Malawi_-_enhanced.jpg",
+  "lic": "CC BY 2.0",
+  "art": "Original photograph: Lars Plougmann; enhancement and editing: Oliversvedman."
+ },
+ {
+  "out": "img/inl/papa-2.jpg",
+  "f": "Sani_Pass_heading_into_Lesotho.jpg",
+  "lic": "CC BY 2.0",
+  "art": "Vaiz Ha"
+ },
+ {
+  "out": "img/inl/papa-3.jpg",
+  "f": "Basotho_blanket_lesotho.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "Martina Buchmann Schärli"
+ },
+ {
+  "out": "img/inl/papa-4.jpg",
+  "f": "Parade_of_Basotho_women.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "VirtualSteve"
+ },
+ {
+  "out": "img/inl/potatoleaf-2.jpg",
+  "f": "Ipomoea_batatas_(Sweet_Potato)_Flower.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "Earth100"
+ },
+ {
+  "out": "img/inl/potatoleaf-3.jpg",
+  "f": "Freetown-aerialview.jpg",
+  "lic": "CC BY 2.0",
+  "art": "David Hond"
+ },
+ {
+  "out": "img/inl/potatoleaf-4.jpg",
+  "f": "James_Maurice_Primrose_-_Freetown,_Sierra_Leone,_November_1851_3833575359.jpg",
+  "lic": "Public domain",
+  "art": "James Maurice Primrose"
+ },
+ {
+  "out": "img/inl/rizgras-1.jpg",
+  "f": "Jollof_rice_with_vegetable.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Segun Famisa"
+ },
+ {
+  "out": "img/inl/rizgras-2.jpg",
+  "f": "Jollof_rice_with_boiled_egg_and_fried_chicken.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "daSupremo"
+ },
+ {
+  "out": "img/inl/sharkchutney-2.jpg",
+  "f": "Victoria_Market,_Seychelles_3.jpg",
+  "lic": "CC0",
+  "art": "Radosław Botev"
+ },
+ {
+  "out": "img/inl/sharkchutney-3.jpg",
+  "f": "Female_fruit_Lodoicea_maldivica.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "Brocken Inaglory"
+ },
+ {
+  "out": "img/inl/sharkchutney-4.jpg",
+  "f": "Aldabra_giant_tortoise_(Aldabrachelys_gigantea)_-_Alibel_Tortoise_Park_-_Mahe_-_Seychelles_-_01.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "NorbertNagel"
+ },
+ {
+  "out": "img/inl/barszcz-1.jpg",
+  "f": "Wigilia_potrawy_76.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "Przykuta"
+ },
+ {
+  "out": "img/inl/barszcz-3.jpg",
+  "f": "Malczewski_wigilia_na_syberii.jpg",
+  "lic": "Public domain",
+  "art": "Jacek Malczewski"
+ },
+ {
+  "out": "img/inl/lebkuchen-2.jpg",
+  "f": "Nürnberger_Lebkuchen_-_panoramio.jpg",
+  "lic": "CC BY 3.0",
+  "art": "Baden de"
+ },
+ {
+  "out": "img/inl/lebkuchen-3.jpg",
+  "f": "Elisen-Lebkuchen_backen_5_(8294082291).jpg",
+  "lic": "CC BY 2.0",
+  "art": "Maja Dumat from Deutschland (Germany)"
+ },
+ {
+  "out": "img/inl/mincepie-1.jpg",
+  "f": "Mince_pies_on_a_plate.jpg",
+  "lic": "CC BY 3.0",
+  "art": "christmasstockimages.com"
+ },
+ {
+  "out": "img/inl/mincepie-4.jpg",
+  "f": "Mince_Pie_PICT6877a.jpg",
+  "lic": "CC BY 2.5",
+  "art": "The original uploader was Jmb at English Wikipedia."
+ },
+ {
+  "out": "img/inl/roastturkey-2.jpg",
+  "f": "Norfolk_Black_Turkey,_Kew_Gardens.jpg",
+  "lic": "CC BY 2.0",
+  "art": "Jim Linwood"
+ },
+ {
+  "out": "img/inl/roastturkey-3.jpg",
+  "f": "Christmas_cracker_table.jpg",
+  "lic": "CC BY 2.0",
+  "art": "Amelia Wells"
+ },
+ {
+  "out": "img/inl/turron-2.jpg",
+  "f": "Turrón_blando_y_duro.jpg",
+  "lic": "CC BY 2.0",
+  "art": "La.blasco"
+ },
+ {
+  "out": "img/inl/turron-4.jpg",
+  "f": "Almond_blossom_at_El_Calvari_01.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Kritzolina"
+ },
+ {
+  "out": "img/inl/banhmi-3.jpg",
+  "f": "Special_Baguette_(Bánh_mì)_-_Banh_Mi_Ancient_Saigon_2024-12-20.jpg",
+  "lic": "CC0",
+  "art": "Andy Li"
+ },
+ {
+  "out": "img/inl/banhmi-4.jpg",
+  "f": "Hội_An,_Ancient_Town,_2020-01_CN-10.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Steffen Schmitz (more photos)"
+ },
+ {
+  "out": "img/inl/fattoush-2.jpg",
+  "f": "Khubz.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Gaurav Dhwaj Khadka"
+ },
+ {
+  "out": "img/inl/fattoush-3.jpg",
+  "f": "Sommacco.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "Dedda71"
+ },
+ {
+  "out": "img/inl/galette-3.jpg",
+  "f": "Crêpes_Bretagne_&_Französischer_Wein.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "Manfred&amp;Barbara Aulbach"
+ },
+ {
+  "out": "img/inl/galette-4.jpg",
+  "f": "Fest_noz_1.jpg",
+  "lic": "Public domain",
+  "art": "Man vyi"
+ },
+ {
+  "out": "img/inl/locro-2.jpg",
+  "f": "Locro_de_papas_y_Papas_con_cuero.jpg",
+  "lic": "CC0",
+  "art": "Chiqap82"
+ },
+ {
+  "out": "img/inl/locro-4.jpg",
+  "f": "Cabildo_de_Buenos_Aires_2023.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Fernando"
+ },
+ {
+  "out": "img/inl/raclette-2.jpg",
+  "f": "Raclette_20040817_140816.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Ka23 13"
+ },
+ {
+  "out": "img/inl/raclette-3.jpg",
+  "f": "Walliser_teller.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "Adrian Michael"
+ },
+ {
+  "out": "img/inl/piragi-2.jpg",
+  "f": "Jāņi_-_Midsummer_in_Jūrmalas_beach_Latvia_-_panoramio.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "Paul Berzinn"
+ },
+ {
+  "out": "img/inl/piragi-4.jpg",
+  "f": "House_of_the_Blackheads_-_Riga’s_Town_Hall_Square_(23075737683).jpg",
+  "lic": "CC BY 2.0",
+  "art": "Jorge Láscar from Melbourne, Australia"
+ },
+ {
+  "out": "img/inl/jiaozi-2.jpg",
+  "f": "YuanBao.jpg",
+  "lic": "Public domain",
+  "art": ""
+ },
+ {
+  "out": "img/inl/jiaozi-4.jpg",
+  "f": "Turpan_Food_from_Astana_Cemetery_including_Dumpling_Grape_Seed.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Hiroooooo"
  }
 ]
