@@ -1,154 +1,140 @@
 [
  {
-  "f": "Lahmacun2x4.jpg",
-  "out": "img/inl/lahmacun-1.jpg",
+  "f": "Passenger_Pigeon_coloured.jpg",
+  "out": "img/inl/tourtiere-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Some_ayran_in_copper_cups.jpg",
-  "out": "img/inl/lahmacun-4.jpg",
+  "f": "Plage_Taillon,_située_sur_les_rives_du_lac_Saint-Jean,_dans_le_parc_national_de_la_Pointe-Taillon,_au_Saguenay–Lac-Saint-Jean,_Québec,_Canada.jpg",
+  "out": "img/inl/tourtiere-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "VitorJubini_PaneleirasdeGoiabeiras_Vitoria_ES_(40735316325).jpg",
-  "out": "img/inl/moqueca-3.jpg",
+  "f": "Pats_King_of_Steaks_2023_jeh.jpg",
+  "out": "img/inl/cheesesteak-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Festa_de_Iemanjá_2019_by_Kátia_C._Oliveira_037.jpg",
-  "out": "img/inl/moqueca-4.jpg",
+  "f": "Genos_Steaks.JPG",
+  "out": "img/inl/cheesesteak-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Msemmen.jpg",
-  "out": "img/inl/msemen-1.jpg",
+  "f": "Lángos,_13_December_2023.jpg",
+  "out": "img/inl/langos-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Msemmem.jpg",
-  "out": "img/inl/msemen-2.jpg",
+  "f": "Lángos_groß.jpg",
+  "out": "img/inl/langos-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Chouara_Tannery,_Fes_(8947682350).jpg",
-  "out": "img/inl/msemen-4.jpg",
+  "f": "Lobiani_-_bean-filled_bread.jpg",
+  "out": "img/inl/lobio-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Kurutob_Tajikistan.JPG",
-  "out": "img/inl/qurutob-1.jpg",
+  "f": "Georgian_cuisine_(33309208688).jpg",
+  "out": "img/inl/lobio-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Kurutob_eating_with_hands.jpg",
-  "out": "img/inl/qurutob-3.jpg",
+  "f": "Turkish_egg_dish_Menemen.jpg",
+  "out": "img/inl/menemen-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Pamir_Highway-1.jpg",
-  "out": "img/inl/qurutob-4.jpg",
+  "f": "Simits_on_a_street_stand_in_Istanbul.jpg",
+  "out": "img/inl/menemen-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Betanzos_desde_el_puente_viejo,_o_Ponte_Vella._Galicia,_España.jpg",
-  "out": "img/inl/tortilla-3.jpg",
+  "f": "Tteokbokki_Bunsik_Korean_food_01.jpg",
+  "out": "img/inl/tteokbokki-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Pintxos_en_Donostia.jpg",
-  "out": "img/inl/tortilla-4.jpg",
+  "f": "Bunsik_stall.jpg",
+  "out": "img/inl/tteokbokki-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Galaxias_maculatus_345174159.jpg",
-  "out": "img/inl/whitebait-2.jpg",
+  "f": "Anticuchos_on_a_skewer,_Raices_Peruvian_Cuisine.jpg",
+  "out": "img/inl/anticuchos-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Beach_in_Hokitika,_West_Coast,_New_Zealand.jpg",
-  "out": "img/inl/whitebait-4.jpg",
+  "f": "Procesión_del_Señor_de_los_Milagros_de_Barranco.jpg",
+  "out": "img/inl/anticuchos-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Bandeja_paisa_(5082434401).jpg",
-  "out": "img/inl/bandejapaisa-1.jpg",
+  "f": "West_elevation_-_San_Antonio_City_Hall,_Military_Plaza,_San_Antonio,_Bexar_County,_TX_HABS_TEX,15-SANT,29-4.tif",
+  "out": "img/inl/chiliconcarne-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Cuando_pasa_un_silletero,_es_medellin_el_que_pasa.jpg",
-  "out": "img/inl/bandejapaisa-4.jpg",
+  "f": "Ruins_of_homes_in_Terlingua_ghost_town_(51386294245).jpg",
+  "out": "img/inl/chiliconcarne-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Elderly_swagman.jpg",
-  "out": "img/inl/damper-2.jpg",
+  "f": "Currywurst-2024.jpg",
+  "out": "img/inl/currywurst-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Archer_camping_area_in_Mount_Mee_forest,_D'Aguilar_National_Park_(9321439004).jpg",
-  "out": "img/inl/damper-4.jpg",
+  "f": "Gedenktafel_Kantstr_101_Herta_Heuwer.JPG",
+  "out": "img/inl/currywurst-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Manakish_Za'atar.jpg",
-  "out": "img/inl/manakish-1.jpg",
+  "f": "Satay_Seller_Java.jpg",
+  "out": "img/inl/satay-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Za'atar_with_cheese_manakish_at_Agasi,_Lajpat_Nagar,_Delhi_(2025-10-04).jpg",
-  "out": "img/inl/manakish-3.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Azerbaijani_national_dish_Qutab_with_herbs.jpg",
-  "out": "img/inl/qutab-1.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Qutab_pişəndən_sonra.jpg",
-  "out": "img/inl/qutab-2.jpg",
+  "f": "Sate_seller_in_Puruih_beach.JPG",
+  "out": "img/inl/satay-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
