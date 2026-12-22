@@ -90,7 +90,7 @@ elif cmd == "apply":
         if d["id"] in BG: d["bg"] = BG[d["id"]]
         for x in R:
             if x["id"] == d["id"]:
-                for k in ("st", "x"):
+                for k in ("st", "sd", "x"):
                     if x.get(k): d[k] = x[k]
     json.dump(D, open("data.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     for x in R:

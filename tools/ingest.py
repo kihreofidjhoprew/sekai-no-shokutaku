@@ -78,6 +78,7 @@ for x in new:
     if x.get('p'):d['p']=1;d['pw']=x['pw']
     if x.get('x'):d['x']=x['x']
     if x.get('st'):d['st']=x['st']
+    if x.get('sd'):d['sd']=x['sd']
     d.update(b='#e9c98d',t=[],v='bowl',vc='#f3efe6',ad=x.get('ad',today),no=max(e.get('no',0) for e in data['D'])+1)
     data['D'].append(d)
     data['CR'].append({'id':i,**{k:x['photo'][k] for k in ('f','lic','art')}})
