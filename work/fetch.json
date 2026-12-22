@@ -1,110 +1,74 @@
 [
  {
-  "out": "img/hist/daraba.jpg",
-  "f": "Storm_clouds_over_N'Djamena_(15386229016).jpg",
-  "lic": "CC BY 2.0",
-  "art": "Ken Doerr from Chester, UK"
- },
- {
-  "out": "img/inl/daraba-1.jpg",
-  "f": "Marché_central_de_N'djamena.jpg",
-  "lic": "CC BY 4.0",
-  "art": "Korom10"
- },
- {
-  "out": "img/inl/daraba-2.jpg",
-  "f": "Gombo_frais.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "WhizGeek"
- },
- {
-  "out": "img/inl/daraba-3.jpg",
-  "f": "Ugali_with_beef_and_sauce.JPG",
+  "out": "img/hist/suaasat.jpg",
+  "f": "Nuuk-port.jpg",
   "lic": "CC BY-SA 3.0",
-  "art": "Chen Hualin"
+  "art": "Algkalv (talk)"
  },
  {
-  "out": "img/inl/daraba-4.jpg",
-  "f": "ETH-BIB-Ufer_des_Tschadsees-Tschadseeflug_1930-31-LBS_MH02-08-0785.tif",
-  "lic": "Public domain",
-  "art": "Walter Mittelholzer"
+  "out": "img/inl/suaasat-1.jpg",
+  "f": "Pearled_barley.JPG",
+  "lic": "CC BY-SA 3.0",
+  "art": "Glane23"
  },
  {
-  "out": "img/flags/td.png",
-  "f": "Flag_of_Chad.svg",
-  "lic": "Public domain",
-  "art": "SKopp &amp; others (see upload log)"
+  "out": "img/inl/suaasat-2.jpg",
+  "f": "Hans_Egede_statue,_old_church,_old_hospital_and_other_buildings_in_Nuuk,_seen_from_Radiofjeldet.jpg",
+  "lic": "CC0",
+  "art": "Vikebe"
  },
  {
-  "out": "img/hist/koko.jpg",
-  "f": "IMG_Zongo_on_the_Ubangi_river,_Friday_16,_1985;_Bangui_on_the_other_side_of_the_river;_author_JC.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Jeanmarteauenbois"
+  "out": "img/inl/suaasat-3.jpg",
+  "f": "Julia_(26644188556).jpg",
+  "lic": "CC BY 2.0",
+  "art": "David Stanley from Nanaimo, Canada"
  },
  {
-  "out": "img/inl/koko-1.jpg",
-  "f": "Mfumbwa_-_ingredients_from_market.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "T.K. Naliaka"
- },
- {
-  "out": "img/inl/koko-2.jpg",
-  "f": "Femme_découpant_les_feuilles_d'okok_au_marché.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Minette Lontsie"
- },
- {
-  "out": "img/inl/koko-3.jpg",
-  "f": "Gnetum_africanum_MS_3428.jpg",
-  "lic": "CC BY-SA 2.5",
-  "art": "Marco Schmidt [1]"
- },
- {
-  "out": "img/inl/koko-4.jpg",
-  "f": "Mfumbwa_-_Gnetum_africanum,_leaves_bundle_and_chopped.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "T.K. Naliaka"
- },
- {
-  "out": "img/flags/cf.png",
-  "f": "Flag_of_the_Central_African_Republic.svg",
-  "lic": "Public domain",
-  "art": "Barthélemy Boganda"
- },
- {
-  "out": "img/hist/kombo.jpg",
-  "f": "MAJESTIC_VIEW_OF_WHITE_NILE_,_JUBA,_SOUTH_SUDAN.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Umar sheriff habibullah"
- },
- {
-  "out": "img/inl/kombo-1.jpg",
-  "f": "Kisra_maker.jpeg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Mohamed Elfatih Hamadien"
- },
- {
-  "out": "img/inl/kombo-2.jpg",
-  "f": "Juba_City.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Rigan123"
- },
- {
-  "out": "img/inl/kombo-3.jpg",
-  "f": "Campamento_de_ganado_de_la_tribu_Mundari,_Terekeka,_Sudán_del_Sur,_2024-01-28,_DD_155.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Diego Delso"
- },
- {
-  "out": "img/inl/kombo-4.jpg",
-  "f": "Peanut_butter_glass.jpg",
+  "out": "img/inl/suaasat-4.jpg",
+  "f": "Nuuk,_Greenland_skyline.jpg",
   "lic": "CC BY 4.0",
-  "art": "Shisma"
+  "art": "Quintin Soloviev"
  },
  {
-  "out": "img/flags/ss.png",
-  "f": "Flag_of_South_Sudan.svg",
+  "out": "img/flags/gl.png",
+  "f": "Flag_of_Greenland.svg",
   "lic": "Public domain",
-  "art": "Achim1999"
+  "art": "Jeffrey Connell (IceKarma)"
+ },
+ {
+  "out": "img/hist/mechoui.jpg",
+  "f": "SunsetoverNouakchott.jpg",
+  "lic": "CC BY-SA 2.0",
+  "art": "Ferdinand Reus from Arnhem, Holland"
+ },
+ {
+  "out": "img/inl/mechoui-1.jpg",
+  "f": "Mechoui.jpg",
+  "lic": "CC BY 3.0",
+  "art": "Andre Piquet"
+ },
+ {
+  "out": "img/inl/mechoui-2.jpg",
+  "f": "Artemisia_herba-alba_tunisia.JPG",
+  "lic": "CC BY 3.0",
+  "art": "GYassineMrabetTalk✉"
+ },
+ {
+  "out": "img/inl/mechoui-3.jpg",
+  "f": "Mechoui-2h.jpg",
+  "lic": "Public domain",
+  "art": "Grey Geezer"
+ },
+ {
+  "out": "img/inl/mechoui-4.jpg",
+  "f": "Tea_time_in_Mauritania_2.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "IssamBarhoumi"
+ },
+ {
+  "out": "img/flags/mr.png",
+  "f": "Flag_of_Mauritania.svg",
+  "lic": "Public domain",
+  "art": "See File history below for details."
  }
 ]
