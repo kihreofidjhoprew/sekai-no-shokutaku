@@ -131,6 +131,7 @@ content:
             - { value: jerk, label: "ジャークチキン(ジャマイカ)" }
             - { value: judd, label: "ジュッド・マット・ガーデボウネン(ルクセンブルク)" }
             - { value: jollof, label: "ジョロフライス(ナイジェリア)" }
+            - { value: suaasat, label: "スアサート(グリーンランド)" }
             - { value: brisket, label: "スモーク・ブリスケット(アメリカ(テキサス))" }
             - { value: smorrebrod, label: "スモーブロー(デンマーク)" }
             - { value: suya, label: "スヤ(ナイジェリア)" }
@@ -302,6 +303,7 @@ content:
             - { value: muhammara, label: "ムハンマラ(シリア(アレッポ))" }
             - { value: mumu, label: "ムームー(パプアニューギニア)" }
             - { value: moulesfrites, label: "ムール・フリット(ベルギー)" }
+            - { value: mechoui, label: "メシュイ(モーリタニア)" }
             - { value: menemen, label: "メネメン(トルコ)" }
             - { value: melomakarona, label: "メロマカロナ(ギリシャ)" }
             - { value: mohinga, label: "モヒンガー(ミャンマー)" }
