@@ -1,317 +1,370 @@
 {
- "sancocho-0": {
-  "q": "Sancocho panameño",
-  "c": []
- },
- "sancocho-1": {
-  "q": "Culantro Eryngium foetidum",
+ "sancocho2-0": {
+  "q": "Sancocho de gallina",
   "c": [
    {
-    "f": "Culantro_(Eryngium_foetidum)_7.jpg",
-    "w": 3920,
-    "h": 2204,
+    "f": "Sancocho_de_gallina_yopal.jpg",
+    "w": 4032,
+    "h": 3024,
     "lic": "CC BY-SA 4.0",
-    "art": "Mokkie",
-    "desc": "Eryngium foetidum. Common names: Culantro. False Coriander. Sawtooth coriander. Stinking Shoreweed. Ketumbar Jawa (Malay). 假香荽 (Chinese). Family: UMBELLIFERAE O"
+    "art": "Daniestrella123",
+    "desc": "Yopal chicken stew"
    },
    {
-    "f": "Culantro_(Eryngium_foetidum).jpg",
-    "w": 2204,
-    "h": 3920,
+    "f": "Sancocho_de_Gallina_(Nirgua_-Yaracuy).jpg",
+    "w": 1555,
+    "h": 1037,
     "lic": "CC BY-SA 3.0",
-    "art": "Mokkie",
-    "desc": "Eryngium foetidum. Common names: Culantro. False Coriander. Sawtooth coriander. Stinking Shoreweed. Ketumbar Jawa (Malay). 假香荽 (Chinese). Family: UMBELLIFERAE O"
+    "art": "Juliocesarat",
+    "desc": "Sancocho de Gallina Criolla a la Leña (Nirgua -Yaracuy)"
    },
    {
-    "f": "Culantro_(Eryngium_foetidum)_4.jpg",
-    "w": 2204,
-    "h": 3190,
-    "lic": "CC BY-SA 3.0",
-    "art": "Mokkie",
-    "desc": "Eryngium foetidum. Common names: Culantro. False Coriander. 假香荽 (Chinese)."
-   },
-   {
-    "f": "Culantro_(Eryngium_foetidum)_2.jpg",
-    "w": 2204,
-    "h": 3920,
-    "lic": "CC BY-SA 3.0",
-    "art": "Mokkie",
-    "desc": "Eryngium foetidum. Common names: Culantro. False Coriander. 假香荽 (Chinese). See http://eol.org/pages/584334/names/common_names. Was labelled as \"Parsley (Thai)\" "
-   },
-   {
-    "f": "Culantro_(Eryngium_foetidum)_1.jpg",
-    "w": 2204,
-    "h": 3920,
-    "lic": "CC BY-SA 3.0",
-    "art": "Mokkie",
-    "desc": "Eryngium foetidum. Common names: Culantro. False Coriander. 假香荽 (Chinese). See http://eol.org/pages/584334/names/common_names. Was labelled as \"Parsley (Thai)\" "
-   },
-   {
-    "f": "Culantro_(Eryngium_foetidum)_3.jpg",
-    "w": 3920,
-    "h": 2204,
-    "lic": "CC BY-SA 3.0",
-    "art": "Mokkie",
-    "desc": "Eryngium foetidum. Common names: Culantro. False Coriander. 假香荽 (Chinese). See http://eol.org/pages/584334/names/common_names. Was labelled as \"Parsley (Thai)\" "
-   },
-   {
-    "f": "Culantro_(Eryngium_foetidum)_5.jpg",
-    "w": 3920,
-    "h": 2204,
-    "lic": "CC BY-SA 3.0",
-    "art": "Mokkie",
-    "desc": "Eryngium foetidum. Common names: Culantro. False Coriander. Stinking Shoreweed. Ketumbar Jawa (Malay). 假香荽 (Chinese)."
-   },
-   {
-    "f": "Culantro_(Eryngium_foetidum)_6.jpg",
-    "w": 3920,
-    "h": 2204,
-    "lic": "CC BY-SA 3.0",
-    "art": "Mokkie",
-    "desc": "Eryngium foetidum. Common names: Culantro. False Coriander. Stinking Shoreweed. Ketumbar Jawa (Malay). 假香荽 (Chinese)."
-   },
-   {
-    "f": "Eryngium_foetidum_800_3904.jpg",
-    "w": 800,
-    "h": 800,
-    "lic": "CC BY-SA 2.5",
-    "art": "User:OpenCage (Daiju Azuma)",
-    "desc": "メコン（ベトナム料理）のフォ・ガーに付いてきた香草（和名：オオバコエンドロ、通称：ノコギリコリアンダー）とモヤシとレモン。味はシャンツァイよりもまろやかな感じで，分厚くちょっと固い歯応え。 オオバコエドロ、ノコギリコリアンダー、パクチー・ファラン（タイ語）（Spiritweed, false coriander, cu"
-   },
-   {
-    "f": "Culantro.jpg",
-    "w": 5773,
-    "h": 4330,
+    "f": "Sancocho_cruzado_de_Gallina,_Rabo_y_Costilla_con_arepa.jpg",
+    "w": 3000,
+    "h": 2000,
     "lic": "CC BY-SA 4.0",
-    "art": "পাপৰি বৰা",
-    "desc": "মান ধনীয়া"
+    "art": "Rodolfo pimentel",
+    "desc": "Sancocho cruzado of Gallina, Rabo and Costilla, with an arepa, in Venezuela there is nothing like a weekend to eat this delicious dish, a dead lift, a treasure "
    },
    {
-    "f": "Eryngium_foetidum_(Apiaceae).jpg",
-    "w": 4016,
-    "h": 3008,
+    "f": "Sancocho_cruzado_de_gallina,_rabo_y_costilla_con_arepa.jpg",
+    "w": 3000,
+    "h": 2231,
     "lic": "CC BY-SA 4.0",
-    "art": "Filo gèn'",
-    "desc": "Eryngium foetidum"
+    "art": "Rodolfo pimentel",
+    "desc": "Sancocho cruzado of Gallina, Rabo and Costilla, with an arepa, in Venezuela there is nothing like a weekend to eat this delicious dish, a dead lift, a treasure "
    },
    {
-    "f": "EryngiumfoetidumMM.jpg",
-    "w": 2129,
-    "h": 2313,
+    "f": "Sancocho_cruzado.jpg",
+    "w": 1944,
+    "h": 2592,
     "lic": "CC BY-SA 3.0",
-    "art": "Maxintaft",
-    "desc": "Foliage of Eryngium foetidum (Culantro)"
+    "art": "Amicarella S",
+    "desc": "Sancocho cruzado venezolanisimoo rico de gallina con res y pollo"
+   },
+   {
+    "f": "Ingrsancgall.jpg",
+    "w": 3084,
+    "h": 1304,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jdvillalobos",
+    "desc": "Sancocho de gallina"
+   },
+   {
+    "f": "General_Florentino_Manjarrés.jpg",
+    "w": 3040,
+    "h": 4140,
+    "lic": "CC BY-SA 4.0",
+    "art": "Elgordoposada",
+    "desc": "Oriundo de Pueblo Viejo Magdalena, en 1900 fue Gobernador del Magdalena. Como General de la República, firma el famoso Tratado de Neerlandia, nombre de la hacie"
    }
   ]
  },
- "sancocho-2": {
-  "q": "Panama Canal Miraflores locks",
+ "sancocho2-1": {
+  "q": "Sancocho",
   "c": [
    {
-    "f": "Miraflores_Locks_Panama_1914.JPG",
-    "w": 6147,
-    "h": 708,
-    "lic": "Public domain",
-    "art": "Gordon Panoramic Photo Co.",
-    "desc": "Miraflores Locks, Panama Canal in 1914."
-   },
-   {
-    "f": "Panama_Canal_-_Pacific_Side_Entrance.jpg",
-    "w": 831,
-    "h": 686,
-    "lic": "CC BY-SA 2.0",
-    "art": "Camilo Molina derivative work: MrPanyGoff",
-    "desc": "Pacific Side Entrance of the Panama Canal. In the foreground part of Panama city is visible together with the Bridge of the Americas. In the background (right) "
-   },
-   {
-    "f": "WorkerAtMirafloresLocksPanamaCanal.jpg",
-    "w": 3784,
-    "h": 2520,
-    "lic": "CC BY-SA 3.0",
-    "art": "Markus Leupold-Löwenthal",
-    "desc": "Worker on the Miraflores locks, Panama-Canal, Panama"
-   },
-   {
-    "f": "06._Canal_de_Panama_(17).JPG",
-    "w": 2592,
-    "h": 1944,
-    "lic": "CC BY 3.0",
-    "art": "Elemaki",
-    "desc": "Doppeltes Tor in den Mirafloresschleusen (Panamakanal)"
-   },
-   {
-    "f": "Panama_Canal_Miraflores_Locks.jpg",
-    "w": 1500,
-    "h": 1009,
-    "lic": "CC BY-SA 3.0",
-    "art": "User:Stan Shebs",
-    "desc": "Panama Canal Miraflores Locks, looking northwards, towards Miraflores Lake, with the Pedro Miguel locks visible in the background. In the foreground, on the end"
-   },
-   {
-    "f": "Miraflores_Locks,_Panama_Canal..jpg",
-    "w": 4272,
-    "h": 2848,
-    "lic": "CC BY-SA 3.0",
-    "art": "Crystalcollado",
-    "desc": "This is a picture of the panamanian cultural heritage monument with the ID"
-   },
-   {
-    "f": "Miraflores_Locks_Panama_canal_2.jpg",
-    "w": 4326,
-    "h": 2241,
-    "lic": "CC BY-SA 3.0",
-    "art": "GameOfLight",
-    "desc": "This is a picture of the panamanian cultural heritage monument with the ID"
-   },
-   {
-    "f": "Miraflores_Locks_Panama_canal.jpg",
-    "w": 4912,
-    "h": 2926,
-    "lic": "CC BY-SA 3.0",
-    "art": "GameOfLight",
-    "desc": "This is a picture of the panamanian cultural heritage monument with the ID"
-   },
-   {
-    "f": "Miraflores_Locks,_Panama_-_11.jpg",
-    "w": 6016,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ivo Kruusamägi",
-    "desc": "This is a picture of the panamanian cultural heritage monument with the ID"
-   },
-   {
-    "f": "Entrance_to_the_Miraflores_locks_of_the_Panama_Canal.jpg",
-    "w": 3840,
-    "h": 5760,
-    "lic": "CC BY-SA 2.0",
-    "art": "David Brossard",
-    "desc": "The entrance to the Miraflores locks of the Panama Canal. This jetty separates the two side-by-side locks of the canal. The arrow with the green arrowhead tells"
-   },
-   {
-    "f": "Panorama_of_Miraflores_Locks_-_From_Visitor's_Center_(02).jpg",
-    "w": 4912,
-    "h": 1080,
-    "lic": "CC BY-SA 2.0",
-    "art": "Adam Jones",
-    "desc": "Panorama of Miraflores Locks - From Visitor's Center - Panama Canal - Panama."
-   },
-   {
-    "f": "Canal_de_Panama._Exclusas_de_miraflores._-_Flickr_-_MaxiV4.jpg",
-    "w": 1365,
-    "h": 2048,
-    "lic": "CC BY 2.0",
-    "art": "Maxi Vanicatte from Panama Ciudad , Panama",
-    "desc": "This is a picture of the panamanian cultural heritage monument with the ID"
-   }
-  ]
- },
- "sancocho-3": {
-  "q": "Casco Viejo Panama",
-  "c": [
-   {
-    "f": "Panama_Casco_Antiguo_panorama.jpg",
-    "w": 13683,
-    "h": 3989,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ivo Kruusamägi",
-    "desc": "Panoram of Casco Viejo in Panama City."
-   },
-   {
-    "f": "Panama_City_Casco_Viejo.jpg",
+    "f": "Sancocho-hueso.JPG",
     "w": 3264,
     "h": 2448,
     "lic": "CC BY-SA 4.0",
-    "art": "Holacocacola1968",
-    "desc": "A picture of Panama City's Casco Viejo from the top"
+    "art": "Jdvillalobos",
+    "desc": "Sancocho de hueso. Barranquilla, Colombia."
    },
    {
-    "f": "Calle_Casco_Viejo.jpg",
-    "w": 1946,
-    "h": 2629,
+    "f": "Sancocho_ecuatoriano.JPG",
+    "w": 800,
+    "h": 600,
     "lic": "Public domain",
-    "art": "Melpanama",
-    "desc": "Avenida A, frente al Arco Chato."
+    "art": "Tatjanabz",
+    "desc": "homemade sancocho by myself"
    },
    {
-    "f": "Panama_City_-_Casco_Viejo.jpg",
-    "w": 5184,
-    "h": 2916,
+    "f": "Barranquilla_-_Sancocho_de_mondongo.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY 3.0",
+    "art": "Jdvillalobos",
+    "desc": "Barranquilla - Sancocho de mondongo"
+   },
+   {
+    "f": "Preprando_alimentos.jpg",
+    "w": 1920,
+    "h": 1280,
     "lic": "CC BY-SA 4.0",
-    "art": "Dr. Thomas Liptak",
-    "desc": "Panama City: Casco Viejo"
+    "art": "Duberb",
+    "desc": "Mujeres firmantes de paz preparando un sancocho en paseo de olla en el rio, un elemento muy particular de la region"
    },
    {
-    "f": "Fountain_in_Casco_Viejo_Panama_2013.JPG",
-    "w": 2592,
-    "h": 1936,
+    "f": "Sancocho_de_Espinazo.jpg",
+    "w": 4000,
+    "h": 3000,
     "lic": "CC BY-SA 4.0",
-    "art": "MusikAnimal",
-    "desc": "Fountain in Casco Viejo Panama 2013"
+    "art": "Xemenendura",
+    "desc": "Medellín, Colombia"
    },
    {
-    "f": "Palacio_Bolívar_Casco_Viejo_Panamá.jpg",
-    "w": 3500,
-    "h": 2333,
-    "lic": "CC BY-SA 2.0",
-    "art": "Rodolfo Aragundi",
-    "desc": "This is a picture of the panamanian cultural heritage monument with the ID"
+    "f": "Sancocho_Dominicano.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "LittleT889",
+    "desc": "Sancocho Dominicano"
    },
    {
-    "f": "Old_Panama_City_-_Casco_Viejo_-_Panama_-_panoramio_(10).jpg",
-    "w": 4288,
-    "h": 2848,
-    "lic": "CC BY 3.0",
-    "art": "David Broad",
-    "desc": "Old Panama City - Casco Viejo - Panama"
+    "f": "Sancocho_1.jpg",
+    "w": 4482,
+    "h": 3369,
+    "lic": "CC BY-SA 4.0",
+    "art": "Caldobasico",
+    "desc": "Sancocho"
    },
    {
-    "f": "Old_Panama_City_-_Casco_Viejo_-_Panama_-_panoramio_(13).jpg",
-    "w": 2848,
-    "h": 4288,
-    "lic": "CC BY 3.0",
-    "art": "David Broad",
-    "desc": "Old Panama City - Casco Viejo - Panama"
+    "f": "Sancocho_de_gallina_yopal.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Daniestrella123",
+    "desc": "Yopal chicken stew"
    },
    {
-    "f": "Old_Panama_City_-_Casco_Viejo_-_Panama_-_panoramio_(5).jpg",
-    "w": 4288,
-    "h": 2848,
-    "lic": "CC BY 3.0",
-    "art": "David Broad",
-    "desc": "Old Panama City - Casco Viejo - Panama"
+    "f": "Sancocho_de_espinazo_de_cerdo.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Daguerreroa",
+    "desc": "Sancocho de Espinazo de Cerdo"
    },
    {
-    "f": "Casco_Viejo,_Panama_City_(23652556793).jpg",
-    "w": 2789,
-    "h": 2229,
-    "lic": "CC BY-SA 2.0",
-    "art": "yakovlev.alexey from Moscow, Russia",
-    "desc": "Casco Viejo, Panama City"
+    "f": "Sancocho_dominican.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 4.0",
+    "art": "Arlene Campusano",
+    "desc": "Whit corn"
    },
    {
-    "f": "Old_Panama_City_-_Casco_Viejo_-_Panama_-_panoramio_(29).jpg",
-    "w": 4288,
-    "h": 2848,
-    "lic": "CC BY 3.0",
-    "art": "David Broad",
-    "desc": "Old Panama City - Casco Viejo - Panama"
+    "f": "Sancocho_cruzado.jpg",
+    "w": 1944,
+    "h": 2592,
+    "lic": "CC BY-SA 3.0",
+    "art": "Amicarella S",
+    "desc": "Sancocho cruzado venezolanisimoo rico de gallina con res y pollo"
    },
    {
-    "f": "Casco_Viejo,_Panama_City_(23652555433).jpg",
-    "w": 3053,
-    "h": 2037,
-    "lic": "CC BY-SA 2.0",
-    "art": "yakovlev.alexey from Moscow, Russia",
-    "desc": "Casco Viejo, Panama City"
+    "f": "Sancocho_(3).JPG",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 4.0",
+    "art": "Laube Leal",
+    "desc": "Sancocho canario"
    }
   ]
  },
- "sancocho-4": {
-  "q": "Otoe Xanthosoma",
-  "c": []
+ "sancocho2-2": {
+  "q": "Dioscorea alata",
+  "c": [
+   {
+    "f": "കാച്ചിൽ-കിഴങ്ങ്.JPG",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC BY-SA 3.0",
+    "art": "The original uploader was Aruna at Malayalam Wikipedia.",
+    "desc": "A yam"
+   },
+   {
+    "f": "Starr_061106-1435_Dioscorea_alata.jpg",
+    "w": 2112,
+    "h": 2816,
+    "lic": "CC BY 3.0",
+    "art": "Forest &amp; Kim Starr",
+    "desc": "Dioscorea alata (habit). Location: Maui, Maui Nui Botanical Garden"
+   },
+   {
+    "f": "Dioscorea_alata.jpg",
+    "w": 2400,
+    "h": 1800,
+    "lic": "CC BY-SA 3.0",
+    "art": "Tauʻolunga",
+    "desc": "Dioscorea alata, climbing up along a coconut leaf; (ʻufi), Vavaʻu, Tonga"
+   },
+   {
+    "f": "Dioscorea_alata_Kavathu_1.jpg",
+    "w": 1932,
+    "h": 2576,
+    "lic": "CC BY-SA 4.0",
+    "art": "Monalperoth",
+    "desc": "Thespesia populnea Poovarasu"
+   },
+   {
+    "f": "Dioscorea_alata_shoot_(India).jpg",
+    "w": 3120,
+    "h": 4160,
+    "lic": "CC BY-SA 4.0",
+    "art": "संतोष गोरे",
+    "desc": "Dioscorea alata shoot (India)"
+   },
+   {
+    "f": "Dioscorea_alata_L._(52456608835).jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY-SA 2.0",
+    "art": "Dinesh Valke from Thane, India",
+    "desc": "Dioscorea alata L."
+   },
+   {
+    "f": "Dioscorea_alata_L._(52456668793).jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY-SA 2.0",
+    "art": "Dinesh Valke from Thane, India",
+    "desc": "Dioscorea alata L."
+   },
+   {
+    "f": "Dioscorea_alata_L._(52456587265).jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY-SA 2.0",
+    "art": "Dinesh Valke from Thane, India",
+    "desc": "Dioscorea alata L."
+   },
+   {
+    "f": "Dioscorea_alata_L._(52456136096).jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY-SA 2.0",
+    "art": "Dinesh Valke from Thane, India",
+    "desc": "Dioscorea alata L."
+   },
+   {
+    "f": "Dioscorea_alata_L._(52456135956).jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY-SA 2.0",
+    "art": "Dinesh Valke from Thane, India",
+    "desc": "Dioscorea alata L."
+   },
+   {
+    "f": "Dioscorea_alata_L._(52456667633).jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY-SA 2.0",
+    "art": "Dinesh Valke from Thane, India",
+    "desc": "Dioscorea alata L."
+   },
+   {
+    "f": "Dioscorea_alata_-_Purple_yam_tuber_-_Mindanao,_Philippines.jpg",
+    "w": 2980,
+    "h": 1964,
+    "lic": "CC BY-SA 3.0",
+    "art": "Obsidian Soul",
+    "desc": "Dioscorea alata (Purple yam) tuber. Mindanao, Philippines. Locally known as ube (pronounced \"ooh-beh\" or \"ooh-bee\")."
+   }
+  ]
  },
- "sancocho-5": {
-  "q": "Pollera Panama",
+ "sancocho2-3": {
+  "q": "Azuero",
+  "c": [
+   {
+    "f": "Azuero_Peninsula_NASA.jpg",
+    "w": 1024,
+    "h": 702,
+    "lic": "Public domain",
+    "art": "",
+    "desc": ""
+   },
+   {
+    "f": "Leptalpheus_azuero_(MNHN-IU-2011-5240)_002.jpeg",
+    "w": 4800,
+    "h": 3600,
+    "lic": "CC BY 4.0",
+    "art": "Baptiste François",
+    "desc": "PRESERVED_SPECIMEN; Leptalpheus azuero Anker, 2011 ; Type status: PARATYPE; Identified by: Anker A.; Individual Count: 4"
+   },
+   {
+    "f": "Leptalpheus_azuero_(MNHN-IU-2011-5240)_003.jpeg",
+    "w": 4800,
+    "h": 3600,
+    "lic": "CC BY 4.0",
+    "art": "Baptiste François",
+    "desc": "PRESERVED_SPECIMEN; Leptalpheus azuero Anker, 2011 ; Type status: PARATYPE; Identified by: Anker A.; Individual Count: 4"
+   },
+   {
+    "f": "Leptalpheus_azuero_(MNHN-IU-2011-5239).jpeg",
+    "w": 4800,
+    "h": 3600,
+    "lic": "CC BY 4.0",
+    "art": "Baptiste François",
+    "desc": "PRESERVED_SPECIMEN; Leptalpheus azuero Anker, 2011 ; Type status: HOLOTYPE; Identified by: Anker A.; Individual Count: 1"
+   },
+   {
+    "f": "Leptalpheus_azuero_(MNHN-IU-2011-5240)_004.jpeg",
+    "w": 4800,
+    "h": 3600,
+    "lic": "CC BY 4.0",
+    "art": "Baptiste François",
+    "desc": "PRESERVED_SPECIMEN; Leptalpheus azuero Anker, 2011 ; Type status: PARATYPE; Identified by: Anker A.; Individual Count: 4"
+   },
+   {
+    "f": "Leptalpheus_azuero_(MNHN-IU-2011-5240)_001.jpeg",
+    "w": 4800,
+    "h": 3600,
+    "lic": "CC BY 4.0",
+    "art": "Baptiste François",
+    "desc": "PRESERVED_SPECIMEN; Leptalpheus azuero Anker, 2011 ; Type status: PARATYPE; Identified by: Anker A.; Individual Count: 4"
+   },
+   {
+    "f": "DOMÉNICA_AZUERO_(41558936175).jpg",
+    "w": 2200,
+    "h": 3543,
+    "lic": "CC BY-SA 2.0",
+    "art": "Agencia de Noticias ANDES",
+    "desc": "Guayaquil, miércoles 30 de mayo del 2018 (Andes).-La ciclista azuaya Doménica Azuero llegó a Guayaquil luego de adjudicarse la medalla de oro en modalidad BMX e"
+   },
+   {
+    "f": "DOMÉNICA_AZUERO_(42461526681).jpg",
+    "w": 3543,
+    "h": 2189,
+    "lic": "CC BY-SA 2.0",
+    "art": "Agencia de Noticias ANDES",
+    "desc": "Guayaquil, miércoles 30 de mayo del 2018 (Andes).-La ciclista azuaya Doménica Azuero llegó a Guayaquil luego de adjudicarse la medalla de oro en modalidad BMX e"
+   },
+   {
+    "f": "DOMÉNICA_AZUERO_(28588885428).jpg",
+    "w": 3543,
+    "h": 2288,
+    "lic": "CC BY-SA 2.0",
+    "art": "Agencia de Noticias ANDES",
+    "desc": "Guayaquil, miércoles 30 de mayo del 2018 (Andes).-La ciclista azuaya Doménica Azuero llegó a Guayaquil luego de adjudicarse la medalla de oro en modalidad BMX e"
+   },
+   {
+    "f": "DOMÉNICA_AZUERO_(27591188137).jpg",
+    "w": 2553,
+    "h": 3543,
+    "lic": "CC BY-SA 2.0",
+    "art": "Agencia de Noticias ANDES",
+    "desc": "Guayaquil, miércoles 30 de mayo del 2018 (Andes).-La ciclista azuaya Doménica Azuero llegó a Guayaquil luego de adjudicarse la medalla de oro en modalidad BMX e"
+   },
+   {
+    "f": "DOMÉICA_AZUERO_(41738250334).jpg",
+    "w": 3543,
+    "h": 2426,
+    "lic": "CC BY-SA 2.0",
+    "art": "Agencia de Noticias ANDES",
+    "desc": "Guayaquil, miércoles 30 de mayo del 2018 (Andes).-La ciclista azuaya Doménica Azuero llegó a Guayaquil luego de adjudicarse la medalla de oro en modalidad BMX e"
+   },
+   {
+    "f": "DOMÉNICA_AZUERO_(40653114070).jpg",
+    "w": 3543,
+    "h": 2526,
+    "lic": "CC BY-SA 2.0",
+    "art": "Agencia de Noticias ANDES",
+    "desc": "Guayaquil, miércoles 30 de mayo del 2018 (Andes).-La ciclista azuaya Doménica Azuero llegó a Guayaquil luego de adjudicarse la medalla de oro en modalidad BMX e"
+   }
+  ]
+ },
+ "sancocho2-4": {
+  "q": "La Chorrera Panama",
   "c": []
  }
 }
