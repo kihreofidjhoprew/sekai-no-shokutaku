@@ -1,82 +1,49 @@
 [
  {
-  "f": "Nuuk-port.jpg",
-  "out": "img/hist/suaasat.jpg",
+  "f": "Sancocho_de_Gallina_(Nirgua_-Yaracuy).jpg",
+  "out": "img/sancocho.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Panama_Canal_Miraflores_Locks.jpg",
+  "out": "img/hist/sancocho.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Pearled_barley.JPG",
-  "out": "img/inl/suaasat-1.jpg",
+  "f": "Panama_City_Casco_Viejo.jpg",
+  "out": "img/inl/sancocho-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Hans_Egede_statue,_old_church,_old_hospital_and_other_buildings_in_Nuuk,_seen_from_Radiofjeldet.jpg",
-  "out": "img/inl/suaasat-2.jpg",
+  "f": "Culantro_(Eryngium_foetidum)_7.jpg",
+  "out": "img/inl/sancocho-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Dried_ammasat_upernavik_2007-07-08.jpg",
-  "out": "img/inl/suaasat-3.jpg",
+  "f": "കാച്ചിൽ-കിഴങ്ങ്.JPG",
+  "out": "img/inl/sancocho-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Nuuk,_Greenland_skyline.jpg",
-  "out": "img/inl/suaasat-4.jpg",
+  "f": "Azuero_Peninsula_NASA.jpg",
+  "out": "img/inl/sancocho-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Flag_of_Greenland.svg",
-  "out": "img/flags/gl.png",
-  "mode": "flag"
- },
- {
-  "f": "SunsetoverNouakchott.jpg",
-  "out": "img/hist/mechoui.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Mechoui.jpg",
-  "out": "img/inl/mechoui-1.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Artemisia_herba-alba_tunisia.JPG",
-  "out": "img/inl/mechoui-2.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Mechoui-2h.jpg",
-  "out": "img/inl/mechoui-3.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Tea_time_in_Mauritania_2.jpg",
-  "out": "img/inl/mechoui-4.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Flag_of_Mauritania.svg",
-  "out": "img/flags/mr.png",
+  "f": "Flag_of_Panama.svg",
+  "out": "img/flags/pa.png",
   "mode": "flag"
  }
 ]
