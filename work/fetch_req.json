@@ -1,122 +1,82 @@
 [
  {
-  "f": "Storm_clouds_over_N'Djamena_(15386229016).jpg",
-  "out": "img/hist/daraba.jpg",
+  "f": "Nuuk-port.jpg",
+  "out": "img/hist/suaasat.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Marché_central_de_N'djamena.jpg",
-  "out": "img/inl/daraba-1.jpg",
+  "f": "Pearled_barley.JPG",
+  "out": "img/inl/suaasat-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Gombo_frais.jpg",
-  "out": "img/inl/daraba-2.jpg",
+  "f": "Hans_Egede_statue,_old_church,_old_hospital_and_other_buildings_in_Nuuk,_seen_from_Radiofjeldet.jpg",
+  "out": "img/inl/suaasat-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Ugali_with_beef_and_sauce.JPG",
-  "out": "img/inl/daraba-3.jpg",
+  "f": "Julia_(26644188556).jpg",
+  "out": "img/inl/suaasat-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "ETH-BIB-Ufer_des_Tschadsees-Tschadseeflug_1930-31-LBS_MH02-08-0785.tif",
-  "out": "img/inl/daraba-4.jpg",
+  "f": "Nuuk,_Greenland_skyline.jpg",
+  "out": "img/inl/suaasat-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Flag_of_Chad.svg",
-  "out": "img/flags/td.png",
+  "f": "Flag_of_Greenland.svg",
+  "out": "img/flags/gl.png",
   "mode": "flag"
  },
  {
-  "f": "IMG_Zongo_on_the_Ubangi_river,_Friday_16,_1985;_Bangui_on_the_other_side_of_the_river;_author_JC.jpg",
-  "out": "img/hist/koko.jpg",
+  "f": "SunsetoverNouakchott.jpg",
+  "out": "img/hist/mechoui.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Mfumbwa_-_ingredients_from_market.jpg",
-  "out": "img/inl/koko-1.jpg",
+  "f": "Mechoui.jpg",
+  "out": "img/inl/mechoui-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Femme_découpant_les_feuilles_d'okok_au_marché.jpg",
-  "out": "img/inl/koko-2.jpg",
+  "f": "Artemisia_herba-alba_tunisia.JPG",
+  "out": "img/inl/mechoui-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Gnetum_africanum_MS_3428.jpg",
-  "out": "img/inl/koko-3.jpg",
+  "f": "Mechoui-2h.jpg",
+  "out": "img/inl/mechoui-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Mfumbwa_-_Gnetum_africanum,_leaves_bundle_and_chopped.jpg",
-  "out": "img/inl/koko-4.jpg",
+  "f": "Tea_time_in_Mauritania_2.jpg",
+  "out": "img/inl/mechoui-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Flag_of_the_Central_African_Republic.svg",
-  "out": "img/flags/cf.png",
-  "mode": "flag"
- },
- {
-  "f": "MAJESTIC_VIEW_OF_WHITE_NILE_,_JUBA,_SOUTH_SUDAN.jpg",
-  "out": "img/hist/kombo.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Kisra_maker.jpeg",
-  "out": "img/inl/kombo-1.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Juba_City.jpg",
-  "out": "img/inl/kombo-2.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Campamento_de_ganado_de_la_tribu_Mundari,_Terekeka,_Sudán_del_Sur,_2024-01-28,_DD_155.jpg",
-  "out": "img/inl/kombo-3.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Peanut_butter_glass.jpg",
-  "out": "img/inl/kombo-4.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Flag_of_South_Sudan.svg",
-  "out": "img/flags/ss.png",
+  "f": "Flag_of_Mauritania.svg",
+  "out": "img/flags/mr.png",
   "mode": "flag"
  }
 ]
