@@ -1,1 +1,275 @@
-[{"f": "Greek_vasilopita.JPG", "out": "img/inl/vasilopita-2.jpg", "mode": "wide", "fx": 0.5, "fy": 0.5}, {"f": "Pl\u0103cinta_Fr\u0103\u021beasc\u0103.jpg", "out": "img/inl/placinta-2.jpg", "mode": "wide", "fx": 0.5, "fy": 0.5}, {"f": "Gronn,_L\u00ebtzebuerg,_Luxembourg_-_panoramio_(12).jpg", "out": "img/inl/judd-1.jpg", "mode": "wide", "fx": 0.5, "fy": 0.5}, {"f": "Hassy's_Kilishi_stand_at_Chong_Dovetail_2024_09.jpg", "out": "img/inl/kilishi-3.jpg", "mode": "wide", "fx": 0.5, "fy": 0.5}]
+[
+ {
+  "f": "Moamba_traditional_dish_in_Luanda.JPG",
+  "out": "img/inl/moambadegalinha-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Moambe_-_noix_de_palme_sauce_with_chicken.jpg",
+  "out": "img/inl/moambadegalinha-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Chambo_(tilapia)_fish,_Blantyre_market,_Malawi.jpg",
+  "out": "img/inl/nsima-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Cichlids_in_Lake_Malawi_-_enhanced.jpg",
+  "out": "img/inl/nsima-3.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Sani_Pass_heading_into_Lesotho.jpg",
+  "out": "img/inl/papa-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Basotho_blanket_lesotho.jpg",
+  "out": "img/inl/papa-3.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Parade_of_Basotho_women.jpg",
+  "out": "img/inl/papa-4.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Ipomoea_batatas_(Sweet_Potato)_Flower.jpg",
+  "out": "img/inl/potatoleaf-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Freetown-aerialview.jpg",
+  "out": "img/inl/potatoleaf-3.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "James_Maurice_Primrose_-_Freetown,_Sierra_Leone,_November_1851_3833575359.jpg",
+  "out": "img/inl/potatoleaf-4.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Jollof_rice_with_vegetable.jpg",
+  "out": "img/inl/rizgras-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Jollof_rice_with_boiled_egg_and_fried_chicken.jpg",
+  "out": "img/inl/rizgras-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Victoria_Market,_Seychelles_3.jpg",
+  "out": "img/inl/sharkchutney-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Female_fruit_Lodoicea_maldivica.jpg",
+  "out": "img/inl/sharkchutney-3.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Aldabra_giant_tortoise_(Aldabrachelys_gigantea)_-_Alibel_Tortoise_Park_-_Mahe_-_Seychelles_-_01.jpg",
+  "out": "img/inl/sharkchutney-4.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Wigilia_potrawy_76.jpg",
+  "out": "img/inl/barszcz-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Malczewski_wigilia_na_syberii.jpg",
+  "out": "img/inl/barszcz-3.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Nürnberger_Lebkuchen_-_panoramio.jpg",
+  "out": "img/inl/lebkuchen-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Elisen-Lebkuchen_backen_5_(8294082291).jpg",
+  "out": "img/inl/lebkuchen-3.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Mince_pies_on_a_plate.jpg",
+  "out": "img/inl/mincepie-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Mince_Pie_PICT6877a.jpg",
+  "out": "img/inl/mincepie-4.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Norfolk_Black_Turkey,_Kew_Gardens.jpg",
+  "out": "img/inl/roastturkey-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Christmas_cracker_table.jpg",
+  "out": "img/inl/roastturkey-3.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Turrón_blando_y_duro.jpg",
+  "out": "img/inl/turron-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Almond_blossom_at_El_Calvari_01.jpg",
+  "out": "img/inl/turron-4.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Special_Baguette_(Bánh_mì)_-_Banh_Mi_Ancient_Saigon_2024-12-20.jpg",
+  "out": "img/inl/banhmi-3.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Hội_An,_Ancient_Town,_2020-01_CN-10.jpg",
+  "out": "img/inl/banhmi-4.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Khubz.jpg",
+  "out": "img/inl/fattoush-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Sommacco.jpg",
+  "out": "img/inl/fattoush-3.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Crêpes_Bretagne_&_Französischer_Wein.jpg",
+  "out": "img/inl/galette-3.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Fest_noz_1.jpg",
+  "out": "img/inl/galette-4.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Locro_de_papas_y_Papas_con_cuero.jpg",
+  "out": "img/inl/locro-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Cabildo_de_Buenos_Aires_2023.jpg",
+  "out": "img/inl/locro-4.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Raclette_20040817_140816.jpg",
+  "out": "img/inl/raclette-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Walliser_teller.jpg",
+  "out": "img/inl/raclette-3.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Jāņi_-_Midsummer_in_Jūrmalas_beach_Latvia_-_panoramio.jpg",
+  "out": "img/inl/piragi-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "House_of_the_Blackheads_-_Riga’s_Town_Hall_Square_(23075737683).jpg",
+  "out": "img/inl/piragi-4.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "YuanBao.jpg",
+  "out": "img/inl/jiaozi-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Turpan_Food_from_Astana_Cemetery_including_Dumpling_Grape_Seed.jpg",
+  "out": "img/inl/jiaozi-4.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ }
+]
