@@ -1,6 +1,6 @@
 [
  {
-  "f": "Sancocho_de_gallina_yopal.jpg",
+  "f": "Sancocho_cruzado.jpg",
   "out": "img/sancocho.jpg",
   "mode": "square",
   "fx": 0.5,
@@ -14,7 +14,7 @@
   "fy": 0.5
  },
  {
-  "f": "Panama_City_Casco_Viejo.jpg",
+  "f": "Ingrsancgall.jpg",
   "out": "img/inl/sancocho-1.jpg",
   "mode": "wide",
   "fx": 0.5,
