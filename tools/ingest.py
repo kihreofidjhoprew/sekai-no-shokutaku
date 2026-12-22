@@ -55,7 +55,7 @@ for fp in files:
         if c not in known_flags and c not in FC and not x.get('flagcred',{}).get(c):E.append(f'新しい国旗 {c} のクレジット(flagcred)がない')
         cr=x.get('flagcred',{}).get(c)
         if cr and not cr.get('own'):E+=cred_ok(cr,f'flagcred.{c}')
-    E+=cred_ok(x['photo'],'photo')
+    if not x.get('ai'):E+=cred_ok(x['photo'],'photo')
     for k in ['hist']+[f'inl{n}' for n in range(1,NI+1) if isinstance(x.get(f'inl{n}'),dict)]:
         E+=cred_ok(x[k],k)
         if not isinstance(x[k].get('cap'),str) or not x[k]['cap']:E.append(f'{k}: cap(写真の説明)がない')
@@ -81,7 +81,8 @@ for x in new:
     if x.get('sd'):d['sd']=x['sd']
     d.update(b='#e9c98d',t=[],v='bowl',vc='#f3efe6',ad=x.get('ad',today),no=max(e.get('no',0) for e in data['D'])+1)
     data['D'].append(d)
-    data['CR'].append({'id':i,**{k:x['photo'][k] for k in ('f','lic','art')}})
+    if x.get('ai'):d['ai']=1
+    else:data['CR'].append({'id':i,**{k:x['photo'][k] for k in ('f','lic','art')}})
     H[i]={k:x['hist'][k] for k in ('cap','f','lic','art')}
     for n in range(1,5):
         if isinstance(x.get(f'inl{n}'),dict):I[f'{i}-{n}']={k:x[f'inl{n}'][k] for k in ('cap','f','lic','art')}

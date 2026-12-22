@@ -99,11 +99,13 @@ content:
             - { value: quesadilla, label: "ケサディーヤ(メキシコ)" }
             - { value: kelewele, label: "ケレウェレ(ガーナ)" }
             - { value: kasespatzle, label: "ケーゼシュペッツレ(ドイツ)" }
+            - { value: koko, label: "ココ(グネツムの葉の煮込み)(中央アフリカ)" }
             - { value: kokoda, label: "ココダ(フィジー)" }
             - { value: gosari, label: "コサリナムル(韓国)" }
             - { value: koshary, label: "コシャリ(エジプト)" }
             - { value: cotechino, label: "コテキーノ・コン・レンティッキエ(イタリア(モデナ))" }
             - { value: conchfritters, label: "コンク・フリッター(バハマ)" }
+            - { value: kombo, label: "コンボ(南スーダン)" }
             - { value: sadza, label: "サザ(ジンバブエ)" }
             - { value: satay, label: "サテ・アヤム(インドネシア)" }
             - { value: sabzipolo, label: "サブズィ・ポロ・マーヒー(イラン)" }
@@ -146,6 +148,7 @@ content:
             - { value: tamales, label: "タマレス(メキシコ)" }
             - { value: tavekosi, label: "タヴェ・コシ(アルバニア)" }
             - { value: doubles, label: "ダブルス(トリニダード・トバゴ)" }
+            - { value: daraba, label: "ダラバ(チャド)" }
             - { value: damper, label: "ダンパー(オーストラリア)" }
             - { value: thieboudienne, label: "チェブジェン(セネガル)" }
             - { value: cevapi, label: "チェヴァピ(ボスニア・ヘルツェゴビナ)" }
