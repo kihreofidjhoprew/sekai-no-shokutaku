@@ -1,140 +1,154 @@
 [
  {
-  "f": "Passenger_Pigeon_coloured.jpg",
-  "out": "img/inl/tourtiere-3.jpg",
+  "f": "Tres_leches_cake.jpg",
+  "out": "img/inl/tresleches-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Plage_Taillon,_située_sur_les_rives_du_lac_Saint-Jean,_dans_le_parc_national_de_la_Pointe-Taillon,_au_Saguenay–Lac-Saint-Jean,_Québec,_Canada.jpg",
-  "out": "img/inl/tourtiere-4.jpg",
+  "f": "Masaya_Volcano_-_crater.jpg",
+  "out": "img/inl/tresleches-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Pats_King_of_Steaks_2023_jeh.jpg",
-  "out": "img/inl/cheesesteak-1.jpg",
+  "f": "Sarajevo_Cevabdzinica-Zmaj-Stanica-Sarajevo_2011-10-31_(2).jpg",
+  "out": "img/inl/cevapi-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Genos_Steaks.JPG",
-  "out": "img/inl/cheesesteak-3.jpg",
+  "f": "Kajmak_i_priganice.jpg",
+  "out": "img/inl/cevapi-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Lángos,_13_December_2023.jpg",
-  "out": "img/inl/langos-1.jpg",
+  "f": "Fish_Taco_Ensenada_style.jpg",
+  "out": "img/inl/fishtacos-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Lángos_groß.jpg",
-  "out": "img/inl/langos-2.jpg",
+  "f": "Guadalupe_valley.jpg",
+  "out": "img/inl/fishtacos-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Lobiani_-_bean-filled_bread.jpg",
-  "out": "img/inl/lobio-2.jpg",
+  "f": "Tacos_de_pescado_en_Maneadero,_Ensenada,_Baja_California_01.jpg",
+  "out": "img/inl/fishtacos-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Georgian_cuisine_(33309208688).jpg",
-  "out": "img/inl/lobio-4.jpg",
+  "f": "Photo_Rice_weeders_transplanting_rice_seedlings_onto_paddy_fields_in_the_countryside_of_Vercelli_1953_-_Touring_Club_Italiano_1.2867.jpg",
+  "out": "img/inl/risotto-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Turkish_egg_dish_Menemen.jpg",
-  "out": "img/inl/menemen-1.jpg",
+  "f": "Ossobuco.jpg",
+  "out": "img/inl/risotto-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Simits_on_a_street_stand_in_Istanbul.jpg",
-  "out": "img/inl/menemen-4.jpg",
+  "f": "Sinigang_na_Baboy_DSCF4234.jpg",
+  "out": "img/inl/sinigang-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Tteokbokki_Bunsik_Korean_food_01.jpg",
-  "out": "img/inl/tteokbokki-1.jpg",
+  "f": "Kamias_(Bilimbi)_Fruit_from_Cebu,_Philippines.jpg",
+  "out": "img/inl/sinigang-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Bunsik_stall.jpg",
-  "out": "img/inl/tteokbokki-4.jpg",
+  "f": "Abomey_2006_1.jpg",
+  "out": "img/inl/amiwo-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Anticuchos_on_a_skewer,_Raices_Peruvian_Cuisine.jpg",
-  "out": "img/inl/anticuchos-1.jpg",
+  "f": "Royal_Palaces_of_Abomey-133476.jpg",
+  "out": "img/inl/amiwo-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Procesión_del_Señor_de_los_Milagros_de_Barranco.jpg",
-  "out": "img/inl/anticuchos-3.jpg",
+  "f": "ZO_Vodun.jpg",
+  "out": "img/inl/amiwo-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "West_elevation_-_San_Antonio_City_Hall,_Military_Plaza,_San_Antonio,_Bexar_County,_TX_HABS_TEX,15-SANT,29-4.tif",
-  "out": "img/inl/chiliconcarne-2.jpg",
+  "f": "Chakhchoukha.jpg",
+  "out": "img/inl/chakhchoukha-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Ruins_of_homes_in_Terlingua_ghost_town_(51386294245).jpg",
-  "out": "img/inl/chiliconcarne-4.jpg",
+  "f": "Chakhchoukha9.JPG",
+  "out": "img/inl/chakhchoukha-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Currywurst-2024.jpg",
-  "out": "img/inl/currywurst-1.jpg",
+  "f": "Nshima_and_Fish_traditionally_prepared.jpg",
+  "out": "img/inl/ifisashi-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Gedenktafel_Kantstr_101_Herta_Heuwer.JPG",
-  "out": "img/inl/currywurst-2.jpg",
+  "f": "Nshima_and_Beef_Relish_from_Proteas_Hotel,_Chingola,_Zambia.jpg",
+  "out": "img/inl/ifisashi-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Satay_Seller_Java.jpg",
-  "out": "img/inl/satay-3.jpg",
+  "f": "Imigongo.1.jpg",
+  "out": "img/inl/isombe-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Sate_seller_in_Puruih_beach.JPG",
-  "out": "img/inl/satay-4.jpg",
+  "f": "Hills_with_terrace_and_tea_plantations.jpg",
+  "out": "img/inl/isombe-4.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "A_prepared_dish_of_palm_butter_soup.jpg",
+  "out": "img/inl/palmbutter-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Providence_Island_view_of_downtown_Monrovia.jpg",
+  "out": "img/inl/palmbutter-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
