@@ -1,370 +1,621 @@
 {
- "sancocho2-0": {
-  "q": "Sancocho de gallina",
-  "c": [
-   {
-    "f": "Sancocho_de_gallina_yopal.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Daniestrella123",
-    "desc": "Yopal chicken stew"
-   },
-   {
-    "f": "Sancocho_de_Gallina_(Nirgua_-Yaracuy).jpg",
-    "w": 1555,
-    "h": 1037,
-    "lic": "CC BY-SA 3.0",
-    "art": "Juliocesarat",
-    "desc": "Sancocho de Gallina Criolla a la Leña (Nirgua -Yaracuy)"
-   },
-   {
-    "f": "Sancocho_cruzado_de_Gallina,_Rabo_y_Costilla_con_arepa.jpg",
-    "w": 3000,
-    "h": 2000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Rodolfo pimentel",
-    "desc": "Sancocho cruzado of Gallina, Rabo and Costilla, with an arepa, in Venezuela there is nothing like a weekend to eat this delicious dish, a dead lift, a treasure "
-   },
-   {
-    "f": "Sancocho_cruzado_de_gallina,_rabo_y_costilla_con_arepa.jpg",
-    "w": 3000,
-    "h": 2231,
-    "lic": "CC BY-SA 4.0",
-    "art": "Rodolfo pimentel",
-    "desc": "Sancocho cruzado of Gallina, Rabo and Costilla, with an arepa, in Venezuela there is nothing like a weekend to eat this delicious dish, a dead lift, a treasure "
-   },
-   {
-    "f": "Sancocho_cruzado.jpg",
-    "w": 1944,
-    "h": 2592,
-    "lic": "CC BY-SA 3.0",
-    "art": "Amicarella S",
-    "desc": "Sancocho cruzado venezolanisimoo rico de gallina con res y pollo"
-   },
-   {
-    "f": "Ingrsancgall.jpg",
-    "w": 3084,
-    "h": 1304,
-    "lic": "CC BY-SA 4.0",
-    "art": "Jdvillalobos",
-    "desc": "Sancocho de gallina"
-   },
-   {
-    "f": "General_Florentino_Manjarrés.jpg",
-    "w": 3040,
-    "h": 4140,
-    "lic": "CC BY-SA 4.0",
-    "art": "Elgordoposada",
-    "desc": "Oriundo de Pueblo Viejo Magdalena, en 1900 fue Gobernador del Magdalena. Como General de la República, firma el famoso Tratado de Neerlandia, nombre de la hacie"
-   }
-  ]
+ "cvpastel-0": {
+  "q": "Pastel com diabo dentro",
+  "c": []
  },
- "sancocho2-1": {
-  "q": "Sancocho",
+ "cvpastel-1": {
+  "q": "Pastéis Cabo Verde",
+  "c": []
+ },
+ "cvpastel-2": {
+  "q": "Mindelo",
   "c": [
    {
-    "f": "Sancocho-hueso.JPG",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 4.0",
-    "art": "Jdvillalobos",
-    "desc": "Sancocho de hueso. Barranquilla, Colombia."
+    "f": "Mindelo_(S_Vicente,_Cabo_Verde).JPG",
+    "w": 1929,
+    "h": 1286,
+    "lic": "CC BY-SA 3.0",
+    "art": "Manuel de Sousa",
+    "desc": "View from Fortim to Mindelo bay and town, São Vicente island, Cape Verde"
    },
    {
-    "f": "Sancocho_ecuatoriano.JPG",
-    "w": 800,
-    "h": 600,
+    "f": "Garbage_dump_294A0062_São_Vicente.jpg",
+    "w": 6001,
+    "h": 4001,
+    "lic": "CC BY-SA 4.0",
+    "art": "Christian Pirkl",
+    "desc": "Garbage dump in Mindelo, São Vicente, Cape Verde"
+   },
+   {
+    "f": "Mindelo_(Turiscai)_suco.png",
+    "w": 3109,
+    "h": 2162,
     "lic": "Public domain",
-    "art": "Tatjanabz",
-    "desc": "homemade sancocho by myself"
+    "art": "Jazinho Rosario, Direcção-Geral de Estatística DGE, Ministériu Finansas.",
+    "desc": "Landkarte des Sucos Mindelo (Turiscai)"
    },
    {
-    "f": "Barranquilla_-_Sancocho_de_mondongo.jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY 3.0",
-    "art": "Jdvillalobos",
-    "desc": "Barranquilla - Sancocho de mondongo"
+    "f": "Mindelo_beach.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY 2.0",
+    "art": "Pedro Silva",
+    "desc": "Mindelo beach"
    },
    {
-    "f": "Preprando_alimentos.jpg",
-    "w": 1920,
-    "h": 1280,
+    "f": "CV-mindelo-hafen-einfahrt.jpg",
+    "w": 4928,
+    "h": 3264,
     "lic": "CC BY-SA 4.0",
-    "art": "Duberb",
-    "desc": "Mujeres firmantes de paz preparando un sancocho en paseo de olla en el rio, un elemento muy particular de la region"
+    "art": "Balou46",
+    "desc": "Mindelo"
    },
    {
-    "f": "Sancocho_de_Espinazo.jpg",
-    "w": 4000,
-    "h": 3000,
+    "f": "CV-mindelo-markt.jpg",
+    "w": 4928,
+    "h": 3264,
     "lic": "CC BY-SA 4.0",
-    "art": "Xemenendura",
-    "desc": "Medellín, Colombia"
+    "art": "Balou46",
+    "desc": "Mindelo Markt"
    },
    {
-    "f": "Sancocho_Dominicano.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "LittleT889",
-    "desc": "Sancocho Dominicano"
-   },
-   {
-    "f": "Sancocho_1.jpg",
-    "w": 4482,
-    "h": 3369,
-    "lic": "CC BY-SA 4.0",
-    "art": "Caldobasico",
-    "desc": "Sancocho"
-   },
-   {
-    "f": "Sancocho_de_gallina_yopal.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Daniestrella123",
-    "desc": "Yopal chicken stew"
-   },
-   {
-    "f": "Sancocho_de_espinazo_de_cerdo.jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 4.0",
-    "art": "Daguerreroa",
-    "desc": "Sancocho de Espinazo de Cerdo"
-   },
-   {
-    "f": "Sancocho_dominican.jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY-SA 4.0",
-    "art": "Arlene Campusano",
-    "desc": "Whit corn"
-   },
-   {
-    "f": "Sancocho_cruzado.jpg",
-    "w": 1944,
-    "h": 2592,
-    "lic": "CC BY-SA 3.0",
-    "art": "Amicarella S",
-    "desc": "Sancocho cruzado venezolanisimoo rico de gallina con res y pollo"
-   },
-   {
-    "f": "Sancocho_(3).JPG",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY-SA 4.0",
-    "art": "Laube Leal",
-    "desc": "Sancocho canario"
-   }
-  ]
- },
- "sancocho2-2": {
-  "q": "Dioscorea alata",
-  "c": [
-   {
-    "f": "കാച്ചിൽ-കിഴങ്ങ്.JPG",
-    "w": 1024,
-    "h": 768,
-    "lic": "CC BY-SA 3.0",
-    "art": "The original uploader was Aruna at Malayalam Wikipedia.",
-    "desc": "A yam"
-   },
-   {
-    "f": "Starr_061106-1435_Dioscorea_alata.jpg",
-    "w": 2112,
-    "h": 2816,
-    "lic": "CC BY 3.0",
-    "art": "Forest &amp; Kim Starr",
-    "desc": "Dioscorea alata (habit). Location: Maui, Maui Nui Botanical Garden"
-   },
-   {
-    "f": "Dioscorea_alata.jpg",
-    "w": 2400,
-    "h": 1800,
-    "lic": "CC BY-SA 3.0",
-    "art": "Tauʻolunga",
-    "desc": "Dioscorea alata, climbing up along a coconut leaf; (ʻufi), Vavaʻu, Tonga"
-   },
-   {
-    "f": "Dioscorea_alata_Kavathu_1.jpg",
-    "w": 1932,
-    "h": 2576,
-    "lic": "CC BY-SA 4.0",
-    "art": "Monalperoth",
-    "desc": "Thespesia populnea Poovarasu"
-   },
-   {
-    "f": "Dioscorea_alata_shoot_(India).jpg",
-    "w": 3120,
-    "h": 4160,
-    "lic": "CC BY-SA 4.0",
-    "art": "संतोष गोरे",
-    "desc": "Dioscorea alata shoot (India)"
-   },
-   {
-    "f": "Dioscorea_alata_L._(52456608835).jpg",
-    "w": 5472,
-    "h": 3648,
+    "f": "Praia_do_Mindelo_-_Portugal_(50550491611).jpg",
+    "w": 3861,
+    "h": 2552,
     "lic": "CC BY-SA 2.0",
-    "art": "Dinesh Valke from Thane, India",
-    "desc": "Dioscorea alata L."
+    "art": "Vitor Oliveira from Torres Vedras, PORTUGAL",
+    "desc": "Praia do Mindelo - Portugal 🇵🇹"
    },
    {
-    "f": "Dioscorea_alata_L._(52456668793).jpg",
-    "w": 5472,
-    "h": 3648,
+    "f": "Praia_do_Mindelo_-_Portugal_(50549758863).jpg",
+    "w": 3861,
+    "h": 2552,
     "lic": "CC BY-SA 2.0",
-    "art": "Dinesh Valke from Thane, India",
-    "desc": "Dioscorea alata L."
+    "art": "Vitor Oliveira from Torres Vedras, PORTUGAL",
+    "desc": "Praia do Mindelo - Portugal 🇵🇹"
    },
    {
-    "f": "Dioscorea_alata_L._(52456587265).jpg",
-    "w": 5472,
-    "h": 3648,
-    "lic": "CC BY-SA 2.0",
-    "art": "Dinesh Valke from Thane, India",
-    "desc": "Dioscorea alata L."
-   },
-   {
-    "f": "Dioscorea_alata_L._(52456136096).jpg",
-    "w": 5472,
-    "h": 3648,
-    "lic": "CC BY-SA 2.0",
-    "art": "Dinesh Valke from Thane, India",
-    "desc": "Dioscorea alata L."
-   },
-   {
-    "f": "Dioscorea_alata_L._(52456135956).jpg",
-    "w": 5472,
-    "h": 3648,
-    "lic": "CC BY-SA 2.0",
-    "art": "Dinesh Valke from Thane, India",
-    "desc": "Dioscorea alata L."
-   },
-   {
-    "f": "Dioscorea_alata_L._(52456667633).jpg",
-    "w": 5472,
-    "h": 3648,
-    "lic": "CC BY-SA 2.0",
-    "art": "Dinesh Valke from Thane, India",
-    "desc": "Dioscorea alata L."
-   },
-   {
-    "f": "Dioscorea_alata_-_Purple_yam_tuber_-_Mindanao,_Philippines.jpg",
-    "w": 2980,
-    "h": 1964,
-    "lic": "CC BY-SA 3.0",
-    "art": "Obsidian Soul",
-    "desc": "Dioscorea alata (Purple yam) tuber. Mindanao, Philippines. Locally known as ube (pronounced \"ooh-beh\" or \"ooh-bee\")."
-   }
-  ]
- },
- "sancocho2-3": {
-  "q": "Azuero",
-  "c": [
-   {
-    "f": "Azuero_Peninsula_NASA.jpg",
-    "w": 1024,
-    "h": 702,
+    "f": "Mindelo_colonial1.jpg",
+    "w": 1984,
+    "h": 1451,
     "lic": "Public domain",
-    "art": "",
+    "art": "Capewhere",
     "desc": ""
    },
    {
-    "f": "Leptalpheus_azuero_(MNHN-IU-2011-5240)_002.jpeg",
-    "w": 4800,
-    "h": 3600,
-    "lic": "CC BY 4.0",
-    "art": "Baptiste François",
-    "desc": "PRESERVED_SPECIMEN; Leptalpheus azuero Anker, 2011 ; Type status: PARATYPE; Identified by: Anker A.; Individual Count: 4"
+    "f": "Mindelo_montage.jpg",
+    "w": 1500,
+    "h": 1999,
+    "lic": "CC BY-SA 4.0",
+    "art": "Foxy1219 (montage)",
+    "desc": "Montage of Mindelo, Cape Verde."
    },
    {
-    "f": "Leptalpheus_azuero_(MNHN-IU-2011-5240)_003.jpeg",
-    "w": 4800,
-    "h": 3600,
-    "lic": "CC BY 4.0",
-    "art": "Baptiste François",
-    "desc": "PRESERVED_SPECIMEN; Leptalpheus azuero Anker, 2011 ; Type status: PARATYPE; Identified by: Anker A.; Individual Count: 4"
-   },
-   {
-    "f": "Leptalpheus_azuero_(MNHN-IU-2011-5239).jpeg",
-    "w": 4800,
-    "h": 3600,
-    "lic": "CC BY 4.0",
-    "art": "Baptiste François",
-    "desc": "PRESERVED_SPECIMEN; Leptalpheus azuero Anker, 2011 ; Type status: HOLOTYPE; Identified by: Anker A.; Individual Count: 1"
-   },
-   {
-    "f": "Leptalpheus_azuero_(MNHN-IU-2011-5240)_004.jpeg",
-    "w": 4800,
-    "h": 3600,
-    "lic": "CC BY 4.0",
-    "art": "Baptiste François",
-    "desc": "PRESERVED_SPECIMEN; Leptalpheus azuero Anker, 2011 ; Type status: PARATYPE; Identified by: Anker A.; Individual Count: 4"
-   },
-   {
-    "f": "Leptalpheus_azuero_(MNHN-IU-2011-5240)_001.jpeg",
-    "w": 4800,
-    "h": 3600,
-    "lic": "CC BY 4.0",
-    "art": "Baptiste François",
-    "desc": "PRESERVED_SPECIMEN; Leptalpheus azuero Anker, 2011 ; Type status: PARATYPE; Identified by: Anker A.; Individual Count: 4"
-   },
-   {
-    "f": "DOMÉNICA_AZUERO_(41558936175).jpg",
-    "w": 2200,
-    "h": 3543,
+    "f": "Praia_do_Mindelo_-_Portugal_(50549758813).jpg",
+    "w": 3888,
+    "h": 2592,
     "lic": "CC BY-SA 2.0",
-    "art": "Agencia de Noticias ANDES",
-    "desc": "Guayaquil, miércoles 30 de mayo del 2018 (Andes).-La ciclista azuaya Doménica Azuero llegó a Guayaquil luego de adjudicarse la medalla de oro en modalidad BMX e"
+    "art": "Vitor Oliveira from Torres Vedras, PORTUGAL",
+    "desc": "Praia do Mindelo - Portugal 🇵🇹"
    },
    {
-    "f": "DOMÉNICA_AZUERO_(42461526681).jpg",
-    "w": 3543,
-    "h": 2189,
+    "f": "Praia_do_Mindelo_-_Portugal_(50549759633).jpg",
+    "w": 3888,
+    "h": 2592,
     "lic": "CC BY-SA 2.0",
-    "art": "Agencia de Noticias ANDES",
-    "desc": "Guayaquil, miércoles 30 de mayo del 2018 (Andes).-La ciclista azuaya Doménica Azuero llegó a Guayaquil luego de adjudicarse la medalla de oro en modalidad BMX e"
-   },
-   {
-    "f": "DOMÉNICA_AZUERO_(28588885428).jpg",
-    "w": 3543,
-    "h": 2288,
-    "lic": "CC BY-SA 2.0",
-    "art": "Agencia de Noticias ANDES",
-    "desc": "Guayaquil, miércoles 30 de mayo del 2018 (Andes).-La ciclista azuaya Doménica Azuero llegó a Guayaquil luego de adjudicarse la medalla de oro en modalidad BMX e"
-   },
-   {
-    "f": "DOMÉNICA_AZUERO_(27591188137).jpg",
-    "w": 2553,
-    "h": 3543,
-    "lic": "CC BY-SA 2.0",
-    "art": "Agencia de Noticias ANDES",
-    "desc": "Guayaquil, miércoles 30 de mayo del 2018 (Andes).-La ciclista azuaya Doménica Azuero llegó a Guayaquil luego de adjudicarse la medalla de oro en modalidad BMX e"
-   },
-   {
-    "f": "DOMÉICA_AZUERO_(41738250334).jpg",
-    "w": 3543,
-    "h": 2426,
-    "lic": "CC BY-SA 2.0",
-    "art": "Agencia de Noticias ANDES",
-    "desc": "Guayaquil, miércoles 30 de mayo del 2018 (Andes).-La ciclista azuaya Doménica Azuero llegó a Guayaquil luego de adjudicarse la medalla de oro en modalidad BMX e"
-   },
-   {
-    "f": "DOMÉNICA_AZUERO_(40653114070).jpg",
-    "w": 3543,
-    "h": 2526,
-    "lic": "CC BY-SA 2.0",
-    "art": "Agencia de Noticias ANDES",
-    "desc": "Guayaquil, miércoles 30 de mayo del 2018 (Andes).-La ciclista azuaya Doménica Azuero llegó a Guayaquil luego de adjudicarse la medalla de oro en modalidad BMX e"
+    "art": "Vitor Oliveira from Torres Vedras, PORTUGAL",
+    "desc": "Praia do Mindelo - Portugal 🇵🇹"
    }
   ]
  },
- "sancocho2-4": {
-  "q": "La Chorrera Panama",
+ "cvpastel-3": {
+  "q": "Monte Cara Mindelo",
+  "c": [
+   {
+    "f": "MONTE_CARA_6989.jpg",
+    "w": 4817,
+    "h": 3212,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ein Dahmer",
+    "desc": "MONTE CARA in Mindelo"
+   },
+   {
+    "f": "CV-mindelo-wash-head.jpg",
+    "w": 4928,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "Balou46",
+    "desc": "Mindelo Praca Estrela"
+   },
+   {
+    "f": "Mindelo_-_Stadt_am_Abend,_Monte_Cara.JPG",
+    "w": 5472,
+    "h": 3080,
+    "lic": "CC BY-SA 3.0",
+    "art": "Franzfoto",
+    "desc": "Mindelo-Stadt am Abend, Monte Cara"
+   },
+   {
+    "f": "Mindelo_montage.jpg",
+    "w": 1500,
+    "h": 1999,
+    "lic": "CC BY-SA 4.0",
+    "art": "Foxy1219 (montage)",
+    "desc": "Montage of Mindelo, Cape Verde."
+   },
+   {
+    "f": "JRD_-_Mindelo,_Washington_Head,_S._Vicente,_Cabo_Verde.jpg",
+    "w": 960,
+    "h": 615,
+    "lic": "Public domain",
+    "art": "unknown/unstated at the source",
+    "desc": "Postal de Cabo Verde"
+   },
+   {
+    "f": "Mindelo-MontCara2000.jpg",
+    "w": 3112,
+    "h": 1378,
+    "lic": "CC BY-SA 3.0",
+    "art": "Lka",
+    "desc": "Partial view of Porto Grande alongside Monte Cara in August 2000"
+   },
+   {
+    "f": "Vista_di_Mindelo_da_Largo_da_Paz.jpg",
+    "w": 5152,
+    "h": 3864,
+    "lic": "CC BY-SA 4.0",
+    "art": "Diego7864",
+    "desc": "Vista di Mindelo da Largo da Paz, quartiere della citta'"
+   },
+   {
+    "f": "Vista_città_di_Mindelo_notturna.jpg",
+    "w": 1600,
+    "h": 900,
+    "lic": "CC BY-SA 4.0",
+    "art": "Diego7864",
+    "desc": "Vista città di Mindelo notturna"
+   },
+   {
+    "f": "Cabo_2010_Monte_Cara.jpg",
+    "w": 1080,
+    "h": 810,
+    "lic": "Public domain",
+    "art": "ElsondeMadrid",
+    "desc": "View of downtown Mindelo, Baía do Porto Grande and Monte Cara"
+   },
+   {
+    "f": "Mindelo_-_Hafenbucht_nach_Sonnenuntergang.JPG",
+    "w": 5472,
+    "h": 3080,
+    "lic": "CC BY-SA 3.0",
+    "art": "Franzfoto",
+    "desc": "Mindelo - Hafenbucht nach Sonnenuntergang"
+   },
+   {
+    "f": "Fishing_dock_Mindelo.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Popenguine05",
+    "desc": "This is an image with the theme \"Africa on the Move or Transport\" from: Cape Verde"
+   },
+   {
+    "f": "J.G._Fichte_1973_Kap_Verden.jpg",
+    "w": 4035,
+    "h": 2953,
+    "lic": "CC BY-SA 3.0",
+    "art": "Biberbaer",
+    "desc": "East german motor vessel J.G. Fichte 1973"
+   }
+  ]
+ },
+ "cvpastel-4": {
+  "q": "Tuna Cape Verde fishing",
   "c": []
+ },
+ "cvxerem-0": {
+  "q": "Xerém Cabo Verde",
+  "c": []
+ },
+ "cvxerem-1": {
+  "q": "Pilão Cabo Verde",
+  "c": []
+ },
+ "cvxerem-2": {
+  "q": "Corn mortar pestle Africa",
+  "c": []
+ },
+ "cvxerem-3": {
+  "q": "Cidade Velha",
+  "c": [
+   {
+    "f": "Cidade_Velha_Pelourinho_square_b_2011.jpg",
+    "w": 3664,
+    "h": 2376,
+    "lic": "CC BY-SA 3.0",
+    "art": "Cayambe",
+    "desc": "Cape Verde, isle of Santiago, Cidade Velha: square with the historical pillory (Pelourinho)."
+   },
+   {
+    "f": "Cidade_Velha-Bord_de_mer_(2).jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ji-Elle",
+    "desc": "Cidade Velha (île de Santiago, Cap-Vert) : bord de mer"
+   },
+   {
+    "f": "Sobrados_na_Rua_Padre_Champagnat_Cidade_Velha_Belém_Pará_MINOLTA_SRT-101_2023-000025110027.jpg",
+    "w": 6774,
+    "h": 4492,
+    "lic": "CC BY-SA 4.0",
+    "art": "Paul R. Burley",
+    "desc": "This image was uploaded as part of Wiki Loves Monuments 2023."
+   },
+   {
+    "f": "Planta_de_la_Ciudade_Cabo_Verde.jpg",
+    "w": 7970,
+    "h": 5749,
+    "lic": "Public domain",
+    "art": "Leonardo de Ferrari",
+    "desc": "Planta de la Ciudade Cabo Verde Antiga Ribeira Grande, Cidade Velha, ilha de Santiago, Cabo Verde. Vista aguarelada. Atlas de Leonardo de Ferrari. Arquivo Milit"
+   },
+   {
+    "f": "Cidade_Velha_(22590772234).jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC BY 2.0",
+    "art": "David Stanley from Nanaimo, Canada",
+    "desc": "Cidade Velha (Ribeira Grande) on the south coast of Santiago Island, Cape Verde, is a great place to spend a few days."
+   },
+   {
+    "f": "Canal_Cidade_Velha_Belém_Pará_MINOLTA_SRT-101_2023-23.jpg",
+    "w": 6774,
+    "h": 4492,
+    "lic": "CC BY-SA 4.0",
+    "art": "Paul R. Burley",
+    "desc": "This image was uploaded as part of Wiki Loves Monuments 2023."
+   },
+   {
+    "f": "Canal_Cidade_Velha_Belém_Pará_MINOLTA_SRT-101_2023-05.jpg",
+    "w": 6774,
+    "h": 4492,
+    "lic": "CC BY-SA 4.0",
+    "art": "Paul R. Burley",
+    "desc": "This image was uploaded as part of Wiki Loves Monuments 2023."
+   },
+   {
+    "f": "Cidade_Velha_(3895493407).jpg",
+    "w": 2943,
+    "h": 2206,
+    "lic": "CC BY-SA 2.0",
+    "art": "LeRoc",
+    "desc": "Vanuit het fort heb je een mooi uitzicht over &lt;a href=\"http://nl.wikipedia.org/wiki/Cidade_Velha\" rel=\"nofollow\"&gt;Cidade Velha&lt;/a&gt; (\"Oude Stad'). Dit"
+   },
+   {
+    "f": "Football_on_a_beach_in_Cidade_Velha,_Cabo_Verde.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Loulesanggg",
+    "desc": "Three boys are playing on a black sand beach in a small city in Cabo Verde. The city is named Cidade Velha and is located on Santiago island. We don't see the b"
+   },
+   {
+    "f": "Cidade_Velha_-_Fischerboote_am_Strand.JPG",
+    "w": 5472,
+    "h": 3080,
+    "lic": "CC BY-SA 3.0",
+    "art": "Franzfoto",
+    "desc": "Cidade Velha - Fischerboote am Strand"
+   },
+   {
+    "f": "Cidade_Velha-Vue.JPG",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ji-Elle",
+    "desc": "Cidade Velha (île de Santiago, Cap-Vert) : vue sur la localité depuis Sé Catedral"
+   },
+   {
+    "f": "Sé_Catedral_(Cidade_Velha)_04.jpg",
+    "w": 944,
+    "h": 708,
+    "lic": "CC BY-SA 4.0",
+    "art": "GualdimG",
+    "desc": "Sé Catedral da Cidade Velha, no Município de Ribeira Grande de Santiago"
+   }
+  ]
+ },
+ "cvxerem-4": {
+  "q": "Batuque Cabo Verde",
+  "c": []
+ },
+ "cvcaldo-0": {
+  "q": "Caldo de peixe",
+  "c": [
+   {
+    "f": "Caldo_de_peixe.jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC0",
+    "art": "Vitória213",
+    "desc": "É um prato de caldo de peixe"
+   },
+   {
+    "f": "Caldo_De_Óleo_De_Palma_\"_Citi).jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC0",
+    "art": "",
+    "desc": "Esta imagem é de óleo de palma ou Citi, como é chamado na Guiné-Bissau, é um produto extraído dos frutos da palmeira-de-dendê. Pode ser usado de várias formas. "
+   },
+   {
+    "f": "Desafio_Volta_ao_Mundo_-_Rio_Maior_(71288352).jpg",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC BY-SA 2.0",
+    "art": "Vitor Oliveira from Torres Vedras, PORTUGAL",
+    "desc": "A religião quer-se como o sal na comida, nem de mais nem de menos. Caldo sem sal, faz de conta que não tens manjar. Mulher sem pudor é comida sem sal. O ovo que"
+   }
+  ]
+ },
+ "cvcaldo-1": {
+  "q": "Fogo volcano",
+  "c": [
+   {
+    "f": "Fogo,_Cape_Verde_Islands.jpg",
+    "w": 2800,
+    "h": 2800,
+    "lic": "Public domain",
+    "art": "Jesse AllenImage created using data from instrument EO-1 ALI, provided courtesy ",
+    "desc": "The volcano’s most distinctive feature, its nine-kilometre wide caldera, Cha Caldera, is shown in this image. The crater wall in the west towers one kilometre a"
+   },
+   {
+    "f": "Cape_Verde_Pico_do_Fogo_wide.jpg",
+    "w": 4256,
+    "h": 2832,
+    "lic": "CC BY-SA 3.0",
+    "art": "Cayambe",
+    "desc": "Cape Verde, island of Fogo: the volcano Pico do Fogo with additional cone."
+   },
+   {
+    "f": "Pico_do_Fogo_volcano_in_Cape_Verde.jpg",
+    "w": 1530,
+    "h": 1024,
+    "lic": "CC BY-SA 3.0",
+    "art": "Pascal Givry",
+    "desc": "Pico do Fogo volcano in Cape Verde."
+   },
+   {
+    "f": "Fogo-Volcano_monitoring_(1).jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ji-Elle",
+    "desc": "Pico do Fogo (Cap-Vert) : station de surveillance du volcan sur les hauteurs de Chã das Caldeiras"
+   },
+   {
+    "f": "Fogo-Volcano_monitoring_(2).JPG",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ji-Elle",
+    "desc": "Pico do Fogo (Cap-Vert) : station de surveillance du volcan sur les hauteurs de Chã das Caldeiras"
+   },
+   {
+    "f": "Fogo_Island_(53302913944).jpg",
+    "w": 5568,
+    "h": 3712,
+    "lic": "Public domain",
+    "art": "NASA Johnson",
+    "desc": "iss070e014352 (Oct. 27, 2023) -- Roughly 500 miles (~800 km) off the western coast of Africa lies the Cape Verde island country. One of the southernmost islands"
+   },
+   {
+    "f": "Fogo_São_Filipe_shop.jpg",
+    "w": 2872,
+    "h": 2299,
+    "lic": "CC BY-SA 3.0",
+    "art": "Cayambe",
+    "desc": "Street Shop in São Filipe, island of Fogo, Cape Verde."
+   },
+   {
+    "f": "Cape_Verde_Pico_do_Fogo_b.jpg",
+    "w": 4256,
+    "h": 2832,
+    "lic": "CC BY-SA 3.0",
+    "art": "Cayambe",
+    "desc": "Cape Verde, isle of Fogo: Volcano Pico do Fogo."
+   },
+   {
+    "f": "Ilha_do_Fogo_com_o_vulcão_em_erupção,_Cabo_Verde,_Leipzig,_1748,_vol._II,_n.º_10.jpg",
+    "w": 2841,
+    "h": 3059,
+    "lic": "Public domain",
+    "art": "Charles-Nicolas Cochin / Jan Punt",
+    "desc": "View of Fogo with a column of smoke above the volcano and two vessels offshore. The title gives the names “St. Philipp” and “Fuego”."
+   },
+   {
+    "f": "Mount_fogo.jpg",
+    "w": 3712,
+    "h": 2348,
+    "lic": "CC BY-SA 3.0",
+    "art": "David Trainer",
+    "desc": "Peak of Mount Fogo, December 2007"
+   },
+   {
+    "f": "Fogo,_Cabo_Verde_ESA411784.jpg",
+    "w": 3840,
+    "h": 2160,
+    "lic": "CC BY-SA 3.0 igo",
+    "art": "European Space Agency",
+    "desc": "The Copernicus Sentinel-2A satellite takes us over Fogo, Cabo Verde. This small volcanic island, which can be seen in the right of the image, is about 25 km in "
+   },
+   {
+    "f": "Cape_Verde_Pico_do_Fogo_caldeira_road.jpg",
+    "w": 4256,
+    "h": 2832,
+    "lic": "CC BY-SA 3.0",
+    "art": "Cayambe",
+    "desc": "Cape Verde, island of Fogo: road towards Chã das Caldeiras in the caldeira of the volcano Pico do Fogo."
+   }
+  ]
+ },
+ "cvcaldo-2": {
+  "q": "Tarrafal Santiago",
+  "c": [
+   {
+    "f": "City_of_Tarrafal_Santiago_CV.jpg",
+    "w": 2592,
+    "h": 1944,
+    "lic": "Public domain",
+    "art": "Iwoelbern",
+    "desc": "Northwest coast of Santiago, Cape Verde. In the background the city of Tarrafal is located."
+   },
+   {
+    "f": "Tarrafal-Panorama_(1).jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ji-Elle",
+    "desc": "Panorama sur Tarrafal (île de Santiago, Cap-Vert). Au centre le port, à gauche la grande plage, à droite la petite plage"
+   },
+   {
+    "f": "Tarrafal-_Câmara_Municipal.jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ji-Elle",
+    "desc": "Tarrafal (île de Santiago, Cap-Vert) : Câmara Municipal"
+   },
+   {
+    "f": "City_of_Tarrafal_(Santiago).jpg",
+    "w": 1440,
+    "h": 1080,
+    "lic": "CC BY-SA 4.0",
+    "art": "Somada",
+    "desc": "This picure was taken in Tarrafal Santiago"
+   },
+   {
+    "f": "Church_Tarrafal_Santiago.jpg",
+    "w": 1944,
+    "h": 2592,
+    "lic": "Public domain",
+    "art": "Iwoelbern",
+    "desc": "The church of Tarrafal on the island of Santiago, Cape Verde."
+   },
+   {
+    "f": "Tarrafal-Panorama_(2).jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ji-Elle",
+    "desc": "Panorama sur Tarrafal (île de Santiago, Cap-Vert)"
+   },
+   {
+    "f": "Tarrafal-Panorama_(3).jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ji-Elle",
+    "desc": "Panorama sur Tarrafal (île de Santiago, Cap-Vert)"
+   },
+   {
+    "f": "Tarrafal-Panorama_(4).jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ji-Elle",
+    "desc": "Panorama sur Tarrafal (île de Santiago, Cap-Vert). La petite plage, les grandes avenues."
+   },
+   {
+    "f": "Tarrafal-Avenue_(2).jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ji-Elle",
+    "desc": "Tarrafal (île de Santiago, Cap-Vert) : large avenue pavée (basalte)"
+   },
+   {
+    "f": "Tarrafal-Quartier_résidentiel.jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ji-Elle",
+    "desc": "Tarrafal (île de Santiago, Cap-Vert) : quartier résidentiel ; à l'arrière-plan, le Monte Graciosa"
+   },
+   {
+    "f": "Tarrafal-Côte_(1).jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ji-Elle",
+    "desc": "Côte rocheuse au nord de l'île de Santiago, près de Tarrafal, vue depuis les hauteurs du Monte Gracioso"
+   },
+   {
+    "f": "Tarrafal-Aloe_vera.jpg",
+    "w": 2736,
+    "h": 3648,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ji-Elle",
+    "desc": "Tarrafal (île de Santiago, Cap-Vert) : Aloe vera"
+   }
+  ]
+ },
+ "cvcaldo-3": {
+  "q": "Sal Cape Verde salt pans Pedra de Lume",
+  "c": []
+ },
+ "cvcaldo-4": {
+  "q": "Grogue Cabo Verde",
+  "c": [
+   {
+    "f": "GroguePercebes.JPG",
+    "w": 1200,
+    "h": 1600,
+    "lic": "Public domain",
+    "art": "CorreiaPM",
+    "desc": "Grogue com percebes, ilha de Santiago, Cabo Verde"
+   },
+   {
+    "f": "Cap-Vert-Variétés_de_grogue.jpg",
+    "w": 1452,
+    "h": 972,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ji-Elle",
+    "desc": "Variétés de grogue du Cap-Vert"
+   },
+   {
+    "f": "Distillery_Ribeira_Prata_São_Nicolau,_Cabo_Verde.jpg",
+    "w": 1536,
+    "h": 2048,
+    "lic": "CC BY-SA 4.0",
+    "art": "Herbert wie",
+    "desc": "a grogue distillery in the middle of village"
+   },
+   {
+    "f": "Still_used_for_making_grogue_in_Cape_Verde.jpg",
+    "w": 3840,
+    "h": 2160,
+    "lic": "CC BY-SA 3.0",
+    "art": "IGTaylor",
+    "desc": "A still used for making grogue on the island of Santo Antão, Cape Verde."
+   },
+   {
+    "f": "Canne_sugar_plantations_to_make_the_beverage_we_call_GROGU.jpg",
+    "w": 2988,
+    "h": 5312,
+    "lic": "CC BY-SA 4.0",
+    "art": "Victor alves",
+    "desc": "Pathway in a garden"
+   },
+   {
+    "f": "Cidade_Velha-Distillerie.jpg",
+    "w": 3008,
+    "h": 2000,
+    "lic": "CC BY-SA 2.0",
+    "art": "David Gil from Spain",
+    "desc": "Grogue Destiller in the jungle, at the end of Rua Banana, in Cidade Velha, Santiago, Cabo Verde."
+   }
+  ]
  }
 }
