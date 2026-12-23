@@ -107,6 +107,7 @@ content:
             - { value: cotechino, label: "コテキーノ・コン・レンティッキエ(イタリア(モデナ))" }
             - { value: conchfritters, label: "コンク・フリッター(バハマ)" }
             - { value: kombo, label: "コンボ(南スーダン)" }
+            - { value: gozinaki, label: "ゴジナキ(ジョージア)" }
             - { value: sadza, label: "サザ(ジンバブエ)" }
             - { value: satay, label: "サテ・アヤム(インドネシア)" }
             - { value: sabzipolo, label: "サブズィ・ポロ・マーヒー(イラン)" }
@@ -150,6 +151,7 @@ content:
             - { value: tavce, label: "タフチェ・グラフチェ(北マケドニア)" }
             - { value: tahdig, label: "タフディーグ(イラン)" }
             - { value: tamales, label: "タマレス(メキシコ)" }
+            - { value: tamalescolorados, label: "タマレス・コロラドス(グアテマラ)" }
             - { value: tavekosi, label: "タヴェ・コシ(アルバニア)" }
             - { value: doubles, label: "ダブルス(トリニダード・トバゴ)" }
             - { value: daraba, label: "ダラバ(チャド)" }
@@ -226,6 +228,7 @@ content:
             - { value: palusami, label: "パルサミ(サモア)" }
             - { value: palmbutter, label: "パームバター・スープ(リベリア)" }
             - { value: khinkali, label: "ヒンカリ(ジョージア)" }
+            - { value: bibingka, label: "ビビンカ(フィリピン)" }
             - { value: bibimbap, label: "ビビンバ(韓国)" }
             - { value: biryani, label: "ビリヤニ(インド(ハイデラバード))" }
             - { value: stroganoff, label: "ビーフストロガノフ(ロシア)" }
