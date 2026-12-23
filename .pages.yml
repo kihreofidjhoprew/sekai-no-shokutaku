@@ -78,6 +78,7 @@ content:
             - { value: kabulipulao, label: "カブリ・パラウ(アフガニスタン)" }
             - { value: kama, label: "カマ(エストニア)" }
             - { value: currywurst, label: "カリーヴルスト(ドイツ(ベルリン))" }
+            - { value: caldodepeixe, label: "カルド・デ・ペイシェ(カーボベルデ)" }
             - { value: carbonara, label: "カルボナーラ(イタリア)" }
             - { value: karjalanpiirakka, label: "カルヤランピーラッカ(フィンランド(カレリア))" }
             - { value: calulu, label: "カルル(サントメ・プリンシペ)" }
@@ -117,6 +118,7 @@ content:
             - { value: sarmale, label: "サルマーレ(ルーマニア)" }
             - { value: sarimsakkebap, label: "サルムサクル・ケバブ(にんにくのケバブ)(トルコ(ガズィアンテプ))" }
             - { value: sancocho, label: "サンコーチョ・デ・ガジーナ(パナマ)" }
+            - { value: xerem, label: "シェレン(シェレン・ディ・フェスタ)(カーボベルデ)" }
             - { value: chikwangue, label: "シクワング(コンゴ民主共和国・コンゴ共和国)" }
             - { value: sinigang, label: "シニガン(フィリピン)" }
             - { value: nsima, label: "シマとンディウォ(マラウイ)" }
@@ -204,6 +206,7 @@ content:
             - { value: buffalowings, label: "バッファローウィング(アメリカ(ニューヨーク州))" }
             - { value: banitsa, label: "バニツァ(ブルガリア)" }
             - { value: bunnychow, label: "バニーチャウ(南アフリカ)" }
+            - { value: bafa, label: "バファ・ジ・ポルヴォ(たこのバファ)(カーボベルデ)" }
             - { value: bariis, label: "バリース・イスクカリス(ソマリア)" }
             - { value: barszcz, label: "バルシチ・ヴィギリーニ(ポーランド)" }
             - { value: baleada, label: "バレアダ(ホンジュラス)" }
