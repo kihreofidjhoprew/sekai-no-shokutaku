@@ -126,7 +126,7 @@ ${jsonld(crumbs)}
 <p class="crumb"><a href="../index.html">${SITE}</a> › <a href="../index.html#list">${esc(REG[d.r][0])}</a> › ${esc(d.n)}</p>
 <div class="lay"><article>
 <div class="hero">
-<figure class="ph"><img src="../img/${d.id}.jpg" alt="${esc(d.c)}の料理「${esc(d.n)}」の${d.ai?'イメージ画像':'写真'}" width="600" height="600">${d.ai?'<figcaption style="font-size:.75rem;color:#777;text-align:right;margin-top:4px">イメージ画像(AI生成)</figcaption>':''}</figure>
+<figure class="ph"><img src="../img/${d.id}.jpg" fetchpriority="high" alt="${esc(d.c)}の料理「${esc(d.n)}」の${d.ai?'イメージ画像':'写真'}" width="600" height="600">${d.ai?'<figcaption style="font-size:.75rem;color:#777;text-align:right;margin-top:4px">イメージ画像(AI生成)</figcaption>':''}</figure>
 <div>
 <div class="where"><span class="flags">${flagH(d.id,"../")}</span>${esc(d.c)}・${esc(REG[d.r][0])}</div>
 <h1>${esc(d.n)}の作り方</h1>
@@ -147,7 +147,7 @@ ${BASE?`<a class="sh sh-line" href="https://social-plugins.line.me/lineit/share?
 <a class="sh sh-ig" href="https://www.instagram.com/" data-url="${esc(url)}" data-title="${esc(d.n)}" role="button">${ICO('ig')}<span>インスタに貼る</span></a>`:''}
 </div></section>
 </article><aside class="auth" aria-label="この記事を書いた人"><img src="/author.jpg" alt="異国飯おじさんの似顔絵" width="120" height="120" loading="lazy"><p class="al">この記事を書いた人</p><p class="an">異国飯おじさん</p><p class="ab">世界の珍しい料理を、自分で作って食べるのが何よりの楽しみ。各国の料理の歴史や、現地で語り継がれてきた小話を調べながら、このサイトで紹介しています。</p></aside></div>
-<section><h2>${esc(REG[d.r][0])}のほかの料理</h2><div class="rel">${rel.map(x=>`<a href="${x.id}.html"><img src="../img/${x.id}.jpg" alt="${esc(x.n)}の写真" loading="lazy" width="600" height="600"><span>${esc(x.n)}</span><small>${flagH(x.id,'../')}${esc(x.c)}</small></a>`).join('')}</div></section>
+<section data-nosnippet><h2>${esc(REG[d.r][0])}のほかの料理</h2><div class="rel">${rel.map(x=>`<a href="${x.id}.html"><img src="../img/th/${x.id}.jpg" alt="${esc(x.n)}の写真" loading="lazy" width="240" height="240"><span>${esc(x.n)}</span><small>${flagH(x.id,'../')}${esc(x.c)}</small></a>`).join('')}</div></section>
 <nav class="pn"><a href="${prev.id}.html">← ${esc(prev.n)}</a><a href="${next.id}.html">${esc(next.n)} →</a></nav>
 <section class="pcred"><h2>写真のクレジット</h2><ul>${c?'':(d.ai?'<li><b>料理の写真</b>:生成AIで作ったイメージ画像です。実際の料理とは盛り付けや見た目が異なる場合があります。</li>':'<li><b>料理の写真</b>:サイト運営者が用意した画像</li>')}${[c?[ '料理の写真',c,'正方形に切り抜き']:null,H[d.id]&&HAS('hist',d.id+'.jpg')?[H[d.id].cap,H[d.id],'切り抜き']:null,...[1,2,3,4].map(k=>INL[d.id+'-'+k]&&HAS('inl',d.id+'-'+k+'.jpg')?[INL[d.id+'-'+k].cap,INL[d.id+'-'+k],'切り抜き']:null)].filter(Boolean).map(([t,x,m])=>`<li><b>${esc(t)}</b>:${esc(x.art||'作者不明')} / ${licH(x.lic)} / <a href="${fileUrl(x.f)}">Wikimedia Commons</a>(${m})</li>`).join('')}</ul><p>レシピは現地の伝統的な作り方をもとに独自にまとめたものです。分量や時間は目安です。<a href="../credits.html">サイト内の画像の著作権表示一覧</a></p></section>
 </main>

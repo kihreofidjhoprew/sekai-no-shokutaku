@@ -17,6 +17,7 @@ PRE = r"(?<=[\"'`(=])"
 RULES = [
     (re.compile(PRE + r"(\.\./)?img/hist/"), "slide-"),
     (re.compile(PRE + r"(\.\./)?img/inl/"), "inl-"),
+    (re.compile(PRE + r"(\.\./)?img/th/"), "th-"),
     (re.compile(PRE + r"(\.\./)?img/flags/"), "flag-"),
     (re.compile(PRE + r"(\.\./)?img/gl/"), "gl-"),
     (re.compile(PRE + r"(\.\./)?img/"), ""),
@@ -29,6 +30,7 @@ if BASE:
     RULES = [
         (re.compile("(?<=" + B + ")img/hist/"), "slide-"),
         (re.compile("(?<=" + B + ")img/inl/"), "inl-"),
+        (re.compile("(?<=" + B + ")img/th/"), "th-"),
         (re.compile("(?<=" + B + ")img/flags/"), "flag-"),
         (re.compile("(?<=" + B + ")img/gl/"), "gl-"),
         (re.compile("(?<=" + B + ")img/"), ""),
@@ -65,16 +67,26 @@ for sub in ("dishes", "img"):
             put(p, name)
 
 # 参照されている slide-/inl-/flag-/gl- の画像だけコピー
-SUBS = {"slide-": "hist", "inl-": "inl", "flag-": "flags", "gl-": "gl"}
+SUBS = {"slide-": "hist", "inl-": "inl", "flag-": "flags", "gl-": "gl", "th-": ""}
 used = set()
 for name in os.listdir(dst):
     if name.endswith(TEXT):
         with open(os.path.join(dst, name), encoding="utf-8") as f:
-            used |= set(re.findall(r"(slide-|inl-|flag-|gl-)([A-Za-z0-9_.-]+?\.(?:jpg|png))", f.read()))
+            used |= set(re.findall(r"(slide-|inl-|flag-|gl-|th-)([A-Za-z0-9_.-]+?\.(?:jpg|png))", f.read()))
 for pre, fn in sorted(used):
-    p = os.path.join(src, "img", SUBS[pre], fn)
+    p = os.path.join(src, "img", SUBS[pre], fn) if SUBS[pre] else os.path.join(src, "img", fn)
     if not os.path.exists(p):
         sys.exit(f"画像がありません: {p}")
+    if pre == "th-":
+        # 関連料理の小さい画像(検索結果にほかの料理の写真が選ばれにくくする)
+        try:
+            from PIL import Image
+            im = Image.open(p).convert("RGB")
+            im.thumbnail((240, 240))
+            im.save(os.path.join(dst, pre + fn), quality=80)
+            continue
+        except ImportError:
+            pass
     shutil.copy2(p, os.path.join(dst, pre + fn))
 
 # サイトのアイコン(検索結果やブラウザのタブに出る)
