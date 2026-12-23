@@ -1,126 +1,126 @@
 [
  {
-  "f": "Caldo_de_peixe.jpg",
-  "out": "img/caldodepeixe.jpg",
+  "f": "Tamal_guatemalteco.JPG",
+  "out": "img/tamalescolorados.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Tarrafal-Panorama_(1).jpg",
-  "out": "img/hist/caldodepeixe.jpg",
+  "f": "Antigua_Guatemala_Street.jpg",
+  "out": "img/hist/tamalescolorados.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Tarrafal_-_Hafenbucht_mit_Fischerbooten_06.JPG",
-  "out": "img/inl/caldodepeixe-1.jpg",
+  "f": "Tamal_Colorado_de_Guatemala,_abierto.JPG",
+  "out": "img/inl/tamalescolorados-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Mercado_Peixe_(S_Vicente,_Cabo_Verde).JPG",
-  "out": "img/inl/caldodepeixe-2.jpg",
+  "f": "091224_ponche_guatemala.JPG",
+  "out": "img/inl/tamalescolorados-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Fishermen_in_Cabo_Verde.jpg",
-  "out": "img/inl/caldodepeixe-3.jpg",
+  "f": "Tradicional_quema_del_diablo.jpg",
+  "out": "img/inl/tamalescolorados-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Mindelo_(S_Vicente,_Cabo_Verde).JPG",
-  "out": "img/inl/caldodepeixe-4.jpg",
+  "f": "131225_tamales_navidad_luis_figueroa.JPG",
+  "out": "img/inl/tamalescolorados-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Xarém_algarvio.jpg",
-  "out": "img/xerem.jpg",
+  "f": "04640jfSan_Juan_City_Aquinas_School_Puto_Kabayanan_Tibagan_Streetsfvf_08.jpg",
+  "out": "img/bibingka.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Cidade_Velha_Pelourinho_square_b_2011.jpg",
-  "out": "img/hist/xerem.jpg",
+  "f": "Simbang_Gabi_-_San_Agustin_Church.jpg",
+  "out": "img/hist/bibingka.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "São_Filipe-Légumes_pour_cachupa_(1).jpg",
-  "out": "img/inl/xerem-1.jpg",
+  "f": "Bibingka_and_Puto_bumbong_making_Philippines_02.jpg",
+  "out": "img/inl/bibingka-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Cidade_Velha_(22590772234).jpg",
-  "out": "img/inl/xerem-2.jpg",
+  "f": "Puto_Bumbong_outside_Our_Lady_of_the_Abandoned_Sta_Ana-2.jpg",
+  "out": "img/inl/bibingka-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Pilon.jpg",
-  "out": "img/inl/xerem-3.jpg",
+  "f": "Trio_of_traditional_parols.jpg",
+  "out": "img/inl/bibingka-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Cap-Vert-Haricots_secs.jpg",
-  "out": "img/inl/xerem-4.jpg",
+  "f": "Banana_leaf_in_a_botanical_garden.jpg",
+  "out": "img/inl/bibingka-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Bafa_de_polvo.jpg",
-  "out": "img/bafa.jpg",
+  "f": "Gozinaki_with_walnuts.jpg",
+  "out": "img/gozinaki.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Mindelo_-_Stadt_am_Abend,_Monte_Cara.JPG",
-  "out": "img/hist/bafa.jpg",
+  "f": "Tbilisi,_Old_Tbilisi,_Kura_River_2,_Georgia.jpg",
+  "out": "img/hist/gozinaki.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Meal_at_hotel_restaurant.jpg",
-  "out": "img/inl/bafa-1.jpg",
+  "f": "Kura_River_in_the_central_part_of_Tbilisi,_2007-09-28.jpg",
+  "out": "img/inl/gozinaki-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "GroguePercebes.JPG",
-  "out": "img/inl/bafa-2.jpg",
+  "f": "ალილოს_მსვლელობა_თბილისში,_7_იანვარი.jpg",
+  "out": "img/inl/gozinaki-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Still_used_for_making_grogue_in_Cape_Verde.jpg",
-  "out": "img/inl/bafa-3.jpg",
+  "f": "Chichilaki_Georgian_Christmas_tree.jpg",
+  "out": "img/inl/gozinaki-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Cape_Verde_Pico_do_Fogo_wide.jpg",
-  "out": "img/inl/bafa-4.jpg",
+  "f": "A_market_selling_chichilaki_-_a_traditional_Georgian_New_Year_tree.jpg",
+  "out": "img/inl/gozinaki-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
