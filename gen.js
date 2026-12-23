@@ -95,7 +95,7 @@ ${BASE?`<meta property="og:url" content="${url}">
 
 D.forEach((d,i)=>{
   const url=abs(`dishes/${d.id}.html`), img=abs(`img/${d.id}.jpg`);
-  const title=d.st?`${d.n}の作り方|${d.st} - ${SITE}`:`${d.n}の作り方と歴史|${d.c}の本格レシピ - ${SITE}`;
+  const title=d.st?`${d.n}の作り方|${d.st}`:`${d.n}の作り方と歴史|${d.c}の本格レシピ - ${SITE}`;
   const desc=d.sd||(d.st?`${d.x||d.d} ${d.n}の材料と作り方(${d.sv})と、知られざる歴史の小話を写真付きで紹介します。`:`${d.c}の${d.n}を本格レシピで。${d.d} 材料と分量(${d.sv})、作り方の手順、料理の歴史と背景を写真付きで紹介します。`).slice(0,160);
   const ingRows=d.ing.map(x=>Array.isArray(x)?`<tr><td>${esc(x[0])}${glLink(x[0],'../')}</td><td>${esc(x[1])}</td></tr>`:`<tr><th colspan="2">${esc(x)}</th></tr>`).join('');
   const rel=D.filter(x=>x.r===d.r&&x.id!==d.id).slice(0,6);
@@ -105,7 +105,7 @@ D.forEach((d,i)=>{
   const shareUrl=encodeURIComponent(url);
   const tmm=(d.tm||'').split('(')[0],th=(tmm.match(/(\d+)時間/)||[])[1],tmi=(tmm.match(/(\d+)分/)||[])[1];
   const ld={'@context':'https://schema.org','@type':'Recipe',name:d.n,description:d.d,recipeCuisine:d.c,recipeCategory:d.g&&d.g.includes('sweet')?'デザート・お菓子':'メイン料理',
-    ...((th||tmi)?{totalTime:'PT'+(th?th+'H':'')+(tmi?tmi+'M':'')}:{}),...(d.ad?{datePublished:d.ad}:{}),
+    ...((th||tmi)?{totalTime:'PT'+(th?th+'H':'')+(tmi?tmi+'M':'')}:{}),...(d.ad?{datePublished:d.ad}:{}),...(d.up?{dateModified:d.up}:{}),
     keywords:[d.n,d.c,REG[d.r][0],'本格レシピ','作り方','歴史'].join(','),recipeYield:d.sv,
     recipeIngredient:d.ing.filter(Array.isArray).map(x=>`${x[0]} ${x[1]}`),
     recipeInstructions:d.h.map((t,k)=>({'@type':'HowToStep',position:k+1,text:t})),
@@ -417,7 +417,7 @@ fs.writeFileSync(path.join(OUT,'index.html'),s);
 
 if(BASE){
   const urls=['','list.html','features.html','christmas.html','slavery.html','newyear.html','glossary.html','credits.html',...ART.map(a=>a.file),...D.map(d=>`dishes/${d.id}.html`)];
-  fs.writeFileSync(path.join(OUT,'sitemap.xml'),`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u=>{const dd=D.find(x=>u==='dishes/'+x.id+'.html');const lm=dd&&dd.ad?dd.ad:new Date().toISOString().slice(0,10);return`<url><loc>${abs(u)}</loc><lastmod>${lm}</lastmod></url>`}).join('\n')}\n</urlset>\n`);
+  fs.writeFileSync(path.join(OUT,'sitemap.xml'),`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u=>{const dd=D.find(x=>u==='dishes/'+x.id+'.html');const lm=dd?([dd.ad,dd.up].filter(Boolean).sort().pop()||new Date().toISOString().slice(0,10)):new Date().toISOString().slice(0,10);return`<url><loc>${abs(u)}</loc><lastmod>${lm}</lastmod></url>`}).join('\n')}\n</urlset>\n`);
   fs.writeFileSync(path.join(OUT,'robots.txt'),`User-agent: *\nAllow: /\nDisallow: /count.php\nDisallow: /rank.php\nSitemap: ${abs('sitemap.xml')}\n`);
 }
 console.log('done',OUT,BASE||'(no base)');

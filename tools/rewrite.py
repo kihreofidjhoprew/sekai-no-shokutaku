@@ -87,7 +87,7 @@ elif cmd == "apply":
     BG = {x["id"]: x["bg"] for x in R}
     D = json.load(open("data.json", encoding="utf-8"))
     for d in D["D"]:
-        if d["id"] in BG: d["bg"] = BG[d["id"]]
+        if d["id"] in BG: d["bg"] = BG[d["id"]]; d["up"] = __import__("datetime").date.today().isoformat()
         for x in R:
             if x["id"] == d["id"]:
                 for k in ("st", "sd", "x"):
