@@ -1,577 +1,1140 @@
 {
- "cv3-0": {
-  "q": "Cape Verdean cuisine",
+ "goz-0": {
+  "q": "Gozinaki",
   "c": [
    {
-    "f": "Restaurante_São_Cristovão,_Cape_Verdean_cuisine_in_Lisbon.jpg",
-    "w": 4032,
-    "h": 2268,
-    "lic": "CC BY-SA 4.0",
-    "art": "Lajmmoore",
-    "desc": "Restaurante São Cristovão"
-   },
-   {
-    "f": "Pilon.jpg",
-    "w": 1632,
-    "h": 1232,
-    "lic": "CC BY-SA 2.0",
-    "art": "DuncanCV",
-    "desc": "Cape verdean women using a pilon (local name).IM000508"
-   },
-   {
-    "f": "Cap-Vert-Haricots_secs.jpg",
-    "w": 1589,
-    "h": 1589,
-    "lic": "CC BY-SA 3.0",
-    "art": "Ji-Elle",
-    "desc": "Haricots secs du Cap-Vert"
-   },
-   {
-    "f": "Качупа_-_традиционално_јадење_од_Зеленортски_острови.jpg",
-    "w": 3468,
-    "h": 4624,
-    "lic": "CC BY-SA 4.0",
-    "art": "TravelerMK",
-    "desc": "Cachupa - a dish of corn, beans, blood sausage and egg"
-   },
-   {
-    "f": "Meal_at_hotel_restaurant.jpg",
-    "w": 1536,
-    "h": 2048,
-    "lic": "CC BY-SA 2.0",
-    "art": "einalem",
-    "desc": "Refeição num restaurante cabo-verdiano composta de mandioca frita, atum, dourado (peixe) e arroz com feijão."
-   },
-   {
-    "f": "Bafa_de_polvo.jpg",
-    "w": 2048,
-    "h": 1536,
+    "f": "Gozinaki_with_walnuts.jpg",
+    "w": 1286,
+    "h": 965,
     "lic": "CC BY 3.0",
-    "art": "Adriao",
-    "desc": "\"Bafa de polvo\", an octopus dish from Cape Verde."
+    "art": "Georgian Recipes at Georgia About",
+    "desc": "Gozinaki, traditional Georgian walnut brittle"
    },
    {
-    "f": "São_Filipe-Plat_de_poulet.jpg",
-    "w": 3648,
-    "h": 2736,
+    "f": "Gozinaki_with_hazelnuts.jpg",
+    "w": 1286,
+    "h": 965,
+    "lic": "CC BY 3.0",
+    "art": "Georgian Recipes at Georgia About",
+    "desc": "Гозинаки из фундука"
+   },
+   {
+    "f": "Gozinaki_from_Sunflower_seeds.JPG",
+    "w": 2925,
+    "h": 2688,
+    "lic": "CC0",
+    "art": "WildBoar",
+    "desc": "Gozinaki made from sunflower seeds"
+   },
+   {
+    "f": "Козинак_из_семян_подсолнечника.jpg",
+    "w": 1410,
+    "h": 1065,
     "lic": "CC BY-SA 3.0",
-    "art": "Ji-Elle",
-    "desc": "São Filipe (île de Fogo, Cap-Vert) : plat à base de poulet"
+    "art": "Sokolikmawwer0",
+    "desc": "Восточная сладость козинак, изготовленная из очищенных семян подсолнечника и карамелизированного сахара (или мёда). Два кусочка лежат на светлом фоне."
+   }
+  ]
+ },
+ "goz-1": {
+  "q": "Tbilisi",
+  "c": [
+   {
+    "f": "Tbilisi,_Old_Tbilisi,_Kura_River_2,_Georgia.jpg",
+    "w": 4912,
+    "h": 3264,
+    "lic": "CC BY 4.0",
+    "art": "Vyacheslav Argenberg",
+    "desc": "Tbilisi, Georgia."
    },
    {
-    "f": "São_Filipe-Plat_de_petits_pois.jpg",
-    "w": 3648,
-    "h": 2736,
+    "f": "20110421_Tbilisi_Georgia_Panoramic.jpg",
+    "w": 4000,
+    "h": 1889,
     "lic": "CC BY-SA 3.0",
-    "art": "Ji-Elle",
-    "desc": "São Filipe (île de Fogo, Cap-Vert) : Petits pois cuisinés"
+    "art": "User:Ggia",
+    "desc": "Panoramic view of Tbilisi, Georgia."
    },
    {
-    "f": "Piteu.jpg",
+    "f": "2014_Tbilisi,_Widoki_z_Twierdzy_Narikala_(36).jpg",
+    "w": 4300,
+    "h": 2865,
+    "lic": "CC BY-SA 4.0",
+    "art": "Marcin Konsek",
+    "desc": "The views from the Narikala fortress. Tbilisi, Georgia."
+   },
+   {
+    "f": "Vista_de_Tiflis,_Georgia,_2016-09-29,_DD_67-71_PAN.jpg",
+    "w": 16348,
+    "h": 3999,
+    "lic": "CC BY-SA 4.0",
+    "art": "Diego Delso",
+    "desc": "View of Tbilisi, Georgia"
+   },
+   {
+    "f": "Kura_River_in_the_central_part_of_Tbilisi,_2007-09-28.jpg",
+    "w": 4368,
+    "h": 2912,
+    "lic": "CC BY 2.5",
+    "art": "EvgenyGenkin",
+    "desc": "Kura (Mtkvari) River in Tbilisi, the capital of Georgia; photo taken from Narikala fortress hill, looking upstream the river. Notable objects: Metekhi cliff on "
+   },
+   {
+    "f": "2014_Tbilisi,_Widoki_z_Twierdzy_Narikala_(23).jpg",
+    "w": 4534,
+    "h": 3023,
+    "lic": "CC BY-SA 4.0",
+    "art": "Marcin Konsek",
+    "desc": "The views from the Narikala fortress. Tbilisi, Georgia."
+   },
+   {
+    "f": "2014_Tbilisi,_Wieża_zegarowa_(01).jpg",
+    "w": 2818,
+    "h": 4679,
+    "lic": "CC BY-SA 4.0",
+    "art": "Marcin Konsek",
+    "desc": "Clock tower. Tbilisi, Georgia."
+   },
+   {
+    "f": "2014_Tbilisi,_Górna_stacja_kolejki_linowej_i_twierdza_Narikala.jpg",
     "w": 4752,
     "h": 3168,
     "lic": "CC BY-SA 4.0",
-    "art": "Kriolog",
-    "desc": "This is an image of \"African people at work\" from"
+    "art": "Marcin Konsek",
+    "desc": "Aerial Tramway Upper Station and Narikala fortress. Tbilisi, Georgia."
    },
    {
-    "f": "Pilão_&_moinho.jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "Public domain",
-    "art": "Xandu",
-    "desc": "Ponder and mill, at the Museu Etnográfico in Praia"
+    "f": "2013_-_banner_-_Georgia_-_The_Evening_Tbilisi.jpg",
+    "w": 7000,
+    "h": 1000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Moahim",
+    "desc": "Dusk view of Tbilisi from Sololaki Range"
    },
    {
-    "f": "2016-12-05_13-08-52_ILCE-6300_DSC03287_DxO_Redo_PL4_(50762102587).jpg",
-    "w": 6156,
-    "h": 3463,
-    "lic": "CC BY-SA 2.0",
-    "art": "Miguel Discart from Bruxelles, Belgique",
-    "desc": "Boa Vista - Cap-Vert Holiday Boa Vista - Cap-Vert Pourquoi Boa Vista? x Une mer cristalline et des plages d'un blanc eclatant dignes des Caraibes x L'ile des du"
+    "f": "2014_Tbilisi,_Pomnik_Akaki_Cereteli_i_Ilii_Czawczawadze.jpg",
+    "w": 2973,
+    "h": 4460,
+    "lic": "CC BY-SA 4.0",
+    "art": "Marcin Konsek",
+    "desc": "Monument to Akaki Tsereteli and Ilia Chavchavadze. Tbilisi, Georgia."
    },
    {
-    "f": "Cachupa_2.jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "Public domain",
-    "art": "Xandu",
-    "desc": "Cachupa"
+    "f": "Tbilisi_at_night,_Kura,_Georgia.jpg",
+    "w": 4912,
+    "h": 3264,
+    "lic": "CC BY 4.0",
+    "art": "Vyacheslav Argenberg",
+    "desc": "Tbilisi city centre at night. Holiday. Tbilisi at night, Georgia."
+   },
+   {
+    "f": "Tbilisi,_Old_Tbilisi_2,_Georgia.jpg",
+    "w": 4912,
+    "h": 3264,
+    "lic": "CC BY 4.0",
+    "art": "Vyacheslav Argenberg",
+    "desc": "Panoramic view of Old Tbilisi, Georgia."
    }
   ]
  },
- "cv3-1": {
-  "q": "Cape Verde food",
+ "goz-2": {
+  "q": "Georgian Christmas Alilo",
   "c": [
    {
-    "f": "Cabo_Verde_ESA395101.jpg",
-    "w": 4649,
-    "h": 4091,
-    "lic": "CC BY-SA 3.0 igo",
-    "art": "European Space Agency",
-    "desc": "For World Oceans Day, the Copernicus Sentinel-3A satellite takes us over the Atlantic Ocean and the Republic of Cabo Verde. Several of the small islands that ma"
+    "f": "Alilo,_opening_of_the_Inner_Kakhetian_Christmas_carol_transcribed_by_Ioseb_Ratili_(Tiflis,_1886).jpg",
+    "w": 2217,
+    "h": 867,
+    "lic": "Public domain",
+    "art": "Traditional Georgian melody and words. Transcribed for three voices by იოსებ რატ",
+    "desc": "Opening of Alilo (ალილო), a traditional Christmas carol from Inner Kakheti, Georgia. In this three-part setting the middle voice enters first, with the upper vo"
    },
    {
-    "f": "Cabo_Verde_ESA395101.tiff",
-    "w": 4649,
-    "h": 4091,
-    "lic": "CC BY-SA 3.0 igo",
-    "art": "European Space Agency",
-    "desc": "For World Oceans Day, the Copernicus Sentinel-3A satellite takes us over the Atlantic Ocean and the Republic of Cabo Verde. Several of the small islands that ma"
+    "f": "Alilo,_red_wrapper_of_Ioseb_Ratili’s_Kakhetian_carol_(Tiflis,_1886).jpg",
+    "w": 2217,
+    "h": 867,
+    "lic": "Public domain",
+    "art": "Uncredited cover design.",
+    "desc": "A hand-drawn mark and faint pencil marks are visible. The modern library watermark reads ეროვნული ბიბლიოთეკა."
    },
    {
-    "f": "Cabo_Verde_Fogo_CokeBooth.JPG",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY-SA 3.0",
-    "art": "TraceyR",
-    "desc": "A Cocoa-cola sales booth on the Cabo verde island of Fogo in 2004"
+    "f": "ალილოს_მსვლელობა_თბილისში,_7_იანვარი.jpg",
+    "w": 3552,
+    "h": 2724,
+    "lic": "CC BY-SA 4.0",
+    "art": "Lasha ge",
+    "desc": "This media has been taken in the country: Georgia"
+   }
+  ]
+ },
+ "goz-3": {
+  "q": "Walnuts Georgia",
+  "c": [
+   {
+    "f": "Walnut_Street_Macon_Georgia_USA_Benefit_Analyis_Sept_2021.jpg",
+    "w": 5184,
+    "h": 3888,
+    "lic": "CC BY-SA 4.0",
+    "art": "Infrogmation",
+    "desc": "Walnut Street Macon Georgia"
    },
    {
-    "f": "São_Filipe-Marchande_de_légumes.jpg",
-    "w": 2736,
-    "h": 3648,
-    "lic": "CC BY-SA 3.0",
-    "art": "Ji-Elle",
-    "desc": "Marché de São Filipe (île de Fogo, Cap-Vert) : légumes pour la cachupa"
+    "f": "Walnut_&_College_Streets,_Macon_Georgia_USA,_1_Sept_2021.jpg",
+    "w": 5184,
+    "h": 3888,
+    "lic": "CC BY-SA 4.0",
+    "art": "Infrogmation",
+    "desc": "Walnut &amp; College Streets, Macon Georgia USA, 1 Sept 2021"
    },
    {
-    "f": "São_Filipe-Légumes_pour_cachupa_(1).jpg",
-    "w": 2705,
-    "h": 2705,
-    "lic": "CC BY-SA 3.0",
-    "art": "Ji-Elle",
-    "desc": "Marché de São Filipe (île de Fogo, Cap-Vert) : légumes pour la cachupa"
+    "f": "Walnut_&_College_Streets,_Macon,_Georgia,_USA_1_September_2021.jpg",
+    "w": 5184,
+    "h": 3888,
+    "lic": "CC BY-SA 4.0",
+    "art": "Infrogmation",
+    "desc": "Walnut &amp; College Streets, Macon, Georgia, USA 1 September 2021"
    },
    {
-    "f": "Praia-Manioc.jpg",
-    "w": 3648,
-    "h": 2736,
-    "lic": "CC BY-SA 3.0",
-    "art": "Ji-Elle",
-    "desc": "Manioc au marché de Praia (Cap-Vert)"
+    "f": "Macon,_Georgia,_USA,_2021_-_Corner_Grocery_on_Walnut_Street_2.jpg",
+    "w": 5004,
+    "h": 3514,
+    "lic": "CC BY-SA 4.0",
+    "art": "Infrogmation",
+    "desc": "Macon, Georgia, USA. Corner Grocery on Walnut Street"
    },
    {
-    "f": "GroguePercebes.JPG",
-    "w": 1200,
+    "f": "Macon,_Georgia,_USA,_2021_-_Corner_Grocery_on_Walnut_Street_1.jpg",
+    "w": 5184,
+    "h": 3888,
+    "lic": "CC BY-SA 4.0",
+    "art": "Infrogmation",
+    "desc": "Macon, Georgia, USA. Corner Grocery on Walnut Street"
+   },
+   {
+    "f": "Macon,_Georgia,_USA,_2021_-_Walnut_and_Forest.jpg",
+    "w": 5184,
+    "h": 3112,
+    "lic": "CC BY-SA 4.0",
+    "art": "Infrogmation",
+    "desc": "Macon, Georgia, USA"
+   },
+   {
+    "f": "Walnut_&_Spring_Streets,_Macon,_Georgia,_USA,_3_September_2021_-_Cherio_Liquors_-_03.jpg",
+    "w": 5184,
+    "h": 3888,
+    "lic": "CC BY-SA 4.0",
+    "art": "Infrogmation",
+    "desc": "Walnut &amp; Spring Streets, Macon, Georgia, USA, 3 September 2021 - Cherio Liquors"
+   },
+   {
+    "f": "Walnut_&_Spring_Streets,_Macon,_Georgia,_USA,_3_September_2021_-_Cherio_Liquors_-_01.jpg",
+    "w": 4893,
+    "h": 3669,
+    "lic": "CC BY-SA 4.0",
+    "art": "Infrogmation",
+    "desc": "Walnut &amp; Spring Streets, Macon, Georgia, USA, 3 September 2021 - Cherio Liquors"
+   },
+   {
+    "f": "Walnut_&_Spring_Streets,_Macon,_Georgia,_USA,_3_September_2021_-_Cherio_Liquors_-_02.jpg",
+    "w": 5184,
+    "h": 3888,
+    "lic": "CC BY-SA 4.0",
+    "art": "Infrogmation",
+    "desc": "Walnut &amp; Spring Streets, Macon, Georgia, USA, 3 September 2021 - Cherio Liquors"
+   },
+   {
+    "f": "Walnut_&_Spring_Streets,_Macon,_Georgia,_USA,_3_September_2021_-_Three_Countries_Restaurant.jpg",
+    "w": 5184,
+    "h": 3888,
+    "lic": "CC BY-SA 4.0",
+    "art": "Infrogmation",
+    "desc": "Walnut &amp; Spring Streets, Macon, Georgia, USA, 3 September 2021 - 3 Countries restaurant"
+   },
+   {
+    "f": "Macon,_Georgia,_USA,_2021_-_Brick_building_at_branch_of_Third_and_Walnut.jpg",
+    "w": 5184,
+    "h": 3888,
+    "lic": "CC BY-SA 4.0",
+    "art": "Infrogmation",
+    "desc": "Macon, Georgia, USA. Brick building at branch of Third and Walnut"
+   },
+   {
+    "f": "Ajika_made_with_walnuts_and_red_peppers.jpg",
+    "w": 3216,
+    "h": 4288,
+    "lic": "CC BY 3.0",
+    "art": "Georgian Recipes at Georgia About",
+    "desc": "Аджика с грецкими орехами и красным перцем"
+   }
+  ]
+ },
+ "goz-4": {
+  "q": "Chichilaki",
+  "c": [
+   {
+    "f": "Chichilaki_Georgian_Christmas_tree.jpg",
+    "w": 2534,
+    "h": 3785,
+    "lic": "CC BY-SA 2.0",
+    "art": "Irma Laghadze",
+    "desc": "Georgian Christmas tree Chichilaki"
+   },
+   {
+    "f": "A_market_selling_chichilaki_-_a_traditional_Georgian_New_Year_tree.jpg",
+    "w": 3427,
+    "h": 2474,
+    "lic": "CC BY-SA 4.0",
+    "art": "Helen Owl",
+    "desc": "This media has been taken in the country: Georgia"
+   },
+   {
+    "f": "Chichilaki_-_traditional_Georgian_New_Year_tree.jpg",
+    "w": 2336,
+    "h": 3206,
+    "lic": "CC BY-SA 4.0",
+    "art": "Helen Owl",
+    "desc": "Chichilaki - traditional Georgian New Year tree"
+   },
+   {
+    "f": "Chichilaki_Georgian_Christmas_tree_2.jpg",
+    "w": 2127,
+    "h": 3588,
+    "lic": "CC BY-SA 2.0",
+    "art": "Irma Laghadze, edited by Deu",
+    "desc": "ჩიჩილაკი"
+   },
+   {
+    "f": "Chichilaki_at_Orbeliani_Palace.jpg",
+    "w": 6229,
+    "h": 4201,
+    "lic": "CC BY-SA 4.0",
+    "art": "Giorgi Abdaladze, official photographer of the Administration of the President o",
+    "desc": "Decorated chichilaki at the Orbeliani Palace"
+   },
+   {
+    "f": "Chichilaki_Illuminated.jpg",
+    "w": 4153,
+    "h": 6009,
+    "lic": "CC BY-SA 4.0",
+    "art": "Giorgi Abdaladze",
+    "desc": "Chichilaki tree lit up at the Orbeliani Palace"
+   },
+   {
+    "f": "Chichilaki_3.jpg",
+    "w": 2592,
+    "h": 1456,
+    "lic": "CC BY-SA 4.0",
+    "art": "MIKHEIL",
+    "desc": "Chichilaki"
+   },
+   {
+    "f": "Chichilaki_2.jpg",
+    "w": 2592,
+    "h": 1456,
+    "lic": "CC BY-SA 4.0",
+    "art": "MIKHEIL",
+    "desc": "Chichilaki"
+   },
+   {
+    "f": "Chichilaki_5.jpg",
+    "w": 2592,
+    "h": 1456,
+    "lic": "CC BY-SA 4.0",
+    "art": "MIKHEIL",
+    "desc": "Chichilaki"
+   },
+   {
+    "f": "Chichilaki_9.jpg",
+    "w": 3024,
+    "h": 5376,
+    "lic": "CC BY-SA 4.0",
+    "art": "MIKHEIL",
+    "desc": "Chichilakiქართული: ჩიჩილაკი"
+   },
+   {
+    "f": "Chichilaki_7.jpg",
+    "w": 3024,
+    "h": 5376,
+    "lic": "CC BY-SA 4.0",
+    "art": "MIKHEIL",
+    "desc": "Chichilakiქართული: ჩიჩილაკი"
+   },
+   {
+    "f": "Chichilaki_8.jpg",
+    "w": 5376,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "MIKHEIL",
+    "desc": "Chichilakiქართული: ჩიჩილაკი"
+   }
+  ]
+ },
+ "bib-0": {
+  "q": "Bibingka",
+  "c": [
+   {
+    "f": "03001jfPaltao_Pulilan_Roads_Cutcot_Bulacanfvf_06.JPG",
+    "w": 4608,
+    "h": 3456,
+    "lic": "Public domain",
+    "art": "Judgefloro",
+    "desc": "Barangay, Cutcot, beside Paltao and Longos, Pulilan, Bulacan, (upon Angat River along Plaridel, Bulacan along the Pulilan-Calumpit Road connected by New Plaride"
+   },
+   {
+    "f": "03001jfPaltao_Pulilan_Roads_Cutcot_Bulacanfvf_07.JPG",
+    "w": 4608,
+    "h": 3456,
+    "lic": "Public domain",
+    "art": "Judgefloro",
+    "desc": "Barangay, Cutcot, beside Paltao and Longos, Pulilan, Bulacan, (upon Angat River along Plaridel, Bulacan along the Pulilan-Calumpit Road connected by New Plaride"
+   },
+   {
+    "f": "03001jfPaltao_Pulilan_Roads_Cutcot_Bulacanfvf_08.JPG",
+    "w": 4608,
+    "h": 3456,
+    "lic": "Public domain",
+    "art": "Judgefloro",
+    "desc": "Barangay, Cutcot, beside Paltao and Longos, Pulilan, Bulacan, (upon Angat River along Plaridel, Bulacan along the Pulilan-Calumpit Road connected by New Plaride"
+   },
+   {
+    "f": "09323jfCuyapo_Districts_One_Seven_Cuisine_Halls_Nueva_Ecijafvf_27.JPG",
+    "w": 4608,
+    "h": 3456,
+    "lic": "Public domain",
+    "art": "Judgefloro",
+    "desc": "Cuyapo, Nueva Town Hall in Town Proper, including its Municipal Trial Court, Veterans Monument, Library, Senator Benigno S. Aquino, Jr. Freedom and Rizal Parks,"
+   },
+   {
+    "f": "04640jfSan_Juan_City_Aquinas_School_Puto_Kabayanan_Tibagan_Streetsfvf_08.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "Public domain",
+    "art": "Judgefloro",
+    "desc": "Bibingka and Kue putu or puto bumbong List of universities and colleges in Metro Manila Aquinas School 1965 Coordinates 14°35′52″N 121°1′50″E Santuario del Sant"
+   },
+   {
+    "f": "04640jfSan_Juan_City_Aquinas_School_Puto_Kabayanan_Tibagan_Streetsfvf_09.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "Public domain",
+    "art": "Judgefloro",
+    "desc": "Bibingka and Kue putu or puto bumbong List of universities and colleges in Metro Manila Aquinas School 1965 Coordinates 14°35′52″N 121°1′50″E Santuario del Sant"
+   },
+   {
+    "f": "04640jfSan_Juan_City_Aquinas_School_Puto_Kabayanan_Tibagan_Streetsfvf_07.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "Public domain",
+    "art": "Judgefloro",
+    "desc": "Bibingka and Kue putu or puto bumbong List of universities and colleges in Metro Manila Aquinas School 1965 Coordinates 14°35′52″N 121°1′50″E Santuario del Sant"
+   },
+   {
+    "f": "04640jfSan_Juan_City_Aquinas_School_Puto_Kabayanan_Tibagan_Streetsfvf_12.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "Public domain",
+    "art": "Judgefloro",
+    "desc": "Bibingka and Kue putu or puto bumbong List of universities and colleges in Metro Manila Aquinas School 1965 Coordinates 14°35′52″N 121°1′50″E Santuario del Sant"
+   },
+   {
+    "f": "04640jfSan_Juan_City_Aquinas_School_Puto_Kabayanan_Tibagan_Streetsfvf_16.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "Public domain",
+    "art": "Judgefloro",
+    "desc": "Bibingka and Kue putu or puto bumbong List of universities and colleges in Metro Manila Aquinas School 1965 Coordinates 14°35′52″N 121°1′50″E Santuario del Sant"
+   },
+   {
+    "f": "09343jfSan_Juan_City_Aquinas_School_Bibingka_Puto_Kabayanan_Tibagan_Streetsfvf_16.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "Public domain",
+    "art": "Judgefloro",
+    "desc": "Bibingka and Kue putu or puto bumbong List of universities and colleges in Metro Manila Aquinas School 1965 Coordinates 14°35′52″N 121°1′50″E Santuario del Sant"
+   },
+   {
+    "f": "09343jfSan_Juan_City_Aquinas_School_Bibingka_Puto_Kabayanan_Tibagan_Streetsfvf_20.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "Public domain",
+    "art": "Judgefloro",
+    "desc": "Bibingka and Kue putu or puto bumbong List of universities and colleges in Metro Manila Aquinas School 1965 Coordinates 14°35′52″N 121°1′50″E Santuario del Sant"
+   },
+   {
+    "f": "09343jfSan_Juan_City_Aquinas_School_Bibingka_Puto_Kabayanan_Tibagan_Streetsfvf_19.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "Public domain",
+    "art": "Judgefloro",
+    "desc": "Bibingka and Kue putu or puto bumbong List of universities and colleges in Metro Manila Aquinas School 1965 Coordinates 14°35′52″N 121°1′50″E Santuario del Sant"
+   }
+  ]
+ },
+ "bib-1": {
+  "q": "Simbang Gabi",
+  "c": [
+   {
+    "f": "Simbang_Gabi_Baclaran_Church_Dec_16_2018.jpg",
+    "w": 1400,
+    "h": 1000,
+    "lic": "Public domain",
+    "art": "Avito C. Dalan for the Philippine News Agency",
+    "desc": "Catholic faithfuls troop to the Baclaran Church in Parañaque dawn Sunday (Dec. 16, 2018) for Simbang Gabi, a Filipino Christmas tradition. Simbang Gabi is a ser"
+   },
+   {
+    "f": "Devotees_flock_to_attend_the_\"Simbang_Gabi\"_at_the_St._Joseph_Parish_Church,_Las_Piñas_City_on_December_17,_2017_(049A1256).jpg",
+    "w": 2400,
     "h": 1600,
     "lic": "Public domain",
-    "art": "CorreiaPM",
-    "desc": "Grogue com percebes, ilha de Santiago, Cabo Verde"
+    "art": "Government of the Philippines",
+    "desc": "Devotees flock to attend the “Simbang Gabi” or dawn mass at the St Joseph Parish Church, Las Piñas City on Dec. 17, 2017. The dawn mass is a religious tradition"
    },
    {
-    "f": "Cap-Vert-Pois_secs.jpg",
-    "w": 1563,
-    "h": 1563,
-    "lic": "CC BY-SA 3.0",
-    "art": "Ji-Elle",
-    "desc": "Pois secs du Cap-Vert"
-   },
-   {
-    "f": "Moreia_ku_Garopa_(big_red)_ku_dos_Rainha_(burried).jpg",
-    "w": 1632,
-    "h": 1232,
-    "lic": "CC BY-SA 2.0",
-    "art": "DuncanCV",
-    "desc": "\"Moreia\" (Moray), \"Garopa\" (Grouper -- Serranus atricauda) and \"Rainha\", fished in Cape Verde.More ku Garopa (big red) ku dos Rainha (burried)"
-   },
-   {
-    "f": "Cap-Vert-Haricots_secs.jpg",
-    "w": 1589,
-    "h": 1589,
-    "lic": "CC BY-SA 3.0",
-    "art": "Ji-Elle",
-    "desc": "Haricots secs du Cap-Vert"
-   },
-   {
-    "f": "Rainha.jpg",
-    "w": 1632,
-    "h": 1232,
-    "lic": "CC BY-SA 2.0",
-    "art": "DuncanCV",
-    "desc": "\"Rainha\" (local name) fiched in Cape VerdeRainha"
-   },
-   {
-    "f": "Bafa_de_polvo.jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY 3.0",
-    "art": "Adriao",
-    "desc": "\"Bafa de polvo\", an octopus dish from Cape Verde."
-   }
-  ]
- },
- "cv3-2": {
-  "q": "Pastéis",
-  "c": []
- },
- "cv3-3": {
-  "q": "Queijo de cabra",
-  "c": [
-   {
-    "f": "Queijo_de_cabra_transmontano.jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY 3.0",
-    "art": "Adriao",
-    "desc": "Queijo de cabra transmontano, a portuguese cheese."
-   },
-   {
-    "f": "Queijo_de_cabra_curado.jpg",
-    "w": 1280,
-    "h": 960,
+    "f": "Simbang_Gabi_-_San_Agustin_Church.jpg",
+    "w": 3600,
+    "h": 2400,
     "lic": "CC BY-SA 4.0",
-    "art": "Thomon",
-    "desc": "Fromage de chèvre affiné du Portugal au salon de l'agriculture 2022."
+    "art": "Richmond Chi",
+    "desc": "Simbang Gabi is a devotional, nine-day series of Masses attended by Filipinos in anticipation of Christmas."
    },
    {
-    "f": "Queijos_portugueses.jpg",
+    "f": "Simbang_Gabi_at_Las_Piñas_Church_in_December_2024_05.jpg",
+    "w": 4819,
+    "h": 3212,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sean Ronquillo (Ubediplomacy)",
+    "desc": "Scene at an anticipated Simbang Gabi Mass or Misa de Aguinaldo at the Saint Joseph Parish, commonly known as the Las Piñas Church in Metro Manila, Philippines."
+   },
+   {
+    "f": "Simbang_Gabi_at_Las_Piñas_Church_in_December_2024_03.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sean Ronquillo (Ubediplomacy)",
+    "desc": "Scene at an anticipated Simbang Gabi Mass or Misa de Aguinaldo at the Saint Joseph Parish, commonly known as the Las Piñas Church in Metro Manila, Philippines."
+   },
+   {
+    "f": "Simbang_Gabi_at_Las_Piñas_Church_in_December_2024_01.jpg",
+    "w": 5028,
+    "h": 3352,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sean Ronquillo (Ubediplomacy)",
+    "desc": "Scene at an anticipated Simbang Gabi Mass or Misa de Aguinaldo at the Saint Joseph Parish, commonly known as the Las Piñas Church in Metro Manila, Philippines."
+   },
+   {
+    "f": "Simbang_Gabi_at_Las_Piñas_Church_in_December_2024_02.jpg",
+    "w": 4048,
+    "h": 3036,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sean Ronquillo (Ubediplomacy)",
+    "desc": "Scene at an anticipated Simbang Gabi Mass or Misa de Aguinaldo at the Saint Joseph Parish, commonly known as the Las Piñas Church in Metro Manila, Philippines."
+   },
+   {
+    "f": "Simbang_Gabi_at_Las_Piñas_Church_in_December_2024_04.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sean Ronquillo (Ubediplomacy)",
+    "desc": "Scene at an anticipated Simbang Gabi Mass or Misa de Aguinaldo at the Saint Joseph Parish, commonly known as the Las Piñas Church in Metro Manila, Philippines."
+   },
+   {
+    "f": "Manila_Cathedral_Simbang_Gabi_2024-12-20.jpg",
     "w": 4000,
     "h": 3000,
     "lic": "CC BY-SA 4.0",
-    "art": "Hipersyl",
-    "desc": "Mesa de queijos com Queijo Serra da Estrela DOP, Queijo de ovelha e cabra curado e Queijo de ovelha."
+    "art": "LMP 2001",
+    "desc": "Simbang Gabi at the Manila Cathedral; main facade adorned with Christmas lights."
    },
    {
-    "f": "Young_lettuce_salad_-_2021-11-20_-_Sarah_Stierch.jpg",
-    "w": 3887,
-    "h": 2888,
-    "lic": "CC BY 4.0",
-    "art": "Missvain",
-    "desc": "Young lettuces with goat cheese and fennel at Taub Family Outpost, Sonoma, California."
-   },
-   {
-    "f": "Beet_and_plum_salad.jpg",
-    "w": 4080,
-    "h": 3072,
+    "f": "Manila_Cathedral_(Simbang_Gabi)_(004)_2023-12-20.jpg",
+    "w": 4000,
+    "h": 3000,
     "lic": "CC BY-SA 4.0",
-    "art": "Sdkb",
-    "desc": "Beet and plum salad with herbed goat cheese at Little Wolf, a restaurant in Edmonton, Alberta, Canada."
+    "art": "LMP 2001",
+    "desc": "Manila Cathedral, 20 December 2023Wednesday of the Third Week of Advent (Simbang Gabi) Central nave taken just before the pre-dawn Christmas Novena Mass."
    },
    {
-    "f": "Fromage_fermier,_lait_cru_de_chèvre_-_CHEVRERIE_SAINT_COSME_SCEA_2025-03-22.jpg",
-    "w": 6144,
-    "h": 8160,
-    "lic": "CC0",
-    "art": "Andy Li",
-    "desc": "Bought from La Fromagerie des Halles, Rouen."
-   },
-   {
-    "f": "Salad_and_hummus_-_2021-11-20_-_Sarah_Stierch.jpg",
-    "w": 3838,
-    "h": 2316,
-    "lic": "CC BY 4.0",
-    "art": "Missvain",
-    "desc": "Young lettuce salad with goat cheese and fennel and black bean hummus at Taub Family Outpost, Sonoma, California."
-   },
-   {
-    "f": "Pyramide_cendrée_01.png",
-    "w": 5992,
-    "h": 3978,
+    "f": "Manila_Cathedral_(Simbang_Gabi)_(005)_2023-12-20.jpg",
+    "w": 4000,
+    "h": 3000,
     "lic": "CC BY-SA 4.0",
-    "art": "Labdom",
-    "desc": "Pyramide cendrée, fromage de chèvre originaire du Berry (France)."
+    "art": "LMP 2001",
+    "desc": "Manila Cathedral, 20 December 2023Wednesday of the Third Week of Advent (Simbang Gabi) Central nave taken just before the pre-dawn Christmas Novena Mass."
    },
    {
-    "f": "Formaggio_al_mercato_comunale_di_Lamezia_Terme_(CZ)_-_Italy_-_17.10.2026_-_06.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC0",
-    "art": "Dispe",
-    "desc": "Formaggio al mercato comunale di Lamezia Terme (CZ), in Italia il 17 ottobre 2026. Foto scattata il 17 ottobre 2026."
-   },
-   {
-    "f": "Chevretons_secs_marché_de_Costaros_(43).jpg",
-    "w": 4983,
-    "h": 3800,
-    "lic": "CC BY-SA 4.0",
-    "art": "Briqueloup",
-    "desc": "Fromages secs de chèvre, vendus sur le marché de Costaros (Haute-Loire)"
-   },
-   {
-    "f": "Séchon_de_chèvre.jpg",
-    "w": 3000,
-    "h": 4000,
-    "lic": "CC BY 4.0",
-    "art": "Exilexi",
-    "desc": "fromage"
-   },
-   {
-    "f": "Mercato_comunale_di_Lamezia_Terme_(CZ)_-_Italy_-_17.10.2026_-_08.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC0",
-    "art": "Dispe",
-    "desc": "Formaggio al mercato comunale di Lamezia Terme (CZ), in Italia il 17 ottobre 2026. Foto scattata il 17 ottobre 2026."
-   }
-  ]
- },
- "cv3-4": {
-  "q": "Canja de galinha",
-  "c": [
-   {
-    "f": "Canja_de_galinha.jpg",
-    "w": 640,
-    "h": 640,
-    "lic": "CC BY-SA 2.0",
-    "art": "Sebástian Freire from Rio de Janeiro, Brasil",
-    "desc": "Alguém aceita uma canja de galinha? #canjadegalinha #vaigordinho #viena"
-   },
-   {
-    "f": "Portuguese_Canja_de_galinha.jpeg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "ZhengZhou",
-    "desc": "Canja de galinha, the portuguese chicken broth"
-   },
-   {
-    "f": "Restaurante_Casa_Arménio_-_Tentúgal_-_Portugal_(4337809153).jpg",
-    "w": 5184,
-    "h": 3888,
-    "lic": "CC BY-SA 2.0",
-    "art": "Vitor Oliveira from Torres Vedras, PORTUGAL",
-    "desc": "Restaurante de aldeia, muito simples e familiar com uma óptima cozinha caseira. Especialidades: Sopas: Canja de galinha; Sopa da aldeia; Sopa de hortos. Peixe. "
-   }
-  ]
- },
- "cv3-5": {
-  "q": "Lapas",
-  "c": [
-   {
-    "f": "Agrup_1272.JPG",
-    "w": 1561,
-    "h": 1435,
-    "lic": "Public domain",
-    "art": "Paulo Valido",
-    "desc": "1272 Scouts Grup of Lapa - Torres Novas"
-   },
-   {
-    "f": "Happiness_amidst_war.jpg",
+    "f": "Ibaan_Simbang_Gabi_2022-12-18.jpg",
     "w": 3264,
     "h": 2448,
     "lic": "CC BY-SA 4.0",
-    "art": "Onyinyeee",
-    "desc": "Representation of happiness and calm"
-   },
-   {
-    "f": "Lapas_-_Portugal_(3922648483).jpg",
-    "w": 1536,
-    "h": 2048,
-    "lic": "CC BY-SA 2.0",
-    "art": "Vitor Oliveira from Torres Vedras, PORTUGAL",
-    "desc": "&lt;a href=\"http://loc.alize.us/#/flickr:3922648483\" rel=\"nofollow\"&gt;See where this picture was taken.&lt;/a&gt; &lt;a href=\"https://www.flickr.com/groups/geo"
-   },
-   {
-    "f": "Portugal_2024_(53754621721).jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY 2.0",
-    "art": "tjabeljan",
-    "desc": "Collection At Random"
-   },
-   {
-    "f": "Portugal_2024_(53754944894).jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY 2.0",
-    "art": "tjabeljan",
-    "desc": "Collection At Random"
-   },
-   {
-    "f": "Museum_LP_Anak_Wanita_Tangerang.jpg",
-    "w": 1152,
-    "h": 768,
-    "lic": "CC BY-SA 4.0",
-    "art": "Arif Permana Putra",
-    "desc": "Bangunan musium di kawasan LP Anak Wanita Tangerang."
-   },
-   {
-    "f": "Aerial_view_of_Cibinong_Class_IIA_Prison.jpg",
-    "w": 1280,
-    "h": 720,
-    "lic": "CC BY 4.0",
-    "art": "Humas Lapas Kelas IIA Cibinong",
-    "desc": "Aerial view of the Cibinong Class IIA Prison complex in Bogor Regency, West Java, Indonesia. Screenshot from official video by Humas Lapas Cibinong."
+    "art": "LMP 2001",
+    "desc": "Simbang Gabi Mass at the Archdiocesan Shrine and Parish of St. James the Greater in Ibaan, Batangas, on 18 December 2023, the fourth Sunday of Advent."
    }
   ]
  },
- "cv3-6": {
-  "q": "Cuscuz",
+ "bib-2": {
+  "q": "Parol lantern",
   "c": [
    {
-    "f": "Moroccan_cuscus,_from_Casablanca,_September_2018.jpg",
-    "w": 1080,
-    "h": 1191,
-    "lic": "CC BY-SA 4.0",
-    "art": "Lmmima",
-    "desc": "An overhead view of a communal platter of homemade Moroccan cuscus (كسكس), with chunks of squash (a species similar to kabocha cultivated in Morocco), zucchini "
-   },
-   {
-    "f": "مسفوف_تونسي_بالرمان_والزبيب.jpg",
-    "w": 3040,
-    "h": 3000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Habib M'henni",
-    "desc": "This is an image of food from"
-   },
-   {
-    "f": "CuscuzPaulista.jpg",
-    "w": 2220,
-    "h": 2252,
-    "lic": "CC BY 4.0",
-    "art": "Agronopolos",
-    "desc": "Exemplo de Cuscuz Paulista BEM FEITO"
-   },
-   {
-    "f": "Cuscuz_paulista.jpg",
-    "w": 1280,
-    "h": 960,
-    "lic": "CC BY 3.0",
-    "art": "Everton137",
-    "desc": "Cuscuz paulista de vegetais."
-   },
-   {
-    "f": "02021_0652_(1)_Kuskus_with_baked_salmon_and_vegetable.jpg",
-    "w": 4928,
-    "h": 3264,
-    "lic": "CC BY-SA 4.0",
-    "art": "Silar",
-    "desc": "Kuskus with baked salmon and vegetable"
-   },
-   {
-    "f": "Cuscuz_paulista_2.jpg",
-    "w": 1280,
-    "h": 960,
-    "lic": "CC BY 3.0",
-    "art": "Everton137",
-    "desc": "Cuscuz paulista de vegetais."
-   },
-   {
-    "f": "Negresse_petrissant_la_galette_dans_la_guessaa_nd_phot_58a_1906_black_and_white_post_card.jpg",
-    "w": 2896,
-    "h": 1872,
+    "f": "Parol_lanterns_in_Consunji_Street,_San_Fernando_Pampanga_(26_December_1904,_Luther_Parker_Collection,_National_Library_of_the_Philippines)_01.jpg",
+    "w": 590,
+    "h": 642,
     "lic": "Public domain",
-    "art": "",
-    "desc": "Black and white post card - woman stirring couscous in a clay plate in Algeria"
+    "art": "Luther Parker (1872-1948)",
+    "desc": "Parol lanterns in Consunji Street, San Fernando Pampanga (26 December 1904, Luther Parker Collection, National Library of the Philippines)"
    },
    {
-    "f": "Cuscuz_2.jpg",
-    "w": 3072,
-    "h": 2304,
-    "lic": "Public domain",
-    "art": "Xandu",
-    "desc": "Cape Verdean cuscuz."
-   },
-   {
-    "f": "Couscous_osbanes_de_sardines.jpg",
-    "w": 1787,
-    "h": 1515,
-    "lic": "CC0",
-    "art": "DrRachT",
-    "desc": "Couscous with sardines' osbane: these osbane are made up of two sardines tied together aournd a spicy filling consisting mainly of chard leaves, parsley, white "
-   },
-   {
-    "f": "Cuscuz_nordestino.jpg",
-    "w": 2992,
-    "h": 2992,
+    "f": "Parol_Maker.jpg",
+    "w": 3600,
+    "h": 2400,
     "lic": "CC BY-SA 4.0",
-    "art": "André Koehne",
-    "desc": "Bolo de cuscuz de milho com a cuscuzeira."
+    "art": "Richmond Chi",
+    "desc": "A Parol (Christmas Lantern) maker in the Philippines preparing his stocks for the coming Christmas season."
    },
    {
-    "f": "Cuscuz_1.jpg",
-    "w": 3072,
-    "h": 2304,
-    "lic": "Public domain",
-    "art": "Xandu",
-    "desc": "Cape Verdean cuscuz."
-   },
-   {
-    "f": "Cuscuz_caipira_de_queijo_e_calabresa.png",
-    "w": 1318,
-    "h": 768,
+    "f": "Trio_of_traditional_parols.jpg",
+    "w": 1704,
+    "h": 2272,
     "lic": "CC BY-SA 4.0",
-    "art": "Agent010",
-    "desc": "Cuscuz caipira de queijo e calabresa, no Vale do Paraíba"
+    "art": "Eugene Alvin Villar (seav)",
+    "desc": "A trio of lighted traditional-style parols."
+   },
+   {
+    "f": "Electronic_parol_covered_with_colored_plastic.jpg",
+    "w": 2272,
+    "h": 1704,
+    "lic": "CC BY-SA 4.0",
+    "art": "Eugene Alvin Villar (seav)",
+    "desc": "Picture of an electronic parol covered with colored plastic."
+   },
+   {
+    "f": "Simple_capiz_parol.jpg",
+    "w": 2272,
+    "h": 1704,
+    "lic": "CC BY-SA 4.0",
+    "art": "Eugene Alvin Villar (seav)",
+    "desc": "A simple parol made with capiz shells."
+   },
+   {
+    "f": "Electric_Parol.png",
+    "w": 1569,
+    "h": 1235,
+    "lic": "CC BY 2.0",
+    "art": "bingbing",
+    "desc": "Christmas spirit in the Philippines comes early. As soon as the \"ber\" months start (September to December), Christmas songs fill the air. And for a place known "
+   },
+   {
+    "f": "Parol.JPG",
+    "w": 2212,
+    "h": 1474,
+    "lic": "CC BY-SA 4.0",
+    "art": "Elmer nev valenzuela",
+    "desc": "A traditional lantern hangs on the entrance of University of Northeastern Philippines here in Iriga City."
+   },
+   {
+    "f": "Christmas_lanterns.jpg",
+    "w": 4640,
+    "h": 3472,
+    "lic": "CC BY-SA 4.0",
+    "art": "Lady01v",
+    "desc": "Christmas lanterns or parol as they call it in the Philippines"
+   },
+   {
+    "f": "Homemade_Filipino_Parol_lit_at_night.jpg",
+    "w": 4160,
+    "h": 3120,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ggferkinez",
+    "desc": "A Philippine Christmas lantern (known as a parol) with Christmas lights at night."
+   },
+   {
+    "f": "Pakil_Old_Municipal_Hall,_Laguna,_Nov_2026_(1).jpg",
+    "w": 3524,
+    "h": 2654,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ralff Nestor Nacor",
+    "desc": "Pakil Old Municipal Hall, Laguna, Nov 2026 (1)"
+   },
+   {
+    "f": "PRRD_signs_2018_budget,_TRAIN_(34794).jpg",
+    "w": 1334,
+    "h": 890,
+    "lic": "Public domain",
+    "art": "Albert Alcain/Presidential Photo",
+    "desc": "President Rodrigo Roa Duterte is flanked by lawmakers as he leads the Ceremonial Signing of the 2018 General Appropriations Act (GAA) and Tax Reform Acceleratio"
+   },
+   {
+    "f": "Pakil_Old_Municipal_Hall,_Laguna,_Nov_2026_(2).jpg",
+    "w": 3808,
+    "h": 2867,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ralff Nestor Nacor",
+    "desc": "Pakil Old Municipal Hall, Laguna, Nov 2026 (2)"
    }
   ]
  },
- "cv3-7": {
-  "q": "Doce de papaia",
-  "c": []
- },
- "cv3-8": {
-  "q": "Fishermen Cape Verde",
+ "bib-3": {
+  "q": "Puto bumbong",
   "c": [
    {
-    "f": "Fogo_Island,_Cape_Verde_Republic_(ASTER).jpg",
-    "w": 1154,
-    "h": 796,
-    "lic": "Public domain",
-    "art": "NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team",
-    "desc": "Cape Verde Republic comprises the Cape Verde Islands in the Atlantic Ocean, due west of the westernmost point of Africa, Cape Verde. The archipelago consists of"
-   },
-   {
-    "f": "Fishermen_in_Cabo_Verde.jpg",
-    "w": 4478,
-    "h": 3358,
+    "f": "Puto_Bumbong_outside_Our_Lady_of_the_Abandoned_Sta_Ana-2.jpg",
+    "w": 1524,
+    "h": 1524,
     "lic": "CC BY-SA 4.0",
-    "art": "Pierre.cochat",
-    "desc": "Back from a hard fishing day"
+    "art": "Churihan",
+    "desc": "Puto Bumbong outside Our Lady of the Abandoned Sta Ana-2"
    },
    {
-    "f": "Pecheurs_tarrafal.jpg",
-    "w": 936,
-    "h": 768,
-    "lic": "CC BY 2.0",
-    "art": "Fanny Schertzer",
-    "desc": "Ψαράδες στο Πράσινο Ακρωτήριο"
-   },
-   {
-    "f": "Tarrafal_-_Hafenbucht_mit_Fischerbooten_06.JPG",
-    "w": 3757,
-    "h": 1972,
-    "lic": "CC BY-SA 3.0",
-    "art": "Franzfoto",
-    "desc": "Tarrafal - Hafenbucht mit Fischerbooten06"
-   },
-   {
-    "f": "The_tranquility_on_Island_of_May.jpg",
-    "w": 6000,
+    "f": "Puto_Bumbong.jpg",
+    "w": 3000,
     "h": 4000,
     "lic": "CC BY-SA 4.0",
-    "art": "Bmveiga",
-    "desc": "This is an image with the theme \"Africa on the Move or Transport\" from: Cape Verde"
+    "art": "Maffeth.opiana",
+    "desc": "Puto Bumbong"
    },
    {
-    "f": "Pescadores,_Tarrafal.jpg",
-    "w": 4320,
-    "h": 2432,
+    "f": "Puto_bumbong.jpg",
+    "w": 2304,
+    "h": 3456,
+    "lic": "CC BY 3.0",
+    "art": "ChildofMidnight at en.wikipedia",
+    "desc": "Puto bumbong at a Los Angeles, California market in 2009."
+   },
+   {
+    "f": "Bibingka_and_Puto_bumbong_making_Philippines_02.jpg",
+    "w": 5184,
+    "h": 3888,
     "lic": "CC BY-SA 4.0",
-    "art": "Joaquim Cascalho",
-    "desc": "This is an image of \"African people at work\" from"
+    "art": "RamaGaspar",
+    "desc": "Bibingka and Puto bumbong making in the Philippines"
    },
    {
-    "f": "Beach_at_Tarrafal_(22710093263).jpg",
-    "w": 1024,
-    "h": 768,
-    "lic": "CC BY 2.0",
-    "art": "David Stanley from Nanaimo, Canada",
-    "desc": "Fishermen and holiday makers share the beach at Tarrafal at the north end of Santiago Island, Cape Verde."
+    "f": "Bibingka_and_Puto_bumbong_making_Philippines_03.jpg",
+    "w": 3888,
+    "h": 5184,
+    "lic": "CC BY-SA 4.0",
+    "art": "RamaGaspar",
+    "desc": "Bibingka and Puto bumbong making in the Philippines"
+   },
+   {
+    "f": "1048Bibingka_Puto_bumbong_making_Philippines_30.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC0",
+    "art": "Judgefloro",
+    "desc": "Bibingka and Puto bumbong making in Barangay Pagala 14°58'11\"N 120°53'41\"E from Poblacion 14°57'17\"N 120°54'2\"E Baliuag, Bulacan, Bulacan province (Note: Judge "
+   },
+   {
+    "f": "1048Bibingka_Puto_bumbong_making_Philippines_29.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC0",
+    "art": "Judgefloro",
+    "desc": "Bibingka and Puto bumbong making in Barangay Pagala 14°58'11\"N 120°53'41\"E from Poblacion 14°57'17\"N 120°54'2\"E Baliuag, Bulacan, Bulacan province (Note: Judge "
+   },
+   {
+    "f": "1048Bibingka_Puto_bumbong_making_Philippines_33.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC0",
+    "art": "Judgefloro",
+    "desc": "Bibingka and Puto bumbong making in Barangay Pagala 14°58'11\"N 120°53'41\"E from Poblacion 14°57'17\"N 120°54'2\"E Baliuag, Bulacan, Bulacan province (Note: Judge "
+   },
+   {
+    "f": "Bibingka_and_Puto_bumbong_making_Philippines_06.jpg",
+    "w": 3888,
+    "h": 5184,
+    "lic": "CC BY-SA 4.0",
+    "art": "RamaGaspar",
+    "desc": "Bibingka and Puto bumbong making in the Philippines"
+   },
+   {
+    "f": "Bibingka_and_Puto_bumbong_making_Philippines_07.jpg",
+    "w": 5184,
+    "h": 3888,
+    "lic": "CC BY-SA 4.0",
+    "art": "RamaGaspar",
+    "desc": "Bibingka and Puto bumbong making in the Philippines"
+   },
+   {
+    "f": "1048Bibingka_Puto_bumbong_making_Philippines_28.jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC0",
+    "art": "Judgefloro",
+    "desc": "Bibingka and Puto bumbong making in Barangay Pagala 14°58'11\"N 120°53'41\"E from Poblacion 14°57'17\"N 120°54'2\"E Baliuag, Bulacan, Bulacan province (Note: Judge "
+   },
+   {
+    "f": "Bibingka_and_Puto_bumbong_making_Philippines_04.jpg",
+    "w": 5184,
+    "h": 3888,
+    "lic": "CC BY-SA 4.0",
+    "art": "RamaGaspar",
+    "desc": "Bibingka and Puto bumbong making in the Philippines"
    }
   ]
  },
- "cv3-9": {
-  "q": "Fish market Mindelo",
+ "bib-4": {
+  "q": "Banana leaf",
   "c": [
    {
-    "f": "Mercado_Peixe_(S_Vicente,_Cabo_Verde).JPG",
-    "w": 1024,
-    "h": 768,
+    "f": "Making_of_Banana_Leaf_Plates_which_Replace_Plastic_as_a_Climate_Solution.jpg",
+    "w": 2275,
+    "h": 1669,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sumita Roy Dutta",
+    "desc": "Making of Banana Leaf Plates which Replace Plastic as a Climate Solution"
+   },
+   {
+    "f": "Banana_leaf_in_a_botanical_garden.jpg",
+    "w": 2613,
+    "h": 3900,
+    "lic": "CC BY-SA 4.0",
+    "art": "Vít Baisa",
+    "desc": "Detail of a banana leaf in a botanical garden"
+   },
+   {
+    "f": "Banana_leaves.jpg",
+    "w": 1728,
+    "h": 2304,
+    "lic": "Public domain",
+    "art": "Carolina Vigna-Marú",
+    "desc": "Palm leafs"
+   },
+   {
+    "f": "Banana_leaf_football.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY 4.0",
+    "art": "ASally Ruth",
+    "desc": "This football is from Uganda and is made of dried banana leaves and dried banana fibre bound together."
+   },
+   {
+    "f": "Snail_on_a_banana_leaf_5.jpg",
+    "w": 1800,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "BayoCine",
+    "desc": "Snail on a banana leaf"
+   },
+   {
+    "f": "Snail_on_a_banana_leaf_6.jpg",
+    "w": 1800,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "BayoCine",
+    "desc": "Snail on a banana leaf"
+   },
+   {
+    "f": "Banana_leaf_wrapping_of_Suman_Balinghoy.jpg",
+    "w": 4896,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "Louiesemendez",
+    "desc": "Candy-like banana leaf wrapping of cassava suman or 'balinghoy' with bukayo filling."
+   },
+   {
+    "f": "Snail_on_a_banana_leaf.jpg",
+    "w": 1800,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "BayoCine",
+    "desc": "Snail on a banana leaf"
+   },
+   {
+    "f": "Leaf_of_a_banana_tree.jpg",
+    "w": 3096,
+    "h": 5504,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pkraemer",
+    "desc": "Leaf of a banana tree at the maison de la banane, Guadeloupe"
+   },
+   {
+    "f": "Banana-leaf-1.JPG",
+    "w": 1047,
+    "h": 1420,
+    "lic": "CC BY-SA 2.5",
+    "art": "Ted Garvin",
+    "desc": "We have banana trees. Originally, we had one from a trip to Deland, Florida. Happier, more innocent times."
+   },
+   {
+    "f": "Banana_tree_to_long_leaf_green_colour.jpg",
+    "w": 1200,
+    "h": 1600,
+    "lic": "CC BY-SA 4.0",
+    "art": "கமல்நாத் .பெ",
+    "desc": "Banana leaf for green colour long leaf"
+   },
+   {
+    "f": "Banana_leaf_close_up.jpg",
+    "w": 3472,
+    "h": 2604,
     "lic": "CC BY-SA 3.0",
-    "art": "Manuel de Sousa",
-    "desc": "Fish Market in Mindelo town, São Vicente island, Cape Verde"
+    "art": "Hysocc",
+    "desc": "close up image of banana leaf"
+   }
+  ]
+ },
+ "tam-0": {
+  "q": "Tamales Guatemala",
+  "c": [
+   {
+    "f": "091225_tamales.JPG",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC BY-SA 3.0",
+    "art": "Luisfi",
+    "desc": "Tamales negro y colorado de Guatemala, acompañados por café, galletas de avena y pastel de frutas, desayuno típico de Navidad"
+   },
+   {
+    "f": "131225_tamales_navidad_luis_figueroa.JPG",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 3.0",
+    "art": "Luisfi",
+    "desc": "Black and red tamales from Guatemala"
+   },
+   {
+    "f": "Tamal_Colorado_de_Guatemala,_abierto.JPG",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 3.0",
+    "art": "Labarradulce",
+    "desc": "The Guatemalan tamales are made with corn maize flour, pork fat, a thick sauce called \"recado\" made of tomato, achiote and other Mayan spices and sweet chilies,"
+   },
+   {
+    "f": "Tamal_guatemalteco.JPG",
+    "w": 4272,
+    "h": 2848,
+    "lic": "CC0",
+    "art": "Anamix257",
+    "desc": "Clásico tamal colorado guatemalteco, acompañado de pan y café como comúnmente se come en el desayuno guatemalteco."
+   },
+   {
+    "f": "Tamal_de_Guatemala_01.JPG",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 3.0",
+    "art": "Labarradulce",
+    "desc": "The tamales are a true symbol of the miscegenation that took place in Guatemala, the mix of traditional products from the Mayans and products bring to us from S"
+   },
+   {
+    "f": "161225-tamales.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 4.0",
+    "art": "Luisfi",
+    "desc": "Tamales: negro y colorado."
+   },
+   {
+    "f": "081228_tamales.JPG",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC BY-SA 3.0",
+    "art": "Luisfi",
+    "desc": "Red and black tamales, typical of the Guatemalan Christmas, with coffee and chocolate covered marzipan"
+   },
+   {
+    "f": "091223_tamales.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 3.0",
+    "art": "Luisfi",
+    "desc": "Wrapped tamales"
+   },
+   {
+    "f": "081223_tamales.JPG",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC BY-SA 3.0",
+    "art": "Luisfi",
+    "desc": "tamales wrapped in maxan leaves"
+   },
+   {
+    "f": "140115-pache-2.JPG",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 3.0",
+    "art": "Luisfi",
+    "desc": "Paches, tamales"
+   },
+   {
+    "f": "Tamal-de-cambray-2.jpg",
+    "w": 1632,
+    "h": 1224,
+    "lic": "CC BY-SA 4.0",
+    "art": "Luisfi",
+    "desc": "Cambray tamale"
+   },
+   {
+    "f": "090203_pache.JPG",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC BY-SA 3.0",
+    "art": "Luisfi",
+    "desc": "Pache. Potatoes tamal, from Guatemala; and it is eaten on Thursdays"
+   }
+  ]
+ },
+ "tam-1": {
+  "q": "Tamal colorado Guatemala",
+  "c": [
+   {
+    "f": "Tamal_Colorado_de_Guatemala,_abierto.JPG",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 3.0",
+    "art": "Labarradulce",
+    "desc": "The Guatemalan tamales are made with corn maize flour, pork fat, a thick sauce called \"recado\" made of tomato, achiote and other Mayan spices and sweet chilies,"
+   },
+   {
+    "f": "Tamal_guatemalteco.JPG",
+    "w": 4272,
+    "h": 2848,
+    "lic": "CC0",
+    "art": "Anamix257",
+    "desc": "Clásico tamal colorado guatemalteco, acompañado de pan y café como comúnmente se come en el desayuno guatemalteco."
+   },
+   {
+    "f": "081228_tamales.JPG",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC BY-SA 3.0",
+    "art": "Luisfi",
+    "desc": "Red and black tamales, typical of the Guatemalan Christmas, with coffee and chocolate covered marzipan"
+   }
+  ]
+ },
+ "tam-2": {
+  "q": "Antigua Guatemala",
+  "c": [
+   {
+    "f": "La_Merced_Church_Antigua_Guatemala_2.jpg",
+    "w": 1002,
+    "h": 738,
+    "lic": "CC BY-SA 3.0",
+    "art": "Rambling Traveler derivative work: MrPanyGoff",
+    "desc": "La Merced Church in the town of Antigua, Guatemala."
+   },
+   {
+    "f": "Arco_de_Santa_Catalina_Antigua_Guatemala_edit2.jpg",
+    "w": 2039,
+    "h": 2056,
+    "lic": "CC BY 3.0",
+    "art": "Adalberto.H.Vega uploaded and derivative work: MrPanyGoff",
+    "desc": "The Arch of Santa Catalina in the town of Antigua, Guatemala"
+   },
+   {
+    "f": "Santa_Catalina_Arch_-_Antigua_Guatemala_Feb_2020.jpg",
+    "w": 6993,
+    "h": 4664,
+    "lic": "CC BY-SA 2.0",
+    "art": "Chad Davis",
+    "desc": "The Santa Catalina Arch is one of the distinguishable landmarks in Antigua Guatemala, Guatemala, located on 5th Avenue North. Built in the 17th century, it orig"
+   },
+   {
+    "f": "Antigua_Guatemala_Street.jpg",
+    "w": 1500,
+    "h": 997,
+    "lic": "Public domain",
+    "art": "CIA Factbook",
+    "desc": "View in the town of Antigua Guatemala."
+   },
+   {
+    "f": "Antigua_Guatemala_(2004)_11.jpg",
+    "w": 1037,
+    "h": 678,
+    "lic": "CC BY-SA 4.0",
+    "art": "LBM1948",
+    "desc": "House in Antigua Guatemala, Sacatepéquez, Guatemala"
+   },
+   {
+    "f": "Antigua_Guatemala_1980_-_Fuente.jpg",
+    "w": 2569,
+    "h": 2077,
+    "lic": "CC BY-SA 4.0",
+    "art": "Infrogmation",
+    "desc": "Antigua Guatemala, 1980"
+   },
+   {
+    "f": "Antigua_Guatemala_1981_-_Parque_Belen.jpg",
+    "w": 4136,
+    "h": 6003,
+    "lic": "CC BY-SA 4.0",
+    "art": "Infrogmation",
+    "desc": "Antigua Guatemala, 1981. Parque Belen."
+   },
+   {
+    "f": "Antigua_Guatemala_1975_-_Church.jpg",
+    "w": 5250,
+    "h": 4083,
+    "lic": "CC BY-SA 4.0",
+    "art": "Deceased parent of Infrogmation. Please credit \"Family photos of Infrogmation\".",
+    "desc": "Antigua Guatemala in 1975. From badly faded color print. This was so far gone the only way I could get something like an image out of it was in black &amp; whit"
+   },
+   {
+    "f": "Catedral_de_Antigua_Guatemala_1975.jpg",
+    "w": 4037,
+    "h": 5206,
+    "lic": "CC BY-SA 4.0",
+    "art": "per source. Please credit \"Family photos of Infrogmation\".",
+    "desc": "Antigua Guatemala, 1975. In front of Cathedral."
+   },
+   {
+    "f": "Antigua_Guatemala_(2004)_06.jpg",
+    "w": 1068,
+    "h": 707,
+    "lic": "CC BY-SA 4.0",
+    "art": "LBM1948",
+    "desc": "End of the 4th Avenue and Mercy's Church. Antigua Guatemala, Sacatepéquez, Guatemala"
+   },
+   {
+    "f": "Dog_is_Watching_-_Antigua_Guatemala_2007.jpg",
+    "w": 3456,
+    "h": 2304,
+    "lic": "CC BY 2.0",
+    "art": "4Neus",
+    "desc": "Dog on roof, tuk-tuk on street, Antiguat Guatemala"
+   },
+   {
+    "f": "Antigua_Guatemala_1975_-_Park.jpg",
+    "w": 5275,
+    "h": 4156,
+    "lic": "CC BY-SA 4.0",
+    "art": "Deceased parent of Infrogmation. Please credit \"Family photos of Infrogmation\".",
+    "desc": "Antigua Guatemala in 1975. From badly faded color print."
+   }
+  ]
+ },
+ "tam-3": {
+  "q": "Quema del diablo Guatemala",
+  "c": [
+   {
+    "f": "Tradicional_quema_del_diablo.jpg",
+    "w": 740,
+    "h": 959,
+    "lic": "CC0",
+    "art": "Konjiki1",
+    "desc": "Burning of the Devil Guatemalan Tradition, Antigua Guatemala 2023."
+   },
+   {
+    "f": "Statue_in_Antigua,_Guatemala.jpg",
+    "w": 560,
+    "h": 715,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nolabob",
+    "desc": "Statue in Antigua, Guatemala, for the Festival of the Burning of the Devil, Quema del Diablo"
+   }
+  ]
+ },
+ "tam-4": {
+  "q": "Ponche de frutas Guatemala",
+  "c": [
+   {
+    "f": "091224_ponche_guatemala.JPG",
+    "w": 948,
+    "h": 1140,
+    "lic": "CC BY-SA 3.0",
+    "art": "Luisfi",
+    "desc": "Guatemalan fruit punch, typical on Xmas season"
    }
   ]
  }
