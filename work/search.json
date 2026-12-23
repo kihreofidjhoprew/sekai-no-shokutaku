@@ -1,139 +1,578 @@
 {
- "cv2-0": {
-  "q": "Pastel de atum",
-  "c": []
- },
- "cv2-1": {
-  "q": "Pastéis de milho",
-  "c": []
- },
- "cv2-2": {
-  "q": "Xerem",
+ "cv3-0": {
+  "q": "Cape Verdean cuisine",
   "c": [
    {
-    "f": "Xarém_algarvio.jpg",
+    "f": "Restaurante_São_Cristovão,_Cape_Verdean_cuisine_in_Lisbon.jpg",
+    "w": 4032,
+    "h": 2268,
+    "lic": "CC BY-SA 4.0",
+    "art": "Lajmmoore",
+    "desc": "Restaurante São Cristovão"
+   },
+   {
+    "f": "Pilon.jpg",
+    "w": 1632,
+    "h": 1232,
+    "lic": "CC BY-SA 2.0",
+    "art": "DuncanCV",
+    "desc": "Cape verdean women using a pilon (local name).IM000508"
+   },
+   {
+    "f": "Cap-Vert-Haricots_secs.jpg",
+    "w": 1589,
+    "h": 1589,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ji-Elle",
+    "desc": "Haricots secs du Cap-Vert"
+   },
+   {
+    "f": "Качупа_-_традиционално_јадење_од_Зеленортски_острови.jpg",
+    "w": 3468,
+    "h": 4624,
+    "lic": "CC BY-SA 4.0",
+    "art": "TravelerMK",
+    "desc": "Cachupa - a dish of corn, beans, blood sausage and egg"
+   },
+   {
+    "f": "Meal_at_hotel_restaurant.jpg",
+    "w": 1536,
+    "h": 2048,
+    "lic": "CC BY-SA 2.0",
+    "art": "einalem",
+    "desc": "Refeição num restaurante cabo-verdiano composta de mandioca frita, atum, dourado (peixe) e arroz com feijão."
+   },
+   {
+    "f": "Bafa_de_polvo.jpg",
     "w": 2048,
     "h": 1536,
     "lic": "CC BY 3.0",
     "art": "Adriao",
-    "desc": "Xarém, a dish from the Algarve, Portugal."
+    "desc": "\"Bafa de polvo\", an octopus dish from Cape Verde."
    },
    {
-    "f": "Cachoeira_xerém.jpg",
-    "w": 1200,
-    "h": 1600,
-    "lic": "CC BY-SA 4.0",
-    "art": "Nathan Josef",
-    "desc": "uma das muitas cachoeiras de Xerém"
-   },
-   {
-    "f": "Pico_do_Congonhas_em_Xerém,_2021.jpg",
-    "w": 1280,
-    "h": 960,
-    "lic": "CC BY-SA 4.0",
-    "art": "Matheu xxi",
-    "desc": "A Serra do Mar pode ser vista desde a Baía de Guanabara, nesta cadeia de montanhas encontra-se o Pico do Congonhas que é considerado símbolo de Xerém, pois desd"
-   },
-   {
-    "f": "Tragédia_em_Xerem_-_RJ_(8356756353).jpg",
-    "w": 3216,
-    "h": 2136,
-    "lic": "CC BY-SA 2.0",
-    "art": "percursodacultura",
-    "desc": "Região de Xerém, na Baixada Fluminense, atingida pelas chuvas Foto: Luiz Roberto Lima/Casa Macunaíma -RJ"
-   },
-   {
-    "f": "Tragédia_em_Xerem_-_RJ_(8357822026).jpg",
-    "w": 3116,
-    "h": 2020,
-    "lic": "CC BY-SA 2.0",
-    "art": "percursodacultura",
-    "desc": "Região de Xerém, na Baixada Fluminense, atingida pelas chuvas Foto: Luiz Roberto Lima/Casa Macunaíma -RJ"
-   },
-   {
-    "f": "Tragédia_em_Xerem_-_RJ_(8357819596).jpg",
-    "w": 3216,
-    "h": 2136,
-    "lic": "CC BY-SA 2.0",
-    "art": "percursodacultura",
-    "desc": "Região de Xerém, na Baixada Fluminense, atingida pelas chuvas Foto: Luiz Roberto Lima/Casa Macunaíma -RJ"
-   },
-   {
-    "f": "Tragédia_em_Xerem_-_RJ_(8357817550).jpg",
-    "w": 3216,
-    "h": 2136,
-    "lic": "CC BY-SA 2.0",
-    "art": "percursodacultura",
-    "desc": "Região de Xerém, na Baixada Fluminense, atingida pelas chuvas Foto: Luiz Roberto Lima/Casa Macunaíma -RJ"
-   },
-   {
-    "f": "Tragédia_em_Xerem_-_RJ_(8357818474).jpg",
-    "w": 3216,
-    "h": 2136,
-    "lic": "CC BY-SA 2.0",
-    "art": "percursodacultura",
-    "desc": "Região de Xerém, na Baixada Fluminense, atingida pelas chuvas Foto: Luiz Roberto Lima/Casa Macunaíma -RJ"
-   },
-   {
-    "f": "Tragédia_em_Xerem_-_RJ_(8357819010).jpg",
-    "w": 3216,
-    "h": 2136,
-    "lic": "CC BY-SA 2.0",
-    "art": "percursodacultura",
-    "desc": "Região de Xerém, na Baixada Fluminense, atingida pelas chuvas Foto: Luiz Roberto Lima/Casa Macunaíma -RJ"
-   },
-   {
-    "f": "CIEP_in_Xerém_-_panoramio.jpg",
-    "w": 1024,
-    "h": 768,
+    "f": "São_Filipe-Plat_de_poulet.jpg",
+    "w": 3648,
+    "h": 2736,
     "lic": "CC BY-SA 3.0",
-    "art": "paulsmithrj",
-    "desc": "CIEP in Xerém"
+    "art": "Ji-Elle",
+    "desc": "São Filipe (île de Fogo, Cap-Vert) : plat à base de poulet"
    },
    {
-    "f": "Tragédia_em_Xerem_-_RJ_(8357820594).jpg",
-    "w": 3216,
-    "h": 2136,
-    "lic": "CC BY-SA 2.0",
-    "art": "percursodacultura",
-    "desc": "Região de Xerém, na Baixada Fluminense, atingida pelas chuvas Foto: Luiz Roberto Lima/Casa Macunaíma -RJ"
+    "f": "São_Filipe-Plat_de_petits_pois.jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ji-Elle",
+    "desc": "São Filipe (île de Fogo, Cap-Vert) : Petits pois cuisinés"
    },
    {
-    "f": "Tragédia_em_Xerem_-_RJ_(8357822510).jpg",
-    "w": 3216,
-    "h": 2136,
+    "f": "Piteu.jpg",
+    "w": 4752,
+    "h": 3168,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kriolog",
+    "desc": "This is an image of \"African people at work\" from"
+   },
+   {
+    "f": "Pilão_&_moinho.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "Public domain",
+    "art": "Xandu",
+    "desc": "Ponder and mill, at the Museu Etnográfico in Praia"
+   },
+   {
+    "f": "2016-12-05_13-08-52_ILCE-6300_DSC03287_DxO_Redo_PL4_(50762102587).jpg",
+    "w": 6156,
+    "h": 3463,
     "lic": "CC BY-SA 2.0",
-    "art": "percursodacultura",
-    "desc": "Região de Xerém, na Baixada Fluminense, atingida pelas chuvas Foto: Luiz Roberto Lima/Casa Macunaíma -RJ"
+    "art": "Miguel Discart from Bruxelles, Belgique",
+    "desc": "Boa Vista - Cap-Vert Holiday Boa Vista - Cap-Vert Pourquoi Boa Vista? x Une mer cristalline et des plages d'un blanc eclatant dignes des Caraibes x L'ile des du"
+   },
+   {
+    "f": "Cachupa_2.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "Public domain",
+    "art": "Xandu",
+    "desc": "Cachupa"
    }
   ]
  },
- "cv2-3": {
-  "q": "Cuscuz Cabo Verde",
+ "cv3-1": {
+  "q": "Cape Verde food",
+  "c": [
+   {
+    "f": "Cabo_Verde_ESA395101.jpg",
+    "w": 4649,
+    "h": 4091,
+    "lic": "CC BY-SA 3.0 igo",
+    "art": "European Space Agency",
+    "desc": "For World Oceans Day, the Copernicus Sentinel-3A satellite takes us over the Atlantic Ocean and the Republic of Cabo Verde. Several of the small islands that ma"
+   },
+   {
+    "f": "Cabo_Verde_ESA395101.tiff",
+    "w": 4649,
+    "h": 4091,
+    "lic": "CC BY-SA 3.0 igo",
+    "art": "European Space Agency",
+    "desc": "For World Oceans Day, the Copernicus Sentinel-3A satellite takes us over the Atlantic Ocean and the Republic of Cabo Verde. Several of the small islands that ma"
+   },
+   {
+    "f": "Cabo_Verde_Fogo_CokeBooth.JPG",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 3.0",
+    "art": "TraceyR",
+    "desc": "A Cocoa-cola sales booth on the Cabo verde island of Fogo in 2004"
+   },
+   {
+    "f": "São_Filipe-Marchande_de_légumes.jpg",
+    "w": 2736,
+    "h": 3648,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ji-Elle",
+    "desc": "Marché de São Filipe (île de Fogo, Cap-Vert) : légumes pour la cachupa"
+   },
+   {
+    "f": "São_Filipe-Légumes_pour_cachupa_(1).jpg",
+    "w": 2705,
+    "h": 2705,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ji-Elle",
+    "desc": "Marché de São Filipe (île de Fogo, Cap-Vert) : légumes pour la cachupa"
+   },
+   {
+    "f": "Praia-Manioc.jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ji-Elle",
+    "desc": "Manioc au marché de Praia (Cap-Vert)"
+   },
+   {
+    "f": "GroguePercebes.JPG",
+    "w": 1200,
+    "h": 1600,
+    "lic": "Public domain",
+    "art": "CorreiaPM",
+    "desc": "Grogue com percebes, ilha de Santiago, Cabo Verde"
+   },
+   {
+    "f": "Cap-Vert-Pois_secs.jpg",
+    "w": 1563,
+    "h": 1563,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ji-Elle",
+    "desc": "Pois secs du Cap-Vert"
+   },
+   {
+    "f": "Moreia_ku_Garopa_(big_red)_ku_dos_Rainha_(burried).jpg",
+    "w": 1632,
+    "h": 1232,
+    "lic": "CC BY-SA 2.0",
+    "art": "DuncanCV",
+    "desc": "\"Moreia\" (Moray), \"Garopa\" (Grouper -- Serranus atricauda) and \"Rainha\", fished in Cape Verde.More ku Garopa (big red) ku dos Rainha (burried)"
+   },
+   {
+    "f": "Cap-Vert-Haricots_secs.jpg",
+    "w": 1589,
+    "h": 1589,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ji-Elle",
+    "desc": "Haricots secs du Cap-Vert"
+   },
+   {
+    "f": "Rainha.jpg",
+    "w": 1632,
+    "h": 1232,
+    "lic": "CC BY-SA 2.0",
+    "art": "DuncanCV",
+    "desc": "\"Rainha\" (local name) fiched in Cape VerdeRainha"
+   },
+   {
+    "f": "Bafa_de_polvo.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY 3.0",
+    "art": "Adriao",
+    "desc": "\"Bafa de polvo\", an octopus dish from Cape Verde."
+   }
+  ]
+ },
+ "cv3-2": {
+  "q": "Pastéis",
   "c": []
  },
- "cv2-4": {
-  "q": "Moreia frita",
+ "cv3-3": {
+  "q": "Queijo de cabra",
+  "c": [
+   {
+    "f": "Queijo_de_cabra_transmontano.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY 3.0",
+    "art": "Adriao",
+    "desc": "Queijo de cabra transmontano, a portuguese cheese."
+   },
+   {
+    "f": "Queijo_de_cabra_curado.jpg",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC BY-SA 4.0",
+    "art": "Thomon",
+    "desc": "Fromage de chèvre affiné du Portugal au salon de l'agriculture 2022."
+   },
+   {
+    "f": "Queijos_portugueses.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Hipersyl",
+    "desc": "Mesa de queijos com Queijo Serra da Estrela DOP, Queijo de ovelha e cabra curado e Queijo de ovelha."
+   },
+   {
+    "f": "Young_lettuce_salad_-_2021-11-20_-_Sarah_Stierch.jpg",
+    "w": 3887,
+    "h": 2888,
+    "lic": "CC BY 4.0",
+    "art": "Missvain",
+    "desc": "Young lettuces with goat cheese and fennel at Taub Family Outpost, Sonoma, California."
+   },
+   {
+    "f": "Beet_and_plum_salad.jpg",
+    "w": 4080,
+    "h": 3072,
+    "lic": "CC BY-SA 4.0",
+    "art": "Sdkb",
+    "desc": "Beet and plum salad with herbed goat cheese at Little Wolf, a restaurant in Edmonton, Alberta, Canada."
+   },
+   {
+    "f": "Fromage_fermier,_lait_cru_de_chèvre_-_CHEVRERIE_SAINT_COSME_SCEA_2025-03-22.jpg",
+    "w": 6144,
+    "h": 8160,
+    "lic": "CC0",
+    "art": "Andy Li",
+    "desc": "Bought from La Fromagerie des Halles, Rouen."
+   },
+   {
+    "f": "Salad_and_hummus_-_2021-11-20_-_Sarah_Stierch.jpg",
+    "w": 3838,
+    "h": 2316,
+    "lic": "CC BY 4.0",
+    "art": "Missvain",
+    "desc": "Young lettuce salad with goat cheese and fennel and black bean hummus at Taub Family Outpost, Sonoma, California."
+   },
+   {
+    "f": "Pyramide_cendrée_01.png",
+    "w": 5992,
+    "h": 3978,
+    "lic": "CC BY-SA 4.0",
+    "art": "Labdom",
+    "desc": "Pyramide cendrée, fromage de chèvre originaire du Berry (France)."
+   },
+   {
+    "f": "Formaggio_al_mercato_comunale_di_Lamezia_Terme_(CZ)_-_Italy_-_17.10.2026_-_06.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC0",
+    "art": "Dispe",
+    "desc": "Formaggio al mercato comunale di Lamezia Terme (CZ), in Italia il 17 ottobre 2026. Foto scattata il 17 ottobre 2026."
+   },
+   {
+    "f": "Chevretons_secs_marché_de_Costaros_(43).jpg",
+    "w": 4983,
+    "h": 3800,
+    "lic": "CC BY-SA 4.0",
+    "art": "Briqueloup",
+    "desc": "Fromages secs de chèvre, vendus sur le marché de Costaros (Haute-Loire)"
+   },
+   {
+    "f": "Séchon_de_chèvre.jpg",
+    "w": 3000,
+    "h": 4000,
+    "lic": "CC BY 4.0",
+    "art": "Exilexi",
+    "desc": "fromage"
+   },
+   {
+    "f": "Mercato_comunale_di_Lamezia_Terme_(CZ)_-_Italy_-_17.10.2026_-_08.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC0",
+    "art": "Dispe",
+    "desc": "Formaggio al mercato comunale di Lamezia Terme (CZ), in Italia il 17 ottobre 2026. Foto scattata il 17 ottobre 2026."
+   }
+  ]
+ },
+ "cv3-4": {
+  "q": "Canja de galinha",
+  "c": [
+   {
+    "f": "Canja_de_galinha.jpg",
+    "w": 640,
+    "h": 640,
+    "lic": "CC BY-SA 2.0",
+    "art": "Sebástian Freire from Rio de Janeiro, Brasil",
+    "desc": "Alguém aceita uma canja de galinha? #canjadegalinha #vaigordinho #viena"
+   },
+   {
+    "f": "Portuguese_Canja_de_galinha.jpeg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "ZhengZhou",
+    "desc": "Canja de galinha, the portuguese chicken broth"
+   },
+   {
+    "f": "Restaurante_Casa_Arménio_-_Tentúgal_-_Portugal_(4337809153).jpg",
+    "w": 5184,
+    "h": 3888,
+    "lic": "CC BY-SA 2.0",
+    "art": "Vitor Oliveira from Torres Vedras, PORTUGAL",
+    "desc": "Restaurante de aldeia, muito simples e familiar com uma óptima cozinha caseira. Especialidades: Sopas: Canja de galinha; Sopa da aldeia; Sopa de hortos. Peixe. "
+   }
+  ]
+ },
+ "cv3-5": {
+  "q": "Lapas",
+  "c": [
+   {
+    "f": "Agrup_1272.JPG",
+    "w": 1561,
+    "h": 1435,
+    "lic": "Public domain",
+    "art": "Paulo Valido",
+    "desc": "1272 Scouts Grup of Lapa - Torres Novas"
+   },
+   {
+    "f": "Happiness_amidst_war.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Onyinyeee",
+    "desc": "Representation of happiness and calm"
+   },
+   {
+    "f": "Lapas_-_Portugal_(3922648483).jpg",
+    "w": 1536,
+    "h": 2048,
+    "lic": "CC BY-SA 2.0",
+    "art": "Vitor Oliveira from Torres Vedras, PORTUGAL",
+    "desc": "&lt;a href=\"http://loc.alize.us/#/flickr:3922648483\" rel=\"nofollow\"&gt;See where this picture was taken.&lt;/a&gt; &lt;a href=\"https://www.flickr.com/groups/geo"
+   },
+   {
+    "f": "Portugal_2024_(53754621721).jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY 2.0",
+    "art": "tjabeljan",
+    "desc": "Collection At Random"
+   },
+   {
+    "f": "Portugal_2024_(53754944894).jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY 2.0",
+    "art": "tjabeljan",
+    "desc": "Collection At Random"
+   },
+   {
+    "f": "Museum_LP_Anak_Wanita_Tangerang.jpg",
+    "w": 1152,
+    "h": 768,
+    "lic": "CC BY-SA 4.0",
+    "art": "Arif Permana Putra",
+    "desc": "Bangunan musium di kawasan LP Anak Wanita Tangerang."
+   },
+   {
+    "f": "Aerial_view_of_Cibinong_Class_IIA_Prison.jpg",
+    "w": 1280,
+    "h": 720,
+    "lic": "CC BY 4.0",
+    "art": "Humas Lapas Kelas IIA Cibinong",
+    "desc": "Aerial view of the Cibinong Class IIA Prison complex in Bogor Regency, West Java, Indonesia. Screenshot from official video by Humas Lapas Cibinong."
+   }
+  ]
+ },
+ "cv3-6": {
+  "q": "Cuscuz",
+  "c": [
+   {
+    "f": "Moroccan_cuscus,_from_Casablanca,_September_2018.jpg",
+    "w": 1080,
+    "h": 1191,
+    "lic": "CC BY-SA 4.0",
+    "art": "Lmmima",
+    "desc": "An overhead view of a communal platter of homemade Moroccan cuscus (كسكس), with chunks of squash (a species similar to kabocha cultivated in Morocco), zucchini "
+   },
+   {
+    "f": "مسفوف_تونسي_بالرمان_والزبيب.jpg",
+    "w": 3040,
+    "h": 3000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Habib M'henni",
+    "desc": "This is an image of food from"
+   },
+   {
+    "f": "CuscuzPaulista.jpg",
+    "w": 2220,
+    "h": 2252,
+    "lic": "CC BY 4.0",
+    "art": "Agronopolos",
+    "desc": "Exemplo de Cuscuz Paulista BEM FEITO"
+   },
+   {
+    "f": "Cuscuz_paulista.jpg",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC BY 3.0",
+    "art": "Everton137",
+    "desc": "Cuscuz paulista de vegetais."
+   },
+   {
+    "f": "02021_0652_(1)_Kuskus_with_baked_salmon_and_vegetable.jpg",
+    "w": 4928,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "Silar",
+    "desc": "Kuskus with baked salmon and vegetable"
+   },
+   {
+    "f": "Cuscuz_paulista_2.jpg",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC BY 3.0",
+    "art": "Everton137",
+    "desc": "Cuscuz paulista de vegetais."
+   },
+   {
+    "f": "Negresse_petrissant_la_galette_dans_la_guessaa_nd_phot_58a_1906_black_and_white_post_card.jpg",
+    "w": 2896,
+    "h": 1872,
+    "lic": "Public domain",
+    "art": "",
+    "desc": "Black and white post card - woman stirring couscous in a clay plate in Algeria"
+   },
+   {
+    "f": "Cuscuz_2.jpg",
+    "w": 3072,
+    "h": 2304,
+    "lic": "Public domain",
+    "art": "Xandu",
+    "desc": "Cape Verdean cuscuz."
+   },
+   {
+    "f": "Couscous_osbanes_de_sardines.jpg",
+    "w": 1787,
+    "h": 1515,
+    "lic": "CC0",
+    "art": "DrRachT",
+    "desc": "Couscous with sardines' osbane: these osbane are made up of two sardines tied together aournd a spicy filling consisting mainly of chard leaves, parsley, white "
+   },
+   {
+    "f": "Cuscuz_nordestino.jpg",
+    "w": 2992,
+    "h": 2992,
+    "lic": "CC BY-SA 4.0",
+    "art": "André Koehne",
+    "desc": "Bolo de cuscuz de milho com a cuscuzeira."
+   },
+   {
+    "f": "Cuscuz_1.jpg",
+    "w": 3072,
+    "h": 2304,
+    "lic": "Public domain",
+    "art": "Xandu",
+    "desc": "Cape Verdean cuscuz."
+   },
+   {
+    "f": "Cuscuz_caipira_de_queijo_e_calabresa.png",
+    "w": 1318,
+    "h": 768,
+    "lic": "CC BY-SA 4.0",
+    "art": "Agent010",
+    "desc": "Cuscuz caipira de queijo e calabresa, no Vale do Paraíba"
+   }
+  ]
+ },
+ "cv3-7": {
+  "q": "Doce de papaia",
   "c": []
  },
- "cv2-5": {
-  "q": "Feijoada Cabo Verde",
-  "c": []
+ "cv3-8": {
+  "q": "Fishermen Cape Verde",
+  "c": [
+   {
+    "f": "Fogo_Island,_Cape_Verde_Republic_(ASTER).jpg",
+    "w": 1154,
+    "h": 796,
+    "lic": "Public domain",
+    "art": "NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team",
+    "desc": "Cape Verde Republic comprises the Cape Verde Islands in the Atlantic Ocean, due west of the westernmost point of Africa, Cape Verde. The archipelago consists of"
+   },
+   {
+    "f": "Fishermen_in_Cabo_Verde.jpg",
+    "w": 4478,
+    "h": 3358,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pierre.cochat",
+    "desc": "Back from a hard fishing day"
+   },
+   {
+    "f": "Pecheurs_tarrafal.jpg",
+    "w": 936,
+    "h": 768,
+    "lic": "CC BY 2.0",
+    "art": "Fanny Schertzer",
+    "desc": "Ψαράδες στο Πράσινο Ακρωτήριο"
+   },
+   {
+    "f": "Tarrafal_-_Hafenbucht_mit_Fischerbooten_06.JPG",
+    "w": 3757,
+    "h": 1972,
+    "lic": "CC BY-SA 3.0",
+    "art": "Franzfoto",
+    "desc": "Tarrafal - Hafenbucht mit Fischerbooten06"
+   },
+   {
+    "f": "The_tranquility_on_Island_of_May.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bmveiga",
+    "desc": "This is an image with the theme \"Africa on the Move or Transport\" from: Cape Verde"
+   },
+   {
+    "f": "Pescadores,_Tarrafal.jpg",
+    "w": 4320,
+    "h": 2432,
+    "lic": "CC BY-SA 4.0",
+    "art": "Joaquim Cascalho",
+    "desc": "This is an image of \"African people at work\" from"
+   },
+   {
+    "f": "Beach_at_Tarrafal_(22710093263).jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC BY 2.0",
+    "art": "David Stanley from Nanaimo, Canada",
+    "desc": "Fishermen and holiday makers share the beach at Tarrafal at the north end of Santiago Island, Cape Verde."
+   }
+  ]
  },
- "cv2-6": {
-  "q": "Buzio Cabo Verde",
-  "c": []
- },
- "cv2-7": {
-  "q": "Comida Cabo Verde",
-  "c": []
- },
- "cv2-8": {
-  "q": "Pilão milho",
-  "c": []
- },
- "cv2-9": {
-  "q": "Tuna fishing Cape Verde",
-  "c": []
+ "cv3-9": {
+  "q": "Fish market Mindelo",
+  "c": [
+   {
+    "f": "Mercado_Peixe_(S_Vicente,_Cabo_Verde).JPG",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC BY-SA 3.0",
+    "art": "Manuel de Sousa",
+    "desc": "Fish Market in Mindelo town, São Vicente island, Cape Verde"
+   }
+  ]
  }
 }
