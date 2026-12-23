@@ -1,44 +1,110 @@
 [
  {
-  "out": "img/sancocho.jpg",
-  "f": "Sancocho_cruzado.jpg",
-  "lic": "CC BY-SA 3.0",
-  "art": "Amicarella S"
+  "out": "img/caldodepeixe.jpg",
+  "f": "Caldo_de_peixe.jpg",
+  "lic": "CC0",
+  "art": "Vitória213"
  },
  {
-  "out": "img/hist/sancocho.jpg",
-  "f": "Panama_Canal_Miraflores_Locks.jpg",
+  "out": "img/hist/caldodepeixe.jpg",
+  "f": "Tarrafal-Panorama_(1).jpg",
   "lic": "CC BY-SA 3.0",
-  "art": "User:Stan Shebs"
+  "art": "Ji-Elle"
  },
  {
-  "out": "img/inl/sancocho-1.jpg",
-  "f": "Ingrsancgall.jpg",
+  "out": "img/inl/caldodepeixe-1.jpg",
+  "f": "Tarrafal_-_Hafenbucht_mit_Fischerbooten_06.JPG",
+  "lic": "CC BY-SA 3.0",
+  "art": "Franzfoto"
+ },
+ {
+  "out": "img/inl/caldodepeixe-2.jpg",
+  "f": "Mercado_Peixe_(S_Vicente,_Cabo_Verde).JPG",
+  "lic": "CC BY-SA 3.0",
+  "art": "Manuel de Sousa"
+ },
+ {
+  "out": "img/inl/caldodepeixe-3.jpg",
+  "f": "Fishermen_in_Cabo_Verde.jpg",
   "lic": "CC BY-SA 4.0",
-  "art": "Jdvillalobos"
+  "art": "Pierre.cochat"
  },
  {
-  "out": "img/inl/sancocho-2.jpg",
-  "f": "Culantro_(Eryngium_foetidum)_7.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Mokkie"
- },
- {
-  "out": "img/inl/sancocho-3.jpg",
-  "f": "കാച്ചിൽ-കിഴങ്ങ്.JPG",
+  "out": "img/inl/caldodepeixe-4.jpg",
+  "f": "Mindelo_(S_Vicente,_Cabo_Verde).JPG",
   "lic": "CC BY-SA 3.0",
-  "art": "The original uploader was Aruna at Malayalam Wikipedia."
+  "art": "Manuel de Sousa"
  },
  {
-  "out": "img/inl/sancocho-4.jpg",
-  "f": "Azuero_Peninsula_NASA.jpg",
-  "lic": "Public domain",
-  "art": ""
+  "out": "img/xerem.jpg",
+  "f": "Xarém_algarvio.jpg",
+  "lic": "CC BY 3.0",
+  "art": "Adriao"
  },
  {
-  "out": "img/flags/pa.png",
-  "f": "Flag_of_Panama.svg",
+  "out": "img/hist/xerem.jpg",
+  "f": "Cidade_Velha_Pelourinho_square_b_2011.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "Cayambe"
+ },
+ {
+  "out": "img/inl/xerem-1.jpg",
+  "f": "São_Filipe-Légumes_pour_cachupa_(1).jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "Ji-Elle"
+ },
+ {
+  "out": "img/inl/xerem-2.jpg",
+  "f": "Cidade_Velha_(22590772234).jpg",
+  "lic": "CC BY 2.0",
+  "art": "David Stanley from Nanaimo, Canada"
+ },
+ {
+  "out": "img/inl/xerem-3.jpg",
+  "f": "Pilon.jpg",
+  "lic": "CC BY-SA 2.0",
+  "art": "DuncanCV"
+ },
+ {
+  "out": "img/inl/xerem-4.jpg",
+  "f": "Cap-Vert-Haricots_secs.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "Ji-Elle"
+ },
+ {
+  "out": "img/bafa.jpg",
+  "f": "Bafa_de_polvo.jpg",
+  "lic": "CC BY 3.0",
+  "art": "Adriao"
+ },
+ {
+  "out": "img/hist/bafa.jpg",
+  "f": "Mindelo_-_Stadt_am_Abend,_Monte_Cara.JPG",
+  "lic": "CC BY-SA 3.0",
+  "art": "Franzfoto"
+ },
+ {
+  "out": "img/inl/bafa-1.jpg",
+  "f": "Meal_at_hotel_restaurant.jpg",
+  "lic": "CC BY-SA 2.0",
+  "art": "einalem"
+ },
+ {
+  "out": "img/inl/bafa-2.jpg",
+  "f": "GroguePercebes.JPG",
   "lic": "Public domain",
-  "art": "Zscout370 et al."
+  "art": "CorreiaPM"
+ },
+ {
+  "out": "img/inl/bafa-3.jpg",
+  "f": "Still_used_for_making_grogue_in_Cape_Verde.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "IGTaylor"
+ },
+ {
+  "out": "img/inl/bafa-4.jpg",
+  "f": "Cape_Verde_Pico_do_Fogo_wide.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "Cayambe"
  }
 ]
