@@ -33,7 +33,7 @@ webp = {f[:-5] for f in os.listdir(SITE) if f.endswith(".webp")}
 
 # 2) 参照の書き換え
 QUOTE = "\"'`(=, "
-PREFIX = ("slide-", "inl-", "flag-", "gl-")
+PREFIX = ("slide-", "inl-", "flag-", "gl-", "th-")
 pat = re.compile(r"\.(jpg|png)(?=[\"'`\\)])")
 
 def is_local(text, pos):
