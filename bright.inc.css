@@ -22,7 +22,7 @@ header.hero{background:var(--peach);color:var(--ink)}
 .kw button{background:var(--card);color:var(--ink);border:1px solid #d6c9b9;border-radius:3px;backdrop-filter:none;font-weight:400}
 .kw button:hover{border-color:var(--red);color:var(--red)}
 .slcap{color:var(--mute);font-weight:400}
-.upd{box-shadow:none;border-radius:3px;font-weight:700}
+.upd{box-shadow:none;border-radius:12px;font-weight:700}
 @media(max-width:700px){.slides::after{background:rgba(236,228,216,.9)}}
 /* ---- 見出し・セクション ---- */
 .hm.alt{background:var(--peach)}
