@@ -49,6 +49,7 @@ content:
             - { value: attieke, label: "アチェケ・ポワソン(コートジボワール)" }
             - { value: khachapuri, label: "アチャルリ・ハチャプリ(ジョージア)" }
             - { value: adobo, label: "アドボ(フィリピン)" }
+            - { value: anushabur, label: "アヌシャブル(アルメニア)" }
             - { value: ajiaco, label: "アヒアコ(コロンビア)" }
             - { value: amiwo, label: "アミウォ(ベナン)" }
             - { value: arepa, label: "アレパ(ベネズエラ・コロンビア)" }
@@ -219,6 +220,7 @@ content:
             - { value: bastilla, label: "パスティーラ(モロッコ)" }
             - { value: pastelchoclo, label: "パステル・デ・チョクロ(チリ)" }
             - { value: pasteldenata, label: "パステル・デ・ナタ(エッグタルト)(ポルトガル)" }
+            - { value: pasteles, label: "パステレス(プエルトリコ)" }
             - { value: padthai, label: "パッタイ(タイ)" }
             - { value: krapao, label: "パッ・カプラオ(ガパオライス)(タイ)" }
             - { value: tucupi, label: "パト・ノ・トゥクピ(ブラジル(パラー))" }
@@ -347,6 +349,7 @@ content:
             - { value: ropavieja, label: "ロパ・ビエハ(キューバ)" }
             - { value: lobio, label: "ロビオ(ジョージア)" }
             - { value: romazava, label: "ロマザヴァ(マダガスカル)" }
+            - { value: romeritos, label: "ロメリートス(ロメリートのモレ煮)(メキシコ)" }
             - { value: lomosaltado, label: "ロモ・サルタード(ペルー)" }
             - { value: rolex, label: "ロレックス(ウガンダ)" }
             - { value: roastturkey, label: "ローストターキー(イギリス)" }
