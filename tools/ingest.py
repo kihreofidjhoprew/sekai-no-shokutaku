@@ -77,6 +77,8 @@ for x in new:
     d={k:x[k] for k in ('id','n','c','r','sb','g','s','d','i','tm','sv','h','ing','bg')}
     if x.get('p'):d['p']=1;d['pw']=x['pw']
     if x.get('x'):d['x']=x['x']
+    for k in ('sub','tips','memo'):
+        if x.get(k):d[k]=x[k]
     if x.get('st'):d['st']=x['st']
     if x.get('sd'):d['sd']=x['sd']
     d.update(b='#e9c98d',t=[],v='bowl',vc='#f3efe6',ad=x.get('ad',today),no=max(e.get('no',0) for e in data['D'])+1)
