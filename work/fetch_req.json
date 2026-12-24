@@ -1,126 +1,126 @@
 [
  {
-  "f": "Tamal_guatemalteco.JPG",
-  "out": "img/tamalescolorados.jpg",
+  "f": "Romeritos.jpg",
+  "out": "img/romeritos.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Antigua_Guatemala_Street.jpg",
-  "out": "img/hist/tamalescolorados.jpg",
+  "f": "Mexican_traditional_piñata_for_sale_in_Tlalpan,_Mexico_City.jpg",
+  "out": "img/hist/romeritos.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Tamal_Colorado_de_Guatemala,_abierto.JPG",
-  "out": "img/inl/tamalescolorados-1.jpg",
+  "f": "Romeritos_cocinándose.jpg",
+  "out": "img/inl/romeritos-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "091224_ponche_guatemala.JPG",
-  "out": "img/inl/tamalescolorados-2.jpg",
+  "f": "Romeritos_crudos.jpg",
+  "out": "img/inl/romeritos-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Tradicional_quema_del_diablo.jpg",
-  "out": "img/inl/tamalescolorados-3.jpg",
+  "f": "Mole_poblano,_México.JPG",
+  "out": "img/inl/romeritos-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "131225_tamales_navidad_luis_figueroa.JPG",
-  "out": "img/inl/tamalescolorados-4.jpg",
+  "f": "Catrinas_and_Catrines.jpg",
+  "out": "img/inl/romeritos-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "09343jfSan_Juan_City_Aquinas_School_Bibingka_Puto_Kabayanan_Tibagan_Streetsfvf_20.jpg",
-  "out": "img/bibingka.jpg",
+  "f": "Aşure.jpg",
+  "out": "img/anushabur.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Simbang_Gabi_-_San_Agustin_Church.jpg",
-  "out": "img/hist/bibingka.jpg",
+  "f": "Khor_Virap_Monastery_and_Mount_Ararat,_Armenia.jpg",
+  "out": "img/hist/anushabur.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "03001jfPaltao_Pulilan_Roads_Cutcot_Bulacanfvf_07.JPG",
-  "out": "img/inl/bibingka-1.jpg",
+  "f": "Aşurelik_Malzemeler.jpg",
+  "out": "img/inl/anushabur-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Puto_Bumbong_outside_Our_Lady_of_the_Abandoned_Sta_Ana-2.jpg",
-  "out": "img/inl/bibingka-2.jpg",
+  "f": "Mount_Ararat_and_the_Araratian_plain_(cropped).jpg",
+  "out": "img/inl/anushabur-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Trio_of_traditional_parols.jpg",
-  "out": "img/inl/bibingka-3.jpg",
+  "f": "Christmas_tree_at_Yerevan_Rep._Square,_Dec._2018_(2a).jpg",
+  "out": "img/inl/anushabur-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "03001jfPaltao_Pulilan_Roads_Cutcot_Bulacanfvf_08.JPG",
-  "out": "img/inl/bibingka-4.jpg",
+  "f": "Turkish_tea_and_ashure.jpg",
+  "out": "img/inl/anushabur-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Gozinaki_with_walnuts.jpg",
-  "out": "img/gozinaki.jpg",
+  "f": "Mofongo_puertoriqueño.jpg",
+  "out": "img/pasteles.jpg",
   "mode": "square",
-  "fx": 0.5,
-  "fy": 0.5
+  "fx": 0.3,
+  "fy": 0.45
  },
  {
-  "f": "Tbilisi,_Old_Tbilisi,_Kura_River_2,_Georgia.jpg",
-  "out": "img/hist/gozinaki.jpg",
+  "f": "San_Juan_-_Cobblestones.jpg",
+  "out": "img/hist/pasteles.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Kura_River_in_the_central_part_of_Tbilisi,_2007-09-28.jpg",
-  "out": "img/inl/gozinaki-1.jpg",
+  "f": "Ingredients_for_pasteles.jpg",
+  "out": "img/inl/pasteles-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "ალილოს_მსვლელობა_თბილისში,_7_იანვარი.jpg",
-  "out": "img/inl/gozinaki-2.jpg",
+  "f": "Plantain_leaf.jpg",
+  "out": "img/inl/pasteles-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Chichilaki_Georgian_Christmas_tree.jpg",
-  "out": "img/inl/gozinaki-3.jpg",
+  "f": "1855_Colton_Map_of_Cuba,_Jamaica_and_Porto_Rico_-_Geographicus_-_Cuba-colton-1855.jpg",
+  "out": "img/inl/pasteles-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "A_market_selling_chichilaki_-_a_traditional_Georgian_New_Year_tree.jpg",
-  "out": "img/inl/gozinaki-4.jpg",
+  "f": "Parrandas.jpg",
+  "out": "img/inl/pasteles-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
