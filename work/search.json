@@ -1,1419 +1,273 @@
 {
- "anu-0": {
-  "q": "Anushabur",
+ "pas-0": {
+  "q": "Pasteles Puerto Rico",
+  "c": [
+   {
+    "f": "OldSanJuan_Houses_Pastel.JPG",
+    "w": 2000,
+    "h": 3008,
+    "lic": "CC BY-SA 4.0",
+    "art": "User: (WT-shared) Jpatokal at wts wikivoyage",
+    "desc": "Pretty pastel houses in Viejo San Juan."
+   },
+   {
+    "f": "Ingredients_for_pasteles.jpg",
+    "w": 722,
+    "h": 542,
+    "lic": "CC BY-SA 4.0",
+    "art": "The Eloquent Peasant",
+    "desc": "Ingredients that go into making Puerto Rico pasteles. Cubed pork, banana leaves, olives, red peppers, achiote and taro root and green banana \"masa\" (dough)."
+   },
+   {
+    "f": "Josefin_Strand_Miss_Sweden_2026.jpg",
+    "w": 1279,
+    "h": 853,
+    "lic": "Public domain",
+    "art": "Puerto Rico Tourism Company﻿",
+    "desc": "Josefin Strand is the official representative of Sweden at the 75th Miss Universe competition held in San Juan, Puerto Rico, in November 2026. Originally from S"
+   },
+   {
+    "f": "1855_Colton_Map_of_Cuba,_Jamaica_and_Porto_Rico_-_Geographicus_-_Cuba-colton-1855.jpg",
+    "w": 4000,
+    "h": 3328,
+    "lic": "Public domain",
+    "art": "J. H. Colton",
+    "desc": "A beautiful 1855 first edition example of Colton's map of Cuba, Jamaica, Porto Rico and the Bahamas. Centered on Cuba, this map extends north to include the Flo"
+   },
+   {
+    "f": "Mofongo_puertoriqueño.jpg",
+    "w": 1936,
+    "h": 2592,
+    "lic": "CC BY-SA 4.0",
+    "art": "Alexgerena",
+    "desc": "Monfongo con pastel, platillos de la gastronomía boricua / puertoriqueña. San Juan, Puerto Rico."
+   },
+   {
+    "f": "20170713-DM-LSC-0448_(35815593041).jpg",
+    "w": 2496,
+    "h": 2280,
+    "lic": "Public domain",
+    "art": "U.S. Department of Agriculture",
+    "desc": "U.S. Department of Agriculture (USDA) Summer Hispanic Association of Colleges and University (HACU) intern alumni panel with Office of Public Affairs-Agricultur"
+   }
+  ]
+ },
+ "pas-1": {
+  "q": "Pasteles de masa",
   "c": []
  },
- "anu-1": {
-  "q": "Ashure",
+ "pas-2": {
+  "q": "Parranda Puerto Rico",
   "c": [
    {
-    "f": "Turkish_tea_and_ashure.jpg",
-    "w": 800,
-    "h": 600,
-    "lic": "CC BY-SA 2.0",
-    "art": "henribergius",
-    "desc": "Turkish tea and ashure"
-   },
-   {
-    "f": "Ashure_ingredients.png",
-    "w": 1485,
-    "h": 1788,
+    "f": "Parrandas.jpg",
+    "w": 980,
+    "h": 652,
     "lic": "CC BY-SA 4.0",
-    "art": "GeoO",
-    "desc": "Ashure ingredients. The visual was created on the basis of free images."
-   },
-   {
-    "f": "Aşure.jpg",
-    "w": 2560,
-    "h": 1920,
-    "lic": "CC BY-SA 4.0",
-    "art": "E4024",
-    "desc": "Aşure in Ankara."
-   },
-   {
-    "f": "Ashure_and_Turkish_tea.jpg",
-    "w": 1024,
-    "h": 768,
-    "lic": "CC BY-SA 4.0",
-    "art": "E4024",
-    "desc": "\"Aşure\" and Turkish tea at Ankara."
-   },
-   {
-    "f": "Aşurelik_Malzemeler.jpg",
-    "w": 11840,
-    "h": 5328,
-    "lic": "CC BY-SA 4.0",
-    "art": "Satirdan kahraman",
-    "desc": "Aşurelik Malzemeler"
-   },
-   {
-    "f": "Ëmbëlsira_“Ashure”.jpg",
-    "w": 3496,
-    "h": 2706,
-    "lic": "CC BY-SA 4.0",
-    "art": "Petite fleur89",
-    "desc": "“Ashurja” është një ëmbëlsirë tradicionale e cila përgatit për festën e “Sulltan Nevruzit”. Falë përbërësve të saj, kjo ëmbëlsirë mbart shumë vlera të mira për "
-   },
-   {
-    "f": "Ashure_me_fruta_te_thata.jpg",
-    "w": 2726,
-    "h": 3451,
-    "lic": "CC BY-SA 4.0",
-    "art": "MirelaAndoni",
-    "desc": "Grure i zier me arra, kanelle dhe fruta te thata"
-   },
-   {
-    "f": "Ashura_on_the_plate.JPG",
-    "w": 800,
-    "h": 600,
-    "lic": "CC BY-SA 3.0",
-    "art": "Cano58",
-    "desc": "Cuisine of Ashura day."
-   },
-   {
-    "f": "Cooking_aşure.jpg",
-    "w": 1280,
-    "h": 960,
-    "lic": "CC BY-SA 4.0",
-    "art": "E4024",
-    "desc": "Cooking aşure in Ankara, Turkey"
-   },
-   {
-    "f": "63c8h_Gratis-Verpflegung_von_freiwillig_und_ehrenamtlich_zubereiteter_Aşure,_einer_Süßspeise,_auf_der_Mahnwache_am_Klagesmarkt_in_Hannover_zu_den_Protesten_in_der_Türkei_2013.jpg",
-    "w": 3696,
-    "h": 2448,
-    "lic": "CC BY 3.0",
-    "art": "Bernd Schwabe in Hannover",
-    "desc": "Solidarität gerade auch bei der Verpflegung an der Mahnwache am Klagesmarkt anlässlich der Proteste in der Türkei gegen das \"Politikverständnis\" der Regierung v"
-   },
-   {
-    "f": "Asure_and_Zerde.jpg",
-    "w": 2560,
-    "h": 1920,
-    "lic": "CC BY-SA 4.0",
-    "art": "E4024",
-    "desc": "Aşure y zerde, dos tradicionales postres de la cocina turca."
-   },
-   {
-    "f": "Aşure_Day.jpg",
-    "w": 3096,
-    "h": 4128,
-    "lic": "CC BY-SA 4.0",
-    "art": "Pivox",
-    "desc": "Aşure"
+    "art": "Maria Beatriz Colon",
+    "desc": "This is what a typical Parranda in Puerto Rico looks like"
    }
   ]
  },
- "anu-2": {
-  "q": "Armenian Christmas",
+ "pas-3": {
+  "q": "Old San Juan",
   "c": [
    {
-    "f": "Christmas_Eve_in_Armenian_neighborhoods_in_Tehran_11.jpg",
-    "w": 1000,
-    "h": 666,
+    "f": "San_Juan_-_Cobblestones.jpg",
+    "w": 3832,
+    "h": 2727,
     "lic": "CC BY-SA 4.0",
-    "art": "Amin Yari",
-    "desc": "حال و هوای محله‌های مسیحی نشین تهران در شب کریسمس"
+    "art": "P. Hughes",
+    "desc": "Cobblestones, after a rainshower, Old San Juan, Puerto Rico"
    },
    {
-    "f": "Christmas_Eve_in_Armenian_neighborhoods_in_Tehran_12.jpg",
-    "w": 1000,
-    "h": 666,
-    "lic": "CC BY-SA 4.0",
-    "art": "Amin Yari",
-    "desc": "حال و هوای محله‌های مسیحی نشین تهران در شب کریسمس"
+    "f": "Old_house_typical_of_the_island_of_Margarita.jpg",
+    "w": 6467,
+    "h": 5796,
+    "lic": "CC0",
+    "art": "Wilfredo Rodríguez (Wilfredor)",
+    "desc": "Old house typical of the San Juan Bautista, island of Margarita, Venezuela. Built in the 1880s"
    },
    {
-    "f": "Christmas_Eve_in_Armenian_neighborhoods_in_Tehran_04.jpg",
-    "w": 1000,
-    "h": 666,
+    "f": "Old_Customs_Building,_San_Juan,_Puerto_Rico.jpg",
+    "w": 2048,
+    "h": 1536,
     "lic": "CC BY-SA 4.0",
-    "art": "Amin Yari",
-    "desc": "حال و هوای محله‌های مسیحی نشین تهران در شب کریسمس"
+    "art": "Jruizalvarez",
+    "desc": "Old Customs Building, San Juan, Puerto Rico"
    },
    {
-    "f": "Christmas_Eve_in_Armenian_neighborhoods_in_Tehran_05.jpg",
-    "w": 1000,
-    "h": 666,
-    "lic": "CC BY-SA 4.0",
-    "art": "Amin Yari",
-    "desc": "حال و هوای محله‌های مسیحی نشین تهران در شب کریسمس"
-   },
-   {
-    "f": "Christmas_Eve_in_Armenian_neighborhoods_in_Tehran_03.jpg",
-    "w": 1000,
-    "h": 666,
-    "lic": "CC BY-SA 4.0",
-    "art": "Amin Yari",
-    "desc": "حال و هوای محله‌های مسیحی نشین تهران در شب کریسمس"
-   },
-   {
-    "f": "Christmas_Eve_in_Armenian_neighborhoods_in_Tehran_01.jpg",
-    "w": 1000,
-    "h": 666,
-    "lic": "CC BY-SA 4.0",
-    "art": "Amin Yari",
-    "desc": "حال و هوای محله‌های مسیحی نشین تهران در شب کریسمس"
-   },
-   {
-    "f": "Christmas_Eve_in_Armenian_neighborhoods_in_Tehran_02.jpg",
-    "w": 1000,
-    "h": 666,
-    "lic": "CC BY-SA 4.0",
-    "art": "Amin Yari",
-    "desc": "حال و هوای محله‌های مسیحی نشین تهران در شب کریسمس"
-   },
-   {
-    "f": "Christmas_at_Armenian_WIkipedia,_2016.jpg",
-    "w": 2448,
-    "h": 3264,
-    "lic": "CC BY-SA 4.0",
-    "art": "Armineaghayan",
-    "desc": "Christmas at Armenian WIkipedia, 2016"
-   },
-   {
-    "f": "Christmas_Eve_in_Armenian_neighborhoods_in_Tehran_16.jpg",
-    "w": 1000,
-    "h": 667,
-    "lic": "CC BY-SA 4.0",
-    "art": "Amin Yari",
-    "desc": "حال و هوای محله‌های مسیحی نشین تهران در شب کریسمس"
-   },
-   {
-    "f": "Christmas_Eve_in_Armenian_neighborhoods_in_Tehran_08.jpg",
-    "w": 1000,
-    "h": 666,
-    "lic": "CC BY-SA 4.0",
-    "art": "Amin Yari",
-    "desc": "حال و هوای محله‌های مسیحی نشین تهران در شب کریسمس"
-   },
-   {
-    "f": "Christmas_Eve_in_Armenian_neighborhoods_in_Tehran_36.jpg",
-    "w": 1000,
-    "h": 665,
-    "lic": "CC BY-SA 4.0",
-    "art": "Amin Yari",
-    "desc": "حال و هوای محله‌های مسیحی نشین تهران در شب کریسمس"
-   },
-   {
-    "f": "Christmas_Eve_in_Armenian_neighborhoods_in_Tehran_10.jpg",
-    "w": 1000,
-    "h": 666,
-    "lic": "CC BY-SA 4.0",
-    "art": "Amin Yari",
-    "desc": "حال و هوای محله‌های مسیحی نشین تهران در شب کریسمس"
-   }
-  ]
- },
- "anu-3": {
-  "q": "Yerevan Christmas",
-  "c": [
-   {
-    "f": "Christmas_tree_at_Yerevan_Rep._Square,_Dec._2018_(2a).jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Preacher lad",
-    "desc": "Christmas tree at Yerevan Rep. Square, Dec. 2018"
-   },
-   {
-    "f": "Christmas_Market,_Yerevan_2020.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Armineaghayan",
-    "desc": "Christmas Market, Yerevan 2020"
-   },
-   {
-    "f": "Christmas_Market,_Yerevan_2020_2.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Armineaghayan",
-    "desc": "Christmas Market, Yerevan 2020"
-   },
-   {
-    "f": "Christmas_Market,_Yerevan_2020_4.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Armineaghayan",
-    "desc": "Christmas Market, Yerevan 2020"
-   },
-   {
-    "f": "Christmas_Market,_Yerevan_2020_3.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Armineaghayan",
-    "desc": "Christmas Market, Yerevan 2020"
-   },
-   {
-    "f": "Christmas_tree_at_Yerevan_Rep._Square,_Dec._2018_(1a).jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Preacher lad",
-    "desc": "Christmas tree at Yerevan Rep. Square, Dec. 2018"
-   },
-   {
-    "f": "Christmas_Tree,_Yerevan_2020.jpg",
-    "w": 3970,
-    "h": 2473,
-    "lic": "CC BY-SA 4.0",
-    "art": "Armineaghayan",
-    "desc": "Main Christmas Tree in Republic Square of Yerevan, 2020"
-   },
-   {
-    "f": "Christmas_market_in_Yerevan.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY 4.0",
-    "art": "Dor Shabashewitz",
-    "desc": "Christmas market in Yerevan"
-   },
-   {
-    "f": "Christmas_tree_at_Yerevan_Rep._Square,_Dec._2018_(1).jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Preacher lad",
-    "desc": "Christmas tree at Yerevan Rep. Square, Dec. 2018"
-   },
-   {
-    "f": "Christmas_tree_at_Yerevan_Rep._Square,_Dec._2018_(2).jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Preacher lad",
-    "desc": "Christmas tree at Yerevan Rep. Square, Dec. 2018"
-   },
-   {
-    "f": "Christmas_main_tree_one_the_Republic_square,_Yerevan_(21_September_2019)_05.jpg",
-    "w": 5453,
-    "h": 3521,
-    "lic": "CC BY-SA 4.0",
-    "art": "Vahagn Grigoryan",
-    "desc": "Christmas main tree one the Republic square, Yerevan (21 September 2019)"
-   },
-   {
-    "f": "Christmas_main_tree_one_the_Republic_square,_Yerevan_(21_September_2019)_01.jpg",
-    "w": 5464,
-    "h": 2976,
-    "lic": "CC BY-SA 4.0",
-    "art": "Vahagn Grigoryan",
-    "desc": "Christmas main tree one the Republic square, Yerevan (21 September 2019)"
-   }
-  ]
- },
- "anu-4": {
-  "q": "Mount Ararat Khor Virap",
-  "c": [
-   {
-    "f": "Monasterio_Khor_Virap,_Armenia,_2016-10-01,_DD_25.jpg",
-    "w": 8525,
-    "h": 4360,
+    "f": "Real_Monasterio_de_San_Juan_de_la_Peña,_Huesca,_España,_2023-01-05,_DD_48-50_HDR.jpg",
+    "w": 7491,
+    "h": 3947,
     "lic": "CC BY-SA 4.0",
     "art": "Diego Delso",
-    "desc": "View of Khor Virap, an Armenian monastery and one of the most visited pilgrimage sites in Armenia located in the Ararat plain with Mount Ararat in the backgroun"
+    "desc": "Apse of the higher church in the Royal Monastery of San Juan de la Peña, Huesca, Aragon, Spain. It was one of the most important monasteries in Aragon in the Mi"
    },
    {
-    "f": "Mount_Ararat_and_the_Araratian_plain_(cropped).jpg",
-    "w": 6060,
-    "h": 2041,
-    "lic": "CC BY-SA 4.0",
-    "art": "Սէրուժ Ուրիշեան (Serouj Ourishian)",
-    "desc": "Ağrı Dağı on the center left can be seen the historic Khor Virap monastery. (Stitched from two images.)"
+    "f": "Old_Woman_of_San_Juan_Bautísta.jpg",
+    "w": 3408,
+    "h": 2673,
+    "lic": "CC0",
+    "art": "Wilfredo Rodríguez (Wilfredor)",
+    "desc": "An elderly woman of San Juan Bautista. San Juan Bautista, Margarita Island, Nueva Esparta, Venezuela."
    },
    {
-    "f": "Khor_Virap_Monastery_and_Mount_Ararat,_Armenia.jpg",
-    "w": 3504,
-    "h": 2334,
-    "lic": "CC BY-SA 3.0",
-    "art": "Andrew Behesnilian (MrAndrew47)",
-    "desc": "Khor Virap monastery in Armenia with Mount Ararat in the Background. Taken with a Canon 30D and Canon 100mm f/2.8 USM lens."
-   },
-   {
-    "f": "Mount_Ararat_and_Khor_Virap,_Ararat_Plain,_Armenia.jpg",
-    "w": 4577,
-    "h": 3264,
+    "f": "Casa_Roja,_Old_San_Juan,_San_Juan,_PR_1.jpg",
+    "w": 6240,
+    "h": 4160,
     "lic": "CC BY 4.0",
-    "art": "Vyacheslav Argenberg",
-    "desc": "Mount Ararat and Khor Virap. Ararat Plain, Armenia."
+    "art": "Ligocsicnarf89",
+    "desc": "Casa Roja, Old San Juan, San Juan, PR"
    },
    {
-    "f": "Monasterio_Khor_Virap,_Armenia,_2016-10-01,_DD_26.jpg",
-    "w": 8416,
-    "h": 3562,
+    "f": "Old_San_Juan_-_Calle_San_Justo.jpg",
+    "w": 3683,
+    "h": 3030,
     "lic": "CC BY-SA 4.0",
-    "art": "Diego Delso",
-    "desc": "Khor Virap Monastery EN view, Armenia, with Mount Ararat and Little Ararat in the background, taken from street S-2-45"
+    "art": "P. Hughes",
+    "desc": "View of San Justo Street, looking south, San Juan, Puerto Rico"
    },
    {
-    "f": "Mount_Ararat_and_Khor_Virap,_Field,_Ararat_Plain,_Armenia.jpg",
-    "w": 4912,
-    "h": 3264,
-    "lic": "CC BY 4.0",
-    "art": "Vyacheslav Argenberg",
-    "desc": "Khor Virap Monastery. Mount Ararat. Ararat Plain, Armenia."
-   },
-   {
-    "f": "Mount_Ararat_and_Khor_Virap,_Sunrise,_Ararat_Plain,_Armenia.jpg",
-    "w": 4694,
-    "h": 3264,
-    "lic": "CC BY 4.0",
-    "art": "Vyacheslav Argenberg",
-    "desc": "Mount Ararat and Khor Virap Monastery. Ararat Plain, Armenia."
-   },
-   {
-    "f": "Mount_Ararat_and_Khor_Virap_Monastery,_Ararat_Plain,_Armenia.jpg",
-    "w": 4912,
-    "h": 3264,
-    "lic": "CC BY 4.0",
-    "art": "Vyacheslav Argenberg",
-    "desc": "Mount Ararat and Khor Virap Monastery. Ararat Plain, Armenia."
-   },
-   {
-    "f": "Khor_Virap_Monastery_against_the_backdrop_of_Mount_Ararat.jpg",
-    "w": 2943,
-    "h": 1800,
+    "f": "Old_San_Juan-_Colonial_Buidling.jpg",
+    "w": 4096,
+    "h": 3072,
     "lic": "CC BY-SA 4.0",
-    "art": "Vadim Tolbatov",
-    "desc": "Khor Virap Monastery against the backdrop of Mount Ararat"
+    "art": "P. Hughes",
+    "desc": "Colonial residential building, corner of San Justo and San Sebastian streets, Old San Juan, Puerto Rico"
    },
    {
-    "f": "Mount_Ararat_and_Khor_Virap_Monastery_2,_Ararat_Plain,_Armenia.jpg",
-    "w": 4712,
-    "h": 3264,
-    "lic": "CC BY 4.0",
-    "art": "Vyacheslav Argenberg",
-    "desc": "Mount Ararat and Khor Virap Monastery. Ararat Plain, Armenia."
-   },
-   {
-    "f": "Mount_Ararat_from_Khor_Virap.jpg",
-    "w": 4032,
-    "h": 2732,
+    "f": "Old_San_Juan_-_Cast_Iron_railing.jpg",
+    "w": 2672,
+    "h": 2648,
     "lic": "CC BY-SA 4.0",
-    "art": "Անժի92",
-    "desc": "This is a photo of a natural site in Armenia identified by the ID"
+    "art": "P. Hughes",
+    "desc": "Detail, cast iron balcony railing, Old San Juan, Puerto Rico"
    },
    {
-    "f": "The_View_of_the_Mount_Ararat_and_the_Ararat_Valley_from_Khor_Virap_Monastery.jpg",
-    "w": 4032,
-    "h": 3024,
+    "f": "Old_San_Juan_-_Calle_ODonnell.jpg",
+    "w": 3345,
+    "h": 2994,
     "lic": "CC BY-SA 4.0",
-    "art": "Arman Batikian",
-    "desc": "This is a photo of a natural site in Armenia identified by the ID"
+    "art": "P. Hughes",
+    "desc": "Looking north from Calle Luna"
+   },
+   {
+    "f": "Old_San_Juan_-_Marina.jpg",
+    "w": 3891,
+    "h": 2607,
+    "lic": "CC BY-SA 4.0",
+    "art": "P. Hughes",
+    "desc": "The Marina district extended from the left, where the Customs House currently stands, along the shore line."
+   },
+   {
+    "f": "Old_San_Juan_-_Iron_Railing_5.jpg",
+    "w": 2985,
+    "h": 2516,
+    "lic": "CC BY-SA 4.0",
+    "art": "P. Hughes",
+    "desc": "Detail of cast iron balcony railings in Old San Juan."
    }
   ]
  },
- "rom-0": {
-  "q": "Romeritos",
+ "pas-4": {
+  "q": "Plantain leaves",
   "c": [
    {
-    "f": "Romeritos.jpg",
-    "w": 2880,
-    "h": 1920,
+    "f": "Plantain_leaf.jpg",
+    "w": 2492,
+    "h": 3837,
     "lic": "CC BY-SA 4.0",
-    "art": "Mevystark",
-    "desc": "Romeritos"
+    "art": "Path slopu",
+    "desc": "Leaf of plantain tree."
    },
    {
-    "f": "Romeritos_crudos.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Alejandra Mendoza Santillan",
-    "desc": "Romeritos"
-   },
-   {
-    "f": "Romeritos_cocinándose.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Alejandra Mendoza Santillan",
-    "desc": "Romeritos"
-   },
-   {
-    "f": "Calle_Romeritos_-_Cusco_-_Peru.jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 4.0",
-    "art": "AgainErick",
-    "desc": "Calle Romeritos - Cusco - Peru"
-   },
-   {
-    "f": "Street_sign_Cusco_-_Calle_Romeritos_-_no_arrow.jpg",
-    "w": 4138,
-    "h": 2327,
-    "lic": "CC BY-SA 4.0",
-    "art": "AgainErick",
-    "desc": "Street sign Cusco - Calle Romeritos - no arrow"
-   },
-   {
-    "f": "Calle_Romeritos,_Cusco,_Peru_2019-10-09.jpg",
-    "w": 5385,
-    "h": 3590,
-    "lic": "CC BY-SA 4.0",
-    "art": "Alexey Komarov",
-    "desc": "Calle Romeritos, Cusco, Peru"
-   },
-   {
-    "f": "Romeritos_frescos.jpg",
-    "w": 1280,
-    "h": 960,
-    "lic": "CC BY 2.0",
-    "art": "Hernán García Crespo",
-    "desc": "Romeritos"
-   },
-   {
-    "f": "Calle_romeritos,_Cusco.jpg",
-    "w": 3072,
-    "h": 3072,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ordzonhyd Rudyard Tarco Palomino",
-    "desc": "la fotografía muestra la Calle romeritos, Cusco"
-   },
-   {
-    "f": "Detalle_calle_romeritos,_Cusco.jpg",
-    "w": 3072,
-    "h": 3072,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ordzonhyd Rudyard Tarco Palomino",
-    "desc": "la fotografía muestra detalle tallado calle romeritos, Cusco"
-   },
-   {
-    "f": "Calle_romeritos,_Cusco_02.jpg",
-    "w": 3072,
-    "h": 3072,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ordzonhyd Rudyard Tarco Palomino",
-    "desc": "la fotografía muestra la Calle romeritos, Cusco"
-   },
-   {
-    "f": "Calle_romeritos,_Cusco_01.jpg",
-    "w": 3072,
-    "h": 3072,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ordzonhyd Rudyard Tarco Palomino",
-    "desc": "la fotografía muestra la Calle romeritos, Cusco"
-   },
-   {
-    "f": "Calle_romeritos,_Cusco_03.jpg",
-    "w": 3072,
-    "h": 3072,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ordzonhyd Rudyard Tarco Palomino",
-    "desc": "la fotografía muestra la Calle romeritos, Cusco"
-   }
-  ]
- },
- "rom-1": {
-  "q": "Suaeda",
-  "c": [
-   {
-    "f": "Suaeda_vera,_Sète_01.jpg",
-    "w": 4016,
-    "h": 6016,
-    "lic": "CC BY-SA 3.0",
-    "art": "Christian Ferrer",
-    "desc": "Branches of Suaeda vera (Shrubby Sea-blite). Place : \"Lido de Thau\", an area protected by the Conservatoire du littoral. Sète, Hérault, France."
-   },
-   {
-    "f": "Suaeda_maritima_RF.jpg",
-    "w": 2304,
-    "h": 3072,
-    "lic": "CC BY 4.0",
-    "art": "Robert Flogaus-Faust",
-    "desc": "Annual seablite (Suaeda maritima) found on Spiekeroog in a temporarily flooded area on the northmost part of the island outside the protective dunes, Lower Saxo"
-   },
-   {
-    "f": "Suaeda_maritima_01_by_Line1.JPG",
-    "w": 2112,
-    "h": 2816,
-    "lic": "CC BY-SA 3.0",
-    "art": "Liné1",
-    "desc": "Soude Maritime (Suaeda maritima) in Baie de Somme Map: 50° 11' 40\" N 1° 38' 54\" E"
-   },
-   {
-    "f": "Suaeda_maritima_kz03.jpg",
-    "w": 3660,
-    "h": 5124,
-    "lic": "CC BY-SA 4.0",
-    "art": "Krzysztof Ziarnek, Kenraiz",
-    "desc": "Suaeda maritima in the Botanischer Garten Halle"
-   },
-   {
-    "f": "Suaeda_maritima_kz02.jpg",
-    "w": 2538,
-    "h": 3383,
-    "lic": "CC BY-SA 4.0",
-    "art": "Krzysztof Ziarnek, Kenraiz",
-    "desc": "Suaeda maritima in the Botanischer Garten Halle"
-   },
-   {
-    "f": "Suaeda_maritima_kz01.jpg",
-    "w": 4000,
-    "h": 6000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Krzysztof Ziarnek, Kenraiz",
-    "desc": "Suaeda maritima in the Botanischer Garten Halle"
-   },
-   {
-    "f": "Suaeda_vera_kz07.jpg",
-    "w": 3394,
-    "h": 2545,
-    "lic": "CC BY-SA 4.0",
-    "art": "Krzysztof Ziarnek, Kenraiz",
-    "desc": "Suaeda vera in Reserva Natural do Sapal de Castro Marim in Portugal"
-   },
-   {
-    "f": "Suaeda_fruticosa_1.jpg",
-    "w": 2813,
-    "h": 2250,
-    "lic": "CC BY 3.0",
-    "art": "Gideon Pisanty (Gidip) גדעון פיזנטי",
-    "desc": "Suaeda fruticosa Forssk. ex J.F.Gmel., Nahal Boqeq, Dead Sea Valley, Israel, October 13, 2013."
-   },
-   {
-    "f": "Suaeda_vera_kz24.jpg",
-    "w": 3997,
-    "h": 2998,
-    "lic": "CC BY-SA 4.0",
-    "art": "Krzysztof Ziarnek, Kenraiz",
-    "desc": "Suaeda vera SW from Tabernas, Andalusia"
-   },
-   {
-    "f": "Suaeda_vera_kz03.jpg",
-    "w": 2597,
-    "h": 3462,
-    "lic": "CC BY-SA 4.0",
-    "art": "Krzysztof Ziarnek, Kenraiz",
-    "desc": "Suaeda vera in Reserva Natural do Sapal de Castro Marim in Portugal"
-   },
-   {
-    "f": "Suaeda_nigra_kz03.jpg",
-    "w": 1626,
-    "h": 2168,
-    "lic": "CC BY-SA 4.0",
-    "art": "Krzysztof Ziarnek, Kenraiz",
-    "desc": "Suaeda nigra in Tecopa Hot Springs, California"
-   },
-   {
-    "f": "Suaeda_vera_kz15.jpg",
-    "w": 5295,
-    "h": 3530,
-    "lic": "CC BY-SA 4.0",
-    "art": "Krzysztof Ziarnek, Kenraiz",
-    "desc": "Suaeda vera south from Pozo Izquierdo, E Gran Canaria"
-   }
-  ]
- },
- "rom-2": {
-  "q": "Mole poblano",
-  "c": [
-   {
-    "f": "Mole_Poblano.jpg",
-    "w": 3072,
+    "f": "Banana_leaves.jpg",
+    "w": 1728,
     "h": 2304,
-    "lic": "CC BY-SA 2.0",
-    "art": "Melissa Doroquez",
-    "desc": "Mole poblano at Mi Casa, Cabo San Lucas, Baja California Sur, Mexico"
+    "lic": "Public domain",
+    "art": "Carolina Vigna-Marú",
+    "desc": "Palm leafs"
    },
    {
-    "f": "Mole_poblano_de_fiesta.jpg",
+    "f": "Morning_plantain.jpg",
     "w": 3000,
     "h": 4000,
     "lic": "CC BY-SA 4.0",
-    "art": "Pabliotecario",
-    "desc": "Mole poblano con ajonjolí, acompañado de arroz y espagueti."
+    "art": "Arungopinat",
+    "desc": "Morning sunlight illuminates a plantain leaf"
    },
    {
-    "f": "Mole_in_Puebla.JPG",
-    "w": 997,
-    "h": 690,
+    "f": "Prasadam_on_banana_leaves.jpg",
+    "w": 2272,
+    "h": 1704,
     "lic": "CC BY-SA 3.0",
-    "art": "Elelicht",
-    "desc": "Mole in Puebla"
+    "art": "en:User:Gpics",
+    "desc": "Prasadam is offered on Banana leaves after a Puja ceremony at a house in Guntur, India."
    },
    {
-    "f": "Mole_poblano,_México.JPG",
-    "w": 4956,
-    "h": 3386,
+    "f": "Thai_Buddhist_Manuscript_inscribed_on_plam-leaves_with_a_me_Wellcome_L0031386.jpg",
+    "w": 3772,
+    "h": 3018,
+    "lic": "CC BY 4.0",
+    "art": "",
+    "desc": "Thai Buddhist Manuscript inscribed on palm-leaves with a metal stylus. The cover boards are finely painted in gold on black lacquer with scrolling foliage. The "
+   },
+   {
+    "f": "Making_of_Banana_Leaf_Plates_which_Replace_Plastic_as_a_Climate_Solution.jpg",
+    "w": 2275,
+    "h": 1669,
     "lic": "CC BY-SA 4.0",
-    "art": "Adrián Cerón",
-    "desc": "Venta del mole en el estado de Puebla, México."
+    "art": "Sumita Roy Dutta",
+    "desc": "Making of Banana Leaf Plates which Replace Plastic as a Climate Solution"
    },
    {
-    "f": "Mole_poblano_de_guajolote.jpg",
-    "w": 960,
+    "f": "Pepes_ikan_emas_(pais_lauk_mas)_Sunda.jpg",
+    "w": 1984,
+    "h": 1460,
+    "lic": "CC BY-SA 3.0",
+    "art": "Gunawan Kartapranata",
+    "desc": "Pais lauk mas (pepes ikan mas), a carp fish in spices and herbs cooked in banana leaf package. A popular Sundanese cuisine. The specialty cooking of Ibu Sulastr"
+   },
+   {
+    "f": "Banana_and_male_flower.jpg",
+    "w": 1920,
+    "h": 2560,
+    "lic": "CC BY-SA 4.0",
+    "art": "Harriwillz",
+    "desc": "Banana is an edible fruit, eaten raw or cooked"
+   },
+   {
+    "f": "Banana_leaf_in_a_botanical_garden.jpg",
+    "w": 2613,
+    "h": 3900,
+    "lic": "CC BY-SA 4.0",
+    "art": "Vít Baisa",
+    "desc": "Detail of a banana leaf in a botanical garden"
+   },
+   {
+    "f": "Plantago_rugelii_(blackseed_plantain),_blackseed_plantain_rosette_with_broad_leaves_and_reddish_leaf_bases_(SaatPilot).jpg",
+    "w": 3000,
+    "h": 2000,
+    "lic": "CC BY 4.0",
+    "art": "Steffen Bauer SaatPilot",
+    "desc": "Plantago rugelii, blackseed plantain (German: Rugels Wegerich), is a perennial native to eastern North America. It forms rosettes of broad oval leaves with redd"
+   },
+   {
+    "f": "Plantago_major_(broadleaf_plantain),_greater_plantain_rosette_with_broad,_ribbed_leaves_on_bare_ground_(SaatPilot).jpg",
+    "w": 3000,
+    "h": 2000,
+    "lic": "CC BY 4.0",
+    "art": "Steffen Bauer SaatPilot",
+    "desc": "Plantago major, broadleaf plantain (German: Breitwegerich), is a perennial native to Europe and Asia. It forms rosettes of broad, ribbed leaves and slender gree"
+   },
+   {
+    "f": "5_Plantain_leaf.jpg",
+    "w": 1280,
     "h": 720,
-    "lic": "CC BY-SA 3.0",
-    "art": "Palmarito Tochapán",
-    "desc": "El Mole Poblano es, entre otros, el platillo mestizo y tradicional más representativo de las fiestas del pueblo y, a su vez, es el platillo principal que se dis"
-   },
-   {
-    "f": "Mole_Poblano_i.e_the_city_of_Puebla's_mole.jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY 2.0",
-    "art": "jay galvin",
-    "desc": "Mole Poblano i.e the city of Puebla's mole. dark chocolate based sauce, also the national dish of Mexico"
-   },
-   {
-    "f": "Mole_poblano.jpg",
-    "w": 960,
-    "h": 720,
-    "lic": "CC BY-SA 3.0",
-    "art": "Palmarito Tochapán",
-    "desc": "Preparación del mole poblano, una herencia culinaria de la gastronomía de Puebla. Un sabor y la esencia de tan tradicional platillo, indispensable en las fiesta"
-   },
-   {
-    "f": "Pollo_en_mole_-_Mayo_2019.jpg",
-    "w": 960,
-    "h": 927,
     "lic": "CC BY-SA 4.0",
-    "art": "MX",
-    "desc": "Pollo en mole from Puebla, Mexico."
-   },
-   {
-    "f": "MoleChickenMuniMarketChiapa.jpg",
-    "w": 3872,
-    "h": 2592,
-    "lic": "CC BY-SA 3.0",
-    "art": "AlejandroLinaresGarcia",
-    "desc": "Chicken with mole sauce served at an eatery inside the municipal market of Chiapa de Corzo, Chiapas, Mexico"
-   },
-   {
-    "f": "Mole_poblano_con_pierna_de_guajolote.jpg",
-    "w": 720,
-    "h": 540,
-    "lic": "CC BY-SA 4.0",
-    "art": "Zoul5",
-    "desc": "Mole poblano con pierna de guajolote, mercado de Tochimilco, Pue."
-   },
-   {
-    "f": "Mole_Paste_in_Market_-_Zacatlan_-_Puebla_-_Mexico_(52208057141).jpg",
-    "w": 5184,
-    "h": 3888,
-    "lic": "CC BY 2.0",
-    "art": "Adam Jones from Kelowna, BC, Canada",
-    "desc": "Mole Paste in Market - Zacatlan - Puebla - Mexico"
-   },
-   {
-    "f": "Feria_Gastronomica_de_la_Enchilada_27.jpg",
-    "w": 960,
-    "h": 717,
-    "lic": "CC BY-SA 4.0",
-    "art": "Fer.goiba",
-    "desc": "Conjunto de platillos de diversas enchiladas. Enchilada de mole poblano con bistec y enchiladas divorciadas con huevo estrellado. Feria Gastronomica de la Enchi"
-   }
-  ]
- },
- "rom-3": {
-  "q": "Posada Mexico",
-  "c": [
-   {
-    "f": "Gran_calavera_eléctrica2.jpg",
-    "w": 4538,
-    "h": 2281,
-    "lic": "Public domain",
-    "art": "José Guadalupe Posada",
-    "desc": "\"Gran calavera eléctrica\" (Grand electric skull) \"Print shows large skeleton hypnotizing a group of skulls and a sitting skeleton; an electric street car, with "
-   },
-   {
-    "f": "Estatua_del_Museo_José_Guadalupe_Posada_en_Aguascalientes,_Ags..JPG",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 3.0",
-    "art": "Luisalvaz",
-    "desc": "Museo José Guadalupe Posada en Aguascalientes, Ags."
-   },
-   {
-    "f": "JG_Posada_Print_shop.JPG",
-    "w": 792,
-    "h": 1156,
-    "lic": "Public domain",
-    "art": "Unknown authorUnknown author",
-    "desc": "JG Posada’s Mexico City print shop circa 1900"
-   },
-   {
-    "f": "Catrinas_and_Catrines.jpg",
-    "w": 8488,
-    "h": 5093,
-    "lic": "CC BY-SA 4.0",
-    "art": "Tomascastelazo",
-    "desc": "Catrinas are figures in Mexican culture that appear during Day of the Dead celebrations in Mexico, inspired in the work of José Guadalupe Posada."
-   },
-   {
-    "f": "Museo_José_Guadalupe_Posada_2012-11-01_16-47-24.jpg",
-    "w": 2560,
-    "h": 1920,
-    "lic": "CC BY-SA 3.0",
-    "art": "Salvador Hernández Tamayo",
-    "desc": "This is a photo of a monument in Mexico, identified by ID"
-   },
-   {
-    "f": "MUSEO_JOSE_GUADALUPE_POSADA_(2).JPG",
-    "w": 3456,
-    "h": 4608,
-    "lic": "CC BY-SA 3.0",
-    "art": "Fotografa Lety Jaime",
-    "desc": "This is a photo of a monument in Mexico, identified by ID"
-   },
-   {
-    "f": "Fachada_del_Museo_José_Guadalupe_Posada_04.jpg",
-    "w": 4592,
-    "h": 3448,
-    "lic": "CC BY-SA 4.0",
-    "art": "Luis Alvaz",
-    "desc": "Fachada del Museo José Guadalupe Posada"
-   },
-   {
-    "f": "Museo_Posada_desde_el_Jardín_del_Encino_01.jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY 4.0",
-    "art": "Luis Alvaz",
-    "desc": "Museo Posada desde el Jardín del Encino"
-   },
-   {
-    "f": "Museo_José_Guadalupe_Posada_2012-11-01_16-46-42.jpg",
-    "w": 2560,
-    "h": 1920,
-    "lic": "CC BY-SA 3.0",
-    "art": "Salvador Hernández Tamayo",
-    "desc": "This is a photo of a monument in Mexico, identified by ID"
-   },
-   {
-    "f": "MUSEO_JOSE_GUADALUPE_POSADA_(1).jpg",
-    "w": 5184,
-    "h": 3456,
-    "lic": "CC BY-SA 3.0",
-    "art": "Fotografa Lety Jaime",
-    "desc": "This is a photo of a monument in Mexico, identified by ID"
-   },
-   {
-    "f": "Museo_Posada_y_Templo_del_Encino.jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Luisalvaz",
-    "desc": "Museo Posada y Templo del Encino"
-   },
-   {
-    "f": "Fachada_del_Museo_José_Guadalupe_Posada_02.jpg",
-    "w": 4592,
-    "h": 3448,
-    "lic": "CC BY-SA 4.0",
-    "art": "Luis Alvaz",
-    "desc": "Fachada del Museo José Guadalupe Posada"
-   }
-  ]
- },
- "rom-4": {
-  "q": "Piñata Mexico",
-  "c": [
-   {
-    "f": "Mexican_traditional_piñata_for_sale_in_Tlalpan,_Mexico_City.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY 4.0",
-    "art": "Paricutina",
-    "desc": "Mexican traditional piñata"
-   },
-   {
-    "f": "Mexican_traditional_piñata_detail.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY 4.0",
-    "art": "Paricutina",
-    "desc": "Mexican traditional piñata"
-   },
-   {
-    "f": "Piñata_from_Mexico.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY 4.0",
-    "art": "Paricutina",
-    "desc": "Mexican traditional piñata"
-   },
-   {
-    "f": "Mexican_traditional_piñata_at_a_hospital.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY 4.0",
-    "art": "Paricutina",
-    "desc": "Mexican traditional piñata"
-   },
-   {
-    "f": "Mexican_traditional_piñata_materials'_detail.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY 4.0",
-    "art": "Paricutina",
-    "desc": "Mexican traditional piñata"
-   },
-   {
-    "f": "Mexican_traditional_piñata_for_sale.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY 4.0",
-    "art": "Paricutina",
-    "desc": "Mexican traditional piñata"
-   },
-   {
-    "f": "Mexican_traditional_piñata_with_lights.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY 4.0",
-    "art": "Paricutina",
-    "desc": "Mexican traditional piñata"
-   },
-   {
-    "f": "Mexican_traditional_piñata_during_a_posada.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY 4.0",
-    "art": "Paricutina",
-    "desc": "Breaking a Mexican traditional piñata"
-   },
-   {
-    "f": "Hitting_a_Mexican_traditional_piñata_at_a_posada.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY 4.0",
-    "art": "Paricutina",
-    "desc": "Breaking a Mexican traditional piñata"
-   },
-   {
-    "f": "Breaking_the_piñata_at_a_traditional_Mexican_Posada.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC0",
-    "art": "Paricutina",
-    "desc": "Breaking a piñata at a traditional Mexican posada"
-   },
-   {
-    "f": "Mexican_traditional_piñatas_decorating_a_hospital_in_Mexico_City.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY 4.0",
-    "art": "Paricutina",
-    "desc": "Mexican traditional piñata"
-   },
-   {
-    "f": "Mexican_piñata.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY 4.0",
-    "art": "Paricutina",
-    "desc": "Mexican traditional piñata"
-   }
-  ]
- },
- "lag-0": {
-  "q": "Lagman",
-  "c": [
-   {
-    "f": "Lagman_Moscow_2023.jpg",
-    "w": 2268,
-    "h": 4032,
-    "lic": "CC BY 4.0",
-    "art": "Svetlov Artem",
-    "desc": "Лагман в ресторане Джонджоли, Москва, 2023"
-   },
-   {
-    "f": "Sune_lagman_(fish)_-_seal,_1300.jpg",
-    "w": 644,
-    "h": 629,
-    "lic": "Public domain",
-    "art": "Unknown authorUnknown author",
-    "desc": "Sune lagman (fish) - seal, 1300"
-   },
-   {
-    "f": "Lagman_avec_salade_et_chou_fermenté,_restaurant_Boukhara,_Lyon_(2021).jpg",
-    "w": 3572,
-    "h": 2268,
-    "lic": "CC BY-SA 4.0",
-    "art": "Sebleouf",
-    "desc": "Un plat de lagman servi au restaurant Boukhara, à Lyon."
-   },
-   {
-    "f": "Rep._Edcel_C._Lagman_(8th_Congress).jpg",
-    "w": 645,
-    "h": 945,
-    "lic": "Public domain",
-    "art": "House of Representatives of the Philippines",
-    "desc": "Official portrait of Edcel C. Lagman during the 8th Congress of the Philippines."
-   },
-   {
-    "f": "Gab_Lagman_at_the_Santiago_Apostol_de_Quingua,_Salubong_Festival.jpg",
-    "w": 2730,
-    "h": 3660,
-    "lic": "CC BY-SA 4.0",
-    "art": "SwarmCheng",
-    "desc": "Float (parade) on December 30, 2002 at 2 pm is the 2nd part the Santiago Apostol de Quingua Salubong Festival 2022 of the Santiago Apostol Church (Plaridel). Ga"
-   },
-   {
-    "f": "Edvin_och_Elna_Lagmans_grav_i_Linköping.jpg",
-    "w": 640,
-    "h": 853,
-    "lic": "CC BY-SA 4.0",
-    "art": "Lundgren8",
-    "desc": "Grave of Edvin and Elna Lagman in Linköping, Sweden"
-   },
-   {
-    "f": "Caden_Lagman_Thumbnail.jpg",
-    "w": 1548,
-    "h": 1587,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kevinfodor",
-    "desc": "Caden Lagman Thumbnail"
-   },
-   {
-    "f": "EdcelGrecoLagman.jpg",
-    "w": 3394,
-    "h": 5091,
-    "lic": "Public domain",
-    "art": "Office of Edcel Greco Lagman",
-    "desc": "Official portrait of Hon. Edcel Greco Lagman."
-   },
-   {
-    "f": "Albay's_1st_district_representative_Krisel_Lagman-Luistro_at_the_Barangay_Secretaries_Provincial_Congress_and_Seminar_Workshop_(03).jpg",
-    "w": 2048,
-    "h": 1365,
-    "lic": "Public domain",
-    "art": "Representative Krisel Lagman-Luistro",
-    "desc": "Barangay Secretaries Provincial Congress and Seminar Workshop Theme: \"Katiwala ng Barangay, Kaagapay ng Bayan\" GoodGovernance #ForThePeople #1DAlbay"
-   },
-   {
-    "f": "Albay's_1st_district_representative_Krisel_Lagman-Luistro_at_the_Barangay_Secretaries_Provincial_Congress_and_Seminar_Workshop_(04).jpg",
-    "w": 2048,
-    "h": 1365,
-    "lic": "Public domain",
-    "art": "Representative Krisel Lagman-Luistro",
-    "desc": "Barangay Secretaries Provincial Congress and Seminar Workshop Theme: \"Katiwala ng Barangay, Kaagapay ng Bayan\" GoodGovernance #ForThePeople #1DAlbay"
-   },
-   {
-    "f": "Albay's_1st_district_representative_Krisel_Lagman-Luistro_at_the_Barangay_Secretaries_Provincial_Congress_and_Seminar_Workshop_(02).jpg",
-    "w": 2048,
-    "h": 1365,
-    "lic": "Public domain",
-    "art": "Representative Krisel Lagman-Luistro",
-    "desc": "Barangay Secretaries Provincial Congress and Seminar Workshop Theme: \"Katiwala ng Barangay, Kaagapay ng Bayan\" GoodGovernance #ForThePeople #1DAlbay"
-   },
-   {
-    "f": "Stark_contrasts_in_Afghanistan_-_080907-F-0168M-071.jpg",
-    "w": 2500,
-    "h": 1660,
-    "lic": "Public domain",
-    "art": "U.S. Air Force photo by Staff Sgt. Samuel Morse/Released",
-    "desc": "BAGRAM AIR FIELD, Afghanistan -- Lush greenery stands in stark contrast to the surrounding desert in Laghman Province, Afghanistan September 7, 2008. In the har"
-   }
-  ]
- },
- "lag-1": {
-  "q": "Laghman noodles",
-  "c": [
-   {
-    "f": "E7870-Dordoy-laghman.jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY-SA 3.0",
-    "art": "Vmenkov",
-    "desc": "A simple meal at a small Dungan- (Huizu-)style restaurant in Dordoy Bazaar, Bishkek. Laghman (a noodle dish), salad, bread, and tea."
-   },
-   {
-    "f": "Mixed_noodles_with_sautéed_lamb_and_chili_at_Bayingolin_Jinsite,_Beijing_(20210408172244).jpg",
-    "w": 3997,
-    "h": 2665,
-    "lic": "CC BY-SA 4.0",
-    "art": "N509FZ",
-    "desc": "CNY35 for this."
-   },
-   {
-    "f": "Mixed_noodles_with_sautéed_lamb_and_chili_at_Bayingolin_Jinsite,_Beijing_(20210408172215).jpg",
-    "w": 4032,
-    "h": 2688,
-    "lic": "CC BY-SA 4.0",
-    "art": "N509FZ",
-    "desc": "CNY35 for this."
-   },
-   {
-    "f": "Lagman_avec_salade_et_chou_fermenté,_restaurant_Boukhara,_Lyon_(2021).jpg",
-    "w": 3572,
-    "h": 2268,
-    "lic": "CC BY-SA 4.0",
-    "art": "Sebleouf",
-    "desc": "Un plat de lagman servi au restaurant Boukhara, à Lyon."
-   },
-   {
-    "f": "Lagman_Moscow_2023.jpg",
-    "w": 2268,
-    "h": 4032,
-    "lic": "CC BY 4.0",
-    "art": "Svetlov Artem",
-    "desc": "Лагман в ресторане Джонджоли, Москва, 2023"
-   },
-   {
-    "f": "Laghman,_Novosibirsk_01.jpg",
-    "w": 3845,
-    "h": 2752,
-    "lic": "CC BY-SA 4.0",
-    "art": "К.Артём.1",
-    "desc": "Laghman in a Novosibirsk cafe, Shlyuz Microdistrict, Sovetsky District, Novosibirsk."
-   },
-   {
-    "f": "Dolan_Uyghur_handmade_noodles_Adelaide.jpg",
-    "w": 2880,
-    "h": 2160,
-    "lic": "CC BY-SA 4.0",
-    "art": "Orderinchaos",
-    "desc": "A plate of laghman (hand-pulled noodles) in the Uyghur style at Dolan Uyghur restaurant, Royston Park, South Australia in February 2020."
-   },
-   {
-    "f": "E7870-dordoy-laghman-crop-768.jpg",
-    "w": 2048,
-    "h": 768,
-    "lic": "CC BY-SA 3.0",
-    "art": "Vmenkov (+ cropping by AVRS)",
-    "desc": "A simple meal at a small Dungan- (Huizu-)style restaurant in Dordoy Bazaar, Bishkek. Laghman (a noodle dish), salad, bread, and tea."
-   },
-   {
-    "f": "Диана_(кафе),_Diana_(cafe).jpg",
-    "w": 2216,
-    "h": 1744,
-    "lic": "CC BY-SA 4.0",
-    "art": "К.Артём.1",
-    "desc": "Laghman with meat and vegetables. Uyghur and Russian cafe in Novosibirsk."
-   },
-   {
-    "f": "Восточный_Базар,_сеть_быстрого_питания_1.jpg",
-    "w": 3088,
-    "h": 1744,
-    "lic": "CC BY-SA 4.0",
-    "art": "К.Артём.1",
-    "desc": "Food from \"Vostochny Bazar\" in shopping mall \"Aura\", Novosibirsk. \"Vostochny Bazar\" is a Russian fast food chain."
-   },
-   {
-    "f": "Mixed_noodles_with_Dapanji_at_Gülhan_Restaurant,_Beijing_(20210413190737).jpg",
-    "w": 4032,
-    "h": 2688,
-    "lic": "CC BY-SA 4.0",
-    "art": "N509FZ",
-    "desc": "CNY25."
-   },
-   {
-    "f": "Xinjiang-style_sautéed_beef_noodles_in_Beijing_(20180425171642).jpg",
-    "w": 4032,
-    "h": 2688,
-    "lic": "CC BY-SA 4.0",
-    "art": "N509FZ",
-    "desc": "​过油肉拌面"
-   }
-  ]
- },
- "lag-2": {
-  "q": "Hand-pulled noodles",
-  "c": [
-   {
-    "f": "202403_Hand-Pulling_Noodles_of_Yafan,_Jinhua.jpg",
-    "w": 4307,
-    "h": 3230,
-    "lic": "CC BY-SA 4.0",
-    "art": "MNXANL",
-    "desc": "It is Yafan Style but the restaurant is in Wangzhaibu, Duohu. Somehow southern Zhejiang does eat hand-pulled noodles, as an outlier in Southern China?"
-   },
-   {
-    "f": "Spicy_hot_oil_seared_hand-pulled_noodles_with_chopped,_pickled_red_chili_and_bok_choy_-_Massachusetts.jpg",
-    "w": 2010,
-    "h": 2010,
-    "lic": "CC0",
-    "art": "Daderot",
-    "desc": "Spicy hot oil seared hand-pulled noodles with chopped, pickled red chili and bok choy - Massachusetts, USA."
-   },
-   {
-    "f": "Spicy_hot_oil_seared_hand-pulled_noodles_and_bok_choy_-_Massachusetts.jpg",
-    "w": 2180,
-    "h": 2183,
-    "lic": "CC0",
-    "art": "Daderot",
-    "desc": "Spicy hot oil seared hand-pulled noodles and bok choy - Massachusetts, USA."
-   },
-   {
-    "f": "Tasty_Hand_Pulled_Noodles_(11601128664).jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 2.0",
-    "art": "Mack Male from Edmonton, AB, Canada",
-    "desc": "Tasty Hand Pulled Noodles"
-   },
-   {
-    "f": "Tasty_Hand_Pulled_Noodles_(11600794225).jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 2.0",
-    "art": "Mack Male from Edmonton, AB, Canada",
-    "desc": "Tasty Hand Pulled Noodles"
-   },
-   {
-    "f": "Tasty_Hand_Pulled_Noodles_(11601013733).jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 2.0",
-    "art": "Mack Male from Edmonton, AB, Canada",
-    "desc": "Tasty Hand Pulled Noodles"
-   },
-   {
-    "f": "Dalian_Liaoning_China_Noodlemaker-01.jpg",
-    "w": 2506,
-    "h": 3759,
-    "lic": "CC BY-SA 4.0",
-    "art": "CEphoto, Uwe Aranas",
-    "desc": "Dalian, Liaoning, China: Noodlemaker in Dalian Laohutan Ocean Park"
-   },
-   {
-    "f": "Hand-pulled_noodles_in_chili_oil,_Greenpoint,_Brooklyn,_October_2025.jpg",
-    "w": 5712,
-    "h": 4284,
-    "lic": "CC BY-SA 4.0",
-    "art": "NevinThompson",
-    "desc": "Hand-pulled noodles in chili oil, Greenpoint, Brooklyn, New York City, United States."
-   },
-   {
-    "f": "202308_Pickled_Mustard_Green_Noodle_with_Braised_Dapai_and_Fried_Tofu_Toppings.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "MNXANL",
-    "desc": "Compared to Northern Wu, Southern Zhejiang use hand-pulled noodle instead of Yangchun Noodle or Kansui Noodle."
-   },
-   {
-    "f": "Old_Bridge_Hand-Pulled_Noodles_restaurant_at_Xizhimen_(20190610185325).jpg",
-    "w": 3742,
-    "h": 2495,
-    "lic": "CC BY-SA 4.0",
-    "art": "N509FZ",
-    "desc": "A few steps from Xizhimen, this one is said to be the original noodle restaurant... therefore queuing is inevitable."
-   },
-   {
-    "f": "Lamian_Toshomen_València.jpg",
-    "w": 3456,
-    "h": 3279,
-    "lic": "CC BY-SA 4.0",
-    "art": "Francesc Fort",
-    "desc": "Plat de Lanmian de costella de porc amb tallarines Toshomen al restaurant Ramen del Norte y del Sur, al Carrer de Pelai."
-   },
-   {
-    "f": "Vedella_amb_Curry_Lamian.jpg",
-    "w": 3472,
-    "h": 4624,
-    "lic": "CC BY-SA 4.0",
-    "art": "Francesc Fort",
-    "desc": "Plat de Ramen a King Baos"
-   }
-  ]
- },
- "lag-3": {
-  "q": "Chorsu Bazaar",
-  "c": [
-   {
-    "f": "Sopol_haykalcha._Chorsu_bozor.jpg",
-    "w": 4284,
-    "h": 5406,
-    "lic": "CC BY-SA 4.0",
-    "art": "Panpanchik",
-    "desc": "A male figurine made of clay. Chorsu bazaar."
-   },
-   {
-    "f": "Chorsu_Bazaar_in_Tashkent_4.jpg",
-    "w": 5968,
-    "h": 3979,
-    "lic": "CC BY-SA 4.0",
-    "art": "Adam Harangozó",
-    "desc": "Chorsu Bazaar in Tashkent"
-   },
-   {
-    "f": "Chorsu_Bazaar_in_Tashkent_3.jpg",
-    "w": 5968,
-    "h": 3979,
-    "lic": "CC BY-SA 4.0",
-    "art": "Adam Harangozó",
-    "desc": "Chorsu Bazaar in Tashkent"
-   },
-   {
-    "f": "Chorsu_Bazaar_in_Tashkent_5.jpg",
-    "w": 5985,
-    "h": 3990,
-    "lic": "CC BY-SA 4.0",
-    "art": "Adam Harangozó",
-    "desc": "Chorsu Bazaar in Tashkent"
-   },
-   {
-    "f": "Chorsu_Market_general_view.jpg",
-    "w": 3824,
-    "h": 2536,
-    "lic": "CC BY-SA 4.0",
-    "art": "Theklan",
-    "desc": "Chorsu azokaren ikuspegi orokorra, Taxkent, Uzbekistan"
-   },
-   {
-    "f": "Chorsu_Bazaar_in_Tashkent_2.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Adam Harangozó",
-    "desc": "Chorsu Bazaar in Tashkent"
-   },
-   {
-    "f": "Chorsu_Bazaar_in_Tashkent.jpg",
-    "w": 5985,
-    "h": 3990,
-    "lic": "CC BY-SA 4.0",
-    "art": "Adam Harangozó",
-    "desc": "Chorsu Bazaar in Tashkent"
-   },
-   {
-    "f": "Vegetable_section_of_Chorsu_Bazaar..JPG",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC0",
-    "art": "Rudolph.A.furtado",
-    "desc": "The large vegetable section of Chorsu Bazaar"
-   },
-   {
-    "f": "Chorsu_bazaar_05.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ayqironlik",
-    "desc": "Chorsu bazaar atmosphere"
-   },
-   {
-    "f": "Tashkent_Chorsu_bazaar_IGP3119.jpg",
-    "w": 4288,
-    "h": 2848,
-    "lic": "CC BY-SA 3.0",
-    "art": "w0zny",
-    "desc": "The making of this document was supported by Wikimedia Polska."
-   },
-   {
-    "f": "Tashkent_Chorsu_bazaar_IGP3146.jpg",
-    "w": 4288,
-    "h": 2848,
-    "lic": "CC BY-SA 3.0",
-    "art": "w0zny",
-    "desc": "The making of this document was supported by Wikimedia Polska."
-   },
-   {
-    "f": "Tashkent_Chorsu_bazaar_IGP3163.jpg",
-    "w": 4288,
-    "h": 2848,
-    "lic": "CC BY-SA 3.0",
-    "art": "w0zny",
-    "desc": "The making of this document was supported by Wikimedia Polska."
-   }
-  ]
- },
- "lag-4": {
-  "q": "Uyghur cuisine",
-  "c": [
-   {
-    "f": "Uyghur_milk_tea.jpg",
-    "w": 2268,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Lajmmoore",
-    "desc": "Ughur milk tea at Afanti Restaurant in Dublin"
-   },
-   {
-    "f": "Uyghur_samsa.jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 3.0",
-    "art": "Mizu basyo",
-    "desc": "samsa Uyghur Style."
-   },
-   {
-    "f": "Dolan_Uyghur_salad_Adelaide.jpg",
-    "w": 2880,
-    "h": 2160,
-    "lic": "CC BY-SA 4.0",
-    "art": "Orderinchaos",
-    "desc": "Dolan cabbage salad (exact name 刀郎特色凉菜 unclear) in the Uyghur style at Dolan Uyghur restaurant, Royston Park, South Australia in February 2020."
-   },
-   {
-    "f": "Shishkebab_Uyghur.jpg",
-    "w": 982,
-    "h": 686,
-    "lic": "CC BY-SA 2.0",
-    "art": "Todenhoff",
-    "desc": "This work is licensed under a Creative Commons Attribution-ShareAlike 2.0 Generic License: www.uni-ulm.de/~bkuerban/resim/Uighur%20life/"
-   },
-   {
-    "f": "Uyghur_Poshkal.jpg",
-    "w": 800,
-    "h": 600,
-    "lic": "CC BY-SA 3.0",
-    "art": "Mizu basyo at Japanese Wikipedia",
-    "desc": "Poshkal (Uyghur food), cooked by family of Mr. Ilham Mahmut (Japan Uyghur Association), Tokyo, Japan"
-   },
-   {
-    "f": "Kanway_Uyghur_cuisine,_The_Hague_(2021)_03.jpg",
-    "w": 4864,
-    "h": 2736,
-    "lic": "CC BY-SA 4.0",
-    "art": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 Intern",
-    "desc": "A small local Uyghur-style restaurant, that is located in the Haaglander capital city of The Hague, South Holland."
-   },
-   {
-    "f": "Kanway_Uyghur_cuisine,_The_Hague_(2021)_01.jpg",
-    "w": 2736,
-    "h": 4864,
-    "lic": "CC BY-SA 4.0",
-    "art": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 Intern",
-    "desc": "A small local Uyghur-style restaurant, that is located in the Haaglander capital city of The Hague, South Holland."
-   },
-   {
-    "f": "Kanway_Uyghur_cuisine,_The_Hague_(2021)_02.jpg",
-    "w": 4864,
-    "h": 2736,
-    "lic": "CC BY-SA 4.0",
-    "art": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 Intern",
-    "desc": "A small local Uyghur-style restaurant, that is located in the Haaglander capital city of The Hague, South Holland."
-   },
-   {
-    "f": "Kanway_Uyghur_cuisine,_The_Hague_(2021)_04.jpg",
-    "w": 4864,
-    "h": 2736,
-    "lic": "CC BY-SA 4.0",
-    "art": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 Intern",
-    "desc": "A small local Uyghur-style restaurant, that is located in the Haaglander capital city of The Hague, South Holland."
-   },
-   {
-    "f": "新疆羊肉串.jpg",
-    "w": 1536,
-    "h": 2048,
-    "lic": "CC BY-SA 2.0",
-    "art": "Alpha from Melbourne, Australia",
-    "desc": "\"新疆羊肉串 Uyghur Lamb Skewers - Chengdu\" by avlxyz is licensed under CC BY-SA 2.0"
-   },
-   {
-    "f": "Dutar_inside_Muqam_Uyghur_Cuisine_(side_view).jpg",
-    "w": 3072,
-    "h": 3864,
-    "lic": "CC BY-SA 4.0",
-    "art": "Yuet Man Lee",
-    "desc": "A dutar inside Muqam Uyghur Cuisine in Richmond, British Columbia, Canada"
-   },
-   {
-    "f": "Uyghur_polu_closeup.JPG",
-    "w": 3072,
-    "h": 2304,
-    "lic": "CC BY-SA 3.0",
-    "art": "Rjanag",
-    "desc": "Uyghur-style pilaf"
+    "art": "Srikant Panda",
+    "desc": "Used to as a dish to serve the food on it. Coconut oul is applied over it to make it look beautiful and keep the food healthy and with a good smell."
    }
   ]
  }
