@@ -259,6 +259,7 @@ content:
             - { value: boerewors, label: "ブルボス(南アフリカ)" }
             - { value: buncha, label: "ブンチャー(ベトナム)" }
             - { value: bougna, label: "ブーニャ(ニューカレドニア)" }
+            - { value: budae, label: "プデチゲ(部隊チゲ)(韓国)" }
             - { value: pupusa, label: "ププサ(エルサルバドル)" }
             - { value: placinta, label: "プラチンタ(モルドバ)" }
             - { value: pljeskavica, label: "プリェスカヴィツァ(セルビア)" }
@@ -287,6 +288,7 @@ content:
             - { value: potatoleaf, label: "ポテトリーフ・シチュー(シエラレオネ)" }
             - { value: poissoncru, label: "ポワソン・クリュ(フランス領ポリネシア(タヒチ))" }
             - { value: pondu, label: "ポンドゥ(コンゴ民主共和国)" }
+            - { value: paodequeijo, label: "ポン・デ・ケージョ(ブラジル(ミナス・ジェライス))" }
             - { value: maqluba, label: "マクルーバ(パレスチナ・ヨルダンほか)" }
             - { value: dosa, label: "マサラ・ドーサ(インド)" }
             - { value: masgouf, label: "マスグーフ(イラク)" }
@@ -337,6 +339,7 @@ content:
             - { value: larb, label: "ラープ(ラオス)" }
             - { value: langos, label: "ラーンゴシュ(ハンガリー)" }
             - { value: risotto, label: "リゾット・アッラ・ミラネーゼ(イタリア(ミラノ))" }
+            - { value: ribollita, label: "リボッリータ(イタリア(トスカーナ))" }
             - { value: rizgras, label: "リ・グラ(ギニア)" }
             - { value: rhubarbcrumble, label: "ルバーブ・クランブル(イギリス)" }
             - { value: rendang, label: "ルンダン(インドネシア)" }
