@@ -1,126 +1,126 @@
 [
  {
-  "f": "Romeritos.jpg",
-  "out": "img/romeritos.jpg",
+  "f": "Budae_jjigae_(28587380901).jpg",
+  "out": "img/budae.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Mexican_traditional_piñata_for_sale_in_Tlalpan,_Mexico_City.jpg",
-  "out": "img/hist/romeritos.jpg",
+  "f": "Korean_War_-_60th_Anniversary_Photo_Archive_-_Scene_of_Seoul_after_the_recapture_of_Seoul_(Flickr_id_14757892683).jpg",
+  "out": "img/hist/budae.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Romeritos_cocinándose.jpg",
-  "out": "img/inl/romeritos-1.jpg",
+  "f": "Budae_jjigae_before_boiling.jpg",
+  "out": "img/inl/budae-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Romeritos_crudos.jpg",
-  "out": "img/inl/romeritos-2.jpg",
+  "f": "Budaejjigae-Street_in_Uijeongbu.jpg",
+  "out": "img/inl/budae-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Mole_poblano,_México.JPG",
-  "out": "img/inl/romeritos-3.jpg",
+  "f": "A56_-_South_Gate_Seoul.jpg",
+  "out": "img/inl/budae-3.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.4
+ },
+ {
+  "f": "Spam_canned_meat_(03-07-2021).jpg",
+  "out": "img/inl/budae-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Catrinas_and_Catrines.jpg",
-  "out": "img/inl/romeritos-4.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Aşure.jpg",
-  "out": "img/anushabur.jpg",
+  "f": "Ribollita_toscana.JPG",
+  "out": "img/ribollita.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Khor_Virap_Monastery_and_Mount_Ararat,_Armenia.jpg",
-  "out": "img/hist/anushabur.jpg",
+  "f": "San_Quirico_d'Orcia_-_typical_farmhouse_on_hill_in_autumn.jpg",
+  "out": "img/hist/ribollita.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Aşurelik_Malzemeler.jpg",
-  "out": "img/inl/anushabur-1.jpg",
+  "f": "Ribollita_Siena.jpg",
+  "out": "img/inl/ribollita-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Mount_Ararat_and_the_Araratian_plain_(cropped).jpg",
-  "out": "img/inl/anushabur-2.jpg",
+  "f": "Bread_of_Florence_(without_salt).jpg",
+  "out": "img/inl/ribollita-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Christmas_tree_at_Yerevan_Rep._Square,_Dec._2018_(2a).jpg",
-  "out": "img/inl/anushabur-3.jpg",
+  "f": "Florence_Duomo_from_Michelangelo_hill.jpg",
+  "out": "img/inl/ribollita-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Turkish_tea_and_ashure.jpg",
-  "out": "img/inl/anushabur-4.jpg",
+  "f": "Brassica_-_Gardenology.org-IMG_0606_bbg09.jpg",
+  "out": "img/inl/ribollita-4.jpg",
   "mode": "wide",
   "fx": 0.5,
-  "fy": 0.5
+  "fy": 0.4
  },
  {
-  "f": "Mofongo_puertoriqueño.jpg",
-  "out": "img/pasteles.jpg",
+  "f": "Cheesebread.jpg",
+  "out": "img/paodequeijo.jpg",
   "mode": "square",
-  "fx": 0.3,
-  "fy": 0.45
+  "fx": 0.5,
+  "fy": 0.5
  },
  {
-  "f": "San_Juan_-_Cobblestones.jpg",
-  "out": "img/hist/pasteles.jpg",
+  "f": "Rua_São_José_-_Ouro_Preto,_Minas_Gerais_-_2022-06-16.jpg",
+  "out": "img/hist/paodequeijo.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Ingredients_for_pasteles.jpg",
-  "out": "img/inl/pasteles-1.jpg",
+  "f": "Pão_de_Queijo_(Brazilian_Cheese_Bread).jpg",
+  "out": "img/inl/paodequeijo-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Plantain_leaf.jpg",
-  "out": "img/inl/pasteles-2.jpg",
+  "f": "Polvilho_azedo.jpg",
+  "out": "img/inl/paodequeijo-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "1855_Colton_Map_of_Cuba,_Jamaica_and_Porto_Rico_-_Geographicus_-_Cuba-colton-1855.jpg",
-  "out": "img/inl/pasteles-3.jpg",
+  "f": "Pão_de_Queijo_atrás_do_vidro_2022_05_12.jpg",
+  "out": "img/inl/paodequeijo-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Parrandas.jpg",
-  "out": "img/inl/pasteles-4.jpg",
+  "f": "Queijo_Minas_da_Serra_da_Canastra.jpg",
+  "out": "img/inl/paodequeijo-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
