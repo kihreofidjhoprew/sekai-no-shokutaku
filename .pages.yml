@@ -157,6 +157,7 @@ content:
             - { value: tavekosi, label: "タヴェ・コシ(アルバニア)" }
             - { value: doubles, label: "ダブルス(トリニダード・トバゴ)" }
             - { value: daraba, label: "ダラバ(チャド)" }
+            - { value: dalbhat, label: "ダルバート(ネパール)" }
             - { value: damper, label: "ダンパー(オーストラリア)" }
             - { value: thieboudienne, label: "チェブジェン(セネガル)" }
             - { value: cevapi, label: "チェヴァピ(ボスニア・ヘルツェゴビナ)" }
@@ -225,6 +226,7 @@ content:
             - { value: padthai, label: "パッタイ(タイ)" }
             - { value: krapao, label: "パッ・カプラオ(ガパオライス)(タイ)" }
             - { value: tucupi, label: "パト・ノ・トゥクピ(ブラジル(パラー))" }
+            - { value: panipuri, label: "パニプリ(インド)" }
             - { value: panettone, label: "パネットーネ(イタリア(ミラノ))" }
             - { value: papa, label: "パパとモロホ(レソト)" }
             - { value: pavlova, label: "パブロバ(オーストラリア・ニュージーランド)" }
