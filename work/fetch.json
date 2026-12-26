@@ -1,110 +1,74 @@
 [
  {
-  "out": "img/budae.jpg",
-  "f": "Budae_jjigae_(28587380901).jpg",
+  "out": "articles/img/sl2-cover.jpg",
+  "f": "Acarajé_2.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Melsj"
+ },
+ {
+  "out": "articles/img/sl2-rice1.jpg",
+  "f": "Plantation_negroes_carrying_rice_in_South_Carolina,_U.S.A,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "lic": "Public domain",
+  "art": "Unknown artistUnknown artist"
+ },
+ {
+  "out": "articles/img/sl2-rice2.jpg",
+  "f": "Oryza_glaberrima_seeds.jpg",
+  "lic": "Public domain",
+  "art": "Jose Hernandez @ USDA-NRCS PLANTS Database"
+ },
+ {
+  "out": "articles/img/sl2-rice3.jpg",
+  "f": "Charleston_South_Carolina-Ashley_River_beyond_flooded_rice_field_at_Middleton_Place_Plantation-20060430150916.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Brian Zinnel"
+ },
+ {
+  "out": "articles/img/sl2-chick1.jpg",
+  "f": "Southern_Fried_Chicken_(17571213826).jpg",
   "lic": "CC BY 2.0",
-  "art": "T.Tseng"
+  "art": "milo-photo from Dublin, Ireland"
  },
  {
-  "out": "img/hist/budae.jpg",
-  "f": "Korean_War_-_60th_Anniversary_Photo_Archive_-_Scene_of_Seoul_after_the_recapture_of_Seoul_(Flickr_id_14757892683).jpg",
+  "out": "articles/img/sl2-chick2.jpg",
+  "f": "Exchange_Hotel.JPG",
+  "lic": "Public domain",
+  "art": "Rutke421 (talk) 23:13, 9 August 2008 (UTC)"
+ },
+ {
+  "out": "articles/img/sl2-acara1.jpg",
+  "f": "Acarajé_1.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Melsj"
+ },
+ {
+  "out": "articles/img/sl2-acara2.jpg",
+  "f": "Baiana-acarajé-Salvador.jpg",
+  "lic": "CC BY 3.0 br",
+  "art": "Rodrigues Pozzebom"
+ },
+ {
+  "out": "articles/img/sl2-acara3.jpg",
+  "f": "Pelourinho_1920.jpg",
+  "lic": "Public domain",
+  "art": "Fred Lowe Soper"
+ },
+ {
+  "out": "articles/img/sl2-mac1.jpg",
+  "f": "Pasta_machine_Thomas_Jefferson.jpg",
+  "lic": "Public domain",
+  "art": "Thomas Jefferson"
+ },
+ {
+  "out": "articles/img/sl2-mac2.jpg",
+  "f": "Kitchen_at_Monticello_in_2014.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "MPSharwood"
+ },
+ {
+  "out": "articles/img/sl2-mac3.jpg",
+  "f": "Baked_macaroni_and_cheese_1.jpg",
   "lic": "CC BY 2.0",
-  "art": "USAG- Humphreys"
- },
- {
-  "out": "img/inl/budae-1.jpg",
-  "f": "Budae_jjigae_before_boiling.jpg",
-  "lic": "CC BY-SA 2.5",
-  "art": "w:ko:user:Dlunch"
- },
- {
-  "out": "img/inl/budae-2.jpg",
-  "f": "Budaejjigae-Street_in_Uijeongbu.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Christian Bolz"
- },
- {
-  "out": "img/inl/budae-3.jpg",
-  "f": "A56_-_South_Gate_Seoul.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Astuary"
- },
- {
-  "out": "img/inl/budae-4.jpg",
-  "f": "Spam_canned_meat_(03-07-2021).jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "PaulGorduiz106"
- },
- {
-  "out": "img/ribollita.jpg",
-  "f": "Ribollita_toscana.JPG",
-  "lic": "CC BY-SA 3.0",
-  "art": "Ithunn"
- },
- {
-  "out": "img/hist/ribollita.jpg",
-  "f": "San_Quirico_d'Orcia_-_typical_farmhouse_on_hill_in_autumn.jpg",
-  "lic": "CC BY 2.0",
-  "art": "Enrico Pighetti"
- },
- {
-  "out": "img/inl/ribollita-1.jpg",
-  "f": "Ribollita_Siena.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Ta4e Negodue"
- },
- {
-  "out": "img/inl/ribollita-2.jpg",
-  "f": "Bread_of_Florence_(without_salt).jpg",
-  "lic": "CC BY 4.0",
-  "art": "Anna.Massini"
- },
- {
-  "out": "img/inl/ribollita-3.jpg",
-  "f": "Florence_Duomo_from_Michelangelo_hill.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Petar Milošević"
- },
- {
-  "out": "img/inl/ribollita-4.jpg",
-  "f": "Brassica_-_Gardenology.org-IMG_0606_bbg09.jpg",
-  "lic": "CC BY-SA 3.0",
-  "art": "Raffi Kojian"
- },
- {
-  "out": "img/paodequeijo.jpg",
-  "f": "Cheesebread.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Murilo manzini"
- },
- {
-  "out": "img/hist/paodequeijo.jpg",
-  "f": "Rua_São_José_-_Ouro_Preto,_Minas_Gerais_-_2022-06-16.jpg",
-  "lic": "CC BY-SA 2.0",
-  "art": "Samory Santos"
- },
- {
-  "out": "img/inl/paodequeijo-1.jpg",
-  "f": "Pão_de_Queijo_(Brazilian_Cheese_Bread).jpg",
-  "lic": "CC BY 2.0",
-  "art": "Joy"
- },
- {
-  "out": "img/inl/paodequeijo-2.jpg",
-  "f": "Polvilho_azedo.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Lichinga"
- },
- {
-  "out": "img/inl/paodequeijo-3.jpg",
-  "f": "Pão_de_Queijo_atrás_do_vidro_2022_05_12.jpg",
-  "lic": "CC0",
-  "art": "Tet"
- },
- {
-  "out": "img/inl/paodequeijo-4.jpg",
-  "f": "Queijo_Minas_da_Serra_da_Canastra.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Frederico Banana"
+  "art": "Martin"
  }
 ]
