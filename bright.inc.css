@@ -201,3 +201,8 @@ body.inner-side #gside .nv.l2,body.inner-side #gside .nv.l3{font-size:13px;min-h
 .gn .gt>img{width:96px;height:auto;min-height:104px;border-radius:0;align-self:stretch}
 .gn .gt span{align-self:center;padding:10px 0}
 @media(max-width:600px){.tl-more img{width:110px}.gn{gap:10px}.gn .gt>img{width:72px;min-height:88px}.gn .gt{gap:10px;padding-right:8px;min-height:88px}.gn .gt b{font-size:15px;line-height:1.35}}
+/* 右メニューの下に「この記事を書いた人」 */
+body.inner-side .side-stack{position:sticky}
+body.inner-side .side-stack>.side-col{position:static}
+body.inner-side .side-stack>.auth{position:static;margin:14px 0 0;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:18px 16px}
+.lay.noauth{grid-template-columns:minmax(0,1fr)!important}

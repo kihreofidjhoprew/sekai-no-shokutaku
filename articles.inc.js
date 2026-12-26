@@ -107,7 +107,7 @@ ${jsonld(ld)}
 <p class="crumb" style="font-size:13px;margin:14px 0"><a href="index.html">${SITE}</a> › <a href="features.html">特集</a> › ${esc(a.title)}</p>
 <div class="arh${a.coverSrc?'':' noimg'}">${a.coverSrc?`<img src="${a.coverSrc}" alt="">`:''}<div class="in">${a.date?`<time datetime="${a.date}">${fmtd(a.date)}</time>`:''}<h1>${esc(a.title)}</h1>${a.desc?`<p>${esc(a.desc)}</p>`:''}</div></div>
 <div class="lay arl"><div><article class="arb">${bodyH}</article>
-${dishes?`<section class="ard"><h2>この特集で紹介した料理</h2>${dishes}</section>`:''}</div><aside class="auth" aria-label="この記事を書いた人"><img src="/author.jpg" alt="異国飯おじさんの似顔絵" width="120" height="120" loading="lazy"><p class="al">この記事を書いた人</p><p class="an">異国飯おじさん</p><p class="ab">世界の珍しい料理を、自分で作って食べるのが何よりの楽しみ。各国の料理の歴史や、現地で語り継がれてきた小話を調べながら、このサイトで紹介しています。</p></aside></div>
+${dishes?`<section class="ard"><h2>この特集で紹介した料理</h2>${dishes}</section>`:''}</div><aside class="auth" aria-label="この記事を書いた人"><img src="/author.jpg" alt="異国飯おじさんの似顔絵" width="120" height="120" loading="lazy"><p class="al">この記事を書いた人</p><p class="an">異国飯おじさん</p><p class="ab">輸入食料品店めぐりと、見たことのない料理を食べるのが楽しみなおじさん。国内で手に入る材料で、本場の味にどこまで近づけられるか、今日も台所で世界の料理を作り続ける。最近は南アジア料理に熱中気味。</p></aside></div>
 <p class="arn"><a href="features.html">← 特集一覧へ</a></p>
 </main>
 <footer><div class="wrap"><a href="index.html">${SITE}</a> | <a href="features.html">特集</a> | <a href="credits.html">画像の著作権表示</a></div></footer>

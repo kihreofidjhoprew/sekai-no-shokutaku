@@ -26,16 +26,21 @@ R.innerHTML=(XM?ban('christmas.html','stollen','世界のクリスマス料理')
 +'<p class="sh2">新着の料理</p><ul class="snew">'+NEW.map(item).join('')+'</ul>'
 +'<p class="sh2">今日の一皿</p><ul class="snew">'+item(today)+'</ul>';
 var RL=document.createElement('div');RL.className='side-rail';RL.id='raill';RL.appendChild(L);
-var RR=document.createElement('div');RR.className='side-rail';RR.id='railr';RR.appendChild(R);
+var RR=document.createElement('div');RR.className='side-rail';RR.id='railr';
+var W=document.createElement('div');W.className='side-stack';W.appendChild(R);RR.appendChild(W);
 document.body.classList.add('inner-side');document.body.appendChild(RL);document.body.appendChild(RR);
+// 「この記事を書いた人」は、左右メニューが出る広い画面では右メニューの下へ移す
+var AU=document.querySelector('.lay>.auth'),AL=AU&&AU.parentNode,amq=matchMedia('(min-width:1600px)');
+function amv(){if(!AU)return;if(amq.matches){if(AU.parentNode!==W){W.appendChild(AU);AL.classList.add('noauth')}}else if(AU.parentNode!==AL){AL.appendChild(AU);AL.classList.remove('noauth')}}
+amv();if(AU)amq.addEventListener?amq.addEventListener('change',function(){amv();place()}):amq.addListener(function(){amv();place()});
 function place(){
  var hd=document.querySelector('body>header');var y0=(hd?hd.getBoundingClientRect().bottom+scrollY:0)+24;
  var ft=document.querySelector('footer');var y1=(ft?ft.getBoundingClientRect().top+scrollY:document.documentElement.scrollHeight)-16;
- [[RL,L],[RR,R]].forEach(function(p){p[0].style.top=y0+'px';p[0].style.height=Math.max(0,y1-y0)+'px';
+ [[RL,L],[RR,W]].forEach(function(p){p[0].style.top=y0+'px';p[0].style.height=Math.max(0,y1-y0)+'px';
   var top=Math.min(80,innerHeight-p[1].offsetHeight-16);p[1].style.top=top+'px'});
 }
 addEventListener('resize',place);
-if(window.ResizeObserver){var ro=new ResizeObserver(place);ro.observe(document.body);ro.observe(L);ro.observe(R)}
+if(window.ResizeObserver){var ro=new ResizeObserver(place);ro.observe(document.body);ro.observe(L);ro.observe(W)}
 place();
 // 食材・スパイス辞典では「分類から探す」を左メニューへ移し、本文を広く使う
 if(here==='glossary.html'){var ga=document.querySelector('.lay>aside.side'),lay=ga&&ga.parentNode,mq=matchMedia('(min-width:1600px)');
