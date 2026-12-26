@@ -1,1 +1,86 @@
-[{"f":"Azeite_de_Dendê_-_Feira_das_Sete_Portas_-_Bahia.jpg","out":"img/sl2-acara1.jpg","mode":"wide","fx":0.5,"fy":0.5}]
+[
+ {
+  "f": "Nepali_dal-bhat-tarkari.jpg",
+  "out": "img/dalbhat.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Kathmandu,_Basantapur,_Street,_Nepal.jpg",
+  "out": "img/hist/dalbhat.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Dal_Bhat_in_Ghorahi_Dang.jpg",
+  "out": "img/inl/dalbhat-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "2015-03-18_Dal_Bhat_Tarkari,Nagarkot_DSCF2224.jpg",
+  "out": "img/inl/dalbhat-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Rice_terraces_in_Annapurna_region_-_panoramio.jpg",
+  "out": "img/inl/dalbhat-3.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Paddy_fields_Bahundanda_Nepal.jpg",
+  "out": "img/inl/dalbhat-4.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Crispy_Pani_Puri.jpg",
+  "out": "img/panipuri.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "A_street_vendor_selling_Gol_Gappas_in_Jamshoro_Sindh_Pakistan.jpg",
+  "out": "img/hist/panipuri.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Golgappe_(Pani_Puri).jpg",
+  "out": "img/inl/panipuri-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Golgappas_and_Tikki_(3).jpg",
+  "out": "img/inl/panipuri-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Puri_For_Pani_Puri.jpg",
+  "out": "img/inl/panipuri-3.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Pani_Puri_Food_by_Ms_Ujwala_KasambeDSCN1250_(6).jpg",
+  "out": "img/inl/panipuri-4.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ }
+]
