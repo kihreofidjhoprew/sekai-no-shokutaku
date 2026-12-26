@@ -40,6 +40,8 @@ else:
     print("前回の記録なし: すべて送ります")
 
 todo = [n for n, h in new.items() if old.get(n) != h]
+# 画像・CSS・JS を先に送り、HTML は最後に送る(新しいHTMLが古いJSを読み込んでしまわないように)
+todo.sort(key=lambda n: n.endswith(".html"))
 print(f"送るファイル: {len(todo)} / {len(new)}")
 
 with open(f"{tmp}/{MAN}", "w", encoding="utf-8") as f:
