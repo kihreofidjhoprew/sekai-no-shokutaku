@@ -193,3 +193,11 @@ body.inner-side #gside .nv.l2,body.inner-side #gside .nv.l3{font-size:13px;min-h
 .ftr::before,.ftr::after{content:"旅するキッチン";flex:0 0 calc(max(16px,calc((100vw - min(1080px,88vw))/2)) - 16px);display:flex;align-items:center;justify-content:center;font-family:"Dela Gothic One",sans-serif;font-size:min(40px,calc(((100vw - 1080px)/2 - 16px)/8.2));letter-spacing:.04em;color:var(--logo,#b5432a);overflow:hidden;white-space:nowrap}
 @media(max-width:1399px){.ftr::before,.ftr::after{content:"";font-size:0}}
 @media(max-width:700px){.ftr{padding:0}.ftr::before,.ftr::after{flex-basis:calc(7vw - 10px)}}
+/* 画像を枠の上下左いっぱいに */
+.tl-more a{padding:0 14px 0 0;align-items:stretch;overflow:hidden;gap:16px;min-height:110px}
+.tl-more img{width:120px;height:auto;min-height:110px;border-radius:0;align-self:stretch}
+.tl-more .tm-t{align-self:center;padding:12px 0}
+.gn .gt{padding:0 12px 0 0;align-items:stretch;overflow:hidden;gap:14px;min-height:104px}
+.gn .gt>img{width:96px;height:auto;min-height:104px;border-radius:0;align-self:stretch}
+.gn .gt span{align-self:center;padding:10px 0}
+@media(max-width:600px){.tl-more img{width:110px}.gn{gap:10px}.gn .gt>img{width:72px;min-height:88px}.gn .gt{gap:10px;padding-right:8px;min-height:88px}.gn .gt b{font-size:15px;line-height:1.35}}
