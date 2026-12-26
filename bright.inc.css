@@ -206,3 +206,6 @@ body.inner-side .side-stack{position:sticky}
 body.inner-side .side-stack>.side-col{position:static}
 body.inner-side .side-stack>.auth{position:static;margin:14px 0 0;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:18px 16px}
 .lay.noauth{grid-template-columns:minmax(0,1fr)!important}
+/* 料理ページなどの上のロゴを大きく */
+header:not(.hero) .logo{font-size:30px}
+@media(max-width:600px){header:not(.hero) .logo{font-size:24px}}
