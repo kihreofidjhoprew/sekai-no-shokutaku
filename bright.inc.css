@@ -209,3 +209,9 @@ body.inner-side .side-stack>.auth{position:static;margin:14px 0 0;background:var
 /* 料理ページなどの上のロゴを大きく */
 header:not(.hero) .logo{font-size:30px}
 @media(max-width:600px){header:not(.hero) .logo{font-size:24px}}
+/* 食材・スパイス辞典のボタン:スパイスの写真を背景に */
+.bn.bn-gl{background-color:#2a1c12;background-size:cover;background-position:center 55%;border-color:transparent;color:#fff}
+.bn.bn-gl .bk{color:#ffcf7a}
+.bn.bn-gl>span:not(.bk){color:rgba(255,255,255,.88)}
+.bn.bn-gl em{color:#ffcf7a}
+.bn.bn-gl:hover{border-color:#ffcf7a}
