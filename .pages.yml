@@ -61,6 +61,7 @@ content:
             - { value: isombe, label: "イソンベ(ルワンダ)" }
             - { value: ifisashi, label: "イフィサシ(ザンビア)" }
             - { value: injera, label: "インジェラとワット(エチオピア)" }
+            - { value: inmuchahan, label: "インムチャーハン(日本)" }
             - { value: schnitzel, label: "ウィンナー・シュニッツェル(オーストリア)" }
             - { value: ugali, label: "ウガリとスクマウィキ(ケニア)" }
             - { value: egusi, label: "エグシスープ(ナイジェリア)" }
