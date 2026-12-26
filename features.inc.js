@@ -3,6 +3,9 @@ module.exports=({D,SITE,BASE,abs,esc,jsonld,fs,path,OUT,XM_IDS,NY_IDS,SL_IDS=[],
 const by=Object.fromEntries(D.map(d=>[d.id,d]));
 const pic=ids=>ids.filter(id=>by[id]).slice(0,4).map(id=>`<img src="img/${id}.jpg" alt="${esc(by[id].n)}" width="300" height="300" loading="lazy">`).join('');
 const BIG=[
+ {h:'a-2026-12-26-slavery2.html',bgimg:'art-sl2-rice3.jpg',kick:'特集記事',t:'世界の奴隷ごはん２',go:'記事を読む',
+  p:'髪に米を隠して海を渡った女性、駅のホームでフライドチキンを売った女性たち、パリ仕込みのマカロニで自由を勝ち取った料理人。料理の腕ひとつで自由を買った人たちの物語です。',
+  picsrc:['art-sl2-cover.jpg','art-sl2-chick1.jpg','art-sl2-mac3.jpg','art-sl2-acara2.jpg'],col:'#3a2a1e'},
  {h:'christmas.html',bg:'stollen',kick:'12月の特集',t:'世界のクリスマス料理',n:XM_IDS.length+'皿',
   p:'シュトーレンやパネットーネのような冬のお菓子、ウクライナや北欧のイブの食卓、真夏の南半球やフィリピンのごちそうまで。世界のクリスマスに並ぶ料理を集めました。',
   pics:['stollen','panettone','lechon','kutia'],col:'#2f4a37'},
@@ -61,7 +64,7 @@ ${jsonld(ld)}
 <main class="wrap">
 <p class="crumb" style="font-size:13px;margin:14px 0"><a href="index.html">${SITE}</a> › 特集</p>
 <div class="fth"><h1>特集</h1><p>季節の行事やテーマごとに、世界の料理をまとめています。</p></div>
-${BIG.map(b=>`<a class="ftb" href="${b.h}"><div class="tx" style="background-image:linear-gradient(90deg,rgba(18,12,8,.82),rgba(18,12,8,.6)),url(img/hist/${b.bg}.jpg);background-color:${b.col}"><span class="kick">${b.kick}</span><h2>${b.t}</h2><p>${b.p}</p><span class="go">${b.n}を見る →</span></div><div class="pics">${pic(b.pics)}</div></a>`).join('\n')}
+${BIG.map(b=>`<a class="ftb" href="${b.h}"><div class="tx" style="background-image:linear-gradient(90deg,rgba(18,12,8,.82),rgba(18,12,8,.6)),url(${b.bgimg||`img/hist/${b.bg}.jpg`});background-color:${b.col}"><span class="kick">${b.kick}</span><h2>${b.t}</h2><p>${b.p}</p><span class="go">${b.go||b.n+'を見る'} →</span></div><div class="pics">${b.picsrc?b.picsrc.map(u=>`<img src="${u}" alt="" width="300" height="300" loading="lazy">`).join(''):pic(b.pics)}</div></a>`).join('\n')}
 ${ART.length?`<section class="fs2"><h2>特集記事</h2><div class="fta">${ART.map(a=>`<a class="ftac" href="${a.file}">${a.coverSrc?`<img src="${a.coverSrc}" alt="" loading="lazy">`:'<i></i>'}<span>${a.date?`<time>${a.date.replace(/-/g,'.')}</time>`:''}<b>${esc(a.title)}</b>${a.desc?`<small>${esc(a.desc)}</small>`:''}</span></a>`).join('')}</div></section>`:''}
 <section class="fs2"><h2>テーマから探す</h2><div class="ftg">${SMALL.map(s=>`<a class="ftc" href="${s[0]}"><img src="img/${s[1]}.jpg" alt="" width="84" height="84" loading="lazy"><div><b>${s[2]}${s[3]?`<small>${s[3]}</small>`:''}</b><span>${s[4]}</span></div></a>`).join('')}</div></section>
 </main>
