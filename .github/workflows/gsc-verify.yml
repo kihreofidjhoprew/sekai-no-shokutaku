@@ -1,0 +1,75 @@
+name: Search Consoleの所有権をgsc-readerに付ける(1回だけ)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  id-token: write
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - id: auth
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: ${{ vars.GCP_WIF_PROVIDER }}
+          service_account: ${{ vars.GCP_SA_EMAIL }}
+          token_format: access_token
+          access_token_scopes: https://www.googleapis.com/auth/siteverification
+
+      - name: 確認用ファイルを受け取る
+        id: tok
+        env:
+          TOKEN: ${{ steps.auth.outputs.access_token }}
+          SITE: ${{ vars.GSC_SITE }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request
+          body = json.dumps({"site": {"type": "SITE", "identifier": os.environ["SITE"]},
+                             "verificationMethod": "FILE"}).encode()
+          req = urllib.request.Request("https://www.googleapis.com/siteVerification/v1/token", data=body,
+              headers={"Authorization": "Bearer " + os.environ["TOKEN"], "Content-Type": "application/json"})
+          name = json.load(urllib.request.urlopen(req))["token"]
+          open("static/" + name, "w").write("google-site-verification: " + name)
+          open(os.environ["GITHUB_OUTPUT"], "a").write(f"name={name}\n")
+          print("確認用ファイル:", name)
+          PY
+
+      - name: 確認用ファイルをサーバーに置く
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          LFTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+        run: |
+          sudo apt-get install -y -qq lftp >/dev/null
+          lftp --env-password -u "$FTP_USERNAME" "$FTP_SERVER" -e "set ftp:ssl-force true; set ftp:ssl-protect-data true; put -O www static/${{ steps.tok.outputs.name }}; bye"
+          sleep 5
+          curl -fsS "${{ vars.GSC_SITE }}${{ steps.tok.outputs.name }}"; echo
+
+      - name: 所有権を確認する
+        env:
+          TOKEN: ${{ steps.auth.outputs.access_token }}
+          SITE: ${{ vars.GSC_SITE }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request, urllib.error
+          body = json.dumps({"site": {"type": "SITE", "identifier": os.environ["SITE"]}}).encode()
+          req = urllib.request.Request("https://www.googleapis.com/siteVerification/v1/webResource?verificationMethod=FILE",
+              data=body, headers={"Authorization": "Bearer " + os.environ["TOKEN"], "Content-Type": "application/json"})
+          try:
+              print("確認できました:", json.load(urllib.request.urlopen(req)))
+          except urllib.error.HTTPError as e:
+              raise SystemExit(f"確認に失敗 {e.code}: {e.read().decode()[:800]}")
+          PY
+
+      - name: 確認用ファイルをリポジトリに残す(公開のたびに消えないように)
+        run: |
+          git config user.name "gsc-bot"
+          git config user.email "gsc-bot@users.noreply.github.com"
+          git add static
+          git commit -m "Search Consoleの確認用ファイル(gsc-reader) [skip ci]" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
