@@ -48,6 +48,12 @@ def query(start, end, dims, limit=25000, state="all"):
             with urllib.request.urlopen(req) as r:
                 got = json.load(r).get("rows", [])
         except urllib.error.HTTPError as e:
+            try:
+                lr = urllib.request.Request("https://searchconsole.googleapis.com/webmasters/v3/sites",
+                                            headers={"Authorization": "Bearer " + TOK})
+                print("このアカウントが見られるサイト:", json.load(urllib.request.urlopen(lr)).get("siteEntry", []))
+            except Exception as e2:
+                print("サイト一覧の取得にも失敗:", e2)
             sys.exit(f"Search Console API エラー {e.code}: {e.read().decode()[:500]}\n"
                      f"(サイト {SITE} にこのアカウントの権限があるか、GSC_SITE の書き方が合っているか確認してください)")
         rows += got
