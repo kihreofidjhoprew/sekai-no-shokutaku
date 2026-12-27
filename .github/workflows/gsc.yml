@@ -2,7 +2,7 @@ name: Search Consoleの数字を保存
 
 on:
   schedule:
-    - cron: "37 20 * * *"   # 毎日 05:37(日本時間)
+    - cron: "37 20 * * *"   # 毎日 05:37(日本時間)。昨日までの速報値を取る
   workflow_dispatch:
 
 permissions:

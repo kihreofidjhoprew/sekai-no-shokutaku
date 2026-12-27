@@ -10,6 +10,8 @@
   gsc/daily/YYYY-MM-DD.json … その日のページ別・検索語別の数字(取得できた最新日)
   gsc/pages.json            … 直近28日の料理ページごとの表示回数・クリック・CTR・平均掲載順位と上位の検索語
   gsc/summary.json          … 直近28日・日別のサイト全体の合計
+  gsc/hourly.json           … 昨日と今日の1時間ごとのサイト全体の数字
+数字は速報値(dataState=all)なので、2〜3日後に確定するまで少し変わることがある。
 """
 import datetime as dt, json, os, sys, urllib.error, urllib.parse, urllib.request
 
@@ -34,13 +36,13 @@ def token():
 TOK = token()
 
 
-def query(start, end, dims, limit=25000):
+def query(start, end, dims, limit=25000, state="all"):
     rows, start_row = [], 0
     while True:
         req = urllib.request.Request(
             API.format(urllib.parse.quote(SITE, safe="")),
             data=json.dumps({"startDate": start, "endDate": end, "dimensions": dims,
-                             "rowLimit": limit, "startRow": start_row, "dataState": "final"}).encode(),
+                             "rowLimit": limit, "startRow": start_row, "dataState": state}).encode(),
             headers={"Authorization": "Bearer " + TOK, "Content-Type": "application/json"})
         try:
             with urllib.request.urlopen(req) as r:
@@ -58,8 +60,9 @@ def r1(x):
     return round(x, 4)
 
 
-today = dt.date.today()
-end = today - dt.timedelta(days=3)          # 確定データは2〜3日遅れ
+JST = dt.timezone(dt.timedelta(hours=9))
+today = dt.datetime.now(JST).date()
+end = today - dt.timedelta(days=1)          # 速報値(dataState=all)を使い、昨日までを取る
 start28 = end - dt.timedelta(days=27)
 S, E = start28.isoformat(), end.isoformat()
 os.makedirs(f"{OUT}/daily", exist_ok=True)
@@ -93,6 +96,12 @@ for url, p in pages.items():
     out[name[:-5] if name.endswith(".html") else name] = {"url": url, **p}
 json.dump({"site": SITE, "from": S, "to": E, "pages": dict(sorted(out.items(), key=lambda kv: -kv[1]["impressions"]))},
           open(f"{OUT}/pages.json", "w"), ensure_ascii=False, indent=1)
+
+# 4) 直近2日の1時間ごとのサイト全体(速報。数字はあとで少し変わることがある)
+hr = query((today - dt.timedelta(days=1)).isoformat(), today.isoformat(), ["hour"], state="hourly_all")
+json.dump({"site": SITE, "hours": [{"hour": r["keys"][0], "clicks": r["clicks"], "impressions": r["impressions"],
+                                    "position": r1(r["position"])} for r in hr]},
+          open(f"{OUT}/hourly.json", "w"), ensure_ascii=False, indent=1)
 
 tc = sum(d["clicks"] for d in summ); ti = sum(d["impressions"] for d in summ)
 print(f"{S}〜{E}: クリック {tc} / 表示 {ti} / ページ {len(out)} / 最新日の行 {len(day)}")
