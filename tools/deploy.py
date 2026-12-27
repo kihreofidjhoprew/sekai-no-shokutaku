@@ -58,6 +58,15 @@ for i in range(0, len(todo), BATCH):
         sys.exit("アップロードに失敗しました")
     print(f"  {min(i + BATCH, len(todo))}/{len(todo)} 完了")
 
+# 今回の組み立てでなくなったファイル(消した記事など)をサーバーからも消す。
+# 組み立ての失敗で大量に消えるのを防ぐため、50件を超えるときは消さない。
+gone = [n for n in old if n not in new]
+if gone and len(gone) <= 50:
+    r = lftp("; ".join(f'rm -f "{remote}/{n}"' for n in gone))
+    print(f"サーバーから消したファイル: {len(gone)} ({', '.join(gone[:10])})")
+elif gone:
+    print(f"なくなったファイルが {len(gone)} 件と多いので、念のため消しません")
+
 r = lftp(f"put -O {remote} {tmp}/{MAN}")
 if r.returncode != 0:
     print(r.stderr[-2000:])
