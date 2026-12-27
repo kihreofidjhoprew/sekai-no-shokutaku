@@ -1,287 +1,1260 @@
 {
- "kujirajiru-0": {
-  "q": "Kujira-jiru",
+ "curanto-0": {
+  "q": "Curanto",
   "c": [
    {
-    "f": "Kujira-jiru_(Whale_soup),_Niigata,_Niigata,_Japan,_November_2021.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Tail furry",
-    "desc": "Whale soup in Kaetsu region, Niigata Prefecture. Whale meat, bottle gourd and pumpkin, photographed in November 2021."
-   }
-  ]
- },
- "kujirajiru-1": {
-  "q": "Whale meat soup Japan",
-  "c": [
-   {
-    "f": "Kujira-jiru_(Whale_soup),_Niigata,_Niigata,_Japan,_November_2021.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Tail furry",
-    "desc": "Whale soup in Kaetsu region, Niigata Prefecture. Whale meat, bottle gourd and pumpkin, photographed in November 2021."
-   }
-  ]
- },
- "kujirajiru-2": {
-  "q": "Matsumae Castle",
-  "c": [
-   {
-    "f": "Matsumae-Castle.jpg",
-    "w": 5400,
-    "h": 3600,
-    "lic": "CC0",
-    "art": "MaedaAkihiko",
-    "desc": "Restored castle tower of Matsumae Castle in Matsumae Town, Hokkaido"
+    "f": "Exprimiendo_milcao.jpg",
+    "w": 585,
+    "h": 653,
+    "lic": "CC BY-SA 3.0",
+    "art": "Lin linao",
+    "desc": "Exprimiendo papas ralladas para quitarles el agua y preparar milcaos, una comida típica de Chiloé (Chile)"
    },
    {
-    "f": "Burg_Matsumae_Plan.jpg",
-    "w": 1050,
+    "f": "Milcaos_crudos.jpg",
+    "w": 673,
+    "h": 690,
+    "lic": "CC BY-SA 3.0",
+    "art": "Lin linao",
+    "desc": "Milcaos crudos, un plato típico de Chiloé (Chile) a base de papas, ingrediente importante del curanto."
+   },
+   {
+    "f": "Chapaleles_crudos.jpg",
+    "w": 748,
+    "h": 717,
+    "lic": "CC BY-SA 3.0",
+    "art": "Lin linao",
+    "desc": "Chapaleles crudos, un plato típico de Chiloé (Chile) a base de papas y harina, ingrediente importante del curanto."
+   },
+   {
+    "f": "Fuego_para_curanto-2.jpg",
+    "w": 854,
+    "h": 642,
+    "lic": "CC BY-SA 3.0",
+    "art": "Lin linao",
+    "desc": "Fuego para calentar las piedras de un curanto, comida típica de Chiloé (Chile) cocinada en un hoyo en la tierra."
+   },
+   {
+    "f": "Kurantu.jpg",
+    "w": 757,
+    "h": 542,
+    "lic": "CC BY-SA 3.0",
+    "art": "Lin linao",
+    "desc": "Piedras al rojo, listas para preparar un curanto, comida típica de Chiloé (Chile) cocinada en un hoyo en la tierra."
+   },
+   {
+    "f": "Leña_para_curanto.JPG",
+    "w": 3012,
+    "h": 2224,
+    "lic": "CC BY-SA 3.0",
+    "art": "Lin linao",
+    "desc": "Fuego para preparar un curanto en Calen, comuna de Dalcahue, Chiloé, Chile."
+   },
+   {
+    "f": "Destape_de_curanto.JPG",
+    "w": 2100,
+    "h": 2304,
+    "lic": "CC BY-SA 3.0",
+    "art": "Lin linao",
+    "desc": "Destape de un curanto en Calen, comuna de Dalcahue, Chiloé, Chile."
+   },
+   {
+    "f": "Asadera_de_chapaleles.jpg",
+    "w": 1740,
+    "h": 1710,
+    "lic": "CC BY-SA 3.0",
+    "art": "Lin linao",
+    "desc": "Asadera llena de chapaleles de curanto, Dalcahue, Chiloé, Chile."
+   },
+   {
+    "f": "Almejas_al_hoyo.jpg",
+    "w": 1676,
+    "h": 2405,
+    "lic": "CC BY-SA 3.0",
+    "art": "Lin linao",
+    "desc": "Un hoyo de curanto en Dalcahue (Chiloé, Chile), lleno de almejas ya cocidas."
+   },
+   {
+    "f": "Destapando_un_curanto.jpg",
+    "w": 1944,
+    "h": 2592,
+    "lic": "CC BY-SA 3.0",
+    "art": "Lin linao",
+    "desc": "Retiro de los pangues que cubren un curanto en Dalcahue, Chiloé, Chile."
+   },
+   {
+    "f": "Chapaleles_de_curanto_cocidos.jpg",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 3.0",
+    "art": "Lin linao",
+    "desc": "Chapales cocidos en un curanto en Dalcahue, Chiloé, Chile."
+   },
+   {
+    "f": "Chapaleles_y_vapor.jpg",
+    "w": 1523,
+    "h": 2376,
+    "lic": "CC BY-SA 3.0",
+    "art": "Lin linao",
+    "desc": "Chapaleles durante el destape de un curanto en Dalcahue, Chiloé, Chile."
+   }
+  ]
+ },
+ "curanto-1": {
+  "q": "Curanto al hoyo Chiloé",
+  "c": []
+ },
+ "curanto-2": {
+  "q": "Palafitos Castro Chiloé",
+  "c": [
+   {
+    "f": "Palafitos,_Castro,_Chiloé,_Chile_-_panoramio.jpg",
+    "w": 1733,
     "h": 1050,
+    "lic": "CC BY-SA 3.0",
+    "art": "rodoluca",
+    "desc": "Palafitos, Castro, Chiloé, Chile"
+   },
+   {
+    "f": "Palafitos_del_Río_Gamboa,_Castro,_Chiloé,_Chile_-_panoramio.jpg",
+    "w": 2166,
+    "h": 1361,
+    "lic": "CC BY-SA 3.0",
+    "art": "rodoluca",
+    "desc": "Palafitos del Río Gamboa, Castro, Chiloé, Chile"
+   },
+   {
+    "f": "Palafitos_de_Castro,_Chiloé.jpg",
+    "w": 1600,
+    "h": 1061,
     "lic": "CC BY-SA 4.0",
-    "art": "Fraxinus2",
-    "desc": "Layout of Matsumae Castle"
+    "art": "Martín Gaitán",
+    "desc": "Castro, Chiloé"
    },
    {
-    "f": "松前城のお堀（_Matsumae_Castle）_-_panoramio.jpg",
-    "w": 3088,
-    "h": 2056,
+    "f": "Palafitos_Chiloe.jpg",
+    "w": 3504,
+    "h": 2336,
+    "lic": "CC BY-SA 4.0",
+    "art": "Cplandco",
+    "desc": "Brightly colored palafitos can be seen around Chiloe."
+   },
+   {
+    "f": "Palafitos_de_Castro.jpg",
+    "w": 2800,
+    "h": 2100,
+    "lic": "CC BY 2.0",
+    "art": "Christian Córdova",
+    "desc": "Palafitos en la ciudad de Castro, Chiloé."
+   },
+   {
+    "f": "Palafitos_-_Castro_-_Chiloe_-_Chile_-_panoramio.jpg",
+    "w": 5074,
+    "h": 1975,
+    "lic": "CC BY-SA 3.0",
+    "art": "littletroll",
+    "desc": "Palafitos - Castro - Chiloe - Chile"
+   },
+   {
+    "f": "Palafitos_de_Castro_con_marea_baja.jpg",
+    "w": 960,
+    "h": 638,
+    "lic": "CC BY-SA 3.0",
+    "art": "andrea carvajal cares",
+    "desc": "Palafitos of Castro at low tide"
+   },
+   {
+    "f": "Palafitos_de_Castro,_Chiloe_-_panoramio.jpg",
+    "w": 2274,
+    "h": 1539,
     "lic": "CC BY 3.0",
-    "art": "pakku",
-    "desc": "松前城のお堀（ Matsumae Castle）"
+    "art": "Gillermo Adolfo",
+    "desc": "Palafitos de Castro, Chiloe"
    },
    {
-    "f": "松前城のさくら（Cherry_blossom_of_the_Matsumae_Castle）_-_panoramio.jpg",
-    "w": 3088,
-    "h": 2056,
-    "lic": "CC BY 3.0",
-    "art": "pakku",
-    "desc": "松前城のさくら（Cherry blossom of the Matsumae Castle）"
+    "f": "Palafitos_-_Castro_-_Chiloe_-_Chile_-_panoramio_(1).jpg",
+    "w": 2816,
+    "h": 2112,
+    "lic": "CC BY-SA 3.0",
+    "art": "littletroll",
+    "desc": "Palafitos - Castro - Chiloe - Chile"
    },
    {
-    "f": "Byobu_of_Matsumae_by_Kodama_Teiryo.jpg",
-    "w": 2880,
-    "h": 1249,
-    "lic": "Public domain",
-    "art": "Kodama Teiryo",
-    "desc": "Byobu of Matsumae by Kodama Teiryo, Matsumae Town Historical Museum, Matsumae, Hokkaido, Japan. The Matsumae Folding Screen, depicts in detail the castle town b"
+    "f": "Chiloé_Castro_Casas_de_palafito_2020-12-14.png",
+    "w": 720,
+    "h": 544,
+    "lic": "CC BY-SA 4.0",
+    "art": "Prácticas Intraescolares",
+    "desc": "Barrio de palafitos en Castro, Chile. Capturado desde el mar."
    },
    {
-    "f": "MatsumaeCastle.jpg",
-    "w": 1779,
-    "h": 1207,
-    "lic": "Public domain",
+    "f": "Palafito_bar,_Castro,_Chiloé,_Chile_-_panoramio.jpg",
+    "w": 2166,
+    "h": 1361,
+    "lic": "CC BY-SA 3.0",
+    "art": "rodoluca",
+    "desc": "Palafito bar, Castro, Chiloé, Chile"
+   },
+   {
+    "f": "Palafito_restaurante_en_Castro.jpg",
+    "w": 960,
+    "h": 720,
+    "lic": "CC BY-SA 3.0",
+    "art": "Rpinto",
+    "desc": "Palafito usado como restaurante en Castro, Chile. Años más tarde se incendió."
+   }
+  ]
+ },
+ "curanto-3": {
+  "q": "Milcao",
+  "c": [
+   {
+    "f": "S4020440.JPG",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 2.5",
     "art": "",
     "desc": ""
    },
    {
-    "f": "Matsumae_Castle,_Hokkaido_-_Apr_24,_2008.jpg",
-    "w": 667,
-    "h": 1000,
-    "lic": "CC BY 2.0",
-    "art": "daita saru",
-    "desc": "Matsumae Castle, Hokkaido, Japan"
+    "f": "Plato_de_lloco.JPG",
+    "w": 800,
+    "h": 600,
+    "lic": "CC BY-SA 3.0",
+    "art": "Lin linao",
+    "desc": "Lloco de carne de chancho, chahuas, milcaos y sopaipillas, plato típico de Chiloé (Chile)"
    },
    {
-    "f": "Matsumae_castle_tower_in_spring.jpg",
-    "w": 4160,
-    "h": 3120,
+    "f": "Milcaos.JPG",
+    "w": 800,
+    "h": 600,
+    "lic": "CC BY-SA 3.0",
+    "art": "Lin linao",
+    "desc": "Milcaos fritos, comida a base de papas, típica de Chiloé (Chile)"
+   },
+   {
+    "f": "Papas_ralladas-coladas.jpg",
+    "w": 656,
+    "h": 581,
+    "lic": "CC BY-SA 3.0",
+    "art": "Lin linao",
+    "desc": "Papas ralladas y exprimidas para preparar milcaos, una comida típica de Chiloé (Chile)"
+   },
+   {
+    "f": "Papas_ralladas-coladas-ox.jpg",
+    "w": 691,
+    "h": 652,
+    "lic": "CC BY-SA 3.0",
+    "art": "Lin linao",
+    "desc": "Papas ralladas y exprimidas (con cambio de color por oxidación) para preparar milcaos, una comida típica de Chiloé (Chile)"
+   },
+   {
+    "f": "Rallando_papas.jpg",
+    "w": 634,
+    "h": 734,
+    "lic": "CC BY-SA 3.0",
+    "art": "Lin linao",
+    "desc": "Rallado de papas para preparar milcaos, una comida típica de Chiloé (Chile)"
+   },
+   {
+    "f": "Exprimiendo_milcao.jpg",
+    "w": 585,
+    "h": 653,
+    "lic": "CC BY-SA 3.0",
+    "art": "Lin linao",
+    "desc": "Exprimiendo papas ralladas para quitarles el agua y preparar milcaos, una comida típica de Chiloé (Chile)"
+   },
+   {
+    "f": "Milcaos_crudos.jpg",
+    "w": 673,
+    "h": 690,
+    "lic": "CC BY-SA 3.0",
+    "art": "Lin linao",
+    "desc": "Milcaos crudos, un plato típico de Chiloé (Chile) a base de papas, ingrediente importante del curanto."
+   },
+   {
+    "f": "Milcaos_fritos.jpg",
+    "w": 865,
+    "h": 768,
     "lic": "CC BY-SA 4.0",
-    "art": "Hiroshi0311",
-    "desc": "桜の時期の松前城"
+    "art": "Lin linao",
+    "desc": "Milcaos fritos y crudos."
    },
    {
-    "f": "松前城.JPG",
-    "w": 1600,
-    "h": 1200,
+    "f": "Milcao.png",
+    "w": 2039,
+    "h": 1318,
     "lic": "CC BY-SA 3.0",
-    "art": "Kazu777 hokkaido",
-    "desc": "北海道松前郡松前町字松城"
+    "art": "Lufke",
+    "desc": "Milcao frito abierto, donde se aprecia su relleno de chicharrones."
    },
    {
-    "f": "さくらにかすむ城_-_panoramio.jpg",
-    "w": 3088,
-    "h": 2056,
-    "lic": "CC BY 3.0",
-    "art": "pakku",
-    "desc": "さくらにかすむ城"
-   },
-   {
-    "f": "Matsumae-jinja.JPG",
-    "w": 2560,
-    "h": 1920,
-    "lic": "CC BY-SA 3.0",
-    "art": "Prosperosity",
-    "desc": "Matsumae Shrine in Matsumae Park."
-   },
-   {
-    "f": "松前神社_-_panoramio.jpg",
-    "w": 3088,
-    "h": 2056,
-    "lic": "CC BY 3.0",
-    "art": "pakku",
-    "desc": "松前神社"
-   }
-  ]
- },
- "kujirajiru-3": {
-  "q": "Esashi Hokkaido herring",
-  "c": [
-   {
-    "f": "Esashi_Nishin_Soba.JPG",
+    "f": "Milcaos_de_curanto.jpg",
     "w": 2592,
     "h": 1944,
     "lic": "CC BY-SA 3.0",
-    "art": "Hhaithait",
-    "desc": "Soba noodles with dried and stewed herring in Yokoyama-ke, Esashi, Hokkaido"
+    "art": "Lin linao",
+    "desc": "Milcaos cocidos en un curanto en Dalcahue, Chiloé, Chile."
    },
    {
-    "f": "江差かもめ島まつり・七夕_night03-巨大ニシンのぼりの周りに並べられた灯籠（2019年）.jpg",
-    "w": 3840,
-    "h": 2160,
-    "lic": "CC BY-SA 4.0",
-    "art": "BATACHAN",
-    "desc": "江差かもめ島まつり・七夕 night03-巨大ニシンのぼりの周りに並べられた灯籠（2019年）"
-   },
-   {
-    "f": "江差かもめ島まつり・七夕_night02-七夕_nightで使われた「巨大ニシンのぼり」-2（2019年）.jpg",
-    "w": 4608,
-    "h": 2592,
-    "lic": "CC BY-SA 4.0",
-    "art": "BATACHAN",
-    "desc": "江差かもめ島まつり・七夕 night02-七夕 nightで使われた「巨大ニシンのぼり」-2（2019年）尾びれ側から撮影"
-   },
-   {
-    "f": "江差かもめ島まつり・七夕_night01-七夕_nightで使われた「巨大ニシンのぼり」-1（2019年）.jpg",
-    "w": 4608,
-    "h": 2592,
-    "lic": "CC BY-SA 4.0",
-    "art": "BATACHAN",
-    "desc": "江差かもめ島まつり・七夕 night01-七夕 nightで使われた「巨大ニシンのぼり」-1（2019年）頭部側から撮影"
-   }
-  ]
- },
- "kujirajiru-4": {
-  "q": "Pacific herring Hokkaido",
-  "c": [
-   {
-    "f": "Nishin-Goten1.jpg",
-    "w": 3648,
-    "h": 2736,
+    "f": "Sacadura_de_milcaos.jpg",
+    "w": 1944,
+    "h": 2245,
     "lic": "CC BY-SA 3.0",
-    "art": "タクナワン",
-    "desc": "Nishin-Goten (Pacific herring Fishermans house) Historical Village of Hokkaidō. Atsubetsuchō-konopporo, Atsubetsu-ku, Sapporo, Japan. Atsubetsu-ku, Sapporo"
+    "art": "Lin linao",
+    "desc": "Extracción de la segunda capa de un curanto, formada por milcaos. Dalcahue, Chiloé, Chile."
    }
   ]
  },
- "kujirajiru-5": {
-  "q": "Osechi Hokkaido",
-  "c": []
- },
- "kujirajiru-6": {
-  "q": "Whale blubber salted",
-  "c": []
- },
- "kujirajiru-7": {
-  "q": "Hakodate morning market",
+ "curanto-4": {
+  "q": "Chiloé church wooden",
   "c": [
    {
-    "f": "Fishing_for_squid,_Hakodate_Morning_Market,_Hokkaido,_Japan.jpg",
-    "w": 3959,
-    "h": 2910,
+    "f": "Fachada_de_la_iglesia_de_San_Juan_(comuna_de_Dalcahue)._Isla_Grande_de_Chiloé._Chile.jpg",
+    "w": 3685,
+    "h": 3774,
     "lic": "CC BY-SA 4.0",
-    "art": "OKJaguar",
-    "desc": "Spectators react with laughter and excitement as an angler snags a live squid at the Hakodate Asaichi (Hakodate Morning Market)."
+    "art": "CARLOS TEIXIDOR CADENAS",
+    "desc": "Forma parte del grupo de 16 iglesias de madera de Chiloé, reconocidas como Patrimonio de la Humanidad por la Unesco."
    },
    {
-    "f": "Hakodate_Morning_Market,_Hakodate_Asaichi,_Hakodate,_2014.jpg",
+    "f": "Lots_of_old_timey_churches_on_Chiloe.jpg",
+    "w": 2304,
+    "h": 3072,
+    "lic": "CC BY 2.0",
+    "art": "Ian Rutherford",
+    "desc": "A lots of \"old timey\" churches on Chiloe in Chile."
+   },
+   {
+    "f": "Iglesia_de_Dallico.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ppn87",
+    "desc": "Iglesia de Dallico, Dalcahue"
+   },
+   {
+    "f": "Iglesia_de_Quinched-fachada.jpg",
+    "w": 819,
+    "h": 1406,
+    "lic": "CC BY-SA 3.0",
+    "art": "Lin linao",
+    "desc": "Capilla de Quinched, comuna de Chonchi, archipiélago de Chiloé, Chile"
+   },
+   {
+    "f": "Capilla_Cristo_Rey,_Putique,_Quinchao,_2019.jpg",
+    "w": 4020,
+    "h": 2680,
+    "lic": "CC BY-SA 4.0",
+    "art": "Draceane",
+    "desc": "Putique, Quinchao, Quinchao Island"
+   },
+   {
+    "f": "Locomotora_Ancud-Castro_-_April_1999.jpg",
+    "w": 1722,
+    "h": 1139,
+    "lic": "CC BY-SA 2.0",
+    "art": "Leonora (Ellie) Enking",
+    "desc": "Castro, on the island of Chiloe in southern Chile. Things to do in Castro include a visit to the main square, the Plaza de Armas, to see the Catedral de San Fra"
+   },
+   {
+    "f": "08._Achao,_Isla_de_Quinchao_(34).JPG",
+    "w": 2970,
+    "h": 2681,
+    "lic": "CC BY 3.0",
+    "art": "Elemaki",
+    "desc": "Iglesia Santa María de Loreto de Achao, declarada Patrimonio de la Humanidad por la UNESCO, en el archipiélago de Chiloé al sur de Chile"
+   },
+   {
+    "f": "Iglesia_de_Caguach.jpg",
+    "w": 766,
+    "h": 750,
+    "lic": "CC BY 3.0",
+    "art": "Jmvgpartner",
+    "desc": "Caguach's Church at Chiloé Island, Chile. UNESCO World Heritage Site"
+   },
+   {
+    "f": "Iglesia_de_San_Juan_-_Dalcahue_2.JPG",
+    "w": 839,
+    "h": 1119,
+    "lic": "CC BY 3.0",
+    "art": "Jmvgpartner",
+    "desc": "San Juan's Church at Dalcahue, Chiloé Island, Chile. UNESCO World Heritage Site."
+   },
+   {
+    "f": "Torre_Iglesia_de_San_Juan_-_Dalcahue.JPG",
+    "w": 692,
+    "h": 922,
+    "lic": "CC BY 3.0",
+    "art": "Jmvgpartner This illustration was made by Jmvgpartner. Please credit this : jmvg",
+    "desc": "San Juan's Church Tower at Dalcahue, Chiloé Island, Chile. UNESCO World Heritage Site"
+   },
+   {
+    "f": "00_3658_Castro,_Chile.jpg",
+    "w": 2048,
+    "h": 1660,
+    "lic": "CC BY-SA 4.0",
+    "art": "W. Bulach",
+    "desc": "View of the city of Castro (about 42,000 inhabitants), a city in southern Chile, capital of the Chilean island of Chiloé. On the left in the picture the wooden "
+   },
+   {
+    "f": "Arcos_Iglesia_de_San_Juan_-_Dalcahue.JPG",
+    "w": 922,
+    "h": 692,
+    "lic": "CC BY 3.0",
+    "art": "Jmvgpartner This illustration was made by Jmvgpartner. Please credit this : jmvg",
+    "desc": "San Juan's Church Arches at Dalcahue, Chiloé Island, Chile. UNESCO World Heritage Site"
+   }
+  ]
+ },
+ "qurutob-0": {
+  "q": "Qurutob",
+  "c": [
+   {
+    "f": "Kurutob_eating_with_hands.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 3.0",
+    "art": "Zlerman",
+    "desc": "Qurutob: eating the traditional way with one's hands"
+   },
+   {
+    "f": "Kurutob_Tajikistan.JPG",
+    "w": 4928,
+    "h": 3264,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ibrahim Rustamov",
+    "desc": "Kurutob (Qurutob) one of the national meals in Tajikistan"
+   },
+   {
+    "f": "Qurut_2.jpg",
+    "w": 3072,
+    "h": 4096,
+    "lic": "CC BY-SA 4.0",
+    "art": "Shavkat Kholov",
+    "desc": "A type of food product, the main ingredient of which is milk"
+   },
+   {
+    "f": "Курутоб.jpg",
+    "w": 736,
+    "h": 920,
+    "lic": "CC0",
+    "art": "Muhammad 9009",
+    "desc": "Kurutob"
+   },
+   {
+    "f": "Курутоб_с_мясом.jpg",
+    "w": 736,
+    "h": 981,
+    "lic": "CC0",
+    "art": "Muhammad 9009",
+    "desc": "Kurutob with meat"
+   },
+   {
+    "f": "Tajik_qurutob_with_meat.png",
+    "w": 1408,
+    "h": 1117,
+    "lic": "CC0",
+    "art": "Zosya95",
+    "desc": "Tajik qurutob with meat"
+   }
+  ]
+ },
+ "qurutob-1": {
+  "q": "Tajik cuisine qurutob",
+  "c": []
+ },
+ "qurutob-2": {
+  "q": "Dushanbe",
+  "c": [
+   {
+    "f": "Eugene_Playing_w_Ipad_(17545277191).jpg",
+    "w": 1743,
+    "h": 1530,
+    "lic": "CC BY 2.0",
+    "art": "Prince Roy from Ho Chi Minh City, Vietnam",
+    "desc": "Trying to Facetime his Momee to bake and send him some chocolate chip cookies!"
+   },
+   {
+    "f": "Panoramic_photo_of_Sleeping_Buddha.jpg",
+    "w": 4096,
+    "h": 2144,
+    "lic": "CC0",
+    "art": "Warm n soothing",
+    "desc": "\"Sleeping Buddha\" found in Ajina Tepe, now sits in Tajikistan National Museum"
+   },
+   {
+    "f": "Bukhoro_Street_intersection_in_Dushanbe_01.jpg",
+    "w": 5712,
+    "h": 4284,
+    "lic": "CC BY-SA 4.0",
+    "art": "Зинҳор Насрӣ",
+    "desc": "Bukhoro Street intersection (former TV Safina intersection) in Dushanbe, Tajikistan"
+   },
+   {
+    "f": "Bukhoro_Street_intersection_in_Dushanbe_02.jpg",
+    "w": 5712,
+    "h": 4284,
+    "lic": "CC BY-SA 4.0",
+    "art": "Зинҳор Насрӣ",
+    "desc": "Bukhoro Street intersection (former TV Safina intersection) in Dushanbe, Tajikistan. A trolleybus and Jura taxi are visible"
+   },
+   {
+    "f": "National_Bank_of_Tajikistan_new_building_project.jpg",
+    "w": 5712,
+    "h": 4284,
+    "lic": "CC BY-SA 4.0",
+    "art": "Зинҳор Насрӣ",
+    "desc": "Architectural project of the new building of the National Bank of Tajikistan"
+   },
+   {
+    "f": "State_Committee_for_Investment_of_Tajikistan_01.jpg",
+    "w": 4284,
+    "h": 5712,
+    "lic": "CC BY-SA 4.0",
+    "art": "Зинҳор Насрӣ",
+    "desc": "Building of the State Committee for Investment and State Property Management of the Republic of Tajikistan in Dushanbe"
+   },
+   {
+    "f": "Friendship_of_Nations_Square_Dushanbe_2026_01.jpg",
+    "w": 4284,
+    "h": 5712,
+    "lic": "CC BY-SA 4.0",
+    "art": "Зинҳор Насрӣ",
+    "desc": "Friendship of Nations Square (Maydon-i Dustii Khalqho) in Dushanbe, street view with trolleybus wires"
+   },
+   {
+    "f": "Ismoili_Somoni_monument_Dushanbe_2026.jpg",
+    "w": 5712,
+    "h": 4284,
+    "lic": "CC BY-SA 4.0",
+    "art": "Зинҳор Насрӣ",
+    "desc": "Ismoil Somoni monument at Friendship of Nations Square in Dushanbe, Tajikistan"
+   },
+   {
+    "f": "Rudaki_Avenue_Dushanbe_2026_01.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Зинҳор Насрӣ",
+    "desc": "Rudaki Avenue in Dushanbe, Tajikistan"
+   },
+   {
+    "f": "Rudaki_Avenue_Dushanbe_2026_02.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Зинҳор Насрӣ",
+    "desc": "Rudaki Avenue in Dushanbe, Tajikistan"
+   },
+   {
+    "f": "Rudaki_Avenue_Dushanbe_2026_03.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Зинҳор Насрӣ",
+    "desc": "Rudaki Avenue in Dushanbe, Tajikistan"
+   },
+   {
+    "f": "Rudaki_Avenue_Dushanbe_2026_04.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Зинҳор Насрӣ",
+    "desc": "Rudaki Avenue in Dushanbe, Tajikistan"
+   }
+  ]
+ },
+ "qurutob-3": {
+  "q": "Qurut dried yogurt balls",
+  "c": []
+ },
+ "qurutob-4": {
+  "q": "Fatir bread Tajikistan",
+  "c": []
+ },
+ "lupulu-0": {
+  "q": "Lu pulu Tonga",
+  "c": []
+ },
+ "lupulu-1": {
+  "q": "Lu sipi Tonga",
+  "c": []
+ },
+ "lupulu-2": {
+  "q": "Umu Tonga",
+  "c": []
+ },
+ "lupulu-3": {
+  "q": "Nukuʻalofa",
+  "c": [
+   {
+    "f": "Royal_Palace,_Nuku'alofa,_Nov_18.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Uhooep",
+    "desc": "Royal Palace, Nuku'alofa, Tonga"
+   },
+   {
+    "f": "Downtown_Nuku'alofa.jpg",
+    "w": 2080,
+    "h": 1544,
+    "lic": "Public domain",
+    "art": "Pilgrim81",
+    "desc": "Downtown Nuku'alofa"
+   },
+   {
+    "f": "Nukuʻalofa_map.png",
+    "w": 1508,
+    "h": 918,
+    "lic": "CC0",
+    "art": "Wikifex",
+    "desc": "Map of Nukuʻalofa including subvillages (2024)"
+   },
+   {
+    "f": "Raintree_Nukuʻalofa.jpg",
+    "w": 1130,
+    "h": 716,
+    "lic": "CC BY-SA 2.5",
+    "art": "Tauʻolunga",
+    "desc": "English: The raintree at the postoffice of Nukuʻalofa"
+   },
+   {
+    "f": "Nuku'alofa_satellite_view.png",
+    "w": 5595,
+    "h": 3478,
+    "lic": "CC BY-SA 4.0",
+    "art": "Landsat 8 and UGS (NASA) - derivative work: Skimel",
+    "desc": "Satellite view of Nuku'alofa, capital of Tonga on Tongatapu island."
+   },
+   {
+    "f": "Nuku'alofa_Skyline.JPG",
+    "w": 2788,
+    "h": 1764,
+    "lic": "CC BY-SA 4.0",
+    "art": "Haanofonua",
+    "desc": "Nuku'alofa Skyline."
+   },
+   {
+    "f": "Nukualofa_Tonga_7.jpg",
+    "w": 4622,
+    "h": 3081,
+    "lic": "CC BY-SA 3.0 de",
+    "art": "Arne Müseler",
+    "desc": "Nuku'alofa, Tonga"
+   },
+   {
+    "f": "The_Scence_In_And_Around_Nuku'alofa_=_ヌクアロファの風景_(36554961182).jpg",
+    "w": 4416,
+    "h": 3072,
+    "lic": "CC BY 2.0",
+    "art": "JIRCAS Library from Tsukuba, Japan",
+    "desc": "JIRCAS Photo Archive &lt;a href=\"https://www.jircas.go.jp/ja/database/photoarchive\" rel=\"nofollow\"&gt;www.jircas.go.jp/ja/database/photoarchive&lt;/a&gt; Author"
+   },
+   {
+    "f": "Nuku’alofa,_Tonga.jpg",
+    "w": 6086,
+    "h": 3804,
+    "lic": "CC BY-SA 4.0",
+    "art": "Axelspace Corporation",
+    "desc": "Around the city of Nuku’alofa, on the island of Tongatapu, Tonga, as viewed by Hodoyoshi-1 satellite."
+   },
+   {
+    "f": "The_Scence_In_And_Around_Nuku'alofa_=_ヌクアロファの風景_(36585559101).jpg",
+    "w": 4416,
+    "h": 3072,
+    "lic": "CC BY 2.0",
+    "art": "JIRCAS Library from Tsukuba, Japan",
+    "desc": "JIRCAS Photo Archive &lt;a href=\"https://www.jircas.go.jp/ja/database/photoarchive\" rel=\"nofollow\"&gt;www.jircas.go.jp/ja/database/photoarchive&lt;/a&gt; Author"
+   },
+   {
+    "f": "JS_Kirisame（DD-104）_anchored_at_Nuku'alofa_Port,_Kingdom_of_Tonga.jpg",
+    "w": 1200,
+    "h": 900,
+    "lic": "CC BY 4.0",
+    "art": "https://www.mod.go.jp/msdf/index.html 海上自衛隊",
+    "desc": "トンガ王国ヌクアロファ港に寄港中の護衛艦「きりさめ」"
+   },
+   {
+    "f": "The_Scence_In_And_Around_Nuku'alofa_=_ヌクアロファの風景_(36585558211).jpg",
+    "w": 4416,
+    "h": 3072,
+    "lic": "CC BY 2.0",
+    "art": "JIRCAS Library from Tsukuba, Japan",
+    "desc": "JIRCAS Photo Archive &lt;a href=\"https://www.jircas.go.jp/ja/database/photoarchive\" rel=\"nofollow\"&gt;www.jircas.go.jp/ja/database/photoarchive&lt;/a&gt; Author"
+   }
+  ]
+ },
+ "lupulu-4": {
+  "q": "Taro leaves",
+  "c": []
+ },
+ "toshikoshisoba-0": {
+  "q": "Toshikoshi soba",
+  "c": [
+   {
+    "f": "Toshikoshi-soba.shop2.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 3.0",
+    "art": "Sobanohito",
+    "desc": "Toshikoshi-soba(年越し蕎麦), shoba-shop(蕎麦店), Tokyo, Japan."
+   },
+   {
+    "f": "Toshikoshi-soba.sarashina.namasoba.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 3.0",
+    "art": "Sobanohito",
+    "desc": "Toshikoshi-soba(年越し蕎麦), Nama-soba(生そば)"
+   },
+   {
+    "f": "Toshikosi-soba20111231.jpg",
+    "w": 2304,
+    "h": 1728,
+    "lic": "CC BY-SA 3.0",
+    "art": "ぷいぷい",
+    "desc": "年越し蕎麦"
+   },
+   {
+    "f": "そば_(8328952311).jpg",
+    "w": 2736,
+    "h": 2736,
+    "lic": "CC BY 2.0",
+    "art": "Takeshi Kuboki from Amagasaki, Japan",
+    "desc": "年越しそば。2012年12月31日。"
+   },
+   {
+    "f": "Toshikoshisoba.jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC BY-SA 4.0",
+    "art": "Tokyofuchu2009",
+    "desc": "年越蕎麦（としこしそば）の販売"
+   },
+   {
+    "f": "Toshikoshi-soba-poster.jpg",
+    "w": 768,
+    "h": 1024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Fuchu",
+    "desc": "年越し蕎麦ポスター"
+   },
+   {
+    "f": "年越蕎麦_(354975045).jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY 2.0",
+    "art": "Kiyonobu Ito",
+    "desc": "海老も山菜も載って豪華。"
+   },
+   {
+    "f": "年越そば_予約受付中_(4227396394).jpg",
+    "w": 1728,
+    "h": 2304,
+    "lic": "CC BY-SA 2.0",
+    "art": "Hideto KOBAYASHI from Machida, Tokyo",
+    "desc": "CEREVO CAM"
+   },
+   {
+    "f": "年越し_(3191656000).jpg",
+    "w": 1704,
+    "h": 2272,
+    "lic": "CC BY-SA 2.0",
+    "art": "Bernat Agullo from Tokyo, Japan",
+    "desc": "IMG_1386"
+   },
+   {
+    "f": "年越し_(3191647418).jpg",
+    "w": 1704,
+    "h": 2272,
+    "lic": "CC BY-SA 2.0",
+    "art": "Bernat Agullo from Tokyo, Japan",
+    "desc": "IMG_1387"
+   },
+   {
+    "f": "年越そば_(3153634248).jpg",
+    "w": 4224,
+    "h": 3168,
+    "lic": "CC BY-SA 2.0",
+    "art": "Osamu Iwasaki from Tokyo, Japan",
+    "desc": "DSCN0274.JPG"
+   },
+   {
+    "f": "年越しそば2020(エビ天).jpg",
+    "w": 1280,
+    "h": 1280,
+    "lic": "CC BY-SA 4.0",
+    "art": "経済特区",
+    "desc": "年越しそば2020(エビ天)の画像"
+   }
+  ]
+ },
+ "toshikoshisoba-1": {
+  "q": "Soba noodles making",
+  "c": [
+   {
+    "f": "Making_soba_by_beggs_in_Asakusa,_Tokyo.jpg",
+    "w": 3072,
+    "h": 2048,
+    "lic": "CC BY 2.0",
+    "art": "beggs from Asakusa, Tokyo",
+    "desc": "Making fresh udon at a noodle shop in Asakusa.IMG_9014"
+   },
+   {
+    "f": "Udon_soba_noodle_making_set.JPG",
+    "w": 2848,
+    "h": 2136,
+    "lic": "CC BY-SA 3.0",
+    "art": "Sakurai Midori",
+    "desc": "Soba (udon) noodle set"
+   },
+   {
+    "f": "Ishiusu_Noodle_Maschine.jpg",
+    "w": 2160,
+    "h": 3840,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mr.ちゅらさん",
+    "desc": "Ishiusu Noodle Maschine at Kisshyoan LaLaport Kadoma"
+   }
+  ]
+ },
+ "toshikoshisoba-2": {
+  "q": "Joya no kane bell",
+  "c": []
+ },
+ "toshikoshisoba-3": {
+  "q": "Kake soba",
+  "c": [
+   {
+    "f": "Kakesoba_of_Tachiguisoba.jpg",
+    "w": 2680,
+    "h": 2244,
+    "lic": "CC0",
+    "art": "毒島みるく",
+    "desc": "立ち食いそばのかけそば"
+   },
+   {
+    "f": "Kakesoba_of_Fuji-soba.jpg",
+    "w": 2223,
+    "h": 1790,
+    "lic": "CC0",
+    "art": "毒島みるく",
+    "desc": "富士そばのかけそば"
+   },
+   {
+    "f": "Mini_fillet_cutlet_donburi_and_kake_soba_at_Fuji_soba,_Kichijoji_(33266336996).jpg",
     "w": 3264,
     "h": 2448,
     "lic": "CC BY-SA 2.0",
-    "art": "bryan...",
-    "desc": "Hakodate Morning Market, Hakodate Asaichi, Hakodate, 2014."
+    "art": "nakashi from Chofu, Tokyo, JAPAN",
+    "desc": "ミニヒレカツ丼セット(かけそば) 名代 富士そば 吉祥寺井ノ頭通り店 03-3398-3511 東京都武蔵野市吉祥寺南町1-2-7 三ツ浜ビル 1F tabelog.com/tokyo/A1320/A132001/13155322/"
    },
    {
-    "f": "Hakodate_Morning_Market_Square_01.JPG",
+    "f": "Kake_soba_with_sansai_by_jetalone_in_Hachioji.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY 2.0",
+    "art": "jetalone",
+    "desc": "Kake soba, sliced welsh onion and sansai"
+   },
+   {
+    "f": "かけ蕎麦と鶏天盛り.jpg",
+    "w": 3559,
+    "h": 2154,
+    "lic": "CC BY-SA 4.0",
+    "art": "KKPCW（Kyu3）",
+    "desc": "かけ蕎麦と鶏天盛り。春日井市の「信州そば処 そば右衛門」で撮影。"
+   },
+   {
+    "f": "HI370284.JPG",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 3.0",
+    "art": "tyuta0055",
+    "desc": "有磯海サービスエリア 有磯海そば、飛騨牛コロッケ"
+   },
+   {
+    "f": "NGO_Kita_Shonaitei_20221115-04.jpg",
+    "w": 5472,
+    "h": 3648,
+    "lic": "CC BY-SA 4.0",
+    "art": "円周率３パーセント",
+    "desc": "庄内亭（名古屋市北区）"
+   },
+   {
+    "f": "玉子入りコロッケそば_20230809.jpg",
+    "w": 2268,
+    "h": 4032,
+    "lic": "CC BY 4.0",
+    "art": "Mikagekawase",
+    "desc": "玉子入りコロッケそば（2023年8月）"
+   },
+   {
+    "f": "Soba_restaurant_by_jetalone_in_Hachioji,_Tokyo.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY 2.0",
+    "art": "jetalone from Soba restaurant Takahashi-Ya in Takao, Hachioji, Tokyo",
+    "desc": "At the foot of Mount TakaoSoba @ Takaozanguchi 高橋家(高尾山口)"
+   },
+   {
+    "f": "弥助そば（西馬音内そば）_01.jpg",
+    "w": 1920,
+    "h": 1080,
+    "lic": "CC BY 4.0",
+    "art": "Sun show du Kae",
+    "desc": "弥助そば（西馬音内そば）"
+   },
+   {
+    "f": "弥助そば（西馬音内そば）_02.jpg",
+    "w": 1920,
+    "h": 1080,
+    "lic": "CC BY 4.0",
+    "art": "Sun show du Kae",
+    "desc": "弥助そば（西馬音内そば）"
+   },
+   {
+    "f": "弥助そば（西馬音内そば）_03.jpg",
+    "w": 1920,
+    "h": 1080,
+    "lic": "CC BY 4.0",
+    "art": "Sun show du Kae",
+    "desc": "弥助そば（西馬音内そば）"
+   }
+  ]
+ },
+ "toshikoshisoba-4": {
+  "q": "Soba buckwheat flowers",
+  "c": [
+   {
+    "f": "Buck_wheat_(soba)_flowers_-_panoramio.jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 3.0",
+    "art": "Toshihiro Matsui",
+    "desc": "Buck wheat (soba) flowers"
+   }
+  ]
+ },
+ "dolma-0": {
+  "q": "Azerbaijani dolma",
+  "c": [
+   {
+    "f": "Tolma_armenio.jpg",
+    "w": 1080,
+    "h": 884,
+    "lic": "CC BY-SA 4.0",
+    "art": "AndyHM",
+    "desc": "Azerbaijani/Turkish dolma"
+   }
+  ]
+ },
+ "dolma-1": {
+  "q": "Yarpaq dolmasi",
+  "c": [
+   {
+    "f": "Təbriz_yarpaq_dolması_2.jpg",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC BY-SA 4.0",
+    "art": "Orartu",
+    "desc": "Vine leaf roll of Tabriz"
+   },
+   {
+    "f": "Yarpaq_dolması.jpg",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY 3.0",
+    "art": "Irada",
+    "desc": "Azerbaijani dish cooked by wrapping round forcemeat mixed with rice in vine leaves or cabbage;"
+   },
+   {
+    "f": "Təbriz_yarpaq_dolması.jpg",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC BY-SA 4.0",
+    "art": "Orartu",
+    "desc": "Vine leaf roll of Tabriz"
+   },
+   {
+    "f": "Azerbaijani_Yarpaq_dolması.JPG",
+    "w": 4601,
+    "h": 3225,
+    "lic": "CC BY-SA 3.0",
+    "art": "Urek Meniashvili",
+    "desc": "Azerbaijani Yarpaq dolması"
+   },
+   {
+    "f": "Təbriz_yarpaq_dolması_3.jpg",
+    "w": 1280,
+    "h": 720,
+    "lic": "CC BY-SA 4.0",
+    "art": "Orartu",
+    "desc": "Vine leaf roll of Tabriz"
+   },
+   {
+    "f": "Azerbaijani_Yarpaq_dolması_1.JPG",
+    "w": 3230,
+    "h": 3225,
+    "lic": "CC BY-SA 3.0",
+    "art": "Urek Meniashvili",
+    "desc": "Azerbaijani Yarpaq dolması"
+   },
+   {
+    "f": "Azerbaijani_Yarpaq_dolması_2.JPG",
+    "w": 4777,
+    "h": 3089,
+    "lic": "CC BY-SA 3.0",
+    "art": "Urek Meniashvili",
+    "desc": "Azerbaijani Yarpaq dolması"
+   },
+   {
+    "f": "Azerbaijani_Yarpaq_dolması_3.JPG",
+    "w": 4214,
+    "h": 3449,
+    "lic": "CC BY-SA 3.0",
+    "art": "Urek Meniashvili",
+    "desc": "Azerbaijani Yarpaq dolması"
+   },
+   {
+    "f": "Postna_sarma_(vegetarian_sarma,_Cuisine_of_Serbia).jpg",
+    "w": 5232,
+    "h": 3790,
+    "lic": "CC BY-SA 4.0",
+    "art": "Petar Milošević",
+    "desc": "vegetarian sarma, Cuisine of Serbia; filling made of walnut and rice, flavours onions, garlic (among others - see Serbian description)"
+   },
+   {
+    "f": "Etli_yaprak_sarma_in_Turkey.jpg",
     "w": 2560,
     "h": 1920,
+    "lic": "CC BY-SA 4.0",
+    "art": "E4024",
+    "desc": "\"Etli yaprak sarma\" in Ankara, Turkey."
+   },
+   {
+    "f": "Sarma.jpg",
+    "w": 2648,
+    "h": 1552,
+    "lic": "CC BY-SA 3.0",
+    "art": "Noumenon",
+    "desc": "Sarma; a kind of dolma. It is a classic of Turkish cuisine."
+   },
+   {
+    "f": "Japrak_me_gjethe_rrushi.jpg",
+    "w": 768,
+    "h": 1024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Blerina.gica",
+    "desc": "Japrak me gjethe rrushi"
+   }
+  ]
+ },
+ "dolma-2": {
+  "q": "Grape leaves vine",
+  "c": [
+   {
+    "f": "Boch_Freres_Kermis_Plate,_coloured_glazes,_c._1880,_grapes_and_vine_leaves_pattern.jpg",
+    "w": 1200,
+    "h": 1200,
+    "lic": "CC BY-SA 4.0",
+    "art": "Davidmadelena",
+    "desc": "Boch Freres Kermis Plate, coloured glazes, c. 1880, grapes and vine leaves pattern."
+   },
+   {
+    "f": "Postna_sarma_(vegetarian_sarma,_Cuisine_of_Serbia).jpg",
+    "w": 5232,
+    "h": 3790,
+    "lic": "CC BY-SA 4.0",
+    "art": "Petar Milošević",
+    "desc": "vegetarian sarma, Cuisine of Serbia; filling made of walnut and rice, flavours onions, garlic (among others - see Serbian description)"
+   },
+   {
+    "f": "Grapes_and_Vine-leaves_MET_DP827631.jpg",
+    "w": 2591,
+    "h": 3681,
+    "lic": "CC0",
+    "art": "{{Creator:Alfred Henry Forrester [Alfred Crowquill]}}",
+    "desc": "Drawing ; Ornament and Architecture; Drawings"
+   },
+   {
+    "f": "White_grapes_on_the_vine_in_Schenna_-_2026-09-16_-_DSC09886.jpg",
+    "w": 8585,
+    "h": 6030,
+    "lic": "CC BY-SA 4.0",
+    "art": "NorbertNagel",
+    "desc": "White grapes and green vine leaves on a hillside in Schenna. Wooded mountain slopes and scattered houses are visible in the blurred background."
+   },
+   {
+    "f": "Vitis_amurensis_(Amur_grape),_fruiting_vine_with_grapes_and_leaves_(SaatPilot).jpg",
+    "w": 3000,
+    "h": 2000,
+    "lic": "CC BY 4.0",
+    "art": "Steffen Bauer SaatPilot",
+    "desc": "Vitis amurensis, the Amur grape (German: Amur-Rebe), is a hardy, deciduous climbing vine of the grape family (Vitaceae), native to the Amur region of north-east"
+   },
+   {
+    "f": "Grape_leaves_Sarma_I.JPG",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY-SA 3.0",
+    "art": "Dianakc",
+    "desc": "Grape leaves Sarma"
+   },
+   {
+    "f": "Grape_leaves_Sarma_II.JPG",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY-SA 3.0",
+    "art": "Dianakc",
+    "desc": "Grape leaves Sarma"
+   },
+   {
+    "f": "Grape_leaves_sold_in_jars.png",
+    "w": 973,
+    "h": 827,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pete unseth",
+    "desc": "Grape leaves have been preserved brine, then packaged in jars."
+   },
+   {
+    "f": "Stuffed_grape_leaves.jpg",
+    "w": 1000,
+    "h": 750,
     "lic": "Public domain",
-    "art": "Abasaa",
-    "desc": "Hakodate Morning Market Square"
+    "art": "Jon Sullivan",
+    "desc": "Image title: Stuffed grapes leaves Image from Public domain images website, http://www.public-domain-image.com/full-image/food-and-drink-public-domain-images-pi"
    },
    {
-    "f": "Hakodate_Morning_Market_函館朝市_-_panoramio.jpg",
-    "w": 1405,
-    "h": 1778,
-    "lic": "CC BY 3.0",
-    "art": "lienyuan lee",
-    "desc": "Hakodate Morning Market 函館朝市"
+    "f": "Liat_Portal_for_Foodie_Disorder_-_Stuffed_grape_leaves_(dolma)_from_San_Francisco_farmers_market.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "HaJunkiyada",
+    "desc": "High-quality photograph by Liat Portal showing stuffed grape leaves purchased at a San Francisco farmers' market and plated for serving. The image documents a t"
    },
    {
-    "f": "Hakodate_Morning_Market_函館朝市_-_panoramio_(1).jpg",
-    "w": 2558,
-    "h": 1797,
-    "lic": "CC BY 3.0",
-    "art": "lienyuan lee",
-    "desc": "Hakodate Morning Market 函館朝市"
+    "f": "Pickled_grape_leaves.jpg",
+    "w": 2860,
+    "h": 3391,
+    "lic": "CC BY-SA 4.0",
+    "art": "Oksana Makarenko (UA-Lora)",
+    "desc": "Pickled grape leaves for making Crimean Tatar sarma"
    },
    {
-    "f": "Hakodate_Hakodate_Morning_Market,_Hakodate_Asaichi,_Hakodate,_Hokkaido,_Japan,_函館朝市,_函館,_北海道,_日本,_はこだてあさいち,_はこだてし,_ほっかいどう,_にっぽん,_にほん_(16721833355).jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 2.0",
-    "art": "bryan...",
-    "desc": "Hakodate Morning Market, Hakodate Asaichi, Hakodate, Hokkaido, Japan, 函館朝市, 函館, 北海道, 日本, はこだてあさいち, はこだてし, ほっかいどう, にっぽん, にほん"
+    "f": "New_grape_vine_(Vitis_vinifera)_leaves,_Ponte_de_Sor,_Portugal_(approx._GPS_location)_julesvernex2.jpg",
+    "w": 5290,
+    "h": 4104,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jules Verne Times Two",
+    "desc": "New grape vine (Vitis vinifera) leaves, Ponte de Sor, Portugal (approx. GPS location)"
+   }
+  ]
+ },
+ "dolma-3": {
+  "q": "Baku old city",
+  "c": []
+ },
+ "dolma-4": {
+  "q": "Dolma Armenia",
+  "c": [
+   {
+    "f": "Dolma_Festival_at_Musa_Ler_(6).jpg",
+    "w": 3529,
+    "h": 1974,
+    "lic": "CC BY-SA 4.0",
+    "art": "Armineaghayan",
+    "desc": "Dolma Festival at Musa Ler"
    },
    {
-    "f": "Hakodate_Hakodate_Morning_Market,_Hakodate_Asaichi,_Hakodate,_Hokkaido,_Japan,_函館朝市,_函館,_北海道,_日本,_はこだてあさいち,_はこだてし,_ほっかいどう,_にっぽん,_にほん_(16720576761).jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 2.0",
-    "art": "bryan...",
-    "desc": "Hakodate Morning Market, Hakodate Asaichi, Hakodate, Hokkaido, Japan, 函館朝市, 函館, 北海道, 日本, はこだてあさいち, はこだてし, ほっかいどう, にっぽん, にほん"
+    "f": "Uduli_Dolma_Festival_(2).jpg",
+    "w": 3872,
+    "h": 2176,
+    "lic": "CC BY-SA 4.0",
+    "art": "Armineaghayan",
+    "desc": "Uduli Dolma Festival"
    },
    {
-    "f": "Hakodate_Hakodate_Morning_Market,_Hakodate_Asaichi,_Hakodate,_Hokkaido,_Japan,_函館朝市,_函館,_北海道,_日本,_はこだてあさいち,_はこだてし,_ほっかいどう,_にっぽん,_にほん_(16695929866).jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 2.0",
-    "art": "bryan...",
-    "desc": "Hakodate Morning Market, Hakodate Asaichi, Hakodate, Hokkaido, Japan, 函館朝市, 函館, 北海道, 日本, はこだてあさいち, はこだてし, ほっかいどう, にっぽん, にほん"
+    "f": "Uduli_Dolma_Festival_(3).jpg",
+    "w": 3065,
+    "h": 1836,
+    "lic": "CC BY-SA 4.0",
+    "art": "Armineaghayan",
+    "desc": "Uduli Dolma Festival"
    },
    {
-    "f": "Hakodate_Hakodate_Morning_Market,_Hakodate_Asaichi,_Hakodate,_Hokkaido,_Japan,_函館朝市,_函館,_北海道,_日本,_はこだてあさいち,_はこだてし,_ほっかいどう,_にっぽん,_にほん_(16578101850).jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 2.0",
-    "art": "bryan...",
-    "desc": "Hakodate Morning Market, Hakodate Asaichi, Hakodate, Hokkaido, Japan, 函館朝市, 函館, 北海道, 日本, はこだてあさいち, はこだてし, ほっかいどう, にっぽん, にほん"
+    "f": "Uduli_Dolma_Festival_(4).jpg",
+    "w": 2166,
+    "h": 3158,
+    "lic": "CC BY-SA 4.0",
+    "art": "Armineaghayan",
+    "desc": "Uduli Dolma Festival"
    },
    {
-    "f": "Hakodate_Hakodate_Morning_Market,_Hakodate_Asaichi,_Hakodate,_Hokkaido,_Japan,_函館朝市,_函館,_北海道,_日本,_はこだてあさいち,_はこだてし,_ほっかいどう,_にっぽん,_にほん_(16558137237).jpg",
-    "w": 2448,
-    "h": 3264,
-    "lic": "CC BY-SA 2.0",
-    "art": "bryan...",
-    "desc": "Hakodate Morning Market, Hakodate Asaichi, Hakodate, Hokkaido, Japan, 函館朝市, 函館, 北海道, 日本, はこだてあさいち, はこだてし, ほっかいどう, にっぽん, にほん"
+    "f": "Uduli_Dolma_Festival_(1).jpg",
+    "w": 3872,
+    "h": 2176,
+    "lic": "CC BY-SA 4.0",
+    "art": "Armineaghayan",
+    "desc": "Uduli Dolma Festival"
    },
    {
-    "f": "Hakodate_Hakodate_Morning_Market,_Hakodate_Asaichi,_Hakodate,_Hokkaido,_Japan,_函館朝市,_函館,_北海道,_日本,_はこだてあさいち,_はこだてし,_ほっかいどう,_にっぽん,_にほん_(16579353749).jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 2.0",
-    "art": "bryan...",
-    "desc": "Hakodate Morning Market, Hakodate Asaichi, Hakodate, Hokkaido, Japan, 函館朝市, 函館, 北海道, 日本, はこだてあさいち, はこだてし, ほっかいどう, にっぽん, にほん"
+    "f": "Armenian_Dolma_with_grape_leaves.jpg",
+    "w": 3897,
+    "h": 3897,
+    "lic": "CC BY-SA 4.0",
+    "art": "Beko",
+    "desc": "Armenian dolma: grape leaves stuffed with meat and rice!"
    },
    {
-    "f": "Hakodate_Hakodate_Morning_Market,_Hakodate_Asaichi,_Hakodate,_Hokkaido,_Japan,_函館朝市,_函館,_北海道,_日本,_はこだてあさいち,_はこだてし,_ほっかいどう,_にっぽん,_にほん_(16577920038).jpg",
-    "w": 2448,
-    "h": 3264,
-    "lic": "CC BY-SA 2.0",
-    "art": "bryan...",
-    "desc": "Hakodate Morning Market, Hakodate Asaichi, Hakodate, Hokkaido, Japan, 函館朝市, 函館, 北海道, 日本, はこだてあさいち, はこだてし, ほっかいどう, にっぽん, にほん"
+    "f": "Sedrak_Mamulyan,_Dolma_festival.jpg",
+    "w": 1955,
+    "h": 2650,
+    "lic": "CC BY-SA 4.0",
+    "art": "Armineaghayan",
+    "desc": "Sedrak Mamulyan during Dolma festival at Musaler"
+   },
+   {
+    "f": "Dolma_Festival,_Hnaberd_(4).jpg",
+    "w": 3872,
+    "h": 2176,
+    "lic": "CC BY-SA 4.0",
+    "art": "Armineaghayan",
+    "desc": "Dolma Festival in Hnaberd"
+   },
+   {
+    "f": "Armenian_dish_dolma_2.jpg",
+    "w": 2732,
+    "h": 1832,
+    "lic": "CC BY-SA 3.0",
+    "art": "Rs4815",
+    "desc": "Armenian dish — Dolma (before cooking)"
+   },
+   {
+    "f": "Dolma_Festival,_Hnaberd_(2).jpg",
+    "w": 3872,
+    "h": 2176,
+    "lic": "CC BY-SA 4.0",
+    "art": "Armineaghayan",
+    "desc": "Dolma Festival in Hnaberd"
+   },
+   {
+    "f": "Dolma_Festival,_Hnaberd_(6).jpg",
+    "w": 3872,
+    "h": 2176,
+    "lic": "CC BY-SA 4.0",
+    "art": "Armineaghayan",
+    "desc": "Dolma Festival in Hnaberd"
+   },
+   {
+    "f": "Dolma_Festival,_Hnaberd_(8).jpg",
+    "w": 3872,
+    "h": 2176,
+    "lic": "CC BY-SA 4.0",
+    "art": "Armineaghayan",
+    "desc": "Dolma Festival in Hnaberd"
    }
   ]
  }
