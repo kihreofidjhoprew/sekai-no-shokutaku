@@ -1,26 +1,26 @@
 {
  "site": "https://tabisurukitchen.com/",
- "from": "2026-11-29",
- "to": "2026-12-26",
+ "from": "2026-11-30",
+ "to": "2026-12-27",
  "pages": {
   "cachupa": {
    "url": "https://tabisurukitchen.com/cachupa.html",
-   "clicks": 18,
-   "impressions": 1713,
-   "ctr": 0.0105,
-   "position": 9.0333,
+   "clicks": 20,
+   "impressions": 1732,
+   "ctr": 0.0115,
+   "position": 8.9873,
    "queries": [
     [
      "カチューパ",
      3,
-     767,
-     10.0013
+     776,
+     9.933
     ],
     [
      "カチューパ と は",
      2,
-     599,
-     8.4007
+     602,
+     8.402
     ],
     [
      "カシューパ レシピ",
@@ -43,8 +43,8 @@
     [
      "カチューパ レシピ",
      0,
-     16,
-     10.375
+     17,
+     10.4118
     ],
     [
      "カチューパレシピ",
@@ -59,25 +59,25 @@
      32.75
     ],
     [
+     "カチュパ",
+     0,
+     3,
+     11.3333
+    ],
+    [
      "カチューパ 料理",
      0,
      3,
      11
-    ],
-    [
-     "カチュパ",
-     0,
-     2,
-     16.5
     ]
    ]
   },
   "roastturkey": {
    "url": "https://tabisurukitchen.com/roastturkey.html",
    "clicks": 14,
-   "impressions": 383,
-   "ctr": 0.0366,
-   "position": 7.1749,
+   "impressions": 388,
+   "ctr": 0.0361,
+   "position": 7.1701,
    "queries": [
     [
      "ローストターキー",
@@ -141,18 +141,87 @@
     ]
    ]
   },
+  "tessa": {
+   "url": "https://tabisurukitchen.com/tessa.html",
+   "clicks": 10,
+   "impressions": 315,
+   "ctr": 0.0317,
+   "position": 8.0603,
+   "queries": [
+    [
+     "てっさ",
+     0,
+     45,
+     8.9556
+    ],
+    [
+     "ふぐ て っ さ 作り方",
+     1,
+     28,
+     7
+    ],
+    [
+     "てっさ 作り方",
+     3,
+     16,
+     6
+    ],
+    [
+     "てっさ ふぐ",
+     0,
+     5,
+     19
+    ],
+    [
+     "ふぐ てっさ 切り方",
+     0,
+     4,
+     4.25
+    ],
+    [
+     "ふぐのてっさ",
+     0,
+     4,
+     7.75
+    ],
+    [
+     "テッサ",
+     0,
+     3,
+     22.6667
+    ],
+    [
+     "フグの皮 レシピ",
+     0,
+     3,
+     1
+    ],
+    [
+     "ふぐ刺し 作り方",
+     0,
+     2,
+     10.5
+    ],
+    [
+     "ふぐ刺身",
+     0,
+     2,
+     6.5
+    ]
+   ]
+  },
   "sinigang": {
    "url": "https://tabisurukitchen.com/sinigang.html",
    "clicks": 0,
-   "impressions": 306,
+   "impressions": 311,
    "ctr": 0,
-   "position": 9.3007,
+   "position": 9.3055,
    "queries": [
     [
      "シニガン",
      0,
-     252,
-     8.9325
+     257,
+     8.9455
     ],
     [
      "しにがん",
@@ -180,87 +249,18 @@
     ]
    ]
   },
-  "tessa": {
-   "url": "https://tabisurukitchen.com/tessa.html",
-   "clicks": 9,
-   "impressions": 304,
-   "ctr": 0.0296,
-   "position": 8.1974,
-   "queries": [
-    [
-     "てっさ",
-     0,
-     45,
-     8.9556
-    ],
-    [
-     "ふぐ て っ さ 作り方",
-     1,
-     27,
-     6.9259
-    ],
-    [
-     "てっさ 作り方",
-     3,
-     15,
-     5.9333
-    ],
-    [
-     "てっさ ふぐ",
-     0,
-     5,
-     19
-    ],
-    [
-     "ふぐ てっさ 切り方",
-     0,
-     4,
-     4.25
-    ],
-    [
-     "ふぐのてっさ",
-     0,
-     4,
-     7.75
-    ],
-    [
-     "テッサ",
-     0,
-     3,
-     22.6667
-    ],
-    [
-     "ふぐ刺し 作り方",
-     0,
-     2,
-     10.5
-    ],
-    [
-     "ふぐ刺身",
-     0,
-     2,
-     6.5
-    ],
-    [
-     "テッサ ふぐ",
-     0,
-     2,
-     34
-    ]
-   ]
-  },
   "bandejapaisa": {
    "url": "https://tabisurukitchen.com/bandejapaisa.html",
    "clicks": 0,
-   "impressions": 224,
+   "impressions": 226,
    "ctr": 0,
-   "position": 8.3973,
+   "position": 8.4159,
    "queries": [
     [
      "バンデハパイサ",
      0,
-     131,
-     8.1679
+     133,
+     8.203
     ],
     [
      "バンデハパイサとは",
@@ -297,15 +297,15 @@
   "bouillabaisse": {
    "url": "https://tabisurukitchen.com/bouillabaisse.html",
    "clicks": 1,
-   "impressions": 216,
-   "ctr": 0.0046,
-   "position": 12.9352,
+   "impressions": 222,
+   "ctr": 0.0045,
+   "position": 12.9099,
    "queries": [
     [
      "ブイヤベース",
      1,
-     146,
-     13.0616
+     152,
+     13.0197
     ],
     [
      "ヴィアベース発祥の地",
@@ -360,9 +360,9 @@
   "vasilopita": {
    "url": "https://tabisurukitchen.com/vasilopita.html",
    "clicks": 5,
-   "impressions": 210,
-   "ctr": 0.0238,
-   "position": 6.3048,
+   "impressions": 212,
+   "ctr": 0.0236,
+   "position": 6.2925,
    "queries": [
     [
      "ヴァシロピタ",
@@ -385,7 +385,7 @@
     [
      "ヴァシロピタ レシピ",
      1,
-     5,
+     6,
      9
     ],
     [
@@ -405,15 +405,15 @@
   "romazava": {
    "url": "https://tabisurukitchen.com/romazava.html",
    "clicks": 1,
-   "impressions": 205,
-   "ctr": 0.0049,
-   "position": 10.0829,
+   "impressions": 210,
+   "ctr": 0.0048,
+   "position": 10.0286,
    "queries": [
     [
      "ロマザヴァ",
      0,
-     14,
-     8.2857
+     15,
+     8.2667
     ],
     [
      "マダガスカル ロマザバ",
@@ -422,22 +422,22 @@
      66.3
     ],
     [
+     "ロマザヴァとは",
+     0,
+     9,
+     8.3333
+    ],
+    [
      "マダガスカルのロマサガ とは",
      0,
      8,
      9.5
     ],
     [
-     "ロマザヴァとは",
-     0,
-     8,
-     8.125
-    ],
-    [
      "ロマザバ",
      0,
-     6,
-     12.5
+     8,
+     11
     ],
     [
      "ルマザーバ",
@@ -474,9 +474,9 @@
   "lechon": {
    "url": "https://tabisurukitchen.com/lechon.html",
    "clicks": 5,
-   "impressions": 202,
-   "ctr": 0.0248,
-   "position": 7.3515,
+   "impressions": 206,
+   "ctr": 0.0243,
+   "position": 7.3689,
    "queries": [
     [
      "レッチョン",
@@ -487,8 +487,8 @@
     [
      "レチョン",
      0,
-     8,
-     9
+     9,
+     9.1111
     ],
     [
      "レチョンベリー",
@@ -543,15 +543,15 @@
   "samosa": {
    "url": "https://tabisurukitchen.com/samosa.html",
    "clicks": 1,
-   "impressions": 197,
-   "ctr": 0.0051,
-   "position": 15.1574,
+   "impressions": 203,
+   "ctr": 0.0049,
+   "position": 15.0296,
    "queries": [
     [
      "サモサ",
      0,
-     114,
-     9.5789
+     117,
+     9.6667
     ],
     [
      "サモサ 食べ方",
@@ -611,16 +611,16 @@
   },
   "stollen": {
    "url": "https://tabisurukitchen.com/stollen.html",
-   "clicks": 5,
-   "impressions": 186,
-   "ctr": 0.0269,
-   "position": 8.9677,
+   "clicks": 6,
+   "impressions": 193,
+   "ctr": 0.0311,
+   "position": 8.8549,
    "queries": [
     [
      "わざわざ シュトーレン",
      0,
-     46,
-     5.1087
+     50,
+     5.16
     ],
     [
      "わざわざシュトーレン",
@@ -681,9 +681,9 @@
   "tangyuan": {
    "url": "https://tabisurukitchen.com/tangyuan.html",
    "clicks": 4,
-   "impressions": 177,
-   "ctr": 0.0226,
-   "position": 10.9153,
+   "impressions": 183,
+   "ctr": 0.0219,
+   "position": 11.459,
    "queries": [
     [
      "汤圆",
@@ -698,16 +698,16 @@
      8.6667
     ],
     [
+     "タンイェン",
+     0,
+     6,
+     68.3333
+    ],
+    [
      "湯丸",
      0,
      6,
      10.1667
-    ],
-    [
-     "タンイェン",
-     0,
-     4,
-     70.75
     ],
     [
      "湯円",
@@ -750,14 +750,14 @@
   "brisket": {
    "url": "https://tabisurukitchen.com/brisket.html",
    "clicks": 3,
-   "impressions": 172,
-   "ctr": 0.0174,
-   "position": 8.75,
+   "impressions": 176,
+   "ctr": 0.017,
+   "position": 8.625,
    "queries": [
     [
      "ブリスケットレシピ",
      1,
-     29,
+     30,
      1
     ],
     [
@@ -769,8 +769,8 @@
     [
      "ブリスケット レシピ",
      0,
-     13,
-     7.1538
+     14,
+     6.7143
     ],
     [
      "ブリスケット 作り方",
@@ -888,9 +888,9 @@
   "kutia": {
    "url": "https://tabisurukitchen.com/kutia.html",
    "clicks": 4,
-   "impressions": 156,
-   "ctr": 0.0256,
-   "position": 8.4936,
+   "impressions": 161,
+   "ctr": 0.0248,
+   "position": 8.5155,
    "queries": [
     [
      "クティア",
@@ -901,8 +901,8 @@
     [
      "kutia",
      0,
-     18,
-     5.9444
+     19,
+     6.1579
     ],
     [
      "クチア",
@@ -921,15 +921,15 @@
   "melomakarona": {
    "url": "https://tabisurukitchen.com/melomakarona.html",
    "clicks": 4,
-   "impressions": 143,
-   "ctr": 0.028,
-   "position": 7.0559,
+   "impressions": 146,
+   "ctr": 0.0274,
+   "position": 7.0822,
    "queries": [
     [
      "メロマカロナ",
      3,
-     51,
-     7.8824
+     52,
+     7.9038
     ],
     [
      "メロマカロナ レシピ",
@@ -960,9 +960,9 @@
   "newyear": {
    "url": "https://tabisurukitchen.com/newyear.html",
    "clicks": 10,
-   "impressions": 139,
-   "ctr": 0.0719,
-   "position": 12.1439,
+   "impressions": 143,
+   "ctr": 0.0699,
+   "position": 12.0909,
    "queries": [
     [
      "世界の お正月料理",
@@ -1002,12 +1002,63 @@
     ]
    ]
   },
+  "credits": {
+   "url": "https://tabisurukitchen.com/credits.html",
+   "clicks": 0,
+   "impressions": 140,
+   "ctr": 0,
+   "position": 11.4929,
+   "queries": [
+    [
+     "\"mr. roderick d. mercado\" -site:cardmri.com -site:facebook.com -site:instagram.com -site:threads.com -site:threads.net -site:linkedin.com -site:x.com -site:twitter.com -site:tiktok.com -site:youtube.com -site:youtu.be -site:reddit.com -site:t.me -site:telegram.me -site:telegram.org -site:pinterest.com -site:vimeo.com",
+     0,
+     2,
+     7
+    ],
+    [
+     "\"church's chicken\" \"mex\" \"mix\" \"mx\" \"méxico\"",
+     0,
+     1,
+     9
+    ],
+    [
+     "\"maria frias\" (appointed or \"steps down\" or board or founder or launches) -site:facebook.com -site:instagram.com -site:threads.net -site:threads.com -site:tiktok.com -site:youtube.com -site:youtu.be -site:reddit.com -site:linkedin.com -site:x.com -site:twitter.com -site:celebritynetworth.com -site:cnwimg.com -site:networthpost.com -site:networthspot.com -site:wealthygorilla.com -site:grizzlybulls.com -site:wealthrank.in -site:iconicbillionaires.com -site:pinterest.com -site:imgur.com -site:giphy.com -site:shutterstock.com -site:dreamstime.com -site:alamy.com -site:etsy.com -site:spokeo.com -site:whitepages.com -site:beenverified.com -site:instantcheckmate.com -site:fastpeoplesearch.com -site:truepeoplesearch.com -site:usphonebook.com -site:intelius.com -site:radaris.com -site:mylife.com -site:truthfinder.com -site:familytreenow.com -site:peoplefinders.com -site:thatsthem.com -site:idcrawl.com -site:zoominfo.com -site:rocketreach.co -site:lusha.com -site:qresear.ch -site:gangstalkingmindcontrolcults.com -site:adsbexchange.com -site:flightaware.com -site:flightradar24.com -site:marinetraffic.com -site:vesselfinder.com -site:legacy.com -site:familysearch.org -site:wikitree.com -site:findagrave.com -site:linktr.ee -site:news.google.com -site:bing.com -site:projects.propublica.org",
+     0,
+     1,
+     7
+    ],
+    [
+     "japan house são paulo",
+     0,
+     1,
+     89
+    ],
+    [
+     "jean-baptiste phou",
+     0,
+     1,
+     24
+    ],
+    [
+     "steven fortier",
+     0,
+     1,
+     38
+    ],
+    [
+     "天山エルファン",
+     0,
+     1,
+     43
+    ]
+   ]
+  },
   "meatpie": {
    "url": "https://tabisurukitchen.com/meatpie.html",
    "clicks": 0,
-   "impressions": 136,
+   "impressions": 138,
    "ctr": 0,
-   "position": 11.3824,
+   "position": 11.7246,
    "queries": [
     [
      "ミートパイ 発祥",
@@ -1064,19 +1115,88 @@
      9
     ],
     [
-     "ミートパイ レシピ オーストラリア",
+     "ミートパイ レシピ アメリカ",
      0,
      1,
-     59
+     63
+    ]
+   ]
+  },
+  "adobo": {
+   "url": "https://tabisurukitchen.com/adobo.html",
+   "clicks": 5,
+   "impressions": 137,
+   "ctr": 0.0365,
+   "position": 6.7153,
+   "queries": [
+    [
+     "アドボ レシピ",
+     0,
+     22,
+     1.9545
+    ],
+    [
+     "アドボ",
+     0,
+     16,
+     6.75
+    ],
+    [
+     "アドボ 本格 レシピ",
+     1,
+     5,
+     1
+    ],
+    [
+     "アドボ 豚肉 レシピ",
+     1,
+     3,
+     1
+    ],
+    [
+     "アドボ フィリピン レシピ",
+     0,
+     3,
+     1
+    ],
+    [
+     "アドボの作り方",
+     0,
+     3,
+     1
+    ],
+    [
+     "アドボ 作り方",
+     0,
+     2,
+     2
+    ],
+    [
+     "アドボとは",
+     0,
+     2,
+     37
+    ],
+    [
+     "フィリピン アドボ レシピ",
+     1,
+     1,
+     1
+    ],
+    [
+     "フィリピン料理 アドボ 作り方",
+     1,
+     1,
+     2
     ]
    ]
   },
   "fufu": {
    "url": "https://tabisurukitchen.com/fufu.html",
    "clicks": 2,
-   "impressions": 135,
-   "ctr": 0.0148,
-   "position": 18.7333,
+   "impressions": 137,
+   "ctr": 0.0146,
+   "position": 18.5766,
    "queries": [
     [
      "ライトスープ",
@@ -1140,132 +1260,12 @@
     ]
    ]
   },
-  "adobo": {
-   "url": "https://tabisurukitchen.com/adobo.html",
-   "clicks": 5,
-   "impressions": 129,
-   "ctr": 0.0388,
-   "position": 6.876,
-   "queries": [
-    [
-     "アドボ レシピ",
-     0,
-     21,
-     1.9524
-    ],
-    [
-     "アドボ",
-     0,
-     15,
-     7.0667
-    ],
-    [
-     "アドボ 本格 レシピ",
-     1,
-     5,
-     1
-    ],
-    [
-     "アドボ 豚肉 レシピ",
-     1,
-     3,
-     1
-    ],
-    [
-     "アドボ フィリピン レシピ",
-     0,
-     3,
-     1
-    ],
-    [
-     "アドボ 作り方",
-     0,
-     2,
-     2
-    ],
-    [
-     "アドボとは",
-     0,
-     2,
-     37
-    ],
-    [
-     "フィリピン アドボ レシピ",
-     1,
-     1,
-     1
-    ],
-    [
-     "フィリピン料理 アドボ 作り方",
-     1,
-     1,
-     2
-    ],
-    [
-     "adobo",
-     0,
-     1,
-     57
-    ]
-   ]
-  },
-  "credits": {
-   "url": "https://tabisurukitchen.com/credits.html",
-   "clicks": 0,
-   "impressions": 128,
-   "ctr": 0,
-   "position": 11.9766,
-   "queries": [
-    [
-     "\"mr. roderick d. mercado\" -site:cardmri.com -site:facebook.com -site:instagram.com -site:threads.com -site:threads.net -site:linkedin.com -site:x.com -site:twitter.com -site:tiktok.com -site:youtube.com -site:youtu.be -site:reddit.com -site:t.me -site:telegram.me -site:telegram.org -site:pinterest.com -site:vimeo.com",
-     0,
-     2,
-     7
-    ],
-    [
-     "\"church's chicken\" \"mex\" \"mix\" \"mx\" \"méxico\"",
-     0,
-     1,
-     9
-    ],
-    [
-     "\"maria frias\" (appointed or \"steps down\" or board or founder or launches) -site:facebook.com -site:instagram.com -site:threads.net -site:threads.com -site:tiktok.com -site:youtube.com -site:youtu.be -site:reddit.com -site:linkedin.com -site:x.com -site:twitter.com -site:celebritynetworth.com -site:cnwimg.com -site:networthpost.com -site:networthspot.com -site:wealthygorilla.com -site:grizzlybulls.com -site:wealthrank.in -site:iconicbillionaires.com -site:pinterest.com -site:imgur.com -site:giphy.com -site:shutterstock.com -site:dreamstime.com -site:alamy.com -site:etsy.com -site:spokeo.com -site:whitepages.com -site:beenverified.com -site:instantcheckmate.com -site:fastpeoplesearch.com -site:truepeoplesearch.com -site:usphonebook.com -site:intelius.com -site:radaris.com -site:mylife.com -site:truthfinder.com -site:familytreenow.com -site:peoplefinders.com -site:thatsthem.com -site:idcrawl.com -site:zoominfo.com -site:rocketreach.co -site:lusha.com -site:qresear.ch -site:gangstalkingmindcontrolcults.com -site:adsbexchange.com -site:flightaware.com -site:flightradar24.com -site:marinetraffic.com -site:vesselfinder.com -site:legacy.com -site:familysearch.org -site:wikitree.com -site:findagrave.com -site:linktr.ee -site:news.google.com -site:bing.com -site:projects.propublica.org",
-     0,
-     1,
-     7
-    ],
-    [
-     "japan house são paulo",
-     0,
-     1,
-     89
-    ],
-    [
-     "jean-baptiste phou",
-     0,
-     1,
-     24
-    ],
-    [
-     "steven fortier",
-     0,
-     1,
-     38
-    ],
-    [
-     "天山エルファン",
-     0,
-     1,
-     43
-    ]
-   ]
-  },
   "lebkuchen": {
    "url": "https://tabisurukitchen.com/lebkuchen.html",
    "clicks": 4,
-   "impressions": 127,
-   "ctr": 0.0315,
-   "position": 12.2598,
+   "impressions": 129,
+   "ctr": 0.031,
+   "position": 12.1473,
    "queries": [
     [
      "レープクーヘン",
@@ -1332,9 +1332,9 @@
   "svickova": {
    "url": "https://tabisurukitchen.com/svickova.html",
    "clicks": 4,
-   "impressions": 124,
-   "ctr": 0.0323,
-   "position": 9.4758,
+   "impressions": 126,
+   "ctr": 0.0317,
+   "position": 9.4762,
    "queries": [
     [
      "スヴィチュコヴァー",
@@ -1361,6 +1361,12 @@
      9
     ],
     [
+     "スヴィーチュコヴァー",
+     0,
+     3,
+     9
+    ],
+    [
      "スヴィーチコヴァー",
      0,
      2,
@@ -1371,27 +1377,21 @@
      0,
      1,
      19
-    ],
-    [
-     "スヴィーチュコヴァー",
-     0,
-     1,
-     8
     ]
    ]
   },
   "plov": {
    "url": "https://tabisurukitchen.com/plov.html",
    "clicks": 2,
-   "impressions": 123,
-   "ctr": 0.0163,
-   "position": 12.9837,
+   "impressions": 126,
+   "ctr": 0.0159,
+   "position": 12.9048,
    "queries": [
     [
      "プロフ",
      2,
-     66,
-     10.7424
+     68,
+     10.7206
     ],
     [
      "デブジラ",
@@ -1449,12 +1449,69 @@
     ]
    ]
   },
+  "kibbeh": {
+   "url": "https://tabisurukitchen.com/kibbeh.html",
+   "clicks": 0,
+   "impressions": 121,
+   "ctr": 0,
+   "position": 6.8595,
+   "queries": [
+    [
+     "レバノンのキッペの特徴は？",
+     0,
+     12,
+     3.8333
+    ],
+    [
+     "キッカブの作り方",
+     0,
+     7,
+     5.4286
+    ],
+    [
+     "レバノン キッベ 特徴",
+     0,
+     5,
+     9.4
+    ],
+    [
+     "レバノンのキッベの特徴は？",
+     0,
+     5,
+     6.4
+    ],
+    [
+     "kibbeh",
+     0,
+     4,
+     23
+    ],
+    [
+     "キッベ",
+     0,
+     3,
+     8
+    ],
+    [
+     "kibbah",
+     0,
+     1,
+     6
+    ],
+    [
+     "レバノンのキャベの特徴は",
+     0,
+     1,
+     7
+    ]
+   ]
+  },
   "tagine": {
    "url": "https://tabisurukitchen.com/tagine.html",
    "clicks": 0,
-   "impressions": 118,
+   "impressions": 119,
    "ctr": 0,
-   "position": 12.3051,
+   "position": 12.2941,
    "queries": [
     [
      "タジン",
@@ -1518,69 +1575,12 @@
     ]
    ]
   },
-  "kibbeh": {
-   "url": "https://tabisurukitchen.com/kibbeh.html",
-   "clicks": 0,
-   "impressions": 113,
-   "ctr": 0,
-   "position": 6.9558,
-   "queries": [
-    [
-     "レバノンのキッペの特徴は？",
-     0,
-     11,
-     3.6364
-    ],
-    [
-     "キッカブの作り方",
-     0,
-     7,
-     5.4286
-    ],
-    [
-     "レバノン キッベ 特徴",
-     0,
-     5,
-     9.4
-    ],
-    [
-     "レバノンのキッベの特徴は？",
-     0,
-     5,
-     6.4
-    ],
-    [
-     "kibbeh",
-     0,
-     4,
-     23
-    ],
-    [
-     "キッベ",
-     0,
-     3,
-     8
-    ],
-    [
-     "kibbah",
-     0,
-     1,
-     6
-    ],
-    [
-     "レバノンのキャベの特徴は",
-     0,
-     1,
-     7
-    ]
-   ]
-  },
   "langos": {
    "url": "https://tabisurukitchen.com/langos.html",
    "clicks": 1,
-   "impressions": 112,
-   "ctr": 0.0089,
-   "position": 11.7768,
+   "impressions": 114,
+   "ctr": 0.0088,
+   "position": 11.7018,
    "queries": [
     [
      "ランゴス",
@@ -1607,16 +1607,16 @@
      30.3333
     ],
     [
+     "ランゴッシュ",
+     0,
+     2,
+     15.5
+    ],
+    [
      "ランゴスとは",
      0,
      1,
      11
-    ],
-    [
-     "ランゴッシュ",
-     0,
-     1,
-     22
     ],
     [
      "ラーンゴシュ ハンガリー",
@@ -1635,9 +1635,9 @@
   "dosa": {
    "url": "https://tabisurukitchen.com/dosa.html",
    "clicks": 1,
-   "impressions": 109,
-   "ctr": 0.0092,
-   "position": 11.6239,
+   "impressions": 110,
+   "ctr": 0.0091,
+   "position": 11.5818,
    "queries": [
     [
      "マサラドサ",
@@ -1704,15 +1704,15 @@
   "gumbo": {
    "url": "https://tabisurukitchen.com/gumbo.html",
    "clicks": 1,
-   "impressions": 108,
-   "ctr": 0.0093,
-   "position": 25.6389,
+   "impressions": 110,
+   "ctr": 0.0091,
+   "position": 25.4091,
    "queries": [
     [
      "ガンボ",
      1,
-     56,
-     11.7679
+     58,
+     11.8103
     ],
     [
      "ガンボー",
@@ -1770,27 +1770,12 @@
     ]
    ]
   },
-  "hallaca": {
-   "url": "https://tabisurukitchen.com/hallaca.html",
-   "clicks": 2,
-   "impressions": 106,
-   "ctr": 0.0189,
-   "position": 4.6792,
-   "queries": [
-    [
-     "アジャカ ベネズエラ",
-     0,
-     3,
-     4.6667
-    ]
-   ]
-  },
   "banhchung": {
    "url": "https://tabisurukitchen.com/banhchung.html",
    "clicks": 0,
-   "impressions": 106,
+   "impressions": 110,
    "ctr": 0,
-   "position": 9.5755,
+   "position": 9.4727,
    "queries": [
     [
      "banh chung",
@@ -1827,6 +1812,21 @@
      0,
      1,
      7
+    ]
+   ]
+  },
+  "hallaca": {
+   "url": "https://tabisurukitchen.com/hallaca.html",
+   "clicks": 2,
+   "impressions": 107,
+   "ctr": 0.0187,
+   "position": 4.6449,
+   "queries": [
+    [
+     "アジャカ ベネズエラ",
+     0,
+     4,
+     3.75
     ]
    ]
   },
@@ -1902,15 +1902,15 @@
   "pelmeni": {
    "url": "https://tabisurukitchen.com/pelmeni.html",
    "clicks": 3,
-   "impressions": 101,
-   "ctr": 0.0297,
-   "position": 11.2376,
+   "impressions": 103,
+   "ctr": 0.0291,
+   "position": 11.2233,
    "queries": [
     [
      "ペリメニ レシピ",
      3,
-     52,
-     9.3654
+     54,
+     9.4074
     ],
     [
      "ペリメニ",
@@ -1959,9 +1959,9 @@
   "tourtiere": {
    "url": "https://tabisurukitchen.com/tourtiere.html",
    "clicks": 6,
-   "impressions": 99,
-   "ctr": 0.0606,
-   "position": 7.0808,
+   "impressions": 100,
+   "ctr": 0.06,
+   "position": 7.12,
    "queries": [
     [
      "トゥルティエールとは",
@@ -1970,16 +1970,16 @@
      6.7778
     ],
     [
+     "トゥルティエール",
+     0,
+     6,
+     9.1667
+    ],
+    [
      "トゥルティエール カナダ",
      0,
      6,
      7.8333
-    ],
-    [
-     "トゥルティエール",
-     0,
-     5,
-     8.8
     ],
     [
      "tourtiere",
@@ -2004,9 +2004,9 @@
   "nasigoreng": {
    "url": "https://tabisurukitchen.com/nasigoreng.html",
    "clicks": 0,
-   "impressions": 97,
+   "impressions": 100,
    "ctr": 0,
-   "position": 22.5464,
+   "position": 22.1,
    "queries": [
     [
      "ナシゴレン 歴史",
@@ -2073,9 +2073,9 @@
   "feijoada": {
    "url": "https://tabisurukitchen.com/feijoada.html",
    "clicks": 5,
-   "impressions": 91,
-   "ctr": 0.0549,
-   "position": 11.8901,
+   "impressions": 94,
+   "ctr": 0.0532,
+   "position": 12.5213,
    "queries": [
     [
      "フェイジョアーダ 歴史",
@@ -2118,15 +2118,15 @@
   "pastizzi": {
    "url": "https://tabisurukitchen.com/pastizzi.html",
    "clicks": 0,
-   "impressions": 90,
+   "impressions": 93,
    "ctr": 0,
-   "position": 8.5333,
+   "position": 8.4624,
    "queries": [
     [
      "パスティッツィ",
      0,
-     16,
-     12.9375
+     17,
+     12.7647
     ],
     [
      "パスティッチ",
@@ -2154,81 +2154,12 @@
     ]
    ]
   },
-  "fishchips": {
-   "url": "https://tabisurukitchen.com/fishchips.html",
-   "clicks": 7,
-   "impressions": 88,
-   "ctr": 0.0795,
-   "position": 21.8523,
-   "queries": [
-    [
-     "フィッシュアンドチップス レシピ",
-     2,
-     21,
-     8.5238
-    ],
-    [
-     "フィッシュアンドチップス 作り方",
-     2,
-     13,
-     9.4615
-    ],
-    [
-     "フィッシュアンドチップス",
-     0,
-     10,
-     19.2
-    ],
-    [
-     "フィッシュアンドチップス レシピ 本格",
-     1,
-     5,
-     2.2
-    ],
-    [
-     "fish and chips",
-     0,
-     2,
-     99
-    ],
-    [
-     "フィッシュ アンド チップス",
-     0,
-     2,
-     50.5
-    ],
-    [
-     "フィッシュ アンド チップス 本場",
-     0,
-     2,
-     9.5
-    ],
-    [
-     "fish & chips",
-     0,
-     1,
-     85
-    ],
-    [
-     "fishchandchip",
-     0,
-     1,
-     11
-    ],
-    [
-     "サンコーチョ レシピ",
-     0,
-     1,
-     2
-    ]
-   ]
-  },
   "tteokguk": {
    "url": "https://tabisurukitchen.com/tteokguk.html",
    "clicks": 3,
-   "impressions": 87,
-   "ctr": 0.0345,
-   "position": 15.7126,
+   "impressions": 91,
+   "ctr": 0.033,
+   "position": 15.4505,
    "queries": [
     [
      "トックック",
@@ -2292,18 +2223,87 @@
     ]
    ]
   },
+  "fishchips": {
+   "url": "https://tabisurukitchen.com/fishchips.html",
+   "clicks": 7,
+   "impressions": 89,
+   "ctr": 0.0787,
+   "position": 21.618,
+   "queries": [
+    [
+     "フィッシュアンドチップス レシピ",
+     2,
+     21,
+     8.5238
+    ],
+    [
+     "フィッシュアンドチップス 作り方",
+     2,
+     13,
+     9.4615
+    ],
+    [
+     "フィッシュアンドチップス",
+     0,
+     10,
+     19.2
+    ],
+    [
+     "フィッシュアンドチップス レシピ 本格",
+     1,
+     6,
+     2
+    ],
+    [
+     "fish and chips",
+     0,
+     2,
+     99
+    ],
+    [
+     "フィッシュ アンド チップス",
+     0,
+     2,
+     50.5
+    ],
+    [
+     "フィッシュ アンド チップス 本場",
+     0,
+     2,
+     9.5
+    ],
+    [
+     "fish & chips",
+     0,
+     1,
+     85
+    ],
+    [
+     "fishchandchip",
+     0,
+     1,
+     11
+    ],
+    [
+     "サンコーチョ レシピ",
+     0,
+     1,
+     2
+    ]
+   ]
+  },
   "empanada": {
    "url": "https://tabisurukitchen.com/empanada.html",
    "clicks": 0,
-   "impressions": 86,
+   "impressions": 88,
    "ctr": 0,
-   "position": 20.6977,
+   "position": 20.4205,
    "queries": [
     [
      "エンパナーダ",
      0,
-     19,
-     17.6842
+     20,
+     17.35
     ],
     [
      "empanadas とは",
@@ -2421,9 +2421,9 @@
   "hotchicken": {
    "url": "https://tabisurukitchen.com/hotchicken.html",
    "clicks": 1,
-   "impressions": 83,
-   "ctr": 0.012,
-   "position": 7.3855,
+   "impressions": 85,
+   "ctr": 0.0118,
+   "position": 7.3059,
    "queries": [
     [
      "ナッシュビルチキンとは",
@@ -2466,15 +2466,15 @@
   "margherita": {
    "url": "https://tabisurukitchen.com/margherita.html",
    "clicks": 0,
-   "impressions": 82,
+   "impressions": 83,
    "ctr": 0,
-   "position": 12.3537,
+   "position": 12.5301,
    "queries": [
     [
      "マルゲリータ",
      0,
-     46,
-     9.9565
+     47,
+     10.3191
     ],
     [
      "マルゲリータ イタリア",
@@ -2529,9 +2529,9 @@
   "barszcz": {
    "url": "https://tabisurukitchen.com/barszcz.html",
    "clicks": 7,
-   "impressions": 81,
-   "ctr": 0.0864,
-   "position": 7.0864,
+   "impressions": 82,
+   "ctr": 0.0854,
+   "position": 7.122,
    "queries": [
     [
      "バルシチ",
@@ -2562,6 +2562,75 @@
      0,
      1,
      18
+    ]
+   ]
+  },
+  "samgyetang": {
+   "url": "https://tabisurukitchen.com/samgyetang.html",
+   "clicks": 2,
+   "impressions": 80,
+   "ctr": 0.025,
+   "position": 11.2875,
+   "queries": [
+    [
+     "サムゲタン レシピ",
+     0,
+     4,
+     7.25
+    ],
+    [
+     "パンゲタン",
+     0,
+     3,
+     49
+    ],
+    [
+     "サムゲタン と は レシピ",
+     0,
+     2,
+     10
+    ],
+    [
+     "サムジャタン",
+     0,
+     2,
+     8
+    ],
+    [
+     "タッカンマリ",
+     0,
+     2,
+     1
+    ],
+    [
+     "サムゲタン とは",
+     0,
+     1,
+     95
+    ],
+    [
+     "サムゲタン タレ",
+     0,
+     1,
+     10
+    ],
+    [
+     "サムゲタン 材料",
+     0,
+     1,
+     78
+    ],
+    [
+     "サムゲタンの材料",
+     0,
+     1,
+     51
+    ],
+    [
+     "サムゲタン韓国",
+     0,
+     1,
+     28
     ]
    ]
   },
@@ -2634,138 +2703,12 @@
     ]
    ]
   },
-  "samgyetang": {
-   "url": "https://tabisurukitchen.com/samgyetang.html",
-   "clicks": 2,
-   "impressions": 79,
-   "ctr": 0.0253,
-   "position": 11.3165,
-   "queries": [
-    [
-     "サムゲタン レシピ",
-     0,
-     4,
-     7.25
-    ],
-    [
-     "パンゲタン",
-     0,
-     3,
-     49
-    ],
-    [
-     "サムゲタン と は レシピ",
-     0,
-     2,
-     10
-    ],
-    [
-     "タッカンマリ",
-     0,
-     2,
-     1
-    ],
-    [
-     "サムゲタン とは",
-     0,
-     1,
-     95
-    ],
-    [
-     "サムゲタン タレ",
-     0,
-     1,
-     10
-    ],
-    [
-     "サムゲタン 材料",
-     0,
-     1,
-     78
-    ],
-    [
-     "サムゲタンの材料",
-     0,
-     1,
-     51
-    ],
-    [
-     "サムゲタン韓国",
-     0,
-     1,
-     28
-    ],
-    [
-     "サムジャタン",
-     0,
-     1,
-     7
-    ]
-   ]
-  },
-  "mandazi": {
-   "url": "https://tabisurukitchen.com/mandazi.html",
-   "clicks": 0,
-   "impressions": 78,
-   "ctr": 0,
-   "position": 7.8462,
-   "queries": [
-    [
-     "mandazi",
-     0,
-     9,
-     7.7778
-    ],
-    [
-     "マンダジ",
-     0,
-     7,
-     9.5714
-    ],
-    [
-     "マンダジ レシピ",
-     0,
-     6,
-     10.1667
-    ],
-    [
-     "ケニア マンダジ",
-     0,
-     4,
-     9.75
-    ],
-    [
-     "マンダジ ケニア",
-     0,
-     3,
-     9.3333
-    ],
-    [
-     "まんだじ",
-     0,
-     2,
-     8
-    ],
-    [
-     "マンダジとは",
-     0,
-     2,
-     5.5
-    ],
-    [
-     "マンダジ 作り方",
-     0,
-     1,
-     10
-    ]
-   ]
-  },
   "moussaka": {
    "url": "https://tabisurukitchen.com/moussaka.html",
    "clicks": 0,
-   "impressions": 78,
+   "impressions": 80,
    "ctr": 0,
-   "position": 11.9231,
+   "position": 11.8875,
    "queries": [
     [
      "ギリシャ料理のムサカの主な材料は",
@@ -2829,12 +2772,132 @@
     ]
    ]
   },
+  "mandazi": {
+   "url": "https://tabisurukitchen.com/mandazi.html",
+   "clicks": 0,
+   "impressions": 78,
+   "ctr": 0,
+   "position": 7.8462,
+   "queries": [
+    [
+     "mandazi",
+     0,
+     9,
+     7.7778
+    ],
+    [
+     "マンダジ",
+     0,
+     7,
+     9.5714
+    ],
+    [
+     "マンダジ レシピ",
+     0,
+     6,
+     10.1667
+    ],
+    [
+     "ケニア マンダジ",
+     0,
+     4,
+     9.75
+    ],
+    [
+     "マンダジ ケニア",
+     0,
+     3,
+     9.3333
+    ],
+    [
+     "まんだじ",
+     0,
+     2,
+     8
+    ],
+    [
+     "マンダジとは",
+     0,
+     2,
+     5.5
+    ],
+    [
+     "マンダジ 作り方",
+     0,
+     1,
+     10
+    ]
+   ]
+  },
+  "mumu": {
+   "url": "https://tabisurukitchen.com/mumu.html",
+   "clicks": 0,
+   "impressions": 78,
+   "ctr": 0,
+   "position": 9.3333,
+   "queries": [
+    [
+     "ムームー 料理",
+     0,
+     9,
+     9.1111
+    ],
+    [
+     "ムームー 食べ物",
+     0,
+     5,
+     7.6
+    ],
+    [
+     "ムームー食べ物",
+     0,
+     5,
+     8.6
+    ],
+    [
+     "パプアニューギニア ムームー",
+     0,
+     3,
+     10.3333
+    ],
+    [
+     "パプアニューギニア 食べ物 ムームー",
+     0,
+     2,
+     6.5
+    ],
+    [
+     "パプアニューギニア食べ物",
+     0,
+     2,
+     30
+    ],
+    [
+     "パプア ニューギニア 料理",
+     0,
+     1,
+     63
+    ],
+    [
+     "パプアニューギニア 食べ物",
+     0,
+     1,
+     43
+    ],
+    [
+     "ムームー パプアニューギニア",
+     0,
+     1,
+     10
+    ]
+   ]
+  },
   "pavlova": {
    "url": "https://tabisurukitchen.com/pavlova.html",
    "clicks": 0,
-   "impressions": 77,
+   "impressions": 78,
    "ctr": 0,
-   "position": 15.7922,
+   "position": 15.6923,
    "queries": [
     [
      "パブロバ",
@@ -2901,9 +2964,9 @@
   "momo": {
    "url": "https://tabisurukitchen.com/momo.html",
    "clicks": 1,
-   "impressions": 75,
-   "ctr": 0.0133,
-   "position": 16.8,
+   "impressions": 77,
+   "ctr": 0.013,
+   "position": 16.6104,
    "queries": [
     [
      "インド モモ",
@@ -2967,69 +3030,12 @@
     ]
    ]
   },
-  "mumu": {
-   "url": "https://tabisurukitchen.com/mumu.html",
-   "clicks": 0,
-   "impressions": 75,
-   "ctr": 0,
-   "position": 9.2933,
-   "queries": [
-    [
-     "ムームー 料理",
-     0,
-     8,
-     8.625
-    ],
-    [
-     "ムームー食べ物",
-     0,
-     5,
-     8.6
-    ],
-    [
-     "ムームー 食べ物",
-     0,
-     4,
-     7.5
-    ],
-    [
-     "パプアニューギニア ムームー",
-     0,
-     3,
-     10.3333
-    ],
-    [
-     "パプアニューギニア 食べ物 ムームー",
-     0,
-     2,
-     6.5
-    ],
-    [
-     "パプアニューギニア食べ物",
-     0,
-     2,
-     30
-    ],
-    [
-     "パプア ニューギニア 料理",
-     0,
-     1,
-     63
-    ],
-    [
-     "パプアニューギニア 食べ物",
-     0,
-     1,
-     43
-    ]
-   ]
-  },
   "bibimbap": {
    "url": "https://tabisurukitchen.com/bibimbap.html",
    "clicks": 0,
-   "impressions": 74,
+   "impressions": 76,
    "ctr": 0,
-   "position": 25.3784,
+   "position": 24.8421,
    "queries": [
     [
      "ヒビンバ",
@@ -3096,9 +3102,9 @@
   "pho": {
    "url": "https://tabisurukitchen.com/pho.html",
    "clicks": 0,
-   "impressions": 74,
+   "impressions": 75,
    "ctr": 0,
-   "position": 46.7838,
+   "position": 46.92,
    "queries": [
     [
      "フォー",
@@ -3143,6 +3149,12 @@
      9
     ],
     [
+     "pho ベトナム",
+     0,
+     1,
+     57
+    ],
+    [
      "インスタント フォー 作り方",
      0,
      1,
@@ -3153,21 +3165,15 @@
      0,
      1,
      78
-    ],
-    [
-     "フォー とは",
-     0,
-     1,
-     85
     ]
    ]
   },
   "xiaolongbao": {
    "url": "https://tabisurukitchen.com/xiaolongbao.html",
    "clicks": 0,
-   "impressions": 73,
+   "impressions": 75,
    "ctr": 0,
-   "position": 17.7397,
+   "position": 17.4,
    "queries": [
     [
      "小 籠 包",
@@ -3234,15 +3240,15 @@
   "boerewors": {
    "url": "https://tabisurukitchen.com/boerewors.html",
    "clicks": 0,
-   "impressions": 72,
+   "impressions": 74,
    "ctr": 0,
-   "position": 10.3611,
+   "position": 10.3514,
    "queries": [
     [
      "ブルボス",
      0,
-     29,
-     8.3793
+     30,
+     8.4667
     ],
     [
      "ブラーイ",
@@ -3258,33 +3264,12 @@
     ]
    ]
   },
-  "palusami": {
-   "url": "https://tabisurukitchen.com/palusami.html",
-   "clicks": 0,
-   "impressions": 71,
-   "ctr": 0,
-   "position": 7.5915,
-   "queries": [
-    [
-     "パルサミ",
-     0,
-     30,
-     9.1667
-    ],
-    [
-     "サモア パルサミ",
-     0,
-     5,
-     5.6
-    ]
-   ]
-  },
   "paella": {
    "url": "https://tabisurukitchen.com/paella.html",
    "clicks": 2,
-   "impressions": 69,
-   "ctr": 0.029,
-   "position": 20.8986,
+   "impressions": 71,
+   "ctr": 0.0282,
+   "position": 21.8028,
    "queries": [
     [
      "パエリア スペイン",
@@ -3303,6 +3288,12 @@
      0,
      2,
      24.5
+    ],
+    [
+     "パエリアレシピ スペイン",
+     0,
+     2,
+     8.5
     ],
     [
      "パエリア何料理",
@@ -3339,12 +3330,27 @@
      0,
      1,
      82
+    ]
+   ]
+  },
+  "palusami": {
+   "url": "https://tabisurukitchen.com/palusami.html",
+   "clicks": 0,
+   "impressions": 71,
+   "ctr": 0,
+   "position": 7.5915,
+   "queries": [
+    [
+     "パルサミ",
+     0,
+     30,
+     9.1667
     ],
     [
-     "パエリア 歴史",
+     "サモア パルサミ",
      0,
-     1,
-     11
+     5,
+     5.6
     ]
    ]
   },
@@ -3420,21 +3426,72 @@
   "manakish": {
    "url": "https://tabisurukitchen.com/manakish.html",
    "clicks": 1,
-   "impressions": 66,
-   "ctr": 0.0152,
-   "position": 6.4242,
+   "impressions": 67,
+   "ctr": 0.0149,
+   "position": 6.5075,
    "queries": [
     [
      "マナキーシュ",
      0,
-     16,
-     7.1875
+     17,
+     7.4706
     ],
     [
      "manakish",
      0,
      6,
      8.1667
+    ]
+   ]
+  },
+  "nakjibokkeum": {
+   "url": "https://tabisurukitchen.com/nakjibokkeum.html",
+   "clicks": 1,
+   "impressions": 67,
+   "ctr": 0.0149,
+   "position": 10.1791,
+   "queries": [
+    [
+     "ナクチポッカ",
+     0,
+     6,
+     7.1667
+    ],
+    [
+     "ナクチポックム",
+     0,
+     6,
+     15.3333
+    ],
+    [
+     "ナクチポックムとは",
+     0,
+     3,
+     9.3333
+    ],
+    [
+     "ナクチポックム レシピ",
+     0,
+     2,
+     8.5
+    ],
+    [
+     "ナクチポックン",
+     0,
+     2,
+     75.5
+    ],
+    [
+     "ナクチポックンとは",
+     0,
+     1,
+     21
+    ],
+    [
+     "ナッチポックンとは",
+     0,
+     1,
+     9
     ]
    ]
   },
@@ -3480,9 +3537,9 @@
   "samsa": {
    "url": "https://tabisurukitchen.com/samsa.html",
    "clicks": 2,
-   "impressions": 64,
-   "ctr": 0.0312,
-   "position": 8.1406,
+   "impressions": 65,
+   "ctr": 0.0308,
+   "position": 8.0308,
    "queries": [
     [
      "サムサ",
@@ -3513,9 +3570,9 @@
   "krapao": {
    "url": "https://tabisurukitchen.com/krapao.html",
    "clicks": 0,
-   "impressions": 64,
+   "impressions": 65,
    "ctr": 0,
-   "position": 15.1094,
+   "position": 15.0308,
    "queries": [
     [
      "ガッパオ",
@@ -3579,39 +3636,12 @@
     ]
    ]
   },
-  "ndole": {
-   "url": "https://tabisurukitchen.com/ndole.html",
-   "clicks": 0,
-   "impressions": 64,
-   "ctr": 0,
-   "position": 8.8281,
-   "queries": [
-    [
-     "ンドレ",
-     0,
-     36,
-     10.1667
-    ],
-    [
-     "ンドレとは",
-     0,
-     3,
-     10.3333
-    ],
-    [
-     "ndole",
-     0,
-     1,
-     10
-    ]
-   ]
-  },
   "christmas": {
    "url": "https://tabisurukitchen.com/christmas.html",
    "clicks": 2,
-   "impressions": 63,
-   "ctr": 0.0317,
-   "position": 26.254,
+   "impressions": 64,
+   "ctr": 0.0312,
+   "position": 25.9531,
    "queries": [
     [
      "世界のクリスマス料理",
@@ -3675,6 +3705,105 @@
     ]
    ]
   },
+  "ndole": {
+   "url": "https://tabisurukitchen.com/ndole.html",
+   "clicks": 0,
+   "impressions": 64,
+   "ctr": 0,
+   "position": 8.8281,
+   "queries": [
+    [
+     "ンドレ",
+     0,
+     36,
+     10.1667
+    ],
+    [
+     "ンドレとは",
+     0,
+     3,
+     10.3333
+    ],
+    [
+     "ndole",
+     0,
+     1,
+     10
+    ]
+   ]
+  },
+  "rendang": {
+   "url": "https://tabisurukitchen.com/rendang.html",
+   "clicks": 2,
+   "impressions": 62,
+   "ctr": 0.0323,
+   "position": 15.8548,
+   "queries": [
+    [
+     "ルンダン",
+     0,
+     4,
+     42
+    ],
+    [
+     "インドネシア 料理 ルンダン",
+     0,
+     1,
+     86
+    ],
+    [
+     "インドネシア料理 ルンダン",
+     0,
+     1,
+     74
+    ],
+    [
+     "インドネシア料理ルンダン",
+     0,
+     1,
+     68
+    ]
+   ]
+  },
+  "chakalaka": {
+   "url": "https://tabisurukitchen.com/chakalaka.html",
+   "clicks": 1,
+   "impressions": 62,
+   "ctr": 0.0161,
+   "position": 8.0323,
+   "queries": [
+    [
+     "ちゃからか",
+     0,
+     24,
+     8.125
+    ],
+    [
+     "チャカラカ",
+     0,
+     2,
+     18
+    ],
+    [
+     "chakalaka",
+     0,
+     1,
+     6
+    ],
+    [
+     "chakaraka",
+     0,
+     1,
+     6
+    ],
+    [
+     "チャカラカ 南アフリカ",
+     0,
+     1,
+     15
+    ]
+   ]
+  },
   "nihari": {
    "url": "https://tabisurukitchen.com/nihari.html",
    "clicks": 1,
@@ -3708,141 +3837,18 @@
     ]
    ]
   },
-  "nakjibokkeum": {
-   "url": "https://tabisurukitchen.com/nakjibokkeum.html",
-   "clicks": 1,
-   "impressions": 61,
-   "ctr": 0.0164,
-   "position": 10.3934,
-   "queries": [
-    [
-     "ナクチポッカ",
-     0,
-     5,
-     6.4
-    ],
-    [
-     "ナクチポックム",
-     0,
-     4,
-     18.25
-    ],
-    [
-     "ナクチポックムとは",
-     0,
-     3,
-     9.3333
-    ],
-    [
-     "ナクチポックム レシピ",
-     0,
-     2,
-     8.5
-    ],
-    [
-     "ナクチポックン",
-     0,
-     2,
-     75.5
-    ],
-    [
-     "ナクチポックンとは",
-     0,
-     1,
-     21
-    ],
-    [
-     "ナッチポックンとは",
-     0,
-     1,
-     9
-    ]
-   ]
-  },
-  "rendang": {
-   "url": "https://tabisurukitchen.com/rendang.html",
-   "clicks": 2,
-   "impressions": 60,
-   "ctr": 0.0333,
-   "position": 16.0833,
-   "queries": [
-    [
-     "ルンダン",
-     0,
-     4,
-     42
-    ],
-    [
-     "インドネシア 料理 ルンダン",
-     0,
-     1,
-     86
-    ],
-    [
-     "インドネシア料理 ルンダン",
-     0,
-     1,
-     74
-    ],
-    [
-     "インドネシア料理ルンダン",
-     0,
-     1,
-     68
-    ]
-   ]
-  },
-  "chakalaka": {
-   "url": "https://tabisurukitchen.com/chakalaka.html",
-   "clicks": 1,
-   "impressions": 60,
-   "ctr": 0.0167,
-   "position": 7.95,
-   "queries": [
-    [
-     "ちゃからか",
-     0,
-     23,
-     8.0435
-    ],
-    [
-     "チャカラカ",
-     0,
-     2,
-     18
-    ],
-    [
-     "chakalaka",
-     0,
-     1,
-     6
-    ],
-    [
-     "chakaraka",
-     0,
-     1,
-     6
-    ],
-    [
-     "チャカラカ 南アフリカ",
-     0,
-     1,
-     15
-    ]
-   ]
-  },
   "schnitzel": {
    "url": "https://tabisurukitchen.com/schnitzel.html",
    "clicks": 1,
-   "impressions": 60,
-   "ctr": 0.0167,
-   "position": 18.5333,
+   "impressions": 62,
+   "ctr": 0.0161,
+   "position": 18.2581,
    "queries": [
     [
      "シュニッツェル",
      0,
-     23,
-     15.913
+     24,
+     15.7917
     ],
     [
      "wiener schnitzel",
@@ -3903,9 +3909,9 @@
   "tomyum": {
    "url": "https://tabisurukitchen.com/tomyum.html",
    "clicks": 1,
-   "impressions": 60,
-   "ctr": 0.0167,
-   "position": 17.7833,
+   "impressions": 62,
+   "ctr": 0.0161,
+   "position": 17.3065,
    "queries": [
     [
      "トムヤムクン",
@@ -3969,51 +3975,12 @@
     ]
    ]
   },
-  "hopper": {
-   "url": "https://tabisurukitchen.com/hopper.html",
-   "clicks": 0,
-   "impressions": 59,
-   "ctr": 0,
-   "position": 9.2881,
-   "queries": [
-    [
-     "エッグホッパー",
-     0,
-     18,
-     8.6667
-    ],
-    [
-     "ホッパー 料理",
-     0,
-     2,
-     11
-    ],
-    [
-     "エッグホッパーとは",
-     0,
-     1,
-     4
-    ],
-    [
-     "ストリングホッパー",
-     0,
-     1,
-     74
-    ],
-    [
-     "スリランカ エッグホッパー",
-     0,
-     1,
-     9
-    ]
-   ]
-  },
   "list": {
    "url": "https://tabisurukitchen.com/list.html",
    "clicks": 0,
-   "impressions": 58,
+   "impressions": 61,
    "ctr": 0,
-   "position": 45.6552,
+   "position": 44.8033,
    "queries": [
     [
      "外国 料理",
@@ -4074,6 +4041,84 @@
      0,
      1,
      16
+    ]
+   ]
+  },
+  "hopper": {
+   "url": "https://tabisurukitchen.com/hopper.html",
+   "clicks": 0,
+   "impressions": 60,
+   "ctr": 0,
+   "position": 9.1833,
+   "queries": [
+    [
+     "エッグホッパー",
+     0,
+     19,
+     8.3684
+    ],
+    [
+     "ホッパー 料理",
+     0,
+     2,
+     11
+    ],
+    [
+     "エッグホッパーとは",
+     0,
+     1,
+     4
+    ],
+    [
+     "ストリングホッパー",
+     0,
+     1,
+     74
+    ],
+    [
+     "スリランカ エッグホッパー",
+     0,
+     1,
+     9
+    ]
+   ]
+  },
+  "khorkhog": {
+   "url": "https://tabisurukitchen.com/khorkhog.html",
+   "clicks": 0,
+   "impressions": 59,
+   "ctr": 0,
+   "position": 9.0169,
+   "queries": [
+    [
+     "ホルホグ レシピ",
+     0,
+     12,
+     8.25
+    ],
+    [
+     "モンゴルホルホグ",
+     0,
+     6,
+     8.8333
+    ],
+    [
+     "ホルホグ",
+     0,
+     4,
+     21.75
+    ],
+    [
+     "インムチャーハン クックパッド",
+     0,
+     1,
+     11
+    ],
+    [
+     "インムチャーハン 作り方",
+     0,
+     1,
+     7
     ]
    ]
   },
@@ -4185,6 +4230,27 @@
     ]
    ]
   },
+  "judd": {
+   "url": "https://tabisurukitchen.com/judd.html",
+   "clicks": 0,
+   "impressions": 57,
+   "ctr": 0,
+   "position": 7.3509,
+   "queries": [
+    [
+     "ジュッド・マット・ガーデボウネン",
+     0,
+     14,
+     5.2143
+    ],
+    [
+     "ジュッドマットガーデボウネン",
+     0,
+     1,
+     6
+    ]
+   ]
+  },
   "khaomangai": {
    "url": "https://tabisurukitchen.com/khaomangai.html",
    "clicks": 0,
@@ -4254,6 +4320,57 @@
     ]
    ]
   },
+  "buttertart": {
+   "url": "https://tabisurukitchen.com/buttertart.html",
+   "clicks": 1,
+   "impressions": 56,
+   "ctr": 0.0179,
+   "position": 9.5179,
+   "queries": [
+    [
+     "バタータルト",
+     0,
+     13,
+     8.2308
+    ],
+    [
+     "カナダ バタータルト",
+     0,
+     12,
+     11
+    ],
+    [
+     "カナダバタータルト",
+     0,
+     4,
+     9.5
+    ],
+    [
+     "カナダ バター タルト",
+     0,
+     2,
+     17
+    ],
+    [
+     "バタータルト カナダ",
+     0,
+     2,
+     8
+    ],
+    [
+     "butter tart",
+     0,
+     1,
+     6
+    ],
+    [
+     "カナダ 食べ物 バタータルト",
+     0,
+     1,
+     9
+    ]
+   ]
+  },
   "jiaozi": {
    "url": "https://tabisurukitchen.com/jiaozi.html",
    "clicks": 1,
@@ -4293,110 +4410,70 @@
     ]
    ]
   },
-  "buttertart": {
-   "url": "https://tabisurukitchen.com/buttertart.html",
+  "nasilemak": {
+   "url": "https://tabisurukitchen.com/nasilemak.html",
    "clicks": 1,
-   "impressions": 55,
-   "ctr": 0.0182,
-   "position": 9.5636,
+   "impressions": 56,
+   "ctr": 0.0179,
+   "position": 13.9107,
    "queries": [
     [
-     "カナダ バタータルト",
+     "ナシレマ",
      0,
-     12,
+     2,
+     39
+    ],
+    [
+     "ナシレマ マレーシア",
+     0,
+     2,
+     41
+    ],
+    [
+     "ナシレマン",
+     0,
+     2,
+     10.5
+    ],
+    [
+     "ナシラマ",
+     0,
+     1,
      11
     ],
     [
-     "バタータルト",
-     0,
-     12,
-     8.3333
-    ],
-    [
-     "カナダバタータルト",
-     0,
-     4,
-     9.5
-    ],
-    [
-     "カナダ バター タルト",
-     0,
-     2,
-     17
-    ],
-    [
-     "バタータルト カナダ",
-     0,
-     2,
-     8
-    ],
-    [
-     "butter tart",
+     "ナシレマとは",
      0,
      1,
-     6
+     3
     ],
     [
-     "カナダ 食べ物 バタータルト",
+     "ナシレマッ",
      0,
      1,
-     9
-    ]
-   ]
-  },
-  "judd": {
-   "url": "https://tabisurukitchen.com/judd.html",
-   "clicks": 0,
-   "impressions": 55,
-   "ctr": 0,
-   "position": 7.3455,
-   "queries": [
-    [
-     "ジュッド・マット・ガーデボウネン",
-     0,
-     14,
-     5.2143
+     84
     ],
     [
-     "ジュッドマットガーデボウネン",
+     "マレーシア 食べ物 ナシレマ",
+     0,
+     1,
+     5
+    ],
+    [
+     "マレーシア料理 ナシレマ",
      0,
      1,
      6
     ]
    ]
   },
-  "khorkhog": {
-   "url": "https://tabisurukitchen.com/khorkhog.html",
-   "clicks": 0,
-   "impressions": 55,
-   "ctr": 0,
-   "position": 9.1091,
-   "queries": [
-    [
-     "ホルホグ レシピ",
-     0,
-     12,
-     8.25
-    ],
-    [
-     "モンゴルホルホグ",
-     0,
-     6,
-     8.8333
-    ],
-    [
-     "ホルホグ",
-     0,
-     4,
-     21.75
-    ],
-    [
-     "インムチャーハン クックパッド",
-     0,
-     1,
-     11
-    ]
-   ]
+  "sabzipolo": {
+   "url": "https://tabisurukitchen.com/sabzipolo.html",
+   "clicks": 5,
+   "impressions": 54,
+   "ctr": 0.0926,
+   "position": 6.2222,
+   "queries": []
   },
   "oliebollen": {
    "url": "https://tabisurukitchen.com/oliebollen.html",
@@ -4437,71 +4514,12 @@
     ]
    ]
   },
-  "nasilemak": {
-   "url": "https://tabisurukitchen.com/nasilemak.html",
-   "clicks": 1,
-   "impressions": 54,
-   "ctr": 0.0185,
-   "position": 14.2963,
-   "queries": [
-    [
-     "ナシレマ",
-     0,
-     2,
-     39
-    ],
-    [
-     "ナシレマ マレーシア",
-     0,
-     2,
-     41
-    ],
-    [
-     "ナシレマン",
-     0,
-     2,
-     10.5
-    ],
-    [
-     "ナシラマ",
-     0,
-     1,
-     11
-    ],
-    [
-     "ナシレマとは",
-     0,
-     1,
-     3
-    ],
-    [
-     "ナシレマッ",
-     0,
-     1,
-     84
-    ],
-    [
-     "マレーシア料理 ナシレマ",
-     0,
-     1,
-     6
-    ]
-   ]
-  },
-  "sabzipolo": {
-   "url": "https://tabisurukitchen.com/sabzipolo.html",
-   "clicks": 5,
-   "impressions": 51,
-   "ctr": 0.098,
-   "position": 6.1961,
-   "queries": []
-  },
   "biryani": {
    "url": "https://tabisurukitchen.com/biryani.html",
    "clicks": 4,
-   "impressions": 51,
-   "ctr": 0.0784,
-   "position": 29.1765,
+   "impressions": 53,
+   "ctr": 0.0755,
+   "position": 28.4717,
    "queries": [
     [
      "ビリヤニとは",
@@ -4562,9 +4580,9 @@
   "fondue": {
    "url": "https://tabisurukitchen.com/fondue.html",
    "clicks": 1,
-   "impressions": 51,
-   "ctr": 0.0196,
-   "position": 16.549,
+   "impressions": 52,
+   "ctr": 0.0192,
+   "position": 16.2692,
    "queries": [
     [
      "チーズフォンデュの元",
@@ -4613,9 +4631,9 @@
   "anticuchos": {
    "url": "https://tabisurukitchen.com/anticuchos.html",
    "clicks": 4,
-   "impressions": 50,
-   "ctr": 0.08,
-   "position": 10.64,
+   "impressions": 51,
+   "ctr": 0.0784,
+   "position": 10.4706,
    "queries": [
     [
      "アンティクーチョ",
@@ -4664,9 +4682,9 @@
   "khachapuri": {
    "url": "https://tabisurukitchen.com/khachapuri.html",
    "clicks": 2,
-   "impressions": 50,
-   "ctr": 0.04,
-   "position": 9.56,
+   "impressions": 51,
+   "ctr": 0.0392,
+   "position": 9.5294,
    "queries": [
     [
      "アジャルリハチャプリ",
@@ -4706,6 +4724,69 @@
     ]
    ]
   },
+  "pondu": {
+   "url": "https://tabisurukitchen.com/pondu.html",
+   "clicks": 1,
+   "impressions": 51,
+   "ctr": 0.0196,
+   "position": 4.7255,
+   "queries": [
+    [
+     "ポンドゥ",
+     1,
+     21,
+     4.3333
+    ]
+   ]
+  },
+  "hoppinjohn": {
+   "url": "https://tabisurukitchen.com/hoppinjohn.html",
+   "clicks": 0,
+   "impressions": 51,
+   "ctr": 0,
+   "position": 7.451,
+   "queries": [
+    [
+     "ホッピン・ジョン",
+     0,
+     1,
+     11
+    ]
+   ]
+  },
+  "saltena": {
+   "url": "https://tabisurukitchen.com/saltena.html",
+   "clicks": 0,
+   "impressions": 51,
+   "ctr": 0,
+   "position": 9.0588,
+   "queries": [
+    [
+     "サルテーニャ レシピ",
+     0,
+     14,
+     8.5
+    ],
+    [
+     "サルティーニャ",
+     0,
+     2,
+     14.5
+    ],
+    [
+     "サルティーヤ",
+     0,
+     1,
+     8
+    ],
+    [
+     "サルテーニャ",
+     0,
+     1,
+     11
+    ]
+   ]
+  },
   "larb": {
    "url": "https://tabisurukitchen.com/larb.html",
    "clicks": 0,
@@ -4730,39 +4811,6 @@
      0,
      3,
      7
-    ]
-   ]
-  },
-  "saltena": {
-   "url": "https://tabisurukitchen.com/saltena.html",
-   "clicks": 0,
-   "impressions": 50,
-   "ctr": 0,
-   "position": 9.06,
-   "queries": [
-    [
-     "サルテーニャ レシピ",
-     0,
-     13,
-     8.4615
-    ],
-    [
-     "サルティーニャ",
-     0,
-     2,
-     14.5
-    ],
-    [
-     "サルティーヤ",
-     0,
-     1,
-     8
-    ],
-    [
-     "サルテーニャ",
-     0,
-     1,
-     11
     ]
    ]
   },
@@ -4916,21 +4964,6 @@
     ]
    ]
   },
-  "hoppinjohn": {
-   "url": "https://tabisurukitchen.com/hoppinjohn.html",
-   "clicks": 0,
-   "impressions": 48,
-   "ctr": 0,
-   "position": 7.3958,
-   "queries": [
-    [
-     "ホッピン・ジョン",
-     0,
-     1,
-     11
-    ]
-   ]
-  },
   "lutefisk": {
    "url": "https://tabisurukitchen.com/lutefisk.html",
    "clicks": 0,
@@ -5054,27 +5087,12 @@
     ]
    ]
   },
-  "pondu": {
-   "url": "https://tabisurukitchen.com/pondu.html",
-   "clicks": 1,
-   "impressions": 46,
-   "ctr": 0.0217,
-   "position": 4.7826,
-   "queries": [
-    [
-     "ポンドゥ",
-     1,
-     20,
-     4.35
-    ]
-   ]
-  },
   "emadatshi": {
    "url": "https://tabisurukitchen.com/emadatshi.html",
    "clicks": 1,
-   "impressions": 44,
-   "ctr": 0.0227,
-   "position": 14,
+   "impressions": 46,
+   "ctr": 0.0217,
+   "position": 14.0217,
    "queries": [
     [
      "エマダツィ",
@@ -5102,81 +5120,20 @@
     ]
    ]
   },
-  "kabulipulao": {
-   "url": "https://tabisurukitchen.com/kabulipulao.html",
-   "clicks": 2,
-   "impressions": 43,
-   "ctr": 0.0465,
-   "position": 11.0233,
-   "queries": [
-    [
-     "カブリプラオ",
-     0,
-     2,
-     65.5
-    ],
-    [
-     "パラウ",
-     0,
-     2,
-     9
-    ]
-   ]
-  },
-  "beshbarmak": {
-   "url": "https://tabisurukitchen.com/beshbarmak.html",
-   "clicks": 0,
-   "impressions": 43,
-   "ctr": 0,
-   "position": 11.907,
-   "queries": [
-    [
-     "ベシバルマック",
-     0,
-     4,
-     10.75
-    ],
-    [
-     "beshbarmak",
-     0,
-     3,
-     48.3333
-    ],
-    [
-     "ベシュバルマク",
-     0,
-     3,
-     20.3333
-    ],
-    [
-     "カザフスタン ベシュバルマク",
-     0,
-     2,
-     5.5
-    ]
-   ]
-  },
-  "bobotie": {
-   "url": "https://tabisurukitchen.com/bobotie.html",
-   "clicks": 1,
-   "impressions": 42,
-   "ctr": 0.0238,
-   "position": 10.9524,
-   "queries": [
-    [
-     "ボボティー",
-     0,
-     17,
-     9.8824
-    ]
-   ]
+  "morilles": {
+   "url": "https://tabisurukitchen.com/morilles.html",
+   "clicks": 4,
+   "impressions": 44,
+   "ctr": 0.0909,
+   "position": 7.8864,
+   "queries": []
   },
   "khaosoi": {
    "url": "https://tabisurukitchen.com/khaosoi.html",
    "clicks": 1,
-   "impressions": 42,
-   "ctr": 0.0238,
-   "position": 19.7143,
+   "impressions": 44,
+   "ctr": 0.0227,
+   "position": 19.0455,
    "queries": [
     [
      "カオソーイ",
@@ -5225,6 +5182,75 @@
      0,
      1,
      87
+    ]
+   ]
+  },
+  "beshbarmak": {
+   "url": "https://tabisurukitchen.com/beshbarmak.html",
+   "clicks": 0,
+   "impressions": 44,
+   "ctr": 0,
+   "position": 11.8864,
+   "queries": [
+    [
+     "ベシバルマック",
+     0,
+     4,
+     10.75
+    ],
+    [
+     "beshbarmak",
+     0,
+     3,
+     48.3333
+    ],
+    [
+     "ベシュバルマク",
+     0,
+     3,
+     20.3333
+    ],
+    [
+     "カザフスタン ベシュバルマク",
+     0,
+     2,
+     5.5
+    ]
+   ]
+  },
+  "kabulipulao": {
+   "url": "https://tabisurukitchen.com/kabulipulao.html",
+   "clicks": 2,
+   "impressions": 43,
+   "ctr": 0.0465,
+   "position": 11.0233,
+   "queries": [
+    [
+     "カブリプラオ",
+     0,
+     2,
+     65.5
+    ],
+    [
+     "パラウ",
+     0,
+     2,
+     9
+    ]
+   ]
+  },
+  "bobotie": {
+   "url": "https://tabisurukitchen.com/bobotie.html",
+   "clicks": 1,
+   "impressions": 43,
+   "ctr": 0.0233,
+   "position": 10.9767,
+   "queries": [
+    [
+     "ボボティー",
+     0,
+     18,
+     10
     ]
    ]
   },
@@ -5287,14 +5313,6 @@
      70
     ]
    ]
-  },
-  "morilles": {
-   "url": "https://tabisurukitchen.com/morilles.html",
-   "clicks": 4,
-   "impressions": 41,
-   "ctr": 0.0976,
-   "position": 8.3902,
-   "queries": []
   },
   "tahdig": {
    "url": "https://tabisurukitchen.com/tahdig.html",
@@ -5467,33 +5485,12 @@
     ]
    ]
   },
-  "rocoto": {
-   "url": "https://tabisurukitchen.com/rocoto.html",
-   "clicks": 1,
-   "impressions": 40,
-   "ctr": 0.025,
-   "position": 11.875,
-   "queries": [
-    [
-     "ロコト",
-     0,
-     3,
-     65.6667
-    ],
-    [
-     "ロコトレジェーノ",
-     0,
-     1,
-     6
-    ]
-   ]
-  },
   "somtam": {
    "url": "https://tabisurukitchen.com/somtam.html",
    "clicks": 0,
-   "impressions": 40,
+   "impressions": 41,
    "ctr": 0,
-   "position": 19.1,
+   "position": 18.6585,
    "queries": [
     [
      "ソムタム レシピ 本格",
@@ -5518,9 +5515,9 @@
   "gosari": {
    "url": "https://tabisurukitchen.com/gosari.html",
    "clicks": 2,
-   "impressions": 39,
-   "ctr": 0.0513,
-   "position": 8.1538,
+   "impressions": 40,
+   "ctr": 0.05,
+   "position": 8.225,
    "queries": [
     [
      "コサリナムル",
@@ -5542,12 +5539,87 @@
     ]
    ]
   },
+  "rocoto": {
+   "url": "https://tabisurukitchen.com/rocoto.html",
+   "clicks": 1,
+   "impressions": 40,
+   "ctr": 0.025,
+   "position": 11.875,
+   "queries": [
+    [
+     "ロコト",
+     0,
+     3,
+     65.6667
+    ],
+    [
+     "ロコトレジェーノ",
+     0,
+     1,
+     6
+    ]
+   ]
+  },
+  "to": {
+   "url": "https://tabisurukitchen.com/to.html",
+   "clicks": 1,
+   "impressions": 40,
+   "ctr": 0.025,
+   "position": 7.975,
+   "queries": [
+    [
+     "トー 料理",
+     0,
+     5,
+     7.2
+    ],
+    [
+     "トー 食べ物",
+     0,
+     2,
+     10
+    ],
+    [
+     "トーゴ 料理",
+     0,
+     2,
+     7
+    ],
+    [
+     "ブルキナファソ トー",
+     0,
+     1,
+     13
+    ]
+   ]
+  },
+  "bazeen": {
+   "url": "https://tabisurukitchen.com/bazeen.html",
+   "clicks": 0,
+   "impressions": 40,
+   "ctr": 0,
+   "position": 8.575,
+   "queries": [
+    [
+     "バジーン",
+     0,
+     15,
+     5.9333
+    ],
+    [
+     "リビア 料理",
+     0,
+     1,
+     94
+    ]
+   ]
+  },
   "hummus": {
    "url": "https://tabisurukitchen.com/hummus.html",
    "clicks": 0,
-   "impressions": 39,
+   "impressions": 40,
    "ctr": 0,
-   "position": 12.4359,
+   "position": 12.2,
    "queries": [
     [
      "レバノンのフムスの主原料は",
@@ -5590,6 +5662,171 @@
      0,
      1,
      5
+    ]
+   ]
+  },
+  "pepperpot": {
+   "url": "https://tabisurukitchen.com/pepperpot.html",
+   "clicks": 0,
+   "impressions": 40,
+   "ctr": 0,
+   "position": 6.425,
+   "queries": [
+    [
+     "ペッパーポットとは",
+     0,
+     7,
+     8
+    ],
+    [
+     "ペッパーポット",
+     0,
+     3,
+     6
+    ]
+   ]
+  },
+  "poke": {
+   "url": "https://tabisurukitchen.com/poke.html",
+   "clicks": 0,
+   "impressions": 40,
+   "ctr": 0,
+   "position": 9.475,
+   "queries": [
+    [
+     "ポケの作り方",
+     0,
+     5,
+     7.2
+    ],
+    [
+     "ポケ 作り方",
+     0,
+     4,
+     6
+    ],
+    [
+     "ポケ 味付け",
+     0,
+     4,
+     6.75
+    ],
+    [
+     "ポケ",
+     0,
+     2,
+     10
+    ],
+    [
+     "ハワイ ポケ",
+     0,
+     1,
+     42
+    ],
+    [
+     "ポケ レシピ",
+     0,
+     1,
+     10
+    ],
+    [
+     "ポケ レシピ ハワイ",
+     0,
+     1,
+     10
+    ],
+    [
+     "ポケ 魚",
+     0,
+     1,
+     9
+    ]
+   ]
+  },
+  "qutab": {
+   "url": "https://tabisurukitchen.com/qutab.html",
+   "clicks": 0,
+   "impressions": 40,
+   "ctr": 0,
+   "position": 7.425,
+   "queries": [
+    [
+     "クタブ",
+     0,
+     11,
+     9.1818
+    ]
+   ]
+  },
+  "peppersoup": {
+   "url": "https://tabisurukitchen.com/peppersoup.html",
+   "clicks": 3,
+   "impressions": 39,
+   "ctr": 0.0769,
+   "position": 7.2051,
+   "queries": [
+    [
+     "ペッパースープ",
+     1,
+     7,
+     5.7143
+    ],
+    [
+     "ぺぺスープ",
+     0,
+     1,
+     20
+    ],
+    [
+     "ナイジェリアソース",
+     0,
+     1,
+     39
+    ]
+   ]
+  },
+  "mafe": {
+   "url": "https://tabisurukitchen.com/mafe.html",
+   "clicks": 0,
+   "impressions": 39,
+   "ctr": 0,
+   "position": 11.9487,
+   "queries": [
+    [
+     "マフェ",
+     0,
+     11,
+     16.4545
+    ],
+    [
+     "マリ 料理",
+     0,
+     3,
+     7.6667
+    ],
+    [
+     "まふぇ",
+     0,
+     2,
+     5.5
+    ],
+    [
+     "セネガル料理 マフェ",
+     0,
+     1,
+     12
+    ],
+    [
+     "マフェ レシピ",
+     0,
+     1,
+     59
+    ],
+    [
+     "マフェとフフ",
+     0,
+     1,
+     11
     ]
    ]
   },
@@ -5638,279 +5875,18 @@
     ]
    ]
   },
-  "poke": {
-   "url": "https://tabisurukitchen.com/poke.html",
-   "clicks": 0,
-   "impressions": 39,
-   "ctr": 0,
-   "position": 9.5897,
-   "queries": [
-    [
-     "ポケの作り方",
-     0,
-     5,
-     7.2
-    ],
-    [
-     "ポケ 味付け",
-     0,
-     4,
-     6.75
-    ],
-    [
-     "ポケ 作り方",
-     0,
-     3,
-     6.3333
-    ],
-    [
-     "ポケ",
-     0,
-     2,
-     10
-    ],
-    [
-     "ハワイ ポケ",
-     0,
-     1,
-     42
-    ],
-    [
-     "ポケ レシピ",
-     0,
-     1,
-     10
-    ],
-    [
-     "ポケ レシピ ハワイ",
-     0,
-     1,
-     10
-    ],
-    [
-     "ポケ 魚",
-     0,
-     1,
-     9
-    ]
-   ]
-  },
-  "qutab": {
-   "url": "https://tabisurukitchen.com/qutab.html",
-   "clicks": 0,
-   "impressions": 39,
-   "ctr": 0,
-   "position": 7.4103,
-   "queries": [
-    [
-     "クタブ",
-     0,
-     11,
-     9.1818
-    ]
-   ]
-  },
-  "to": {
-   "url": "https://tabisurukitchen.com/to.html",
-   "clicks": 1,
-   "impressions": 38,
-   "ctr": 0.0263,
-   "position": 7.9474,
-   "queries": [
-    [
-     "トー 料理",
-     0,
-     5,
-     7.2
-    ],
-    [
-     "トー 食べ物",
-     0,
-     2,
-     10
-    ],
-    [
-     "トーゴ 料理",
-     0,
-     2,
-     7
-    ],
-    [
-     "ブルキナファソ トー",
-     0,
-     1,
-     13
-    ]
-   ]
-  },
-  "bazeen": {
-   "url": "https://tabisurukitchen.com/bazeen.html",
-   "clicks": 0,
-   "impressions": 38,
-   "ctr": 0,
-   "position": 8.7105,
-   "queries": [
-    [
-     "バジーン",
-     0,
-     15,
-     5.9333
-    ],
-    [
-     "リビア 料理",
-     0,
-     1,
-     94
-    ]
-   ]
-  },
-  "mafe": {
-   "url": "https://tabisurukitchen.com/mafe.html",
-   "clicks": 0,
-   "impressions": 38,
-   "ctr": 0,
-   "position": 11.9211,
-   "queries": [
-    [
-     "マフェ",
-     0,
-     10,
-     16.8
-    ],
-    [
-     "マリ 料理",
-     0,
-     3,
-     7.6667
-    ],
-    [
-     "まふぇ",
-     0,
-     2,
-     5.5
-    ],
-    [
-     "セネガル料理 マフェ",
-     0,
-     1,
-     12
-    ],
-    [
-     "マフェ レシピ",
-     0,
-     1,
-     59
-    ],
-    [
-     "マフェとフフ",
-     0,
-     1,
-     11
-    ]
-   ]
-  },
-  "placinta": {
-   "url": "https://tabisurukitchen.com/placinta.html",
-   "clicks": 0,
-   "impressions": 38,
-   "ctr": 0,
-   "position": 7.9474,
-   "queries": [
-    [
-     "プラチンタ",
-     0,
-     9,
-     10.7778
-    ],
-    [
-     "プラケンタ",
-     0,
-     1,
-     18
-    ]
-   ]
-  },
-  "pepperpot": {
-   "url": "https://tabisurukitchen.com/pepperpot.html",
-   "clicks": 0,
-   "impressions": 37,
-   "ctr": 0,
-   "position": 6.4595,
-   "queries": [
-    [
-     "ペッパーポットとは",
-     0,
-     6,
-     8
-    ],
-    [
-     "ペッパーポット",
-     0,
-     3,
-     6
-    ]
-   ]
-  },
-  "ropavieja": {
-   "url": "https://tabisurukitchen.com/ropavieja.html",
-   "clicks": 0,
-   "impressions": 37,
-   "ctr": 0,
-   "position": 10.3784,
-   "queries": [
-    [
-     "ロパビエハ",
-     0,
-     11,
-     12
-    ],
-    [
-     "ロパビエハとは",
-     0,
-     6,
-     11.1667
-    ],
-    [
-     "ロパビエハ と は",
-     0,
-     2,
-     9.5
-    ]
-   ]
-  },
-  "damper": {
-   "url": "https://tabisurukitchen.com/damper.html",
-   "clicks": 1,
-   "impressions": 36,
-   "ctr": 0.0278,
-   "position": 6.6389,
-   "queries": [
-    [
-     "ダンパー オーストラリア",
-     0,
-     3,
-     8.3333
-    ],
-    [
-     "オーストラリア ダンパー",
-     0,
-     1,
-     9
-    ]
-   ]
-  },
   "zhajiangmian": {
    "url": "https://tabisurukitchen.com/zhajiangmian.html",
    "clicks": 1,
-   "impressions": 36,
-   "ctr": 0.0278,
-   "position": 22.1389,
+   "impressions": 38,
+   "ctr": 0.0263,
+   "position": 21.5526,
    "queries": [
     [
      "炸醤麺",
      0,
-     3,
-     12.3333
+     4,
+     12.5
     ],
     [
      "炸醤",
@@ -5965,6 +5941,135 @@
      0,
      1,
      73
+    ]
+   ]
+  },
+  "placinta": {
+   "url": "https://tabisurukitchen.com/placinta.html",
+   "clicks": 0,
+   "impressions": 38,
+   "ctr": 0,
+   "position": 7.9474,
+   "queries": [
+    [
+     "プラチンタ",
+     0,
+     9,
+     10.7778
+    ],
+    [
+     "プラケンタ",
+     0,
+     1,
+     18
+    ]
+   ]
+  },
+  "potica": {
+   "url": "https://tabisurukitchen.com/potica.html",
+   "clicks": 0,
+   "impressions": 37,
+   "ctr": 0,
+   "position": 5.8108,
+   "queries": [
+    [
+     "普切塔",
+     0,
+     3,
+     4.6667
+    ],
+    [
+     "ポチカ",
+     0,
+     1,
+     2
+    ],
+    [
+     "ポティツァ",
+     0,
+     1,
+     10
+    ]
+   ]
+  },
+  "ropavieja": {
+   "url": "https://tabisurukitchen.com/ropavieja.html",
+   "clicks": 0,
+   "impressions": 37,
+   "ctr": 0,
+   "position": 10.3784,
+   "queries": [
+    [
+     "ロパビエハ",
+     0,
+     11,
+     12
+    ],
+    [
+     "ロパビエハとは",
+     0,
+     6,
+     11.1667
+    ],
+    [
+     "ロパビエハ と は",
+     0,
+     2,
+     9.5
+    ]
+   ]
+  },
+  "damper": {
+   "url": "https://tabisurukitchen.com/damper.html",
+   "clicks": 1,
+   "impressions": 36,
+   "ctr": 0.0278,
+   "position": 6.6389,
+   "queries": [
+    [
+     "ダンパー オーストラリア",
+     0,
+     3,
+     8.3333
+    ],
+    [
+     "オーストラリア ダンパー",
+     0,
+     1,
+     9
+    ]
+   ]
+  },
+  "kabsa": {
+   "url": "https://tabisurukitchen.com/kabsa.html",
+   "clicks": 1,
+   "impressions": 36,
+   "ctr": 0.0278,
+   "position": 12.6111,
+   "queries": [
+    [
+     "kabsa",
+     0,
+     1,
+     59
+    ],
+    [
+     "カブサ 料理",
+     0,
+     1,
+     11
+    ],
+    [
+     "サウジアラビア カブサ",
+     0,
+     1,
+     84
+    ],
+    [
+     "サウジアラビア カプサ",
+     0,
+     1,
+     59
     ]
    ]
   },
@@ -6067,60 +6172,6 @@
     ]
    ]
   },
-  "peppersoup": {
-   "url": "https://tabisurukitchen.com/peppersoup.html",
-   "clicks": 3,
-   "impressions": 35,
-   "ctr": 0.0857,
-   "position": 6.9143,
-   "queries": [
-    [
-     "ペッパースープ",
-     1,
-     6,
-     5.5
-    ],
-    [
-     "ナイジェリアソース",
-     0,
-     1,
-     39
-    ]
-   ]
-  },
-  "kabsa": {
-   "url": "https://tabisurukitchen.com/kabsa.html",
-   "clicks": 1,
-   "impressions": 35,
-   "ctr": 0.0286,
-   "position": 12.7429,
-   "queries": [
-    [
-     "kabsa",
-     0,
-     1,
-     59
-    ],
-    [
-     "カブサ 料理",
-     0,
-     1,
-     11
-    ],
-    [
-     "サウジアラビア カブサ",
-     0,
-     1,
-     84
-    ],
-    [
-     "サウジアラビア カプサ",
-     0,
-     1,
-     59
-    ]
-   ]
-  },
   "lahmacun": {
    "url": "https://tabisurukitchen.com/lahmacun.html",
    "clicks": 1,
@@ -6148,24 +6199,153 @@
     ]
    ]
   },
-  "potica": {
-   "url": "https://tabisurukitchen.com/potica.html",
+  "stroganoff": {
+   "url": "https://tabisurukitchen.com/stroganoff.html",
+   "clicks": 1,
+   "impressions": 35,
+   "ctr": 0.0286,
+   "position": 15.6571,
+   "queries": [
+    [
+     "バーフストロガノフ",
+     0,
+     2,
+     6
+    ],
+    [
+     "ビーフストロガノフ どこ の 国",
+     0,
+     2,
+     63.5
+    ],
+    [
+     "ビーフストロガノフ どこの国",
+     0,
+     1,
+     65
+    ],
+    [
+     "ビーフストロガノフとは",
+     0,
+     1,
+     20
+    ],
+    [
+     "ビーフストロガノフどこの国",
+     0,
+     1,
+     65
+    ],
+    [
+     "牛肉、玉ねぎ、キノコなどを炒め、サワークリーム入りのソースで煮込んだロシア料理は何？",
+     0,
+     1,
+     8
+    ]
+   ]
+  },
+  "plokkfiskur": {
+   "url": "https://tabisurukitchen.com/plokkfiskur.html",
    "clicks": 0,
    "impressions": 35,
    "ctr": 0,
-   "position": 5.8286,
+   "position": 9.5143,
    "queries": [
     [
-     "普切塔",
+     "プロックフィスクルとは",
      0,
-     3,
-     4.6667
+     6,
+     10.3333
     ],
     [
-     "ポチカ",
+     "プロックフィスクル",
+     0,
+     2,
+     11
+    ]
+   ]
+  },
+  "raclette": {
+   "url": "https://tabisurukitchen.com/raclette.html",
+   "clicks": 0,
+   "impressions": 35,
+   "ctr": 0,
+   "position": 27.0857,
+   "queries": [
+    [
+     "ラクレット",
+     0,
+     6,
+     57.1667
+    ],
+    [
+     "スイス 食べ物 ラクレット",
      0,
      1,
-     2
+     9
+    ],
+    [
+     "ラクレット とは",
+     0,
+     1,
+     91
+    ],
+    [
+     "ラクレット チーズ 溶かし 方 家庭",
+     0,
+     1,
+     55
+    ],
+    [
+     "ラクレット 材料",
+     0,
+     1,
+     10
+    ],
+    [
+     "ラクレットラクレット",
+     0,
+     1,
+     12
+    ]
+   ]
+  },
+  "tucupi": {
+   "url": "https://tabisurukitchen.com/tucupi.html",
+   "clicks": 0,
+   "impressions": 35,
+   "ctr": 0,
+   "position": 13.7143,
+   "queries": [
+    [
+     "トゥクピ",
+     0,
+     7,
+     7.7143
+    ],
+    [
+     "パップ 食べ物",
+     0,
+     3,
+     81.3333
+    ],
+    [
+     "pato no tucupi",
+     0,
+     2,
+     8
+    ],
+    [
+     "tucupi",
+     0,
+     1,
+     12
+    ],
+    [
+     "トゥクピー",
+     0,
+     1,
+     9
     ]
    ]
   },
@@ -6283,51 +6463,6 @@
     ]
    ]
   },
-  "stroganoff": {
-   "url": "https://tabisurukitchen.com/stroganoff.html",
-   "clicks": 1,
-   "impressions": 34,
-   "ctr": 0.0294,
-   "position": 16.0294,
-   "queries": [
-    [
-     "バーフストロガノフ",
-     0,
-     2,
-     6
-    ],
-    [
-     "ビーフストロガノフ どこ の 国",
-     0,
-     2,
-     63.5
-    ],
-    [
-     "ビーフストロガノフ どこの国",
-     0,
-     1,
-     65
-    ],
-    [
-     "ビーフストロガノフとは",
-     0,
-     1,
-     20
-    ],
-    [
-     "ビーフストロガノフどこの国",
-     0,
-     1,
-     65
-    ],
-    [
-     "牛肉、玉ねぎ、キノコなどを炒め、サワークリーム入りのソースで煮込んだロシア料理は何？",
-     0,
-     1,
-     8
-    ]
-   ]
-  },
   "laksa": {
    "url": "https://tabisurukitchen.com/laksa.html",
    "clicks": 0,
@@ -6366,42 +6501,42 @@
    "position": 7.9118,
    "queries": []
   },
-  "tucupi": {
-   "url": "https://tabisurukitchen.com/tucupi.html",
+  "satay": {
+   "url": "https://tabisurukitchen.com/satay.html",
    "clicks": 0,
    "impressions": 34,
    "ctr": 0,
-   "position": 13.9118,
+   "position": 9.9706,
    "queries": [
     [
-     "トゥクピ",
+     "サテアヤム レシピ",
      0,
-     7,
-     7.7143
+     9,
+     4.7778
     ],
     [
-     "パップ 食べ物",
+     "サテアヤム",
+     0,
+     6,
+     15.3333
+    ],
+    [
+     "サテアヤムとは",
+     0,
+     4,
+     8.75
+    ],
+    [
+     "サテ・アヤム",
      0,
      3,
-     81.3333
+     9.3333
     ],
     [
-     "pato no tucupi",
+     "サテ アヤム",
      0,
      2,
-     8
-    ],
-    [
-     "tucupi",
-     0,
-     1,
-     12
-    ],
-    [
-     "トゥクピー",
-     0,
-     1,
-     9
+     29.5
     ]
    ]
   },
@@ -6459,87 +6594,84 @@
     ]
    ]
   },
-  "raclette": {
-   "url": "https://tabisurukitchen.com/raclette.html",
+  "ajiaco": {
+   "url": "https://tabisurukitchen.com/ajiaco.html",
    "clicks": 0,
    "impressions": 33,
    "ctr": 0,
-   "position": 25.9697,
+   "position": 12.3939,
    "queries": [
     [
-     "ラクレット",
+     "アヒアコ",
      0,
-     4,
-     63
+     7,
+     29.8571
     ],
     [
-     "スイス 食べ物 ラクレット",
+     "アヒアコ レシピ",
      0,
      1,
-     9
-    ],
-    [
-     "ラクレット とは",
-     0,
-     1,
-     91
-    ],
-    [
-     "ラクレット チーズ 溶かし 方 家庭",
-     0,
-     1,
-     55
-    ],
-    [
-     "ラクレット 材料",
-     0,
-     1,
-     10
-    ],
-    [
-     "ラクレットラクレット",
-     0,
-     1,
-     12
+     8
     ]
    ]
   },
-  "satay": {
-   "url": "https://tabisurukitchen.com/satay.html",
+  "nanaimo": {
+   "url": "https://tabisurukitchen.com/nanaimo.html",
    "clicks": 0,
    "impressions": 33,
    "ctr": 0,
-   "position": 10.1515,
+   "position": 19.0303,
    "queries": [
     [
-     "サテアヤム レシピ",
-     0,
-     9,
-     4.7778
-    ],
-    [
-     "サテアヤム",
-     0,
-     6,
-     15.3333
-    ],
-    [
-     "サテアヤムとは",
-     0,
-     4,
-     8.75
-    ],
-    [
-     "サテ・アヤム",
+     "ナナイモバー 英語",
      0,
      3,
-     9.3333
+     51.6667
     ],
     [
-     "サテ アヤム",
+     "ナナイモバー",
      0,
      2,
-     29.5
+     96
+    ],
+    [
+     "ナナイモ・バー",
+     0,
+     2,
+     9
+    ],
+    [
+     "nanaimo dessert",
+     0,
+     1,
+     65
+    ],
+    [
+     "ナナイモ 食べ物",
+     0,
+     1,
+     11
+    ]
+   ]
+  },
+  "ravitoto": {
+   "url": "https://tabisurukitchen.com/ravitoto.html",
+   "clicks": 0,
+   "impressions": 33,
+   "ctr": 0,
+   "position": 6.3939,
+   "queries": [
+    [
+     "ラヴィトゥトゥ",
+     0,
+     5,
+     7.6
+    ],
+    [
+     "ravitoto",
+     0,
+     1,
+     10
     ]
    ]
   },
@@ -6591,81 +6723,6 @@
      0,
      1,
      1
-    ]
-   ]
-  },
-  "ajiaco": {
-   "url": "https://tabisurukitchen.com/ajiaco.html",
-   "clicks": 0,
-   "impressions": 32,
-   "ctr": 0,
-   "position": 12.75,
-   "queries": [
-    [
-     "アヒアコ",
-     0,
-     7,
-     29.8571
-    ],
-    [
-     "アヒアコ レシピ",
-     0,
-     1,
-     8
-    ]
-   ]
-  },
-  "nanaimo": {
-   "url": "https://tabisurukitchen.com/nanaimo.html",
-   "clicks": 0,
-   "impressions": 32,
-   "ctr": 0,
-   "position": 19.5,
-   "queries": [
-    [
-     "ナナイモバー 英語",
-     0,
-     3,
-     51.6667
-    ],
-    [
-     "ナナイモバー",
-     0,
-     2,
-     96
-    ],
-    [
-     "ナナイモ・バー",
-     0,
-     2,
-     9
-    ],
-    [
-     "nanaimo dessert",
-     0,
-     1,
-     65
-    ],
-    [
-     "ナナイモ 食べ物",
-     0,
-     1,
-     11
-    ]
-   ]
-  },
-  "ravitoto": {
-   "url": "https://tabisurukitchen.com/ravitoto.html",
-   "clicks": 0,
-   "impressions": 32,
-   "ctr": 0,
-   "position": 6.2812,
-   "queries": [
-    [
-     "ラヴィトゥトゥ",
-     0,
-     5,
-     7.6
     ]
    ]
   },
@@ -6735,24 +6792,30 @@
     ]
    ]
   },
-  "plokkfiskur": {
-   "url": "https://tabisurukitchen.com/plokkfiskur.html",
-   "clicks": 0,
-   "impressions": 31,
-   "ctr": 0,
-   "position": 9.4516,
+  "menemen": {
+   "url": "https://tabisurukitchen.com/menemen.html",
+   "clicks": 1,
+   "impressions": 30,
+   "ctr": 0.0333,
+   "position": 10,
    "queries": [
     [
-     "プロックフィスクルとは",
+     "menemen",
      0,
-     6,
-     10.3333
+     1,
+     71
     ],
     [
-     "プロックフィスクル",
+     "めねめん",
      0,
-     2,
-     11
+     1,
+     8
+    ],
+    [
+     "メネメン レシピ",
+     0,
+     1,
+     9
     ]
    ]
   },
@@ -6804,6 +6867,14 @@
     ]
    ]
   },
+  "rajma": {
+   "url": "https://tabisurukitchen.com/rajma.html",
+   "clicks": 3,
+   "impressions": 29,
+   "ctr": 0.1034,
+   "position": 8.069,
+   "queries": []
+  },
   "kisra": {
    "url": "https://tabisurukitchen.com/kisra.html",
    "clicks": 2,
@@ -6854,6 +6925,60 @@
     ]
    ]
   },
+  "qurutob": {
+   "url": "https://tabisurukitchen.com/qurutob.html",
+   "clicks": 0,
+   "impressions": 29,
+   "ctr": 0,
+   "position": 13.2069,
+   "queries": [
+    [
+     "クルトブ",
+     0,
+     6,
+     10.1667
+    ],
+    [
+     "クルト 食べ物",
+     0,
+     3,
+     42.3333
+    ],
+    [
+     "クルト",
+     0,
+     1,
+     36
+    ],
+    [
+     "クルト 作り方",
+     0,
+     1,
+     9
+    ]
+   ]
+  },
+  "sarimsakkebap": {
+   "url": "https://tabisurukitchen.com/sarimsakkebap.html",
+   "clicks": 0,
+   "impressions": 29,
+   "ctr": 0,
+   "position": 6.7586,
+   "queries": [
+    [
+     "ケバブ にんにく入ってる",
+     0,
+     6,
+     7.8333
+    ],
+    [
+     "ケバブ にんにく",
+     0,
+     1,
+     11
+    ]
+   ]
+  },
   "machboos": {
    "url": "https://tabisurukitchen.com/machboos.html",
    "clicks": 1,
@@ -6893,128 +7018,12 @@
     ]
    ]
   },
-  "menemen": {
-   "url": "https://tabisurukitchen.com/menemen.html",
-   "clicks": 1,
-   "impressions": 28,
-   "ctr": 0.0357,
-   "position": 10.1071,
-   "queries": [
-    [
-     "menemen",
-     0,
-     1,
-     71
-    ],
-    [
-     "めねめん",
-     0,
-     1,
-     8
-    ],
-    [
-     "メネメン レシピ",
-     0,
-     1,
-     9
-    ]
-   ]
-  },
-  "mole": {
-   "url": "https://tabisurukitchen.com/mole.html",
-   "clicks": 0,
-   "impressions": 28,
-   "ctr": 0,
-   "position": 11.9286,
-   "queries": [
-    [
-     "モレポブラーノ",
-     0,
-     2,
-     69.5
-    ],
-    [
-     "モレ・ポブラーノ",
-     0,
-     2,
-     6.5
-    ],
-    [
-     "モレ ポブラーノ",
-     0,
-     1,
-     7
-    ]
-   ]
-  },
-  "rajma": {
-   "url": "https://tabisurukitchen.com/rajma.html",
-   "clicks": 3,
-   "impressions": 27,
-   "ctr": 0.1111,
-   "position": 8.4074,
-   "queries": []
-  },
-  "chivito": {
-   "url": "https://tabisurukitchen.com/chivito.html",
-   "clicks": 0,
-   "impressions": 27,
-   "ctr": 0,
-   "position": 13.4815,
-   "queries": [
-    [
-     "ちびーと",
-     0,
-     5,
-     11
-    ],
-    [
-     "chivito",
-     0,
-     3,
-     32
-    ],
-    [
-     "チビート",
-     0,
-     3,
-     32
-    ],
-    [
-     "チビート ウルグアイ",
-     0,
-     2,
-     9.5
-    ]
-   ]
-  },
-  "kilishi": {
-   "url": "https://tabisurukitchen.com/kilishi.html",
-   "clicks": 0,
-   "impressions": 27,
-   "ctr": 0,
-   "position": 43.5185,
-   "queries": [
-    [
-     "ナイジェリとは 食べ物",
-     0,
-     13,
-     82.4615
-    ],
-    [
-     "キリシ",
-     0,
-     7,
-     7
-    ]
-   ]
-  },
   "mapotofu": {
    "url": "https://tabisurukitchen.com/mapotofu.html",
    "clicks": 0,
-   "impressions": 27,
+   "impressions": 28,
    "ctr": 0,
-   "position": 47.7407,
+   "position": 49.5714,
    "queries": [
     [
      "麻 婆 豆腐 意味",
@@ -7078,6 +7087,108 @@
     ]
    ]
   },
+  "mole": {
+   "url": "https://tabisurukitchen.com/mole.html",
+   "clicks": 0,
+   "impressions": 28,
+   "ctr": 0,
+   "position": 11.9286,
+   "queries": [
+    [
+     "モレポブラーノ",
+     0,
+     2,
+     69.5
+    ],
+    [
+     "モレ・ポブラーノ",
+     0,
+     2,
+     6.5
+    ],
+    [
+     "モレ ポブラーノ",
+     0,
+     1,
+     7
+    ]
+   ]
+  },
+  "slavery": {
+   "url": "https://tabisurukitchen.com/slavery.html",
+   "clicks": 2,
+   "impressions": 27,
+   "ctr": 0.0741,
+   "position": 3.4444,
+   "queries": [
+    [
+     "奴隷の食事",
+     0,
+     3,
+     5.3333
+    ],
+    [
+     "奴隷 食事",
+     1,
+     1,
+     4
+    ]
+   ]
+  },
+  "chivito": {
+   "url": "https://tabisurukitchen.com/chivito.html",
+   "clicks": 0,
+   "impressions": 27,
+   "ctr": 0,
+   "position": 13.4815,
+   "queries": [
+    [
+     "ちびーと",
+     0,
+     5,
+     11
+    ],
+    [
+     "chivito",
+     0,
+     3,
+     32
+    ],
+    [
+     "チビート",
+     0,
+     3,
+     32
+    ],
+    [
+     "チビート ウルグアイ",
+     0,
+     2,
+     9.5
+    ]
+   ]
+  },
+  "kilishi": {
+   "url": "https://tabisurukitchen.com/kilishi.html",
+   "clicks": 0,
+   "impressions": 27,
+   "ctr": 0,
+   "position": 43.5185,
+   "queries": [
+    [
+     "ナイジェリとは 食べ物",
+     0,
+     13,
+     82.4615
+    ],
+    [
+     "キリシ",
+     0,
+     7,
+     7
+    ]
+   ]
+  },
   "maqluba": {
    "url": "https://tabisurukitchen.com/maqluba.html",
    "clicks": 0,
@@ -7126,6 +7237,21 @@
     ]
    ]
   },
+  "osechi": {
+   "url": "https://tabisurukitchen.com/osechi.html",
+   "clicks": 0,
+   "impressions": 27,
+   "ctr": 0,
+   "position": 12.9259,
+   "queries": [
+    [
+     "おせち 3 種",
+     0,
+     1,
+     37
+    ]
+   ]
+  },
   "poissoncru": {
    "url": "https://tabisurukitchen.com/poissoncru.html",
    "clicks": 0,
@@ -7159,24 +7285,75 @@
     ]
    ]
   },
-  "sarimsakkebap": {
-   "url": "https://tabisurukitchen.com/sarimsakkebap.html",
-   "clicks": 0,
-   "impressions": 27,
-   "ctr": 0,
-   "position": 6.5926,
+  "koshary": {
+   "url": "https://tabisurukitchen.com/koshary.html",
+   "clicks": 1,
+   "impressions": 26,
+   "ctr": 0.0385,
+   "position": 24.1923,
    "queries": [
     [
-     "ケバブ にんにく入ってる",
+     "エジプト コシャリ",
      0,
-     4,
-     7.25
+     2,
+     97
     ],
     [
-     "ケバブ にんにく",
+     "コシャリ レシピ 本格",
+     1,
+     1,
+     36
+    ],
+    [
+     "koshari",
      0,
      1,
-     11
+     56
+    ],
+    [
+     "koshary",
+     0,
+     1,
+     76
+    ],
+    [
+     "コシャリ",
+     0,
+     1,
+     93
+    ]
+   ]
+  },
+  "manti": {
+   "url": "https://tabisurukitchen.com/manti.html",
+   "clicks": 1,
+   "impressions": 26,
+   "ctr": 0.0385,
+   "position": 12.6538,
+   "queries": [
+    [
+     "マントゥ",
+     0,
+     6,
+     9.5
+    ],
+    [
+     "mantı",
+     0,
+     1,
+     74
+    ],
+    [
+     "マントゥ レシピ",
+     0,
+     1,
+     13
+    ],
+    [
+     "ムンチュとは",
+     0,
+     1,
+     63
     ]
    ]
   },
@@ -7255,90 +7432,42 @@
     ]
    ]
   },
-  "osechi": {
-   "url": "https://tabisurukitchen.com/osechi.html",
-   "clicks": 0,
-   "impressions": 26,
-   "ctr": 0,
-   "position": 13.0385,
+  "fulmedames": {
+   "url": "https://tabisurukitchen.com/fulmedames.html",
+   "clicks": 2,
+   "impressions": 25,
+   "ctr": 0.08,
+   "position": 7.72,
    "queries": [
     [
-     "おせち 3 種",
+     "フール・メダンメス",
+     0,
+     5,
+     9.2
+    ],
+    [
+     "ふーるめだめす",
+     1,
+     2,
+     3
+    ],
+    [
+     "フール メダンメス",
+     0,
+     2,
+     11
+    ],
+    [
+     "foul medames",
      0,
      1,
-     37
-    ]
-   ]
-  },
-  "qurutob": {
-   "url": "https://tabisurukitchen.com/qurutob.html",
-   "clicks": 0,
-   "impressions": 26,
-   "ctr": 0,
-   "position": 13.6923,
-   "queries": [
-    [
-     "クルトブ",
-     0,
-     6,
-     10.1667
+     11
     ],
     [
-     "クルト 食べ物",
-     0,
-     3,
-     42.3333
-    ],
-    [
-     "クルト",
-     0,
-     1,
-     36
-    ],
-    [
-     "クルト 作り方",
+     "フール・メダメス",
      0,
      1,
      9
-    ]
-   ]
-  },
-  "koshary": {
-   "url": "https://tabisurukitchen.com/koshary.html",
-   "clicks": 1,
-   "impressions": 25,
-   "ctr": 0.04,
-   "position": 24.84,
-   "queries": [
-    [
-     "エジプト コシャリ",
-     0,
-     2,
-     97
-    ],
-    [
-     "コシャリ レシピ 本格",
-     1,
-     1,
-     36
-    ],
-    [
-     "koshari",
-     0,
-     1,
-     56
-    ],
-    [
-     "koshary",
-     0,
-     1,
-     76
-    ],
-    [
-     "コシャリ",
-     0,
-     1,
-     93
     ]
    ]
   },
@@ -7399,60 +7528,6 @@
     ]
    ]
   },
-  "manti": {
-   "url": "https://tabisurukitchen.com/manti.html",
-   "clicks": 1,
-   "impressions": 25,
-   "ctr": 0.04,
-   "position": 12.88,
-   "queries": [
-    [
-     "マントゥ",
-     0,
-     6,
-     9.5
-    ],
-    [
-     "mantı",
-     0,
-     1,
-     74
-    ],
-    [
-     "マントゥ レシピ",
-     0,
-     1,
-     13
-    ],
-    [
-     "ムンチュとは",
-     0,
-     1,
-     63
-    ]
-   ]
-  },
-  "slavery": {
-   "url": "https://tabisurukitchen.com/slavery.html",
-   "clicks": 1,
-   "impressions": 25,
-   "ctr": 0.04,
-   "position": 3.6,
-   "queries": [
-    [
-     "奴隷の食事",
-     0,
-     3,
-     5.3333
-    ],
-    [
-     "奴隷 食事",
-     1,
-     1,
-     4
-    ]
-   ]
-  },
   "fishtacos": {
    "url": "https://tabisurukitchen.com/fishtacos.html",
    "clicks": 0,
@@ -7495,6 +7570,33 @@
     ]
    ]
   },
+  "pupusa": {
+   "url": "https://tabisurukitchen.com/pupusa.html",
+   "clicks": 0,
+   "impressions": 25,
+   "ctr": 0,
+   "position": 9.24,
+   "queries": [
+    [
+     "ププサ",
+     0,
+     3,
+     23
+    ],
+    [
+     "pupusa",
+     0,
+     1,
+     3
+    ],
+    [
+     "ププサス",
+     0,
+     1,
+     8
+    ]
+   ]
+  },
   "shorsheilish": {
    "url": "https://tabisurukitchen.com/shorsheilish.html",
    "clicks": 0,
@@ -7532,6 +7634,33 @@
    "position": 8.4583,
    "queries": []
   },
+  "buncha": {
+   "url": "https://tabisurukitchen.com/buncha.html",
+   "clicks": 1,
+   "impressions": 24,
+   "ctr": 0.0417,
+   "position": 7.2083,
+   "queries": [
+    [
+     "ブンチャー レシピ",
+     0,
+     6,
+     1.8333
+    ],
+    [
+     "ブンチャー 食べ方",
+     0,
+     1,
+     7
+    ],
+    [
+     "ベトナム料理ブンチャー",
+     0,
+     1,
+     13
+    ]
+   ]
+  },
   "saltah": {
    "url": "https://tabisurukitchen.com/saltah.html",
    "clicks": 0,
@@ -7550,72 +7679,6 @@
      0,
      2,
      9
-    ]
-   ]
-  },
-  "fulmedames": {
-   "url": "https://tabisurukitchen.com/fulmedames.html",
-   "clicks": 2,
-   "impressions": 23,
-   "ctr": 0.087,
-   "position": 7.6957,
-   "queries": [
-    [
-     "フール・メダンメス",
-     0,
-     5,
-     9.2
-    ],
-    [
-     "ふーるめだめす",
-     1,
-     2,
-     3
-    ],
-    [
-     "フール メダンメス",
-     0,
-     2,
-     11
-    ],
-    [
-     "foul medames",
-     0,
-     1,
-     11
-    ],
-    [
-     "フール・メダメス",
-     0,
-     1,
-     9
-    ]
-   ]
-  },
-  "buncha": {
-   "url": "https://tabisurukitchen.com/buncha.html",
-   "clicks": 1,
-   "impressions": 23,
-   "ctr": 0.0435,
-   "position": 7.4783,
-   "queries": [
-    [
-     "ブンチャー レシピ",
-     0,
-     5,
-     2
-    ],
-    [
-     "ブンチャー 食べ方",
-     0,
-     1,
-     7
-    ],
-    [
-     "ベトナム料理ブンチャー",
-     0,
-     1,
-     13
     ]
    ]
   },
@@ -7642,6 +7705,62 @@
      "fattoush とは",
      0,
      1,
+     7
+    ]
+   ]
+  },
+  "lomosaltado": {
+   "url": "https://tabisurukitchen.com/lomosaltado.html",
+   "clicks": 1,
+   "impressions": 23,
+   "ctr": 0.0435,
+   "position": 8.3478,
+   "queries": [
+    [
+     "lomosaltado",
+     0,
+     3,
+     9
+    ],
+    [
+     "ペルー ロモサルタード",
+     0,
+     1,
+     7
+    ],
+    [
+     "ペルー 肉",
+     0,
+     1,
+     10
+    ],
+    [
+     "ロモサルタード",
+     0,
+     1,
+     10
+    ]
+   ]
+  },
+  "piragi": {
+   "url": "https://tabisurukitchen.com/piragi.html",
+   "clicks": 1,
+   "impressions": 23,
+   "ctr": 0.0435,
+   "position": 5.7826,
+   "queries": []
+  },
+  "ashlanfu": {
+   "url": "https://tabisurukitchen.com/ashlanfu.html",
+   "clicks": 0,
+   "impressions": 23,
+   "ctr": 0,
+   "position": 6.1739,
+   "queries": [
+    [
+     "アシュランフー",
+     0,
+     14,
      7
     ]
    ]
@@ -7757,30 +7876,75 @@
     ]
    ]
   },
-  "pupusa": {
-   "url": "https://tabisurukitchen.com/pupusa.html",
+  "paodequeijo": {
+   "url": "https://tabisurukitchen.com/paodequeijo.html",
    "clicks": 0,
    "impressions": 23,
    "ctr": 0,
-   "position": 9.6087,
+   "position": 12.3913,
    "queries": [
     [
-     "ププサ",
+     "ポルトガル語でチーズのパンという意味がある",
      0,
-     3,
-     23
+     4,
+     8.5
     ],
     [
-     "pupusa",
+     "ポンテケージョ",
      0,
-     1,
-     3
+     4,
+     36.25
     ],
     [
-     "ププサス",
+     "ポンデケージョ",
      0,
      1,
-     8
+     21
+    ]
+   ]
+  },
+  "inmuchahan": {
+   "url": "https://tabisurukitchen.com/inmuchahan.html",
+   "clicks": 1,
+   "impressions": 22,
+   "ctr": 0.0455,
+   "position": 7.4091,
+   "queries": [
+    [
+     "インムチャーハン レシピ",
+     1,
+     4,
+     6.25
+    ],
+    [
+     "インムチャーハン 作り方",
+     0,
+     4,
+     6.5
+    ],
+    [
+     "インムチャーハン クックパッド",
+     0,
+     2,
+     11
+    ],
+    [
+     "インムチャーハン 画像",
+     0,
+     2,
+     1
+    ],
+    [
+     "インムチャーハンの作り方",
+     0,
+     1,
+     6
+    ],
+    [
+     "インムチャーハン作り方",
+     0,
+     1,
+     7
     ]
    ]
   },
@@ -7958,51 +8122,36 @@
     ]
    ]
   },
-  "lomosaltado": {
-   "url": "https://tabisurukitchen.com/lomosaltado.html",
-   "clicks": 1,
-   "impressions": 21,
-   "ctr": 0.0476,
-   "position": 8.4286,
-   "queries": [
-    [
-     "lomosaltado",
-     0,
-     3,
-     9
-    ],
-    [
-     "ペルー ロモサルタード",
-     0,
-     1,
-     7
-    ],
-    [
-     "ペルー 肉",
-     0,
-     1,
-     10
-    ],
-    [
-     "ロモサルタード",
-     0,
-     1,
-     10
-    ]
-   ]
-  },
-  "ashlanfu": {
-   "url": "https://tabisurukitchen.com/ashlanfu.html",
+  "khinkali": {
+   "url": "https://tabisurukitchen.com/khinkali.html",
    "clicks": 0,
    "impressions": 21,
    "ctr": 0,
-   "position": 6.381,
+   "position": 24.7143,
    "queries": [
     [
-     "アシュランフー",
+     "ヒンカリ ジョージア",
      0,
-     14,
-     7
+     2,
+     81
+    ],
+    [
+     "khinkali",
+     0,
+     1,
+     10
+    ],
+    [
+     "ヒンカリ",
+     0,
+     1,
+     10
+    ],
+    [
+     "ヒンカリとは",
+     0,
+     1,
+     68
     ]
    ]
   },
@@ -8021,33 +8170,12 @@
     ]
    ]
   },
-  "buffalowings": {
-   "url": "https://tabisurukitchen.com/buffalowings.html",
-   "clicks": 1,
-   "impressions": 20,
-   "ctr": 0.05,
-   "position": 17.6,
-   "queries": [
-    [
-     "バッファローウィングとは",
-     0,
-     1,
-     68
-    ],
-    [
-     "バッファローウイングとは",
-     0,
-     1,
-     68
-    ]
-   ]
-  },
   "luroufan": {
    "url": "https://tabisurukitchen.com/luroufan.html",
    "clicks": 0,
-   "impressions": 20,
+   "impressions": 21,
    "ctr": 0,
-   "position": 18.4,
+   "position": 17.6667,
    "queries": [
     [
      "ルーロー ファン",
@@ -8090,9 +8218,9 @@
   "tacos": {
    "url": "https://tabisurukitchen.com/tacos.html",
    "clicks": 0,
-   "impressions": 20,
+   "impressions": 21,
    "ctr": 0,
-   "position": 18.95,
+   "position": 19.2857,
    "queries": [
     [
      "パストール タコス",
@@ -8111,9 +8239,9 @@
   "pastelchoclo": {
    "url": "https://tabisurukitchen.com/pastelchoclo.html",
    "clicks": 2,
-   "impressions": 19,
-   "ctr": 0.1053,
-   "position": 15.0526,
+   "impressions": 20,
+   "ctr": 0.1,
+   "position": 14.65,
    "queries": [
     [
      "チョクロ",
@@ -8126,6 +8254,54 @@
      0,
      1,
      4
+    ]
+   ]
+  },
+  "buffalowings": {
+   "url": "https://tabisurukitchen.com/buffalowings.html",
+   "clicks": 1,
+   "impressions": 20,
+   "ctr": 0.05,
+   "position": 17.6,
+   "queries": [
+    [
+     "バッファローウィングとは",
+     0,
+     1,
+     68
+    ],
+    [
+     "バッファローウイングとは",
+     0,
+     1,
+     68
+    ]
+   ]
+  },
+  "seswaa": {
+   "url": "https://tabisurukitchen.com/seswaa.html",
+   "clicks": 0,
+   "impressions": 20,
+   "ctr": 0,
+   "position": 5.9,
+   "queries": [
+    [
+     "セスワ",
+     0,
+     6,
+     3.3333
+    ],
+    [
+     "ボツワナ セスワ",
+     0,
+     1,
+     10
+    ],
+    [
+     "ボツワナ 料理",
+     0,
+     1,
+     8
     ]
    ]
   },
@@ -8156,6 +8332,33 @@
     ]
    ]
   },
+  "gozinaki": {
+   "url": "https://tabisurukitchen.com/gozinaki.html",
+   "clicks": 0,
+   "impressions": 19,
+   "ctr": 0,
+   "position": 6.1053,
+   "queries": [
+    [
+     "ゴジナキ",
+     0,
+     6,
+     7.6667
+    ],
+    [
+     "ゴジナキ レシピ",
+     0,
+     5,
+     4
+    ],
+    [
+     "ジョージア ゴジナキ",
+     0,
+     1,
+     8
+    ]
+   ]
+  },
   "papa": {
    "url": "https://tabisurukitchen.com/papa.html",
    "clicks": 0,
@@ -8168,33 +8371,6 @@
      0,
      3,
      82.6667
-    ]
-   ]
-  },
-  "seswaa": {
-   "url": "https://tabisurukitchen.com/seswaa.html",
-   "clicks": 0,
-   "impressions": 19,
-   "ctr": 0,
-   "position": 5.7368,
-   "queries": [
-    [
-     "セスワ",
-     0,
-     6,
-     3.3333
-    ],
-    [
-     "ボツワナ セスワ",
-     0,
-     1,
-     10
-    ],
-    [
-     "ボツワナ 料理",
-     0,
-     1,
-     8
     ]
    ]
   },
@@ -8297,53 +8473,12 @@
     ]
    ]
   },
-  "khinkali": {
-   "url": "https://tabisurukitchen.com/khinkali.html",
-   "clicks": 0,
-   "impressions": 18,
-   "ctr": 0,
-   "position": 27.6111,
-   "queries": [
-    [
-     "ヒンカリ ジョージア",
-     0,
-     2,
-     81
-    ],
-    [
-     "khinkali",
-     0,
-     1,
-     10
-    ],
-    [
-     "ヒンカリ",
-     0,
-     1,
-     10
-    ],
-    [
-     "ヒンカリとは",
-     0,
-     1,
-     68
-    ]
-   ]
-  },
   "kokoda": {
    "url": "https://tabisurukitchen.com/kokoda.html",
    "clicks": 0,
    "impressions": 18,
    "ctr": 0,
    "position": 5.2778,
-   "queries": []
-  },
-  "piragi": {
-   "url": "https://tabisurukitchen.com/piragi.html",
-   "clicks": 0,
-   "impressions": 18,
-   "ctr": 0,
-   "position": 6.6111,
    "queries": []
   },
   "pozole": {
@@ -8361,30 +8496,60 @@
     ]
    ]
   },
-  "gozinaki": {
-   "url": "https://tabisurukitchen.com/gozinaki.html",
+  "tabisurukitchen.com": {
+   "url": "https://tabisurukitchen.com/",
+   "clicks": 1,
+   "impressions": 17,
+   "ctr": 0.0588,
+   "position": 19.5882,
+   "queries": [
+    [
+     "料理 海外",
+     0,
+     1,
+     72
+    ],
+    [
+     "海外の料理 レシピ",
+     0,
+     1,
+     60
+    ]
+   ]
+  },
+  "irishstew": {
+   "url": "https://tabisurukitchen.com/irishstew.html",
+   "clicks": 1,
+   "impressions": 17,
+   "ctr": 0.0588,
+   "position": 24.2941,
+   "queries": [
+    [
+     "アイ リッシュ シチュー レシピ",
+     0,
+     2,
+     69.5
+    ],
+    [
+     "アイリッシュシチュー レシピ",
+     0,
+     1,
+     67
+    ]
+   ]
+  },
+  "encebollado": {
+   "url": "https://tabisurukitchen.com/encebollado.html",
    "clicks": 0,
    "impressions": 17,
    "ctr": 0,
-   "position": 6,
+   "position": 11.9412,
    "queries": [
     [
-     "ゴジナキ",
-     0,
-     5,
-     7.6
-    ],
-    [
-     "ゴジナキ レシピ",
-     0,
-     5,
-     4
-    ],
-    [
-     "ジョージア ゴジナキ",
+     "エクアドル ご飯",
      0,
      1,
-     8
+     62
     ]
    ]
   },
@@ -8472,6 +8637,33 @@
     ]
    ]
   },
+  "jollof": {
+   "url": "https://tabisurukitchen.com/jollof.html",
+   "clicks": 0,
+   "impressions": 17,
+   "ctr": 0,
+   "position": 14.5882,
+   "queries": [
+    [
+     "ナイジェリアの夫婦とはどんな料理",
+     0,
+     2,
+     17
+    ],
+    [
+     "ジョロフライス",
+     0,
+     1,
+     12
+    ],
+    [
+     "ジョロフライスとは",
+     0,
+     1,
+     61
+    ]
+   ]
+  },
   "mansaf": {
    "url": "https://tabisurukitchen.com/mansaf.html",
    "clicks": 0,
@@ -8493,18 +8685,45 @@
     ]
    ]
   },
-  "paodequeijo": {
-   "url": "https://tabisurukitchen.com/paodequeijo.html",
+  "masgouf": {
+   "url": "https://tabisurukitchen.com/masgouf.html",
    "clicks": 0,
    "impressions": 17,
    "ctr": 0,
-   "position": 6.7647,
+   "position": 10.4706,
    "queries": [
     [
-     "ポルトガル語でチーズのパンという意味がある",
+     "masgouf",
      0,
      4,
-     8.5
+     9.75
+    ],
+    [
+     "マスグーフ",
+     0,
+     2,
+     16.5
+    ]
+   ]
+  },
+  "moambadegalinha": {
+   "url": "https://tabisurukitchen.com/moambadegalinha.html",
+   "clicks": 0,
+   "impressions": 17,
+   "ctr": 0,
+   "position": 17.4706,
+   "queries": [
+    [
+     "ムアンバ",
+     0,
+     3,
+     60.3333
+    ],
+    [
+     "チキンムアンバ",
+     0,
+     1,
+     54
     ]
    ]
   },
@@ -8547,27 +8766,6 @@
     ]
    ]
   },
-  "tabisurukitchen.com": {
-   "url": "https://tabisurukitchen.com/",
-   "clicks": 1,
-   "impressions": 16,
-   "ctr": 0.0625,
-   "position": 18.5,
-   "queries": [
-    [
-     "料理 海外",
-     0,
-     1,
-     72
-    ],
-    [
-     "海外の料理 レシピ",
-     0,
-     1,
-     60
-    ]
-   ]
-  },
   "bougna": {
    "url": "https://tabisurukitchen.com/bougna.html",
    "clicks": 0,
@@ -8576,72 +8774,81 @@
    "position": 5.9375,
    "queries": []
   },
-  "jollof": {
-   "url": "https://tabisurukitchen.com/jollof.html",
+  "budae": {
+   "url": "https://tabisurukitchen.com/budae.html",
    "clicks": 0,
    "impressions": 16,
    "ctr": 0,
-   "position": 14.9375,
+   "position": 4.375,
    "queries": [
     [
-     "ナイジェリアの夫婦とはどんな料理",
+     "プデチゲ レシピ 人気",
      0,
      2,
-     17
+     1
     ],
     [
-     "ジョロフライス",
+     "プデチゲとは",
      0,
-     1,
-     12
+     2,
+     3.5
     ],
     [
-     "ジョロフライスとは",
+     "部隊チゲ",
+     0,
+     2,
+     9.5
+    ],
+    [
+     "プデチゲ鍋",
      0,
      1,
-     61
+     2
+    ],
+    [
+     "部隊鍋",
+     0,
+     1,
+     8
     ]
    ]
   },
-  "masgouf": {
-   "url": "https://tabisurukitchen.com/masgouf.html",
+  "panipuri": {
+   "url": "https://tabisurukitchen.com/panipuri.html",
    "clicks": 0,
    "impressions": 16,
    "ctr": 0,
-   "position": 10.625,
+   "position": 4.5,
    "queries": [
     [
-     "masgouf",
+     "パニプリ レシピ",
      0,
-     4,
-     9.75
+     6,
+     1
     ],
     [
-     "マスグーフ",
+     "インムチャーハン クックパッド",
      0,
      2,
-     16.5
-    ]
-   ]
-  },
-  "moambadegalinha": {
-   "url": "https://tabisurukitchen.com/moambadegalinha.html",
-   "clicks": 0,
-   "impressions": 16,
-   "ctr": 0,
-   "position": 18.0625,
-   "queries": [
-    [
-     "ムアンバ",
-     0,
-     3,
-     60.3333
+     11
     ],
     [
-     "チキンムアンバ",
+     "インムチャーハン 作り方",
      0,
      1,
-     54
+     7
+    ],
+    [
+     "インムチャーハンの作り方",
+     0,
+     1,
+     6
+    ],
+    [
+     "パニ 料理",
+     0,
+     1,
+     4
     ]
    ]
   },
@@ -8666,24 +8873,18 @@
     ]
    ]
   },
-  "irishstew": {
-   "url": "https://tabisurukitchen.com/irishstew.html",
+  "suaasat": {
+   "url": "https://tabisurukitchen.com/suaasat.html",
    "clicks": 1,
    "impressions": 15,
    "ctr": 0.0667,
-   "position": 25.3333,
+   "position": 5.4667,
    "queries": [
     [
-     "アイ リッシュ シチュー レシピ",
+     "スアサット",
      0,
-     2,
-     69.5
-    ],
-    [
-     "アイリッシュシチュー レシピ",
-     0,
-     1,
-     67
+     6,
+     6.1667
     ]
    ]
   },
@@ -8727,6 +8928,45 @@
    "ctr": 0,
    "position": 6.1333,
    "queries": []
+  },
+  "daraba": {
+   "url": "https://tabisurukitchen.com/daraba.html",
+   "clicks": 0,
+   "impressions": 15,
+   "ctr": 0,
+   "position": 7.3333,
+   "queries": [
+    [
+     "ダラバ",
+     0,
+     2,
+     5.5
+    ],
+    [
+     "ンジャメナ 野菜",
+     0,
+     2,
+     11
+    ],
+    [
+     "ひえ粉 レシピ",
+     0,
+     1,
+     1
+    ],
+    [
+     "オクラスープ アフリカ",
+     0,
+     1,
+     2
+    ],
+    [
+     "ブール チャド",
+     0,
+     1,
+     11
+    ]
+   ]
   },
   "doubles": {
    "url": "https://tabisurukitchen.com/doubles.html",
@@ -8791,6 +9031,21 @@
      0,
      1,
      13
+    ]
+   ]
+  },
+  "kama": {
+   "url": "https://tabisurukitchen.com/kama.html",
+   "clicks": 0,
+   "impressions": 15,
+   "ctr": 0,
+   "position": 6.1333,
+   "queries": [
+    [
+     "エストニア カマ",
+     0,
+     1,
+     9
     ]
    ]
   },
@@ -8916,6 +9171,27 @@
     ]
    ]
   },
+  "couscous": {
+   "url": "https://tabisurukitchen.com/couscous.html",
+   "clicks": 0,
+   "impressions": 14,
+   "ctr": 0,
+   "position": 26.2143,
+   "queries": [
+    [
+     "クスクス と は",
+     0,
+     3,
+     96.3333
+    ],
+    [
+     "クスクス どうやって作る",
+     0,
+     2,
+     9.5
+    ]
+   ]
+  },
   "frangopiri": {
    "url": "https://tabisurukitchen.com/frangopiri.html",
    "clicks": 0,
@@ -8952,21 +9228,6 @@
     ]
    ]
   },
-  "suaasat": {
-   "url": "https://tabisurukitchen.com/suaasat.html",
-   "clicks": 1,
-   "impressions": 13,
-   "ctr": 0.0769,
-   "position": 5.6923,
-   "queries": [
-    [
-     "スアサット",
-     0,
-     5,
-     6.4
-    ]
-   ]
-  },
   "baursak": {
    "url": "https://tabisurukitchen.com/baursak.html",
    "clicks": 0,
@@ -8974,27 +9235,6 @@
    "ctr": 0,
    "position": 9.6154,
    "queries": []
-  },
-  "couscous": {
-   "url": "https://tabisurukitchen.com/couscous.html",
-   "clicks": 0,
-   "impressions": 13,
-   "ctr": 0,
-   "position": 27.6154,
-   "queries": [
-    [
-     "クスクス と は",
-     0,
-     3,
-     96.3333
-    ],
-    [
-     "クスクス どうやって作る",
-     0,
-     2,
-     9.5
-    ]
-   ]
   },
   "gallopinto": {
    "url": "https://tabisurukitchen.com/gallopinto.html",
@@ -9008,6 +9248,21 @@
      0,
      1,
      10
+    ]
+   ]
+  },
+  "kapana": {
+   "url": "https://tabisurukitchen.com/kapana.html",
+   "clicks": 0,
+   "impressions": 13,
+   "ctr": 0,
+   "position": 6.3077,
+   "queries": [
+    [
+     "カパナ",
+     0,
+     1,
+     6
     ]
    ]
   },
@@ -9059,39 +9314,6 @@
     ]
    ]
   },
-  "daraba": {
-   "url": "https://tabisurukitchen.com/daraba.html",
-   "clicks": 0,
-   "impressions": 12,
-   "ctr": 0,
-   "position": 7.1667,
-   "queries": [
-    [
-     "ダラバ",
-     0,
-     2,
-     5.5
-    ],
-    [
-     "ンジャメナ 野菜",
-     0,
-     2,
-     11
-    ],
-    [
-     "ひえ粉 レシピ",
-     0,
-     1,
-     1
-    ],
-    [
-     "オクラスープ アフリカ",
-     0,
-     1,
-     2
-    ]
-   ]
-  },
   "domoda": {
    "url": "https://tabisurukitchen.com/domoda.html",
    "clicks": 0,
@@ -9107,21 +9329,6 @@
     ]
    ]
   },
-  "encebollado": {
-   "url": "https://tabisurukitchen.com/encebollado.html",
-   "clicks": 0,
-   "impressions": 12,
-   "ctr": 0,
-   "position": 12.6667,
-   "queries": [
-    [
-     "エクアドル ご飯",
-     0,
-     1,
-     62
-    ]
-   ]
-  },
   "harira": {
    "url": "https://tabisurukitchen.com/harira.html",
    "clicks": 0,
@@ -9130,18 +9337,24 @@
    "position": 5.9167,
    "queries": []
   },
-  "kapana": {
-   "url": "https://tabisurukitchen.com/kapana.html",
+  "sadza": {
+   "url": "https://tabisurukitchen.com/sadza.html",
    "clicks": 0,
    "impressions": 12,
    "ctr": 0,
-   "position": 6.25,
+   "position": 8.4167,
    "queries": [
     [
-     "カパナ",
+     "サザ 料理",
      0,
      1,
-     6
+     4
+    ],
+    [
+     "サザ 食べ物",
+     0,
+     1,
+     7
     ]
    ]
   },
@@ -9198,6 +9411,45 @@
     ]
    ]
   },
+  "dalbhat": {
+   "url": "https://tabisurukitchen.com/dalbhat.html",
+   "clicks": 0,
+   "impressions": 11,
+   "ctr": 0,
+   "position": 6.2727,
+   "queries": [
+    [
+     "インムチャーハン クックパッド",
+     0,
+     2,
+     11
+    ],
+    [
+     "インムチャーハン 作り方",
+     0,
+     1,
+     7
+    ],
+    [
+     "インムチャーハンの作り方",
+     0,
+     1,
+     6
+    ],
+    [
+     "ダルバート レシピ",
+     0,
+     1,
+     1
+    ],
+    [
+     "ネパール 玉ねぎ 漬物",
+     0,
+     1,
+     2
+    ]
+   ]
+  },
   "galette": {
    "url": "https://tabisurukitchen.com/galette.html",
    "clicks": 0,
@@ -9225,14 +9477,6 @@
     ]
    ]
   },
-  "kama": {
-   "url": "https://tabisurukitchen.com/kama.html",
-   "clicks": 0,
-   "impressions": 11,
-   "ctr": 0,
-   "position": 6.6364,
-   "queries": []
-  },
   "laing": {
    "url": "https://tabisurukitchen.com/laing.html",
    "clicks": 0,
@@ -9245,27 +9489,6 @@
      0,
      1,
      11
-    ]
-   ]
-  },
-  "sadza": {
-   "url": "https://tabisurukitchen.com/sadza.html",
-   "clicks": 0,
-   "impressions": 11,
-   "ctr": 0,
-   "position": 8.2727,
-   "queries": [
-    [
-     "サザ 料理",
-     0,
-     1,
-     4
-    ],
-    [
-     "サザ 食べ物",
-     0,
-     1,
-     7
     ]
    ]
   },
@@ -9450,39 +9673,6 @@
     ]
    ]
   },
-  "budae": {
-   "url": "https://tabisurukitchen.com/budae.html",
-   "clicks": 0,
-   "impressions": 9,
-   "ctr": 0,
-   "position": 6.1111,
-   "queries": [
-    [
-     "プデチゲとは",
-     0,
-     2,
-     3.5
-    ],
-    [
-     "部隊チゲ",
-     0,
-     2,
-     9.5
-    ],
-    [
-     "プデチゲ鍋",
-     0,
-     1,
-     2
-    ],
-    [
-     "部隊鍋",
-     0,
-     1,
-     8
-    ]
-   ]
-  },
   "chiliconcarne": {
    "url": "https://tabisurukitchen.com/chiliconcarne.html",
    "clicks": 0,
@@ -9543,6 +9733,29 @@
      0,
      1,
      26
+    ]
+   ]
+  },
+  "muhammara": {
+   "url": "https://tabisurukitchen.com/muhammara.html",
+   "clicks": 0,
+   "impressions": 9,
+   "ctr": 0,
+   "position": 7.8889,
+   "queries": []
+  },
+  "musakhan": {
+   "url": "https://tabisurukitchen.com/musakhan.html",
+   "clicks": 0,
+   "impressions": 9,
+   "ctr": 0,
+   "position": 7.5556,
+   "queries": [
+    [
+     "ムサッハン",
+     0,
+     1,
+     6
     ]
    ]
   },
@@ -9627,29 +9840,6 @@
    "position": 8,
    "queries": []
   },
-  "muhammara": {
-   "url": "https://tabisurukitchen.com/muhammara.html",
-   "clicks": 0,
-   "impressions": 8,
-   "ctr": 0,
-   "position": 8.375,
-   "queries": []
-  },
-  "musakhan": {
-   "url": "https://tabisurukitchen.com/musakhan.html",
-   "clicks": 0,
-   "impressions": 8,
-   "ctr": 0,
-   "position": 7.125,
-   "queries": [
-    [
-     "ムサッハン",
-     0,
-     1,
-     6
-    ]
-   ]
-  },
   "potatoleaf": {
    "url": "https://tabisurukitchen.com/potatoleaf.html",
    "clicks": 0,
@@ -9657,6 +9847,27 @@
    "ctr": 0,
    "position": 3,
    "queries": []
+  },
+  "ribollita": {
+   "url": "https://tabisurukitchen.com/ribollita.html",
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 3.375,
+   "queries": [
+    [
+     "カーボロネロ レシピ スープ",
+     0,
+     2,
+     1
+    ],
+    [
+     "リボッリータ レシピ",
+     0,
+     1,
+     2
+    ]
+   ]
   },
   "cassoulet": {
    "url": "https://tabisurukitchen.com/cassoulet.html",
@@ -9710,6 +9921,14 @@
      2
     ]
    ]
+  },
+  "mashuni": {
+   "url": "https://tabisurukitchen.com/mashuni.html",
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 6.1429,
+   "queries": []
   },
   "molokhia": {
    "url": "https://tabisurukitchen.com/molokhia.html",
@@ -9772,35 +9991,6 @@
     ]
    ]
   },
-  "dalbhat": {
-   "url": "https://tabisurukitchen.com/dalbhat.html",
-   "clicks": 0,
-   "impressions": 6,
-   "ctr": 0,
-   "position": 7.3333,
-   "queries": [
-    [
-     "インムチャーハン クックパッド",
-     0,
-     2,
-     11
-    ],
-    [
-     "インムチャーハンの作り方",
-     0,
-     1,
-     6
-    ]
-   ]
-  },
-  "mashuni": {
-   "url": "https://tabisurukitchen.com/mashuni.html",
-   "clicks": 0,
-   "impressions": 6,
-   "ctr": 0,
-   "position": 6,
-   "queries": []
-  },
   "moqueca": {
    "url": "https://tabisurukitchen.com/moqueca.html",
    "clicks": 0,
@@ -9860,27 +10050,6 @@
    "ctr": 0,
    "position": 8.4,
    "queries": []
-  },
-  "panipuri": {
-   "url": "https://tabisurukitchen.com/panipuri.html",
-   "clicks": 0,
-   "impressions": 5,
-   "ctr": 0,
-   "position": 8.4,
-   "queries": [
-    [
-     "インムチャーハン クックパッド",
-     0,
-     2,
-     11
-    ],
-    [
-     "インムチャーハンの作り方",
-     0,
-     1,
-     6
-    ]
-   ]
   },
   "caldodepeixe": {
    "url": "https://tabisurukitchen.com/caldodepeixe.html",
@@ -9942,20 +10111,13 @@
    "position": 9.5,
    "queries": []
   },
-  "ribollita": {
-   "url": "https://tabisurukitchen.com/ribollita.html",
+  "soupjoumou": {
+   "url": "https://tabisurukitchen.com/soupjoumou.html",
    "clicks": 0,
    "impressions": 4,
    "ctr": 0,
-   "position": 3.5,
-   "queries": [
-    [
-     "リボッリータ レシピ",
-     0,
-     1,
-     2
-    ]
-   ]
+   "position": 5.25,
+   "queries": []
   },
   "tibs": {
    "url": "https://tabisurukitchen.com/tibs.html",
@@ -9988,26 +10150,13 @@
    "position": 6.3333,
    "queries": []
   },
-  "inmuchahan": {
-   "url": "https://tabisurukitchen.com/inmuchahan.html",
+  "mechoui": {
+   "url": "https://tabisurukitchen.com/mechoui.html",
    "clicks": 0,
    "impressions": 3,
    "ctr": 0,
-   "position": 9.3333,
-   "queries": [
-    [
-     "インムチャーハン クックパッド",
-     0,
-     2,
-     11
-    ],
-    [
-     "インムチャーハンの作り方",
-     0,
-     1,
-     6
-    ]
-   ]
+   "position": 8.6667,
+   "queries": []
   },
   "romeritos": {
    "url": "https://tabisurukitchen.com/romeritos.html",
@@ -10080,20 +10229,12 @@
    "position": 7.5,
    "queries": []
   },
-  "mechoui": {
-   "url": "https://tabisurukitchen.com/mechoui.html",
+  "pasteles": {
+   "url": "https://tabisurukitchen.com/pasteles.html",
    "clicks": 0,
    "impressions": 2,
    "ctr": 0,
-   "position": 8.5,
-   "queries": []
-  },
-  "soupjoumou": {
-   "url": "https://tabisurukitchen.com/soupjoumou.html",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 7,
+   "position": 4,
    "queries": []
   },
   "anushabur": {
@@ -10110,14 +10251,6 @@
    "impressions": 1,
    "ctr": 0,
    "position": 41,
-   "queries": []
-  },
-  "pasteles": {
-   "url": "https://tabisurukitchen.com/pasteles.html",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 1,
    "queries": []
   },
   "pouletdg": {
