@@ -5,7 +5,7 @@ const pic=ids=>ids.filter(id=>by[id]).slice(0,4).map(id=>`<img src="img/${id}.jp
 const BIG=[
  {h:'a-2026-12-26-slavery2.html',bgimg:'art-sl2-rice3.jpg',kick:'特集記事',t:'世界の奴隷ごはん２',go:'記事を読む',
   p:'髪に米を隠して海を渡った女性、駅のホームでフライドチキンを売った女性たち、パリ仕込みのマカロニで自由を勝ち取った料理人。料理の腕ひとつで自由を買った人たちの物語です。',
-  picsrc:['art-sl2-cover.jpg','art-sl2-chick1.jpg','art-sl2-mac3.jpg','art-sl2-acara2.jpg'],col:'#3a2a1e'},
+  picsrc:['art-sl2-top.jpg','art-sl2-chick1.jpg','art-sl2-mac3.jpg','art-sl2-acara2.jpg'],col:'#3a2a1e'},
  {h:'christmas.html',bg:'stollen',kick:'12月の特集',t:'世界のクリスマス料理',n:XM_IDS.length+'皿',
   p:'シュトーレンやパネットーネのような冬のお菓子、ウクライナや北欧のイブの食卓、真夏の南半球やフィリピンのごちそうまで。世界のクリスマスに並ぶ料理を集めました。',
   pics:['stollen','panettone','lechon','kutia'],col:'#2f4a37'},
