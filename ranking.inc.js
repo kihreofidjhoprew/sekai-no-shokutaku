@@ -1,0 +1,52 @@
+// 人気閲覧ランキング TOP50 のページ(ranking.html)を作る。gen.js から読み込む。
+// 全料理のカードを書き出しておき、ページを開いたときに rank.php の閲覧数で並べ替えて上位50皿を表示する。
+module.exports=({D,REG,SITE,BASE,abs,esc,fs,path,OUT,DU,FLG})=>{
+const fl=d=>(FLG[d.id]||[]).map(([c,n])=>`<img class="flag" src="${DU('flags/'+c+'.png')}" alt="${n}の国旗" height="16">`).join('');
+const card=d=>`<a class="tkc" href="dishes/${d.id}.html" data-id="${d.id}" hidden><div class="tkp"><img src="img/${d.id}.jpg" alt="${esc(d.n)}の写真" width="400" height="400" loading="lazy"><span class="tkn"></span><span class="tkg">${REG[d.r][0]}</span></div><h2>${esc(d.n)}</h2><div class="tkm"><span>${fl(d)}${esc(d.c)}</span><span class="pv"></span></div><p>${esc(d.k||d.d)}</p></a>`;
+const ttl=`人気ランキングTOP50|よく読まれている世界の料理 - ${SITE}`;
+const dsc=`${SITE}でいま読まれている世界の料理のランキング、上位50皿です。閲覧数の多い順に、本格レシピと歴史の小話を紹介します。`;
+const html=`<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${ttl}</title><meta name="description" content="${dsc}">
+${BASE?`<link rel="canonical" href="${abs('ranking.html')}">`:''}
+<meta property="og:type" content="website"><meta property="og:site_name" content="${SITE}"><meta property="og:title" content="${ttl}"><meta property="og:description" content="${dsc}">${BASE?`<meta property="og:image" content="${abs('img/cachupa.jpg')}">`:''}
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="dishes/dish.css?v=${SV}">
+<style>
+.rkh h1{font-size:clamp(28px,4vw,40px);margin:8px 0 6px}.rkh p{color:var(--mute);margin:0 0 24px}
+.rgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px 18px;margin-bottom:40px}
+.tkc{display:block;text-decoration:none;color:inherit}.tkc[hidden]{display:none}
+.tkc .tkp{position:relative;border-radius:10px;overflow:hidden;aspect-ratio:4/3;background:var(--peach)}
+.tkc .tkp img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
+.tkc:hover .tkp img{transform:scale(1.04)}
+.tkc .tkn{position:absolute;left:10px;top:10px;min-width:30px;height:30px;padding:0 6px;border-radius:4px;background:#5b4a3c;color:#fff;font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center}
+.tkc.r1 .tkn{background:#c9a227}.tkc.r2 .tkn{background:#9aa3ad}.tkc.r3 .tkn{background:#b0703c}
+.tkc .tkg{position:absolute;left:10px;bottom:10px;background:rgba(30,22,16,.7);color:#fff;font-size:12px;padding:2px 10px;border-radius:20px}
+.tkc h2{font-size:17px;margin:10px 0 4px;line-height:1.4}.tkc:hover h2{color:var(--red)}
+.tkc .tkm{display:flex;justify-content:space-between;gap:6px;font-size:13px;color:var(--mute)}.tkc .tkm .flag{vertical-align:-2px;margin-right:4px}
+.tkc p{font-size:13.5px;line-height:1.75;color:var(--mute);margin:6px 0 0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.rnote{font-size:13px;color:var(--mute);margin:-10px 0 30px}
+@media(max-width:1100px){.rgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:640px){.rgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}.tkc h2{font-size:15px}.tkc p{display:none}}
+</style>
+</head><body>
+<header><div class="wrap"><a class="logo" href="index.html">${SITE}</a><nav><a href="list.html">料理一覧</a><a href="features.html">特集</a><a href="glossary.html">食材・スパイス辞典</a></nav></div></header>
+<main class="wrap">
+<p class="crumb" style="font-size:13px;margin:14px 0"><a href="index.html">${SITE}</a> › 人気ランキング</p>
+<div class="rkh"><h1>人気ランキング TOP50</h1><p>いま、いちばん読まれている世界の料理ベスト50。気になったらそのままレシピへ。</p></div>
+<div class="rgrid" id="rgrid">${D.map(card).join('')}</div>
+<p class="rnote">順位は、このサイトで料理ページが読まれた回数(PV)をもとにしています。</p>
+</main>
+<footer><div class="wrap"><a href="index.html">${SITE}</a> | <a href="features.html">特集</a> | <a href="list.html">料理一覧</a> | <a href="credits.html">画像の著作権表示</a></div></footer>
+<script>
+(()=>{const g=document.getElementById('rgrid');const by={};g.querySelectorAll('.tkc').forEach(a=>by[a.dataset.id]=a);
+const show=rk=>{const seen=new Set();const L=[];for(const r of rk){const a=by[r.id];if(a&&!seen.has(r.id)){seen.add(r.id);L.push([a,r.n])}if(L.length>=50)break}
+for(const id in by){if(L.length>=50)break;if(!seen.has(id)){seen.add(id);L.push([by[id],0])}}
+L.forEach(([a,n],i)=>{a.querySelector('.tkn').textContent=i+1;if(i<3)a.classList.add('r'+(i+1));a.querySelector('.pv').textContent=n?n.toLocaleString('ja-JP')+' PV':'';a.hidden=false;g.appendChild(a)})};
+fetch('/rank.php?n=50',{cache:'no-store'}).then(r=>r.ok?r.json():[]).then(j=>show(Array.isArray(j)?j:[])).catch(()=>show([]));})();
+</script>
+<script src="dishes/side.js?v=${SV}" defer></script>
+</body></html>`;
+fs.writeFileSync(path.join(OUT,'ranking.html'),html);
+};
