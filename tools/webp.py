@@ -14,21 +14,41 @@ SITE = sys.argv[1]
 names = set(os.listdir(SITE))
 
 # 1) 変換(既にあって新しければ作り直さない)
-made = 0
+# WEBP_CACHE を指定すると、元画像の中身(ハッシュ)ごとに変換結果を保存して使い回す
+import hashlib, shutil
+from concurrent.futures import ProcessPoolExecutor
+CACHE = os.environ.get("WEBP_CACHE")
+if CACHE:
+    os.makedirs(CACHE, exist_ok=True)
+
+def convert(f):
+    src = os.path.join(SITE, f); dst = src[:-4] + ".webp"
+    key = None
+    if CACHE:
+        key = os.path.join(CACHE, hashlib.sha1(open(src, "rb").read()).hexdigest() + (".l" if f.endswith(".png") else "") + ".webp")
+        if os.path.exists(key):
+            shutil.copyfile(key, dst)
+            return 0
+    im = Image.open(src)
+    if f.endswith(".png"):
+        im.convert("RGBA").save(dst, "WEBP", lossless=True, method=6)
+    else:
+        im.convert("RGB").save(dst, "WEBP", quality=80, method=6)
+    if key:
+        shutil.copyfile(dst, key)
+    return 1
+
+jobs = []
 for f in sorted(names):
     if not f.endswith((".jpg", ".png")):
         continue
     src = os.path.join(SITE, f); dst = src[:-4] + ".webp"
     if os.path.exists(dst) and os.path.getmtime(dst) >= os.path.getmtime(src):
         continue
-    im = Image.open(src)
-    if f.endswith(".png"):
-        im = im.convert("RGBA")
-        im.save(dst, "WEBP", lossless=True, method=6)
-    else:
-        im = im.convert("RGB")
-        im.save(dst, "WEBP", quality=80, method=6)
-    made += 1
+    jobs.append(f)
+with ProcessPoolExecutor() as ex:
+    made = sum(ex.map(convert, jobs, chunksize=16))
+print(f"WebP: 対象 {len(jobs)} 枚のうち新しく変換 {made} 枚(残りは保存済みを使用)")
 webp = {f[:-5] for f in os.listdir(SITE) if f.endswith(".webp")}
 
 # 2) 参照の書き換え

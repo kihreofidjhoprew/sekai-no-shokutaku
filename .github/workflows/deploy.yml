@@ -25,7 +25,16 @@ jobs:
           python3 tools/flatten.py out site https://tabisurukitchen.com
           cp -a static/. site/
 
+      - name: 変換済みの WebP 画像を読み込む
+        uses: actions/cache@v4
+        with:
+          path: ~/webp-cache
+          key: webp-${{ github.run_id }}
+          restore-keys: webp-
+
       - name: 画像を WebP に変換して遅延読み込みを付ける
+        env:
+          WEBP_CACHE: /home/runner/webp-cache
         run: |
           pip install -q pillow
           python3 tools/artimg.py site

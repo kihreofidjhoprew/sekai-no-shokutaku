@@ -48,15 +48,33 @@ with open(f"{tmp}/{MAN}", "w", encoding="utf-8") as f:
     for n, h in new.items():
         f.write(f"{h}  {n}\n")
 
-BATCH = 40
-for i in range(0, len(todo), BATCH):
-    part = todo[i:i + BATCH]
-    cmds = "; ".join(f'put -O {remote} "{os.path.join(local, n)}"' for n in part)
-    r = lftp(cmds)
-    if r.returncode != 0:
-        print(r.stdout[-2000:], r.stderr[-2000:])
-        sys.exit("アップロードに失敗しました")
-    print(f"  {min(i + BATCH, len(todo))}/{len(todo)} 完了")
+# 1本の接続でまとめて送る。PAR 本の接続を同時に使う。
+# 画像・CSS・JS を全部送り終えてから HTML を送る。
+from concurrent.futures import ThreadPoolExecutor
+PAR = 4
+
+def send(part):
+    sc = os.path.join(tmp, f"put{id(part)}.lftp")
+    with open(sc, "w", encoding="utf-8") as f:
+        f.write(SET.replace("; ", "\n"))
+        f.write(f"open --env-password -u {user} {host}\n")
+        for n in part:
+            f.write(f'put -O {remote} "{os.path.join(local, n)}"\n')
+        f.write("bye\n")
+    return subprocess.run(["lftp", "-f", sc], capture_output=True, text=True)
+
+done = 0
+for phase in ([n for n in todo if not n.endswith(".html")], [n for n in todo if n.endswith(".html")]):
+    if not phase:
+        continue
+    parts = [phase[i::PAR] for i in range(PAR) if phase[i::PAR]]
+    with ThreadPoolExecutor(len(parts)) as ex:
+        for r in ex.map(send, parts):
+            if r.returncode != 0:
+                print(r.stdout[-2000:], r.stderr[-2000:])
+                sys.exit("アップロードに失敗しました")
+    done += len(phase)
+    print(f"  {done}/{len(todo)} 完了")
 
 # 今回の組み立てでなくなったファイル(消した記事など)をサーバーからも消す。
 # 組み立ての失敗で大量に消えるのを防ぐため、50件を超えるときは消さない。
