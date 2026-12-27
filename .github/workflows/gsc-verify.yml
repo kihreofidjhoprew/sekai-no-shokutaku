@@ -19,7 +19,7 @@ jobs:
           workload_identity_provider: ${{ vars.GCP_WIF_PROVIDER }}
           service_account: ${{ vars.GCP_SA_EMAIL }}
           token_format: access_token
-          access_token_scopes: https://www.googleapis.com/auth/siteverification
+          access_token_scopes: https://www.googleapis.com/auth/siteverification,https://www.googleapis.com/auth/webmasters
 
       - name: 確認用ファイルを受け取る
         id: tok
@@ -64,6 +64,20 @@ jobs:
               print("確認できました:", json.load(urllib.request.urlopen(req)))
           except urllib.error.HTTPError as e:
               raise SystemExit(f"確認に失敗 {e.code}: {e.read().decode()[:800]}")
+          PY
+
+      - name: Search Consoleの一覧にサイトを登録する
+        env:
+          TOKEN: ${{ steps.auth.outputs.access_token }}
+          SITE: ${{ vars.GSC_SITE }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request, urllib.parse
+          H = {"Authorization": "Bearer " + os.environ["TOKEN"]}
+          u = "https://www.googleapis.com/webmasters/v3/sites/" + urllib.parse.quote(os.environ["SITE"], safe="")
+          urllib.request.urlopen(urllib.request.Request(u, method="PUT", headers=H, data=b""))
+          r = urllib.request.urlopen(urllib.request.Request("https://www.googleapis.com/webmasters/v3/sites", headers=H))
+          print("登録済みサイト:", json.load(r).get("siteEntry", []))
           PY
 
       - name: 確認用ファイルをリポジトリに残す(公開のたびに消えないように)
