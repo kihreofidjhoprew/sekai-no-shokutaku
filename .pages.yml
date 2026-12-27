@@ -40,6 +40,7 @@ content:
           placeholder: 料理を選ぶ
           values:
             - { value: osechi, label: "おせち料理(祝い肴三種)(日本)" }
+            - { value: kujirajiru, label: "くじら汁(道南)(日本(北海道・道南))" }
             - { value: tessa, label: "てっさ(ふぐ刺し)(日本(山口・大阪))" }
             - { value: irishstew, label: "アイリッシュシチュー(アイルランド)" }
             - { value: ackee, label: "アキーとソルトフィッシュ(ジャマイカ)" }
@@ -61,7 +62,6 @@ content:
             - { value: isombe, label: "イソンベ(ルワンダ)" }
             - { value: ifisashi, label: "イフィサシ(ザンビア)" }
             - { value: injera, label: "インジェラとワット(エチオピア)" }
-            - { value: inmuchahan, label: "インムチャーハン(日本)" }
             - { value: schnitzel, label: "ウィンナー・シュニッツェル(オーストリア)" }
             - { value: ugali, label: "ウガリとスクマウィキ(ケニア)" }
             - { value: egusi, label: "エグシスープ(ナイジェリア)" }
