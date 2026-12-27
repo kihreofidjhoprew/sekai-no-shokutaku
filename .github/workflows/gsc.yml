@@ -1,0 +1,50 @@
+name: Search Consoleの数字を保存
+
+on:
+  schedule:
+    - cron: "37 20 * * *"   # 毎日 05:37(日本時間)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  id-token: write   # Workload Identity 連携(OIDC)に必要
+
+concurrency:
+  group: gsc
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # 方法A: Workload Identity 連携(鍵ファイルなし)。
+      # リポジトリの Variables に GCP_WIF_PROVIDER と GCP_SA_EMAIL があるときだけ動く。
+      - id: auth
+        if: ${{ vars.GCP_WIF_PROVIDER != '' }}
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: ${{ vars.GCP_WIF_PROVIDER }}
+          service_account: ${{ vars.GCP_SA_EMAIL }}
+          token_format: access_token
+          access_token_scopes: https://www.googleapis.com/auth/webmasters.readonly
+
+      - name: 取得
+        env:
+          GSC_SITE: ${{ vars.GSC_SITE || 'sc-domain:tabisurukitchen.com' }}
+          GSC_ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
+          # 方法B: OAuth のリフレッシュトークン(方法Aを使わないとき)
+          GSC_CLIENT_ID: ${{ secrets.GSC_CLIENT_ID }}
+          GSC_CLIENT_SECRET: ${{ secrets.GSC_CLIENT_SECRET }}
+          GSC_REFRESH_TOKEN: ${{ secrets.GSC_REFRESH_TOKEN }}
+        run: python3 tools/gsc.py
+
+      - name: 保存
+        run: |
+          git config user.name "gsc-bot"
+          git config user.email "gsc-bot@users.noreply.github.com"
+          git add gsc
+          if git diff --cached --quiet; then echo "変更なし"; exit 0; fi
+          git commit -m "Search Consoleの数字を更新 [skip ci]"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
