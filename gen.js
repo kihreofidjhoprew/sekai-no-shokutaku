@@ -122,7 +122,7 @@ ${jsonld(ld)}
 ${jsonld(crumbs)}
 </head>
 <body>
-<header><div class="wrap"><a class="logo" href="../index.html">${SITE}</a><nav><a href="../list.html">料理一覧</a><a href="../glossary.html">食材・スパイス辞典</a><a href="../index.html#today">今日の一皿</a><a href="../features.html">特集</a></nav></div></header>
+<header><div class="wrap"><a class="logo" href="../index.html">${SITE}</a><nav><a href="../list.html">料理一覧</a><a href="../glossary.html">食材・スパイス辞典</a><a href="../features.html">特集</a></nav></div></header>
 <main class="wrap">
 <p class="crumb"><a href="../index.html">${SITE}</a> › <a href="../index.html#list">${esc(REG[d.r][0])}</a> › ${esc(d.n)}</p>
 <div class="lay"><article>
@@ -183,7 +183,7 @@ const R=(a,b)=>{if(!s.includes(a))throw new Error('missing: '+a.slice(0,60));s=s
  s=s.replace(/const RC=\{[\s\S]*?\};\n/,()=>'const RC='+J(rc)+';\n');
  s=s.replace(/const D=\[[\s\S]*?\n\];\n/,()=>'const D='+J(D.map(d=>Object.fromEntries(keys.filter(k=>k in d).map(k=>[k,d[k]]))))+';\n');
  s=s.replace(/const CR=\[[\s\S]*?\];\n/,()=>'const CR='+J(CR)+';\n');
- s=s.replace('<span class="sub">～52皿～</span>','<span class="sub">～全'+D.length+'皿～</span>');
+ s=s.replace('<span class="sub">～52皿～</span>','<span class="sub"></span>');
 }
 
 const ttl=`${SITE}|世界の料理の本格レシピと、知られざる面白小話`;

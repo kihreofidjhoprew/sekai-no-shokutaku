@@ -23,8 +23,7 @@ function ban(h,id,t){return '<a class="sban" href="'+h+'"><img src="img/'+id+'.j
 var today=A[Math.floor(Date.now()/864e5)%A.length][0];
 var R=document.createElement('aside');R.id='sider';R.className='side-col';R.setAttribute('aria-label','新着と特集');
 R.innerHTML=(XM?ban('christmas.html','stollen','世界のクリスマス料理'):'')+(NY?ban('newyear.html','osechi','世界の正月料理'):'')
-+'<p class="sh2">新着の料理</p><ul class="snew">'+NEW.map(item).join('')+'</ul>'
-+'<p class="sh2">今日の一皿</p><ul class="snew">'+item(today)+'</ul>';
++'<p class="sh2">新着の料理</p><ul class="snew">'+NEW.map(item).join('')+'</ul>';
 var RL=document.createElement('div');RL.className='side-rail';RL.id='raill';RL.appendChild(L);
 var RR=document.createElement('div');RR.className='side-rail';RR.id='railr';
 var W=document.createElement('div');W.className='side-stack';W.appendChild(R);RR.appendChild(W);

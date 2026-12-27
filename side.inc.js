@@ -13,7 +13,7 @@ const R=document.createElement('aside');R.id='sider';R.className='side-col';R.se
 const ban=(h,id,t)=>`<a class="sban" href="${h}"><img src="img/${id}.jpg" alt="" width="200" height="200" loading="lazy"><span>${t}</span></a>`;
 R.innerHTML=`${XM?ban('christmas.html','stollen','世界のクリスマス料理'):''}${NY?ban('newyear.html','osechi','世界の正月料理'):''}
 <p class="sh2">新着の料理</p><ul class="snew">${newest.map(d=>`<li><a href="dishes/${d.id}.html"><img src="img/${d.id}.jpg" alt="" width="56" height="56" loading="lazy"><span><b>${d.n}</b><small>${d.c}</small></span></a></li>`).join('')}</ul>
-<p class="sh2">今日の一皿</p><ul class="snew">${(()=>{const d=D[Math.floor(Date.now()/864e5)%D.length];return `<li><a href="dishes/${d.id}.html"><img src="img/${d.id}.jpg" alt="" width="56" height="56" loading="lazy"><span><b>${d.n}</b><small>${d.c}</small></span></a></li>`})()}</ul>`;
+`;
 const RL=document.createElement('div');RL.className='side-rail';RL.id='raill';const RR=document.createElement('div');RR.className='side-rail';RR.id='railr';RL.append(L);RR.append(R);document.body.append(RL,RR);
 if(document.body.classList.contains('listpage'))L.querySelectorAll('a[href^="#"]').forEach(x=>x.setAttribute('href','index.html'+x.getAttribute('href')));
 const aside=document.querySelector('#list .lay > aside.side'),lay=aside&&aside.parentNode,slot=document.getElementById('sideTabs');

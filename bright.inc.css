@@ -221,3 +221,9 @@ header:not(.hero) .logo{font-size:30px}
 .tm-t span{font-size:14px!important;font-weight:700!important;color:var(--red)!important;margin-bottom:4px;letter-spacing:.04em}
 .tl-more a{font-size:16px}
 @media(max-width:600px){.tl-dish{font-size:16px}.tm-t span{font-size:13px!important}}
+/* トップ:皿数の見出しを消し、「毎日3皿ずつ追加更新中」を見出しの右へ。今日の一皿は表示しない */
+.hero h1 .sub{display:none}
+.hero h1{display:inline-block;vertical-align:middle;margin-right:20px}
+.hero .lead{display:inline-block;vertical-align:middle;margin-top:0}
+.hero .lead .upd{margin-bottom:0}
+#today{display:none!important}
