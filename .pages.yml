@@ -73,8 +73,8 @@ content:
             - { value: olivier, label: "オリヴィエ・サラダ(ロシア)" }
             - { value: khaosoi, label: "カオソーイ(タイ(北部))" }
             - { value: khaomangai, label: "カオマンガイ(タイ)" }
-            - { value: cachupa, label: "カチューパ(カーボベルデ)" }
             - { value: cassoulet, label: "カスレ(フランス)" }
+            - { value: cachupa, label: "カチューパ(カーボベルデ)" }
             - { value: kapana, label: "カパナ(ナミビア)" }
             - { value: kabsa, label: "カブサ(サウジアラビア)" }
             - { value: kabulipulao, label: "カブリ・パラウ(アフガニスタン)" }
@@ -95,6 +95,7 @@ content:
             - { value: couscous, label: "クスクス(アルジェリア・モロッコほか北アフリカ)" }
             - { value: qutab, label: "クタブ(アゼルバイジャン)" }
             - { value: kutia, label: "クティア(ウクライナ)" }
+            - { value: curanto, label: "クラント(チリ(チロエ島))" }
             - { value: xmaspudding, label: "クリスマス・プディング(イギリス)" }
             - { value: qurutob, label: "クルトブ(タジキスタン)" }
             - { value: goulash, label: "グヤーシュ(ハンガリー)" }
@@ -326,6 +327,7 @@ content:
             - { value: mole, label: "モレ・ポブラーノ(メキシコ(プエブラ))" }
             - { value: molokhia, label: "モロヘイヤスープ(エジプト)" }
             - { value: yassa, label: "ヤッサ・ポワソン(セネガル)" }
+            - { value: dolma, label: "ヤルパック・ドルマス(ぶどうの葉のドルマ)(アゼルバイジャン)" }
             - { value: jansson, label: "ヤンソンの誘惑(スウェーデン)" }
             - { value: riceandbeans, label: "ライス・アンド・ビーンズとシチューチキン(ベリーズ)" }
             - { value: laing, label: "ライン(フィリピン(ビコール))" }
@@ -365,6 +367,7 @@ content:
             - { value: vindaloo, label: "ヴィンダルー(インド(ゴア))" }
             - { value: xiaolongbao, label: "小籠包(中国(上海))" }
             - { value: naengmyeon, label: "平壌冷麺(北朝鮮(平壌))" }
+            - { value: toshikoshisoba, label: "年越しそば(日本)" }
             - { value: chickenrice, label: "海南鶏飯(チキンライス)(シンガポール)" }
             - { value: tangyuan, label: "湯圓(タンユエン)(中国(寧波))" }
             - { value: zhajiangmian, label: "炸醤麺(ジャージャー麺)(中国(北京))" }
