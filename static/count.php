@@ -1,5 +1,5 @@
 <?php
-// 料理ページの閲覧数を数える(ファイルに保存。公開フォルダの外に置く)
+// 料理ページ(kind=f のときは特集ページ)の閲覧数を数える(ファイルに保存。公開フォルダの外に置く)
 header('Content-Type: application/json; charset=utf-8');
 header('Cache-Control: no-store');
 header('X-Robots-Tag: noindex, nofollow');
@@ -7,7 +7,7 @@ $id = isset($_GET['id']) ? $_GET['id'] : '';
 if (!preg_match('/^[a-z0-9_-]{1,40}$/', $id) || !is_file(__DIR__ . "/$id.html")) {
   http_response_code(400); echo '{}'; exit;
 }
-$dir = dirname(__DIR__) . '/pv-counts';
+$dir = dirname(__DIR__) . '/pv-counts' . ((isset($_GET['kind']) && $_GET['kind'] === 'f') ? '/f' : '');
 if (!is_dir($dir)) { @mkdir($dir, 0700, true); }
 $inc = (isset($_GET['inc']) && $_GET['inc'] === '1');
 $ua = isset($_SERVER['HTTP_USER_AGENT']) ? $_SERVER['HTTP_USER_AGENT'] : '';

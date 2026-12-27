@@ -1,10 +1,10 @@
 <?php
-// 閲覧数ランキング(上位N件)を返す
+// 閲覧数ランキング(上位N件)を返す。kind=f のときは特集ページ
 header('Content-Type: application/json; charset=utf-8');
 header('Cache-Control: no-store');
 header('X-Robots-Tag: noindex, nofollow');
 $lim = isset($_GET['n']) ? max(1, min(50, (int) $_GET['n'])) : 5;
-$dir = dirname(__DIR__) . '/pv-counts';
+$dir = dirname(__DIR__) . '/pv-counts' . ((isset($_GET['kind']) && $_GET['kind'] === 'f') ? '/f' : '');
 $out = array();
 if (is_dir($dir)) {
   foreach (glob("$dir/*.txt") as $f) {
