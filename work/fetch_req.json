@@ -1,42 +1,126 @@
 [
  {
-  "f": "Kujira-jiru_(Whale_soup),_Niigata,_Niigata,_Japan,_November_2021.jpg",
-  "out": "img/kujirajiru.jpg",
+  "f": "Almejas_al_hoyo.jpg",
+  "out": "img/curanto.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Byobu_of_Matsumae_by_Kodama_Teiryo.jpg",
-  "out": "img/hist/kujirajiru.jpg",
+  "f": "Leña_para_curanto.JPG",
+  "out": "img/hist/curanto.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Hakodate_Morning_Market,_Hakodate_Asaichi,_Hakodate,_2014.jpg",
-  "out": "img/inl/kujirajiru-1.jpg",
+  "f": "Destapando_un_curanto.jpg",
+  "out": "img/inl/curanto-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Nishin-Goten1.jpg",
-  "out": "img/inl/kujirajiru-2.jpg",
+  "f": "Destape_de_curanto.JPG",
+  "out": "img/inl/curanto-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Esashi_Nishin_Soba.JPG",
-  "out": "img/inl/kujirajiru-3.jpg",
+  "f": "Milcaos_de_curanto.jpg",
+  "out": "img/inl/curanto-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Matsumae-Castle.jpg",
-  "out": "img/inl/kujirajiru-4.jpg",
+  "f": "Palafitos_de_Castro.jpg",
+  "out": "img/inl/curanto-4.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "年越しそば2020(エビ天).jpg",
+  "out": "img/toshikoshisoba.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "年越そば_(3153634248).jpg",
+  "out": "img/hist/toshikoshisoba.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Kakesoba_of_Tachiguisoba.jpg",
+  "out": "img/inl/toshikoshisoba-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Soba_restaurant_by_jetalone_in_Hachioji,_Tokyo.jpg",
+  "out": "img/inl/toshikoshisoba-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Buck_wheat_(soba)_flowers_-_panoramio.jpg",
+  "out": "img/inl/toshikoshisoba-3.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "年越そば_予約受付中_(4227396394).jpg",
+  "out": "img/inl/toshikoshisoba-4.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Yarpaq_dolması.jpg",
+  "out": "img/dolma.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "White_grapes_on_the_vine_in_Schenna_-_2026-09-16_-_DSC09886.jpg",
+  "out": "img/hist/dolma.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Azerbaijani_Yarpaq_dolması_2.JPG",
+  "out": "img/inl/dolma-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Grape_leaves_Sarma_I.JPG",
+  "out": "img/inl/dolma-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Pickled_grape_leaves.jpg",
+  "out": "img/inl/dolma-3.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Postna_sarma_(vegetarian_sarma,_Cuisine_of_Serbia).jpg",
+  "out": "img/inl/dolma-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
