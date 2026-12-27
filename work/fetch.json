@@ -1,38 +1,110 @@
 [
  {
-  "out": "img/kujirajiru.jpg",
-  "f": "Kujira-jiru_(Whale_soup),_Niigata,_Niigata,_Japan,_November_2021.jpg",
+  "out": "img/curanto.jpg",
+  "f": "Almejas_al_hoyo.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "Lin linao"
+ },
+ {
+  "out": "img/hist/curanto.jpg",
+  "f": "Leña_para_curanto.JPG",
+  "lic": "CC BY-SA 3.0",
+  "art": "Lin linao"
+ },
+ {
+  "out": "img/inl/curanto-1.jpg",
+  "f": "Destapando_un_curanto.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "Lin linao"
+ },
+ {
+  "out": "img/inl/curanto-2.jpg",
+  "f": "Destape_de_curanto.JPG",
+  "lic": "CC BY-SA 3.0",
+  "art": "Lin linao"
+ },
+ {
+  "out": "img/inl/curanto-3.jpg",
+  "f": "Milcaos_de_curanto.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "Lin linao"
+ },
+ {
+  "out": "img/inl/curanto-4.jpg",
+  "f": "Palafitos_de_Castro.jpg",
+  "lic": "CC BY 2.0",
+  "art": "Christian Córdova"
+ },
+ {
+  "out": "img/toshikoshisoba.jpg",
+  "f": "年越しそば2020(エビ天).jpg",
   "lic": "CC BY-SA 4.0",
-  "art": "Tail furry"
+  "art": "経済特区"
  },
  {
-  "out": "img/hist/kujirajiru.jpg",
-  "f": "Byobu_of_Matsumae_by_Kodama_Teiryo.jpg",
-  "lic": "Public domain",
-  "art": "Kodama Teiryo"
- },
- {
-  "out": "img/inl/kujirajiru-1.jpg",
-  "f": "Hakodate_Morning_Market,_Hakodate_Asaichi,_Hakodate,_2014.jpg",
+  "out": "img/hist/toshikoshisoba.jpg",
+  "f": "年越そば_(3153634248).jpg",
   "lic": "CC BY-SA 2.0",
-  "art": "bryan..."
+  "art": "Osamu Iwasaki from Tokyo, Japan"
  },
  {
-  "out": "img/inl/kujirajiru-2.jpg",
-  "f": "Nishin-Goten1.jpg",
-  "lic": "CC BY-SA 3.0",
-  "art": "タクナワン"
- },
- {
-  "out": "img/inl/kujirajiru-3.jpg",
-  "f": "Esashi_Nishin_Soba.JPG",
-  "lic": "CC BY-SA 3.0",
-  "art": "Hhaithait"
- },
- {
-  "out": "img/inl/kujirajiru-4.jpg",
-  "f": "Matsumae-Castle.jpg",
+  "out": "img/inl/toshikoshisoba-1.jpg",
+  "f": "Kakesoba_of_Tachiguisoba.jpg",
   "lic": "CC0",
-  "art": "MaedaAkihiko"
+  "art": "毒島みるく"
+ },
+ {
+  "out": "img/inl/toshikoshisoba-2.jpg",
+  "f": "Soba_restaurant_by_jetalone_in_Hachioji,_Tokyo.jpg",
+  "lic": "CC BY 2.0",
+  "art": "jetalone from Soba restaurant Takahashi-Ya in Takao, Hachioji, Tokyo"
+ },
+ {
+  "out": "img/inl/toshikoshisoba-3.jpg",
+  "f": "Buck_wheat_(soba)_flowers_-_panoramio.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "Toshihiro Matsui"
+ },
+ {
+  "out": "img/inl/toshikoshisoba-4.jpg",
+  "f": "年越そば_予約受付中_(4227396394).jpg",
+  "lic": "CC BY-SA 2.0",
+  "art": "Hideto KOBAYASHI from Machida, Tokyo"
+ },
+ {
+  "out": "img/dolma.jpg",
+  "f": "Yarpaq_dolması.jpg",
+  "lic": "CC BY 3.0",
+  "art": "Irada"
+ },
+ {
+  "out": "img/hist/dolma.jpg",
+  "f": "White_grapes_on_the_vine_in_Schenna_-_2026-09-16_-_DSC09886.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "NorbertNagel"
+ },
+ {
+  "out": "img/inl/dolma-1.jpg",
+  "f": "Azerbaijani_Yarpaq_dolması_2.JPG",
+  "lic": "CC BY-SA 3.0",
+  "art": "Urek Meniashvili"
+ },
+ {
+  "out": "img/inl/dolma-2.jpg",
+  "f": "Grape_leaves_Sarma_I.JPG",
+  "lic": "CC BY-SA 3.0",
+  "art": "Dianakc"
+ },
+ {
+  "out": "img/inl/dolma-3.jpg",
+  "f": "Pickled_grape_leaves.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Oksana Makarenko (UA-Lora)"
+ },
+ {
+  "out": "img/inl/dolma-4.jpg",
+  "f": "Postna_sarma_(vegetarian_sarma,_Cuisine_of_Serbia).jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Petar Milošević"
  }
 ]
