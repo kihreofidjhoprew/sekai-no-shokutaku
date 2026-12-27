@@ -19,7 +19,7 @@ const NY=(mo===12)||(mo<=2);
 const S=[
  {k:'pop',tag:'いま読まれている料理',d:pick(D,used),t:null,href:null,btn:'レシピを見る'},
  {k:'art',tag:'おじさんの台所から',d:newest,t:'簡単！新しい！本格ビリヤニ！',x:'疲れている日でも、本格ビリヤニが食べたい。炊飯器を使って、手軽に本格的なビリヤニを作りました。',href:'a-2026-12-13-134731.html',img:'img/art-biryani.jpg',bgimg:'img/art-biryani-bg.jpg',btn:'記事を読む'},
- {k:'hot',tag:'激辛ランキング',d:h1,t:'汗が止まらない、世界の激辛料理',x:`1位は${h1.c}の「${h1.n}」。辛さの目安が高い順に5皿を紹介しています。`,href:'#rank',btn:'ランキングを見る'},
+ {k:'sl2',tag:'歴史の特集',d:h1,t:'世界の奴隷ごはん２',x:'料理の腕で自由を買った人たち。髪に米を隠して海を渡った女性、駅でフライドチキンを売った女性たち、マカロニで自由を勝ち取った料理人。料理の腕ひとつで未来を切りひらいた4つの物語。',href:'a-2026-12-26-slavery2.html',img:'img/art-sl2-top.jpg',bgimg:'img/art-sl2-topbg.jpg',btn:'記事を読む'},
  {k:'quick',tag:'平日の夜に',d:q1,t:'30分で作れる世界の料理',x:`「${q1.n}」など、帰ってからでも作れる手早い料理を集めました。`,href:'#rank',btn:'一覧を見る'},
  {k:'map',tag:'地図から探す',d:by.plov||D[0],t:`${nC}の国と地域、${D.length}皿`,x:'世界地図の国をクリックすると、その国の料理が出てきます。',href:'#area',btn:'地図を開く'}
 ];
@@ -29,7 +29,7 @@ if(XM&&by.stollen)S.unshift({k:'xmas',tag:'12月の特集',bg:'stollen',d:by.sto
 const pickIds=a=>a.map(id=>by[id]).filter(Boolean);
 const ALT={ny:pickIds(['osechi','jiaozi','tteokguk','banhchung','oliebollen','vasilopita','olivier','sabzipolo']),xmas:pickIds(['stollen','panettone','buchedenoel','lechon','kutia','pavlova','tamales']),hot:hot.slice(0,5),quick:quick.slice(0,5),map:pickIds(['plov','pho','tagine','margherita','tacos','asado','kokoda','falafel'])};
 for(const s of S)if(ALT[s.k]&&ALT[s.k].length>1)s.alt=ALT[s.k];
-const pics=(s,i)=>{if(s.img)return `<img class="on" src="${s.img}" alt="${s.t}の写真" width="600" height="600"${i?' loading="lazy"':''}>`;const L=s.alt||[s.d];return L.map((d,k)=>`<img class="${k?'':'on'}" src="img/${d.id}.jpg" alt="${d.n}の写真" width="600" height="600"${i||k?' loading="lazy"':''}>`).join('')+(s.alt?`<span class="fcap">${s.alt[0].n}<small>${s.alt[0].c}</small></span>`:'')};
+const pics=(s,i)=>{if(s.img)return `<img class="on" style="object-position:center 0%" src="${s.img}" alt="${s.t}の写真" width="600" height="600"${i?' loading="lazy"':''}>`;const L=s.alt||[s.d];return L.map((d,k)=>`<img class="${k?'':'on'}" src="img/${d.id}.jpg" alt="${d.n}の写真" width="600" height="600"${i||k?' loading="lazy"':''}>`).join('')+(s.alt?`<span class="fcap">${s.alt[0].n}<small>${s.alt[0].c}</small></span>`:'')};
 const slide=(s,i)=>{const d=s.d,href=s.href||`dishes/${d.id}.html`;return `<a class="fs fs-${s.k}" href="${href}" data-i="${i}" aria-roledescription="スライド" aria-label="${i+1} / ${S.length}"><div class="ft" style="background-image:linear-gradient(90deg,rgba(18,12,8,.78),rgba(18,12,8,.55)),url(${s.bgimg||`img/hist/${(s.bg||d.id)}.jpg`})"><span class="ftag">${s.tag}</span><h2>${s.t||d.n}</h2><p class="fc">${s.t?'':`${fl(d)}${d.c}`}</p><p class="fd">${s.x||d.d}</p><span class="fb">${s.btn} →</span></div><div class="fp">${pics(s,i)}</div></a>`};
 const track=fx.querySelector('.ftr'),dots=fx.querySelector('.fdots');
 const draw=()=>{track.innerHTML=S.map(slide).join('');dots.innerHTML=S.map((s,i)=>`<button type="button" aria-label="${i+1}枚目へ" data-i="${i}"></button>`).join('')};
