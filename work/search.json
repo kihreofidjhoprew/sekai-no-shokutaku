@@ -1,190 +1,288 @@
 {
- "sl2top-0": {
-  "q": "Am I not a man and a brother",
+ "kujirajiru-0": {
+  "q": "Kujira-jiru",
   "c": [
    {
-    "f": "Am_I_not_a_Man_and_a_Brother,_medallion_modelled_by_William_H._Hackwood,_Wedgwood,_Etruria,_England,_c._1786,_tinted_stoneware_-_Brooklyn_Museum_-_DSC09289.JPG",
-    "w": 722,
-    "h": 801,
+    "f": "Kujira-jiru_(Whale_soup),_Niigata,_Niigata,_Japan,_November_2021.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Tail furry",
+    "desc": "Whale soup in Kaetsu region, Niigata Prefecture. Whale meat, bottle gourd and pumpkin, photographed in November 2021."
+   }
+  ]
+ },
+ "kujirajiru-1": {
+  "q": "Whale meat soup Japan",
+  "c": [
+   {
+    "f": "Kujira-jiru_(Whale_soup),_Niigata,_Niigata,_Japan,_November_2021.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Tail furry",
+    "desc": "Whale soup in Kaetsu region, Niigata Prefecture. Whale meat, bottle gourd and pumpkin, photographed in November 2021."
+   }
+  ]
+ },
+ "kujirajiru-2": {
+  "q": "Matsumae Castle",
+  "c": [
+   {
+    "f": "Matsumae-Castle.jpg",
+    "w": 5400,
+    "h": 3600,
     "lic": "CC0",
-    "art": "Daderot",
-    "desc": "Exhibit in the Brooklyn Museum - Brooklyn, New York, USA. This artwork is in the public domain because the artist died more than 70 years ago. Photography was p"
+    "art": "MaedaAkihiko",
+    "desc": "Restored castle tower of Matsumae Castle in Matsumae Town, Hokkaido"
    },
    {
-    "f": "Am_I_not_a_man_and_a_brother?_LCCN2008661312.jpg",
-    "w": 809,
-    "h": 1024,
+    "f": "Burg_Matsumae_Plan.jpg",
+    "w": 1050,
+    "h": 1050,
+    "lic": "CC BY-SA 4.0",
+    "art": "Fraxinus2",
+    "desc": "Layout of Matsumae Castle"
+   },
+   {
+    "f": "松前城のお堀（_Matsumae_Castle）_-_panoramio.jpg",
+    "w": 3088,
+    "h": 2056,
+    "lic": "CC BY 3.0",
+    "art": "pakku",
+    "desc": "松前城のお堀（ Matsumae Castle）"
+   },
+   {
+    "f": "松前城のさくら（Cherry_blossom_of_the_Matsumae_Castle）_-_panoramio.jpg",
+    "w": 3088,
+    "h": 2056,
+    "lic": "CC BY 3.0",
+    "art": "pakku",
+    "desc": "松前城のさくら（Cherry blossom of the Matsumae Castle）"
+   },
+   {
+    "f": "Byobu_of_Matsumae_by_Kodama_Teiryo.jpg",
+    "w": 2880,
+    "h": 1249,
     "lic": "Public domain",
-    "art": "American Anti-Slavery Society.; Anti-Slavery Office (New York, N.Y,)",
-    "desc": "Title: Am I not a man and a brother? Abstract/medium: 1 print : woodcut on wove paper ; 26.7 x 22.8 cm."
+    "art": "Kodama Teiryo",
+    "desc": "Byobu of Matsumae by Kodama Teiryo, Matsumae Town Historical Museum, Matsumae, Hokkaido, Japan. The Matsumae Folding Screen, depicts in detail the castle town b"
    },
    {
-    "f": "Am_I_not_a_man_and_a_brother?_LCCN2008661312_(cropped).jpg",
-    "w": 583,
-    "h": 560,
+    "f": "MatsumaeCastle.jpg",
+    "w": 1779,
+    "h": 1207,
     "lic": "Public domain",
-    "art": "American Anti-Slavery Society.; Anti-Slavery Office (New York, N.Y,)",
-    "desc": "Title: Am I not a man and a brother? Abstract/medium: 1 print : woodcut on wove paper ; 26.7 x 22.8 cm."
-   },
-   {
-    "f": "The_Kneeling_Slave,_'Am_I_not_a_man_and_a_brother?'.jpg",
-    "w": 572,
-    "h": 685,
-    "lic": "Public domain",
-    "art": "British school",
-    "desc": "\"The Kneeling Slave, 'Am I not a man and a brother?',\" oil on canvas, circa 1800, by an unknown artist of the British school. 86.4 cm x 72.9 cm. Courtesy of the"
-   },
-   {
-    "f": "WLA_brooklynmuseum_Am_I_Not_A_Man_And_A_Brother_Medallion.jpg",
-    "w": 799,
-    "h": 604,
-    "lic": "CC BY 2.5",
-    "art": "Wikipedia Loves Art participant \"trish\"",
-    "desc": "William Hackwood (died 1836). Medallion, after 1786. Tinted stoneware, 1 1/4 x 1 1/4 in. (3.2 x 3.2 cm). Brooklyn Museum, Gift of Emily Winthrop Miles, 55.9.25v"
-   },
-   {
-    "f": "Am_I_Not_a_Man_and_a_Brother_-_Joseph_Davis_medal_(NMAH_315111).jpg",
-    "w": 1795,
-    "h": 1801,
-    "lic": "Public domain",
-    "art": "Crawdad Blues",
+    "art": "",
     "desc": ""
    },
    {
-    "f": "Unknown_American_-_Am_I_Not_a_Man_and_a_Brother?_-_Google_Art_Project.jpg",
-    "w": 1523,
-    "h": 2401,
-    "lic": "Public domain",
-    "art": "Unknown American",
-    "desc": ""
+    "f": "Matsumae_Castle,_Hokkaido_-_Apr_24,_2008.jpg",
+    "w": 667,
+    "h": 1000,
+    "lic": "CC BY 2.0",
+    "art": "daita saru",
+    "desc": "Matsumae Castle, Hokkaido, Japan"
    },
    {
-    "f": "Am_Not_I_a_Man_and_a_Brother,_National_Museums_Liverpool,_circa_1800.png",
-    "w": 561,
-    "h": 800,
-    "lic": "Public domain",
-    "art": "Unknown authorUnknown author",
-    "desc": "Ne suis-je par un Humain et un frère ?, National Museums Liverpool, circa 1800"
+    "f": "Matsumae_castle_tower_in_spring.jpg",
+    "w": 4160,
+    "h": 3120,
+    "lic": "CC BY-SA 4.0",
+    "art": "Hiroshi0311",
+    "desc": "桜の時期の松前城"
    },
    {
-    "f": "Am_I_not_a_Man_and_a_Brother,_medallion_modelled_by_William_H._Hackwood,_Wedgwood,_Etruria,_England,_c._1786,_tinted_stoneware_-_Brooklyn_Museum_-_DSC09289_(cropped).JPG",
-    "w": 612,
-    "h": 665,
-    "lic": "CC0",
-    "art": "Daderot",
-    "desc": "Exhibit in the Brooklyn Museum - Brooklyn, New York, USA. This artwork is in the public domain because the artist died more than 70 years ago. Photography was p"
+    "f": "松前城.JPG",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 3.0",
+    "art": "Kazu777 hokkaido",
+    "desc": "北海道松前郡松前町字松城"
    },
    {
-    "f": "Am_I_not_a_man.jpg",
-    "w": 611,
-    "h": 662,
-    "lic": "Public domain",
-    "art": "Josiah Wedgwood, William Hackwood et Henry Webber.",
-    "desc": "Am I not a man emblem used during the campaign to abolish slavery. The image is from a book from 1788, so there can be no effective copyright."
+    "f": "さくらにかすむ城_-_panoramio.jpg",
+    "w": 3088,
+    "h": 2056,
+    "lic": "CC BY 3.0",
+    "art": "pakku",
+    "desc": "さくらにかすむ城"
    },
    {
-    "f": "Am_I_Not_a_Man_and_a_Brother_-_Wedgwood_jasperware_cameo_(Boston_MFA_96.779).jpg",
-    "w": 1998,
-    "h": 2322,
-    "lic": "CC0",
-    "art": "Josiah Wedgwood",
-    "desc": "Jasperware cameo of a kneeling black man in chains with the motto \"Am I Not a Man and a Brother?\""
+    "f": "Matsumae-jinja.JPG",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 3.0",
+    "art": "Prosperosity",
+    "desc": "Matsumae Shrine in Matsumae Park."
    },
    {
-    "f": "Am_I_not_a_man_and_a_brother?_LCCN2008661312.tif",
-    "w": 4891,
-    "h": 6192,
-    "lic": "Public domain",
-    "art": "American Anti-Slavery Society.; Anti-Slavery Office (New York, N.Y,)",
-    "desc": "Title: Am I not a man and a brother? Abstract/medium: 1 print : woodcut on wove paper ; 26.7 x 22.8 cm."
+    "f": "松前神社_-_panoramio.jpg",
+    "w": 3088,
+    "h": 2056,
+    "lic": "CC BY 3.0",
+    "art": "pakku",
+    "desc": "松前神社"
    }
   ]
  },
- "sl2top-1": {
-  "q": "Am I Not A Man And A Brother woodcut 1837",
+ "kujirajiru-3": {
+  "q": "Esashi Hokkaido herring",
   "c": [
    {
-    "f": "Am_I_not_a_man_and_a_brother?_LCCN2008661312.jpg",
-    "w": 809,
-    "h": 1024,
-    "lic": "Public domain",
-    "art": "American Anti-Slavery Society.; Anti-Slavery Office (New York, N.Y,)",
-    "desc": "Title: Am I not a man and a brother? Abstract/medium: 1 print : woodcut on wove paper ; 26.7 x 22.8 cm."
+    "f": "Esashi_Nishin_Soba.JPG",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 3.0",
+    "art": "Hhaithait",
+    "desc": "Soba noodles with dried and stewed herring in Yokoyama-ke, Esashi, Hokkaido"
    },
    {
-    "f": "Am_I_not_a_man_and_a_brother?_LCCN2008661312_(cropped).jpg",
-    "w": 583,
-    "h": 560,
-    "lic": "Public domain",
-    "art": "American Anti-Slavery Society.; Anti-Slavery Office (New York, N.Y,)",
-    "desc": "Title: Am I not a man and a brother? Abstract/medium: 1 print : woodcut on wove paper ; 26.7 x 22.8 cm."
+    "f": "江差かもめ島まつり・七夕_night03-巨大ニシンのぼりの周りに並べられた灯籠（2019年）.jpg",
+    "w": 3840,
+    "h": 2160,
+    "lic": "CC BY-SA 4.0",
+    "art": "BATACHAN",
+    "desc": "江差かもめ島まつり・七夕 night03-巨大ニシンのぼりの周りに並べられた灯籠（2019年）"
    },
    {
-    "f": "Am_I_not_a_man_and_a_brother?_LCCN2008661312.tif",
-    "w": 4891,
-    "h": 6192,
-    "lic": "Public domain",
-    "art": "American Anti-Slavery Society.; Anti-Slavery Office (New York, N.Y,)",
-    "desc": "Title: Am I not a man and a brother? Abstract/medium: 1 print : woodcut on wove paper ; 26.7 x 22.8 cm."
+    "f": "江差かもめ島まつり・七夕_night02-七夕_nightで使われた「巨大ニシンのぼり」-2（2019年）.jpg",
+    "w": 4608,
+    "h": 2592,
+    "lic": "CC BY-SA 4.0",
+    "art": "BATACHAN",
+    "desc": "江差かもめ島まつり・七夕 night02-七夕 nightで使われた「巨大ニシンのぼり」-2（2019年）尾びれ側から撮影"
+   },
+   {
+    "f": "江差かもめ島まつり・七夕_night01-七夕_nightで使われた「巨大ニシンのぼり」-1（2019年）.jpg",
+    "w": 4608,
+    "h": 2592,
+    "lic": "CC BY-SA 4.0",
+    "art": "BATACHAN",
+    "desc": "江差かもめ島まつり・七夕 night01-七夕 nightで使われた「巨大ニシンのぼり」-1（2019年）頭部側から撮影"
    }
   ]
  },
- "sl2top-2": {
-  "q": "slave coffle engraving",
+ "kujirajiru-4": {
+  "q": "Pacific herring Hokkaido",
   "c": [
    {
-    "f": "A_slave-coffle_passing_the_Capitol_LCCN98510280.jpg",
-    "w": 1280,
-    "h": 1028,
-    "lic": "Public domain",
-    "art": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
-    "desc": "Title: A slave-coffle passing the Capitol Abstract/medium: 1 print : wood engraving."
-   },
-   {
-    "f": "A_slave-coffle_passing_the_Capitol_LCCN98510280.tif",
-    "w": 5917,
-    "h": 4696,
-    "lic": "Public domain",
-    "art": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
-    "desc": "Title: A slave-coffle passing the Capitol Abstract/medium: 1 print : wood engraving."
-   },
-   {
-    "f": "Slaves_ruvuma.jpg",
-    "w": 3984,
-    "h": 2405,
-    "lic": "Public domain",
-    "art": "Unknown authorUnknown author",
-    "desc": "Captioned, \"Slavers Revenging their Losses,\" shows a coffle of men, women, and children, led by Arab slavers; one of the guards is murdering a captive unable to"
+    "f": "Nishin-Goten1.jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 3.0",
+    "art": "タクナワン",
+    "desc": "Nishin-Goten (Pacific herring Fishermans house) Historical Village of Hokkaidō. Atsubetsuchō-konopporo, Atsubetsu-ku, Sapporo, Japan. Atsubetsu-ku, Sapporo"
    }
   ]
  },
- "sl2top-3": {
-  "q": "Slave ship Brookes",
+ "kujirajiru-5": {
+  "q": "Osechi Hokkaido",
   "c": []
  },
- "sl2top-4": {
-  "q": "Slaves cutting sugar cane Antigua",
+ "kujirajiru-6": {
+  "q": "Whale blubber salted",
+  "c": []
+ },
+ "kujirajiru-7": {
+  "q": "Hakodate morning market",
   "c": [
    {
-    "f": "Slaves_cutting_the_sugar_cane_-_Ten_Views_in_the_Island_of_Antigua_(1823),_plate_IV_-_BL.jpg",
-    "w": 1854,
-    "h": 1290,
-    "lic": "CC0",
-    "art": "William Clark",
-    "desc": "Slaves cutting the sugar cane in the british colony of Antigua. Image taken from Ten Views in the Island of Antigua, by William Clark, originally published in L"
+    "f": "Fishing_for_squid,_Hakodate_Morning_Market,_Hokkaido,_Japan.jpg",
+    "w": 3959,
+    "h": 2910,
+    "lic": "CC BY-SA 4.0",
+    "art": "OKJaguar",
+    "desc": "Spectators react with laughter and excitement as an angler snags a live squid at the Hakodate Asaichi (Hakodate Morning Market)."
    },
    {
-    "f": "Slaves_cutting_the_sugar_cane_-_Ten_Views_in_the_Island_of_Antigua_(1823),_plate_IV_-_BL_(cropped).jpg",
-    "w": 1339,
-    "h": 698,
+    "f": "Hakodate_Morning_Market,_Hakodate_Asaichi,_Hakodate,_2014.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 2.0",
+    "art": "bryan...",
+    "desc": "Hakodate Morning Market, Hakodate Asaichi, Hakodate, 2014."
+   },
+   {
+    "f": "Hakodate_Morning_Market_Square_01.JPG",
+    "w": 2560,
+    "h": 1920,
     "lic": "Public domain",
-    "art": "William Clark",
-    "desc": "Slaves cutting the sugar cane in the british colony of Antigua. Image taken from Ten Views in the Island of Antigua, by William Clark, originally published in L"
+    "art": "Abasaa",
+    "desc": "Hakodate Morning Market Square"
+   },
+   {
+    "f": "Hakodate_Morning_Market_函館朝市_-_panoramio.jpg",
+    "w": 1405,
+    "h": 1778,
+    "lic": "CC BY 3.0",
+    "art": "lienyuan lee",
+    "desc": "Hakodate Morning Market 函館朝市"
+   },
+   {
+    "f": "Hakodate_Morning_Market_函館朝市_-_panoramio_(1).jpg",
+    "w": 2558,
+    "h": 1797,
+    "lic": "CC BY 3.0",
+    "art": "lienyuan lee",
+    "desc": "Hakodate Morning Market 函館朝市"
+   },
+   {
+    "f": "Hakodate_Hakodate_Morning_Market,_Hakodate_Asaichi,_Hakodate,_Hokkaido,_Japan,_函館朝市,_函館,_北海道,_日本,_はこだてあさいち,_はこだてし,_ほっかいどう,_にっぽん,_にほん_(16721833355).jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 2.0",
+    "art": "bryan...",
+    "desc": "Hakodate Morning Market, Hakodate Asaichi, Hakodate, Hokkaido, Japan, 函館朝市, 函館, 北海道, 日本, はこだてあさいち, はこだてし, ほっかいどう, にっぽん, にほん"
+   },
+   {
+    "f": "Hakodate_Hakodate_Morning_Market,_Hakodate_Asaichi,_Hakodate,_Hokkaido,_Japan,_函館朝市,_函館,_北海道,_日本,_はこだてあさいち,_はこだてし,_ほっかいどう,_にっぽん,_にほん_(16720576761).jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 2.0",
+    "art": "bryan...",
+    "desc": "Hakodate Morning Market, Hakodate Asaichi, Hakodate, Hokkaido, Japan, 函館朝市, 函館, 北海道, 日本, はこだてあさいち, はこだてし, ほっかいどう, にっぽん, にほん"
+   },
+   {
+    "f": "Hakodate_Hakodate_Morning_Market,_Hakodate_Asaichi,_Hakodate,_Hokkaido,_Japan,_函館朝市,_函館,_北海道,_日本,_はこだてあさいち,_はこだてし,_ほっかいどう,_にっぽん,_にほん_(16695929866).jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 2.0",
+    "art": "bryan...",
+    "desc": "Hakodate Morning Market, Hakodate Asaichi, Hakodate, Hokkaido, Japan, 函館朝市, 函館, 北海道, 日本, はこだてあさいち, はこだてし, ほっかいどう, にっぽん, にほん"
+   },
+   {
+    "f": "Hakodate_Hakodate_Morning_Market,_Hakodate_Asaichi,_Hakodate,_Hokkaido,_Japan,_函館朝市,_函館,_北海道,_日本,_はこだてあさいち,_はこだてし,_ほっかいどう,_にっぽん,_にほん_(16578101850).jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 2.0",
+    "art": "bryan...",
+    "desc": "Hakodate Morning Market, Hakodate Asaichi, Hakodate, Hokkaido, Japan, 函館朝市, 函館, 北海道, 日本, はこだてあさいち, はこだてし, ほっかいどう, にっぽん, にほん"
+   },
+   {
+    "f": "Hakodate_Hakodate_Morning_Market,_Hakodate_Asaichi,_Hakodate,_Hokkaido,_Japan,_函館朝市,_函館,_北海道,_日本,_はこだてあさいち,_はこだてし,_ほっかいどう,_にっぽん,_にほん_(16558137237).jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 2.0",
+    "art": "bryan...",
+    "desc": "Hakodate Morning Market, Hakodate Asaichi, Hakodate, Hokkaido, Japan, 函館朝市, 函館, 北海道, 日本, はこだてあさいち, はこだてし, ほっかいどう, にっぽん, にほん"
+   },
+   {
+    "f": "Hakodate_Hakodate_Morning_Market,_Hakodate_Asaichi,_Hakodate,_Hokkaido,_Japan,_函館朝市,_函館,_北海道,_日本,_はこだてあさいち,_はこだてし,_ほっかいどう,_にっぽん,_にほん_(16579353749).jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 2.0",
+    "art": "bryan...",
+    "desc": "Hakodate Morning Market, Hakodate Asaichi, Hakodate, Hokkaido, Japan, 函館朝市, 函館, 北海道, 日本, はこだてあさいち, はこだてし, ほっかいどう, にっぽん, にほん"
+   },
+   {
+    "f": "Hakodate_Hakodate_Morning_Market,_Hakodate_Asaichi,_Hakodate,_Hokkaido,_Japan,_函館朝市,_函館,_北海道,_日本,_はこだてあさいち,_はこだてし,_ほっかいどう,_にっぽん,_にほん_(16577920038).jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 2.0",
+    "art": "bryan...",
+    "desc": "Hakodate Morning Market, Hakodate Asaichi, Hakodate, Hokkaido, Japan, 函館朝市, 函館, 北海道, 日本, はこだてあさいち, はこだてし, ほっかいどう, にっぽん, にほん"
    }
   ]
- },
- "sl2top-5": {
-  "q": "slave market engraving",
-  "c": []
  }
 }
