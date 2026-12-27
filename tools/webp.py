@@ -46,7 +46,8 @@ for f in sorted(names):
     if os.path.exists(dst) and os.path.getmtime(dst) >= os.path.getmtime(src):
         continue
     jobs.append(f)
-with ProcessPoolExecutor() as ex:
+import multiprocessing
+with ProcessPoolExecutor(mp_context=multiprocessing.get_context("fork")) as ex:
     made = sum(ex.map(convert, jobs, chunksize=16))
 print(f"WebP: 対象 {len(jobs)} 枚のうち新しく変換 {made} 枚(残りは保存済みを使用)")
 webp = {f[:-5] for f in os.listdir(SITE) if f.endswith(".webp")}
