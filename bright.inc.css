@@ -249,3 +249,11 @@ header:not(.hero) .logo{font-size:30px}
 #latest .ftb .pics{grid-template-rows:1fr 1fr;height:270px}
 #latest .ftb .pics img{aspect-ratio:auto;height:135px}
 }
+/* トップ: 見出し行の高さをそろえ、セクション間の余白を詰める */
+header.hero .wrap:has(> h1){display:flex;align-items:center;flex-wrap:wrap;gap:6px 18px}
+header.hero h1,header.hero p.lead{margin-top:0!important;margin-bottom:0!important;vertical-align:middle}
+header.hero section.fx{margin-bottom:12px}
+.hm{padding-top:24px;padding-bottom:24px}
+#tale{padding-top:14px}
+#latest{padding-top:24px}
+@media(max-width:760px){.hm{padding-top:20px;padding-bottom:20px}}
