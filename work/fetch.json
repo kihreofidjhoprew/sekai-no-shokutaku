@@ -1,8 +1,38 @@
 [
  {
-  "out": "img/art-sl2-top.jpg",
-  "f": "Am_I_not_a_man_and_a_brother?_LCCN2008661312_(cropped).jpg",
+  "out": "img/kujirajiru.jpg",
+  "f": "Kujira-jiru_(Whale_soup),_Niigata,_Niigata,_Japan,_November_2021.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Tail furry"
+ },
+ {
+  "out": "img/hist/kujirajiru.jpg",
+  "f": "Byobu_of_Matsumae_by_Kodama_Teiryo.jpg",
   "lic": "Public domain",
-  "art": "American Anti-Slavery Society.; Anti-Slavery Office (New York, N.Y,)"
+  "art": "Kodama Teiryo"
+ },
+ {
+  "out": "img/inl/kujirajiru-1.jpg",
+  "f": "Hakodate_Morning_Market,_Hakodate_Asaichi,_Hakodate,_2014.jpg",
+  "lic": "CC BY-SA 2.0",
+  "art": "bryan..."
+ },
+ {
+  "out": "img/inl/kujirajiru-2.jpg",
+  "f": "Nishin-Goten1.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "タクナワン"
+ },
+ {
+  "out": "img/inl/kujirajiru-3.jpg",
+  "f": "Esashi_Nishin_Soba.JPG",
+  "lic": "CC BY-SA 3.0",
+  "art": "Hhaithait"
+ },
+ {
+  "out": "img/inl/kujirajiru-4.jpg",
+  "f": "Matsumae-Castle.jpg",
+  "lic": "CC0",
+  "art": "MaedaAkihiko"
  }
 ]
