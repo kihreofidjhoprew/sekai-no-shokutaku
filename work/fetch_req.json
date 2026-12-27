@@ -1,1 +1,44 @@
-[{"f":"Am_I_not_a_man_and_a_brother?_LCCN2008661312_(cropped).jpg","out":"img/art-sl2-top.jpg","mode":"square","fx":0.5,"fy":0.5}]
+[
+ {
+  "f": "Kujira-jiru_(Whale_soup),_Niigata,_Niigata,_Japan,_November_2021.jpg",
+  "out": "img/kujirajiru.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Byobu_of_Matsumae_by_Kodama_Teiryo.jpg",
+  "out": "img/hist/kujirajiru.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Hakodate_Morning_Market,_Hakodate_Asaichi,_Hakodate,_2014.jpg",
+  "out": "img/inl/kujirajiru-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Nishin-Goten1.jpg",
+  "out": "img/inl/kujirajiru-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Esashi_Nishin_Soba.JPG",
+  "out": "img/inl/kujirajiru-3.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Matsumae-Castle.jpg",
+  "out": "img/inl/kujirajiru-4.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ }
+]
