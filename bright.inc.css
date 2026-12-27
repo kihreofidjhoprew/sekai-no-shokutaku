@@ -239,3 +239,13 @@ header:not(.hero) .logo{font-size:30px}
 #latest .ftb:hover .go{background:#fff;color:var(--red)}
 #latest .ftb .pics{display:grid;grid-template-columns:1fr 1fr}#latest .ftb .pics img{width:100%;height:100%;aspect-ratio:1;object-fit:cover;display:block}
 @media(max-width:760px){#latest .ftb{grid-template-columns:1fr}#latest .ftb .pics{grid-template-columns:repeat(4,1fr);order:-1}}
+/* 最新の特集: 高さを半分に(写真は右に小さく2×2) */
+@media(min-width:761px){
+#latest .ftb{grid-template-columns:minmax(0,1fr) 270px;height:270px}
+#latest .ftb .tx{padding:20px 32px;gap:8px}
+#latest .ftb h3{font-size:clamp(22px,2.4vw,28px)}
+#latest .ftb p{font-size:14px;line-height:1.75}
+#latest .ftb .go{margin-top:2px;padding:6px 14px;font-size:13.5px}
+#latest .ftb .pics{grid-template-rows:1fr 1fr;height:270px}
+#latest .ftb .pics img{aspect-ratio:auto;height:135px}
+}
