@@ -2,64 +2,58 @@
  "site": "https://tabisurukitchen.com/",
  "hours": [
   {
-   "hour": "2026-12-27T00:00:00-08:00",
-   "clicks": 0,
-   "impressions": 36,
-   "position": 6.6667
+   "hour": "2026-12-28T00:00:00-08:00",
+   "clicks": 4,
+   "impressions": 71,
+   "position": 6
   },
   {
-   "hour": "2026-12-27T01:00:00-08:00",
-   "clicks": 0,
-   "impressions": 50,
-   "position": 10.96
+   "hour": "2026-12-28T01:00:00-08:00",
+   "clicks": 4,
+   "impressions": 73,
+   "position": 7.7808
   },
   {
-   "hour": "2026-12-27T02:00:00-08:00",
-   "clicks": 1,
-   "impressions": 59,
-   "position": 7.4576
+   "hour": "2026-12-28T02:00:00-08:00",
+   "clicks": 4,
+   "impressions": 82,
+   "position": 7.9634
   },
   {
-   "hour": "2026-12-27T03:00:00-08:00",
+   "hour": "2026-12-28T03:00:00-08:00",
    "clicks": 2,
-   "impressions": 45,
-   "position": 7.1778
+   "impressions": 62,
+   "position": 5.9839
   },
   {
-   "hour": "2026-12-27T04:00:00-08:00",
-   "clicks": 0,
-   "impressions": 54,
-   "position": 12.963
+   "hour": "2026-12-28T04:00:00-08:00",
+   "clicks": 2,
+   "impressions": 72,
+   "position": 8.6528
   },
   {
-   "hour": "2026-12-27T05:00:00-08:00",
-   "clicks": 0,
-   "impressions": 36,
-   "position": 9.3056
+   "hour": "2026-12-28T05:00:00-08:00",
+   "clicks": 2,
+   "impressions": 72,
+   "position": 6.1806
   },
   {
-   "hour": "2026-12-27T06:00:00-08:00",
-   "clicks": 3,
-   "impressions": 39,
-   "position": 8.7179
-  },
-  {
-   "hour": "2026-12-27T07:00:00-08:00",
+   "hour": "2026-12-28T06:00:00-08:00",
    "clicks": 1,
-   "impressions": 20,
-   "position": 10.85
+   "impressions": 40,
+   "position": 7.025
   },
   {
-   "hour": "2026-12-27T08:00:00-08:00",
-   "clicks": 0,
-   "impressions": 4,
-   "position": 4.5
+   "hour": "2026-12-28T07:00:00-08:00",
+   "clicks": 2,
+   "impressions": 24,
+   "position": 9.625
   },
   {
-   "hour": "2026-12-27T09:00:00-08:00",
+   "hour": "2026-12-28T08:00:00-08:00",
    "clicks": 0,
-   "impressions": 1,
-   "position": 1
+   "impressions": 3,
+   "position": 8.3333
   }
  ]
 }
