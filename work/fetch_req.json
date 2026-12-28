@@ -1,126 +1,126 @@
 [
  {
-  "f": "Almejas_al_hoyo.jpg",
-  "out": "img/curanto.jpg",
+  "f": "Navajo_Fry_Bread.jpg",
+  "out": "img/frybread.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Leña_para_curanto.JPG",
-  "out": "img/hist/curanto.jpg",
+  "f": "Window_Rock,_Navajo_Nation_Capitol,_Window_Rock,_Arizona.jpg",
+  "out": "img/hist/frybread.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Destapando_un_curanto.jpg",
-  "out": "img/inl/curanto-1.jpg",
+  "f": "An_Indian_Taco_with_its_beans_could_almost_be_considered_healthy_eating_if_not_for_the_delicious_fry_bread._(e65f8d8f-155d-451f-670c-b6518e600962).jpg",
+  "out": "img/inl/frybread-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Destape_de_curanto.JPG",
-  "out": "img/inl/curanto-2.jpg",
+  "f": "FORT_SUMNER_RUINS.jpg",
+  "out": "img/inl/frybread-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Milcaos_de_curanto.jpg",
-  "out": "img/inl/curanto-3.jpg",
+  "f": "Mutton_Stew_with_Blue_Corn_and_Dry_Bread.jpg",
+  "out": "img/inl/frybread-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Palafitos_de_Castro.jpg",
-  "out": "img/inl/curanto-4.jpg",
+  "f": "Indian_Fry_Bread_Chicken_Taco.jpg",
+  "out": "img/inl/frybread-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "年越しそば2020(エビ天).jpg",
-  "out": "img/toshikoshisoba.jpg",
+  "f": "Spam_musubi_001.jpg",
+  "out": "img/spammusubi.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "年越そば_(3153634248).jpg",
-  "out": "img/hist/toshikoshisoba.jpg",
+  "f": "Haleiwa,_Hawaii_(27852269065).jpg",
+  "out": "img/hist/spammusubi.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Kakesoba_of_Tachiguisoba.jpg",
-  "out": "img/inl/toshikoshisoba-1.jpg",
+  "f": "Spam_musubi_dllu.jpg",
+  "out": "img/inl/spammusubi-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Soba_restaurant_by_jetalone_in_Hachioji,_Tokyo.jpg",
-  "out": "img/inl/toshikoshisoba-2.jpg",
+  "f": "Hawaiian_plate_lunch_lau-lau,_Kalua_pork,_lomi-lomi_salmon,_rice,_noodles._(9667786041).jpg",
+  "out": "img/inl/spammusubi-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Buck_wheat_(soba)_flowers_-_panoramio.jpg",
-  "out": "img/inl/toshikoshisoba-3.jpg",
+  "f": "Spam-musubi-hawaii-oct2015.jpg",
+  "out": "img/inl/spammusubi-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "年越そば_予約受付中_(4227396394).jpg",
-  "out": "img/inl/toshikoshisoba-4.jpg",
+  "f": "Spam_musubi_(3915187982).jpg",
+  "out": "img/inl/spammusubi-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Yarpaq_dolması.jpg",
-  "out": "img/dolma.jpg",
+  "f": "Georgia_P6250090_(35764671805).jpg",
+  "out": "img/churchkhela.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "White_grapes_on_the_vine_in_Schenna_-_2026-09-16_-_DSC09886.jpg",
-  "out": "img/hist/dolma.jpg",
+  "f": "Chateau_Zegaani_Vineyards.jpg",
+  "out": "img/hist/churchkhela.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Azerbaijani_Yarpaq_dolması_2.JPG",
-  "out": "img/inl/dolma-1.jpg",
+  "f": "Churchxela.jpg",
+  "out": "img/inl/churchkhela-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Grape_leaves_Sarma_I.JPG",
-  "out": "img/inl/dolma-2.jpg",
+  "f": "Churchkhela_(4).jpg",
+  "out": "img/inl/churchkhela-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Pickled_grape_leaves.jpg",
-  "out": "img/inl/dolma-3.jpg",
+  "f": "Georgian_Snickers_-_preparation_(9458160929).jpg",
+  "out": "img/inl/churchkhela-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Postna_sarma_(vegetarian_sarma,_Cuisine_of_Serbia).jpg",
-  "out": "img/inl/dolma-4.jpg",
+  "f": "Street_market_with_Georgian_sweets.jpg",
+  "out": "img/inl/churchkhela-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
