@@ -139,6 +139,7 @@ content:
             - { value: judd, label: "ジュッド・マット・ガーデボウネン(ルクセンブルク)" }
             - { value: jollof, label: "ジョロフライス(ナイジェリア)" }
             - { value: suaasat, label: "スアサート(グリーンランド)" }
+            - { value: spammusubi, label: "スパムむすび(アメリカ(ハワイ))" }
             - { value: brisket, label: "スモーク・ブリスケット(アメリカ(テキサス))" }
             - { value: smorrebrod, label: "スモーブロー(デンマーク)" }
             - { value: suya, label: "スヤ(ナイジェリア)" }
@@ -165,6 +166,7 @@ content:
             - { value: chivito, label: "チビート(ウルグアイ)" }
             - { value: chakalaka, label: "チャカラカ(南アフリカ)" }
             - { value: japchae, label: "チャプチェ(韓国)" }
+            - { value: churchkhela, label: "チュルチヘラ(ジョージア)" }
             - { value: churros, label: "チュロス(チュロス・コン・チョコラテ)(スペイン)" }
             - { value: cioppino, label: "チョッピーノ(アメリカ(カリフォルニア州))" }
             - { value: chilicrab, label: "チリクラブ(シンガポール)" }
@@ -253,6 +255,7 @@ content:
             - { value: pho, label: "フォー(ベトナム)" }
             - { value: fufu, label: "フフとライトスープ(ガーナ)" }
             - { value: hummus, label: "フムス(レバノンほか中東各地)" }
+            - { value: frybread, label: "フライブレッド(アメリカ(ナバホ・ネイション))" }
             - { value: frangopiri, label: "フランゴ・ピリピリ(モザンビーク)" }
             - { value: fulmedames, label: "フール・メダンメス(エジプト)" }
             - { value: bouillabaisse, label: "ブイヤベース(フランス)" }
