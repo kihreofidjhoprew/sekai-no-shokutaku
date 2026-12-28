@@ -1,1260 +1,873 @@
 {
- "curanto-0": {
-  "q": "Curanto",
+ "frybread-0": {
+  "q": "Navajo fry bread",
   "c": [
    {
-    "f": "Exprimiendo_milcao.jpg",
-    "w": 585,
-    "h": 653,
-    "lic": "CC BY-SA 3.0",
-    "art": "Lin linao",
-    "desc": "Exprimiendo papas ralladas para quitarles el agua y preparar milcaos, una comida típica de Chiloé (Chile)"
-   },
-   {
-    "f": "Milcaos_crudos.jpg",
-    "w": 673,
-    "h": 690,
-    "lic": "CC BY-SA 3.0",
-    "art": "Lin linao",
-    "desc": "Milcaos crudos, un plato típico de Chiloé (Chile) a base de papas, ingrediente importante del curanto."
-   },
-   {
-    "f": "Chapaleles_crudos.jpg",
-    "w": 748,
-    "h": 717,
-    "lic": "CC BY-SA 3.0",
-    "art": "Lin linao",
-    "desc": "Chapaleles crudos, un plato típico de Chiloé (Chile) a base de papas y harina, ingrediente importante del curanto."
-   },
-   {
-    "f": "Fuego_para_curanto-2.jpg",
-    "w": 854,
-    "h": 642,
-    "lic": "CC BY-SA 3.0",
-    "art": "Lin linao",
-    "desc": "Fuego para calentar las piedras de un curanto, comida típica de Chiloé (Chile) cocinada en un hoyo en la tierra."
-   },
-   {
-    "f": "Kurantu.jpg",
-    "w": 757,
-    "h": 542,
-    "lic": "CC BY-SA 3.0",
-    "art": "Lin linao",
-    "desc": "Piedras al rojo, listas para preparar un curanto, comida típica de Chiloé (Chile) cocinada en un hoyo en la tierra."
-   },
-   {
-    "f": "Leña_para_curanto.JPG",
-    "w": 3012,
-    "h": 2224,
-    "lic": "CC BY-SA 3.0",
-    "art": "Lin linao",
-    "desc": "Fuego para preparar un curanto en Calen, comuna de Dalcahue, Chiloé, Chile."
-   },
-   {
-    "f": "Destape_de_curanto.JPG",
-    "w": 2100,
-    "h": 2304,
-    "lic": "CC BY-SA 3.0",
-    "art": "Lin linao",
-    "desc": "Destape de un curanto en Calen, comuna de Dalcahue, Chiloé, Chile."
-   },
-   {
-    "f": "Asadera_de_chapaleles.jpg",
-    "w": 1740,
-    "h": 1710,
-    "lic": "CC BY-SA 3.0",
-    "art": "Lin linao",
-    "desc": "Asadera llena de chapaleles de curanto, Dalcahue, Chiloé, Chile."
-   },
-   {
-    "f": "Almejas_al_hoyo.jpg",
-    "w": 1676,
-    "h": 2405,
-    "lic": "CC BY-SA 3.0",
-    "art": "Lin linao",
-    "desc": "Un hoyo de curanto en Dalcahue (Chiloé, Chile), lleno de almejas ya cocidas."
-   },
-   {
-    "f": "Destapando_un_curanto.jpg",
-    "w": 1944,
-    "h": 2592,
-    "lic": "CC BY-SA 3.0",
-    "art": "Lin linao",
-    "desc": "Retiro de los pangues que cubren un curanto en Dalcahue, Chiloé, Chile."
-   },
-   {
-    "f": "Chapaleles_de_curanto_cocidos.jpg",
-    "w": 2592,
-    "h": 1944,
-    "lic": "CC BY-SA 3.0",
-    "art": "Lin linao",
-    "desc": "Chapales cocidos en un curanto en Dalcahue, Chiloé, Chile."
-   },
-   {
-    "f": "Chapaleles_y_vapor.jpg",
-    "w": 1523,
-    "h": 2376,
-    "lic": "CC BY-SA 3.0",
-    "art": "Lin linao",
-    "desc": "Chapaleles durante el destape de un curanto en Dalcahue, Chiloé, Chile."
-   }
-  ]
- },
- "curanto-1": {
-  "q": "Curanto al hoyo Chiloé",
-  "c": []
- },
- "curanto-2": {
-  "q": "Palafitos Castro Chiloé",
-  "c": [
-   {
-    "f": "Palafitos,_Castro,_Chiloé,_Chile_-_panoramio.jpg",
-    "w": 1733,
-    "h": 1050,
-    "lic": "CC BY-SA 3.0",
-    "art": "rodoluca",
-    "desc": "Palafitos, Castro, Chiloé, Chile"
-   },
-   {
-    "f": "Palafitos_del_Río_Gamboa,_Castro,_Chiloé,_Chile_-_panoramio.jpg",
-    "w": 2166,
-    "h": 1361,
-    "lic": "CC BY-SA 3.0",
-    "art": "rodoluca",
-    "desc": "Palafitos del Río Gamboa, Castro, Chiloé, Chile"
-   },
-   {
-    "f": "Palafitos_de_Castro,_Chiloé.jpg",
-    "w": 1600,
-    "h": 1061,
-    "lic": "CC BY-SA 4.0",
-    "art": "Martín Gaitán",
-    "desc": "Castro, Chiloé"
-   },
-   {
-    "f": "Palafitos_Chiloe.jpg",
-    "w": 3504,
-    "h": 2336,
-    "lic": "CC BY-SA 4.0",
-    "art": "Cplandco",
-    "desc": "Brightly colored palafitos can be seen around Chiloe."
-   },
-   {
-    "f": "Palafitos_de_Castro.jpg",
-    "w": 2800,
-    "h": 2100,
+    "f": "Navajo_Fry_Bread.jpg",
+    "w": 1974,
+    "h": 1692,
     "lic": "CC BY 2.0",
-    "art": "Christian Córdova",
-    "desc": "Palafitos en la ciudad de Castro, Chiloé."
+    "art": "tinyfroglet",
+    "desc": "Arizona"
    },
    {
-    "f": "Palafitos_-_Castro_-_Chiloe_-_Chile_-_panoramio.jpg",
-    "w": 5074,
-    "h": 1975,
-    "lic": "CC BY-SA 3.0",
-    "art": "littletroll",
-    "desc": "Palafitos - Castro - Chiloe - Chile"
+    "f": "Classic_Navajo_Taco_in_Cortez.jpg",
+    "w": 3570,
+    "h": 2676,
+    "lic": "CC BY 2.0",
+    "art": "Alan Levine",
+    "desc": "I was hoping to find some street food, and was not disappointed to find this taco style (served on Indian Fry Bread) at a flea market in Cortez, CO"
    },
    {
-    "f": "Palafitos_de_Castro_con_marea_baja.jpg",
-    "w": 960,
-    "h": 638,
-    "lic": "CC BY-SA 3.0",
-    "art": "andrea carvajal cares",
-    "desc": "Palafitos of Castro at low tide"
+    "f": "Navajo_Taco!.jpg",
+    "w": 612,
+    "h": 612,
+    "lic": "CC BY 2.0",
+    "art": "Regina Rioux",
+    "desc": "fry bread"
    },
    {
-    "f": "Palafitos_de_Castro,_Chiloe_-_panoramio.jpg",
-    "w": 2274,
-    "h": 1539,
-    "lic": "CC BY 3.0",
-    "art": "Gillermo Adolfo",
-    "desc": "Palafitos de Castro, Chiloe"
-   },
-   {
-    "f": "Palafitos_-_Castro_-_Chiloe_-_Chile_-_panoramio_(1).jpg",
-    "w": 2816,
-    "h": 2112,
-    "lic": "CC BY-SA 3.0",
-    "art": "littletroll",
-    "desc": "Palafitos - Castro - Chiloe - Chile"
-   },
-   {
-    "f": "Chiloé_Castro_Casas_de_palafito_2020-12-14.png",
-    "w": 720,
-    "h": 544,
-    "lic": "CC BY-SA 4.0",
-    "art": "Prácticas Intraescolares",
-    "desc": "Barrio de palafitos en Castro, Chile. Capturado desde el mar."
-   },
-   {
-    "f": "Palafito_bar,_Castro,_Chiloé,_Chile_-_panoramio.jpg",
-    "w": 2166,
-    "h": 1361,
-    "lic": "CC BY-SA 3.0",
-    "art": "rodoluca",
-    "desc": "Palafito bar, Castro, Chiloé, Chile"
-   },
-   {
-    "f": "Palafito_restaurante_en_Castro.jpg",
-    "w": 960,
-    "h": 720,
-    "lic": "CC BY-SA 3.0",
-    "art": "Rpinto",
-    "desc": "Palafito usado como restaurante en Castro, Chile. Años más tarde se incendió."
+    "f": "FourCorners_(4017069700).jpg",
+    "w": 2160,
+    "h": 1429,
+    "lic": "CC BY 2.0",
+    "art": "John Fowler from Placitas, NM, USA",
+    "desc": "The four corners marker is placed where the states of Colorado, Arizona, New Mexico, and Utah meet at a point. Or so they say, but Google Earth shows the point "
    }
   ]
  },
- "curanto-3": {
-  "q": "Milcao",
+ "frybread-1": {
+  "q": "Indian taco fry bread",
   "c": [
    {
-    "f": "S4020440.JPG",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY-SA 2.5",
+    "f": "Indian_Taco_with_Fry_Bread.jpg",
+    "w": 4928,
+    "h": 3264,
+    "lic": "CC BY 2.0",
+    "art": "m01229",
+    "desc": "Indian Taco with Fry Bread"
+   },
+   {
+    "f": "Indian_Fry_Bread_Chicken_Taco.jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY 2.0",
+    "art": "Kate Ter Haar",
+    "desc": "Lunch at Tocabe in Denver."
+   },
+   {
+    "f": "Indian_Fry_Bread_Taco.jpg",
+    "w": 2500,
+    "h": 1667,
+    "lic": "CC BY 2.0",
+    "art": "Kate Ter Haar",
+    "desc": "Oh my, delicious. At Tocabe in Denver."
+   },
+   {
+    "f": "An_Indian_Taco_with_its_beans_could_almost_be_considered_healthy_eating_if_not_for_the_delicious_fry_bread._(e65f8d8f-155d-451f-670c-b6518e600962).jpg",
+    "w": 2576,
+    "h": 1932,
+    "lic": "Public domain",
+    "art": "NPS",
+    "desc": "fry bread topped with beans, lettuce, cheese, and tomato served up on a napkin An Indian Taco with its beans could almost be considered healthy eating if not fo"
+   },
+   {
+    "f": "Classic_Navajo_Taco_in_Cortez.jpg",
+    "w": 3570,
+    "h": 2676,
+    "lic": "CC BY 2.0",
+    "art": "Alan Levine",
+    "desc": "I was hoping to find some street food, and was not disappointed to find this taco style (served on Indian Fry Bread) at a flea market in Cortez, CO"
+   }
+  ]
+ },
+ "frybread-2": {
+  "q": "Navajo Nation Window Rock",
+  "c": [
+   {
+    "f": "Navajo_Nation_Museum_in_Window_Rock,_Arizona.jpg",
+    "w": 1861,
+    "h": 2090,
+    "lic": "Public domain",
+    "art": "Road Travel America",
+    "desc": "Navajo Nation Museum in Window Rock, Arizona"
+   },
+   {
+    "f": "Window_Rock,_AZ-Navajo_Nation_Museum,_2010_-_panoramio_(cropped).jpg",
+    "w": 1406,
+    "h": 1119,
+    "lic": "CC BY-SA 3.0",
+    "art": "Chris English",
+    "desc": "Window Rock, AZ:Navajo Nation Museum, 2010"
+   },
+   {
+    "f": "Navajo_Code_Talker_statue_in_Window_Rock_park,_January_2019.jpg",
+    "w": 4000,
+    "h": 6000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Steven Baltakatei Sandoval",
+    "desc": "A statue of a World War II Navajo Code Talker located within the Window Rock Navajo Tribal Park. A metal plaque mounted onto the base of the statue contains the"
+   },
+   {
+    "f": "Window_Rock,_Navajo_Nation_Capitol,_Window_Rock,_Arizona.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Gmbgall",
+    "desc": "This natural formation is located at the capitol of Navajo Nation in Window Rock, AZ."
+   },
+   {
+    "f": "Window_Rock,_AZ-Navajo_Nation_Museum,_2010_-_panoramio.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 3.0",
+    "art": "Chris English",
+    "desc": "Window Rock, AZ:Navajo Nation Museum, 2010"
+   },
+   {
+    "f": "Window_Rock,_AZ-Navajo_Nation_Museum_Grounds,_2010_-_panoramio.jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 3.0",
+    "art": "Chris English",
+    "desc": "Window Rock, AZ:Navajo Nation Museum Grounds, 2010"
+   },
+   {
+    "f": "Navajo_Memorial_Park,_Window_Rock,_Navajo_Nation.jpg",
+    "w": 2416,
+    "h": 1796,
+    "lic": "CC BY-SA 4.0",
+    "art": "Justjeffaz (Jeff Brunton)",
+    "desc": "Day before Veteran's Day-Navajo Code Talker Memorial"
+   },
+   {
+    "f": "Window_Rock,_AZ-Navajo_Nation_Museum_Grounds,_2010_-_panoramio_(1).jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 3.0",
+    "art": "Chris English",
+    "desc": "Window Rock, AZ:Navajo Nation Museum Grounds, 2010"
+   },
+   {
+    "f": "Navajo_Nation_Council_Chambers_6809.jpg",
+    "w": 3100,
+    "h": 2325,
+    "lic": "CC BY-SA 3.0",
+    "art": "William Nakai https://www.flickr.com/photos/nihihiro/ (shihiro &amp; nihihiro)",
+    "desc": "Navajo Nation Council Chambers, Window Rock, AZ"
+   },
+   {
+    "f": "Veteran's_Memorial_Cemetery,_Window_Rock,_Navajo_Nation.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 4.0",
+    "art": "Justjeffaz (Jeff Brunton)",
+    "desc": "Day before Veteran's Day"
+   },
+   {
+    "f": "Mable_Burnside_(Myers)_at_Navajo_fairgrounds.jpg",
+    "w": 4959,
+    "h": 3487,
+    "lic": "Public domain",
+    "art": "Milton Snow, for the U.S. Government",
+    "desc": "Mabel Burnside, On Right, at Navajo Fairgrounds, Window Rock, Arizona"
+   },
+   {
+    "f": "Window_Rock,_AZ-Navajo_Veteran's_Memorial,_2010_-_panoramio.jpg",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 3.0",
+    "art": "Chris English",
+    "desc": "Window Rock, AZ:Navajo Veteran's Memorial, 2010"
+   }
+  ]
+ },
+ "frybread-3": {
+  "q": "Bosque Redondo Fort Sumner",
+  "c": [
+   {
+    "f": "FORT_SUMNER_RUINS.jpg",
+    "w": 5295,
+    "h": 3580,
+    "lic": "CC BY-SA 3.0",
+    "art": "JERRYE &amp; ROY KLOTZ MD",
+    "desc": "FORT ESTABLISHED IN 1860'S TO GUARD THE BOSQUE REDONDO INDIAN RESERVATION. ABANDONED IN 1868 AND SOLD TO LUCIEN BONAPARTE MAXWELL. IN THE FORMER OFFICER'S QUART"
+   },
+   {
+    "f": "Bosque_Redondo_Memorial.jpg",
+    "w": 751,
+    "h": 1116,
+    "lic": "CC BY-SA 2.0",
+    "art": "Pattie",
+    "desc": "Bosque Redondo Memorial - Fort Sumner - New Mexico."
+   },
+   {
+    "f": "BosqueRedondoByPhilKonstantin.jpg",
+    "w": 800,
+    "h": 548,
+    "lic": "Public domain",
+    "art": "Philkon Phil Konstantin",
+    "desc": "Photo of a marker at Bosque Redondo, Fort Sumner, in New Mexico"
+   },
+   {
+    "f": "The_Finale_-_The_Kid_killed_by_the_Sheriff_at_Fort_Sumner,_1881.jpg",
+    "w": 2096,
+    "h": 1102,
+    "lic": "Public domain",
+    "art": "Unknown authorUnknown author",
+    "desc": "The Finale - The Kid killed by the Sheriff Pat Garrett at Fort Sumner, 1881"
+   },
+   {
+    "f": "Fort_Sumner_Cemetery_entry.jpg",
+    "w": 5162,
+    "h": 3441,
+    "lic": "CC BY-SA 4.0",
+    "art": "MRobison",
+    "desc": "Fort Sumner Cemetery Wall and Entry"
+   },
+   {
+    "f": "U.S._Route_60_Fort_Sumner,_NM_(24579212466).jpg",
+    "w": 3720,
+    "h": 2976,
+    "lic": "CC BY-SA 2.0",
+    "art": "Mobilus In Mobili",
+    "desc": "Billy the Kid, famous American outlaw, buried here (maybe)"
+   },
+   {
+    "f": "Old-Fort-Sumner-Cemetery.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "Public domain",
+    "art": "Sam Vast",
+    "desc": "The Old Fort Sumner Cemetery with Billy The Kid's tumbstone."
+   },
+   {
+    "f": "Cage_around_the_graves.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Asagan",
+    "desc": "Cage around the graves of Billy the Kid etc. in Fort Sumner"
+   },
+   {
+    "f": "Billy_the_Kid_Headstone.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 3.0",
+    "art": "Asagan",
+    "desc": "William H Bonney, aka Billy the Kid, Tombstone"
+   },
+   {
+    "f": "Billy_the_Kids-grave_texas.jpg",
+    "w": 595,
+    "h": 710,
+    "lic": "Public domain",
     "art": "",
     "desc": ""
    },
    {
-    "f": "Plato_de_lloco.JPG",
-    "w": 800,
-    "h": 600,
-    "lic": "CC BY-SA 3.0",
-    "art": "Lin linao",
-    "desc": "Lloco de carne de chancho, chahuas, milcaos y sopaipillas, plato típico de Chiloé (Chile)"
+    "f": "Sumter,_61_LCCN2004661086.jpg",
+    "w": 5884,
+    "h": 3883,
+    "lic": "Public domain",
+    "art": "Waud, Alfred R. (Alfred Rudolph), 1828-1891, artist",
+    "desc": "Title: Sumter, 61 Abstract/medium: 1 drawing on cream paper : pencil ; 9.3 x 14.3 cm. (sheet)."
    },
    {
-    "f": "Milcaos.JPG",
-    "w": 800,
-    "h": 600,
-    "lic": "CC BY-SA 3.0",
-    "art": "Lin linao",
-    "desc": "Milcaos fritos, comida a base de papas, típica de Chiloé (Chile)"
-   },
-   {
-    "f": "Papas_ralladas-coladas.jpg",
-    "w": 656,
-    "h": 581,
-    "lic": "CC BY-SA 3.0",
-    "art": "Lin linao",
-    "desc": "Papas ralladas y exprimidas para preparar milcaos, una comida típica de Chiloé (Chile)"
-   },
-   {
-    "f": "Papas_ralladas-coladas-ox.jpg",
-    "w": 691,
-    "h": 652,
-    "lic": "CC BY-SA 3.0",
-    "art": "Lin linao",
-    "desc": "Papas ralladas y exprimidas (con cambio de color por oxidación) para preparar milcaos, una comida típica de Chiloé (Chile)"
-   },
-   {
-    "f": "Rallando_papas.jpg",
-    "w": 634,
-    "h": 734,
-    "lic": "CC BY-SA 3.0",
-    "art": "Lin linao",
-    "desc": "Rallado de papas para preparar milcaos, una comida típica de Chiloé (Chile)"
-   },
-   {
-    "f": "Exprimiendo_milcao.jpg",
-    "w": 585,
-    "h": 653,
-    "lic": "CC BY-SA 3.0",
-    "art": "Lin linao",
-    "desc": "Exprimiendo papas ralladas para quitarles el agua y preparar milcaos, una comida típica de Chiloé (Chile)"
-   },
-   {
-    "f": "Milcaos_crudos.jpg",
-    "w": 673,
-    "h": 690,
-    "lic": "CC BY-SA 3.0",
-    "art": "Lin linao",
-    "desc": "Milcaos crudos, un plato típico de Chiloé (Chile) a base de papas, ingrediente importante del curanto."
-   },
-   {
-    "f": "Milcaos_fritos.jpg",
-    "w": 865,
-    "h": 768,
-    "lic": "CC BY-SA 4.0",
-    "art": "Lin linao",
-    "desc": "Milcaos fritos y crudos."
-   },
-   {
-    "f": "Milcao.png",
-    "w": 2039,
-    "h": 1318,
-    "lic": "CC BY-SA 3.0",
-    "art": "Lufke",
-    "desc": "Milcao frito abierto, donde se aprecia su relleno de chicharrones."
-   },
-   {
-    "f": "Milcaos_de_curanto.jpg",
-    "w": 2592,
-    "h": 1944,
-    "lic": "CC BY-SA 3.0",
-    "art": "Lin linao",
-    "desc": "Milcaos cocidos en un curanto en Dalcahue, Chiloé, Chile."
-   },
-   {
-    "f": "Sacadura_de_milcaos.jpg",
-    "w": 1944,
-    "h": 2245,
-    "lic": "CC BY-SA 3.0",
-    "art": "Lin linao",
-    "desc": "Extracción de la segunda capa de un curanto, formada por milcaos. Dalcahue, Chiloé, Chile."
-   }
-  ]
- },
- "curanto-4": {
-  "q": "Chiloé church wooden",
-  "c": [
-   {
-    "f": "Fachada_de_la_iglesia_de_San_Juan_(comuna_de_Dalcahue)._Isla_Grande_de_Chiloé._Chile.jpg",
-    "w": 3685,
-    "h": 3774,
-    "lic": "CC BY-SA 4.0",
-    "art": "CARLOS TEIXIDOR CADENAS",
-    "desc": "Forma parte del grupo de 16 iglesias de madera de Chiloé, reconocidas como Patrimonio de la Humanidad por la Unesco."
-   },
-   {
-    "f": "Lots_of_old_timey_churches_on_Chiloe.jpg",
-    "w": 2304,
-    "h": 3072,
-    "lic": "CC BY 2.0",
-    "art": "Ian Rutherford",
-    "desc": "A lots of \"old timey\" churches on Chiloe in Chile."
-   },
-   {
-    "f": "Iglesia_de_Dallico.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ppn87",
-    "desc": "Iglesia de Dallico, Dalcahue"
-   },
-   {
-    "f": "Iglesia_de_Quinched-fachada.jpg",
-    "w": 819,
-    "h": 1406,
-    "lic": "CC BY-SA 3.0",
-    "art": "Lin linao",
-    "desc": "Capilla de Quinched, comuna de Chonchi, archipiélago de Chiloé, Chile"
-   },
-   {
-    "f": "Capilla_Cristo_Rey,_Putique,_Quinchao,_2019.jpg",
-    "w": 4020,
-    "h": 2680,
-    "lic": "CC BY-SA 4.0",
-    "art": "Draceane",
-    "desc": "Putique, Quinchao, Quinchao Island"
-   },
-   {
-    "f": "Locomotora_Ancud-Castro_-_April_1999.jpg",
-    "w": 1722,
-    "h": 1139,
-    "lic": "CC BY-SA 2.0",
-    "art": "Leonora (Ellie) Enking",
-    "desc": "Castro, on the island of Chiloe in southern Chile. Things to do in Castro include a visit to the main square, the Plaza de Armas, to see the Catedral de San Fra"
-   },
-   {
-    "f": "08._Achao,_Isla_de_Quinchao_(34).JPG",
-    "w": 2970,
-    "h": 2681,
-    "lic": "CC BY 3.0",
-    "art": "Elemaki",
-    "desc": "Iglesia Santa María de Loreto de Achao, declarada Patrimonio de la Humanidad por la UNESCO, en el archipiélago de Chiloé al sur de Chile"
-   },
-   {
-    "f": "Iglesia_de_Caguach.jpg",
-    "w": 766,
-    "h": 750,
-    "lic": "CC BY 3.0",
-    "art": "Jmvgpartner",
-    "desc": "Caguach's Church at Chiloé Island, Chile. UNESCO World Heritage Site"
-   },
-   {
-    "f": "Iglesia_de_San_Juan_-_Dalcahue_2.JPG",
-    "w": 839,
-    "h": 1119,
-    "lic": "CC BY 3.0",
-    "art": "Jmvgpartner",
-    "desc": "San Juan's Church at Dalcahue, Chiloé Island, Chile. UNESCO World Heritage Site."
-   },
-   {
-    "f": "Torre_Iglesia_de_San_Juan_-_Dalcahue.JPG",
-    "w": 692,
-    "h": 922,
-    "lic": "CC BY 3.0",
-    "art": "Jmvgpartner This illustration was made by Jmvgpartner. Please credit this : jmvg",
-    "desc": "San Juan's Church Tower at Dalcahue, Chiloé Island, Chile. UNESCO World Heritage Site"
-   },
-   {
-    "f": "00_3658_Castro,_Chile.jpg",
-    "w": 2048,
-    "h": 1660,
-    "lic": "CC BY-SA 4.0",
-    "art": "W. Bulach",
-    "desc": "View of the city of Castro (about 42,000 inhabitants), a city in southern Chile, capital of the Chilean island of Chiloé. On the left in the picture the wooden "
-   },
-   {
-    "f": "Arcos_Iglesia_de_San_Juan_-_Dalcahue.JPG",
-    "w": 922,
-    "h": 692,
-    "lic": "CC BY 3.0",
-    "art": "Jmvgpartner This illustration was made by Jmvgpartner. Please credit this : jmvg",
-    "desc": "San Juan's Church Arches at Dalcahue, Chiloé Island, Chile. UNESCO World Heritage Site"
-   }
-  ]
- },
- "qurutob-0": {
-  "q": "Qurutob",
-  "c": [
-   {
-    "f": "Kurutob_eating_with_hands.jpg",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY-SA 3.0",
-    "art": "Zlerman",
-    "desc": "Qurutob: eating the traditional way with one's hands"
-   },
-   {
-    "f": "Kurutob_Tajikistan.JPG",
-    "w": 4928,
-    "h": 3264,
-    "lic": "CC BY-SA 3.0",
-    "art": "Ibrahim Rustamov",
-    "desc": "Kurutob (Qurutob) one of the national meals in Tajikistan"
-   },
-   {
-    "f": "Qurut_2.jpg",
-    "w": 3072,
-    "h": 4096,
-    "lic": "CC BY-SA 4.0",
-    "art": "Shavkat Kholov",
-    "desc": "A type of food product, the main ingredient of which is milk"
-   },
-   {
-    "f": "Курутоб.jpg",
-    "w": 736,
-    "h": 920,
-    "lic": "CC0",
-    "art": "Muhammad 9009",
-    "desc": "Kurutob"
-   },
-   {
-    "f": "Курутоб_с_мясом.jpg",
-    "w": 736,
-    "h": 981,
-    "lic": "CC0",
-    "art": "Muhammad 9009",
-    "desc": "Kurutob with meat"
-   },
-   {
-    "f": "Tajik_qurutob_with_meat.png",
-    "w": 1408,
-    "h": 1117,
-    "lic": "CC0",
-    "art": "Zosya95",
-    "desc": "Tajik qurutob with meat"
-   }
-  ]
- },
- "qurutob-1": {
-  "q": "Tajik cuisine qurutob",
-  "c": []
- },
- "qurutob-2": {
-  "q": "Dushanbe",
-  "c": [
-   {
-    "f": "Eugene_Playing_w_Ipad_(17545277191).jpg",
-    "w": 1743,
-    "h": 1530,
-    "lic": "CC BY 2.0",
-    "art": "Prince Roy from Ho Chi Minh City, Vietnam",
-    "desc": "Trying to Facetime his Momee to bake and send him some chocolate chip cookies!"
-   },
-   {
-    "f": "Panoramic_photo_of_Sleeping_Buddha.jpg",
-    "w": 4096,
-    "h": 2144,
-    "lic": "CC0",
-    "art": "Warm n soothing",
-    "desc": "\"Sleeping Buddha\" found in Ajina Tepe, now sits in Tajikistan National Museum"
-   },
-   {
-    "f": "Bukhoro_Street_intersection_in_Dushanbe_01.jpg",
-    "w": 5712,
-    "h": 4284,
-    "lic": "CC BY-SA 4.0",
-    "art": "Зинҳор Насрӣ",
-    "desc": "Bukhoro Street intersection (former TV Safina intersection) in Dushanbe, Tajikistan"
-   },
-   {
-    "f": "Bukhoro_Street_intersection_in_Dushanbe_02.jpg",
-    "w": 5712,
-    "h": 4284,
-    "lic": "CC BY-SA 4.0",
-    "art": "Зинҳор Насрӣ",
-    "desc": "Bukhoro Street intersection (former TV Safina intersection) in Dushanbe, Tajikistan. A trolleybus and Jura taxi are visible"
-   },
-   {
-    "f": "National_Bank_of_Tajikistan_new_building_project.jpg",
-    "w": 5712,
-    "h": 4284,
-    "lic": "CC BY-SA 4.0",
-    "art": "Зинҳор Насрӣ",
-    "desc": "Architectural project of the new building of the National Bank of Tajikistan"
-   },
-   {
-    "f": "State_Committee_for_Investment_of_Tajikistan_01.jpg",
-    "w": 4284,
-    "h": 5712,
-    "lic": "CC BY-SA 4.0",
-    "art": "Зинҳор Насрӣ",
-    "desc": "Building of the State Committee for Investment and State Property Management of the Republic of Tajikistan in Dushanbe"
-   },
-   {
-    "f": "Friendship_of_Nations_Square_Dushanbe_2026_01.jpg",
-    "w": 4284,
-    "h": 5712,
-    "lic": "CC BY-SA 4.0",
-    "art": "Зинҳор Насрӣ",
-    "desc": "Friendship of Nations Square (Maydon-i Dustii Khalqho) in Dushanbe, street view with trolleybus wires"
-   },
-   {
-    "f": "Ismoili_Somoni_monument_Dushanbe_2026.jpg",
-    "w": 5712,
-    "h": 4284,
-    "lic": "CC BY-SA 4.0",
-    "art": "Зинҳор Насрӣ",
-    "desc": "Ismoil Somoni monument at Friendship of Nations Square in Dushanbe, Tajikistan"
-   },
-   {
-    "f": "Rudaki_Avenue_Dushanbe_2026_01.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Зинҳор Насрӣ",
-    "desc": "Rudaki Avenue in Dushanbe, Tajikistan"
-   },
-   {
-    "f": "Rudaki_Avenue_Dushanbe_2026_02.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Зинҳор Насрӣ",
-    "desc": "Rudaki Avenue in Dushanbe, Tajikistan"
-   },
-   {
-    "f": "Rudaki_Avenue_Dushanbe_2026_03.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Зинҳор Насрӣ",
-    "desc": "Rudaki Avenue in Dushanbe, Tajikistan"
-   },
-   {
-    "f": "Rudaki_Avenue_Dushanbe_2026_04.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Зинҳор Насрӣ",
-    "desc": "Rudaki Avenue in Dushanbe, Tajikistan"
-   }
-  ]
- },
- "qurutob-3": {
-  "q": "Qurut dried yogurt balls",
-  "c": []
- },
- "qurutob-4": {
-  "q": "Fatir bread Tajikistan",
-  "c": []
- },
- "lupulu-0": {
-  "q": "Lu pulu Tonga",
-  "c": []
- },
- "lupulu-1": {
-  "q": "Lu sipi Tonga",
-  "c": []
- },
- "lupulu-2": {
-  "q": "Umu Tonga",
-  "c": []
- },
- "lupulu-3": {
-  "q": "Nukuʻalofa",
-  "c": [
-   {
-    "f": "Royal_Palace,_Nuku'alofa,_Nov_18.jpg",
+    "f": "Grave_and_Grave_Marker_.jpg",
     "w": 5184,
     "h": 3456,
     "lic": "CC BY-SA 4.0",
-    "art": "Uhooep",
-    "desc": "Royal Palace, Nuku'alofa, Tonga"
-   },
-   {
-    "f": "Downtown_Nuku'alofa.jpg",
-    "w": 2080,
-    "h": 1544,
-    "lic": "Public domain",
-    "art": "Pilgrim81",
-    "desc": "Downtown Nuku'alofa"
-   },
-   {
-    "f": "Nukuʻalofa_map.png",
-    "w": 1508,
-    "h": 918,
-    "lic": "CC0",
-    "art": "Wikifex",
-    "desc": "Map of Nukuʻalofa including subvillages (2024)"
-   },
-   {
-    "f": "Raintree_Nukuʻalofa.jpg",
-    "w": 1130,
-    "h": 716,
-    "lic": "CC BY-SA 2.5",
-    "art": "Tauʻolunga",
-    "desc": "English: The raintree at the postoffice of Nukuʻalofa"
-   },
-   {
-    "f": "Nuku'alofa_satellite_view.png",
-    "w": 5595,
-    "h": 3478,
-    "lic": "CC BY-SA 4.0",
-    "art": "Landsat 8 and UGS (NASA) - derivative work: Skimel",
-    "desc": "Satellite view of Nuku'alofa, capital of Tonga on Tongatapu island."
-   },
-   {
-    "f": "Nuku'alofa_Skyline.JPG",
-    "w": 2788,
-    "h": 1764,
-    "lic": "CC BY-SA 4.0",
-    "art": "Haanofonua",
-    "desc": "Nuku'alofa Skyline."
-   },
-   {
-    "f": "Nukualofa_Tonga_7.jpg",
-    "w": 4622,
-    "h": 3081,
-    "lic": "CC BY-SA 3.0 de",
-    "art": "Arne Müseler",
-    "desc": "Nuku'alofa, Tonga"
-   },
-   {
-    "f": "The_Scence_In_And_Around_Nuku'alofa_=_ヌクアロファの風景_(36554961182).jpg",
-    "w": 4416,
-    "h": 3072,
-    "lic": "CC BY 2.0",
-    "art": "JIRCAS Library from Tsukuba, Japan",
-    "desc": "JIRCAS Photo Archive &lt;a href=\"https://www.jircas.go.jp/ja/database/photoarchive\" rel=\"nofollow\"&gt;www.jircas.go.jp/ja/database/photoarchive&lt;/a&gt; Author"
-   },
-   {
-    "f": "Nuku’alofa,_Tonga.jpg",
-    "w": 6086,
-    "h": 3804,
-    "lic": "CC BY-SA 4.0",
-    "art": "Axelspace Corporation",
-    "desc": "Around the city of Nuku’alofa, on the island of Tongatapu, Tonga, as viewed by Hodoyoshi-1 satellite."
-   },
-   {
-    "f": "The_Scence_In_And_Around_Nuku'alofa_=_ヌクアロファの風景_(36585559101).jpg",
-    "w": 4416,
-    "h": 3072,
-    "lic": "CC BY 2.0",
-    "art": "JIRCAS Library from Tsukuba, Japan",
-    "desc": "JIRCAS Photo Archive &lt;a href=\"https://www.jircas.go.jp/ja/database/photoarchive\" rel=\"nofollow\"&gt;www.jircas.go.jp/ja/database/photoarchive&lt;/a&gt; Author"
-   },
-   {
-    "f": "JS_Kirisame（DD-104）_anchored_at_Nuku'alofa_Port,_Kingdom_of_Tonga.jpg",
-    "w": 1200,
-    "h": 900,
-    "lic": "CC BY 4.0",
-    "art": "https://www.mod.go.jp/msdf/index.html 海上自衛隊",
-    "desc": "トンガ王国ヌクアロファ港に寄港中の護衛艦「きりさめ」"
-   },
-   {
-    "f": "The_Scence_In_And_Around_Nuku'alofa_=_ヌクアロファの風景_(36585558211).jpg",
-    "w": 4416,
-    "h": 3072,
-    "lic": "CC BY 2.0",
-    "art": "JIRCAS Library from Tsukuba, Japan",
-    "desc": "JIRCAS Photo Archive &lt;a href=\"https://www.jircas.go.jp/ja/database/photoarchive\" rel=\"nofollow\"&gt;www.jircas.go.jp/ja/database/photoarchive&lt;/a&gt; Author"
+    "art": "Asagan",
+    "desc": "PALS William H Bonney and Tom O'Folliard Tombstone at Fort Sumner"
    }
   ]
  },
- "lupulu-4": {
-  "q": "Taro leaves",
-  "c": []
- },
- "toshikoshisoba-0": {
-  "q": "Toshikoshi soba",
+ "frybread-4": {
+  "q": "Navajo blue corn",
   "c": [
    {
-    "f": "Toshikoshi-soba.shop2.jpg",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY-SA 3.0",
-    "art": "Sobanohito",
-    "desc": "Toshikoshi-soba(年越し蕎麦), shoba-shop(蕎麦店), Tokyo, Japan."
-   },
-   {
-    "f": "Toshikoshi-soba.sarashina.namasoba.jpg",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY-SA 3.0",
-    "art": "Sobanohito",
-    "desc": "Toshikoshi-soba(年越し蕎麦), Nama-soba(生そば)"
-   },
-   {
-    "f": "Toshikosi-soba20111231.jpg",
-    "w": 2304,
-    "h": 1728,
-    "lic": "CC BY-SA 3.0",
-    "art": "ぷいぷい",
-    "desc": "年越し蕎麦"
-   },
-   {
-    "f": "そば_(8328952311).jpg",
-    "w": 2736,
-    "h": 2736,
+    "f": "Mutton_Stew_with_Blue_Corn_and_Dry_Bread.jpg",
+    "w": 1280,
+    "h": 960,
     "lic": "CC BY 2.0",
-    "art": "Takeshi Kuboki from Amagasaki, Japan",
-    "desc": "年越しそば。2012年12月31日。"
+    "art": "Neeta Lind",
+    "desc": "My version Navajo Mutton Stew: Lean lamb chunks roasted with chopped onions, deglazed with good ole water, seasoned with Tibetan Pink salt and black pepper, dri"
    },
    {
-    "f": "Toshikoshisoba.jpg",
+    "f": "Navajo_Nation_flag_(4910586306).jpg",
+    "w": 4380,
+    "h": 2814,
+    "lic": "CC BY 2.0",
+    "art": "David from Washington, DC",
+    "desc": "The Navajo Nation flag, adopted on May 21, 1968 by the Navajo Tribal Council in Window Rock, Arizona, by Resolution CMY-55-68, was designed by Jay R. DeGroat, a"
+   }
+  ]
+ },
+ "spammusubi-0": {
+  "q": "Spam musubi",
+  "c": [
+   {
+    "f": "Spam_musubi_001.jpg",
+    "w": 3712,
+    "h": 2784,
+    "lic": "CC0",
+    "art": "Ocdp",
+    "desc": "Reference image of Spam Musubi"
+   },
+   {
+    "f": "Spam_and_egg_musubi.jpg",
+    "w": 4428,
+    "h": 2948,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dllu",
+    "desc": "Spam musubi variant which includes egg. Spam musubi may take many forms, either with the spam on top of rice, or sandwiched between rice. Other possible additio"
+   },
+   {
+    "f": "Pork_and_tamago_onigiri_001.jpg",
+    "w": 3499,
+    "h": 2624,
+    "lic": "CC0",
+    "art": "Ocdp",
+    "desc": "Sautéed spam luncheon meat and egg rice balls, a local dish from Okinawa Prefecture."
+   },
+   {
+    "f": "Spam_musubi_dllu.jpg",
+    "w": 5544,
+    "h": 4092,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dllu",
+    "desc": "I made some spam musubi today. They were delicious."
+   },
+   {
+    "f": "Homemade_Spam_Musubi.jpg",
+    "w": 4769,
+    "h": 3406,
+    "lic": "CC BY-SA 4.0",
+    "art": "Chris Hackmann",
+    "desc": "A plate of freshly made Spam musubi."
+   },
+   {
+    "f": "Spam_musubi_at_Ninja_Sushi.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY 2.0",
+    "art": "Janine from Mililani, Hawaii, United States",
+    "desc": "Taken with my iPhone"
+   },
+   {
+    "f": "Spam_musubi_ready_to_eatCNE_03.jpg",
+    "w": 3356,
+    "h": 1566,
+    "lic": "CC BY-SA 4.0",
+    "art": "CNEcija12345",
+    "desc": "Spam musubi is made of SPAM Classic, white rice, and nori."
+   },
+   {
+    "f": "Spam_musubi_with_clear_packsCNE_02.jpg",
+    "w": 3741,
+    "h": 2673,
+    "lic": "CC BY-SA 4.0",
+    "art": "CNEcija12345",
+    "desc": "Spam musubi is made of SPAM Classic, white rice, and nori."
+   },
+   {
+    "f": "Spam_musubi_(3915187982).jpg",
+    "w": 1280,
+    "h": 857,
+    "lic": "CC BY 2.0",
+    "art": "Janine from South Korea, United States",
+    "desc": "spam musubi"
+   },
+   {
+    "f": "Spam_musubiCNE_01.jpg",
+    "w": 2970,
+    "h": 1759,
+    "lic": "CC BY-SA 4.0",
+    "art": "CNEcija12345",
+    "desc": "Spam musubi is made of SPAM Classic, white rice, and nori."
+   },
+   {
+    "f": "Spam-musubi-hawaii-oct2015.jpg",
+    "w": 1931,
+    "h": 1932,
+    "lic": "CC BY 3.0",
+    "art": "Nesnad",
+    "desc": "SPAM Musubi for sale in Hawaii"
+   },
+   {
+    "f": "Homemade_SPAM_Musubi_(16185782444).jpg",
+    "w": 640,
+    "h": 640,
+    "lic": "CC BY 2.0",
+    "art": "Arnold Gatilao from Oakland, CA, USA",
+    "desc": "Homemade SPAM Musubi"
+   }
+  ]
+ },
+ "spammusubi-1": {
+  "q": "Spam Hawaii",
+  "c": []
+ },
+ "spammusubi-2": {
+  "q": "Honolulu 1940s",
+  "c": []
+ },
+ "spammusubi-3": {
+  "q": "Spam Jam Waikiki",
+  "c": []
+ },
+ "spammusubi-4": {
+  "q": "Plate lunch Hawaii",
+  "c": [
+   {
+    "f": "Wardsplatelunch.jpg",
     "w": 1024,
     "h": 768,
-    "lic": "CC BY-SA 4.0",
-    "art": "Tokyofuchu2009",
-    "desc": "年越蕎麦（としこしそば）の販売"
+    "lic": "CC BY-SA 2.0",
+    "art": "christian razukas from Honolulu, Hawaii",
+    "desc": "A plate lunch from the Ward Farmer's Market: ahi poke (raw ahi tuna marinated in shoyu soy sauce, similar to ceviche), lomi lomi salmon, kalua pork and pork lau"
    },
    {
-    "f": "Toshikoshi-soba-poster.jpg",
-    "w": 768,
-    "h": 1024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Fuchu",
-    "desc": "年越し蕎麦ポスター"
-   },
-   {
-    "f": "年越蕎麦_(354975045).jpg",
+    "f": "L&L_Hawaiian_BBQ_beef_curry_meal.JPG",
     "w": 3264,
     "h": 2448,
-    "lic": "CC BY 2.0",
-    "art": "Kiyonobu Ito",
-    "desc": "海老も山菜も載って豪華。"
-   },
-   {
-    "f": "年越そば_予約受付中_(4227396394).jpg",
-    "w": 1728,
-    "h": 2304,
-    "lic": "CC BY-SA 2.0",
-    "art": "Hideto KOBAYASHI from Machida, Tokyo",
-    "desc": "CEREVO CAM"
-   },
-   {
-    "f": "年越し_(3191656000).jpg",
-    "w": 1704,
-    "h": 2272,
-    "lic": "CC BY-SA 2.0",
-    "art": "Bernat Agullo from Tokyo, Japan",
-    "desc": "IMG_1386"
-   },
-   {
-    "f": "年越し_(3191647418).jpg",
-    "w": 1704,
-    "h": 2272,
-    "lic": "CC BY-SA 2.0",
-    "art": "Bernat Agullo from Tokyo, Japan",
-    "desc": "IMG_1387"
-   },
-   {
-    "f": "年越そば_(3153634248).jpg",
-    "w": 4224,
-    "h": 3168,
-    "lic": "CC BY-SA 2.0",
-    "art": "Osamu Iwasaki from Tokyo, Japan",
-    "desc": "DSCN0274.JPG"
-   },
-   {
-    "f": "年越しそば2020(エビ天).jpg",
-    "w": 1280,
-    "h": 1280,
-    "lic": "CC BY-SA 4.0",
-    "art": "経済特区",
-    "desc": "年越しそば2020(エビ天)の画像"
-   }
-  ]
- },
- "toshikoshisoba-1": {
-  "q": "Soba noodles making",
-  "c": [
-   {
-    "f": "Making_soba_by_beggs_in_Asakusa,_Tokyo.jpg",
-    "w": 3072,
-    "h": 2048,
-    "lic": "CC BY 2.0",
-    "art": "beggs from Asakusa, Tokyo",
-    "desc": "Making fresh udon at a noodle shop in Asakusa.IMG_9014"
-   },
-   {
-    "f": "Udon_soba_noodle_making_set.JPG",
-    "w": 2848,
-    "h": 2136,
     "lic": "CC BY-SA 3.0",
-    "art": "Sakurai Midori",
-    "desc": "Soba (udon) noodle set"
+    "art": "BrokenSphere",
+    "desc": "An L&amp;L Hawaiian Barbecue beef curry meal."
    },
    {
-    "f": "Ishiusu_Noodle_Maschine.jpg",
-    "w": 2160,
-    "h": 3840,
+    "f": "L&L_Hawaiian_BBQ_beef_curry_meal_2.JPG",
+    "w": 2272,
+    "h": 1704,
+    "lic": "CC BY-SA 3.0",
+    "art": "BrokenSphere",
+    "desc": "An L&amp;L Hawaiian Barbecue beef curry meal."
+   },
+   {
+    "f": "Lukoki_Hawaiian_BBQ,_Mt._View_seafood_&_kalua_pork_combo.JPG",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 3.0",
+    "art": "BrokenSphere",
+    "desc": "A combination seafood and kalua pork meal from Lukoki Hawaiian BBQ in Mountain View, California."
+   },
+   {
+    "f": "Haleiwa,_Hawaii_(27852269065).jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 2.0",
+    "art": "Thomas Woodtli from Zürich, Switzerland",
+    "desc": "Fatboy's Hawaiian Style Plate Lunch, a restaurant in Hale'iwa, O'ahu, Hawaii"
+   },
+   {
+    "f": "Lahaina_Lunch_-_Hula_Pie.jpg",
+    "w": 4272,
+    "h": 2848,
+    "lic": "CC BY 2.0",
+    "art": "Aussie Assault",
+    "desc": "Lahaina Lunch - Hula Pie"
+   },
+   {
+    "f": "Lahaina_Lunch_-_Burger_&_fries.jpg",
+    "w": 4272,
+    "h": 2848,
+    "lic": "CC BY 2.0",
+    "art": "Aussie Assault",
+    "desc": "Lahaina Lunch - Burger &amp; fries"
+   },
+   {
+    "f": "Hawaiian_plate_lunch_lau-lau,_Kalua_pork,_lomi-lomi_salmon,_rice,_noodles._(9667786041).jpg",
+    "w": 612,
+    "h": 612,
+    "lic": "CC BY 2.0",
+    "art": "Neil Conway from Oakland, USA",
+    "desc": "Hawaiian plate lunch: lau-lau, Kalua pork, lomi-lomi salmon, rice, noodles."
+   },
+   {
+    "f": "Buffet_lunch_with_Hawaiian_schnitzel_at_Wanda's_in_December_2025.jpg",
+    "w": 4608,
+    "h": 3456,
     "lic": "CC BY-SA 4.0",
-    "art": "Mr.ちゅらさん",
-    "desc": "Ishiusu Noodle Maschine at Kisshyoan LaLaport Kadoma"
-   }
-  ]
- },
- "toshikoshisoba-2": {
-  "q": "Joya no kane bell",
-  "c": []
- },
- "toshikoshisoba-3": {
-  "q": "Kake soba",
-  "c": [
-   {
-    "f": "Kakesoba_of_Tachiguisoba.jpg",
-    "w": 2680,
-    "h": 2244,
-    "lic": "CC0",
-    "art": "毒島みるく",
-    "desc": "立ち食いそばのかけそば"
+    "art": "JIP",
+    "desc": "Buffet lunch with a Hawaiian schnitzel with a slice of pineapple served at restaurant Wanda's in Myyrmäki, Vantaa, Finland in December 2025."
    },
    {
-    "f": "Kakesoba_of_Fuji-soba.jpg",
-    "w": 2223,
-    "h": 1790,
-    "lic": "CC0",
-    "art": "毒島みるく",
-    "desc": "富士そばのかけそば"
+    "f": "Loco_Moco.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 2.0",
+    "art": "christian razukas from Honolulu, Hawaii",
+    "desc": "Loco moco, Hawaii's well-known food, at Nico's Restuarant at Pier 38 in Honolulu: two fried eggs over two exquisite hamburger patties, two scoops rice, gravy, m"
    },
    {
-    "f": "Mini_fillet_cutlet_donburi_and_kake_soba_at_Fuji_soba,_Kichijoji_(33266336996).jpg",
+    "f": "David's_lunch.jpg",
+    "w": 1060,
+    "h": 1886,
+    "lic": "CC BY-SA 4.0",
+    "art": "GoodguyDavid",
+    "desc": "A photo of the Poke bowl I bought for lunch"
+   },
+   {
+    "f": "Curry_and_naporitan_at_pancho,_kichijoji_(24482948598).jpg",
     "w": 3264,
     "h": 2448,
     "lic": "CC BY-SA 2.0",
     "art": "nakashi from Chofu, Tokyo, JAPAN",
-    "desc": "ミニヒレカツ丼セット(かけそば) 名代 富士そば 吉祥寺井ノ頭通り店 03-3398-3511 東京都武蔵野市吉祥寺南町1-2-7 三ツ浜ビル 1F tabelog.com/tokyo/A1320/A132001/13155322/"
-   },
-   {
-    "f": "Kake_soba_with_sansai_by_jetalone_in_Hachioji.jpg",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY 2.0",
-    "art": "jetalone",
-    "desc": "Kake soba, sliced welsh onion and sansai"
-   },
-   {
-    "f": "かけ蕎麦と鶏天盛り.jpg",
-    "w": 3559,
-    "h": 2154,
-    "lic": "CC BY-SA 4.0",
-    "art": "KKPCW（Kyu3）",
-    "desc": "かけ蕎麦と鶏天盛り。春日井市の「信州そば処 そば右衛門」で撮影。"
-   },
-   {
-    "f": "HI370284.JPG",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY-SA 3.0",
-    "art": "tyuta0055",
-    "desc": "有磯海サービスエリア 有磯海そば、飛騨牛コロッケ"
-   },
-   {
-    "f": "NGO_Kita_Shonaitei_20221115-04.jpg",
-    "w": 5472,
-    "h": 3648,
-    "lic": "CC BY-SA 4.0",
-    "art": "円周率３パーセント",
-    "desc": "庄内亭（名古屋市北区）"
-   },
-   {
-    "f": "玉子入りコロッケそば_20230809.jpg",
-    "w": 2268,
-    "h": 4032,
-    "lic": "CC BY 4.0",
-    "art": "Mikagekawase",
-    "desc": "玉子入りコロッケそば（2023年8月）"
-   },
-   {
-    "f": "Soba_restaurant_by_jetalone_in_Hachioji,_Tokyo.jpg",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY 2.0",
-    "art": "jetalone from Soba restaurant Takahashi-Ya in Takao, Hachioji, Tokyo",
-    "desc": "At the foot of Mount TakaoSoba @ Takaozanguchi 高橋家(高尾山口)"
-   },
-   {
-    "f": "弥助そば（西馬音内そば）_01.jpg",
-    "w": 1920,
-    "h": 1080,
-    "lic": "CC BY 4.0",
-    "art": "Sun show du Kae",
-    "desc": "弥助そば（西馬音内そば）"
-   },
-   {
-    "f": "弥助そば（西馬音内そば）_02.jpg",
-    "w": 1920,
-    "h": 1080,
-    "lic": "CC BY 4.0",
-    "art": "Sun show du Kae",
-    "desc": "弥助そば（西馬音内そば）"
-   },
-   {
-    "f": "弥助そば（西馬音内そば）_03.jpg",
-    "w": 1920,
-    "h": 1080,
-    "lic": "CC BY 4.0",
-    "art": "Sun show du Kae",
-    "desc": "弥助そば（西馬音内そば）"
+    "desc": "カレー、ナポリタン スパゲッティーのパンチョ 吉祥寺店 0422-23-4775 東京都武蔵野市吉祥寺本町1-25-10 河田ビル 1F tabelog.com/tokyo/A1320/A132001/13124429/"
    }
   ]
  },
- "toshikoshisoba-4": {
-  "q": "Soba buckwheat flowers",
+ "churchkhela-0": {
+  "q": "Churchkhela",
   "c": [
    {
-    "f": "Buck_wheat_(soba)_flowers_-_panoramio.jpg",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 3.0",
-    "art": "Toshihiro Matsui",
-    "desc": "Buck wheat (soba) flowers"
-   }
-  ]
- },
- "dolma-0": {
-  "q": "Azerbaijani dolma",
-  "c": [
-   {
-    "f": "Tolma_armenio.jpg",
-    "w": 1080,
-    "h": 884,
-    "lic": "CC BY-SA 4.0",
-    "art": "AndyHM",
-    "desc": "Azerbaijani/Turkish dolma"
-   }
-  ]
- },
- "dolma-1": {
-  "q": "Yarpaq dolmasi",
-  "c": [
-   {
-    "f": "Təbriz_yarpaq_dolması_2.jpg",
-    "w": 1280,
-    "h": 960,
-    "lic": "CC BY-SA 4.0",
-    "art": "Orartu",
-    "desc": "Vine leaf roll of Tabriz"
-   },
-   {
-    "f": "Yarpaq_dolması.jpg",
-    "w": 3072,
-    "h": 2304,
-    "lic": "CC BY 3.0",
-    "art": "Irada",
-    "desc": "Azerbaijani dish cooked by wrapping round forcemeat mixed with rice in vine leaves or cabbage;"
-   },
-   {
-    "f": "Təbriz_yarpaq_dolması.jpg",
-    "w": 1280,
-    "h": 960,
-    "lic": "CC BY-SA 4.0",
-    "art": "Orartu",
-    "desc": "Vine leaf roll of Tabriz"
-   },
-   {
-    "f": "Azerbaijani_Yarpaq_dolması.JPG",
-    "w": 4601,
-    "h": 3225,
-    "lic": "CC BY-SA 3.0",
-    "art": "Urek Meniashvili",
-    "desc": "Azerbaijani Yarpaq dolması"
-   },
-   {
-    "f": "Təbriz_yarpaq_dolması_3.jpg",
-    "w": 1280,
-    "h": 720,
-    "lic": "CC BY-SA 4.0",
-    "art": "Orartu",
-    "desc": "Vine leaf roll of Tabriz"
-   },
-   {
-    "f": "Azerbaijani_Yarpaq_dolması_1.JPG",
-    "w": 3230,
-    "h": 3225,
-    "lic": "CC BY-SA 3.0",
-    "art": "Urek Meniashvili",
-    "desc": "Azerbaijani Yarpaq dolması"
-   },
-   {
-    "f": "Azerbaijani_Yarpaq_dolması_2.JPG",
-    "w": 4777,
-    "h": 3089,
-    "lic": "CC BY-SA 3.0",
-    "art": "Urek Meniashvili",
-    "desc": "Azerbaijani Yarpaq dolması"
-   },
-   {
-    "f": "Azerbaijani_Yarpaq_dolması_3.JPG",
-    "w": 4214,
-    "h": 3449,
-    "lic": "CC BY-SA 3.0",
-    "art": "Urek Meniashvili",
-    "desc": "Azerbaijani Yarpaq dolması"
-   },
-   {
-    "f": "Postna_sarma_(vegetarian_sarma,_Cuisine_of_Serbia).jpg",
-    "w": 5232,
-    "h": 3790,
-    "lic": "CC BY-SA 4.0",
-    "art": "Petar Milošević",
-    "desc": "vegetarian sarma, Cuisine of Serbia; filling made of walnut and rice, flavours onions, garlic (among others - see Serbian description)"
-   },
-   {
-    "f": "Etli_yaprak_sarma_in_Turkey.jpg",
-    "w": 2560,
-    "h": 1920,
-    "lic": "CC BY-SA 4.0",
-    "art": "E4024",
-    "desc": "\"Etli yaprak sarma\" in Ankara, Turkey."
-   },
-   {
-    "f": "Sarma.jpg",
-    "w": 2648,
-    "h": 1552,
-    "lic": "CC BY-SA 3.0",
-    "art": "Noumenon",
-    "desc": "Sarma; a kind of dolma. It is a classic of Turkish cuisine."
-   },
-   {
-    "f": "Japrak_me_gjethe_rrushi.jpg",
-    "w": 768,
+    "f": "Churchkhela.jpg",
+    "w": 686,
     "h": 1024,
+    "lic": "CC BY 2.0",
+    "art": "Nino Ozbetelashvili from Georgia",
+    "desc": "Churchkhela"
+   },
+   {
+    "f": "Churchkhela_(1).jpg",
+    "w": 686,
+    "h": 1024,
+    "lic": "CC BY 2.0",
+    "art": "Nino Ozbetelashvili from Georgia",
+    "desc": "Churchkhela"
+   },
+   {
+    "f": "Churchkhela_(2).jpg",
+    "w": 1932,
+    "h": 2576,
+    "lic": "CC BY 2.0",
+    "art": "rugbyxm",
+    "desc": "Churchkhela"
+   },
+   {
+    "f": "Churchkhela_(4).jpg",
+    "w": 2576,
+    "h": 1932,
+    "lic": "CC BY 2.0",
+    "art": "rugbyxm",
+    "desc": "A tasty snack made from nuts (walnuts or hazelnuts, ususally) dipped in grape syrup."
+   },
+   {
+    "f": "Churchkhela_(5).jpg",
+    "w": 3072,
+    "h": 2048,
+    "lic": "CC BY 2.0",
+    "art": "jb from denver and/or boston",
+    "desc": "churchkhela. it doesn't stay good forever. see here for the early stages of making the stuff."
+   },
+   {
+    "f": "\"Dr-george_laboratories\"_churchkhelas_in_supermarket.jpg",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC BY-SA 3.0",
+    "art": "Flameboy94",
+    "desc": "\"Dr-george laboratories\" churchkhelas (a kind of almond candy) in supermarket"
+   },
+   {
+    "f": "Churchxela.jpg",
+    "w": 960,
+    "h": 720,
+    "lic": "CC BY-SA 3.0",
+    "art": "Georgi1",
+    "desc": "différents sortes de tchurtchkhéla."
+   },
+   {
+    "f": "Georgian_Snickers_-_preparation_(9458160929).jpg",
+    "w": 3008,
+    "h": 2000,
+    "lic": "CC BY-SA 2.0",
+    "art": "Andrzej Wójtowicz from Poznań, Poland",
+    "desc": "Georgian Snickers - preparation Georgia - Sakartvelo"
+   },
+   {
+    "f": "Georgian_food_in_Poznan,_Toursalon_2014.JPG",
+    "w": 1596,
+    "h": 1107,
     "lic": "CC BY-SA 4.0",
-    "art": "Blerina.gica",
-    "desc": "Japrak me gjethe rrushi"
+    "art": "MOs810",
+    "desc": "Gruzińskie przysmaki na Tour Salonie w Poznaniu - 2014r."
+   },
+   {
+    "f": "4ur4hela.jpg",
+    "w": 1600,
+    "h": 1066,
+    "lic": "CC BY-SA 4.0",
+    "art": "GKMastergood",
+    "desc": "Чурчхела, приготована в \"Чачапурі\". Майстер-клас"
+   },
+   {
+    "f": "Georgia_P6250090_(35764671805).jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY 2.0",
+    "art": "Peyman Zehtab Fard",
+    "desc": "OLYMPUS DIGITAL CAMERA"
+   },
+   {
+    "f": "Georgia_P6250093_(35723535966).jpg",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY 2.0",
+    "art": "Peyman Zehtab Fard",
+    "desc": "OLYMPUS DIGITAL CAMERA"
    }
   ]
  },
- "dolma-2": {
-  "q": "Grape leaves vine",
+ "churchkhela-1": {
+  "q": "Churchkhela making",
   "c": [
    {
-    "f": "Boch_Freres_Kermis_Plate,_coloured_glazes,_c._1880,_grapes_and_vine_leaves_pattern.jpg",
-    "w": 1200,
-    "h": 1200,
+    "f": "Making_of_Churchkhela_(6253776040).jpg",
+    "w": 578,
+    "h": 900,
+    "lic": "CC BY-SA 2.0",
+    "art": "Levan Gokadze from Tbilisi, Georgia",
+    "desc": "Making of Churchkhela"
+   },
+   {
+    "f": "Making_of_Churchkhela_(8066179998).jpg",
+    "w": 571,
+    "h": 900,
+    "lic": "CC BY-SA 2.0",
+    "art": "Levan Gokadze from Tbilisi, Georgia",
+    "desc": "Making of Churchkhela"
+   },
+   {
+    "f": "Churchkhela_(5).jpg",
+    "w": 3072,
+    "h": 2048,
+    "lic": "CC BY 2.0",
+    "art": "jb from denver and/or boston",
+    "desc": "churchkhela. it doesn't stay good forever. see here for the early stages of making the stuff."
+   },
+   {
+    "f": "Keeper_of_Tradition.jpg",
+    "w": 560,
+    "h": 796,
     "lic": "CC BY-SA 4.0",
-    "art": "Davidmadelena",
-    "desc": "Boch Freres Kermis Plate, coloured glazes, c. 1880, grapes and vine leaves pattern."
+    "art": "Tazo Sopromadze",
+    "desc": "This photo captures the making of Churchkhela—a vital marker of Georgian culture. The woman represents generations of women who, as guardians of identity, prese"
+   }
+  ]
+ },
+ "churchkhela-2": {
+  "q": "Kakheti vineyard Georgia",
+  "c": [
+   {
+    "f": "Kakheti,_Georgia_—_Georgian_vineyards.jpg",
+    "w": 900,
+    "h": 584,
+    "lic": "CC BY-SA 2.0",
+    "art": "Levan Gokadze (uploaded by Giorgi Balakhadze)",
+    "desc": "Kakheti, Georgia — Georgian vineyards"
    },
    {
-    "f": "Postna_sarma_(vegetarian_sarma,_Cuisine_of_Serbia).jpg",
-    "w": 5232,
-    "h": 3790,
+    "f": "Kakheti,_Georgia_—_Vines.jpg",
+    "w": 900,
+    "h": 576,
+    "lic": "CC BY-SA 2.0",
+    "art": "Levan Gokadze (uploaded by Giorgi Balakhadze)",
+    "desc": "Kakheti, Georgia — Vines"
+   },
+   {
+    "f": "Kakheti_(10065023153).jpg",
+    "w": 900,
+    "h": 584,
+    "lic": "CC BY-SA 2.0",
+    "art": "Levan Gokadze from Tbilisi, Georgia",
+    "desc": "Kakheti"
+   },
+   {
+    "f": "Kakheti_(10064888364).jpg",
+    "w": 900,
+    "h": 573,
+    "lic": "CC BY-SA 2.0",
+    "art": "Levan Gokadze from Tbilisi, Georgia",
+    "desc": "Kakheti"
+   },
+   {
+    "f": "Rtveli--Vintage_in_Kakheti.jpg",
+    "w": 2576,
+    "h": 1932,
+    "lic": "CC BY 2.0",
+    "art": "rugbyxm",
+    "desc": "Vineyard in Kakheti"
+   },
+   {
+    "f": "Rainbow_in_Kakheti.jpg",
+    "w": 4833,
+    "h": 3222,
     "lic": "CC BY-SA 4.0",
-    "art": "Petar Milošević",
-    "desc": "vegetarian sarma, Cuisine of Serbia; filling made of walnut and rice, flavours onions, garlic (among others - see Serbian description)"
+    "art": "Vladimir Pankratov",
+    "desc": "Радуга в Алазанской долине на фоне виноградников в районе Сигнахи"
    },
    {
-    "f": "Grapes_and_Vine-leaves_MET_DP827631.jpg",
-    "w": 2591,
-    "h": 3681,
-    "lic": "CC0",
-    "art": "{{Creator:Alfred Henry Forrester [Alfred Crowquill]}}",
-    "desc": "Drawing ; Ornament and Architecture; Drawings"
+    "f": "Vendanges_en_Kakhetie_(A).jpg",
+    "w": 738,
+    "h": 565,
+    "lic": "Public domain",
+    "art": "Grigory Gagarin",
+    "desc": "Georgie. Vendanges en Kakhetie."
    },
    {
-    "f": "White_grapes_on_the_vine_in_Schenna_-_2026-09-16_-_DSC09886.jpg",
-    "w": 8585,
-    "h": 6030,
+    "f": "Vendanges_en_Kakhetie.jpg",
+    "w": 760,
+    "h": 627,
+    "lic": "Public domain",
+    "art": "Grigory Gagarin",
+    "desc": "Georgie. Vendanges en Kakhetie."
+   },
+   {
+    "f": "Vendanges_en_Kakhetie_(B).jpg",
+    "w": 2008,
+    "h": 1556,
+    "lic": "Public domain",
+    "art": "Grigory Gagarin",
+    "desc": "Georgie. Vendanges en Kakhetie."
+   },
+   {
+    "f": "Chateau_Zegaani_Vineyards.jpg",
+    "w": 5760,
+    "h": 3534,
+    "lic": "CC BY-SA 2.0",
+    "art": "Chateau Zegaani",
+    "desc": "Chateau Zegaani Vineyards in Akhasheni, Gurjaani,Kakheti"
+   }
+  ]
+ },
+ "churchkhela-3": {
+  "q": "Tbilisi market churchkhela",
+  "c": [
+   {
+    "f": "Traditional_Georgian_sweets_-_Churchkhela_and_Tklapi.jpg",
+    "w": 744,
+    "h": 905,
     "lic": "CC BY-SA 4.0",
-    "art": "NorbertNagel",
-    "desc": "White grapes and green vine leaves on a hillside in Schenna. Wooded mountain slopes and scattered houses are visible in the blurred background."
+    "art": "Ekkatterrinna",
+    "desc": "Traditional Georgian sweets at the old market in Tbilisi"
    },
    {
-    "f": "Vitis_amurensis_(Amur_grape),_fruiting_vine_with_grapes_and_leaves_(SaatPilot).jpg",
+    "f": "Street_market_with_Georgian_sweets.jpg",
+    "w": 1905,
+    "h": 1680,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ekkatterrinna",
+    "desc": "Street market with Georgian sweets in old part of Tbilisi"
+   },
+   {
+    "f": "Tradiční_gruzínské_stánky_s_ovocem_-_panoramio.jpg",
     "w": 3000,
     "h": 2000,
-    "lic": "CC BY 4.0",
-    "art": "Steffen Bauer SaatPilot",
-    "desc": "Vitis amurensis, the Amur grape (German: Amur-Rebe), is a hardy, deciduous climbing vine of the grape family (Vitaceae), native to the Amur region of north-east"
-   },
-   {
-    "f": "Grape_leaves_Sarma_I.JPG",
-    "w": 3072,
-    "h": 2304,
     "lic": "CC BY-SA 3.0",
-    "art": "Dianakc",
-    "desc": "Grape leaves Sarma"
-   },
-   {
-    "f": "Grape_leaves_Sarma_II.JPG",
-    "w": 3072,
-    "h": 2304,
-    "lic": "CC BY-SA 3.0",
-    "art": "Dianakc",
-    "desc": "Grape leaves Sarma"
-   },
-   {
-    "f": "Grape_leaves_sold_in_jars.png",
-    "w": 973,
-    "h": 827,
-    "lic": "CC BY-SA 4.0",
-    "art": "Pete unseth",
-    "desc": "Grape leaves have been preserved brine, then packaged in jars."
-   },
-   {
-    "f": "Stuffed_grape_leaves.jpg",
-    "w": 1000,
-    "h": 750,
-    "lic": "Public domain",
-    "art": "Jon Sullivan",
-    "desc": "Image title: Stuffed grapes leaves Image from Public domain images website, http://www.public-domain-image.com/full-image/food-and-drink-public-domain-images-pi"
-   },
-   {
-    "f": "Liat_Portal_for_Foodie_Disorder_-_Stuffed_grape_leaves_(dolma)_from_San_Francisco_farmers_market.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "HaJunkiyada",
-    "desc": "High-quality photograph by Liat Portal showing stuffed grape leaves purchased at a San Francisco farmers' market and plated for serving. The image documents a t"
-   },
-   {
-    "f": "Pickled_grape_leaves.jpg",
-    "w": 2860,
-    "h": 3391,
-    "lic": "CC BY-SA 4.0",
-    "art": "Oksana Makarenko (UA-Lora)",
-    "desc": "Pickled grape leaves for making Crimean Tatar sarma"
-   },
-   {
-    "f": "New_grape_vine_(Vitis_vinifera)_leaves,_Ponte_de_Sor,_Portugal_(approx._GPS_location)_julesvernex2.jpg",
-    "w": 5290,
-    "h": 4104,
-    "lic": "CC BY-SA 4.0",
-    "art": "Jules Verne Times Two",
-    "desc": "New grape vine (Vitis vinifera) leaves, Ponte de Sor, Portugal (approx. GPS location)"
+    "art": "Martin Cígler",
+    "desc": "Tradiční gruzínské stánky s ovocem"
    }
   ]
  },
- "dolma-3": {
-  "q": "Baku old city",
-  "c": []
- },
- "dolma-4": {
-  "q": "Dolma Armenia",
+ "churchkhela-4": {
+  "q": "Georgian New Year table",
   "c": [
    {
-    "f": "Dolma_Festival_at_Musa_Ler_(6).jpg",
-    "w": 3529,
-    "h": 1974,
-    "lic": "CC BY-SA 4.0",
-    "art": "Armineaghayan",
-    "desc": "Dolma Festival at Musa Ler"
+    "f": "Monophonic_Georgian_Chant_for_Vespers_–_title_and_contents_(Tiflis,_1907).jpg",
+    "w": 1726,
+    "h": 2633,
+    "lic": "Public domain",
+    "art": "Cover designer uncredited.",
+    "desc": "1,726 × 2,633 pixels. Georgian title and two-column table of contents of the 1907 Vespers collection. The central credit names the priest Filimon Karbelashvili "
    },
    {
-    "f": "Uduli_Dolma_Festival_(2).jpg",
-    "w": 3872,
-    "h": 2176,
-    "lic": "CC BY-SA 4.0",
-    "art": "Armineaghayan",
-    "desc": "Uduli Dolma Festival"
+    "f": "Lashkruli,_Georgian_military_song_(Kote_Potskhverashvili,_Kutaisi,_1918,_original_library_cover).jpg",
+    "w": 1976,
+    "h": 2713,
+    "lic": "Public domain",
+    "art": "The cover credits Kote Potskhverashvili (died 1959) with the words and music of ",
+    "desc": "1,976 × 2,713 pixels. Original library JPEG of the front cover of Lashkruli (ლაშქრული), a Georgian military song credited to Kote Potskhverashvili, published in"
    },
    {
-    "f": "Uduli_Dolma_Festival_(3).jpg",
-    "w": 3065,
-    "h": 1836,
-    "lic": "CC BY-SA 4.0",
-    "art": "Armineaghayan",
-    "desc": "Uduli Dolma Festival"
+    "f": "Collection_of_Georgian_Folk_Songs_by_Zakaria_Paliashvili_–_phonograph_collection_title_page_(Tiflis,_1909).jpg",
+    "w": 1891,
+    "h": 2686,
+    "lic": "Public domain",
+    "art": "Cover designer uncredited.",
+    "desc": "1,891 × 2,686 pixels. Bilingual title for the Georgian Philharmonic Society’s publication no. 5, naming Imeretian, Gurian, Rachan, Svan and Kartli-Kakhetian son"
    },
    {
-    "f": "Uduli_Dolma_Festival_(4).jpg",
-    "w": 2166,
-    "h": 3158,
-    "lic": "CC BY-SA 4.0",
-    "art": "Armineaghayan",
-    "desc": "Uduli Dolma Festival"
+    "f": "Georgian_Church_Chants_for_the_Liturgy_of_St_John_Chrysostom_–_bilingual_title_page_(Tiflis,_1909).jpg",
+    "w": 1672,
+    "h": 2387,
+    "lic": "Public domain",
+    "art": "Cover designer uncredited.",
+    "desc": "Georgian and Russian typographic title page of the Georgian Philharmonic Society’s publication no. 3, naming Zakaria Paliashvili and the mixed-choir arrangement"
    },
    {
-    "f": "Uduli_Dolma_Festival_(1).jpg",
-    "w": 3872,
-    "h": 2176,
-    "lic": "CC BY-SA 4.0",
-    "art": "Armineaghayan",
-    "desc": "Uduli Dolma Festival"
+    "f": "Georgian_primer_of_musical_notation,_cover_with_instruments_and_grapevines_(Tiflis,_1890).jpg",
+    "w": 1551,
+    "h": 2285,
+    "lic": "Public domain",
+    "art": "The cover designer is unidentified. Archdeacon Ioseb Sharabidze (იოსებ შარაბიძე)",
+    "desc": "1,551 × 2,285 pixels. Illustrated cover of Ioseb Sharabidze’s primer. A lyre, frame drum, plucked string instruments, wind instruments, open and rolled scores, "
    },
    {
-    "f": "Armenian_Dolma_with_grape_leaves.jpg",
-    "w": 3897,
-    "h": 3897,
-    "lic": "CC BY-SA 4.0",
-    "art": "Beko",
-    "desc": "Armenian dolma: grape leaves stuffed with meat and rice!"
+    "f": "Two_Georgian_Romances_by_Zakaria_Paliashvili_–_series_cover_for_Akhal_aghnago_sulo_(Tiflis,_1904).jpg",
+    "w": 2236,
+    "h": 3018,
+    "lic": "Public domain",
+    "art": "Cover designer uncredited.",
+    "desc": "Georgian and Russian cover for the second printed title, a solo romance. It lists both songs in the series inside an ornamental frame. The surviving copy shows "
    },
    {
-    "f": "Sedrak_Mamulyan,_Dolma_festival.jpg",
-    "w": 1955,
-    "h": 2650,
-    "lic": "CC BY-SA 4.0",
-    "art": "Armineaghayan",
-    "desc": "Sedrak Mamulyan during Dolma festival at Musaler"
+    "f": "Georgian_folk_songs_for_Red_Army_soldiers_(Shalva_Taktakishvili,_Tiflis,_1927,_original_library_cover).jpg",
+    "w": 1666,
+    "h": 2420,
+    "lic": "Public domain",
+    "art": "Cover designer not credited. Shalva Taktakishvili (შალვა თაქთაქიშვილი, 1900–1965",
+    "desc": "1,666 × 2,420 pixels. Original cover JPEG for the National Library of Georgia's copy of Georgian folk songs for Red Army soldiers, issued under Shalva Taktakish"
    },
    {
-    "f": "Dolma_Festival,_Hnaberd_(4).jpg",
-    "w": 3872,
-    "h": 2176,
-    "lic": "CC BY-SA 4.0",
-    "art": "Armineaghayan",
-    "desc": "Dolma Festival in Hnaberd"
+    "f": "Georgian_Easter_Chants,_full_score_no._4_–_illustrated_cover_(Tiflis,_1904).jpg",
+    "w": 1835,
+    "h": 2541,
+    "lic": "Public domain",
+    "art": "Cover designer uncredited.",
+    "desc": "1,835 × 2,541 pixels. Red printed cover of full score no. 4 in Filimon Koridze’s chant series. The Georgian title identifies the Easter chants. The repeated eng"
    },
    {
-    "f": "Armenian_dish_dolma_2.jpg",
-    "w": 2732,
-    "h": 1832,
-    "lic": "CC BY-SA 3.0",
-    "art": "Rs4815",
-    "desc": "Armenian dish — Dolma (before cooking)"
+    "f": "Bilingual_price_list_of_the_Tiflis_Georgian_Philharmonic_Society,_five_publications_by_Zakaria_Paliashvili_(Tiflis,_1909).jpg",
+    "w": 1672,
+    "h": 2387,
+    "lic": "Public domain",
+    "art": "Tiflis Georgian Philharmonic Society, publisher. The catalogue names Zakaria Pal",
+    "desc": "1,672 × 2,387 pixels. The Tiflis Georgian Philharmonic Society advertises five numbered publications by Zakaria Paliashvili on the back cover of the third, a co"
    },
    {
-    "f": "Dolma_Festival,_Hnaberd_(2).jpg",
-    "w": 3872,
-    "h": 2176,
-    "lic": "CC BY-SA 4.0",
-    "art": "Armineaghayan",
-    "desc": "Dolma Festival in Hnaberd"
+    "f": "Georgian_and_Russian_catalogue_of_42_musical_works,_back_cover_of_Mestviruli_(Sakhelgami,_Tiflis,_1929).jpg",
+    "w": 2450,
+    "h": 3314,
+    "lic": "Public domain",
+    "art": "სახელგამი",
+    "desc": "2,450 × 3,314 pixels. The State Publishing House of Georgia printed a catalogue of 42 works by six composers on the back cover of Niko Sulkhanishvili’s Mestviru"
    },
    {
-    "f": "Dolma_Festival,_Hnaberd_(6).jpg",
-    "w": 3872,
-    "h": 2176,
-    "lic": "CC BY-SA 4.0",
-    "art": "Armineaghayan",
-    "desc": "Dolma Festival in Hnaberd"
+    "f": "Georgian_and_Russian_catalogue_of_43_musical_works,_back_cover_of_God,_God!_(Sakhelgami,_Tiflis,_1928).jpg",
+    "w": 2382,
+    "h": 3185,
+    "lic": "Public domain",
+    "art": "სახელგამი",
+    "desc": "2,382 × 3,185 pixels. The State Publishing House of Georgia printed this catalogue in green on the back cover of Niko Sulkhanishvili’s choral work God, God! Eac"
    },
    {
-    "f": "Dolma_Festival,_Hnaberd_(8).jpg",
-    "w": 3872,
-    "h": 2176,
-    "lic": "CC BY-SA 4.0",
-    "art": "Armineaghayan",
-    "desc": "Dolma Festival in Hnaberd"
+    "f": "Georgian_Chant_for_the_Departed,_full_score_no._3_–_illustrated_title_page_(Tiflis,_1899).jpg",
+    "w": 1923,
+    "h": 2647,
+    "lic": "Public domain",
+    "art": "Cover designer uncredited.",
+    "desc": "1,923 × 2,647 pixels. Decorated title page of full score no. 3 of Filimon Koridze’s Georgian chant series. The repeated engraving depicts a haloed woman standin"
    }
   ]
  }
