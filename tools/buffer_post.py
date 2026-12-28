@@ -183,6 +183,13 @@ def main():
         if fill > 0:
             pool = [d for d in D if log.get(d["id"]) == "skip" and d.get("x") and d.get("ad") != today]
             random.Random(today + "fill").shuffle(pool)
+            if len(pool) < fill:
+                # まだ出していない料理を使い切ったら、前回の投稿から28日以上たった料理を、古い順にもう一度出す
+                old = (now - datetime.timedelta(days=28)).strftime("%Y-%m-%d")
+                again = sorted([d for d in D if d.get("x") and d.get("ad") != today and d not in pool
+                                and str(log.get(d["id"], ""))[:2] == "20" and log[d["id"]] <= old],
+                               key=lambda d: (log[d["id"]], d["id"]))
+                pool = pool + again
             cand = cand + pool[:fill]
             if len(pool) < fill:
                 print("X用の書き出しがある過去の料理が足りず", fill - len(pool), "件埋められませんでした")
