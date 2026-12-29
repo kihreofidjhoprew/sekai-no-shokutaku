@@ -1,138 +1,371 @@
 {
- "hakatazoni2-0": {
-  "q": "博多雑煮",
+ "kyushu2-0": {
+  "q": "Shimabara Castle",
   "c": [
    {
-    "f": "Hakata_zoni.jpeg",
-    "w": 1800,
-    "h": 1400,
-    "lic": "Public domain",
-    "art": "FOMALHAUT",
-    "desc": "الزوني هو حساء ياباني يحتوي على كعكات الأرز المعروفة باسم موتشي، ويرتبط باحتفالات رأس السنة في اليابان، ويُقدَّم ضمن تقاليد الطعام الاحتفالي المعروفة باسم أوسيت"
-   }
-  ]
- },
- "hakatazoni2-1": {
-  "q": "雑煮 福岡",
-  "c": [
-   {
-    "f": "Katsuona.jpg",
-    "w": 3648,
-    "h": 2736,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kovayashi",
-    "desc": "かつお菜は、福岡県地方の特産品であるアブラナ科の野菜。特に正月の雑煮の具材として好まれる。"
-   }
-  ]
- },
- "hakatazoni2-2": {
-  "q": "かつお菜",
-  "c": []
- },
- "hakatazoni2-3": {
-  "q": "あご 焼き",
-  "c": []
- },
- "ebizoni2-0": {
-  "q": "えび雑煮",
-  "c": [
-   {
-    "f": "Satsuma_Ebi_Zoni.jpg",
-    "w": 1920,
-    "h": 1280,
-    "lic": "CC BY 4.0",
-    "art": "農林水産省",
-    "desc": "さつまえび雑煮"
-   }
-  ]
- },
- "ebizoni2-1": {
-  "q": "雑煮 鹿児島",
-  "c": []
- },
- "ebizoni2-2": {
-  "q": "Ozoni Kagoshima",
-  "c": []
- },
- "kubuirichi2-0": {
-  "q": "クーブイリチー",
-  "c": []
- },
- "kubuirichi2-1": {
-  "q": "昆布イリチー",
-  "c": []
- },
- "kubuirichi2-2": {
-  "q": "Kūbu irichī",
-  "c": []
- },
- "guzoni-0": {
-  "q": "具雑煮",
-  "c": []
- },
- "guzoni-1": {
-  "q": "島原 具雑煮",
-  "c": [
-   {
-    "f": "140321_Guzouni_of_Himematsuya_Shimabara_Nagasaki_pref_Japan01s10.jpg",
-    "w": 4500,
-    "h": 3000,
+    "f": "140321_Shimabara_Castle_Shimabara_Nagasaki_pref_Japan01bs5.jpg",
+    "w": 6000,
+    "h": 4000,
     "lic": "CC BY 2.5",
     "art": "663highland",
-    "desc": "Guzouni at Restaurant Himematsuya in Shimabara, Nagasaki prefecture, Japan."
+    "desc": "Shimabara Castle in Shimabara, Nagasaki prefecture, Japan."
    },
    {
-    "f": "Kita_20211226-29.jpg",
-    "w": 5472,
-    "h": 3648,
+    "f": "Shimabara_Castle,_September_2025.jpg",
+    "w": 3515,
+    "h": 5273,
+    "lic": "CC BY 4.0",
+    "art": "Uraniwa",
+    "desc": "島原城復興天守"
+   },
+   {
+    "f": "Shimabara_Castle_Tower_20090906.jpg",
+    "w": 1280,
+    "h": 850,
+    "lic": "CC BY-SA 3.0",
+    "art": "Heartoftheworld",
+    "desc": "島原城天守"
+   },
+   {
+    "f": "Shimabara_castle_02_r_2004.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 3.0",
+    "art": "Image taken by Chris 73 in December 2004",
+    "desc": "Shimabara castle. The lines hanging from the roof are the new year decoration (illumination)."
+   },
+   {
+    "f": "Shimabara_Bay_from_Shimabara_Castle_2.jpg",
+    "w": 4017,
+    "h": 3013,
     "lic": "CC BY-SA 4.0",
-    "art": "円周率３パーセント",
-    "desc": "名古屋市北区"
+    "art": "そらみみ",
+    "desc": "島原城本丸より望む島原湾"
    },
    {
-    "f": "Guzoni_of_Himematsuya_Restaurant.jpg",
+    "f": "Shimabara_Castle_from_east_side.jpg",
+    "w": 3976,
+    "h": 2982,
+    "lic": "CC BY-SA 4.0",
+    "art": "そらみみ",
+    "desc": "七万石坂より望む島原城"
+   },
+   {
+    "f": "View_from_Tenshu_of_Shimabara_Castle_(north).jpg",
+    "w": 4026,
+    "h": 3020,
+    "lic": "CC BY-SA 4.0",
+    "art": "そらみみ",
+    "desc": "島原城の天守閣より望む二の丸方面"
+   },
+   {
+    "f": "140321_Shimabara_Castle_Shimabara_Nagasaki_pref_Japan12s3.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY 2.5",
+    "art": "663highland",
+    "desc": "Shimabara Culture Hall on Shimabara Castle in Shimabara, Nagasaki prefecture, Japan."
+   },
+   {
+    "f": "Tenshu_and_Southeast_Turret_of_Shimabara_Castle_2.jpg",
     "w": 4032,
     "h": 3024,
     "lic": "CC BY-SA 4.0",
     "art": "そらみみ",
-    "desc": "姫松屋の具雑煮"
+    "desc": "島原城の天守閣と巽の櫓"
    },
    {
-    "f": "Guzoni.jpg",
-    "w": 1555,
-    "h": 1166,
-    "lic": "CC BY-SA 3.0",
-    "art": "Bakkai",
-    "desc": "具雑煮 長崎県諫早市内にて"
+    "f": "140321_Shimabara_Castle_Shimabara_Nagasaki_pref_Japan13s3.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY 2.5",
+    "art": "663highland",
+    "desc": "Shimabara Culture Hall on Shimabara Castle in Shimabara, Nagasaki prefecture, Japan."
    },
    {
-    "f": "Himematsuya_Guzouni.jpg",
-    "w": 3245,
-    "h": 1645,
-    "lic": "Public domain",
-    "art": "カイロス",
-    "desc": "姫松屋の具雑煮"
+    "f": "140321_Shimabara_Castle_Shimabara_Nagasaki_pref_Japan05s3.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY 2.5",
+    "art": "663highland",
+    "desc": "Shimabara Culture Hall on Shimabara Castle in Shimabara, Nagasaki prefecture, Japan."
    },
    {
-    "f": "Kita_20211215--05.jpg",
-    "w": 5472,
-    "h": 3648,
+    "f": "Moat_of_Shimabara_Castle_4.jpg",
+    "w": 4032,
+    "h": 3024,
     "lic": "CC BY-SA 4.0",
-    "art": "円周率３パーセント",
-    "desc": "具雑煮鍋定食 790円（街かど屋平安通店、名古屋市北区）"
-   },
-   {
-    "f": "Kita_20211215--07.jpg",
-    "w": 5472,
-    "h": 3648,
-    "lic": "CC BY-SA 4.0",
-    "art": "円周率３パーセント",
-    "desc": "名古屋市北区"
+    "art": "そらみみ",
+    "desc": "島原城の水堀"
    }
   ]
  },
- "guzoni-2": {
-  "q": "Guzoni Shimabara",
-  "c": []
+ "kyushu2-1": {
+  "q": "Hara Castle ruins",
+  "c": [
+   {
+    "f": "Holy_cross_of_Hara_Castle.jpg",
+    "w": 1944,
+    "h": 2592,
+    "lic": "CC BY-SA 4.0",
+    "art": "STA3816",
+    "desc": "Holy cross of the Hara Castle ruins, Minamishimabara, Nagasaki, Japan"
+   },
+   {
+    "f": "Japan_National_Route_251_near_Hara_castle_ruins.JPG",
+    "w": 4608,
+    "h": 3456,
+    "lic": "CC BY-SA 4.0",
+    "art": "Twilight2640",
+    "desc": "国道251号（長崎県南島原市、原城前バス停付近）"
+   }
+  ]
+ },
+ "kyushu2-2": {
+  "q": "Sengan-en Kagoshima",
+  "c": [
+   {
+    "f": "Neko_Shrine_Sengan-en_(Yoshino-chō,_Kagoshima)_VLux5_hdsr_03.jpg",
+    "w": 4864,
+    "h": 3648,
+    "lic": "CC BY 4.0",
+    "art": "Hyppolyte de Saint-Rambert",
+    "desc": "sanctuaire des chats au jardin Sengan-en de kagoshima"
+   },
+   {
+    "f": "Sengan-en_bogakuro_pavillon_(Yoshino-chō,_Kagoshima)_VLux5_hdsr_03.jpg",
+    "w": 4864,
+    "h": 3648,
+    "lic": "CC BY 4.0",
+    "art": "Hyppolyte de Saint-Rambert",
+    "desc": "jardin Sengan-en bogakuro pavillon (Yoshino-chō, Kagoshima)"
+   },
+   {
+    "f": "Sakon_taro_Sengan-en_(Yoshino-chō,_Kagoshima)_VLux5_hdsr_02.jpg",
+    "w": 3648,
+    "h": 4864,
+    "lic": "CC BY 4.0",
+    "art": "Hyppolyte de Saint-Rambert",
+    "desc": "Sakon taro Sengan-en (Yoshino-chō, Kagoshima)"
+   },
+   {
+    "f": "Neko_Shrine_Sengan-en_(Yoshino-chō,_Kagoshima)_VLux5_hdsr_13.jpg",
+    "w": 4864,
+    "h": 3648,
+    "lic": "CC BY 4.0",
+    "art": "Hyppolyte de Saint-Rambert",
+    "desc": "sanctuaire des chats au jardin Sengan-en de kagoshima"
+   },
+   {
+    "f": "Neko_Shrine_Sengan-en_(Yoshino-chō,_Kagoshima)_VLux5_hdsr_02.jpg",
+    "w": 4864,
+    "h": 3648,
+    "lic": "CC BY 4.0",
+    "art": "Hyppolyte de Saint-Rambert",
+    "desc": "sanctuaire des chats au jardin Sengan-en de kagoshima"
+   },
+   {
+    "f": "Sengan-en_ginkgo_biloba_(Yoshino-chō,_Kagoshima)_VLux5.jpg",
+    "w": 4864,
+    "h": 3648,
+    "lic": "CC BY 4.0",
+    "art": "Hyppolyte de Saint-Rambert",
+    "desc": "Sengan-en ginkgo biloba (Yoshino-chō, Kagoshima)"
+   },
+   {
+    "f": "Sakon_taro_Sengan-en_(Yoshino-chō,_Kagoshima)_VLux5_hdsr_03.jpg",
+    "w": 4864,
+    "h": 3648,
+    "lic": "CC BY 4.0",
+    "art": "Hyppolyte de Saint-Rambert",
+    "desc": "Sakon taro Sengan-en (Yoshino-chō, Kagoshima)"
+   },
+   {
+    "f": "Neko_Shrine_Sengan-en_(Yoshino-chō,_Kagoshima)_VLux5_hdsr_06.jpg",
+    "w": 3648,
+    "h": 4864,
+    "lic": "CC BY 4.0",
+    "art": "Hyppolyte de Saint-Rambert",
+    "desc": "sanctuaire des chats au jardin Sengan-en de kagoshima"
+   },
+   {
+    "f": "Neko_Shrine_Sengan-en_(Yoshino-chō,_Kagoshima)_VLux5_hdsr_12.jpg",
+    "w": 4864,
+    "h": 3648,
+    "lic": "CC BY 4.0",
+    "art": "Hyppolyte de Saint-Rambert",
+    "desc": "sanctuaire des chats au jardin Sengan-en de kagoshima"
+   },
+   {
+    "f": "Neko_Shrine_Sengan-en_(Yoshino-chō,_Kagoshima)_VLux5_hdsr_08.jpg",
+    "w": 4864,
+    "h": 3648,
+    "lic": "CC BY 4.0",
+    "art": "Hyppolyte de Saint-Rambert",
+    "desc": "sanctuaire des chats au jardin Sengan-en de kagoshima"
+   },
+   {
+    "f": "Sengan-en_bogakuro_pavillon_(Yoshino-chō,_Kagoshima)_VLux5_hdsr_01.jpg",
+    "w": 4864,
+    "h": 3648,
+    "lic": "CC BY 4.0",
+    "art": "Hyppolyte de Saint-Rambert",
+    "desc": "jardin Sengan-en bogakuro pavillon (Yoshino-chō, Kagoshima)"
+   },
+   {
+    "f": "Hydroelectric_dam_ruins_Sengan-en_(Yoshino-chō,_Kagoshima)_VLux5_hdsr_03.jpg",
+    "w": 3470,
+    "h": 4627,
+    "lic": "CC BY 4.0",
+    "art": "Hyppolyte de Saint-Rambert",
+    "desc": "Hydroelectric dam ruins Sengan-en (Yoshino-chō, Kagoshima)"
+   }
+  ]
+ },
+ "kyushu2-3": {
+  "q": "Kagoshima New Year",
+  "c": [
+   {
+    "f": "Ibusukijinja_(Ibusuki,_Kagoshima)_VLux5_hdsr_om02.jpg",
+    "w": 4864,
+    "h": 3648,
+    "lic": "CC BY 4.0",
+    "art": "Hyppolyte de Saint-Rambert",
+    "desc": "Wooden pyre with items prepared for ritual burning (otakiage) at Ibusuki Shrine (Ibusuki-jinja) in Ibusuki, Kagoshima Prefecture, Japan, on New Year's Eve. Shid"
+   },
+   {
+    "f": "Flour_park_Kagoshima_on_22th_Jan._2023.jpg",
+    "w": 4160,
+    "h": 1970,
+    "lic": "CC BY-SA 4.0",
+    "art": "Bio06940",
+    "desc": "2023年の干支である「うさぎ」を描いた花壇と開聞岳"
+   },
+   {
+    "f": "NDL-DC_1112066_0017_0011crd-Dai1Kojo.jpg",
+    "w": 1297,
+    "h": 840,
+    "lic": "Public domain",
+    "art": "",
+    "desc": "The building of Kagoshima Prefectural First Girls' High School, completed in 1935 and now the main building and auditorium of Kagoshima-Chūō High School. During"
+   },
+   {
+    "f": "Women_training_battle_by_bambu_runcings_-_Shibushi,_Kagoshima_prefecture_-_March_1945_-_Kikuchi_Shunkichi.png",
+    "w": 7861,
+    "h": 5295,
+    "lic": "Public domain",
+    "art": "Kikuchi Shunkichi",
+    "desc": "竹槍訓練"
+   },
+   {
+    "f": "Kanasugi_Tomotoshi_-_Tsuba_with_New_Year's_Decorations_-_Walters_51360.jpg",
+    "w": 1657,
+    "h": 1800,
+    "lic": "Public domain",
+    "art": "Kanasugi Tomotoshi",
+    "desc": "The objects on the tsuba are part of the decoration and celebration of New Years. On the right, three rice cakes are stacked on a stand with a branch of floweri"
+   }
+  ]
+ },
+ "kyushu2-4": {
+  "q": "Hakata Dontaku",
+  "c": [
+   {
+    "f": "Hakata_Dontaku_78338697_org.jpg",
+    "w": 2304,
+    "h": 1536,
+    "lic": "CC BY-SA 2.1 jp",
+    "art": "フェレス",
+    "desc": "Hakata Dontaku Festival Parade 2011-05-04"
+   },
+   {
+    "f": "Hakata_Riverain_Mall_and_Hakata_Dontaku_Festival.jpg",
+    "w": 3970,
+    "h": 2977,
+    "lic": "CC BY-SA 4.0",
+    "art": "そらみみ",
+    "desc": "博多どんたくと博多リバレイン"
+   },
+   {
+    "f": "Hakataza_Theater_and_Hakata_Dontaku_Festival.jpg",
+    "w": 2983,
+    "h": 3978,
+    "lic": "CC BY-SA 4.0",
+    "art": "そらみみ",
+    "desc": "博多どんたくと博多座"
+   },
+   {
+    "f": "Hakata_Dontaku_78339681_org.jpg",
+    "w": 2304,
+    "h": 1536,
+    "lic": "CC BY-SA 2.1 jp",
+    "art": "フェレス",
+    "desc": "Hakata Dontaku Festival Parade 2011-05-04"
+   },
+   {
+    "f": "Hakata_Dontaku_78339924_org.jpg",
+    "w": 2304,
+    "h": 1536,
+    "lic": "CC BY-SA 2.1 jp",
+    "art": "フェレス",
+    "desc": "Hakata Dontaku Festival Parade 2011-05-04"
+   },
+   {
+    "f": "Hakata_Dontaku_78341325_org.jpg",
+    "w": 2304,
+    "h": 1536,
+    "lic": "CC BY-SA 2.1 jp",
+    "art": "フェレス",
+    "desc": "Hakata Dontaku Festival Parade 2011-05-04"
+   },
+   {
+    "f": "Hakata_Dontaku_78334699_org.jpg",
+    "w": 2304,
+    "h": 1536,
+    "lic": "CC BY-SA 2.1 jp",
+    "art": "フェレス",
+    "desc": "Hakata Dontaku Festival Parade 2011-05-03"
+   },
+   {
+    "f": "Hakata_Dontaku_78341177_org.jpg",
+    "w": 2304,
+    "h": 1536,
+    "lic": "CC BY-SA 2.1 jp",
+    "art": "フェレス",
+    "desc": "Hakata Dontaku Festival Parade 2011-05-04"
+   },
+   {
+    "f": "Hakata_Dontaku_78340327_org.jpg",
+    "w": 2304,
+    "h": 1536,
+    "lic": "CC BY-SA 2.1 jp",
+    "art": "フェレス",
+    "desc": "Hakata Dontaku Festival Parade 2011-05-04"
+   },
+   {
+    "f": "Hakata_Dontaku_78335417_org.jpg",
+    "w": 2304,
+    "h": 1536,
+    "lic": "CC BY-SA 2.1 jp",
+    "art": "フェレス",
+    "desc": "Hakata Dontaku Festival Parade 2011-05-03"
+   },
+   {
+    "f": "Hakata_Dontaku_78338935_org.jpg",
+    "w": 2304,
+    "h": 1536,
+    "lic": "CC BY-SA 2.1 jp",
+    "art": "フェレス",
+    "desc": "Hakata Dontaku Festival Parade 2011-05-04"
+   },
+   {
+    "f": "Hakata_Dontaku_78335881_org.jpg",
+    "w": 2304,
+    "h": 1536,
+    "lic": "CC BY-SA 2.1 jp",
+    "art": "フェレス",
+    "desc": "Hakata Dontaku Festival Parade 2011-05-03"
+   }
+  ]
  }
 }
