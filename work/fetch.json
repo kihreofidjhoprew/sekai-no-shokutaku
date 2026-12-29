@@ -1,146 +1,110 @@
 [
  {
-  "out": "img/nakamijiru.jpg",
-  "f": "Nakami-jiru.jpg",
-  "lic": "CC BY-SA 3.0",
-  "art": "self"
- },
- {
-  "out": "img/hist/nakamijiru.jpg",
-  "f": "Naha_Shuri_Castle16s5s3200.jpg",
-  "lic": "CC BY 2.5",
-  "art": "663highland"
- },
- {
-  "out": "img/inl/nakamijiru-1.jpg",
-  "f": "我部祖河食堂_中味そば.jpg",
+  "out": "img/roscadereyes.jpg",
+  "f": "Rosca_de_Reyes,_casera,_México_01.jpg",
   "lic": "CC BY-SA 4.0",
-  "art": "CatseyeTaku"
+  "art": "Petrvs III"
  },
  {
-  "out": "img/inl/nakamijiru-2.jpg",
-  "f": "Rafti,_Okinawan_stewed_pork_belly_by_ayustety_in_Tokyo.jpg",
+  "out": "img/hist/roscadereyes.jpg",
+  "f": "REYES_MAGOS_EN_MEXICO.jpg",
+  "lic": "CC BY 2.5",
+  "art": "No machine-readable author provided. JEDIKNIGHT1970 assumed (based on copyright claims)."
+ },
+ {
+  "out": "img/inl/roscadereyes-1.jpg",
+  "f": "Rosca_de_Reyes,_casera,_México_04.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Petrvs III"
+ },
+ {
+  "out": "img/inl/roscadereyes-2.jpg",
+  "f": "Rosca_de_Reyes,_casera,_México_03.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Petrvs III"
+ },
+ {
+  "out": "img/inl/roscadereyes-3.jpg",
+  "f": "ReyesMagos01.JPG",
+  "lic": "CC BY-SA 3.0",
+  "art": "Thelmadatter"
+ },
+ {
+  "out": "img/inl/roscadereyes-4.jpg",
+  "f": "Día_de_la_Candelaria.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Angypeim"
+ },
+ {
+  "out": "img/cesnica.jpg",
+  "f": "Christmas-Serbian_Ortodox_Česnica.jpg",
+  "lic": "CC BY 4.0",
+  "art": "Laslovarga"
+ },
+ {
+  "out": "img/hist/cesnica.jpg",
+  "f": "Badnjak_saleswoman.jpg",
+  "lic": "CC BY-SA 3.0",
+  "art": "Nikola Smolenski"
+ },
+ {
+  "out": "img/inl/cesnica-1.jpg",
+  "f": "Božićna_česnica.jpg",
+  "lic": "CC BY 2.0",
+  "art": "Ivana Sokolović"
+ },
+ {
+  "out": "img/inl/cesnica-2.jpg",
+  "f": "NovcicUCesnici.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "Nikolastaverna"
+ },
+ {
+  "out": "img/inl/cesnica-3.jpg",
+  "f": "RNK_4320_Badnjak_Jablanica.jpg",
+  "lic": "CC BY-SA 3.0 rs",
+  "art": "Original uploader was Ranko at sr.wikipedia"
+ },
+ {
+  "out": "img/inl/cesnica-4.jpg",
+  "f": "Božićna_Česnica_u_severnoj_Srbiji.jpg",
+  "lic": "CC BY-SA 4.0",
+  "art": "VojinDaut"
+ },
+ {
+  "out": "img/dorowat.jpg",
+  "f": "Ethiopian_wat.jpg",
   "lic": "CC BY-SA 2.0",
-  "art": "ayustety from Tokyo"
+  "art": "stu_spivack"
  },
  {
-  "out": "img/inl/nakamijiru-3.jpg",
-  "f": "Pork_stall_Makishi_First_Public_Market_02.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "KQuhen"
- },
- {
-  "out": "img/inl/nakamijiru-4.jpg",
-  "f": "Okinawa_Lunar_New_Year_at_Itoman_Port_2020_01.JPG",
-  "lic": "CC BY-SA 4.0",
-  "art": "Kugel~commonswiki"
- },
- {
-  "out": "img/hakatazoni.jpg",
-  "f": "Hakata_zoni.jpeg",
-  "lic": "Public domain",
-  "art": "FOMALHAUT"
- },
- {
-  "out": "img/hist/hakatazoni.jpg",
-  "f": "Kushida_Shrine_the_Hakata_Wall_and_the_inner_sanctuary_1-41_Kami-kawabatamachi_Hakata-ku_Fukuoka_20231120.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Hirho"
- },
- {
-  "out": "img/inl/hakatazoni-1.jpg",
-  "f": "Katsuona.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Kovayashi"
- },
- {
-  "out": "img/inl/hakatazoni-2.jpg",
-  "f": "氷見ブリ（寒ブリではない）20240210-P1038532.jpg",
-  "lic": "CC BY 4.0",
-  "art": "くろふね"
- },
- {
-  "out": "img/inl/hakatazoni-3.jpg",
-  "f": "Hiroshige_A_Shoal_of_Fishes_Fugu_Yellowtail.jpg",
-  "lic": "Public domain",
-  "art": "Utagawa Hiroshige"
- },
- {
-  "out": "img/inl/hakatazoni-4.jpg",
-  "f": "Kushida_Shrine_the_mikoshiyadori_1-41_Kami-kawabatamachi_Hakata-ku_Fukuoka_20231207.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Hirho"
- },
- {
-  "out": "img/ebizoni.jpg",
-  "f": "Satsuma_Ebi_Zoni.jpg",
-  "lic": "CC BY 4.0",
-  "art": "農林水産省"
- },
- {
-  "out": "img/hist/ebizoni.jpg",
-  "f": "Neko_Shrine_Sengan-en_(Yoshino-chō,_Kagoshima)_VLux5_hdsr_13.jpg",
-  "lic": "CC BY 4.0",
-  "art": "Hyppolyte de Saint-Rambert"
- },
- {
-  "out": "img/inl/ebizoni-1.jpg",
-  "f": "GD_廣東_Guangdong_潮州_Chaoshan_汕頭_Shantou_澄海區_Chenghai_District_食品_food_product_白對蝦乾_dried_shrimp_prawn_September_2025_R12S_02.jpg",
-  "lic": "CC0",
-  "art": "GPAMWKM Woodsz ABA"
- },
- {
-  "out": "img/inl/ebizoni-2.jpg",
-  "f": "Dried_prawn,_from_Kerala.jpg",
+  "out": "img/hist/dorowat.jpg",
+  "f": "Bete_Giyorgis_01.jpg",
   "lic": "CC BY-SA 3.0",
-  "art": "Kevinsooryan"
+  "art": "Bernard Gagnon"
  },
  {
-  "out": "img/inl/ebizoni-3.jpg",
-  "f": "Flour_park_Kagoshima_on_22th_Jan._2023.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Bio06940"
+  "out": "img/inl/dorowat-1.jpg",
+  "f": "Injera_and_doro_wat.jpg",
+  "lic": "CC BY-SA 2.0",
+  "art": "Edsel Little"
  },
  {
-  "out": "img/inl/ebizoni-4.jpg",
-  "f": "Ibusukijinja_(Ibusuki,_Kagoshima)_VLux5_hdsr_om02.jpg",
+  "out": "img/inl/dorowat-2.jpg",
+  "f": "Injera_is_served_without_meat_on_fasting_days,_Ethiopia.jpg",
   "lic": "CC BY 4.0",
-  "art": "Hyppolyte de Saint-Rambert"
+  "art": "Dr. Ondřej Havelka (cestovatel)"
  },
  {
-  "out": "img/guzoni.jpg",
-  "f": "140321_Guzouni_of_Himematsuya_Shimabara_Nagasaki_pref_Japan01s10.jpg",
-  "lic": "CC BY 2.5",
-  "art": "663highland"
+  "out": "img/inl/dorowat-3.jpg",
+  "f": "A_formal_serving_of_wat_atop_injera_in_Brussels,_Belgium.jpg",
+  "lic": "CC BY-SA 2.0",
+  "art": "Miguel Discart"
  },
  {
-  "out": "img/hist/guzoni.jpg",
-  "f": "140321_Shimabara_Castle_Shimabara_Nagasaki_pref_Japan01bs5.jpg",
-  "lic": "CC BY 2.5",
-  "art": "663highland"
- },
- {
-  "out": "img/inl/guzoni-1.jpg",
-  "f": "Guzoni_of_Himematsuya_Restaurant.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "そらみみ"
- },
- {
-  "out": "img/inl/guzoni-2.jpg",
-  "f": "Holy_cross_of_Hara_Castle.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "STA3816"
- },
- {
-  "out": "img/inl/guzoni-3.jpg",
-  "f": "Shimabara_Castle_Tower_20090906.jpg",
-  "lic": "CC BY-SA 3.0",
-  "art": "Heartoftheworld"
- },
- {
-  "out": "img/inl/guzoni-4.jpg",
-  "f": "Guzoni.jpg",
-  "lic": "CC BY-SA 3.0",
-  "art": "Bakkai"
+  "out": "img/inl/dorowat-4.jpg",
+  "f": "Worshippers_outside_Bet_Giyorgis_Rock-Hewn_Church_-_Lalibela_-_Ethiopia_(8730945269).jpg",
+  "lic": "CC BY-SA 2.0",
+  "art": "Adam Jones from Kelowna, BC, Canada"
  }
 ]
