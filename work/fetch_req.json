@@ -1,168 +1,126 @@
 [
  {
-  "f": "Nakami-jiru.jpg",
-  "out": "img/nakamijiru.jpg",
+  "f": "Rosca_de_Reyes,_casera,_México_01.jpg",
+  "out": "img/roscadereyes.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Naha_Shuri_Castle16s5s3200.jpg",
-  "out": "img/hist/nakamijiru.jpg",
+  "f": "REYES_MAGOS_EN_MEXICO.jpg",
+  "out": "img/hist/roscadereyes.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "我部祖河食堂_中味そば.jpg",
-  "out": "img/inl/nakamijiru-1.jpg",
+  "f": "Rosca_de_Reyes,_casera,_México_04.jpg",
+  "out": "img/inl/roscadereyes-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Rafti,_Okinawan_stewed_pork_belly_by_ayustety_in_Tokyo.jpg",
-  "out": "img/inl/nakamijiru-2.jpg",
+  "f": "Rosca_de_Reyes,_casera,_México_03.jpg",
+  "out": "img/inl/roscadereyes-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.35
+ },
+ {
+  "f": "ReyesMagos01.JPG",
+  "out": "img/inl/roscadereyes-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Pork_stall_Makishi_First_Public_Market_02.jpg",
-  "out": "img/inl/nakamijiru-3.jpg",
+  "f": "Día_de_la_Candelaria.jpg",
+  "out": "img/inl/roscadereyes-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Okinawa_Lunar_New_Year_at_Itoman_Port_2020_01.JPG",
-  "out": "img/inl/nakamijiru-4.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Hakata_zoni.jpeg",
-  "out": "img/hakatazoni.jpg",
+  "f": "Christmas-Serbian_Ortodox_Česnica.jpg",
+  "out": "img/cesnica.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Kushida_Shrine_the_Hakata_Wall_and_the_inner_sanctuary_1-41_Kami-kawabatamachi_Hakata-ku_Fukuoka_20231120.jpg",
-  "out": "img/hist/hakatazoni.jpg",
+  "f": "Badnjak_saleswoman.jpg",
+  "out": "img/hist/cesnica.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Katsuona.jpg",
-  "out": "img/inl/hakatazoni-1.jpg",
+  "f": "Božićna_česnica.jpg",
+  "out": "img/inl/cesnica-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "氷見ブリ（寒ブリではない）20240210-P1038532.jpg",
-  "out": "img/inl/hakatazoni-2.jpg",
+  "f": "NovcicUCesnici.jpg",
+  "out": "img/inl/cesnica-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Hiroshige_A_Shoal_of_Fishes_Fugu_Yellowtail.jpg",
-  "out": "img/inl/hakatazoni-3.jpg",
+  "f": "RNK_4320_Badnjak_Jablanica.jpg",
+  "out": "img/inl/cesnica-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Kushida_Shrine_the_mikoshiyadori_1-41_Kami-kawabatamachi_Hakata-ku_Fukuoka_20231207.jpg",
-  "out": "img/inl/hakatazoni-4.jpg",
+  "f": "Božićna_Česnica_u_severnoj_Srbiji.jpg",
+  "out": "img/inl/cesnica-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Satsuma_Ebi_Zoni.jpg",
-  "out": "img/ebizoni.jpg",
+  "f": "Ethiopian_wat.jpg",
+  "out": "img/dorowat.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Neko_Shrine_Sengan-en_(Yoshino-chō,_Kagoshima)_VLux5_hdsr_13.jpg",
-  "out": "img/hist/ebizoni.jpg",
+  "f": "Bete_Giyorgis_01.jpg",
+  "out": "img/hist/dorowat.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "GD_廣東_Guangdong_潮州_Chaoshan_汕頭_Shantou_澄海區_Chenghai_District_食品_food_product_白對蝦乾_dried_shrimp_prawn_September_2025_R12S_02.jpg",
-  "out": "img/inl/ebizoni-1.jpg",
+  "f": "Injera_and_doro_wat.jpg",
+  "out": "img/inl/dorowat-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Dried_prawn,_from_Kerala.jpg",
-  "out": "img/inl/ebizoni-2.jpg",
+  "f": "Injera_is_served_without_meat_on_fasting_days,_Ethiopia.jpg",
+  "out": "img/inl/dorowat-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Flour_park_Kagoshima_on_22th_Jan._2023.jpg",
-  "out": "img/inl/ebizoni-3.jpg",
+  "f": "A_formal_serving_of_wat_atop_injera_in_Brussels,_Belgium.jpg",
+  "out": "img/inl/dorowat-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Ibusukijinja_(Ibusuki,_Kagoshima)_VLux5_hdsr_om02.jpg",
-  "out": "img/inl/ebizoni-4.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "140321_Guzouni_of_Himematsuya_Shimabara_Nagasaki_pref_Japan01s10.jpg",
-  "out": "img/guzoni.jpg",
-  "mode": "square",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "140321_Shimabara_Castle_Shimabara_Nagasaki_pref_Japan01bs5.jpg",
-  "out": "img/hist/guzoni.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Guzoni_of_Himematsuya_Restaurant.jpg",
-  "out": "img/inl/guzoni-1.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Holy_cross_of_Hara_Castle.jpg",
-  "out": "img/inl/guzoni-2.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Shimabara_Castle_Tower_20090906.jpg",
-  "out": "img/inl/guzoni-3.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Guzoni.jpg",
-  "out": "img/inl/guzoni-4.jpg",
+  "f": "Worshippers_outside_Bet_Giyorgis_Rock-Hewn_Church_-_Lalibela_-_Ethiopia_(8730945269).jpg",
+  "out": "img/inl/dorowat-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
