@@ -1,126 +1,126 @@
 [
  {
-  "f": "Navajo_Fry_Bread.jpg",
-  "out": "img/frybread.jpg",
+  "f": "Ma_La_Tang_Malatang_Chinese_hot_soup_noodle_Shinjuku_Tokyo_麻辣烫.jpg",
+  "out": "img/malatang.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Window_Rock,_Navajo_Nation_Capitol,_Window_Rock,_Arizona.jpg",
-  "out": "img/hist/frybread.jpg",
+  "f": "Beijing,_China_(24358326348).jpg",
+  "out": "img/hist/malatang.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "An_Indian_Taco_with_its_beans_could_almost_be_considered_healthy_eating_if_not_for_the_delicious_fry_bread._(e65f8d8f-155d-451f-670c-b6518e600962).jpg",
-  "out": "img/inl/frybread-1.jpg",
+  "f": "Malatang_bowl.jpg",
+  "out": "img/inl/malatang-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "FORT_SUMNER_RUINS.jpg",
-  "out": "img/inl/frybread-2.jpg",
+  "f": "Malatang_in_Sanlitun,_Beijing.jpg",
+  "out": "img/inl/malatang-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Mutton_Stew_with_Blue_Corn_and_Dry_Bread.jpg",
-  "out": "img/inl/frybread-3.jpg",
+  "f": "Sichuan_pepper,_including_husks,_seeds_and_stems.jpg",
+  "out": "img/inl/malatang-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Indian_Fry_Bread_Chicken_Taco.jpg",
-  "out": "img/inl/frybread-4.jpg",
+  "f": "Malatang_ingredient_selection_counter_at_Xiaogu_Spicy_Hot_Pot_(20220216141919).jpg",
+  "out": "img/inl/malatang-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Spam_musubi_001.jpg",
-  "out": "img/spammusubi.jpg",
+  "f": "Zoni_001.jpg",
+  "out": "img/zoni.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Haleiwa,_Hawaii_(27852269065).jpg",
-  "out": "img/hist/spammusubi.jpg",
+  "f": "Japanese_zoni_and_osechi.jpg",
+  "out": "img/hist/zoni.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Spam_musubi_dllu.jpg",
-  "out": "img/inl/spammusubi-1.jpg",
+  "f": "Zoni_by_kazuh.jpg",
+  "out": "img/inl/zoni-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Hawaiian_plate_lunch_lau-lau,_Kalua_pork,_lomi-lomi_salmon,_rice,_noodles._(9667786041).jpg",
-  "out": "img/inl/spammusubi-2.jpg",
+  "f": "Mochi_pounding_ceremony_(mochitsuki).jpg",
+  "out": "img/inl/zoni-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Spam-musubi-hawaii-oct2015.jpg",
-  "out": "img/inl/spammusubi-3.jpg",
+  "f": "Shiromiso_zouni.jpg",
+  "out": "img/inl/zoni-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Spam_musubi_(3915187982).jpg",
-  "out": "img/inl/spammusubi-4.jpg",
+  "f": "Kagami_mochi_by_tamakisono.jpg",
+  "out": "img/inl/zoni-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Georgia_P6250090_(35764671805).jpg",
-  "out": "img/churchkhela.jpg",
+  "f": "Galette_des_rois_dllu.jpg",
+  "out": "img/galettedesrois.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Chateau_Zegaani_Vineyards.jpg",
-  "out": "img/hist/churchkhela.jpg",
+  "f": "Pieter_Brueghel_the_Younger_-_The_king_drinks.jpg",
+  "out": "img/hist/galettedesrois.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Churchxela.jpg",
-  "out": "img/inl/churchkhela-1.jpg",
+  "f": "10_janvier_2009,_galette_fait-maison_à_Thouars.jpg",
+  "out": "img/inl/galettedesrois-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Churchkhela_(4).jpg",
-  "out": "img/inl/churchkhela-2.jpg",
+  "f": "Strange_animal,_Porcelain_Feves_et_Galette_des_Rois_photo1.JPG",
+  "out": "img/inl/galettedesrois-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Georgian_Snickers_-_preparation_(9458160929).jpg",
-  "out": "img/inl/churchkhela-3.jpg",
+  "f": "Galette_des_rois_2013.jpg",
+  "out": "img/inl/galettedesrois-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Street_market_with_Georgian_sweets.jpg",
-  "out": "img/inl/churchkhela-4.jpg",
+  "f": "Galette_des_rois,_made_by_French_people_in_Tokyo.jpg",
+  "out": "img/inl/galettedesrois-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
