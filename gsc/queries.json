@@ -1,0 +1,10898 @@
+{
+"from": "2026-12-01",
+"to": "2026-12-28",
+"rows": [
+{
+"query": "くじら汁 函館",
+"page": "kujirajiru",
+"clicks": 13,
+"impressions": 112,
+"position": 2
+},
+{
+"query": "くじら汁 函館 作り方",
+"page": "kujirajiru",
+"clicks": 13,
+"impressions": 29,
+"position": 1
+},
+{
+"query": "カシューパ レシピ",
+"page": "cachupa",
+"clicks": 9,
+"impressions": 40,
+"position": 4.5
+},
+{
+"query": "くじら汁 作り方",
+"page": "kujirajiru",
+"clicks": 6,
+"impressions": 23,
+"position": 1.087
+},
+{
+"query": "くじら汁 レシピ",
+"page": "kujirajiru",
+"clicks": 4,
+"impressions": 18,
+"position": 1
+},
+{
+"query": "てっさ 作り方",
+"page": "tessa",
+"clicks": 3,
+"impressions": 19,
+"position": 6.3684
+},
+{
+"query": "カチューパ",
+"page": "cachupa",
+"clicks": 3,
+"impressions": 791,
+"position": 9.8116
+},
+{
+"query": "ペリメニ レシピ",
+"page": "pelmeni",
+"clicks": 3,
+"impressions": 60,
+"position": 9.4667
+},
+{
+"query": "メロマカロナ",
+"page": "melomakarona",
+"clicks": 3,
+"impressions": 52,
+"position": 7.9038
+},
+{
+"query": "旅するキッチン",
+"page": "index",
+"clicks": 3,
+"impressions": 5,
+"position": 3.6
+},
+{
+"query": "鯨汁 レシピ",
+"page": "kujirajiru",
+"clicks": 3,
+"impressions": 21,
+"position": 1
+},
+{
+"query": "カチューパ と は",
+"page": "cachupa",
+"clicks": 2,
+"impressions": 606,
+"position": 8.3845
+},
+{
+"query": "フィッシュアンドチップス レシピ",
+"page": "fishchips",
+"clicks": 2,
+"impressions": 21,
+"position": 8.5238
+},
+{
+"query": "フィッシュアンドチップス 作り方",
+"page": "fishchips",
+"clicks": 2,
+"impressions": 13,
+"position": 9.4615
+},
+{
+"query": "プロフ",
+"page": "plov",
+"clicks": 2,
+"impressions": 73,
+"position": 10.6164
+},
+{
+"query": "ローストターキー",
+"page": "roastturkey",
+"clicks": 2,
+"impressions": 25,
+"position": 11.88
+},
+{
+"query": "てっさ レシピ",
+"page": "tessa",
+"clicks": 1,
+"impressions": 2,
+"position": 5.5
+},
+{
+"query": "ふぐ て っ さ 作り方",
+"page": "tessa",
+"clicks": 1,
+"impressions": 31,
+"position": 6.9677
+},
+{
+"query": "ふーるめだめす",
+"page": "fulmedames",
+"clicks": 1,
+"impressions": 3,
+"position": 5.3333
+},
+{
+"query": "アドボ 本格 レシピ",
+"page": "adobo",
+"clicks": 1,
+"impressions": 5,
+"position": 1
+},
+{
+"query": "アドボ 豚肉 レシピ",
+"page": "adobo",
+"clicks": 1,
+"impressions": 3,
+"position": 1
+},
+{
+"query": "アンティクーチョ レシピ",
+"page": "anticuchos",
+"clicks": 1,
+"impressions": 3,
+"position": 11
+},
+{
+"query": "インムチャーハン レシピ",
+"page": "inmuchahan",
+"clicks": 1,
+"impressions": 34,
+"position": 5.6765
+},
+{
+"query": "インムチャーハン 作り方",
+"page": "inmuchahan",
+"clicks": 1,
+"impressions": 54,
+"position": 6.5
+},
+{
+"query": "エマダツィ",
+"page": "emadatshi",
+"clicks": 1,
+"impressions": 3,
+"position": 13.6667
+},
+{
+"query": "オリボーレン",
+"page": "oliebollen",
+"clicks": 1,
+"impressions": 4,
+"position": 18.75
+},
+{
+"query": "オリボーレン レシピ",
+"page": "oliebollen",
+"clicks": 1,
+"impressions": 10,
+"position": 10.9
+},
+{
+"query": "カオソーイ レシピ 本格",
+"page": "khaosoi",
+"clicks": 1,
+"impressions": 1,
+"position": 13
+},
+{
+"query": "カシューパ",
+"page": "cachupa",
+"clicks": 1,
+"impressions": 26,
+"position": 4.1154
+},
+{
+"query": "カスレ レシピ 本格",
+"page": "cassoulet",
+"clicks": 1,
+"impressions": 1,
+"position": 28
+},
+{
+"query": "カーボベルデ カチューパ",
+"page": "cachupa",
+"clicks": 1,
+"impressions": 2,
+"position": 1
+},
+{
+"query": "ガンボ",
+"page": "gumbo",
+"clicks": 1,
+"impressions": 60,
+"position": 11.5833
+},
+{
+"query": "クジラ汁の作り方",
+"page": "kujirajiru",
+"clicks": 1,
+"impressions": 1,
+"position": 1
+},
+{
+"query": "クティア",
+"page": "kutia",
+"clicks": 1,
+"impressions": 69,
+"position": 6.029
+},
+{
+"query": "クリスマス 世界の料理",
+"page": "christmas",
+"clicks": 1,
+"impressions": 1,
+"position": 23
+},
+{
+"query": "コシャリ レシピ 本格",
+"page": "koshary",
+"clicks": 1,
+"impressions": 1,
+"position": 36
+},
+{
+"query": "サルテーニャ レシピ",
+"page": "saltena",
+"clicks": 1,
+"impressions": 15,
+"position": 8.5333
+},
+{
+"query": "シュニッツェル レシピ",
+"page": "schnitzel",
+"clicks": 1,
+"impressions": 1,
+"position": 23
+},
+{
+"query": "セビーチェ 歴史",
+"page": "ceviche",
+"clicks": 1,
+"impressions": 8,
+"position": 10.25
+},
+{
+"query": "タフディーグ",
+"page": "tahdig",
+"clicks": 1,
+"impressions": 4,
+"position": 3.75
+},
+{
+"query": "タフ・ディーグ",
+"page": "tahdig",
+"clicks": 1,
+"impressions": 8,
+"position": 7.375
+},
+{
+"query": "ナッシュビル・ホットチキン",
+"page": "hotchicken",
+"clicks": 1,
+"impressions": 2,
+"position": 6
+},
+{
+"query": "バニツァ レシピ",
+"page": "banitsa",
+"clicks": 1,
+"impressions": 13,
+"position": 7.7692
+},
+{
+"query": "フィッシュアンドチップス レシピ 本格",
+"page": "fishchips",
+"clicks": 1,
+"impressions": 7,
+"position": 1.8571
+},
+{
+"query": "フィリピン アドボ レシピ",
+"page": "adobo",
+"clicks": 1,
+"impressions": 1,
+"position": 1
+},
+{
+"query": "フィリピン料理 アドボ 作り方",
+"page": "adobo",
+"clicks": 1,
+"impressions": 1,
+"position": 2
+},
+{
+"query": "フェイジョアーダ 歴史",
+"page": "feijoada",
+"clicks": 1,
+"impressions": 16,
+"position": 6.625
+},
+{
+"query": "フェジョアーダ 本場 レシピ",
+"page": "feijoada",
+"clicks": 1,
+"impressions": 8,
+"position": 13.875
+},
+{
+"query": "ブイヤベース",
+"page": "bouillabaisse",
+"clicks": 1,
+"impressions": 166,
+"position": 12.9458
+},
+{
+"query": "ブリスケットレシピ",
+"page": "brisket",
+"clicks": 1,
+"impressions": 34,
+"position": 1.0294
+},
+{
+"query": "ベシュバルマク レシピ",
+"page": "beshbarmak",
+"clicks": 1,
+"impressions": 10,
+"position": 7.9
+},
+{
+"query": "ペッパースープ",
+"page": "peppersoup",
+"clicks": 1,
+"impressions": 8,
+"position": 6
+},
+{
+"query": "ホロヴァツ",
+"page": "khorovats",
+"clicks": 1,
+"impressions": 5,
+"position": 6
+},
+{
+"query": "ポンドゥ",
+"page": "pondu",
+"clicks": 1,
+"impressions": 22,
+"position": 4.3182
+},
+{
+"query": "マジブース",
+"page": "machboos",
+"clicks": 1,
+"impressions": 2,
+"position": 12
+},
+{
+"query": "メロマカロナ レシピ",
+"page": "melomakarona",
+"clicks": 1,
+"impressions": 19,
+"position": 7.1053
+},
+{
+"query": "ラフマージュン",
+"page": "lahmacun",
+"clicks": 1,
+"impressions": 9,
+"position": 9.5556
+},
+{
+"query": "レープ クーヘン レシピ",
+"page": "lebkuchen",
+"clicks": 1,
+"impressions": 2,
+"position": 15
+},
+{
+"query": "ロースト ターキー",
+"page": "roastturkey",
+"clicks": 1,
+"impressions": 2,
+"position": 13.5
+},
+{
+"query": "ヴァシロピタ レシピ",
+"page": "vasilopita",
+"clicks": 1,
+"impressions": 8,
+"position": 9
+},
+{
+"query": "世界 クリスマス料理",
+"page": "christmas",
+"clicks": 1,
+"impressions": 2,
+"position": 57.5
+},
+{
+"query": "世界の お正月料理",
+"page": "newyear",
+"clicks": 1,
+"impressions": 1,
+"position": 16
+},
+{
+"query": "世界のおせち",
+"page": "newyear",
+"clicks": 1,
+"impressions": 1,
+"position": 14
+},
+{
+"query": "世界のクリスマス料理",
+"page": "christmas",
+"clicks": 1,
+"impressions": 3,
+"position": 41.6667
+},
+{
+"query": "世界の正月料理",
+"page": "newyear",
+"clicks": 1,
+"impressions": 1,
+"position": 20
+},
+{
+"query": "奴隷 食事",
+"page": "slavery",
+"clicks": 1,
+"impressions": 1,
+"position": 4
+},
+{
+"query": "炸醤",
+"page": "zhajiangmian",
+"clicks": 1,
+"impressions": 2,
+"position": 17.5
+},
+{
+"query": "鯨汁",
+"page": "kujirajiru",
+"clicks": 1,
+"impressions": 2,
+"position": 2.5
+},
+{
+"query": "鯨汁 レシピ 人気",
+"page": "kujirajiru",
+"clicks": 1,
+"impressions": 1,
+"position": 1
+},
+{
+"query": "\"church's chicken\" \"mex\" \"mix\" \"mx\" \"méxico\"",
+"page": "credits",
+"clicks": 0,
+"impressions": 1,
+"position": 9
+},
+{
+"query": "\"maria frias\" (appointed or \"steps down\" or board or founder or launches) -site:facebook.com -site:instagram.com -site:threads.net -site:threads.com -site:tiktok.com -site:youtube.com -site:youtu.be -site:reddit.com -site:linkedin.com -site:x.com -site:twitter.com -site:celebritynetworth.com -site:cnwimg.com -site:networthpost.com -site:networthspot.com -site:wealthygorilla.com -site:grizzlybulls.com -site:wealthrank.in -site:iconicbillionaires.com -site:pinterest.com -site:imgur.com -site:giphy.com -site:shutterstock.com -site:dreamstime.com -site:alamy.com -site:etsy.com -site:spokeo.com -site:whitepages.com -site:beenverified.com -site:instantcheckmate.com -site:fastpeoplesearch.com -site:truepeoplesearch.com -site:usphonebook.com -site:intelius.com -site:radaris.com -site:mylife.com -site:truthfinder.com -site:familytreenow.com -site:peoplefinders.com -site:thatsthem.com -site:idcrawl.com -site:zoominfo.com -site:rocketreach.co -site:lusha.com -site:qresear.ch -site:gangstalkingmindcontrolcults.com -site:adsbexchange.com -site:flightaware.com -site:flightradar24.com -site:marinetraffic.com -site:vesselfinder.com -site:legacy.com -site:familysearch.org -site:wikitree.com -site:findagrave.com -site:linktr.ee -site:news.google.com -site:bing.com -site:projects.propublica.org",
+"page": "credits",
+"clicks": 0,
+"impressions": 1,
+"position": 7
+},
+{
+"query": "\"mr. roderick d. mercado\" -site:cardmri.com -site:facebook.com -site:instagram.com -site:threads.com -site:threads.net -site:linkedin.com -site:x.com -site:twitter.com -site:tiktok.com -site:youtube.com -site:youtu.be -site:reddit.com -site:t.me -site:telegram.me -site:telegram.org -site:pinterest.com -site:vimeo.com",
+"page": "credits",
+"clicks": 0,
+"impressions": 2,
+"position": 7
+},
+{
+"query": "4 フォー",
+"page": "pho",
+"clicks": 0,
+"impressions": 1,
+"position": 52
+},
+{
+"query": "adobo",
+"page": "adobo",
+"clicks": 0,
+"impressions": 1,
+"position": 57
+},
+{
+"query": "adoboとは",
+"page": "adobo",
+"clicks": 0,
+"impressions": 1,
+"position": 1
+},
+{
+"query": "aguachile",
+"page": "aguachile",
+"clicks": 0,
+"impressions": 1,
+"position": 68
+},
+{
+"query": "aguachile とは",
+"page": "aguachile",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "ambuyat",
+"page": "ambuyat",
+"clicks": 0,
+"impressions": 3,
+"position": 29.6667
+},
+{
+"query": "anticucho",
+"page": "anticuchos",
+"clicks": 0,
+"impressions": 1,
+"position": 22
+},
+{
+"query": "anticuchos",
+"page": "anticuchos",
+"clicks": 0,
+"impressions": 2,
+"position": 12.5
+},
+{
+"query": "anzac biscuits",
+"page": "anzac",
+"clicks": 0,
+"impressions": 2,
+"position": 47
+},
+{
+"query": "anzac cookie",
+"page": "anzac",
+"clicks": 0,
+"impressions": 1,
+"position": 32
+},
+{
+"query": "anzacビスケット",
+"page": "anzac",
+"clicks": 0,
+"impressions": 1,
+"position": 22
+},
+{
+"query": "arepas とは",
+"page": "arepa",
+"clicks": 0,
+"impressions": 4,
+"position": 9.5
+},
+{
+"query": "asadero",
+"page": "asado",
+"clicks": 0,
+"impressions": 1,
+"position": 7
+},
+{
+"query": "asado",
+"page": "asado",
+"clicks": 0,
+"impressions": 5,
+"position": 10.4
+},
+{
+"query": "bacalhau a bras",
+"page": "bacalhau",
+"clicks": 0,
+"impressions": 1,
+"position": 84
+},
+{
+"query": "bandeja paisa",
+"page": "bandejapaisa",
+"clicks": 0,
+"impressions": 8,
+"position": 7.375
+},
+{
+"query": "banh chung",
+"page": "banhchung",
+"clicks": 0,
+"impressions": 18,
+"position": 10.3333
+},
+{
+"query": "banh mi",
+"page": "banhmi",
+"clicks": 0,
+"impressions": 6,
+"position": 21.1667
+},
+{
+"query": "banitsa",
+"page": "banitsa",
+"clicks": 0,
+"impressions": 4,
+"position": 26.5
+},
+{
+"query": "beshbarmak",
+"page": "beshbarmak",
+"clicks": 0,
+"impressions": 3,
+"position": 48.3333
+},
+{
+"query": "boerewors",
+"page": "boerewors",
+"clicks": 0,
+"impressions": 1,
+"position": 12
+},
+{
+"query": "bryndzove halusky",
+"page": "halusky",
+"clicks": 0,
+"impressions": 2,
+"position": 95
+},
+{
+"query": "bunny chow",
+"page": "bunnychow",
+"clicks": 0,
+"impressions": 1,
+"position": 9
+},
+{
+"query": "butter tart",
+"page": "buttertart",
+"clicks": 0,
+"impressions": 1,
+"position": 6
+},
+{
+"query": "buuz",
+"page": "buuz",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "canada poutine",
+"page": "poutine",
+"clicks": 0,
+"impressions": 1,
+"position": 89
+},
+{
+"query": "canadian poutine",
+"page": "poutine",
+"clicks": 0,
+"impressions": 1,
+"position": 64
+},
+{
+"query": "cepelinai",
+"page": "cepelinai",
+"clicks": 0,
+"impressions": 3,
+"position": 29
+},
+{
+"query": "cevapi",
+"page": "cevapi",
+"clicks": 0,
+"impressions": 1,
+"position": 57
+},
+{
+"query": "cevapi とは",
+"page": "cevapi",
+"clicks": 0,
+"impressions": 4,
+"position": 9.5
+},
+{
+"query": "chakalaka",
+"page": "chakalaka",
+"clicks": 0,
+"impressions": 1,
+"position": 6
+},
+{
+"query": "chakaraka",
+"page": "chakalaka",
+"clicks": 0,
+"impressions": 1,
+"position": 6
+},
+{
+"query": "chebapi",
+"page": "cevapi",
+"clicks": 0,
+"impressions": 4,
+"position": 9
+},
+{
+"query": "chiliconcarne",
+"page": "chiliconcarne",
+"clicks": 0,
+"impressions": 1,
+"position": 8
+},
+{
+"query": "chivito",
+"page": "chivito",
+"clicks": 0,
+"impressions": 3,
+"position": 32
+},
+{
+"query": "christmas pudding",
+"page": "xmaspudding",
+"clicks": 0,
+"impressions": 5,
+"position": 3
+},
+{
+"query": "de choclo",
+"page": "pastelchoclo",
+"clicks": 0,
+"impressions": 1,
+"position": 4
+},
+{
+"query": "denntou",
+"page": "adobo",
+"clicks": 0,
+"impressions": 1,
+"position": 2
+},
+{
+"query": "dhollpuri",
+"page": "dhollpuri",
+"clicks": 0,
+"impressions": 1,
+"position": 2
+},
+{
+"query": "empanadas とは",
+"page": "empanada",
+"clicks": 0,
+"impressions": 4,
+"position": 89
+},
+{
+"query": "fatayer",
+"page": "fattoush",
+"clicks": 0,
+"impressions": 2,
+"position": 14.5
+},
+{
+"query": "fattoush とは",
+"page": "fattoush",
+"clicks": 0,
+"impressions": 1,
+"position": 7
+},
+{
+"query": "feradouga",
+"page": "feijoada",
+"clicks": 0,
+"impressions": 1,
+"position": 27
+},
+{
+"query": "fish & chips",
+"page": "fishchips",
+"clicks": 0,
+"impressions": 1,
+"position": 85
+},
+{
+"query": "fish amok",
+"page": "amok",
+"clicks": 0,
+"impressions": 2,
+"position": 6
+},
+{
+"query": "fish and chips",
+"page": "fishchips",
+"clicks": 0,
+"impressions": 2,
+"position": 99
+},
+{
+"query": "fishchandchip",
+"page": "fishchips",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "foul medames",
+"page": "fulmedames",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "gochugaru uruguay",
+"page": "tteokbokki",
+"clicks": 0,
+"impressions": 1,
+"position": 6
+},
+{
+"query": "gumbo",
+"page": "gumbo",
+"clicks": 0,
+"impressions": 1,
+"position": 1
+},
+{
+"query": "haggis",
+"page": "haggis",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "halsky",
+"page": "halusky",
+"clicks": 0,
+"impressions": 1,
+"position": 5
+},
+{
+"query": "halusky",
+"page": "halusky",
+"clicks": 0,
+"impressions": 1,
+"position": 6
+},
+{
+"query": "halušky",
+"page": "halusky",
+"clicks": 0,
+"impressions": 1,
+"position": 12
+},
+{
+"query": "harees",
+"page": "harees",
+"clicks": 0,
+"impressions": 1,
+"position": 9
+},
+{
+"query": "hunghi",
+"page": "hangi",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "hungi",
+"page": "hangi",
+"clicks": 0,
+"impressions": 5,
+"position": 9.2
+},
+{
+"query": "injera",
+"page": "injera",
+"clicks": 0,
+"impressions": 1,
+"position": 26
+},
+{
+"query": "jambalaya",
+"page": "jambalaya",
+"clicks": 0,
+"impressions": 1,
+"position": 8
+},
+{
+"query": "jambalaya とは",
+"page": "jambalaya",
+"clicks": 0,
+"impressions": 1,
+"position": 76
+},
+{
+"query": "japan house são paulo",
+"page": "credits",
+"clicks": 0,
+"impressions": 1,
+"position": 89
+},
+{
+"query": "jean-baptiste phou",
+"page": "credits",
+"clicks": 0,
+"impressions": 1,
+"position": 24
+},
+{
+"query": "kabsa",
+"page": "kabsa",
+"clicks": 0,
+"impressions": 1,
+"position": 59
+},
+{
+"query": "kapao",
+"page": "krapao",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "kasespatzle",
+"page": "kasespatzle",
+"clicks": 0,
+"impressions": 4,
+"position": 7.5
+},
+{
+"query": "khaomangai",
+"page": "khaomangai",
+"clicks": 0,
+"impressions": 3,
+"position": 3.6667
+},
+{
+"query": "khinkali",
+"page": "khinkali",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "kibbah",
+"page": "kibbeh",
+"clicks": 0,
+"impressions": 1,
+"position": 6
+},
+{
+"query": "kibbeh",
+"page": "kibbeh",
+"clicks": 0,
+"impressions": 4,
+"position": 23
+},
+{
+"query": "koshari",
+"page": "koshary",
+"clicks": 0,
+"impressions": 1,
+"position": 56
+},
+{
+"query": "koshary",
+"page": "koshary",
+"clicks": 0,
+"impressions": 1,
+"position": 76
+},
+{
+"query": "kutia",
+"page": "kutia",
+"clicks": 0,
+"impressions": 24,
+"position": 7
+},
+{
+"query": "laghman",
+"page": "laghman",
+"clicks": 0,
+"impressions": 1,
+"position": 7
+},
+{
+"query": "langosとは",
+"page": "langos",
+"clicks": 0,
+"impressions": 5,
+"position": 9.6
+},
+{
+"query": "laulau",
+"page": "laulau",
+"clicks": 0,
+"impressions": 1,
+"position": 9
+},
+{
+"query": "laulau ハワイ",
+"page": "laulau",
+"clicks": 0,
+"impressions": 3,
+"position": 9
+},
+{
+"query": "laulauとは",
+"page": "laulau",
+"clicks": 0,
+"impressions": 4,
+"position": 10.25
+},
+{
+"query": "locro",
+"page": "locro",
+"clicks": 0,
+"impressions": 1,
+"position": 7
+},
+{
+"query": "lomosaltado",
+"page": "lomosaltado",
+"clicks": 0,
+"impressions": 3,
+"position": 9
+},
+{
+"query": "machboos とは",
+"page": "machboos",
+"clicks": 0,
+"impressions": 3,
+"position": 7.3333
+},
+{
+"query": "manakish",
+"page": "manakish",
+"clicks": 0,
+"impressions": 6,
+"position": 8.1667
+},
+{
+"query": "mandazi",
+"page": "mandazi",
+"clicks": 0,
+"impressions": 10,
+"position": 7.7
+},
+{
+"query": "mansaf",
+"page": "mansaf",
+"clicks": 0,
+"impressions": 4,
+"position": 14
+},
+{
+"query": "mantı",
+"page": "manti",
+"clicks": 0,
+"impressions": 1,
+"position": 74
+},
+{
+"query": "masala dosa",
+"page": "dosa",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "masala dosaとは",
+"page": "dosa",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "masgouf",
+"page": "masgouf",
+"clicks": 0,
+"impressions": 4,
+"position": 9.75
+},
+{
+"query": "melomakarana",
+"page": "melomakarona",
+"clicks": 0,
+"impressions": 1,
+"position": 1
+},
+{
+"query": "melomakarona",
+"page": "melomakarona",
+"clicks": 0,
+"impressions": 2,
+"position": 1
+},
+{
+"query": "melomakarono",
+"page": "melomakarona",
+"clicks": 0,
+"impressions": 1,
+"position": 1
+},
+{
+"query": "menemen",
+"page": "menemen",
+"clicks": 0,
+"impressions": 1,
+"position": 71
+},
+{
+"query": "moussaka とは",
+"page": "moussaka",
+"clicks": 0,
+"impressions": 1,
+"position": 42
+},
+{
+"query": "musaka",
+"page": "moussaka",
+"clicks": 0,
+"impressions": 2,
+"position": 8
+},
+{
+"query": "nanaimo dessert",
+"page": "nanaimo",
+"clicks": 0,
+"impressions": 1,
+"position": 65
+},
+{
+"query": "nasigoreng",
+"page": "nasigoreng",
+"clicks": 0,
+"impressions": 1,
+"position": 12
+},
+{
+"query": "ndole",
+"page": "ndole",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "nepal momo",
+"page": "momo",
+"clicks": 0,
+"impressions": 1,
+"position": 12
+},
+{
+"query": "nihari",
+"page": "nihari",
+"clicks": 0,
+"impressions": 1,
+"position": 63
+},
+{
+"query": "oliebol",
+"page": "oliebollen",
+"clicks": 0,
+"impressions": 1,
+"position": 68
+},
+{
+"query": "pad krapow",
+"page": "krapao",
+"clicks": 0,
+"impressions": 1,
+"position": 64
+},
+{
+"query": "pastatzu",
+"page": "pastizzi",
+"clicks": 0,
+"impressions": 3,
+"position": 6.6667
+},
+{
+"query": "pastelde",
+"page": "pasteldenata",
+"clicks": 0,
+"impressions": 1,
+"position": 9
+},
+{
+"query": "pastizzi",
+"page": "pastizzi",
+"clicks": 0,
+"impressions": 1,
+"position": 7
+},
+{
+"query": "pato no tucupi",
+"page": "tucupi",
+"clicks": 0,
+"impressions": 2,
+"position": 8
+},
+{
+"query": "pavlova australien",
+"page": "pavlova",
+"clicks": 0,
+"impressions": 1,
+"position": 7
+},
+{
+"query": "pho とは",
+"page": "pho",
+"clicks": 0,
+"impressions": 1,
+"position": 9
+},
+{
+"query": "pho ベトナム",
+"page": "pho",
+"clicks": 0,
+"impressions": 1,
+"position": 57
+},
+{
+"query": "poisson cru",
+"page": "poissoncru",
+"clicks": 0,
+"impressions": 2,
+"position": 10
+},
+{
+"query": "poutine",
+"page": "poutine",
+"clicks": 0,
+"impressions": 1,
+"position": 14
+},
+{
+"query": "poutine canada",
+"page": "poutine",
+"clicks": 0,
+"impressions": 1,
+"position": 65
+},
+{
+"query": "poutine とは",
+"page": "poutine",
+"clicks": 0,
+"impressions": 1,
+"position": 100
+},
+{
+"query": "poutine カナダ",
+"page": "poutine",
+"clicks": 0,
+"impressions": 2,
+"position": 79
+},
+{
+"query": "pupusa",
+"page": "pupusa",
+"clicks": 0,
+"impressions": 1,
+"position": 3
+},
+{
+"query": "qalaba",
+"page": "maqluba",
+"clicks": 0,
+"impressions": 1,
+"position": 4
+},
+{
+"query": "ravitoto",
+"page": "ravitoto",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "samusa",
+"page": "samosa",
+"clicks": 0,
+"impressions": 4,
+"position": 24
+},
+{
+"query": "sarmale",
+"page": "sarmale",
+"clicks": 0,
+"impressions": 1,
+"position": 80
+},
+{
+"query": "schnitzel",
+"page": "schnitzel",
+"clicks": 0,
+"impressions": 1,
+"position": 13
+},
+{
+"query": "souvla",
+"page": "souvla",
+"clicks": 0,
+"impressions": 1,
+"position": 7
+},
+{
+"query": "steven fortier",
+"page": "credits",
+"clicks": 0,
+"impressions": 1,
+"position": 38
+},
+{
+"query": "svickova",
+"page": "svickova",
+"clicks": 0,
+"impressions": 6,
+"position": 9.6667
+},
+{
+"query": "svickova チェコ",
+"page": "svickova",
+"clicks": 0,
+"impressions": 3,
+"position": 9
+},
+{
+"query": "tagine",
+"page": "tagine",
+"clicks": 0,
+"impressions": 2,
+"position": 11
+},
+{
+"query": "tagineとは",
+"page": "tagine",
+"clicks": 0,
+"impressions": 1,
+"position": 8
+},
+{
+"query": "tahdig",
+"page": "tahdig",
+"clicks": 0,
+"impressions": 1,
+"position": 79
+},
+{
+"query": "tajine",
+"page": "tagine",
+"clicks": 0,
+"impressions": 4,
+"position": 9.75
+},
+{
+"query": "tajine とは",
+"page": "tagine",
+"clicks": 0,
+"impressions": 3,
+"position": 10.6667
+},
+{
+"query": "tangyuan",
+"page": "tangyuan",
+"clicks": 0,
+"impressions": 6,
+"position": 8.6667
+},
+{
+"query": "tanjine",
+"page": "tagine",
+"clicks": 0,
+"impressions": 4,
+"position": 10.75
+},
+{
+"query": "tomyamkung",
+"page": "tomyum",
+"clicks": 0,
+"impressions": 1,
+"position": 59
+},
+{
+"query": "tourtiere",
+"page": "tourtiere",
+"clicks": 0,
+"impressions": 2,
+"position": 10.5
+},
+{
+"query": "tourtière",
+"page": "tourtiere",
+"clicks": 0,
+"impressions": 2,
+"position": 7
+},
+{
+"query": "tucupi",
+"page": "tucupi",
+"clicks": 0,
+"impressions": 1,
+"position": 12
+},
+{
+"query": "turon",
+"page": "turron",
+"clicks": 0,
+"impressions": 1,
+"position": 74
+},
+{
+"query": "turron",
+"page": "turron",
+"clicks": 0,
+"impressions": 1,
+"position": 12
+},
+{
+"query": "vasilopita",
+"page": "vasilopita",
+"clicks": 0,
+"impressions": 2,
+"position": 9
+},
+{
+"query": "venison schnitzel",
+"page": "schnitzel",
+"clicks": 0,
+"impressions": 2,
+"position": 11.5
+},
+{
+"query": "waakye",
+"page": "waakye",
+"clicks": 0,
+"impressions": 1,
+"position": 7
+},
+{
+"query": "wiener schnitzel",
+"page": "schnitzel",
+"clicks": 0,
+"impressions": 4,
+"position": 10.5
+},
+{
+"query": "xmas pudding",
+"page": "xmaspudding",
+"clicks": 0,
+"impressions": 2,
+"position": 10
+},
+{
+"query": "ćevapi",
+"page": "cevapi",
+"clicks": 0,
+"impressions": 1,
+"position": 69
+},
+{
+"query": "あさイチ ルーローファン",
+"page": "luroufan",
+"clicks": 0,
+"impressions": 1,
+"position": 24
+},
+{
+"query": "あさーど",
+"page": "asado",
+"clicks": 0,
+"impressions": 1,
+"position": 6
+},
+{
+"query": "あまあまでたゆたゆ",
+"page": "emadatshi",
+"clicks": 0,
+"impressions": 1,
+"position": 9
+},
+{
+"query": "うがり",
+"page": "ugali",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "おせち 3 種",
+"page": "osechi",
+"clicks": 0,
+"impressions": 1,
+"position": 37
+},
+{
+"query": "おせち料理 定番",
+"page": "osechi",
+"clicks": 0,
+"impressions": 1,
+"position": 9
+},
+{
+"query": "かおそーい",
+"page": "khaosoi",
+"clicks": 0,
+"impressions": 1,
+"position": 4
+},
+{
+"query": "かちゅーぱ",
+"page": "cachupa",
+"clicks": 0,
+"impressions": 30,
+"position": 9.4333
+},
+{
+"query": "くじら汁",
+"page": "kujirajiru",
+"clicks": 0,
+"impressions": 4,
+"position": 2
+},
+{
+"query": "くじら汁 北海道",
+"page": "kujirajiru",
+"clicks": 0,
+"impressions": 1,
+"position": 3
+},
+{
+"query": "くじら汁 地域",
+"page": "kujirajiru",
+"clicks": 0,
+"impressions": 3,
+"position": 4
+},
+{
+"query": "くじら汁の作り方",
+"page": "kujirajiru",
+"clicks": 0,
+"impressions": 3,
+"position": 1
+},
+{
+"query": "くじら皮 レシピ",
+"page": "kujirajiru",
+"clicks": 0,
+"impressions": 1,
+"position": 2
+},
+{
+"query": "さもさ",
+"page": "samosa",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "しにがん",
+"page": "sinigang",
+"clicks": 0,
+"impressions": 21,
+"position": 8.5238
+},
+{
+"query": "しゃしんつきで",
+"page": "mapotofu",
+"clicks": 0,
+"impressions": 1,
+"position": 1
+},
+{
+"query": "じゃ じゃ 麺",
+"page": "zhajiangmian",
+"clicks": 0,
+"impressions": 1,
+"position": 42
+},
+{
+"query": "じゃおず",
+"page": "jiaozi",
+"clicks": 0,
+"impressions": 6,
+"position": 9
+},
+{
+"query": "じゃおずーちー",
+"page": "jiaozi",
+"clicks": 0,
+"impressions": 1,
+"position": 6
+},
+{
+"query": "じゃがいも大飢饉",
+"page": "irishstew",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "ちびーと",
+"page": "chivito",
+"clicks": 0,
+"impressions": 5,
+"position": 11
+},
+{
+"query": "ちゃからか",
+"page": "chakalaka",
+"clicks": 0,
+"impressions": 24,
+"position": 8.125
+},
+{
+"query": "てっさ",
+"page": "tessa",
+"clicks": 0,
+"impressions": 45,
+"position": 8.9556
+},
+{
+"query": "てっさ とは",
+"page": "tessa",
+"clicks": 0,
+"impressions": 1,
+"position": 91
+},
+{
+"query": "てっさ ふぐ",
+"page": "tessa",
+"clicks": 0,
+"impressions": 5,
+"position": 19
+},
+{
+"query": "てっさ 切り方",
+"page": "tessa",
+"clicks": 0,
+"impressions": 1,
+"position": 9
+},
+{
+"query": "てっさ 漢字",
+"page": "tessa",
+"clicks": 0,
+"impressions": 2,
+"position": 85.5
+},
+{
+"query": "てっさ 由来",
+"page": "tessa",
+"clicks": 0,
+"impressions": 1,
+"position": 43
+},
+{
+"query": "てっさし",
+"page": "tessa",
+"clicks": 0,
+"impressions": 1,
+"position": 9
+},
+{
+"query": "てっさ作り方",
+"page": "tessa",
+"clicks": 0,
+"impressions": 4,
+"position": 5.25
+},
+{
+"query": "てっちり 鍋 材料",
+"page": "tessa",
+"clicks": 0,
+"impressions": 1,
+"position": 2
+},
+{
+"query": "てっちり材料",
+"page": "tessa",
+"clicks": 0,
+"impressions": 1,
+"position": 2
+},
+{
+"query": "ともやむくん",
+"page": "tomyum",
+"clicks": 0,
+"impressions": 1,
+"position": 8
+},
+{
+"query": "とらふぐ レシピ 人気",
+"page": "tessa",
+"clicks": 0,
+"impressions": 1,
+"position": 1
+},
+{
+"query": "どこの国の料理",
+"page": "barszcz",
+"clicks": 0,
+"impressions": 2,
+"position": 2
+},
+{
+"query": "どこの国の料理",
+"page": "list",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "どんなたべもの",
+"page": "buuz",
+"clicks": 0,
+"impressions": 1,
+"position": 2
+},
+{
+"query": "ねったんぼ 作り方",
+"page": "dalbhat",
+"clicks": 0,
+"impressions": 1,
+"position": 2
+},
+{
+"query": "ねったんぼの作り方",
+"page": "dalbhat",
+"clicks": 0,
+"impressions": 2,
+"position": 1
+},
+{
+"query": "ばしろぴた",
+"page": "vasilopita",
+"clicks": 0,
+"impressions": 7,
+"position": 4
+},
+{
+"query": "ひえ粉 レシピ",
+"page": "daraba",
+"clicks": 0,
+"impressions": 1,
+"position": 1
+},
+{
+"query": "ふぐ さしみ",
+"page": "tessa",
+"clicks": 0,
+"impressions": 1,
+"position": 6
+},
+{
+"query": "ふぐ てっさ 切り方",
+"page": "tessa",
+"clicks": 0,
+"impressions": 4,
+"position": 4.25
+},
+{
+"query": "ふぐ 刺身",
+"page": "tessa",
+"clicks": 0,
+"impressions": 1,
+"position": 5
+},
+{
+"query": "ふぐ 湯引き",
+"page": "tessa",
+"clicks": 0,
+"impressions": 1,
+"position": 2
+},
+{
+"query": "ふぐ 皮 レシピ",
+"page": "tessa",
+"clicks": 0,
+"impressions": 2,
+"position": 1.5
+},
+{
+"query": "ふぐ 皮 食べ方",
+"page": "tessa",
+"clicks": 0,
+"impressions": 1,
+"position": 3
+},
+{
+"query": "ふぐのてっさ",
+"page": "tessa",
+"clicks": 0,
+"impressions": 4,
+"position": 7.75
+},
+{
+"query": "ふぐの湯引き",
+"page": "tessa",
+"clicks": 0,
+"impressions": 1,
+"position": 2
+},
+{
+"query": "ふぐテッサ",
+"page": "tessa",
+"clicks": 0,
+"impressions": 1,
+"position": 16
+},
+{
+"query": "ふぐ刺し",
+"page": "tessa",
+"clicks": 0,
+"impressions": 2,
+"position": 3.5
+},
+{
+"query": "ふぐ刺し 作り方",
+"page": "tessa",
+"clicks": 0,
+"impressions": 2,
+"position": 10.5
+},
+{
+"query": "ふぐ刺し 冷凍 食べ 方",
+"page": "tessa",
+"clicks": 0,
+"impressions": 1,
+"position": 4
+},
+{
+"query": "ふぐ刺し 食べ方",
+"page": "tessa",
+"clicks": 0,
+"impressions": 1,
+"position": 2
+},
+{
+"query": "ふぐ刺し 食べ方 もみじおろし",
+"page": "tessa",
+"clicks": 0,
+"impressions": 1,
+"position": 8
+},
+{
+"query": "ふぐ刺しのネギ",
+"page": "tessa",
+"clicks": 0,
+"impressions": 1,
+"position": 4
+},
+{
+"query": "ふぐ刺身",
+"page": "tessa",
+"clicks": 0,
+"impressions": 2,
+"position": 6.5
+},
+{
+"query": "ふぐ皮 レシピ",
+"page": "tessa",
+"clicks": 0,
+"impressions": 1,
+"position": 1
+},
+{
+"query": "ふぐ皮 食べ方",
+"page": "tessa",
+"clicks": 0,
+"impressions": 2,
+"position": 3
+},
+{
+"query": "ふぐ皮の湯引き",
+"page": "tessa",
+"clicks": 0,
+"impressions": 1,
+"position": 4
+},
+{
+"query": "ぷろふ",
+"page": "plov",
+"clicks": 0,
+"impressions": 2,
+"position": 8
+},
+{
+"query": "ぺぺスープ",
+"page": "peppersoup",
+"clicks": 0,
+"impressions": 1,
+"position": 20
+},
+{
+"query": "ぺりめに",
+"page": "pelmeni",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "まちゃーる",
+"page": "momo",
+"clicks": 0,
+"impressions": 1,
+"position": 4
+},
+{
+"query": "まふぇ",
+"page": "mafe",
+"clicks": 0,
+"impressions": 2,
+"position": 5.5
+},
+{
+"query": "まるげりーた",
+"page": "margherita",
+"clicks": 0,
+"impressions": 2,
+"position": 10.5
+},
+{
+"query": "まんこ",
+"page": "mangu",
+"clicks": 0,
+"impressions": 1,
+"position": 6
+},
+{
+"query": "まんだじ",
+"page": "mandazi",
+"clicks": 0,
+"impressions": 2,
+"position": 8
+},
+{
+"query": "めねめん",
+"page": "menemen",
+"clicks": 0,
+"impressions": 1,
+"position": 8
+},
+{
+"query": "らちょん フィリピン",
+"page": "lechon",
+"clicks": 0,
+"impressions": 3,
+"position": 8
+},
+{
+"query": "りちょん フィリピン",
+"page": "lechon",
+"clicks": 0,
+"impressions": 4,
+"position": 10.25
+},
+{
+"query": "るーろーふぁん",
+"page": "luroufan",
+"clicks": 0,
+"impressions": 1,
+"position": 12
+},
+{
+"query": "れちょん",
+"page": "lechon",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "れちょん フィリピン料理",
+"page": "lechon",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "ろーざおふぁん",
+"page": "luroufan",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "わざわざ シュトーレン",
+"page": "stollen",
+"clicks": 0,
+"impressions": 55,
+"position": 5.1273
+},
+{
+"query": "わざわざのシュトーレン",
+"page": "stollen",
+"clicks": 0,
+"impressions": 7,
+"position": 2.5714
+},
+{
+"query": "わざわざシュトーレン",
+"page": "stollen",
+"clicks": 0,
+"impressions": 11,
+"position": 5.5455
+},
+{
+"query": "アイ リッシュ シチュー レシピ",
+"page": "irishstew",
+"clicks": 0,
+"impressions": 2,
+"position": 69.5
+},
+{
+"query": "アイスランド シチュー",
+"page": "irishstew",
+"clicks": 0,
+"impressions": 1,
+"position": 25
+},
+{
+"query": "アイリッシュシチュー レシピ",
+"page": "irishstew",
+"clicks": 0,
+"impressions": 2,
+"position": 34
+},
+{
+"query": "アキー",
+"page": "ackee",
+"clicks": 0,
+"impressions": 16,
+"position": 12.75
+},
+{
+"query": "アキー 果物",
+"page": "ackee",
+"clicks": 0,
+"impressions": 1,
+"position": 16
+},
+{
+"query": "アキー 毒",
+"page": "ackee",
+"clicks": 0,
+"impressions": 4,
+"position": 8.5
+},
+{
+"query": "アキーの実",
+"page": "ackee",
+"clicks": 0,
+"impressions": 4,
+"position": 8.5
+},
+{
+"query": "アグアチレ レシピ",
+"page": "aguachile",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "アグアチレとは",
+"page": "aguachile",
+"clicks": 0,
+"impressions": 1,
+"position": 18
+},
+{
+"query": "アサド アルゼンチン料理",
+"page": "asado",
+"clicks": 0,
+"impressions": 4,
+"position": 9.75
+},
+{
+"query": "アサドール",
+"page": "asado",
+"clicks": 0,
+"impressions": 1,
+"position": 8
+},
+{
+"query": "アサドールとは",
+"page": "asado",
+"clicks": 0,
+"impressions": 2,
+"position": 10.5
+},
+{
+"query": "アサード",
+"page": "asado",
+"clicks": 0,
+"impressions": 4,
+"position": 9.25
+},
+{
+"query": "アサード アルゼンチン",
+"page": "asado",
+"clicks": 0,
+"impressions": 2,
+"position": 18
+},
+{
+"query": "アサード 料理",
+"page": "asado",
+"clicks": 0,
+"impressions": 1,
+"position": 12
+},
+{
+"query": "アサード 英語",
+"page": "asado",
+"clicks": 0,
+"impressions": 12,
+"position": 63
+},
+{
+"query": "アシュランフー",
+"page": "ashlanfu",
+"clicks": 0,
+"impressions": 14,
+"position": 7
+},
+{
+"query": "アジア 料理 一覧",
+"page": "list",
+"clicks": 0,
+"impressions": 1,
+"position": 97
+},
+{
+"query": "アジア料理 一覧",
+"page": "list",
+"clicks": 0,
+"impressions": 1,
+"position": 96
+},
+{
+"query": "アジャカ ベネズエラ",
+"page": "hallaca",
+"clicks": 0,
+"impressions": 4,
+"position": 3.75
+},
+{
+"query": "アジャルリハチャプリ",
+"page": "khachapuri",
+"clicks": 0,
+"impressions": 7,
+"position": 8.2857
+},
+{
+"query": "アゼルバイジャン 料理 ドルマ",
+"page": "dolma",
+"clicks": 0,
+"impressions": 1,
+"position": 7
+},
+{
+"query": "アチェケ",
+"page": "attieke",
+"clicks": 0,
+"impressions": 3,
+"position": 10.6667
+},
+{
+"query": "アチャルリ",
+"page": "khachapuri",
+"clicks": 0,
+"impressions": 2,
+"position": 8
+},
+{
+"query": "アチャルリハチャプリ",
+"page": "khachapuri",
+"clicks": 0,
+"impressions": 6,
+"position": 6.5
+},
+{
+"query": "アドボ",
+"page": "adobo",
+"clicks": 0,
+"impressions": 16,
+"position": 6.75
+},
+{
+"query": "アドボ フィリピン レシピ",
+"page": "adobo",
+"clicks": 0,
+"impressions": 3,
+"position": 1
+},
+{
+"query": "アドボ フィリピン料理",
+"page": "adobo",
+"clicks": 0,
+"impressions": 1,
+"position": 3
+},
+{
+"query": "アドボ レシピ",
+"page": "adobo",
+"clicks": 0,
+"impressions": 27,
+"position": 1.963
+},
+{
+"query": "アドボ レシピ 本格",
+"page": "adobo",
+"clicks": 0,
+"impressions": 2,
+"position": 1
+},
+{
+"query": "アドボ 作り方",
+"page": "adobo",
+"clicks": 0,
+"impressions": 2,
+"position": 2
+},
+{
+"query": "アドボとは",
+"page": "adobo",
+"clicks": 0,
+"impressions": 2,
+"position": 37
+},
+{
+"query": "アドボの作り方",
+"page": "adobo",
+"clicks": 0,
+"impressions": 4,
+"position": 1
+},
+{
+"query": "アドボ英語",
+"page": "adobo",
+"clicks": 0,
+"impressions": 1,
+"position": 2
+},
+{
+"query": "アヒアコ",
+"page": "ajiaco",
+"clicks": 0,
+"impressions": 8,
+"position": 27.125
+},
+{
+"query": "アヒアコ レシピ",
+"page": "ajiaco",
+"clicks": 0,
+"impressions": 1,
+"position": 8
+},
+{
+"query": "アフリカ シマ 作り方",
+"page": "nsima",
+"clicks": 0,
+"impressions": 7,
+"position": 8.5714
+},
+{
+"query": "アフリカ フフ",
+"page": "fufu",
+"clicks": 0,
+"impressions": 1,
+"position": 49
+},
+{
+"query": "アメリカ 年越し 食べ物",
+"page": "newyear",
+"clicks": 0,
+"impressions": 1,
+"position": 86
+},
+{
+"query": "アメリカフライドチキン",
+"page": "hotchicken",
+"clicks": 0,
+"impressions": 1,
+"position": 3
+},
+{
+"query": "アメリカ料理 一覧",
+"page": "list?st=%7B%22sel%22%3A%7B%22t%22%3A%22r%22%2C%22v%22%3A%22namerica%22%7D%2C%22opn%22%3A%5B%22namerica%22%5D%7D",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "アモック",
+"page": "amok",
+"clicks": 0,
+"impressions": 1,
+"position": 35
+},
+{
+"query": "アルゼンチン アサード 作り方",
+"page": "asado",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "アルゼンチン エンパナーダ",
+"page": "empanada",
+"clicks": 0,
+"impressions": 1,
+"position": 66
+},
+{
+"query": "アルパストール",
+"page": "tacos",
+"clicks": 0,
+"impressions": 1,
+"position": 84
+},
+{
+"query": "アレパス",
+"page": "arepa",
+"clicks": 0,
+"impressions": 6,
+"position": 71.5
+},
+{
+"query": "アンティ クー チョ レシピ",
+"page": "anticuchos",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "アンティクーチョ",
+"page": "anticuchos",
+"clicks": 0,
+"impressions": 8,
+"position": 9.875
+},
+{
+"query": "アンブヤット",
+"page": "ambuyat",
+"clicks": 0,
+"impressions": 3,
+"position": 11
+},
+{
+"query": "アーティクーチョ",
+"page": "anticuchos",
+"clicks": 0,
+"impressions": 1,
+"position": 9
+},
+{
+"query": "イギリス クリスマス ターキー",
+"page": "roastturkey",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "イギリス クリスマス 七面鳥",
+"page": "roastturkey",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "イスカンダル トルコ",
+"page": "iskender",
+"clicks": 0,
+"impressions": 1,
+"position": 27
+},
+{
+"query": "イスラエル コロッケ 料理",
+"page": "falafel",
+"clicks": 0,
+"impressions": 5,
+"position": 7.2
+},
+{
+"query": "イスラエル コロッケ料理",
+"page": "falafel",
+"clicks": 0,
+"impressions": 1,
+"position": 7
+},
+{
+"query": "イスラエルのコロッケ 料理",
+"page": "falafel",
+"clicks": 0,
+"impressions": 8,
+"position": 7.375
+},
+{
+"query": "イスラエルのファラフェルを挟むパンは",
+"page": "falafel",
+"clicks": 0,
+"impressions": 3,
+"position": 7.6667
+},
+{
+"query": "イソンベ",
+"page": "isombe",
+"clicks": 0,
+"impressions": 1,
+"position": 2
+},
+{
+"query": "イタリア マルゲリータ",
+"page": "margherita",
+"clicks": 0,
+"impressions": 1,
+"position": 33
+},
+{
+"query": "イリシュ",
+"page": "shorsheilish",
+"clicks": 0,
+"impressions": 7,
+"position": 6.7143
+},
+{
+"query": "イリッシュ",
+"page": "shorsheilish",
+"clicks": 0,
+"impressions": 4,
+"position": 66.25
+},
+{
+"query": "インジェラ エチオピア",
+"page": "injera",
+"clicks": 0,
+"impressions": 3,
+"position": 71
+},
+{
+"query": "インジェラ 作り方",
+"page": "injera",
+"clicks": 0,
+"impressions": 3,
+"position": 10.3333
+},
+{
+"query": "インジェラとワット",
+"page": "injera",
+"clicks": 0,
+"impressions": 3,
+"position": 7
+},
+{
+"query": "インジュラ",
+"page": "injera",
+"clicks": 0,
+"impressions": 2,
+"position": 29
+},
+{
+"query": "インスタント フォー 作り方",
+"page": "pho",
+"clicks": 0,
+"impressions": 1,
+"position": 43
+},
+{
+"query": "インチャーハン",
+"page": "inmuchahan",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "インド モモ",
+"page": "momo",
+"clicks": 0,
+"impressions": 2,
+"position": 78
+},
+{
+"query": "インド 料理 サモサ",
+"page": "samosa",
+"clicks": 0,
+"impressions": 1,
+"position": 59
+},
+{
+"query": "インドネシア チャーハン",
+"page": "nasigoreng",
+"clicks": 0,
+"impressions": 2,
+"position": 97.5
+},
+{
+"query": "インドネシア ナシゴレン",
+"page": "nasigoreng",
+"clicks": 0,
+"impressions": 1,
+"position": 59
+},
+{
+"query": "インドネシア 料理 ナシゴレン",
+"page": "nasigoreng",
+"clicks": 0,
+"impressions": 1,
+"position": 62
+},
+{
+"query": "インドネシア 料理 ルンダン",
+"page": "rendang",
+"clicks": 0,
+"impressions": 1,
+"position": 86
+},
+{
+"query": "インドネシア料理 ルンダン",
+"page": "rendang",
+"clicks": 0,
+"impressions": 1,
+"position": 74
+},
+{
+"query": "インドネシア料理ルンダン",
+"page": "rendang",
+"clicks": 0,
+"impressions": 1,
+"position": 68
+},
+{
+"query": "インド料理 サモサ",
+"page": "samosa",
+"clicks": 0,
+"impressions": 1,
+"position": 79
+},
+{
+"query": "インド料理 ドーサ",
+"page": "dosa",
+"clicks": 0,
+"impressions": 1,
+"position": 58
+},
+{
+"query": "インド料理サモサ",
+"page": "samosa",
+"clicks": 0,
+"impressions": 1,
+"position": 58
+},
+{
+"query": "インド料理ドーサ",
+"page": "dosa",
+"clicks": 0,
+"impressions": 1,
+"position": 42
+},
+{
+"query": "インムチャーハン クックパッド",
+"page": "dalbhat",
+"clicks": 0,
+"impressions": 2,
+"position": 11
+},
+{
+"query": "インムチャーハン クックパッド",
+"page": "inmuchahan",
+"clicks": 0,
+"impressions": 2,
+"position": 11
+},
+{
+"query": "インムチャーハン クックパッド",
+"page": "khorkhog",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "インムチャーハン クックパッド",
+"page": "panipuri",
+"clicks": 0,
+"impressions": 2,
+"position": 11
+},
+{
+"query": "インムチャーハン チキンライス",
+"page": "inmuchahan",
+"clicks": 0,
+"impressions": 3,
+"position": 9.3333
+},
+{
+"query": "インムチャーハン 中国",
+"page": "inmuchahan",
+"clicks": 0,
+"impressions": 9,
+"position": 8.2222
+},
+{
+"query": "インムチャーハン 作ってみた",
+"page": "inmuchahan",
+"clicks": 0,
+"impressions": 2,
+"position": 8
+},
+{
+"query": "インムチャーハン 作り方",
+"page": "crnirizot",
+"clicks": 0,
+"impressions": 2,
+"position": 8
+},
+{
+"query": "インムチャーハン 作り方",
+"page": "dalbhat",
+"clicks": 0,
+"impressions": 1,
+"position": 7
+},
+{
+"query": "インムチャーハン 作り方",
+"page": "khorkhog",
+"clicks": 0,
+"impressions": 3,
+"position": 7.6667
+},
+{
+"query": "インムチャーハン 作り方",
+"page": "panipuri",
+"clicks": 0,
+"impressions": 1,
+"position": 7
+},
+{
+"query": "インムチャーハン 冷凍",
+"page": "encebollado",
+"clicks": 0,
+"impressions": 16,
+"position": 10.3125
+},
+{
+"query": "インムチャーハン 冷凍",
+"page": "inmuchahan",
+"clicks": 0,
+"impressions": 16,
+"position": 10.3125
+},
+{
+"query": "インムチャーハン 材料",
+"page": "inmuchahan",
+"clicks": 0,
+"impressions": 1,
+"position": 7
+},
+{
+"query": "インムチャーハン 画像",
+"page": "inmuchahan",
+"clicks": 0,
+"impressions": 9,
+"position": 1.7778
+},
+{
+"query": "インムチャーハンの作り方",
+"page": "dalbhat",
+"clicks": 0,
+"impressions": 1,
+"position": 6
+},
+{
+"query": "インムチャーハンの作り方",
+"page": "inmuchahan",
+"clicks": 0,
+"impressions": 2,
+"position": 6
+},
+{
+"query": "インムチャーハンの作り方",
+"page": "khorkhog",
+"clicks": 0,
+"impressions": 1,
+"position": 9
+},
+{
+"query": "インムチャーハンの作り方",
+"page": "panipuri",
+"clicks": 0,
+"impressions": 1,
+"position": 6
+},
+{
+"query": "インムチャーハン作り方",
+"page": "inmuchahan",
+"clicks": 0,
+"impressions": 9,
+"position": 6.5556
+},
+{
+"query": "ウィンナー シュニッツェル",
+"page": "schnitzel",
+"clicks": 0,
+"impressions": 1,
+"position": 47
+},
+{
+"query": "ウィンナーシュニッツェル",
+"page": "schnitzel",
+"clicks": 0,
+"impressions": 1,
+"position": 30
+},
+{
+"query": "ウィンナーシュニッツェルとは",
+"page": "schnitzel",
+"clicks": 0,
+"impressions": 1,
+"position": 67
+},
+{
+"query": "ウィーン カツレツ",
+"page": "schnitzel",
+"clicks": 0,
+"impressions": 1,
+"position": 64
+},
+{
+"query": "ウインナーシュニッツェルとは",
+"page": "schnitzel",
+"clicks": 0,
+"impressions": 1,
+"position": 64
+},
+{
+"query": "ウガリ レシピ",
+"page": "ugali",
+"clicks": 0,
+"impressions": 1,
+"position": 39
+},
+{
+"query": "ウガンダ マトケ 果物",
+"page": "matoke",
+"clicks": 0,
+"impressions": 2,
+"position": 8
+},
+{
+"query": "ウガンダ 果物 バナナ マトケ",
+"page": "matoke",
+"clicks": 0,
+"impressions": 10,
+"position": 8.3
+},
+{
+"query": "ウガンダでは果物とバナナを示す言葉が同じマトケである",
+"page": "matoke",
+"clicks": 0,
+"impressions": 2,
+"position": 11
+},
+{
+"query": "ウクライナ クリスマス 料理",
+"page": "kutia",
+"clicks": 0,
+"impressions": 1,
+"position": 18
+},
+{
+"query": "ウズベキスタン サモサ",
+"page": "samsa",
+"clicks": 0,
+"impressions": 2,
+"position": 7.5
+},
+{
+"query": "ウズベキスタン ピラフ",
+"page": "plov",
+"clicks": 0,
+"impressions": 1,
+"position": 72
+},
+{
+"query": "ウズベキスタン プロフ",
+"page": "plov",
+"clicks": 0,
+"impressions": 2,
+"position": 68
+},
+{
+"query": "ウズベキスタン 料理 プロフ",
+"page": "plov",
+"clicks": 0,
+"impressions": 2,
+"position": 67
+},
+{
+"query": "エクアドル ご飯",
+"page": "encebollado",
+"clicks": 0,
+"impressions": 1,
+"position": 62
+},
+{
+"query": "エグシスープ",
+"page": "egusi",
+"clicks": 0,
+"impressions": 4,
+"position": 12
+},
+{
+"query": "エジプト コシャリ",
+"page": "koshary",
+"clicks": 0,
+"impressions": 2,
+"position": 97
+},
+{
+"query": "エジプト ファラフェル",
+"page": "falafel",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "エジプトのファラフェルの材料は",
+"page": "falafel",
+"clicks": 0,
+"impressions": 3,
+"position": 1.6667
+},
+{
+"query": "エジプトのファラフェルの材料は何",
+"page": "falafel",
+"clicks": 0,
+"impressions": 2,
+"position": 6.5
+},
+{
+"query": "エストニア カマ",
+"page": "kama",
+"clicks": 0,
+"impressions": 1,
+"position": 9
+},
+{
+"query": "エッグ タルト",
+"page": "pasteldenata",
+"clicks": 0,
+"impressions": 1,
+"position": 69
+},
+{
+"query": "エッグタルト ポルトガル",
+"page": "pasteldenata",
+"clicks": 0,
+"impressions": 4,
+"position": 10.75
+},
+{
+"query": "エッグホッパー",
+"page": "hopper",
+"clicks": 0,
+"impressions": 19,
+"position": 8.3684
+},
+{
+"query": "エッグホッパーとは",
+"page": "hopper",
+"clicks": 0,
+"impressions": 1,
+"position": 4
+},
+{
+"query": "エマダツィ レシピ",
+"page": "emadatshi",
+"clicks": 0,
+"impressions": 1,
+"position": 74
+},
+{
+"query": "エンパナーダ",
+"page": "empanada",
+"clicks": 0,
+"impressions": 20,
+"position": 17.35
+},
+{
+"query": "エンパナーダ と は",
+"page": "empanada",
+"clicks": 0,
+"impressions": 1,
+"position": 91
+},
+{
+"query": "エンパナーダ アルゼンチン",
+"page": "empanada",
+"clicks": 0,
+"impressions": 1,
+"position": 63
+},
+{
+"query": "エンパナーダ ペルー",
+"page": "empanada",
+"clicks": 0,
+"impressions": 1,
+"position": 38
+},
+{
+"query": "エンパナーダ レシピ",
+"page": "empanada",
+"clicks": 0,
+"impressions": 3,
+"position": 33.3333
+},
+{
+"query": "エンパナーダ 中身",
+"page": "empanada",
+"clicks": 0,
+"impressions": 1,
+"position": 95
+},
+{
+"query": "エンパナーダ 作り方",
+"page": "empanada",
+"clicks": 0,
+"impressions": 1,
+"position": 68
+},
+{
+"query": "エンパナーダ 歴史",
+"page": "empanada",
+"clicks": 0,
+"impressions": 3,
+"position": 7.6667
+},
+{
+"query": "エンパナーダ 発祥",
+"page": "empanada",
+"clicks": 0,
+"impressions": 1,
+"position": 9
+},
+{
+"query": "オクラスープ アフリカ",
+"page": "daraba",
+"clicks": 0,
+"impressions": 1,
+"position": 2
+},
+{
+"query": "オリークック",
+"page": "oliebollen",
+"clicks": 0,
+"impressions": 1,
+"position": 58
+},
+{
+"query": "オリーボーレン",
+"page": "oliebollen",
+"clicks": 0,
+"impressions": 1,
+"position": 12
+},
+{
+"query": "オーストラリア ダンパー",
+"page": "damper",
+"clicks": 0,
+"impressions": 1,
+"position": 9
+},
+{
+"query": "オーストラリア パブロバ",
+"page": "pavlova",
+"clicks": 0,
+"impressions": 1,
+"position": 87
+},
+{
+"query": "オーストラリア ミートパイ",
+"page": "meatpie",
+"clicks": 0,
+"impressions": 3,
+"position": 8
+},
+{
+"query": "オーストラリア ミートパイ 歴史",
+"page": "meatpie",
+"clicks": 0,
+"impressions": 5,
+"position": 7.2
+},
+{
+"query": "オーストラリア ン ミートパイ",
+"page": "meatpie",
+"clicks": 0,
+"impressions": 1,
+"position": 60
+},
+{
+"query": "オーストラリアのミートパイ",
+"page": "meatpie",
+"clicks": 0,
+"impressions": 2,
+"position": 66
+},
+{
+"query": "オーストラリアパブロバ",
+"page": "pavlova",
+"clicks": 0,
+"impressions": 1,
+"position": 85
+},
+{
+"query": "カオソーイ",
+"page": "khaosoi",
+"clicks": 0,
+"impressions": 4,
+"position": 25.75
+},
+{
+"query": "カオソーイ レシピ",
+"page": "khaosoi",
+"clicks": 0,
+"impressions": 4,
+"position": 17.25
+},
+{
+"query": "カオソーイ 英語",
+"page": "khaosoi",
+"clicks": 0,
+"impressions": 1,
+"position": 70
+},
+{
+"query": "カオソーイガイ",
+"page": "khaosoi",
+"clicks": 0,
+"impressions": 3,
+"position": 62.3333
+},
+{
+"query": "カオナーガイ",
+"page": "khaomangai",
+"clicks": 0,
+"impressions": 5,
+"position": 46.8
+},
+{
+"query": "カオマンガイ",
+"page": "khaomangai",
+"clicks": 0,
+"impressions": 4,
+"position": 78
+},
+{
+"query": "カオマンガイ どこの料理",
+"page": "khaomangai",
+"clicks": 0,
+"impressions": 1,
+"position": 54
+},
+{
+"query": "カオマンガイ タイ 語",
+"page": "khaomangai",
+"clicks": 0,
+"impressions": 1,
+"position": 98
+},
+{
+"query": "カオマンガイ レシピ 本格",
+"page": "khaomangai",
+"clicks": 0,
+"impressions": 1,
+"position": 16
+},
+{
+"query": "カオマンガイ 味",
+"page": "khaomangai",
+"clicks": 0,
+"impressions": 2,
+"position": 75
+},
+{
+"query": "カオマンガイ 本場",
+"page": "khaomangai",
+"clicks": 0,
+"impressions": 3,
+"position": 65.6667
+},
+{
+"query": "カオマンガイ 歴史",
+"page": "khaomangai",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "カオマンガイ 発祥",
+"page": "khaomangai",
+"clicks": 0,
+"impressions": 1,
+"position": 5
+},
+{
+"query": "カオマンガイどこの料理",
+"page": "khaomangai",
+"clicks": 0,
+"impressions": 2,
+"position": 54
+},
+{
+"query": "カオマンガイ味",
+"page": "khaomangai",
+"clicks": 0,
+"impressions": 1,
+"position": 65
+},
+{
+"query": "カオモッガイ",
+"page": "khaomangai",
+"clicks": 0,
+"impressions": 7,
+"position": 56.7143
+},
+{
+"query": "カザフスタン ベシュバルマク",
+"page": "beshbarmak",
+"clicks": 0,
+"impressions": 2,
+"position": 5.5
+},
+{
+"query": "カシューパ レシピ",
+"page": "xerem",
+"clicks": 0,
+"impressions": 1,
+"position": 20
+},
+{
+"query": "カチュパ",
+"page": "cachupa",
+"clicks": 0,
+"impressions": 3,
+"position": 11.3333
+},
+{
+"query": "カチューバ",
+"page": "cachupa",
+"clicks": 0,
+"impressions": 3,
+"position": 16.6667
+},
+{
+"query": "カチューパ レシピ",
+"page": "cachupa",
+"clicks": 0,
+"impressions": 21,
+"position": 9.3333
+},
+{
+"query": "カチューパ 料理",
+"page": "cachupa",
+"clicks": 0,
+"impressions": 7,
+"position": 8
+},
+{
+"query": "カチューパレシピ",
+"page": "cachupa",
+"clicks": 0,
+"impressions": 4,
+"position": 9.75
+},
+{
+"query": "カナダ バター タルト",
+"page": "buttertart",
+"clicks": 0,
+"impressions": 2,
+"position": 17
+},
+{
+"query": "カナダ バタータルト",
+"page": "buttertart",
+"clicks": 0,
+"impressions": 12,
+"position": 11
+},
+{
+"query": "カナダ ポテト",
+"page": "poutine",
+"clicks": 0,
+"impressions": 1,
+"position": 69
+},
+{
+"query": "カナダ 料理 プーティン",
+"page": "poutine",
+"clicks": 0,
+"impressions": 2,
+"position": 76.5
+},
+{
+"query": "カナダ 食べ物 バタータルト",
+"page": "buttertart",
+"clicks": 0,
+"impressions": 1,
+"position": 9
+},
+{
+"query": "カナダ 食べ物 プーティン",
+"page": "poutine",
+"clicks": 0,
+"impressions": 1,
+"position": 55
+},
+{
+"query": "カナダ 食べ物プーティン",
+"page": "poutine",
+"clicks": 0,
+"impressions": 1,
+"position": 57
+},
+{
+"query": "カナダバタータルト",
+"page": "buttertart",
+"clicks": 0,
+"impressions": 4,
+"position": 9.5
+},
+{
+"query": "カナダ料理 プーティン",
+"page": "poutine",
+"clicks": 0,
+"impressions": 1,
+"position": 61
+},
+{
+"query": "カナダ食べ物プーティン",
+"page": "poutine",
+"clicks": 0,
+"impressions": 1,
+"position": 58
+},
+{
+"query": "カパオ",
+"page": "krapao",
+"clicks": 0,
+"impressions": 3,
+"position": 54.6667
+},
+{
+"query": "カパナ",
+"page": "kapana",
+"clicks": 0,
+"impressions": 1,
+"position": 6
+},
+{
+"query": "カブサ 料理",
+"page": "kabsa",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "カブリプラオ",
+"page": "kabulipulao",
+"clicks": 0,
+"impressions": 2,
+"position": 65.5
+},
+{
+"query": "カリー ヴルスト 本格 レシピ",
+"page": "currywurst",
+"clicks": 0,
+"impressions": 5,
+"position": 8.6
+},
+{
+"query": "カリーヴルスト",
+"page": "currywurst",
+"clicks": 0,
+"impressions": 4,
+"position": 11
+},
+{
+"query": "カルボナーラ とは",
+"page": "carbonara",
+"clicks": 0,
+"impressions": 1,
+"position": 78
+},
+{
+"query": "カルボナーラ どこの国",
+"page": "carbonara",
+"clicks": 0,
+"impressions": 1,
+"position": 69
+},
+{
+"query": "カルボナーラ 定義",
+"page": "carbonara",
+"clicks": 0,
+"impressions": 1,
+"position": 84
+},
+{
+"query": "カルボナーラ 歴史",
+"page": "carbonara",
+"clicks": 0,
+"impressions": 2,
+"position": 25
+},
+{
+"query": "カルボナーラ 海外",
+"page": "carbonara",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "カルボナーラどこの国",
+"page": "carbonara",
+"clicks": 0,
+"impressions": 1,
+"position": 71
+},
+{
+"query": "カルボナーラ定義",
+"page": "carbonara",
+"clicks": 0,
+"impressions": 1,
+"position": 84
+},
+{
+"query": "カルヤランピーラッカ",
+"page": "karjalanpiirakka",
+"clicks": 0,
+"impressions": 1,
+"position": 9
+},
+{
+"query": "カルヤランピーラッカとは",
+"page": "karjalanpiirakka",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "カーオソーイ",
+"page": "khaosoi",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "カーボベルデ タコ",
+"page": "bafa",
+"clicks": 0,
+"impressions": 1,
+"position": 6
+},
+{
+"query": "カーボベルデ 料理",
+"page": "cachupa",
+"clicks": 0,
+"impressions": 4,
+"position": 32.75
+},
+{
+"query": "カーボベルデ 料理 レシピ",
+"page": "cachupa",
+"clicks": 0,
+"impressions": 2,
+"position": 3.5
+},
+{
+"query": "カーボロネロ レシピ スープ",
+"page": "ribollita",
+"clicks": 0,
+"impressions": 3,
+"position": 1
+},
+{
+"query": "ガジョ",
+"page": "gallopinto",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "ガスパチュエロ",
+"page": "gazpacho",
+"clicks": 0,
+"impressions": 1,
+"position": 8
+},
+{
+"query": "ガスパチョ とは",
+"page": "gazpacho",
+"clicks": 0,
+"impressions": 10,
+"position": 81.6
+},
+{
+"query": "ガスパチョ スペイン",
+"page": "gazpacho",
+"clicks": 0,
+"impressions": 1,
+"position": 70
+},
+{
+"query": "ガスパチョ 意味",
+"page": "gazpacho",
+"clicks": 0,
+"impressions": 2,
+"position": 80
+},
+{
+"query": "ガッパオ",
+"page": "krapao",
+"clicks": 0,
+"impressions": 4,
+"position": 64.75
+},
+{
+"query": "ガパオ",
+"page": "krapao",
+"clicks": 0,
+"impressions": 1,
+"position": 7
+},
+{
+"query": "ガパオ 国",
+"page": "krapao",
+"clicks": 0,
+"impressions": 1,
+"position": 89
+},
+{
+"query": "ガパオライス 韓国語",
+"page": "krapao",
+"clicks": 0,
+"impressions": 3,
+"position": 10.3333
+},
+{
+"query": "ガパオライスでッ",
+"page": "krapao",
+"clicks": 0,
+"impressions": 1,
+"position": 6
+},
+{
+"query": "ガレット どこ の 国",
+"page": "galette",
+"clicks": 0,
+"impressions": 1,
+"position": 98
+},
+{
+"query": "ガレット 発祥",
+"page": "galette",
+"clicks": 0,
+"impressions": 1,
+"position": 89
+},
+{
+"query": "ガンボ とは",
+"page": "gumbo",
+"clicks": 0,
+"impressions": 3,
+"position": 74.6667
+},
+{
+"query": "ガンボ シチュー",
+"page": "gumbo",
+"clicks": 0,
+"impressions": 1,
+"position": 81
+},
+{
+"query": "ガンボ ルイジアナ",
+"page": "gumbo",
+"clicks": 0,
+"impressions": 2,
+"position": 9
+},
+{
+"query": "ガンボ レシピ",
+"page": "gumbo",
+"clicks": 0,
+"impressions": 3,
+"position": 26.6667
+},
+{
+"query": "ガンボ レシピ 本場",
+"page": "gumbo",
+"clicks": 0,
+"impressions": 3,
+"position": 11.6667
+},
+{
+"query": "ガンボ レシピ 本格",
+"page": "gumbo",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "ガンボ 作り方",
+"page": "gumbo",
+"clicks": 0,
+"impressions": 3,
+"position": 77.6667
+},
+{
+"query": "ガンボ 意味",
+"page": "gumbo",
+"clicks": 0,
+"impressions": 1,
+"position": 79
+},
+{
+"query": "ガンボスープ 本場 レシピ",
+"page": "gumbo",
+"clicks": 0,
+"impressions": 1,
+"position": 47
+},
+{
+"query": "ガンボー",
+"page": "gumbo",
+"clicks": 0,
+"impressions": 13,
+"position": 77.8462
+},
+{
+"query": "ガーナ フフ",
+"page": "fufu",
+"clicks": 0,
+"impressions": 2,
+"position": 9.5
+},
+{
+"query": "ガーナ ワチェ",
+"page": "waakye",
+"clicks": 0,
+"impressions": 1,
+"position": 7
+},
+{
+"query": "ガーナの主食",
+"page": "fufu",
+"clicks": 0,
+"impressions": 1,
+"position": 17
+},
+{
+"query": "ガーナの料理",
+"page": "fufu",
+"clicks": 0,
+"impressions": 2,
+"position": 20
+},
+{
+"query": "ガーナふふ",
+"page": "fufu",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "ガーナフフ",
+"page": "fufu",
+"clicks": 0,
+"impressions": 3,
+"position": 10.3333
+},
+{
+"query": "キッカブの作り方",
+"page": "kibbeh",
+"clicks": 0,
+"impressions": 20,
+"position": 5.25
+},
+{
+"query": "キッベ",
+"page": "kibbeh",
+"clicks": 0,
+"impressions": 3,
+"position": 8
+},
+{
+"query": "キリシ",
+"page": "kilishi",
+"clicks": 0,
+"impressions": 7,
+"position": 7
+},
+{
+"query": "ギニア 料理",
+"page": "rizgras",
+"clicks": 0,
+"impressions": 3,
+"position": 6
+},
+{
+"query": "ギリシャ ヴァシロピタ",
+"page": "vasilopita",
+"clicks": 0,
+"impressions": 9,
+"position": 8.7778
+},
+{
+"query": "ギリシャ料理 のムサカの主な材料は",
+"page": "moussaka",
+"clicks": 0,
+"impressions": 1,
+"position": 6
+},
+{
+"query": "ギリシャ料理 ムサカ",
+"page": "moussaka",
+"clicks": 0,
+"impressions": 2,
+"position": 10
+},
+{
+"query": "ギリシャ料理のムサカの主な材料は",
+"page": "moussaka",
+"clicks": 0,
+"impressions": 4,
+"position": 6.75
+},
+{
+"query": "ギリシャ料理のムサカの主な材料は何？",
+"page": "moussaka",
+"clicks": 0,
+"impressions": 2,
+"position": 6
+},
+{
+"query": "ギリシャ料理のムサカの主な材料は？",
+"page": "moussaka",
+"clicks": 0,
+"impressions": 2,
+"position": 6.5
+},
+{
+"query": "クジラ汁",
+"page": "kujirajiru",
+"clicks": 0,
+"impressions": 1,
+"position": 2
+},
+{
+"query": "クスクス と は",
+"page": "couscous",
+"clicks": 0,
+"impressions": 3,
+"position": 96.3333
+},
+{
+"query": "クスクス どうやって作る",
+"page": "couscous",
+"clicks": 0,
+"impressions": 2,
+"position": 9.5
+},
+{
+"query": "クタブ",
+"page": "qutab",
+"clicks": 0,
+"impressions": 11,
+"position": 9.1818
+},
+{
+"query": "クチア",
+"page": "kutia",
+"clicks": 0,
+"impressions": 8,
+"position": 48.625
+},
+{
+"query": "クラムガン",
+"page": "clamchowder",
+"clicks": 0,
+"impressions": 1,
+"position": 17
+},
+{
+"query": "クラント 料理",
+"page": "curanto",
+"clicks": 0,
+"impressions": 2,
+"position": 5
+},
+{
+"query": "クリスマス ターキー レシピ",
+"page": "roastturkey",
+"clicks": 0,
+"impressions": 1,
+"position": 16
+},
+{
+"query": "クリスマス ディナー アメリカ",
+"page": "christmas",
+"clicks": 0,
+"impressions": 1,
+"position": 73
+},
+{
+"query": "クリスマス プディング",
+"page": "xmaspudding",
+"clicks": 0,
+"impressions": 1,
+"position": 31
+},
+{
+"query": "クリスマス プディング レシピ 本格",
+"page": "xmaspudding",
+"clicks": 0,
+"impressions": 1,
+"position": 17
+},
+{
+"query": "クリスマス 七面鳥 ヨーロッパ",
+"page": "roastturkey",
+"clicks": 0,
+"impressions": 1,
+"position": 20
+},
+{
+"query": "クリスマス 七面鳥 中身",
+"page": "roastturkey",
+"clicks": 0,
+"impressions": 1,
+"position": 16
+},
+{
+"query": "クリスマス 世界の料理",
+"page": "features",
+"clicks": 0,
+"impressions": 1,
+"position": 7
+},
+{
+"query": "クリスマス 料理 世界",
+"page": "christmas",
+"clicks": 0,
+"impressions": 2,
+"position": 77
+},
+{
+"query": "クリスマス 料理 世界",
+"page": "features",
+"clicks": 0,
+"impressions": 3,
+"position": 44.3333
+},
+{
+"query": "クリスマスに食べるもの 世界",
+"page": "features",
+"clicks": 0,
+"impressions": 1,
+"position": 5
+},
+{
+"query": "クリスマスターキー",
+"page": "roastturkey",
+"clicks": 0,
+"impressions": 1,
+"position": 17
+},
+{
+"query": "クリスマスターキー 作り方",
+"page": "roastturkey",
+"clicks": 0,
+"impressions": 1,
+"position": 17
+},
+{
+"query": "クリスマス料理 世界",
+"page": "christmas",
+"clicks": 0,
+"impressions": 1,
+"position": 74
+},
+{
+"query": "クリスマス料理 世界",
+"page": "features",
+"clicks": 0,
+"impressions": 1,
+"position": 59
+},
+{
+"query": "クリュ と は 料理",
+"page": "poissoncru",
+"clicks": 0,
+"impressions": 3,
+"position": 12.6667
+},
+{
+"query": "クルト",
+"page": "qurutob",
+"clicks": 0,
+"impressions": 1,
+"position": 36
+},
+{
+"query": "クルト 作り方",
+"page": "qurutob",
+"clicks": 0,
+"impressions": 1,
+"position": 9
+},
+{
+"query": "クルト 食べ物",
+"page": "qurutob",
+"clicks": 0,
+"impressions": 3,
+"position": 42.3333
+},
+{
+"query": "クルトブ",
+"page": "qurutob",
+"clicks": 0,
+"impressions": 6,
+"position": 10.1667
+},
+{
+"query": "グアテマラ ペピアン",
+"page": "pepian",
+"clicks": 0,
+"impressions": 1,
+"position": 6
+},
+{
+"query": "ケニア ウガリ",
+"page": "ugali",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "ケニア マンダジ",
+"page": "mandazi",
+"clicks": 0,
+"impressions": 4,
+"position": 9.75
+},
+{
+"query": "ケバブ にんにく",
+"page": "sarimsakkebap",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "ケバブ にんにく入ってる",
+"page": "sarimsakkebap",
+"clicks": 0,
+"impressions": 6,
+"position": 7.8333
+},
+{
+"query": "ケバブ レシピ 本格",
+"page": "iskender",
+"clicks": 0,
+"impressions": 1,
+"position": 26
+},
+{
+"query": "ケレウェレ",
+"page": "kelewele",
+"clicks": 0,
+"impressions": 1,
+"position": 4
+},
+{
+"query": "ケワダツィ",
+"page": "emadatshi",
+"clicks": 0,
+"impressions": 3,
+"position": 49.3333
+},
+{
+"query": "ケーゼ シュペッツレ",
+"page": "kasespatzle",
+"clicks": 0,
+"impressions": 1,
+"position": 96
+},
+{
+"query": "ケーゼシュペッツレ 作り方",
+"page": "kasespatzle",
+"clicks": 0,
+"impressions": 1,
+"position": 26
+},
+{
+"query": "コサリ レシピ",
+"page": "gosari",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "コサリとは",
+"page": "gosari",
+"clicks": 0,
+"impressions": 1,
+"position": 8
+},
+{
+"query": "コサリナムル",
+"page": "gosari",
+"clicks": 0,
+"impressions": 8,
+"position": 10.5
+},
+{
+"query": "コシャリ",
+"page": "koshary",
+"clicks": 0,
+"impressions": 2,
+"position": 54
+},
+{
+"query": "コロンビア アレパ",
+"page": "arepa",
+"clicks": 0,
+"impressions": 1,
+"position": 19
+},
+{
+"query": "コンカルネ",
+"page": "chiliconcarne",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "コンクフリッター",
+"page": "conchfritters",
+"clicks": 0,
+"impressions": 8,
+"position": 8.625
+},
+{
+"query": "コンボ と は 料理",
+"page": "kombo",
+"clicks": 0,
+"impressions": 2,
+"position": 10.5
+},
+{
+"query": "ゴジナキ",
+"page": "gozinaki",
+"clicks": 0,
+"impressions": 8,
+"position": 7.25
+},
+{
+"query": "ゴジナキ レシピ",
+"page": "gozinaki",
+"clicks": 0,
+"impressions": 6,
+"position": 4
+},
+{
+"query": "サウジアラビア カブサ",
+"page": "kabsa",
+"clicks": 0,
+"impressions": 1,
+"position": 84
+},
+{
+"query": "サウジアラビア カプサ",
+"page": "kabsa",
+"clicks": 0,
+"impressions": 1,
+"position": 59
+},
+{
+"query": "サザ 料理",
+"page": "sadza",
+"clicks": 0,
+"impressions": 1,
+"position": 4
+},
+{
+"query": "サザ 食べ物",
+"page": "sadza",
+"clicks": 0,
+"impressions": 1,
+"position": 7
+},
+{
+"query": "サテ アヤム",
+"page": "satay",
+"clicks": 0,
+"impressions": 2,
+"position": 29.5
+},
+{
+"query": "サテアヤム",
+"page": "satay",
+"clicks": 0,
+"impressions": 6,
+"position": 15.3333
+},
+{
+"query": "サテアヤム レシピ",
+"page": "satay",
+"clicks": 0,
+"impressions": 9,
+"position": 4.7778
+},
+{
+"query": "サテアヤムとは",
+"page": "satay",
+"clicks": 0,
+"impressions": 4,
+"position": 8.75
+},
+{
+"query": "サテ・アヤム",
+"page": "satay",
+"clicks": 0,
+"impressions": 3,
+"position": 9.3333
+},
+{
+"query": "サビーチェ",
+"page": "ceviche",
+"clicks": 0,
+"impressions": 2,
+"position": 92.5
+},
+{
+"query": "サムゲタン と は レシピ",
+"page": "samgyetang",
+"clicks": 0,
+"impressions": 2,
+"position": 10
+},
+{
+"query": "サムゲタン とは",
+"page": "samgyetang",
+"clicks": 0,
+"impressions": 1,
+"position": 95
+},
+{
+"query": "サムゲタン タレ",
+"page": "samgyetang",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "サムゲタン レシピ",
+"page": "samgyetang",
+"clicks": 0,
+"impressions": 4,
+"position": 7.25
+},
+{
+"query": "サムゲタン 材料",
+"page": "samgyetang",
+"clicks": 0,
+"impressions": 1,
+"position": 78
+},
+{
+"query": "サムゲタンの材料",
+"page": "samgyetang",
+"clicks": 0,
+"impressions": 1,
+"position": 51
+},
+{
+"query": "サムゲタン韓国",
+"page": "samgyetang",
+"clicks": 0,
+"impressions": 1,
+"position": 28
+},
+{
+"query": "サムサ",
+"page": "samosa",
+"clicks": 0,
+"impressions": 1,
+"position": 90
+},
+{
+"query": "サムサ",
+"page": "samsa",
+"clicks": 0,
+"impressions": 7,
+"position": 11.2857
+},
+{
+"query": "サムサ ウズベキスタン",
+"page": "samsa",
+"clicks": 0,
+"impressions": 1,
+"position": 6
+},
+{
+"query": "サムジャタン",
+"page": "samgyetang",
+"clicks": 0,
+"impressions": 2,
+"position": 8
+},
+{
+"query": "サモア パルサミ",
+"page": "palusami",
+"clicks": 0,
+"impressions": 5,
+"position": 5.6
+},
+{
+"query": "サモサ",
+"page": "samosa",
+"clicks": 0,
+"impressions": 125,
+"position": 9.768
+},
+{
+"query": "サモサ と は",
+"page": "samosa",
+"clicks": 0,
+"impressions": 1,
+"position": 93
+},
+{
+"query": "サモサ とは",
+"page": "samosa",
+"clicks": 0,
+"impressions": 1,
+"position": 92
+},
+{
+"query": "サモサ インド",
+"page": "samosa",
+"clicks": 0,
+"impressions": 2,
+"position": 70
+},
+{
+"query": "サモサ ウズベキスタン",
+"page": "samsa",
+"clicks": 0,
+"impressions": 6,
+"position": 7.8333
+},
+{
+"query": "サモサ 中身",
+"page": "samosa",
+"clicks": 0,
+"impressions": 1,
+"position": 89
+},
+{
+"query": "サモサ 作り方",
+"page": "samosa",
+"clicks": 0,
+"impressions": 1,
+"position": 60
+},
+{
+"query": "サモサ 食べ方",
+"page": "samosa",
+"clicks": 0,
+"impressions": 11,
+"position": 14.1818
+},
+{
+"query": "サモサの作り方",
+"page": "samosa",
+"clicks": 0,
+"impressions": 1,
+"position": 47
+},
+{
+"query": "サモサチャート",
+"page": "samosa",
+"clicks": 0,
+"impressions": 1,
+"position": 48
+},
+{
+"query": "サモサ中身",
+"page": "samosa",
+"clicks": 0,
+"impressions": 1,
+"position": 97
+},
+{
+"query": "サモサ作り方",
+"page": "samosa",
+"clicks": 0,
+"impressions": 1,
+"position": 60
+},
+{
+"query": "サモサ食べ方",
+"page": "samosa",
+"clicks": 0,
+"impressions": 3,
+"position": 28.3333
+},
+{
+"query": "サルタ 料理",
+"page": "saltah",
+"clicks": 0,
+"impressions": 3,
+"position": 10.6667
+},
+{
+"query": "サルティーニャ",
+"page": "saltena",
+"clicks": 0,
+"impressions": 2,
+"position": 14.5
+},
+{
+"query": "サルティーヤ",
+"page": "saltena",
+"clicks": 0,
+"impressions": 2,
+"position": 9.5
+},
+{
+"query": "サルテーニャ",
+"page": "saltena",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "サルート と は 料理",
+"page": "saltah",
+"clicks": 0,
+"impressions": 2,
+"position": 9
+},
+{
+"query": "サンコーチョ レシピ",
+"page": "biryani",
+"clicks": 0,
+"impressions": 1,
+"position": 2
+},
+{
+"query": "サンコーチョ レシピ",
+"page": "fishchips",
+"clicks": 0,
+"impressions": 1,
+"position": 2
+},
+{
+"query": "サンコーチョ レシピ",
+"page": "tessa",
+"clicks": 0,
+"impressions": 1,
+"position": 2
+},
+{
+"query": "ザージャン レシピ",
+"page": "zhajiangmian",
+"clicks": 0,
+"impressions": 1,
+"position": 20
+},
+{
+"query": "ザージャー麺",
+"page": "zhajiangmian",
+"clicks": 0,
+"impressions": 1,
+"position": 41
+},
+{
+"query": "シニガ",
+"page": "sinigang",
+"clicks": 0,
+"impressions": 2,
+"position": 11
+},
+{
+"query": "シニガン",
+"page": "sinigang",
+"clicks": 0,
+"impressions": 265,
+"position": 8.9585
+},
+{
+"query": "シニガン レシピ",
+"page": "sinigang",
+"clicks": 0,
+"impressions": 1,
+"position": 77
+},
+{
+"query": "シマ アフリカ",
+"page": "nsima",
+"clicks": 0,
+"impressions": 2,
+"position": 10.5
+},
+{
+"query": "シマ アフリカ料理",
+"page": "nsima",
+"clicks": 0,
+"impressions": 1,
+"position": 12
+},
+{
+"query": "シマ マラウイ",
+"page": "nsima",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "シマ 作り方",
+"page": "nsima",
+"clicks": 0,
+"impressions": 5,
+"position": 9.4
+},
+{
+"query": "シマ 食べ物",
+"page": "nsima",
+"clicks": 0,
+"impressions": 3,
+"position": 22.6667
+},
+{
+"query": "シュトーレン わざわざ",
+"page": "stollen",
+"clicks": 0,
+"impressions": 3,
+"position": 6.3333
+},
+{
+"query": "シュトーレン ドイツ",
+"page": "stollen",
+"clicks": 0,
+"impressions": 1,
+"position": 96
+},
+{
+"query": "シュトーレン ドライフルーツ 漬け込み",
+"page": "stollen",
+"clicks": 0,
+"impressions": 1,
+"position": 2
+},
+{
+"query": "シュトーレン レシピ ドイツ",
+"page": "stollen",
+"clicks": 0,
+"impressions": 2,
+"position": 49.5
+},
+{
+"query": "シュトーレン 仕込み いつから",
+"page": "stollen",
+"clicks": 0,
+"impressions": 1,
+"position": 6
+},
+{
+"query": "シュトーレン 作り方 本場",
+"page": "stollen",
+"clicks": 0,
+"impressions": 1,
+"position": 29
+},
+{
+"query": "シュトーレン 本場 の レシピ",
+"page": "stollen",
+"clicks": 0,
+"impressions": 1,
+"position": 29
+},
+{
+"query": "シュトーレン 本格 レシピ",
+"page": "stollen",
+"clicks": 0,
+"impressions": 1,
+"position": 1
+},
+{
+"query": "シュトーレン 由来",
+"page": "stollen",
+"clicks": 0,
+"impressions": 1,
+"position": 29
+},
+{
+"query": "シュトーレンドイツ",
+"page": "stollen",
+"clicks": 0,
+"impressions": 1,
+"position": 96
+},
+{
+"query": "シュトーレンフルーツ漬け込み",
+"page": "stollen",
+"clicks": 0,
+"impressions": 1,
+"position": 2
+},
+{
+"query": "シュニッチェル",
+"page": "schnitzel",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "シュニッツェル",
+"page": "schnitzel",
+"clicks": 0,
+"impressions": 26,
+"position": 15.1538
+},
+{
+"query": "シュペッツレ レシピ",
+"page": "kasespatzle",
+"clicks": 0,
+"impressions": 1,
+"position": 51
+},
+{
+"query": "ショットブッラル",
+"page": "kottbullar",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "ショットブラールとは",
+"page": "kottbullar",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "ジャオズ",
+"page": "jiaozi",
+"clicks": 0,
+"impressions": 4,
+"position": 6.75
+},
+{
+"query": "ジャマイカ アキー&ソルトフィッシュ",
+"page": "ackee",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "ジャマイカ 料理",
+"page": "jerk",
+"clicks": 0,
+"impressions": 1,
+"position": 9
+},
+{
+"query": "ジャンバラヤ",
+"page": "jambalaya",
+"clicks": 0,
+"impressions": 10,
+"position": 12.5
+},
+{
+"query": "ジャンバラヤ どこ の料理",
+"page": "jambalaya",
+"clicks": 0,
+"impressions": 1,
+"position": 90
+},
+{
+"query": "ジャンバラヤ どこの料理",
+"page": "jambalaya",
+"clicks": 0,
+"impressions": 1,
+"position": 86
+},
+{
+"query": "ジャンバラヤ 意味",
+"page": "jambalaya",
+"clicks": 0,
+"impressions": 1,
+"position": 78
+},
+{
+"query": "ジャー ジャー 麺 中国",
+"page": "zhajiangmian",
+"clicks": 0,
+"impressions": 1,
+"position": 63
+},
+{
+"query": "ジャークチキン",
+"page": "jerk",
+"clicks": 0,
+"impressions": 1,
+"position": 78
+},
+{
+"query": "ジャークチキン 作り方",
+"page": "jerk",
+"clicks": 0,
+"impressions": 1,
+"position": 70
+},
+{
+"query": "ジャークチキンの作り方",
+"page": "jerk",
+"clicks": 0,
+"impressions": 1,
+"position": 67
+},
+{
+"query": "ジャークチキン作り方",
+"page": "jerk",
+"clicks": 0,
+"impressions": 1,
+"position": 72
+},
+{
+"query": "ジャージャン",
+"page": "zhajiangmian",
+"clicks": 0,
+"impressions": 1,
+"position": 33
+},
+{
+"query": "ジャージャー麺 とは",
+"page": "zhajiangmian",
+"clicks": 0,
+"impressions": 1,
+"position": 73
+},
+{
+"query": "ジャージャー麺 中国",
+"page": "zhajiangmian",
+"clicks": 0,
+"impressions": 1,
+"position": 61
+},
+{
+"query": "ジャージャー麺中国",
+"page": "zhajiangmian",
+"clicks": 0,
+"impressions": 1,
+"position": 62
+},
+{
+"query": "ジュッドマットガーデボウネン",
+"page": "judd",
+"clicks": 0,
+"impressions": 1,
+"position": 6
+},
+{
+"query": "ジュッド・マット・ガーデボウネン",
+"page": "judd",
+"clicks": 0,
+"impressions": 14,
+"position": 5.2143
+},
+{
+"query": "ジョロフライス",
+"page": "jollof",
+"clicks": 0,
+"impressions": 1,
+"position": 12
+},
+{
+"query": "ジョロフライスとは",
+"page": "jollof",
+"clicks": 0,
+"impressions": 1,
+"position": 61
+},
+{
+"query": "ジョージア ゴジナキ",
+"page": "gozinaki",
+"clicks": 0,
+"impressions": 1,
+"position": 8
+},
+{
+"query": "スアサット",
+"page": "suaasat",
+"clicks": 0,
+"impressions": 7,
+"position": 6
+},
+{
+"query": "スイス 食べ物 ラクレット",
+"page": "raclette",
+"clicks": 0,
+"impressions": 1,
+"position": 9
+},
+{
+"query": "スターアップサンデー",
+"page": "xmaspudding",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "ストリングホッパー",
+"page": "hopper",
+"clicks": 0,
+"impressions": 1,
+"position": 74
+},
+{
+"query": "スノー ブロー",
+"page": "smorrebrod",
+"clicks": 0,
+"impressions": 5,
+"position": 68
+},
+{
+"query": "スブラキ",
+"page": "souvla",
+"clicks": 0,
+"impressions": 1,
+"position": 85
+},
+{
+"query": "スペイン 料理 パエリア",
+"page": "paella",
+"clicks": 0,
+"impressions": 1,
+"position": 58
+},
+{
+"query": "スペイン 食べ物 パエリア",
+"page": "paella",
+"clicks": 0,
+"impressions": 1,
+"position": 50
+},
+{
+"query": "スペインのバレンシア地方を代表する米料理",
+"page": "paella",
+"clicks": 0,
+"impressions": 1,
+"position": 9
+},
+{
+"query": "スペイン風揚げ菓子",
+"page": "churros",
+"clicks": 0,
+"impressions": 1,
+"position": 52
+},
+{
+"query": "スモーク ブリスケット 作り方",
+"page": "brisket",
+"clicks": 0,
+"impressions": 1,
+"position": 3
+},
+{
+"query": "スモークブリスケット",
+"page": "brisket",
+"clicks": 0,
+"impressions": 4,
+"position": 5.5
+},
+{
+"query": "スモーブロー",
+"page": "smorrebrod",
+"clicks": 0,
+"impressions": 8,
+"position": 9.75
+},
+{
+"query": "スヤ ナイジェリア",
+"page": "suya",
+"clicks": 0,
+"impressions": 2,
+"position": 9.5
+},
+{
+"query": "スリランカ エッグホッパー",
+"page": "hopper",
+"clicks": 0,
+"impressions": 1,
+"position": 9
+},
+{
+"query": "スロバキア 料理",
+"page": "halusky",
+"clicks": 0,
+"impressions": 1,
+"position": 23
+},
+{
+"query": "スワヒリ料理",
+"page": "ugali",
+"clicks": 0,
+"impressions": 1,
+"position": 40
+},
+{
+"query": "スヴィチコヴァー",
+"page": "svickova",
+"clicks": 0,
+"impressions": 11,
+"position": 16.0909
+},
+{
+"query": "スヴィチコヴァー レシピ",
+"page": "svickova",
+"clicks": 0,
+"impressions": 1,
+"position": 19
+},
+{
+"query": "スヴィチュコヴァー",
+"page": "svickova",
+"clicks": 0,
+"impressions": 29,
+"position": 9.3103
+},
+{
+"query": "スヴィーチコヴァー",
+"page": "svickova",
+"clicks": 0,
+"impressions": 2,
+"position": 9.5
+},
+{
+"query": "スヴィーチュコヴァー",
+"page": "svickova",
+"clicks": 0,
+"impressions": 3,
+"position": 9
+},
+{
+"query": "スープモモ",
+"page": "momo",
+"clicks": 0,
+"impressions": 1,
+"position": 75
+},
+{
+"query": "セスワ",
+"page": "seswaa",
+"clicks": 0,
+"impressions": 6,
+"position": 3.3333
+},
+{
+"query": "セネガル ヤッサ",
+"page": "yassa",
+"clicks": 0,
+"impressions": 1,
+"position": 5
+},
+{
+"query": "セネガル料理 マフェ",
+"page": "mafe",
+"clicks": 0,
+"impressions": 1,
+"position": 12
+},
+{
+"query": "セビーチェ",
+"page": "ceviche",
+"clicks": 0,
+"impressions": 1,
+"position": 14
+},
+{
+"query": "セビーチェ ペルー",
+"page": "ceviche",
+"clicks": 0,
+"impressions": 1,
+"position": 75
+},
+{
+"query": "セビーチェ 作り方",
+"page": "ceviche",
+"clicks": 0,
+"impressions": 1,
+"position": 33
+},
+{
+"query": "セビーチェ 本格 レシピ",
+"page": "ceviche",
+"clicks": 0,
+"impressions": 9,
+"position": 19.3333
+},
+{
+"query": "セビーチェペルー",
+"page": "ceviche",
+"clicks": 0,
+"impressions": 1,
+"position": 22
+},
+{
+"query": "ソパパラグアージャ",
+"page": "sopaparaguaya",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "ソムタム レシピ",
+"page": "somtam",
+"clicks": 0,
+"impressions": 2,
+"position": 10.5
+},
+{
+"query": "ソムタム レシピ 本格",
+"page": "somtam",
+"clicks": 0,
+"impressions": 3,
+"position": 31.3333
+},
+{
+"query": "ソルトフィッシュ",
+"page": "ackee",
+"clicks": 0,
+"impressions": 3,
+"position": 8
+},
+{
+"query": "ソンタム",
+"page": "somtam",
+"clicks": 0,
+"impressions": 2,
+"position": 78.5
+},
+{
+"query": "タイ ソムタム",
+"page": "somtam",
+"clicks": 0,
+"impressions": 3,
+"position": 71.3333
+},
+{
+"query": "タイ 鶏肉 料理",
+"page": "khaomangai",
+"clicks": 0,
+"impressions": 1,
+"position": 76
+},
+{
+"query": "タオマンガイ",
+"page": "khaomangai",
+"clicks": 0,
+"impressions": 2,
+"position": 67.5
+},
+{
+"query": "タジン",
+"page": "tagine",
+"clicks": 0,
+"impressions": 15,
+"position": 9.1333
+},
+{
+"query": "タジン どこの国",
+"page": "tagine",
+"clicks": 0,
+"impressions": 1,
+"position": 18
+},
+{
+"query": "タジン モロッコ",
+"page": "tagine",
+"clicks": 0,
+"impressions": 7,
+"position": 15.5714
+},
+{
+"query": "タジン 料理",
+"page": "tagine",
+"clicks": 0,
+"impressions": 1,
+"position": 66
+},
+{
+"query": "タジン 鍋",
+"page": "tagine",
+"clicks": 0,
+"impressions": 1,
+"position": 29
+},
+{
+"query": "タジン料理",
+"page": "tagine",
+"clicks": 0,
+"impressions": 1,
+"position": 69
+},
+{
+"query": "タジン鍋 モロッコ",
+"page": "tagine",
+"clicks": 0,
+"impressions": 1,
+"position": 32
+},
+{
+"query": "タジーン",
+"page": "tagine",
+"clicks": 0,
+"impressions": 2,
+"position": 10.5
+},
+{
+"query": "タッカンマリ",
+"page": "samgyetang",
+"clicks": 0,
+"impressions": 3,
+"position": 1
+},
+{
+"query": "タマレ",
+"page": "tamales",
+"clicks": 0,
+"impressions": 1,
+"position": 96
+},
+{
+"query": "タマレスとは",
+"page": "tamales",
+"clicks": 0,
+"impressions": 1,
+"position": 97
+},
+{
+"query": "タンイェン",
+"page": "tangyuan",
+"clicks": 0,
+"impressions": 6,
+"position": 68.3333
+},
+{
+"query": "タンユェンとは",
+"page": "tangyuan",
+"clicks": 0,
+"impressions": 1,
+"position": 8
+},
+{
+"query": "タンユエン",
+"page": "tangyuan",
+"clicks": 0,
+"impressions": 2,
+"position": 13
+},
+{
+"query": "タンユエン 中国",
+"page": "tangyuan",
+"clicks": 0,
+"impressions": 1,
+"position": 24
+},
+{
+"query": "ターキー",
+"page": "roastturkey",
+"clicks": 0,
+"impressions": 4,
+"position": 7.25
+},
+{
+"query": "ターキー料理",
+"page": "roastturkey",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "ダブルス レシピ",
+"page": "doubles",
+"clicks": 0,
+"impressions": 2,
+"position": 8
+},
+{
+"query": "ダブルス 料理",
+"page": "doubles",
+"clicks": 0,
+"impressions": 1,
+"position": 31
+},
+{
+"query": "ダブルス 食べ物",
+"page": "doubles",
+"clicks": 0,
+"impressions": 6,
+"position": 13.1667
+},
+{
+"query": "ダラバ",
+"page": "daraba",
+"clicks": 0,
+"impressions": 2,
+"position": 5.5
+},
+{
+"query": "ダルバート レシピ",
+"page": "dalbhat",
+"clicks": 0,
+"impressions": 2,
+"position": 1
+},
+{
+"query": "ダルバートといえばどこの国の家庭料理？",
+"page": "dalbhat",
+"clicks": 0,
+"impressions": 1,
+"position": 9
+},
+{
+"query": "ダンパー オーストラリア",
+"page": "damper",
+"clicks": 0,
+"impressions": 3,
+"position": 8.3333
+},
+{
+"query": "チェバビ",
+"page": "cevapi",
+"clicks": 0,
+"impressions": 6,
+"position": 6.8333
+},
+{
+"query": "チェバピ",
+"page": "cevapi",
+"clicks": 0,
+"impressions": 5,
+"position": 79.6
+},
+{
+"query": "チェバプチチ",
+"page": "cevapi",
+"clicks": 0,
+"impressions": 1,
+"position": 27
+},
+{
+"query": "チェブジェン",
+"page": "thieboudienne",
+"clicks": 0,
+"impressions": 3,
+"position": 20.3333
+},
+{
+"query": "チェブヤップ",
+"page": "thieboudienne",
+"clicks": 0,
+"impressions": 3,
+"position": 69.3333
+},
+{
+"query": "チェヴァピ",
+"page": "cevapi",
+"clicks": 0,
+"impressions": 2,
+"position": 11
+},
+{
+"query": "チェヴァプチチ",
+"page": "cevapi",
+"clicks": 0,
+"impressions": 1,
+"position": 12
+},
+{
+"query": "チキンムアンバ",
+"page": "moambadegalinha",
+"clicks": 0,
+"impressions": 1,
+"position": 54
+},
+{
+"query": "チキンムアンバ",
+"page": "moambe",
+"clicks": 0,
+"impressions": 4,
+"position": 52.5
+},
+{
+"query": "チビート",
+"page": "chivito",
+"clicks": 0,
+"impressions": 3,
+"position": 32
+},
+{
+"query": "チビート ウルグアイ",
+"page": "chivito",
+"clicks": 0,
+"impressions": 2,
+"position": 9.5
+},
+{
+"query": "チャカラカ",
+"page": "chakalaka",
+"clicks": 0,
+"impressions": 2,
+"position": 18
+},
+{
+"query": "チャカラカ 南アフリカ",
+"page": "chakalaka",
+"clicks": 0,
+"impressions": 1,
+"position": 15
+},
+{
+"query": "チュニジアのブリックの特徴",
+"page": "brik",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "チュニジアのブリックの特徴は",
+"page": "brik",
+"clicks": 0,
+"impressions": 14,
+"position": 8.3571
+},
+{
+"query": "チュニジアのブリックの特徴は？",
+"page": "brik",
+"clicks": 0,
+"impressions": 8,
+"position": 7.875
+},
+{
+"query": "チュロス と は",
+"page": "churros",
+"clicks": 0,
+"impressions": 2,
+"position": 92
+},
+{
+"query": "チュロス どこ の 国",
+"page": "churros",
+"clicks": 0,
+"impressions": 17,
+"position": 75.2353
+},
+{
+"query": "チュロス 国",
+"page": "churros",
+"clicks": 0,
+"impressions": 1,
+"position": 96
+},
+{
+"query": "チュロス 意味",
+"page": "churros",
+"clicks": 0,
+"impressions": 4,
+"position": 97.75
+},
+{
+"query": "チュロスコンチョコラテ",
+"page": "churros",
+"clicks": 0,
+"impressions": 4,
+"position": 9.25
+},
+{
+"query": "チョクロ",
+"page": "pastelchoclo",
+"clicks": 0,
+"impressions": 2,
+"position": 41
+},
+{
+"query": "チリクラブ",
+"page": "chilicrab",
+"clicks": 0,
+"impressions": 41,
+"position": 9.6829
+},
+{
+"query": "チリクラブ レシピ",
+"page": "chilicrab",
+"clicks": 0,
+"impressions": 1,
+"position": 8
+},
+{
+"query": "チリコンカルネとは",
+"page": "chiliconcarne",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "チーズ フォンデュ",
+"page": "fondue",
+"clicks": 0,
+"impressions": 2,
+"position": 63
+},
+{
+"query": "チーズフォンデュ",
+"page": "fondue",
+"clicks": 0,
+"impressions": 3,
+"position": 61.3333
+},
+{
+"query": "チーズフォンデュ いつから",
+"page": "fondue",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "チーズフォンデュ どこの国",
+"page": "fondue",
+"clicks": 0,
+"impressions": 1,
+"position": 79
+},
+{
+"query": "チーズフォンデュ 元",
+"page": "fondue",
+"clicks": 0,
+"impressions": 1,
+"position": 8
+},
+{
+"query": "チーズフォンデュの元",
+"page": "fondue",
+"clicks": 0,
+"impressions": 5,
+"position": 8.6
+},
+{
+"query": "チーズフォンデュ元",
+"page": "fondue",
+"clicks": 0,
+"impressions": 1,
+"position": 5
+},
+{
+"query": "ツェッペリナイ",
+"page": "cepelinai",
+"clicks": 0,
+"impressions": 2,
+"position": 11
+},
+{
+"query": "ツェペリない",
+"page": "cepelinai",
+"clicks": 0,
+"impressions": 2,
+"position": 8.5
+},
+{
+"query": "ツェペリナイ",
+"page": "cepelinai",
+"clicks": 0,
+"impressions": 3,
+"position": 8.6667
+},
+{
+"query": "ツェペリナイ 作り方",
+"page": "cepelinai",
+"clicks": 0,
+"impressions": 6,
+"position": 14.3333
+},
+{
+"query": "ツェペリナイとは",
+"page": "cepelinai",
+"clicks": 0,
+"impressions": 1,
+"position": 66
+},
+{
+"query": "ティガデゲナ",
+"page": "mafe",
+"clicks": 0,
+"impressions": 1,
+"position": 13
+},
+{
+"query": "テキサス バーベキュー 作り方",
+"page": "brisket",
+"clicks": 0,
+"impressions": 1,
+"position": 71
+},
+{
+"query": "テキサス・スモークド・ブリスケット",
+"page": "brisket",
+"clicks": 0,
+"impressions": 16,
+"position": 6.9375
+},
+{
+"query": "テッサ",
+"page": "tessa",
+"clicks": 0,
+"impressions": 3,
+"position": 22.6667
+},
+{
+"query": "テッサ ふぐ",
+"page": "tessa",
+"clicks": 0,
+"impressions": 2,
+"position": 34
+},
+{
+"query": "テッサの作り方",
+"page": "tessa",
+"clicks": 0,
+"impressions": 2,
+"position": 6
+},
+{
+"query": "デブジラ",
+"page": "plov",
+"clicks": 0,
+"impressions": 4,
+"position": 8.25
+},
+{
+"query": "デンマーク スモーブロー",
+"page": "smorrebrod",
+"clicks": 0,
+"impressions": 1,
+"position": 59
+},
+{
+"query": "トゥクピ",
+"page": "tucupi",
+"clicks": 0,
+"impressions": 7,
+"position": 7.7143
+},
+{
+"query": "トゥクピー",
+"page": "tucupi",
+"clicks": 0,
+"impressions": 1,
+"position": 9
+},
+{
+"query": "トゥルティエール",
+"page": "tourtiere",
+"clicks": 0,
+"impressions": 6,
+"position": 9.1667
+},
+{
+"query": "トゥルティエール カナダ",
+"page": "tourtiere",
+"clicks": 0,
+"impressions": 6,
+"position": 7.8333
+},
+{
+"query": "トゥルティエールとは",
+"page": "tourtiere",
+"clicks": 0,
+"impressions": 9,
+"position": 6.7778
+},
+{
+"query": "トゥロン",
+"page": "turron",
+"clicks": 0,
+"impressions": 1,
+"position": 4
+},
+{
+"query": "トゥロンとは",
+"page": "turron",
+"clicks": 0,
+"impressions": 1,
+"position": 90
+},
+{
+"query": "トック レシピ 本場",
+"page": "tteokguk",
+"clicks": 0,
+"impressions": 1,
+"position": 48
+},
+{
+"query": "トック 作り方",
+"page": "tteokguk",
+"clicks": 0,
+"impressions": 2,
+"position": 37
+},
+{
+"query": "トック 材料",
+"page": "tteokguk",
+"clicks": 0,
+"impressions": 1,
+"position": 4
+},
+{
+"query": "トック 韓国",
+"page": "tteokguk",
+"clicks": 0,
+"impressions": 1,
+"position": 12
+},
+{
+"query": "トック 韓国料理",
+"page": "tteokguk",
+"clicks": 0,
+"impressions": 1,
+"position": 77
+},
+{
+"query": "トックク レシピ",
+"page": "tteokguk",
+"clicks": 0,
+"impressions": 1,
+"position": 6
+},
+{
+"query": "トックスープとは",
+"page": "tteokguk",
+"clicks": 0,
+"impressions": 1,
+"position": 88
+},
+{
+"query": "トックック",
+"page": "tteokguk",
+"clicks": 0,
+"impressions": 3,
+"position": 8.3333
+},
+{
+"query": "トック作り方",
+"page": "tteokguk",
+"clicks": 0,
+"impressions": 1,
+"position": 19
+},
+{
+"query": "トック韓国料理",
+"page": "tteokguk",
+"clicks": 0,
+"impressions": 1,
+"position": 76
+},
+{
+"query": "トッポギ 何でできてる",
+"page": "tteokbokki",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "トッポッキ",
+"page": "tteokbokki",
+"clicks": 0,
+"impressions": 4,
+"position": 10.75
+},
+{
+"query": "トッポッキとは",
+"page": "tteokbokki",
+"clicks": 0,
+"impressions": 1,
+"position": 95
+},
+{
+"query": "トマトアチャール",
+"page": "momo",
+"clicks": 0,
+"impressions": 1,
+"position": 2
+},
+{
+"query": "トムヤムクン",
+"page": "tomyum",
+"clicks": 0,
+"impressions": 12,
+"position": 33
+},
+{
+"query": "トムヤムクン とは",
+"page": "tomyum",
+"clicks": 0,
+"impressions": 1,
+"position": 84
+},
+{
+"query": "トムヤムクン ベトナム",
+"page": "tomyum",
+"clicks": 0,
+"impressions": 1,
+"position": 57
+},
+{
+"query": "トムヤムクン レシピ",
+"page": "tomyum",
+"clicks": 0,
+"impressions": 2,
+"position": 36
+},
+{
+"query": "トムヤムクン レシピ 本格",
+"page": "tomyum",
+"clicks": 0,
+"impressions": 2,
+"position": 65
+},
+{
+"query": "トムヤムクン 具材 本場",
+"page": "tomyum",
+"clicks": 0,
+"impressions": 1,
+"position": 17
+},
+{
+"query": "トムヤムクン 材料",
+"page": "tomyum",
+"clicks": 0,
+"impressions": 1,
+"position": 91
+},
+{
+"query": "トムヤムクンはどこの国の料理",
+"page": "tomyum",
+"clicks": 0,
+"impressions": 11,
+"position": 3.9091
+},
+{
+"query": "トムヤムクンフォー",
+"page": "tomyum",
+"clicks": 0,
+"impressions": 1,
+"position": 2
+},
+{
+"query": "トルティエール",
+"page": "tourtiere",
+"clicks": 0,
+"impressions": 2,
+"position": 8
+},
+{
+"query": "トルティージャ デ パタタス",
+"page": "tortilla",
+"clicks": 0,
+"impressions": 1,
+"position": 7
+},
+{
+"query": "トルティージャデパタタ",
+"page": "tortilla",
+"clicks": 0,
+"impressions": 2,
+"position": 7
+},
+{
+"query": "トルティージャデパタタス",
+"page": "tortilla",
+"clicks": 0,
+"impressions": 5,
+"position": 9.4
+},
+{
+"query": "トルティーヤパタタ",
+"page": "tortilla",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "トー 料理",
+"page": "to",
+"clicks": 0,
+"impressions": 5,
+"position": 7.2
+},
+{
+"query": "トー 食べ物",
+"page": "to",
+"clicks": 0,
+"impressions": 3,
+"position": 10
+},
+{
+"query": "トーゴ 料理",
+"page": "to",
+"clicks": 0,
+"impressions": 2,
+"position": 7
+},
+{
+"query": "ドイツ シュトーレン レシピ",
+"page": "stollen",
+"clicks": 0,
+"impressions": 1,
+"position": 42
+},
+{
+"query": "ドイツ シュニッツェル",
+"page": "schnitzel",
+"clicks": 0,
+"impressions": 1,
+"position": 93
+},
+{
+"query": "ドイツのクリスマスケーキの名前",
+"page": "stollen",
+"clicks": 0,
+"impressions": 1,
+"position": 2
+},
+{
+"query": "ドモダ",
+"page": "domoda",
+"clicks": 0,
+"impressions": 2,
+"position": 8
+},
+{
+"query": "ドライフルーツ ラム酒漬け 一晩",
+"page": "stollen",
+"clicks": 0,
+"impressions": 1,
+"position": 2
+},
+{
+"query": "ドルマ アゼルバイジャン レシピ",
+"page": "dolma",
+"clicks": 0,
+"impressions": 1,
+"position": 3
+},
+{
+"query": "ドレスデン シュトーレン レシピ",
+"page": "stollen",
+"clicks": 0,
+"impressions": 5,
+"position": 15.8
+},
+{
+"query": "ドン・ミゲルのエンパナーダ",
+"page": "empanada",
+"clicks": 0,
+"impressions": 3,
+"position": 9.6667
+},
+{
+"query": "ドーサ",
+"page": "dosa",
+"clicks": 0,
+"impressions": 1,
+"position": 64
+},
+{
+"query": "ドーサ レシピ",
+"page": "dosa",
+"clicks": 0,
+"impressions": 1,
+"position": 41
+},
+{
+"query": "ドーサ 作り方",
+"page": "dosa",
+"clicks": 0,
+"impressions": 1,
+"position": 42
+},
+{
+"query": "ナイジェリとは 食べ物",
+"page": "kilishi",
+"clicks": 0,
+"impressions": 13,
+"position": 82.4615
+},
+{
+"query": "ナイジェリア ふふ",
+"page": "fufu",
+"clicks": 0,
+"impressions": 1,
+"position": 29
+},
+{
+"query": "ナイジェリア エグシスープ",
+"page": "egusi",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "ナイジェリア スヤ",
+"page": "suya",
+"clicks": 0,
+"impressions": 2,
+"position": 10
+},
+{
+"query": "ナイジェリア フフ",
+"page": "fufu",
+"clicks": 0,
+"impressions": 2,
+"position": 57
+},
+{
+"query": "ナイジェリア フフとは",
+"page": "fufu",
+"clicks": 0,
+"impressions": 2,
+"position": 58.5
+},
+{
+"query": "ナイジェリアのふふ とは",
+"page": "fufu",
+"clicks": 0,
+"impressions": 1,
+"position": 69
+},
+{
+"query": "ナイジェリアのふふ とは何",
+"page": "fufu",
+"clicks": 0,
+"impressions": 2,
+"position": 54.5
+},
+{
+"query": "ナイジェリアのふふ とは何ですか",
+"page": "fufu",
+"clicks": 0,
+"impressions": 1,
+"position": 68
+},
+{
+"query": "ナイジェリアのフフ",
+"page": "fufu",
+"clicks": 0,
+"impressions": 1,
+"position": 55
+},
+{
+"query": "ナイジェリアのフフとは",
+"page": "fufu",
+"clicks": 0,
+"impressions": 1,
+"position": 56
+},
+{
+"query": "ナイジェリアのフフとは何？",
+"page": "fufu",
+"clicks": 0,
+"impressions": 2,
+"position": 41
+},
+{
+"query": "ナイジェリアの夫婦とはどんな料理",
+"page": "jollof",
+"clicks": 0,
+"impressions": 2,
+"position": 17
+},
+{
+"query": "ナイジェリアソース",
+"page": "peppersoup",
+"clicks": 0,
+"impressions": 1,
+"position": 39
+},
+{
+"query": "ナイジェリアフフ",
+"page": "fufu",
+"clicks": 0,
+"impressions": 2,
+"position": 42
+},
+{
+"query": "ナイジェリア料理 フフ",
+"page": "fufu",
+"clicks": 0,
+"impressions": 2,
+"position": 24
+},
+{
+"query": "ナクチポッカ",
+"page": "nakjibokkeum",
+"clicks": 0,
+"impressions": 8,
+"position": 7.75
+},
+{
+"query": "ナクチポックム",
+"page": "nakjibokkeum",
+"clicks": 0,
+"impressions": 6,
+"position": 15.3333
+},
+{
+"query": "ナクチポックム レシピ",
+"page": "nakjibokkeum",
+"clicks": 0,
+"impressions": 2,
+"position": 8.5
+},
+{
+"query": "ナクチポックムとは",
+"page": "nakjibokkeum",
+"clicks": 0,
+"impressions": 3,
+"position": 9.3333
+},
+{
+"query": "ナクチポックン",
+"page": "nakjibokkeum",
+"clicks": 0,
+"impressions": 2,
+"position": 75.5
+},
+{
+"query": "ナクチポックンとは",
+"page": "nakjibokkeum",
+"clicks": 0,
+"impressions": 1,
+"position": 21
+},
+{
+"query": "ナシゴレン",
+"page": "nasigoreng",
+"clicks": 0,
+"impressions": 2,
+"position": 73
+},
+{
+"query": "ナシゴレン と は",
+"page": "nasigoreng",
+"clicks": 0,
+"impressions": 1,
+"position": 82
+},
+{
+"query": "ナシゴレン とは",
+"page": "nasigoreng",
+"clicks": 0,
+"impressions": 2,
+"position": 83.5
+},
+{
+"query": "ナシゴレン どこの国",
+"page": "nasigoreng",
+"clicks": 0,
+"impressions": 1,
+"position": 17
+},
+{
+"query": "ナシゴレン インドネシア",
+"page": "nasigoreng",
+"clicks": 0,
+"impressions": 1,
+"position": 67
+},
+{
+"query": "ナシゴレン レシピ 本格",
+"page": "nasigoreng",
+"clicks": 0,
+"impressions": 3,
+"position": 14.3333
+},
+{
+"query": "ナシゴレン 国",
+"page": "nasigoreng",
+"clicks": 0,
+"impressions": 6,
+"position": 80.5
+},
+{
+"query": "ナシゴレン 本場",
+"page": "nasigoreng",
+"clicks": 0,
+"impressions": 3,
+"position": 73.3333
+},
+{
+"query": "ナシゴレン 歴史",
+"page": "nasigoreng",
+"clicks": 0,
+"impressions": 8,
+"position": 6.75
+},
+{
+"query": "ナシゴレン国",
+"page": "nasigoreng",
+"clicks": 0,
+"impressions": 1,
+"position": 87
+},
+{
+"query": "ナシラマ",
+"page": "nasilemak",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "ナシレマ",
+"page": "nasilemak",
+"clicks": 0,
+"impressions": 2,
+"position": 39
+},
+{
+"query": "ナシレマ マレーシア",
+"page": "nasilemak",
+"clicks": 0,
+"impressions": 2,
+"position": 41
+},
+{
+"query": "ナシレマとは",
+"page": "nasilemak",
+"clicks": 0,
+"impressions": 1,
+"position": 3
+},
+{
+"query": "ナシレマッ",
+"page": "nasilemak",
+"clicks": 0,
+"impressions": 1,
+"position": 84
+},
+{
+"query": "ナシレマン",
+"page": "nasilemak",
+"clicks": 0,
+"impressions": 2,
+"position": 10.5
+},
+{
+"query": "ナッシュビル ホットチキン",
+"page": "hotchicken",
+"clicks": 0,
+"impressions": 2,
+"position": 17
+},
+{
+"query": "ナッシュビルチキン",
+"page": "hotchicken",
+"clicks": 0,
+"impressions": 2,
+"position": 14
+},
+{
+"query": "ナッシュビルチキンとは",
+"page": "hotchicken",
+"clicks": 0,
+"impressions": 3,
+"position": 9.3333
+},
+{
+"query": "ナッシュビルホットチキン",
+"page": "hotchicken",
+"clicks": 0,
+"impressions": 3,
+"position": 13.3333
+},
+{
+"query": "ナッチポックンとは",
+"page": "nakjibokkeum",
+"clicks": 0,
+"impressions": 1,
+"position": 9
+},
+{
+"query": "ナナイモ 食べ物",
+"page": "nanaimo",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "ナナイモバー",
+"page": "nanaimo",
+"clicks": 0,
+"impressions": 2,
+"position": 96
+},
+{
+"query": "ナナイモバー 英語",
+"page": "nanaimo",
+"clicks": 0,
+"impressions": 3,
+"position": 51.6667
+},
+{
+"query": "ナナイモ・バー",
+"page": "nanaimo",
+"clicks": 0,
+"impressions": 2,
+"position": 9
+},
+{
+"query": "ニハリ",
+"page": "nihari",
+"clicks": 0,
+"impressions": 31,
+"position": 14.1935
+},
+{
+"query": "ニハリ レシピ",
+"page": "nihari",
+"clicks": 0,
+"impressions": 2,
+"position": 16.5
+},
+{
+"query": "ニハリとは",
+"page": "nihari",
+"clicks": 0,
+"impressions": 1,
+"position": 21
+},
+{
+"query": "ニューオリンズ ガンボ",
+"page": "gumbo",
+"clicks": 0,
+"impressions": 1,
+"position": 22
+},
+{
+"query": "ニュージーランド ハンギ",
+"page": "hangi",
+"clicks": 0,
+"impressions": 3,
+"position": 12.6667
+},
+{
+"query": "ニュージーランドのパブロバ 論争の相手国は",
+"page": "pavlova",
+"clicks": 0,
+"impressions": 2,
+"position": 7.5
+},
+{
+"query": "ニョニャラクサ",
+"page": "laksa",
+"clicks": 0,
+"impressions": 8,
+"position": 8.25
+},
+{
+"query": "ネパール もも",
+"page": "momo",
+"clicks": 0,
+"impressions": 1,
+"position": 91
+},
+{
+"query": "ネパール モモ ソース レシピ",
+"page": "momo",
+"clicks": 0,
+"impressions": 1,
+"position": 2
+},
+{
+"query": "ネパール モモ タレ",
+"page": "momo",
+"clicks": 0,
+"impressions": 1,
+"position": 3
+},
+{
+"query": "ネパール モモ レシピ",
+"page": "momo",
+"clicks": 0,
+"impressions": 2,
+"position": 60.5
+},
+{
+"query": "ネパール 玉ねぎ 漬物",
+"page": "dalbhat",
+"clicks": 0,
+"impressions": 1,
+"position": 2
+},
+{
+"query": "ネパール 餃子 モモ",
+"page": "momo",
+"clicks": 0,
+"impressions": 1,
+"position": 2
+},
+{
+"query": "ネパールの餃子",
+"page": "momo",
+"clicks": 0,
+"impressions": 1,
+"position": 2
+},
+{
+"query": "ネパールモモレシピ",
+"page": "momo",
+"clicks": 0,
+"impressions": 1,
+"position": 63
+},
+{
+"query": "ノルウェーのルテフィスクの特徴は",
+"page": "lutefisk",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "ハイダラバードビリヤニ",
+"page": "biryani",
+"clicks": 0,
+"impressions": 1,
+"position": 7
+},
+{
+"query": "ハイデラバード ビリヤニ",
+"page": "biryani",
+"clicks": 0,
+"impressions": 1,
+"position": 12
+},
+{
+"query": "ハギス",
+"page": "haggis",
+"clicks": 0,
+"impressions": 1,
+"position": 60
+},
+{
+"query": "ハギス スコットランド",
+"page": "haggis",
+"clicks": 0,
+"impressions": 1,
+"position": 93
+},
+{
+"query": "ハギス 作り方",
+"page": "haggis",
+"clicks": 0,
+"impressions": 1,
+"position": 30
+},
+{
+"query": "ハチャプリ",
+"page": "khachapuri",
+"clicks": 0,
+"impressions": 2,
+"position": 40
+},
+{
+"query": "ハチャプリ レシピ",
+"page": "khachapuri",
+"clicks": 0,
+"impressions": 2,
+"position": 1
+},
+{
+"query": "ハチャプリとは",
+"page": "khachapuri",
+"clicks": 0,
+"impressions": 1,
+"position": 83
+},
+{
+"query": "ハリース",
+"page": "harees",
+"clicks": 0,
+"impressions": 2,
+"position": 8.5
+},
+{
+"query": "ハルシュキ レシピ",
+"page": "minchi",
+"clicks": 0,
+"impressions": 1,
+"position": 5
+},
+{
+"query": "ハワイ ポケ",
+"page": "poke",
+"clicks": 0,
+"impressions": 1,
+"position": 42
+},
+{
+"query": "ハワイ ラウラウ",
+"page": "laulau",
+"clicks": 0,
+"impressions": 1,
+"position": 8
+},
+{
+"query": "ハワイ ラウラウとは",
+"page": "laulau",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "ハワイ 伝統料理 ラウラウ",
+"page": "laulau",
+"clicks": 0,
+"impressions": 7,
+"position": 11.2857
+},
+{
+"query": "ハンガリー グヤーシュ",
+"page": "goulash",
+"clicks": 0,
+"impressions": 1,
+"position": 94
+},
+{
+"query": "ハンガリーの グヤーシュ は元々誰の料理",
+"page": "goulash",
+"clicks": 0,
+"impressions": 3,
+"position": 8.3333
+},
+{
+"query": "ハンガリーのグヤーシュはもともと誰の料理",
+"page": "goulash",
+"clicks": 0,
+"impressions": 2,
+"position": 8
+},
+{
+"query": "ハンガリーのグヤーシュは元々誰の料理？",
+"page": "goulash",
+"clicks": 0,
+"impressions": 7,
+"position": 9.1429
+},
+{
+"query": "ハンギ",
+"page": "hangi",
+"clicks": 0,
+"impressions": 6,
+"position": 9.8333
+},
+{
+"query": "ハンギ 作り方",
+"page": "hangi",
+"clicks": 0,
+"impressions": 1,
+"position": 9
+},
+{
+"query": "バインセオ レシピ 本格",
+"page": "banhxeo",
+"clicks": 0,
+"impressions": 1,
+"position": 91
+},
+{
+"query": "バインチュン",
+"page": "banhchung",
+"clicks": 0,
+"impressions": 4,
+"position": 15.5
+},
+{
+"query": "バインチュン ベトナム",
+"page": "banhchung",
+"clicks": 0,
+"impressions": 1,
+"position": 7
+},
+{
+"query": "バインチュン 作り方",
+"page": "banhchung",
+"clicks": 0,
+"impressions": 8,
+"position": 9.25
+},
+{
+"query": "バインミー",
+"page": "banhmi",
+"clicks": 0,
+"impressions": 7,
+"position": 45.1429
+},
+{
+"query": "バインミー パン 作り方",
+"page": "banhmi",
+"clicks": 0,
+"impressions": 1,
+"position": 62
+},
+{
+"query": "バカリャウ ア ブラス",
+"page": "bacalhau",
+"clicks": 0,
+"impressions": 2,
+"position": 76
+},
+{
+"query": "バカリャウ ポルトガル",
+"page": "bacalhau",
+"clicks": 0,
+"impressions": 2,
+"position": 59.5
+},
+{
+"query": "バカリャウとは",
+"page": "bacalhau",
+"clicks": 0,
+"impressions": 1,
+"position": 77
+},
+{
+"query": "バカリャウアブラス",
+"page": "bacalhau",
+"clicks": 0,
+"impressions": 1,
+"position": 73
+},
+{
+"query": "バシロピタ",
+"page": "vasilopita",
+"clicks": 0,
+"impressions": 2,
+"position": 9.5
+},
+{
+"query": "バジーン",
+"page": "bazeen",
+"clicks": 0,
+"impressions": 15,
+"position": 5.9333
+},
+{
+"query": "バタータルト",
+"page": "buttertart",
+"clicks": 0,
+"impressions": 13,
+"position": 8.2308
+},
+{
+"query": "バタータルト カナダ",
+"page": "buttertart",
+"clicks": 0,
+"impressions": 2,
+"position": 8
+},
+{
+"query": "バターチキン",
+"page": "butterchicken",
+"clicks": 0,
+"impressions": 2,
+"position": 2.5
+},
+{
+"query": "バッファローウィングとは",
+"page": "buffalowings",
+"clicks": 0,
+"impressions": 1,
+"position": 68
+},
+{
+"query": "バッファローウイングとは",
+"page": "buffalowings",
+"clicks": 0,
+"impressions": 1,
+"position": 68
+},
+{
+"query": "バニッツァ レシピ",
+"page": "banitsa",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "バニツァ",
+"page": "banitsa",
+"clicks": 0,
+"impressions": 2,
+"position": 3
+},
+{
+"query": "バニツァ ブルガリア",
+"page": "banitsa",
+"clicks": 0,
+"impressions": 1,
+"position": 6
+},
+{
+"query": "バヌアツ ラップラップ",
+"page": "laplap",
+"clicks": 0,
+"impressions": 2,
+"position": 10
+},
+{
+"query": "バハフィッシュ",
+"page": "fishtacos",
+"clicks": 0,
+"impressions": 3,
+"position": 8.3333
+},
+{
+"query": "バファ",
+"page": "bafa",
+"clicks": 0,
+"impressions": 8,
+"position": 8.375
+},
+{
+"query": "バブロア",
+"page": "pavlova",
+"clicks": 0,
+"impressions": 1,
+"position": 4
+},
+{
+"query": "バリース",
+"page": "bariis",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "バルシチ",
+"page": "barszcz",
+"clicks": 0,
+"impressions": 17,
+"position": 11
+},
+{
+"query": "バルシチ ポーランド",
+"page": "barszcz",
+"clicks": 0,
+"impressions": 6,
+"position": 7.3333
+},
+{
+"query": "バルシート",
+"page": "barszcz",
+"clicks": 0,
+"impressions": 1,
+"position": 18
+},
+{
+"query": "バンデハパイサ",
+"page": "bandejapaisa",
+"clicks": 0,
+"impressions": 134,
+"position": 8.2164
+},
+{
+"query": "バンデハパイサ サンド",
+"page": "bandejapaisa",
+"clicks": 0,
+"impressions": 10,
+"position": 9.7
+},
+{
+"query": "バンデハパイサ レシピ",
+"page": "bandejapaisa",
+"clicks": 0,
+"impressions": 9,
+"position": 7.5556
+},
+{
+"query": "バンデハパイサとは",
+"page": "bandejapaisa",
+"clicks": 0,
+"impressions": 28,
+"position": 9.8214
+},
+{
+"query": "バンデハ・パイサ",
+"page": "bandejapaisa",
+"clicks": 0,
+"impressions": 3,
+"position": 8
+},
+{
+"query": "バーニャカウダ アヒージョ 違い",
+"page": "glossary",
+"clicks": 0,
+"impressions": 1,
+"position": 6
+},
+{
+"query": "バーフストロガノフ",
+"page": "stroganoff",
+"clicks": 0,
+"impressions": 2,
+"position": 6
+},
+{
+"query": "パイナップル パン",
+"page": "bolobao",
+"clicks": 0,
+"impressions": 2,
+"position": 60.5
+},
+{
+"query": "パイナップルパン 香港",
+"page": "bolobao",
+"clicks": 0,
+"impressions": 1,
+"position": 70
+},
+{
+"query": "パインチュン",
+"page": "banhchung",
+"clicks": 0,
+"impressions": 2,
+"position": 9
+},
+{
+"query": "パエリア とは",
+"page": "paella",
+"clicks": 0,
+"impressions": 1,
+"position": 82
+},
+{
+"query": "パエリア スペイン",
+"page": "paella",
+"clicks": 0,
+"impressions": 3,
+"position": 38.6667
+},
+{
+"query": "パエリア バレンシア",
+"page": "paella",
+"clicks": 0,
+"impressions": 1,
+"position": 98
+},
+{
+"query": "パエリア 何料理",
+"page": "paella",
+"clicks": 0,
+"impressions": 2,
+"position": 47
+},
+{
+"query": "パエリア 歴史",
+"page": "paella",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "パエリア 特徴",
+"page": "paella",
+"clicks": 0,
+"impressions": 1,
+"position": 58
+},
+{
+"query": "パエリアなに料理",
+"page": "paella",
+"clicks": 0,
+"impressions": 2,
+"position": 24.5
+},
+{
+"query": "パエリアはどこの国の料理",
+"page": "paella",
+"clicks": 0,
+"impressions": 1,
+"position": 80
+},
+{
+"query": "パエリアバレンシアーナ",
+"page": "paella",
+"clicks": 0,
+"impressions": 2,
+"position": 3.5
+},
+{
+"query": "パエリアレシピ スペイン",
+"page": "paella",
+"clicks": 0,
+"impressions": 2,
+"position": 8.5
+},
+{
+"query": "パエリア何料理",
+"page": "paella",
+"clicks": 0,
+"impressions": 2,
+"position": 48.5
+},
+{
+"query": "パエリア意味",
+"page": "paella",
+"clicks": 0,
+"impressions": 1,
+"position": 44
+},
+{
+"query": "パエリヤ",
+"page": "paella",
+"clicks": 0,
+"impressions": 2,
+"position": 46
+},
+{
+"query": "パスティッチ",
+"page": "pastizzi",
+"clicks": 0,
+"impressions": 9,
+"position": 7.6667
+},
+{
+"query": "パスティッツィ",
+"page": "pastizzi",
+"clicks": 0,
+"impressions": 17,
+"position": 12.7647
+},
+{
+"query": "パスティラ",
+"page": "bastilla",
+"clicks": 0,
+"impressions": 3,
+"position": 36.3333
+},
+{
+"query": "パスティー",
+"page": "pastizzi",
+"clicks": 0,
+"impressions": 1,
+"position": 47
+},
+{
+"query": "パスティーヤ",
+"page": "bastilla",
+"clicks": 0,
+"impressions": 1,
+"position": 5
+},
+{
+"query": "パスティーラ",
+"page": "bastilla",
+"clicks": 0,
+"impressions": 6,
+"position": 5.1667
+},
+{
+"query": "パステルデナタとは",
+"page": "pasteldenata",
+"clicks": 0,
+"impressions": 1,
+"position": 79
+},
+{
+"query": "パステーラ",
+"page": "bastilla",
+"clicks": 0,
+"impressions": 2,
+"position": 9.5
+},
+{
+"query": "パストール タコス",
+"page": "tacos",
+"clicks": 0,
+"impressions": 2,
+"position": 75
+},
+{
+"query": "パッカパオ",
+"page": "krapao",
+"clicks": 0,
+"impressions": 2,
+"position": 10
+},
+{
+"query": "パッドクラパオとは",
+"page": "krapao",
+"clicks": 0,
+"impressions": 1,
+"position": 8
+},
+{
+"query": "パップ 食べ物",
+"page": "papa",
+"clicks": 0,
+"impressions": 3,
+"position": 82.6667
+},
+{
+"query": "パップ 食べ物",
+"page": "tucupi",
+"clicks": 0,
+"impressions": 3,
+"position": 81.3333
+},
+{
+"query": "パニ 料理",
+"page": "panipuri",
+"clicks": 0,
+"impressions": 1,
+"position": 4
+},
+{
+"query": "パニプリ レシピ",
+"page": "panipuri",
+"clicks": 0,
+"impressions": 13,
+"position": 1.1538
+},
+{
+"query": "パニプリ 中身",
+"page": "panipuri",
+"clicks": 0,
+"impressions": 1,
+"position": 38
+},
+{
+"query": "パネットーネ",
+"page": "panettone",
+"clicks": 0,
+"impressions": 1,
+"position": 5
+},
+{
+"query": "パネットーネ レシピ",
+"page": "panettone",
+"clicks": 0,
+"impressions": 3,
+"position": 10.6667
+},
+{
+"query": "パネットーネ 作り方",
+"page": "panettone",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "パネトーネ と は",
+"page": "panettone",
+"clicks": 0,
+"impressions": 1,
+"position": 60
+},
+{
+"query": "パネトーネ レシピ 本格",
+"page": "panettone",
+"clicks": 0,
+"impressions": 4,
+"position": 15.75
+},
+{
+"query": "パネトーネ 材料",
+"page": "panettone",
+"clicks": 0,
+"impressions": 1,
+"position": 7
+},
+{
+"query": "パブロア",
+"page": "pavlova",
+"clicks": 0,
+"impressions": 3,
+"position": 9
+},
+{
+"query": "パブロバ",
+"page": "pavlova",
+"clicks": 0,
+"impressions": 5,
+"position": 48.4
+},
+{
+"query": "パブロバ レシピ プロ",
+"page": "pavlova",
+"clicks": 0,
+"impressions": 2,
+"position": 15
+},
+{
+"query": "パブロバとは",
+"page": "pavlova",
+"clicks": 0,
+"impressions": 1,
+"position": 26
+},
+{
+"query": "パブロバ論争",
+"page": "pavlova",
+"clicks": 0,
+"impressions": 4,
+"position": 10
+},
+{
+"query": "パブロワとは",
+"page": "pavlova",
+"clicks": 0,
+"impressions": 1,
+"position": 80
+},
+{
+"query": "パブロヴァ と は",
+"page": "pavlova",
+"clicks": 0,
+"impressions": 1,
+"position": 93
+},
+{
+"query": "パブロヴァとは",
+"page": "pavlova",
+"clicks": 0,
+"impressions": 1,
+"position": 78
+},
+{
+"query": "パプア ニューギニア 料理",
+"page": "mumu",
+"clicks": 0,
+"impressions": 1,
+"position": 63
+},
+{
+"query": "パプアニューギニア ムームー",
+"page": "mumu",
+"clicks": 0,
+"impressions": 3,
+"position": 10.3333
+},
+{
+"query": "パプアニューギニア 食べ物",
+"page": "mumu",
+"clicks": 0,
+"impressions": 1,
+"position": 43
+},
+{
+"query": "パプアニューギニア 食べ物 ムームー",
+"page": "mumu",
+"clicks": 0,
+"impressions": 2,
+"position": 6.5
+},
+{
+"query": "パプアニューギニア食べ物",
+"page": "mumu",
+"clicks": 0,
+"impressions": 2,
+"position": 30
+},
+{
+"query": "パラウ",
+"page": "kabulipulao",
+"clicks": 0,
+"impressions": 4,
+"position": 11
+},
+{
+"query": "パラグアイ 有名 な 食べ物",
+"page": "sopaparaguaya",
+"clicks": 0,
+"impressions": 1,
+"position": 13
+},
+{
+"query": "パラグアイ 食べ物",
+"page": "sopaparaguaya",
+"clicks": 0,
+"impressions": 1,
+"position": 61
+},
+{
+"query": "パラグアイ食べ物",
+"page": "sopaparaguaya",
+"clicks": 0,
+"impressions": 1,
+"position": 62
+},
+{
+"query": "パルサミ",
+"page": "palusami",
+"clicks": 0,
+"impressions": 30,
+"position": 9.1667
+},
+{
+"query": "パンゲタン",
+"page": "samgyetang",
+"clicks": 0,
+"impressions": 3,
+"position": 49
+},
+{
+"query": "パン作り 難しいパン",
+"page": "panettone",
+"clicks": 0,
+"impressions": 1,
+"position": 1
+},
+{
+"query": "ヒビンバ",
+"page": "bibimbap",
+"clicks": 0,
+"impressions": 11,
+"position": 65.7273
+},
+{
+"query": "ヒンカリ",
+"page": "khinkali",
+"clicks": 0,
+"impressions": 2,
+"position": 15.5
+},
+{
+"query": "ヒンカリ ジョージア",
+"page": "khinkali",
+"clicks": 0,
+"impressions": 2,
+"position": 81
+},
+{
+"query": "ヒンカリとは",
+"page": "khinkali",
+"clicks": 0,
+"impressions": 1,
+"position": 68
+},
+{
+"query": "ビビンカ フィリピン",
+"page": "bibingka",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "ビビンバ とは",
+"page": "bibimbap",
+"clicks": 0,
+"impressions": 1,
+"position": 99
+},
+{
+"query": "ビビンバ 本場",
+"page": "bibimbap",
+"clicks": 0,
+"impressions": 1,
+"position": 64
+},
+{
+"query": "ビビンバ 正式 名称",
+"page": "bibimbap",
+"clicks": 0,
+"impressions": 1,
+"position": 60
+},
+{
+"query": "ビビンバ 正式名称",
+"page": "bibimbap",
+"clicks": 0,
+"impressions": 1,
+"position": 60
+},
+{
+"query": "ビビンバ 歴史",
+"page": "bibimbap",
+"clicks": 0,
+"impressions": 4,
+"position": 32.25
+},
+{
+"query": "ビビンバ 由来",
+"page": "bibimbap",
+"clicks": 0,
+"impressions": 1,
+"position": 90
+},
+{
+"query": "ビビンバの歴史",
+"page": "bibimbap",
+"clicks": 0,
+"impressions": 1,
+"position": 1
+},
+{
+"query": "ビビンバは？",
+"page": "bibimbap",
+"clicks": 0,
+"impressions": 1,
+"position": 2
+},
+{
+"query": "ビビンバ韓国",
+"page": "bibimbap",
+"clicks": 0,
+"impressions": 1,
+"position": 1
+},
+{
+"query": "ビビンパとは",
+"page": "bibimbap",
+"clicks": 0,
+"impressions": 1,
+"position": 84
+},
+{
+"query": "ビリヤニ と は",
+"page": "biryani",
+"clicks": 0,
+"impressions": 1,
+"position": 88
+},
+{
+"query": "ビリヤニ レシピ",
+"page": "biryani",
+"clicks": 0,
+"impressions": 6,
+"position": 7.8333
+},
+{
+"query": "ビリヤニ 何料理",
+"page": "biryani",
+"clicks": 0,
+"impressions": 1,
+"position": 77
+},
+{
+"query": "ビリヤニ 作り方 本格",
+"page": "biryani",
+"clicks": 0,
+"impressions": 1,
+"position": 19
+},
+{
+"query": "ビリヤニとは",
+"page": "biryani",
+"clicks": 0,
+"impressions": 11,
+"position": 84.4545
+},
+{
+"query": "ビリヤニ何料理",
+"page": "biryani",
+"clicks": 0,
+"impressions": 1,
+"position": 85
+},
+{
+"query": "ビーフストロガノフ どこ の 国",
+"page": "stroganoff",
+"clicks": 0,
+"impressions": 2,
+"position": 63.5
+},
+{
+"query": "ビーフストロガノフ どこの国",
+"page": "stroganoff",
+"clicks": 0,
+"impressions": 1,
+"position": 65
+},
+{
+"query": "ビーフストロガノフ ロシア",
+"page": "stroganoff",
+"clicks": 0,
+"impressions": 1,
+"position": 36
+},
+{
+"query": "ビーフストロガノフとは",
+"page": "stroganoff",
+"clicks": 0,
+"impressions": 1,
+"position": 20
+},
+{
+"query": "ビーフストロガノフどこの国",
+"page": "stroganoff",
+"clicks": 0,
+"impressions": 1,
+"position": 65
+},
+{
+"query": "ピエロギ",
+"page": "pierogi",
+"clicks": 0,
+"impressions": 2,
+"position": 11
+},
+{
+"query": "ピッツァ",
+"page": "margherita",
+"clicks": 0,
+"impressions": 2,
+"position": 2
+},
+{
+"query": "ピラフ プロフ",
+"page": "plov",
+"clicks": 0,
+"impressions": 1,
+"position": 27
+},
+{
+"query": "ファットゥーシュ",
+"page": "fattoush",
+"clicks": 0,
+"impressions": 6,
+"position": 11.1667
+},
+{
+"query": "ファラフェル",
+"page": "falafel",
+"clicks": 0,
+"impressions": 6,
+"position": 28.3333
+},
+{
+"query": "ファラフェル どこの国",
+"page": "falafel",
+"clicks": 0,
+"impressions": 1,
+"position": 13
+},
+{
+"query": "ファラフェル レシピ",
+"page": "falafel",
+"clicks": 0,
+"impressions": 1,
+"position": 1
+},
+{
+"query": "ファラフェル レシピ 揚げない",
+"page": "falafel",
+"clicks": 0,
+"impressions": 1,
+"position": 1
+},
+{
+"query": "ファラレル",
+"page": "falafel",
+"clicks": 0,
+"impressions": 3,
+"position": 85
+},
+{
+"query": "フィッシュ アンド チップス",
+"page": "fishchips",
+"clicks": 0,
+"impressions": 2,
+"position": 50.5
+},
+{
+"query": "フィッシュ アンド チップス 新聞紙",
+"page": "fishchips",
+"clicks": 0,
+"impressions": 1,
+"position": 14
+},
+{
+"query": "フィッシュ アンド チップス 本場",
+"page": "fishchips",
+"clicks": 0,
+"impressions": 2,
+"position": 9.5
+},
+{
+"query": "フィッシュ アンド チップス 食べ 方",
+"page": "fishchips",
+"clicks": 0,
+"impressions": 1,
+"position": 30
+},
+{
+"query": "フィッシュ タコス 本場",
+"page": "fishtacos",
+"clicks": 0,
+"impressions": 2,
+"position": 4.5
+},
+{
+"query": "フィッシュ&チップス 作り方",
+"page": "fishchips",
+"clicks": 0,
+"impressions": 1,
+"position": 69
+},
+{
+"query": "フィッシュアモック",
+"page": "amok",
+"clicks": 0,
+"impressions": 5,
+"position": 8.4
+},
+{
+"query": "フィッシュアンドチップ",
+"page": "fishchips",
+"clicks": 0,
+"impressions": 1,
+"position": 6
+},
+{
+"query": "フィッシュアンドチップス",
+"page": "fishchips",
+"clicks": 0,
+"impressions": 10,
+"position": 19.2
+},
+{
+"query": "フィッシュアンドチップス どこの国",
+"page": "fishchips",
+"clicks": 0,
+"impressions": 1,
+"position": 82
+},
+{
+"query": "フィッシュアンドチップス レシピ 炭酸水",
+"page": "fishchips",
+"clicks": 0,
+"impressions": 1,
+"position": 2
+},
+{
+"query": "フィッシュアンドチップスとは",
+"page": "fishchips",
+"clicks": 0,
+"impressions": 1,
+"position": 84
+},
+{
+"query": "フィッシュアンドチップスどこの国",
+"page": "fishchips",
+"clicks": 0,
+"impressions": 1,
+"position": 83
+},
+{
+"query": "フィッシュタコス",
+"page": "fishtacos",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "フィリピン クリスマス料理",
+"page": "lechon",
+"clicks": 0,
+"impressions": 2,
+"position": 11
+},
+{
+"query": "フィリピン シニガン",
+"page": "sinigang",
+"clicks": 0,
+"impressions": 2,
+"position": 49
+},
+{
+"query": "フィリピン ライン",
+"page": "laing",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "フィリピンクリスマス料理",
+"page": "lechon",
+"clicks": 0,
+"impressions": 1,
+"position": 15
+},
+{
+"query": "フィリピン料理 アドボ",
+"page": "adobo",
+"clicks": 0,
+"impressions": 2,
+"position": 3
+},
+{
+"query": "フィリピン料理 アドボの 作り方",
+"page": "adobo",
+"clicks": 0,
+"impressions": 1,
+"position": 1
+},
+{
+"query": "フィリピン料理 レチョン",
+"page": "lechon",
+"clicks": 0,
+"impressions": 4,
+"position": 10
+},
+{
+"query": "フィリピン料理アドボの作り方",
+"page": "adobo",
+"clicks": 0,
+"impressions": 1,
+"position": 1
+},
+{
+"query": "フィリピン料理一覧",
+"page": "adobo",
+"clicks": 0,
+"impressions": 1,
+"position": 2
+},
+{
+"query": "フェイジョアーダ",
+"page": "feijoada",
+"clicks": 0,
+"impressions": 1,
+"position": 2
+},
+{
+"query": "フェイジョアーダ レシピ",
+"page": "feijoada",
+"clicks": 0,
+"impressions": 4,
+"position": 13.75
+},
+{
+"query": "フェジョアーダ レシピ",
+"page": "feijoada",
+"clicks": 0,
+"impressions": 3,
+"position": 29.6667
+},
+{
+"query": "フェセンジャン",
+"page": "fesenjan",
+"clicks": 0,
+"impressions": 1,
+"position": 7
+},
+{
+"query": "フェセンジャン レシピ",
+"page": "fesenjan",
+"clicks": 0,
+"impressions": 1,
+"position": 4
+},
+{
+"query": "フォ",
+"page": "pho",
+"clicks": 0,
+"impressions": 1,
+"position": 78
+},
+{
+"query": "フォー",
+"page": "pho",
+"clicks": 0,
+"impressions": 15,
+"position": 59.4
+},
+{
+"query": "フォー とは",
+"page": "pho",
+"clicks": 0,
+"impressions": 1,
+"position": 85
+},
+{
+"query": "フォー どこの国",
+"page": "pho",
+"clicks": 0,
+"impressions": 1,
+"position": 2
+},
+{
+"query": "フォー エイチ",
+"page": "pho",
+"clicks": 0,
+"impressions": 1,
+"position": 83
+},
+{
+"query": "フォー ベトナム",
+"page": "pho",
+"clicks": 0,
+"impressions": 1,
+"position": 92
+},
+{
+"query": "フォー 何でできてる",
+"page": "pho",
+"clicks": 0,
+"impressions": 1,
+"position": 79
+},
+{
+"query": "フォー 原料",
+"page": "pho",
+"clicks": 0,
+"impressions": 1,
+"position": 78
+},
+{
+"query": "フォー 原材料",
+"page": "pho",
+"clicks": 0,
+"impressions": 2,
+"position": 67
+},
+{
+"query": "フォー 国",
+"page": "pho",
+"clicks": 0,
+"impressions": 1,
+"position": 100
+},
+{
+"query": "フォー 料理",
+"page": "pho",
+"clicks": 0,
+"impressions": 2,
+"position": 68
+},
+{
+"query": "フォー 日本",
+"page": "pho",
+"clicks": 0,
+"impressions": 1,
+"position": 91
+},
+{
+"query": "フォー 歴史",
+"page": "pho",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "フォー 食べ物",
+"page": "pho",
+"clicks": 0,
+"impressions": 1,
+"position": 75
+},
+{
+"query": "フォー 麺",
+"page": "pho",
+"clicks": 0,
+"impressions": 1,
+"position": 70
+},
+{
+"query": "フォー 麺 作り方",
+"page": "pho",
+"clicks": 0,
+"impressions": 1,
+"position": 18
+},
+{
+"query": "フォー何でできてる",
+"page": "pho",
+"clicks": 0,
+"impressions": 1,
+"position": 78
+},
+{
+"query": "フォー国",
+"page": "pho",
+"clicks": 0,
+"impressions": 1,
+"position": 98
+},
+{
+"query": "フグのテッサ",
+"page": "tessa",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "フグの刺身",
+"page": "tessa",
+"clicks": 0,
+"impressions": 1,
+"position": 6
+},
+{
+"query": "フグの刺身 てっさ",
+"page": "tessa",
+"clicks": 0,
+"impressions": 2,
+"position": 10.5
+},
+{
+"query": "フグの皮 レシピ",
+"page": "tessa",
+"clicks": 0,
+"impressions": 3,
+"position": 1
+},
+{
+"query": "フフ アフリカ料理",
+"page": "fufu",
+"clicks": 0,
+"impressions": 1,
+"position": 51
+},
+{
+"query": "フフ スープ",
+"page": "fufu",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "フフ ナイジェリア",
+"page": "fufu",
+"clicks": 0,
+"impressions": 2,
+"position": 55
+},
+{
+"query": "フフ ナイジェリア 料理",
+"page": "fufu",
+"clicks": 0,
+"impressions": 3,
+"position": 40.3333
+},
+{
+"query": "フフ レシピ",
+"page": "fufu",
+"clicks": 0,
+"impressions": 3,
+"position": 29.3333
+},
+{
+"query": "フフ 作り方",
+"page": "fufu",
+"clicks": 0,
+"impressions": 3,
+"position": 41.3333
+},
+{
+"query": "フフ 料理",
+"page": "fufu",
+"clicks": 0,
+"impressions": 2,
+"position": 71
+},
+{
+"query": "フフ 食べ物",
+"page": "fufu",
+"clicks": 0,
+"impressions": 1,
+"position": 42
+},
+{
+"query": "フフ料理",
+"page": "fufu",
+"clicks": 0,
+"impressions": 1,
+"position": 48
+},
+{
+"query": "フムス レシピ 本格",
+"page": "hummus",
+"clicks": 0,
+"impressions": 1,
+"position": 56
+},
+{
+"query": "フムスとは",
+"page": "hummus",
+"clicks": 0,
+"impressions": 2,
+"position": 78.5
+},
+{
+"query": "フランゴピリピリ",
+"page": "frangopiri",
+"clicks": 0,
+"impressions": 3,
+"position": 6.6667
+},
+{
+"query": "フランス ブイヤベース",
+"page": "bouillabaisse",
+"clicks": 0,
+"impressions": 1,
+"position": 60
+},
+{
+"query": "フランス料理 ガレット",
+"page": "galette",
+"clicks": 0,
+"impressions": 1,
+"position": 57
+},
+{
+"query": "フール メダンメス",
+"page": "fulmedames",
+"clicks": 0,
+"impressions": 2,
+"position": 11
+},
+{
+"query": "フール・メダメス",
+"page": "fulmedames",
+"clicks": 0,
+"impressions": 1,
+"position": 9
+},
+{
+"query": "フール・メダンメス",
+"page": "fulmedames",
+"clicks": 0,
+"impressions": 9,
+"position": 9.1111
+},
+{
+"query": "ブイヤベース と は",
+"page": "bouillabaisse",
+"clicks": 0,
+"impressions": 1,
+"position": 89
+},
+{
+"query": "ブイヤベース とは",
+"page": "bouillabaisse",
+"clicks": 0,
+"impressions": 1,
+"position": 85
+},
+{
+"query": "ブイヤベース フランス",
+"page": "bouillabaisse",
+"clicks": 0,
+"impressions": 2,
+"position": 75
+},
+{
+"query": "ブイヤベース レシピ プロ",
+"page": "bouillabaisse",
+"clicks": 0,
+"impressions": 1,
+"position": 64
+},
+{
+"query": "ブイヤベース 歴史",
+"page": "bouillabaisse",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "ブッシュドノエルの意味",
+"page": "buchedenoel",
+"clicks": 0,
+"impressions": 1,
+"position": 141
+},
+{
+"query": "ブッュドノエル",
+"page": "buchedenoel",
+"clicks": 0,
+"impressions": 1,
+"position": 2
+},
+{
+"query": "ブラーイ",
+"page": "boerewors",
+"clicks": 0,
+"impressions": 3,
+"position": 69.6667
+},
+{
+"query": "ブリスケット",
+"page": "brisket",
+"clicks": 0,
+"impressions": 6,
+"position": 53.5
+},
+{
+"query": "ブリスケット どこの国",
+"page": "brisket",
+"clicks": 0,
+"impressions": 4,
+"position": 8.75
+},
+{
+"query": "ブリスケット ステーキ",
+"page": "brisket",
+"clicks": 0,
+"impressions": 1,
+"position": 67
+},
+{
+"query": "ブリスケット スモーカー",
+"page": "brisket",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "ブリスケット テキサスbbq",
+"page": "brisket",
+"clicks": 0,
+"impressions": 1,
+"position": 2
+},
+{
+"query": "ブリスケット バーベキュー",
+"page": "brisket",
+"clicks": 0,
+"impressions": 2,
+"position": 37
+},
+{
+"query": "ブリスケット レシピ",
+"page": "brisket",
+"clicks": 0,
+"impressions": 16,
+"position": 6
+},
+{
+"query": "ブリスケット レシピ 本格",
+"page": "brisket",
+"clicks": 0,
+"impressions": 2,
+"position": 2
+},
+{
+"query": "ブリスケット 作り方",
+"page": "brisket",
+"clicks": 0,
+"impressions": 14,
+"position": 4.4286
+},
+{
+"query": "ブリスケット 発祥",
+"page": "brisket",
+"clicks": 0,
+"impressions": 9,
+"position": 8.3333
+},
+{
+"query": "ブリスケットとは",
+"page": "brisket",
+"clicks": 0,
+"impressions": 1,
+"position": 3
+},
+{
+"query": "ブリスケットの作り方",
+"page": "brisket",
+"clicks": 0,
+"impressions": 3,
+"position": 5
+},
+{
+"query": "ブリック 料理",
+"page": "brik",
+"clicks": 0,
+"impressions": 1,
+"position": 73
+},
+{
+"query": "ブリンゾベーハルシュキ",
+"page": "halusky",
+"clicks": 0,
+"impressions": 10,
+"position": 6
+},
+{
+"query": "ブルガリアの食べ物",
+"page": "banitsa",
+"clicks": 0,
+"impressions": 1,
+"position": 6
+},
+{
+"query": "ブルキナファソ トー",
+"page": "to",
+"clicks": 0,
+"impressions": 1,
+"position": 13
+},
+{
+"query": "ブルネイ アンブヤット",
+"page": "ambuyat",
+"clicks": 0,
+"impressions": 1,
+"position": 9
+},
+{
+"query": "ブルボス",
+"page": "boerewors",
+"clicks": 0,
+"impressions": 33,
+"position": 8.6364
+},
+{
+"query": "ブンチャー スープ レシピ",
+"page": "buncha",
+"clicks": 0,
+"impressions": 1,
+"position": 1
+},
+{
+"query": "ブンチャー レシピ",
+"page": "buncha",
+"clicks": 0,
+"impressions": 6,
+"position": 1.8333
+},
+{
+"query": "ブンチャー 食べ方",
+"page": "buncha",
+"clicks": 0,
+"impressions": 1,
+"position": 7
+},
+{
+"query": "ブンチャーレシピ",
+"page": "buncha",
+"clicks": 0,
+"impressions": 1,
+"position": 1
+},
+{
+"query": "ブーティン",
+"page": "poutine",
+"clicks": 0,
+"impressions": 1,
+"position": 9
+},
+{
+"query": "ブール チャド",
+"page": "daraba",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "プティン",
+"page": "poutine",
+"clicks": 0,
+"impressions": 2,
+"position": 71.5
+},
+{
+"query": "プティン カナダ",
+"page": "poutine",
+"clicks": 0,
+"impressions": 1,
+"position": 82
+},
+{
+"query": "プティーン",
+"page": "poutine",
+"clicks": 0,
+"impressions": 2,
+"position": 10
+},
+{
+"query": "プディング イギリス",
+"page": "xmaspudding",
+"clicks": 0,
+"impressions": 3,
+"position": 50.3333
+},
+{
+"query": "プデチゲ レシピ 人気",
+"page": "budae",
+"clicks": 0,
+"impressions": 3,
+"position": 1
+},
+{
+"query": "プデチゲ レシピ 本格",
+"page": "budae",
+"clicks": 0,
+"impressions": 1,
+"position": 1
+},
+{
+"query": "プデチゲとは",
+"page": "budae",
+"clicks": 0,
+"impressions": 2,
+"position": 3.5
+},
+{
+"query": "プデチゲ鍋",
+"page": "budae",
+"clicks": 0,
+"impressions": 1,
+"position": 2
+},
+{
+"query": "ププサ",
+"page": "pupusa",
+"clicks": 0,
+"impressions": 3,
+"position": 23
+},
+{
+"query": "ププサス",
+"page": "pupusa",
+"clicks": 0,
+"impressions": 1,
+"position": 8
+},
+{
+"query": "プラケンタ",
+"page": "placinta",
+"clicks": 0,
+"impressions": 1,
+"position": 18
+},
+{
+"query": "プラチンタ",
+"page": "placinta",
+"clicks": 0,
+"impressions": 9,
+"position": 10.7778
+},
+{
+"query": "プロックフィスクル",
+"page": "plokkfiskur",
+"clicks": 0,
+"impressions": 2,
+"position": 11
+},
+{
+"query": "プロックフィスクルとは",
+"page": "plokkfiskur",
+"clicks": 0,
+"impressions": 6,
+"position": 10.3333
+},
+{
+"query": "プロフ と は 料理",
+"page": "plov",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "プロフ どこの国",
+"page": "plov",
+"clicks": 0,
+"impressions": 1,
+"position": 4
+},
+{
+"query": "プロフ レシピ",
+"page": "plov",
+"clicks": 0,
+"impressions": 2,
+"position": 26.5
+},
+{
+"query": "プロフ レシピ 本格",
+"page": "plov",
+"clicks": 0,
+"impressions": 1,
+"position": 18
+},
+{
+"query": "プロフ 作り方",
+"page": "plov",
+"clicks": 0,
+"impressions": 2,
+"position": 61.5
+},
+{
+"query": "プロフ 料理",
+"page": "plov",
+"clicks": 0,
+"impressions": 3,
+"position": 32
+},
+{
+"query": "プロフとは",
+"page": "plov",
+"clicks": 0,
+"impressions": 1,
+"position": 32
+},
+{
+"query": "プロフ料理",
+"page": "plov",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "プロフ？",
+"page": "plov",
+"clicks": 0,
+"impressions": 1,
+"position": 8
+},
+{
+"query": "プーティン",
+"page": "poutine",
+"clicks": 0,
+"impressions": 20,
+"position": 13
+},
+{
+"query": "プーティン カナダ",
+"page": "poutine",
+"clicks": 0,
+"impressions": 1,
+"position": 61
+},
+{
+"query": "プーティン 英語",
+"page": "poutine",
+"clicks": 0,
+"impressions": 1,
+"position": 93
+},
+{
+"query": "プーティンとは",
+"page": "poutine",
+"clicks": 0,
+"impressions": 1,
+"position": 36
+},
+{
+"query": "プーティーン",
+"page": "poutine",
+"clicks": 0,
+"impressions": 3,
+"position": 8.6667
+},
+{
+"query": "プーディン",
+"page": "poutine",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "ベシバルマック",
+"page": "beshbarmak",
+"clicks": 0,
+"impressions": 4,
+"position": 10.75
+},
+{
+"query": "ベシュバルマク",
+"page": "beshbarmak",
+"clicks": 0,
+"impressions": 3,
+"position": 20.3333
+},
+{
+"query": "ベトナム",
+"page": "pho",
+"clicks": 0,
+"impressions": 1,
+"position": 1
+},
+{
+"query": "ベトナム ちまき",
+"page": "banhchung",
+"clicks": 0,
+"impressions": 2,
+"position": 23.5
+},
+{
+"query": "ベトナム フォー",
+"page": "pho",
+"clicks": 0,
+"impressions": 2,
+"position": 91
+},
+{
+"query": "ベトナム フォー 麺",
+"page": "pho",
+"clicks": 0,
+"impressions": 1,
+"position": 56
+},
+{
+"query": "ベトナム 食べ物 フォー",
+"page": "pho",
+"clicks": 0,
+"impressions": 2,
+"position": 80
+},
+{
+"query": "ベトナム料理ブンチャー",
+"page": "buncha",
+"clicks": 0,
+"impressions": 1,
+"position": 13
+},
+{
+"query": "ペッパーポット",
+"page": "pepperpot",
+"clicks": 0,
+"impressions": 4,
+"position": 5.75
+},
+{
+"query": "ペッパーポットとは",
+"page": "pepperpot",
+"clicks": 0,
+"impressions": 8,
+"position": 8.125
+},
+{
+"query": "ペピアン グアテマラ",
+"page": "pepian",
+"clicks": 0,
+"impressions": 4,
+"position": 12.25
+},
+{
+"query": "ペリメニ",
+"page": "pelmeni",
+"clicks": 0,
+"impressions": 10,
+"position": 8.1
+},
+{
+"query": "ペリメニ ロシア",
+"page": "pelmeni",
+"clicks": 0,
+"impressions": 2,
+"position": 7
+},
+{
+"query": "ペリメニとは",
+"page": "pelmeni",
+"clicks": 0,
+"impressions": 3,
+"position": 33.6667
+},
+{
+"query": "ペリメリ",
+"page": "pelmeni",
+"clicks": 0,
+"impressions": 1,
+"position": 7
+},
+{
+"query": "ペルメニ",
+"page": "pelmeni",
+"clicks": 0,
+"impressions": 2,
+"position": 6
+},
+{
+"query": "ペルメニ レシピ",
+"page": "pelmeni",
+"clicks": 0,
+"impressions": 1,
+"position": 17
+},
+{
+"query": "ペルー アンティクーチョ",
+"page": "anticuchos",
+"clicks": 0,
+"impressions": 1,
+"position": 9
+},
+{
+"query": "ペルー ロモサルタード",
+"page": "lomosaltado",
+"clicks": 0,
+"impressions": 2,
+"position": 47
+},
+{
+"query": "ペルー 料理 セビーチェ",
+"page": "ceviche",
+"clicks": 0,
+"impressions": 1,
+"position": 89
+},
+{
+"query": "ペルー 肉",
+"page": "lomosaltado",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "ホッパー 料理",
+"page": "hopper",
+"clicks": 0,
+"impressions": 2,
+"position": 11
+},
+{
+"query": "ホッピン・ジョン",
+"page": "hoppinjohn",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "ホルホグ",
+"page": "khorkhog",
+"clicks": 0,
+"impressions": 4,
+"position": 21.75
+},
+{
+"query": "ホルホグ レシピ",
+"page": "khorkhog",
+"clicks": 0,
+"impressions": 13,
+"position": 7.6923
+},
+{
+"query": "ホワイトベイト",
+"page": "whitebait",
+"clicks": 0,
+"impressions": 6,
+"position": 6.6667
+},
+{
+"query": "ホワイトベイトフリッター",
+"page": "whitebait",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "ホー ベトナム",
+"page": "pho",
+"clicks": 0,
+"impressions": 1,
+"position": 57
+},
+{
+"query": "ボツワナ セスワ",
+"page": "seswaa",
+"clicks": 0,
+"impressions": 2,
+"position": 10
+},
+{
+"query": "ボツワナ 料理",
+"page": "seswaa",
+"clicks": 0,
+"impressions": 1,
+"position": 8
+},
+{
+"query": "ボボティー",
+"page": "bobotie",
+"clicks": 0,
+"impressions": 18,
+"position": 10
+},
+{
+"query": "ボルシチ レシピ ウクライナ",
+"page": "borscht",
+"clicks": 0,
+"impressions": 1,
+"position": 41
+},
+{
+"query": "ボルシチとは",
+"page": "borscht",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "ボーズ モンゴル",
+"page": "buuz",
+"clicks": 0,
+"impressions": 1,
+"position": 1
+},
+{
+"query": "ボーズ 料理",
+"page": "buuz",
+"clicks": 0,
+"impressions": 1,
+"position": 24
+},
+{
+"query": "ボーロパン",
+"page": "bolobao",
+"clicks": 0,
+"impressions": 3,
+"position": 9
+},
+{
+"query": "ボーローバオ",
+"page": "bolobao",
+"clicks": 0,
+"impressions": 14,
+"position": 8.3571
+},
+{
+"query": "ポケ",
+"page": "poke",
+"clicks": 0,
+"impressions": 2,
+"position": 10
+},
+{
+"query": "ポケ レシピ",
+"page": "poke",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "ポケ レシピ ハワイ",
+"page": "poke",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "ポケ 作り方",
+"page": "poke",
+"clicks": 0,
+"impressions": 4,
+"position": 6
+},
+{
+"query": "ポケ 味付け",
+"page": "poke",
+"clicks": 0,
+"impressions": 4,
+"position": 6.75
+},
+{
+"query": "ポケ 魚",
+"page": "poke",
+"clicks": 0,
+"impressions": 1,
+"position": 9
+},
+{
+"query": "ポケの作り方",
+"page": "poke",
+"clicks": 0,
+"impressions": 5,
+"position": 7.2
+},
+{
+"query": "ポソレとは",
+"page": "pozole",
+"clicks": 0,
+"impressions": 1,
+"position": 88
+},
+{
+"query": "ポチカ",
+"page": "potica",
+"clicks": 0,
+"impressions": 1,
+"position": 2
+},
+{
+"query": "ポティツァ",
+"page": "potica",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "ポルトガル バカリャウ",
+"page": "bacalhau",
+"clicks": 0,
+"impressions": 1,
+"position": 65
+},
+{
+"query": "ポルトガル 料理 バカリャウ",
+"page": "bacalhau",
+"clicks": 0,
+"impressions": 1,
+"position": 57
+},
+{
+"query": "ポルトガルタルト",
+"page": "pasteldenata",
+"clicks": 0,
+"impressions": 1,
+"position": 12
+},
+{
+"query": "ポルトガル語でチーズのパンという意味がある",
+"page": "paodequeijo",
+"clicks": 0,
+"impressions": 6,
+"position": 8
+},
+{
+"query": "ポワソン",
+"page": "poissoncru",
+"clicks": 0,
+"impressions": 1,
+"position": 28
+},
+{
+"query": "ポワソンクリュ",
+"page": "poissoncru",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "ポンテケージョ",
+"page": "paodequeijo",
+"clicks": 0,
+"impressions": 4,
+"position": 36.25
+},
+{
+"query": "ポンデケージョ",
+"page": "paodequeijo",
+"clicks": 0,
+"impressions": 1,
+"position": 21
+},
+{
+"query": "マカオ料理",
+"page": "minchi",
+"clicks": 0,
+"impressions": 1,
+"position": 9
+},
+{
+"query": "マクブース",
+"page": "machboos",
+"clicks": 0,
+"impressions": 1,
+"position": 69
+},
+{
+"query": "マクルーバ",
+"page": "maqluba",
+"clicks": 0,
+"impressions": 1,
+"position": 7
+},
+{
+"query": "マクルーベ",
+"page": "maqluba",
+"clicks": 0,
+"impressions": 1,
+"position": 84
+},
+{
+"query": "マグブース",
+"page": "machboos",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "マサラドサ",
+"page": "dosa",
+"clicks": 0,
+"impressions": 9,
+"position": 9.3333
+},
+{
+"query": "マサラドーサ",
+"page": "dosa",
+"clicks": 0,
+"impressions": 4,
+"position": 9.75
+},
+{
+"query": "マサラドーサ カロリー",
+"page": "dosa",
+"clicks": 0,
+"impressions": 1,
+"position": 15
+},
+{
+"query": "マサラドーサとは",
+"page": "dosa",
+"clicks": 0,
+"impressions": 1,
+"position": 9
+},
+{
+"query": "マサラ・ドーサ",
+"page": "dosa",
+"clicks": 0,
+"impressions": 1,
+"position": 9
+},
+{
+"query": "マスグーフ",
+"page": "masgouf",
+"clicks": 0,
+"impressions": 2,
+"position": 16.5
+},
+{
+"query": "マスフニ",
+"page": "mashuni",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "マダガスカル ロマザバ",
+"page": "romazava",
+"clicks": 0,
+"impressions": 10,
+"position": 66.3
+},
+{
+"query": "マダガスカルのロマサガ とは",
+"page": "romazava",
+"clicks": 0,
+"impressions": 8,
+"position": 9.5
+},
+{
+"query": "マダガスカルのロマサバとは何",
+"page": "romazava",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "マダガスカルのロマザヴァとは何？",
+"page": "romazava",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "マダガスカルのロマザヴァとは？",
+"page": "romazava",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "マチブース",
+"page": "machboos",
+"clicks": 0,
+"impressions": 3,
+"position": 10.3333
+},
+{
+"query": "マトケ",
+"page": "matoke",
+"clicks": 0,
+"impressions": 1,
+"position": 7
+},
+{
+"query": "マナキーシュ",
+"page": "manakish",
+"clicks": 0,
+"impressions": 18,
+"position": 7.7222
+},
+{
+"query": "マフェ",
+"page": "mafe",
+"clicks": 0,
+"impressions": 12,
+"position": 16
+},
+{
+"query": "マフェ レシピ",
+"page": "mafe",
+"clicks": 0,
+"impressions": 1,
+"position": 59
+},
+{
+"query": "マフェとフフ",
+"page": "mafe",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "マラウイ シマ",
+"page": "nsima",
+"clicks": 0,
+"impressions": 1,
+"position": 7
+},
+{
+"query": "マラウイ シマ と は",
+"page": "nsima",
+"clicks": 0,
+"impressions": 3,
+"position": 10
+},
+{
+"query": "マリ 料理",
+"page": "mafe",
+"clicks": 0,
+"impressions": 3,
+"position": 7.6667
+},
+{
+"query": "マルゲリータ",
+"page": "margherita",
+"clicks": 0,
+"impressions": 47,
+"position": 10.3191
+},
+{
+"query": "マルゲリータ イタリア",
+"page": "margherita",
+"clicks": 0,
+"impressions": 3,
+"position": 28.3333
+},
+{
+"query": "マルゲリータ レシピ",
+"page": "margherita",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "マルゲリータ 本場",
+"page": "margherita",
+"clicks": 0,
+"impressions": 3,
+"position": 69.6667
+},
+{
+"query": "マルゲリータ本場",
+"page": "margherita",
+"clicks": 0,
+"impressions": 1,
+"position": 27
+},
+{
+"query": "マルバプディング",
+"page": "malva",
+"clicks": 0,
+"impressions": 7,
+"position": 8.5714
+},
+{
+"query": "マレーシア 食べ物 ナシレマ",
+"page": "nasilemak",
+"clicks": 0,
+"impressions": 1,
+"position": 5
+},
+{
+"query": "マレーシア料理 ナシレマ",
+"page": "nasilemak",
+"clicks": 0,
+"impressions": 1,
+"position": 6
+},
+{
+"query": "マングー",
+"page": "mangu",
+"clicks": 0,
+"impressions": 4,
+"position": 7.5
+},
+{
+"query": "マングーとは",
+"page": "mangu",
+"clicks": 0,
+"impressions": 5,
+"position": 3.2
+},
+{
+"query": "マンサフ",
+"page": "mansaf",
+"clicks": 0,
+"impressions": 3,
+"position": 38.3333
+},
+{
+"query": "マンダジ",
+"page": "mandazi",
+"clicks": 0,
+"impressions": 7,
+"position": 9.5714
+},
+{
+"query": "マンダジ ケニア",
+"page": "mandazi",
+"clicks": 0,
+"impressions": 3,
+"position": 9.3333
+},
+{
+"query": "マンダジ レシピ",
+"page": "mandazi",
+"clicks": 0,
+"impressions": 6,
+"position": 10.1667
+},
+{
+"query": "マンダジ 作り方",
+"page": "mandazi",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "マンダジとは",
+"page": "mandazi",
+"clicks": 0,
+"impressions": 2,
+"position": 5.5
+},
+{
+"query": "マントゥ",
+"page": "manti",
+"clicks": 0,
+"impressions": 6,
+"position": 9.5
+},
+{
+"query": "マントゥ レシピ",
+"page": "manti",
+"clicks": 0,
+"impressions": 1,
+"position": 13
+},
+{
+"query": "ミャンマー 料理 モヒンガー",
+"page": "mohinga",
+"clicks": 0,
+"impressions": 1,
+"position": 83
+},
+{
+"query": "ミャンマー料理 モヒンガー",
+"page": "mohinga",
+"clicks": 0,
+"impressions": 1,
+"position": 85
+},
+{
+"query": "ミャンマー料理レシピ",
+"page": "mohinga",
+"clicks": 0,
+"impressions": 1,
+"position": 67
+},
+{
+"query": "ミートパイ どこの国",
+"page": "meatpie",
+"clicks": 0,
+"impressions": 1,
+"position": 9
+},
+{
+"query": "ミートパイ レシピ アメリカ",
+"page": "meatpie",
+"clicks": 0,
+"impressions": 1,
+"position": 63
+},
+{
+"query": "ミートパイ レシピ オーストラリア",
+"page": "meatpie",
+"clicks": 0,
+"impressions": 1,
+"position": 59
+},
+{
+"query": "ミートパイ 本場 レシピ",
+"page": "meatpie",
+"clicks": 0,
+"impressions": 5,
+"position": 16.8
+},
+{
+"query": "ミートパイ 歴史",
+"page": "meatpie",
+"clicks": 0,
+"impressions": 4,
+"position": 7.5
+},
+{
+"query": "ミートパイ 発祥",
+"page": "meatpie",
+"clicks": 0,
+"impressions": 10,
+"position": 7.9
+},
+{
+"query": "ミートパイ 美味しい",
+"page": "meatpie",
+"clicks": 0,
+"impressions": 1,
+"position": 76
+},
+{
+"query": "ミートパイとは",
+"page": "meatpie",
+"clicks": 0,
+"impressions": 7,
+"position": 16.4286
+},
+{
+"query": "ムアンバ",
+"page": "moambadegalinha",
+"clicks": 0,
+"impressions": 3,
+"position": 60.3333
+},
+{
+"query": "ムアンバ",
+"page": "moambe",
+"clicks": 0,
+"impressions": 2,
+"position": 45.5
+},
+{
+"query": "ムサカ",
+"page": "moussaka",
+"clicks": 0,
+"impressions": 4,
+"position": 29.75
+},
+{
+"query": "ムサカ ギリシャ",
+"page": "moussaka",
+"clicks": 0,
+"impressions": 1,
+"position": 81
+},
+{
+"query": "ムサカ ギリシャ料理",
+"page": "moussaka",
+"clicks": 0,
+"impressions": 1,
+"position": 12
+},
+{
+"query": "ムサカ レシピ",
+"page": "moussaka",
+"clicks": 0,
+"impressions": 2,
+"position": 23.5
+},
+{
+"query": "ムサカ レシピ 本格",
+"page": "moussaka",
+"clicks": 0,
+"impressions": 1,
+"position": 53
+},
+{
+"query": "ムサカ 作り方",
+"page": "moussaka",
+"clicks": 0,
+"impressions": 1,
+"position": 9
+},
+{
+"query": "ムサカ 料理",
+"page": "moussaka",
+"clicks": 0,
+"impressions": 2,
+"position": 10.5
+},
+{
+"query": "ムサッハン",
+"page": "musakhan",
+"clicks": 0,
+"impressions": 1,
+"position": 6
+},
+{
+"query": "ムサンメン",
+"page": "msemen",
+"clicks": 0,
+"impressions": 1,
+"position": 8
+},
+{
+"query": "ムスンメン",
+"page": "msemen",
+"clicks": 0,
+"impressions": 5,
+"position": 38
+},
+{
+"query": "ムルキーヤ",
+"page": "molokhia",
+"clicks": 0,
+"impressions": 1,
+"position": 28
+},
+{
+"query": "ムンチュとは",
+"page": "manti",
+"clicks": 0,
+"impressions": 1,
+"position": 63
+},
+{
+"query": "ムームー パプアニューギニア",
+"page": "mumu",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "ムームー 料理",
+"page": "mumu",
+"clicks": 0,
+"impressions": 11,
+"position": 9.4545
+},
+{
+"query": "ムームー 食べ物",
+"page": "mumu",
+"clicks": 0,
+"impressions": 5,
+"position": 7.6
+},
+{
+"query": "ムームー食べ物",
+"page": "mumu",
+"clicks": 0,
+"impressions": 5,
+"position": 8.6
+},
+{
+"query": "メネメン レシピ",
+"page": "menemen",
+"clicks": 0,
+"impressions": 1,
+"position": 9
+},
+{
+"query": "モフォンゴ",
+"page": "mofongo",
+"clicks": 0,
+"impressions": 8,
+"position": 7.25
+},
+{
+"query": "モフォンゴ レシピ",
+"page": "mofongo",
+"clicks": 0,
+"impressions": 5,
+"position": 8.2
+},
+{
+"query": "モモ ソース",
+"page": "momo",
+"clicks": 0,
+"impressions": 1,
+"position": 43
+},
+{
+"query": "モモ レシピ ネパール",
+"page": "momo",
+"clicks": 0,
+"impressions": 2,
+"position": 1
+},
+{
+"query": "モモ 作り方 ネパール",
+"page": "momo",
+"clicks": 0,
+"impressions": 2,
+"position": 2
+},
+{
+"query": "モモ 食べ物",
+"page": "momo",
+"clicks": 0,
+"impressions": 2,
+"position": 76
+},
+{
+"query": "モモ 餃子 レシピ",
+"page": "momo",
+"clicks": 0,
+"impressions": 1,
+"position": 1
+},
+{
+"query": "モモ 餃子 違い",
+"page": "momo",
+"clicks": 0,
+"impressions": 1,
+"position": 71
+},
+{
+"query": "モレ ポブラーノ",
+"page": "mole",
+"clicks": 0,
+"impressions": 1,
+"position": 7
+},
+{
+"query": "モレポブラーノ",
+"page": "mole",
+"clicks": 0,
+"impressions": 2,
+"position": 69.5
+},
+{
+"query": "モレポブラーノとは",
+"page": "mole",
+"clicks": 0,
+"impressions": 2,
+"position": 7.5
+},
+{
+"query": "モレ・ポブラーノ",
+"page": "mole",
+"clicks": 0,
+"impressions": 2,
+"position": 6.5
+},
+{
+"query": "モロッコ タジン",
+"page": "tagine",
+"clicks": 0,
+"impressions": 5,
+"position": 19.4
+},
+{
+"query": "モロッコタジン",
+"page": "tagine",
+"clicks": 0,
+"impressions": 1,
+"position": 78
+},
+{
+"query": "モンゴル ボウズ",
+"page": "buuz",
+"clicks": 0,
+"impressions": 1,
+"position": 1
+},
+{
+"query": "モンゴル ボーズ",
+"page": "buuz",
+"clicks": 0,
+"impressions": 6,
+"position": 1
+},
+{
+"query": "モンゴル 料理 ボーズ",
+"page": "buuz",
+"clicks": 0,
+"impressions": 2,
+"position": 27.5
+},
+{
+"query": "モンゴルホルホグ",
+"page": "khorkhog",
+"clicks": 0,
+"impressions": 6,
+"position": 8.8333
+},
+{
+"query": "モンゴルボーズ",
+"page": "buuz",
+"clicks": 0,
+"impressions": 2,
+"position": 1
+},
+{
+"query": "モンゴル料理 ボーズ",
+"page": "buuz",
+"clicks": 0,
+"impressions": 1,
+"position": 1
+},
+{
+"query": "ヤッサとは",
+"page": "yassa",
+"clicks": 0,
+"impressions": 1,
+"position": 20
+},
+{
+"query": "ヤンソン",
+"page": "jansson",
+"clicks": 0,
+"impressions": 10,
+"position": 6.7
+},
+{
+"query": "ヨプ トッポッキ 作り方",
+"page": "tteokbokki",
+"clicks": 0,
+"impressions": 1,
+"position": 70
+},
+{
+"query": "ヨーロッパ クリスマス 料理",
+"page": "christmas",
+"clicks": 0,
+"impressions": 1,
+"position": 75
+},
+{
+"query": "ライトスープ",
+"page": "fufu",
+"clicks": 0,
+"impressions": 9,
+"position": 8.7778
+},
+{
+"query": "ライプクーヘン",
+"page": "lebkuchen",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "ラウラウ",
+"page": "laulau",
+"clicks": 0,
+"impressions": 10,
+"position": 7.6
+},
+{
+"query": "ラウラウ ハワイ",
+"page": "laulau",
+"clicks": 0,
+"impressions": 22,
+"position": 11.5455
+},
+{
+"query": "ラウラウ ハワイ料理",
+"page": "laulau",
+"clicks": 0,
+"impressions": 2,
+"position": 11
+},
+{
+"query": "ラウラウ レシピ",
+"page": "laulau",
+"clicks": 0,
+"impressions": 18,
+"position": 5.6667
+},
+{
+"query": "ラウラウとは",
+"page": "laulau",
+"clicks": 0,
+"impressions": 43,
+"position": 9.9535
+},
+{
+"query": "ラオス カオソーイ",
+"page": "khaosoi",
+"clicks": 0,
+"impressions": 1,
+"position": 87
+},
+{
+"query": "ラクサ",
+"page": "laksa",
+"clicks": 0,
+"impressions": 2,
+"position": 33
+},
+{
+"query": "ラクレット",
+"page": "raclette",
+"clicks": 0,
+"impressions": 6,
+"position": 57.1667
+},
+{
+"query": "ラクレット とは",
+"page": "raclette",
+"clicks": 0,
+"impressions": 1,
+"position": 91
+},
+{
+"query": "ラクレット スイス",
+"page": "raclette",
+"clicks": 0,
+"impressions": 1,
+"position": 55
+},
+{
+"query": "ラクレット チーズ 溶かし 方 家庭",
+"page": "raclette",
+"clicks": 0,
+"impressions": 1,
+"position": 55
+},
+{
+"query": "ラクレット 材料",
+"page": "raclette",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "ラクレットラクレット",
+"page": "raclette",
+"clicks": 0,
+"impressions": 1,
+"position": 12
+},
+{
+"query": "ラフマジュン",
+"page": "lahmacun",
+"clicks": 0,
+"impressions": 4,
+"position": 23.75
+},
+{
+"query": "ラマジュン",
+"page": "lahmacun",
+"clicks": 0,
+"impressions": 4,
+"position": 6
+},
+{
+"query": "ラミントン オーストラリア",
+"page": "lamington",
+"clicks": 0,
+"impressions": 1,
+"position": 48
+},
+{
+"query": "ランゴシュ",
+"page": "langos",
+"clicks": 0,
+"impressions": 3,
+"position": 30.3333
+},
+{
+"query": "ランゴス",
+"page": "langos",
+"clicks": 0,
+"impressions": 46,
+"position": 10.6304
+},
+{
+"query": "ランゴスとは",
+"page": "langos",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "ランゴッシュ",
+"page": "langos",
+"clicks": 0,
+"impressions": 2,
+"position": 15.5
+},
+{
+"query": "ラヴィトゥトゥ",
+"page": "ravitoto",
+"clicks": 0,
+"impressions": 5,
+"position": 7.6
+},
+{
+"query": "ラープ",
+"page": "larb",
+"clicks": 0,
+"impressions": 3,
+"position": 21.6667
+},
+{
+"query": "ラープとは",
+"page": "larb",
+"clicks": 0,
+"impressions": 5,
+"position": 25.4
+},
+{
+"query": "ラーンゴシュ",
+"page": "langos",
+"clicks": 0,
+"impressions": 7,
+"position": 31.8571
+},
+{
+"query": "ラーンゴシュ ハンガリー",
+"page": "langos",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "ラーンゴシュとは",
+"page": "langos",
+"clicks": 0,
+"impressions": 1,
+"position": 4
+},
+{
+"query": "リゾット イカ墨",
+"page": "crnirizot",
+"clicks": 0,
+"impressions": 2,
+"position": 2
+},
+{
+"query": "リビア 料理",
+"page": "bazeen",
+"clicks": 0,
+"impressions": 1,
+"position": 94
+},
+{
+"query": "リボッリータ",
+"page": "ribollita",
+"clicks": 0,
+"impressions": 1,
+"position": 42
+},
+{
+"query": "リボッリータ レシピ",
+"page": "ribollita",
+"clicks": 0,
+"impressions": 1,
+"position": 2
+},
+{
+"query": "ルアンパバーン ラープ",
+"page": "larb",
+"clicks": 0,
+"impressions": 3,
+"position": 7
+},
+{
+"query": "ルテフィクス",
+"page": "lutefisk",
+"clicks": 0,
+"impressions": 4,
+"position": 7.5
+},
+{
+"query": "ルテフィスク",
+"page": "lutefisk",
+"clicks": 0,
+"impressions": 2,
+"position": 4.5
+},
+{
+"query": "ルマザーバ",
+"page": "romazava",
+"clicks": 0,
+"impressions": 5,
+"position": 10
+},
+{
+"query": "ルンダン",
+"page": "rendang",
+"clicks": 0,
+"impressions": 4,
+"position": 42
+},
+{
+"query": "ルーテフィスク",
+"page": "lutefisk",
+"clicks": 0,
+"impressions": 2,
+"position": 34
+},
+{
+"query": "ルートフィスク",
+"page": "lutefisk",
+"clicks": 0,
+"impressions": 10,
+"position": 8.4
+},
+{
+"query": "ルーマニア クリスマス 料理",
+"page": "sarmale",
+"clicks": 0,
+"impressions": 2,
+"position": 9
+},
+{
+"query": "ルーロー ファン",
+"page": "luroufan",
+"clicks": 0,
+"impressions": 3,
+"position": 33.6667
+},
+{
+"query": "ルーローファン",
+"page": "luroufan",
+"clicks": 0,
+"impressions": 1,
+"position": 17
+},
+{
+"query": "レシピ サムゲタン",
+"page": "samgyetang",
+"clicks": 0,
+"impressions": 1,
+"position": 6
+},
+{
+"query": "レチェ デ ティグレ",
+"page": "ceviche",
+"clicks": 0,
+"impressions": 2,
+"position": 50
+},
+{
+"query": "レチョン",
+"page": "lechon",
+"clicks": 0,
+"impressions": 10,
+"position": 9.3
+},
+{
+"query": "レチョン レシピ",
+"page": "lechon",
+"clicks": 0,
+"impressions": 2,
+"position": 9.5
+},
+{
+"query": "レチョン 作り方",
+"page": "lechon",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "レチョンベリー",
+"page": "lechon",
+"clicks": 0,
+"impressions": 9,
+"position": 9.3333
+},
+{
+"query": "レッチョン",
+"page": "lechon",
+"clicks": 0,
+"impressions": 10,
+"position": 6.7
+},
+{
+"query": "レバノン キッベ 特徴",
+"page": "kibbeh",
+"clicks": 0,
+"impressions": 5,
+"position": 9.4
+},
+{
+"query": "レバノン フムス",
+"page": "hummus",
+"clicks": 0,
+"impressions": 1,
+"position": 6
+},
+{
+"query": "レバノンのキッベの特徴は？",
+"page": "kibbeh",
+"clicks": 0,
+"impressions": 5,
+"position": 6.4
+},
+{
+"query": "レバノンのキッペの特徴は？",
+"page": "kibbeh",
+"clicks": 0,
+"impressions": 13,
+"position": 4.0769
+},
+{
+"query": "レバノンのキャベの特徴は",
+"page": "kibbeh",
+"clicks": 0,
+"impressions": 1,
+"position": 7
+},
+{
+"query": "レバノンのフムス の主原料は",
+"page": "hummus",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "レバノンのフムス の主原料は何",
+"page": "hummus",
+"clicks": 0,
+"impressions": 1,
+"position": 5
+},
+{
+"query": "レバノンのフムスの主原料は",
+"page": "hummus",
+"clicks": 0,
+"impressions": 8,
+"position": 7.625
+},
+{
+"query": "レバノンのフムスの主原料は何？",
+"page": "hummus",
+"clicks": 0,
+"impressions": 5,
+"position": 6.6
+},
+{
+"query": "レブクーヘン",
+"page": "lebkuchen",
+"clicks": 0,
+"impressions": 3,
+"position": 68
+},
+{
+"query": "レモンジェット",
+"page": "tomyum",
+"clicks": 0,
+"impressions": 2,
+"position": 1
+},
+{
+"query": "レンチョン",
+"page": "lechon",
+"clicks": 0,
+"impressions": 3,
+"position": 9.6667
+},
+{
+"query": "レープ",
+"page": "lebkuchen",
+"clicks": 0,
+"impressions": 3,
+"position": 20.6667
+},
+{
+"query": "レープ クーヘン スパイス",
+"page": "lebkuchen",
+"clicks": 0,
+"impressions": 3,
+"position": 18.3333
+},
+{
+"query": "レープ クーヘン レシピ 本格",
+"page": "barszcz",
+"clicks": 0,
+"impressions": 1,
+"position": 1
+},
+{
+"query": "レープ クーヘン レシピ 本格",
+"page": "lebkuchen",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "レープとは",
+"page": "lebkuchen",
+"clicks": 0,
+"impressions": 5,
+"position": 10.8
+},
+{
+"query": "レープクーヘン",
+"page": "lebkuchen",
+"clicks": 0,
+"impressions": 12,
+"position": 17
+},
+{
+"query": "レープクーヘン スパイス",
+"page": "lebkuchen",
+"clicks": 0,
+"impressions": 2,
+"position": 4.5
+},
+{
+"query": "レープクーヘン レシピ",
+"page": "lebkuchen",
+"clicks": 0,
+"impressions": 4,
+"position": 29.75
+},
+{
+"query": "レープクーヘン 作り方",
+"page": "lebkuchen",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "レープクーヘンとは",
+"page": "lebkuchen",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "ロコト",
+"page": "rocoto",
+"clicks": 0,
+"impressions": 3,
+"position": 65.6667
+},
+{
+"query": "ロコトレジェーノ",
+"page": "rocoto",
+"clicks": 0,
+"impressions": 1,
+"position": 6
+},
+{
+"query": "ロコモコ",
+"page": "locomoco",
+"clicks": 0,
+"impressions": 2,
+"position": 65
+},
+{
+"query": "ロコモコ とは",
+"page": "locomoco",
+"clicks": 0,
+"impressions": 1,
+"position": 74
+},
+{
+"query": "ロコモコ ハワイ",
+"page": "locomoco",
+"clicks": 0,
+"impressions": 1,
+"position": 61
+},
+{
+"query": "ロコモコ 定義",
+"page": "locomoco",
+"clicks": 0,
+"impressions": 1,
+"position": 78
+},
+{
+"query": "ロコモコ 意味",
+"page": "locomoco",
+"clicks": 0,
+"impressions": 1,
+"position": 53
+},
+{
+"query": "ロコモコ 本場",
+"page": "locomoco",
+"clicks": 0,
+"impressions": 1,
+"position": 77
+},
+{
+"query": "ロコモコハワイ",
+"page": "locomoco",
+"clicks": 0,
+"impressions": 1,
+"position": 92
+},
+{
+"query": "ロコモコ食べ方",
+"page": "locomoco",
+"clicks": 0,
+"impressions": 2,
+"position": 58.5
+},
+{
+"query": "ロパビエハ",
+"page": "ropavieja",
+"clicks": 0,
+"impressions": 11,
+"position": 12
+},
+{
+"query": "ロパビエハ と は",
+"page": "ropavieja",
+"clicks": 0,
+"impressions": 2,
+"position": 9.5
+},
+{
+"query": "ロパビエハとは",
+"page": "ropavieja",
+"clicks": 0,
+"impressions": 6,
+"position": 11.1667
+},
+{
+"query": "ロビオ",
+"page": "lobio",
+"clicks": 0,
+"impressions": 2,
+"position": 5
+},
+{
+"query": "ロマサバ",
+"page": "romazava",
+"clicks": 0,
+"impressions": 5,
+"position": 6.2
+},
+{
+"query": "ロマザバ",
+"page": "romazava",
+"clicks": 0,
+"impressions": 8,
+"position": 11
+},
+{
+"query": "ロマザバとは",
+"page": "romazava",
+"clicks": 0,
+"impressions": 3,
+"position": 9.3333
+},
+{
+"query": "ロマザヴァ",
+"page": "romazava",
+"clicks": 0,
+"impressions": 17,
+"position": 7.8824
+},
+{
+"query": "ロマザヴァとは",
+"page": "romazava",
+"clicks": 0,
+"impressions": 10,
+"position": 8
+},
+{
+"query": "ロモサルタード",
+"page": "lomosaltado",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "ロレックス 料理",
+"page": "rolex",
+"clicks": 0,
+"impressions": 9,
+"position": 7.6667
+},
+{
+"query": "ロレックス 食べ物",
+"page": "rolex",
+"clicks": 0,
+"impressions": 2,
+"position": 10
+},
+{
+"query": "ロースターキー",
+"page": "roastturkey",
+"clicks": 0,
+"impressions": 1,
+"position": 7
+},
+{
+"query": "ロースト ターキー レシピ 人気",
+"page": "roastturkey",
+"clicks": 0,
+"impressions": 1,
+"position": 15
+},
+{
+"query": "ロースト ターキー 作り方",
+"page": "roastturkey",
+"clicks": 0,
+"impressions": 1,
+"position": 16
+},
+{
+"query": "ローストターキー 作り方",
+"page": "roastturkey",
+"clicks": 0,
+"impressions": 1,
+"position": 21
+},
+{
+"query": "ローストターキーとは",
+"page": "roastturkey",
+"clicks": 0,
+"impressions": 8,
+"position": 9
+},
+{
+"query": "ワチェ",
+"page": "waakye",
+"clicks": 0,
+"impressions": 13,
+"position": 6.2308
+},
+{
+"query": "ンジャメナ 野菜",
+"page": "daraba",
+"clicks": 0,
+"impressions": 2,
+"position": 11
+},
+{
+"query": "ンドレ",
+"page": "ndole",
+"clicks": 0,
+"impressions": 38,
+"position": 10.1842
+},
+{
+"query": "ンドレとは",
+"page": "ndole",
+"clicks": 0,
+"impressions": 3,
+"position": 10.3333
+},
+{
+"query": "ヴァシロピタ",
+"page": "vasilopita",
+"clicks": 0,
+"impressions": 55,
+"position": 8.5091
+},
+{
+"query": "ヴィアベース発祥の地",
+"page": "bouillabaisse",
+"clicks": 0,
+"impressions": 14,
+"position": 5.5
+},
+{
+"query": "ヴィーナー シュニッツェル",
+"page": "schnitzel",
+"clicks": 0,
+"impressions": 1,
+"position": 96
+},
+{
+"query": "七面鳥 クリスマス 中身",
+"page": "roastturkey",
+"clicks": 0,
+"impressions": 1,
+"position": 21
+},
+{
+"query": "七面鳥 ヨーロッパ",
+"page": "roastturkey",
+"clicks": 0,
+"impressions": 1,
+"position": 20
+},
+{
+"query": "七面鳥のロースト",
+"page": "roastturkey",
+"clicks": 0,
+"impressions": 7,
+"position": 9.2857
+},
+{
+"query": "七面鳥の由来（なぜ欧米で定番になったのか）",
+"page": "roastturkey",
+"clicks": 0,
+"impressions": 2,
+"position": 5.5
+},
+{
+"query": "三角のやつ",
+"page": "momo",
+"clicks": 0,
+"impressions": 1,
+"position": 3
+},
+{
+"query": "世界 の クリスマス 料理",
+"page": "christmas",
+"clicks": 0,
+"impressions": 2,
+"position": 74
+},
+{
+"query": "世界 の クリスマス 料理",
+"page": "features",
+"clicks": 0,
+"impressions": 2,
+"position": 73
+},
+{
+"query": "世界 の 料理",
+"page": "list",
+"clicks": 0,
+"impressions": 1,
+"position": 68
+},
+{
+"query": "世界 の 食べ物 一覧",
+"page": "list",
+"clicks": 0,
+"impressions": 2,
+"position": 70.5
+},
+{
+"query": "世界 クリスマス 料理",
+"page": "christmas",
+"clicks": 0,
+"impressions": 3,
+"position": 82.3333
+},
+{
+"query": "世界 クリスマス 料理",
+"page": "features",
+"clicks": 0,
+"impressions": 3,
+"position": 69.6667
+},
+{
+"query": "世界 クリスマス料理",
+"page": "features",
+"clicks": 0,
+"impressions": 1,
+"position": 62
+},
+{
+"query": "世界 料理 種類",
+"page": "list",
+"clicks": 0,
+"impressions": 1,
+"position": 77
+},
+{
+"query": "世界 食べ物 ランキング",
+"page": "ranking",
+"clicks": 0,
+"impressions": 1,
+"position": 49
+},
+{
+"query": "世界ご飯ランキング",
+"page": "ranking",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "世界の お正月 食べ物",
+"page": "features",
+"clicks": 0,
+"impressions": 1,
+"position": 28
+},
+{
+"query": "世界のお正月料理",
+"page": "newyear",
+"clicks": 0,
+"impressions": 1,
+"position": 30
+},
+{
+"query": "世界のクリスマス料理",
+"page": "features",
+"clicks": 0,
+"impressions": 1,
+"position": 60
+},
+{
+"query": "世界のクリスマス料理 レシピ",
+"page": "christmas",
+"clicks": 0,
+"impressions": 1,
+"position": 15
+},
+{
+"query": "世界のクリスマス料理 一覧",
+"page": "christmas",
+"clicks": 0,
+"impressions": 1,
+"position": 20
+},
+{
+"query": "世界のクリスマス料理 一覧",
+"page": "features",
+"clicks": 0,
+"impressions": 4,
+"position": 23.5
+},
+{
+"query": "世界の代表的な料理",
+"page": "list?st=%7B%22sel%22%3A%7B%22t%22%3A%22r%22%2C%22v%22%3A%22namerica%22%7D%2C%22opn%22%3A%5B%22namerica%22%5D%7D",
+"clicks": 0,
+"impressions": 1,
+"position": 44
+},
+{
+"query": "世界の伝統料理",
+"page": "paella",
+"clicks": 0,
+"impressions": 1,
+"position": 1
+},
+{
+"query": "世界の料理",
+"page": "list?st=%7B%22sel%22%3A%7B%22t%22%3A%22r%22%2C%22v%22%3A%22namerica%22%7D%2C%22opn%22%3A%5B%22namerica%22%5D%7D",
+"clicks": 0,
+"impressions": 1,
+"position": 4
+},
+{
+"query": "世界料理",
+"page": "list",
+"clicks": 0,
+"impressions": 1,
+"position": 91
+},
+{
+"query": "中南米",
+"page": "christmas",
+"clicks": 0,
+"impressions": 1,
+"position": 4
+},
+{
+"query": "中国 小 籠 包",
+"page": "xiaolongbao",
+"clicks": 0,
+"impressions": 1,
+"position": 55
+},
+{
+"query": "二日酔い に効く 料理",
+"page": "encebollado",
+"clicks": 0,
+"impressions": 1,
+"position": 2
+},
+{
+"query": "二日酔い スープ",
+"page": "encebollado",
+"clicks": 0,
+"impressions": 2,
+"position": 2
+},
+{
+"query": "二日酔いに効くスープ",
+"page": "encebollado",
+"clicks": 0,
+"impressions": 1,
+"position": 2
+},
+{
+"query": "他の国だと？",
+"page": "christmas",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "他の国の料理",
+"page": "list",
+"clicks": 0,
+"impressions": 1,
+"position": 16
+},
+{
+"query": "冷凍インムチャーハン",
+"page": "inmuchahan",
+"clicks": 0,
+"impressions": 3,
+"position": 15
+},
+{
+"query": "冷製ボルシチ",
+"page": "borscht",
+"clicks": 0,
+"impressions": 1,
+"position": 9
+},
+{
+"query": "冷麺",
+"page": "naengmyeon",
+"clicks": 0,
+"impressions": 3,
+"position": 38
+},
+{
+"query": "冷麺 北朝鮮",
+"page": "naengmyeon",
+"clicks": 0,
+"impressions": 1,
+"position": 36
+},
+{
+"query": "冷麺どこの国",
+"page": "naengmyeon",
+"clicks": 0,
+"impressions": 1,
+"position": 30
+},
+{
+"query": "冷麺北朝鮮",
+"page": "naengmyeon",
+"clicks": 0,
+"impressions": 1,
+"position": 36
+},
+{
+"query": "北アフリカ 土鍋",
+"page": "tagine",
+"clicks": 0,
+"impressions": 1,
+"position": 8
+},
+{
+"query": "北朝鮮 冷麺",
+"page": "naengmyeon",
+"clicks": 0,
+"impressions": 1,
+"position": 62
+},
+{
+"query": "南インド料理 ドーサ",
+"page": "dosa",
+"clicks": 0,
+"impressions": 1,
+"position": 62
+},
+{
+"query": "参鶏湯 発祥",
+"page": "samgyetang",
+"clicks": 0,
+"impressions": 1,
+"position": 16
+},
+{
+"query": "各国の代表料理",
+"page": "list",
+"clicks": 0,
+"impressions": 1,
+"position": 83
+},
+{
+"query": "各国の代表料理",
+"page": "list?st=%7B%22sel%22%3A%7B%22t%22%3A%22r%22%2C%22v%22%3A%22namerica%22%7D%2C%22opn%22%3A%5B%22namerica%22%5D%7D",
+"clicks": 0,
+"impressions": 1,
+"position": 56
+},
+{
+"query": "四川 豆腐",
+"page": "mapotofu",
+"clicks": 0,
+"impressions": 1,
+"position": 63
+},
+{
+"query": "四川 麻 婆 豆腐",
+"page": "mapotofu",
+"clicks": 0,
+"impressions": 2,
+"position": 48.5
+},
+{
+"query": "四川式",
+"page": "mapotofu",
+"clicks": 0,
+"impressions": 3,
+"position": 7.3333
+},
+{
+"query": "四川式とは",
+"page": "mapotofu",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "四川料理 麻婆豆腐",
+"page": "mapotofu",
+"clicks": 0,
+"impressions": 1,
+"position": 14
+},
+{
+"query": "四川麻婆豆腐",
+"page": "mapotofu",
+"clicks": 0,
+"impressions": 2,
+"position": 25
+},
+{
+"query": "国の料理",
+"page": "list",
+"clicks": 0,
+"impressions": 1,
+"position": 62
+},
+{
+"query": "塩 クジラ 塩抜き",
+"page": "kujirajiru",
+"clicks": 0,
+"impressions": 1,
+"position": 2
+},
+{
+"query": "塩くじら レシピ",
+"page": "kujirajiru",
+"clicks": 0,
+"impressions": 3,
+"position": 1
+},
+{
+"query": "塩水鍋で虫にする モロッコ料理は",
+"page": "tagine",
+"clicks": 0,
+"impressions": 1,
+"position": 8
+},
+{
+"query": "塩鯨 レシピ",
+"page": "kujirajiru",
+"clicks": 0,
+"impressions": 1,
+"position": 1
+},
+{
+"query": "外国 料理",
+"page": "list",
+"clicks": 0,
+"impressions": 6,
+"position": 67.3333
+},
+{
+"query": "外国料理 ランキング",
+"page": "ranking",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "天山エルファン",
+"page": "credits",
+"clicks": 0,
+"impressions": 1,
+"position": 43
+},
+{
+"query": "奴隷の食事",
+"page": "slavery",
+"clicks": 0,
+"impressions": 3,
+"position": 5.3333
+},
+{
+"query": "小 籠 包",
+"page": "xiaolongbao",
+"clicks": 0,
+"impressions": 5,
+"position": 49.2
+},
+{
+"query": "小 籠 包 とは",
+"page": "xiaolongbao",
+"clicks": 0,
+"impressions": 1,
+"position": 93
+},
+{
+"query": "小 籠 包 歴史",
+"page": "xiaolongbao",
+"clicks": 0,
+"impressions": 1,
+"position": 41
+},
+{
+"query": "小 籠 包 発祥",
+"page": "xiaolongbao",
+"clicks": 0,
+"impressions": 1,
+"position": 27
+},
+{
+"query": "小 籠 包 読み方",
+"page": "xiaolongbao",
+"clicks": 0,
+"impressions": 1,
+"position": 66
+},
+{
+"query": "小笼馒头",
+"page": "xiaolongbao",
+"clicks": 0,
+"impressions": 1,
+"position": 6
+},
+{
+"query": "小籠とは",
+"page": "xiaolongbao",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "小籠包",
+"page": "xiaolongbao",
+"clicks": 0,
+"impressions": 4,
+"position": 34.25
+},
+{
+"query": "小籠包 歴史",
+"page": "xiaolongbao",
+"clicks": 0,
+"impressions": 1,
+"position": 1
+},
+{
+"query": "小籠包 発祥",
+"page": "xiaolongbao",
+"clicks": 0,
+"impressions": 2,
+"position": 29
+},
+{
+"query": "小籠包歴史",
+"page": "xiaolongbao",
+"clicks": 0,
+"impressions": 3,
+"position": 1
+},
+{
+"query": "小籠包発祥",
+"page": "xiaolongbao",
+"clicks": 0,
+"impressions": 1,
+"position": 48
+},
+{
+"query": "小麦粉奴隷",
+"page": "paodequeijo",
+"clicks": 0,
+"impressions": 1,
+"position": 9
+},
+{
+"query": "巨大シュトーレン",
+"page": "stollen",
+"clicks": 0,
+"impressions": 5,
+"position": 11.2
+},
+{
+"query": "平壌冷麺 レシピ",
+"page": "naengmyeon",
+"clicks": 0,
+"impressions": 3,
+"position": 10
+},
+{
+"query": "年越しそば",
+"page": "toshikoshisoba",
+"clicks": 0,
+"impressions": 1,
+"position": 6
+},
+{
+"query": "料理 フォー",
+"page": "pho",
+"clicks": 0,
+"impressions": 1,
+"position": 78
+},
+{
+"query": "料理 海外",
+"page": "",
+"clicks": 0,
+"impressions": 1,
+"position": 72
+},
+{
+"query": "料理 種類 一覧",
+"page": "list",
+"clicks": 0,
+"impressions": 1,
+"position": 62
+},
+{
+"query": "料理 種類 世界",
+"page": "list",
+"clicks": 0,
+"impressions": 1,
+"position": 61
+},
+{
+"query": "旅するごはん",
+"page": "list",
+"clicks": 0,
+"impressions": 1,
+"position": 6
+},
+{
+"query": "普切塔",
+"page": "potica",
+"clicks": 0,
+"impressions": 3,
+"position": 4.6667
+},
+{
+"query": "本格マルゲリータ レシピ",
+"page": "margherita",
+"clicks": 0,
+"impressions": 1,
+"position": 2
+},
+{
+"query": "柔らかいのは",
+"page": "roastturkey",
+"clicks": 0,
+"impressions": 1,
+"position": 1
+},
+{
+"query": "歴史",
+"page": "pho",
+"clicks": 0,
+"impressions": 1,
+"position": 1
+},
+{
+"query": "汤圆",
+"page": "tangyuan",
+"clicks": 0,
+"impressions": 8,
+"position": 12.625
+},
+{
+"query": "海外 ご飯",
+"page": "list",
+"clicks": 0,
+"impressions": 6,
+"position": 77.8333
+},
+{
+"query": "海外 クリスマス 料理",
+"page": "christmas",
+"clicks": 0,
+"impressions": 1,
+"position": 78
+},
+{
+"query": "海外 年越し 食べ物",
+"page": "newyear",
+"clicks": 0,
+"impressions": 1,
+"position": 53
+},
+{
+"query": "海外 料理",
+"page": "list",
+"clicks": 0,
+"impressions": 1,
+"position": 76
+},
+{
+"query": "海外で有名な食べ物",
+"page": "xiaolongbao",
+"clicks": 0,
+"impressions": 1,
+"position": 2
+},
+{
+"query": "海外の料理 レシピ",
+"page": "",
+"clicks": 0,
+"impressions": 1,
+"position": 60
+},
+{
+"query": "温め直し",
+"page": "roastturkey",
+"clicks": 0,
+"impressions": 3,
+"position": 1
+},
+{
+"query": "湯丸",
+"page": "tangyuan",
+"clicks": 0,
+"impressions": 6,
+"position": 10.1667
+},
+{
+"query": "湯円",
+"page": "tangyuan",
+"clicks": 0,
+"impressions": 3,
+"position": 7
+},
+{
+"query": "湯圓",
+"page": "tangyuan",
+"clicks": 0,
+"impressions": 1,
+"position": 12
+},
+{
+"query": "湯圓 シロップ",
+"page": "tangyuan",
+"clicks": 0,
+"impressions": 1,
+"position": 38
+},
+{
+"query": "湯圓 レシピ",
+"page": "tangyuan",
+"clicks": 0,
+"impressions": 2,
+"position": 9
+},
+{
+"query": "湯圓 レシピ 本格",
+"page": "tangyuan",
+"clicks": 0,
+"impressions": 1,
+"position": 9
+},
+{
+"query": "湯圓 湯 底",
+"page": "tangyuan",
+"clicks": 0,
+"impressions": 1,
+"position": 10
+},
+{
+"query": "湯圓皮",
+"page": "tangyuan",
+"clicks": 0,
+"impressions": 1,
+"position": 9
+},
+{
+"query": "漁師めし ブイヤベースの発祥の地",
+"page": "bouillabaisse",
+"clicks": 0,
+"impressions": 2,
+"position": 10
+},
+{
+"query": "炸醤麺",
+"page": "zhajiangmian",
+"clicks": 0,
+"impressions": 6,
+"position": 11.6667
+},
+{
+"query": "炸醤麺 レシピ",
+"page": "zhajiangmian",
+"clicks": 0,
+"impressions": 1,
+"position": 21
+},
+{
+"query": "炸醤麺レシピ",
+"page": "zhajiangmian",
+"clicks": 0,
+"impressions": 2,
+"position": 35
+},
+{
+"query": "炸醬とは",
+"page": "zhajiangmian",
+"clicks": 0,
+"impressions": 2,
+"position": 11
+},
+{
+"query": "牛肉、玉ねぎ、キノコなどを炒め、サワークリーム入りのソースで煮込んだロシア料理は何？",
+"page": "stroganoff",
+"clicks": 0,
+"impressions": 1,
+"position": 8
+},
+{
+"query": "生米",
+"page": "samgyetang",
+"clicks": 0,
+"impressions": 1,
+"position": 1
+},
+{
+"query": "異国の料理",
+"page": "list",
+"clicks": 0,
+"impressions": 1,
+"position": 69
+},
+{
+"query": "異国の料理",
+"page": "list?st=%7B%22sel%22%3A%7B%22t%22%3A%22r%22%2C%22v%22%3A%22namerica%22%7D%2C%22opn%22%3A%5B%22namerica%22%5D%7D",
+"clicks": 0,
+"impressions": 1,
+"position": 84
+},
+{
+"query": "発祥は",
+"page": "samgyetang",
+"clicks": 0,
+"impressions": 1,
+"position": 1
+},
+{
+"query": "簡潔にまとめて",
+"page": "samgyetang",
+"clicks": 0,
+"impressions": 1,
+"position": 1
+},
+{
+"query": "聖餅 作り方",
+"page": "barszcz",
+"clicks": 0,
+"impressions": 2,
+"position": 19
+},
+{
+"query": "肉料理のス ブラキ ムサカとはどこの国の料理",
+"page": "moussaka",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "華北 料理",
+"page": "jiaozi",
+"clicks": 0,
+"impressions": 2,
+"position": 12
+},
+{
+"query": "華北料理",
+"page": "jiaozi",
+"clicks": 0,
+"impressions": 1,
+"position": 12
+},
+{
+"query": "萩素",
+"page": "haggis",
+"clicks": 0,
+"impressions": 1,
+"position": 13
+},
+{
+"query": "葉っぱで包む 料理",
+"page": "dolma",
+"clicks": 0,
+"impressions": 1,
+"position": 2
+},
+{
+"query": "豚肉を細かく刻んで 甘辛く煮込み",
+"page": "luroufan",
+"clicks": 0,
+"impressions": 2,
+"position": 8.5
+},
+{
+"query": "部隊チゲ",
+"page": "budae",
+"clicks": 0,
+"impressions": 5,
+"position": 9.6
+},
+{
+"query": "部隊鍋",
+"page": "budae",
+"clicks": 0,
+"impressions": 1,
+"position": 8
+},
+{
+"query": "鉄刺",
+"page": "tessa",
+"clicks": 0,
+"impressions": 1,
+"position": 6
+},
+{
+"query": "青パパイヤ ソムタム",
+"page": "somtam",
+"clicks": 0,
+"impressions": 1,
+"position": 11
+},
+{
+"query": "韓国のトック",
+"page": "tteokguk",
+"clicks": 0,
+"impressions": 1,
+"position": 12
+},
+{
+"query": "韓国料理トック",
+"page": "tteokguk",
+"clicks": 0,
+"impressions": 1,
+"position": 65
+},
+{
+"query": "食べ物",
+"page": "buuz",
+"clicks": 0,
+"impressions": 1,
+"position": 1
+},
+{
+"query": "食べ物 外国",
+"page": "list",
+"clicks": 0,
+"impressions": 1,
+"position": 68
+},
+{
+"query": "食事 一覧",
+"page": "list",
+"clicks": 0,
+"impressions": 1,
+"position": 55
+},
+{
+"query": "飲むサラダ スペイン",
+"page": "gazpacho",
+"clicks": 0,
+"impressions": 1,
+"position": 19
+},
+{
+"query": "香港 パイナップルパン",
+"page": "bolobao",
+"clicks": 0,
+"impressions": 1,
+"position": 72
+},
+{
+"query": "香港パイナップルパン",
+"page": "bolobao",
+"clicks": 0,
+"impressions": 1,
+"position": 57
+},
+{
+"query": "鯨汁 函館",
+"page": "kujirajiru",
+"clicks": 0,
+"impressions": 10,
+"position": 2.5
+},
+{
+"query": "鯨汁の作り方",
+"page": "kujirajiru",
+"clicks": 0,
+"impressions": 4,
+"position": 1
+},
+{
+"query": "鯨汁の材料",
+"page": "kujirajiru",
+"clicks": 0,
+"impressions": 1,
+"position": 2
+},
+{
+"query": "鯨汁レシピ",
+"page": "kujirajiru",
+"clicks": 0,
+"impressions": 1,
+"position": 1
+},
+{
+"query": "麻 婆 豆腐 意味",
+"page": "mapotofu",
+"clicks": 0,
+"impressions": 4,
+"position": 92
+},
+{
+"query": "麻婆豆腐 どこの国",
+"page": "mapotofu",
+"clicks": 0,
+"impressions": 1,
+"position": 80
+},
+{
+"query": "麻婆豆腐 レシピ 本格",
+"page": "mapotofu",
+"clicks": 0,
+"impressions": 1,
+"position": 5
+},
+{
+"query": "麻婆豆腐 何料理",
+"page": "mapotofu",
+"clicks": 0,
+"impressions": 1,
+"position": 74
+},
+{
+"query": "麻婆豆腐どこの国",
+"page": "mapotofu",
+"clicks": 0,
+"impressions": 1,
+"position": 78
+},
+{
+"query": "麻婆豆腐何料理",
+"page": "mapotofu",
+"clicks": 0,
+"impressions": 1,
+"position": 67
+}
+]
+}

@@ -34,26 +34,74 @@
   {
    "hour": "2026-12-28T05:00:00-08:00",
    "clicks": 2,
-   "impressions": 72,
-   "position": 6.1806
+   "impressions": 73,
+   "position": 6.2466
   },
   {
    "hour": "2026-12-28T06:00:00-08:00",
    "clicks": 1,
-   "impressions": 40,
-   "position": 7.025
+   "impressions": 44,
+   "position": 7
   },
   {
    "hour": "2026-12-28T07:00:00-08:00",
    "clicks": 2,
-   "impressions": 24,
-   "position": 9.625
+   "impressions": 33,
+   "position": 8.7273
   },
   {
    "hour": "2026-12-28T08:00:00-08:00",
    "clicks": 0,
-   "impressions": 3,
-   "position": 8.3333
+   "impressions": 27,
+   "position": 5.6296
+  },
+  {
+   "hour": "2026-12-28T09:00:00-08:00",
+   "clicks": 1,
+   "impressions": 22,
+   "position": 12.5
+  },
+  {
+   "hour": "2026-12-28T10:00:00-08:00",
+   "clicks": 0,
+   "impressions": 19,
+   "position": 6.4737
+  },
+  {
+   "hour": "2026-12-28T11:00:00-08:00",
+   "clicks": 0,
+   "impressions": 16,
+   "position": 9.5
+  },
+  {
+   "hour": "2026-12-28T12:00:00-08:00",
+   "clicks": 0,
+   "impressions": 11,
+   "position": 7.7273
+  },
+  {
+   "hour": "2026-12-28T13:00:00-08:00",
+   "clicks": 0,
+   "impressions": 31,
+   "position": 10.129
+  },
+  {
+   "hour": "2026-12-28T14:00:00-08:00",
+   "clicks": 2,
+   "impressions": 29,
+   "position": 7.4828
+  },
+  {
+   "hour": "2026-12-28T15:00:00-08:00",
+   "clicks": 1,
+   "impressions": 18,
+   "position": 3.8889
+  },
+  {
+   "hour": "2026-12-28T16:00:00-08:00",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 9
   }
  ]
 }
