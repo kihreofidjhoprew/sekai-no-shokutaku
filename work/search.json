@@ -1,370 +1,1202 @@
 {
- "kyushu2-0": {
-  "q": "Shimabara Castle",
+ "rosca-0": {
+  "q": "Rosca de reyes",
+  "c": []
+ },
+ "rosca-1": {
+  "q": "Día de Reyes Mexico",
   "c": [
    {
-    "f": "140321_Shimabara_Castle_Shimabara_Nagasaki_pref_Japan01bs5.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY 2.5",
-    "art": "663highland",
-    "desc": "Shimabara Castle in Shimabara, Nagasaki prefecture, Japan."
+    "f": "EPN._Día_de_reyes_2014.jpg",
+    "w": 1024,
+    "h": 650,
+    "lic": "CC BY-SA 3.0",
+    "art": "PresidenciaMX 2012-2018",
+    "desc": "Celebración del Día de Reyes. Residencia Oficial de los Pinos, Ciudad de México. 09 de enero de 2014."
    },
    {
-    "f": "Shimabara_Castle,_September_2025.jpg",
-    "w": 3515,
-    "h": 5273,
-    "lic": "CC BY 4.0",
-    "art": "Uraniwa",
-    "desc": "島原城復興天守"
+    "f": "Día_de_Reyes_-_5330899688.jpg",
+    "w": 2432,
+    "h": 3648,
+    "lic": "CC BY-SA 2.0",
+    "art": "hdaniel",
+    "desc": "En la recta final del puente Guadalupe-Reyes"
    },
    {
-    "f": "Shimabara_Castle_Tower_20090906.jpg",
+    "f": "Día_de_Reyes_-_5330290645.jpg",
+    "w": 2432,
+    "h": 3648,
+    "lic": "CC BY-SA 2.0",
+    "art": "hdaniel",
+    "desc": "En la recta final del puente Guadalupe-Reyes"
+   },
+   {
+    "f": "Día_de_Reyes.jpg",
+    "w": 2432,
+    "h": 3648,
+    "lic": "CC BY-SA 2.0",
+    "art": "hdaniel",
+    "desc": "En la recta final del puente Guadalupe-Reyes"
+   },
+   {
+    "f": "ROSCA_DE_DIA_DE_REYES_EN_MEXICO.jpg",
     "w": 1280,
-    "h": 850,
+    "h": 960,
+    "lic": "CC BY 2.5",
+    "art": "No machine-readable author provided. JEDIKNIGHT1970 assumed (based on copyright ",
+    "desc": "ROSCA DE DIA DE REYES EN MEXICO Created on January 6th 2007"
+   },
+   {
+    "f": "José_Reyes_aka_Alex_presentando_los_proyectos_educativos_de_Wikimedia_México_03.jpg",
+    "w": 2816,
+    "h": 2112,
+    "lic": "CC BY-SA 4.0",
+    "art": "Luis Alvaz",
+    "desc": "José Reyes aka Alex presentando los proyectos educativos de Wikimedia México"
+   },
+   {
+    "f": "Día_de_reyes.jpg",
+    "w": 5535,
+    "h": 3389,
+    "lic": "CC BY-SA 4.0",
+    "art": "Pedro Flores Belmonte",
+    "desc": ""
+   },
+   {
+    "f": "Centro_Cultural_Miguel_Mata_y_Reyes,_Naolinco,_Veracruz._Día_de_Muertos_2017.jpg",
+    "w": 4160,
+    "h": 2336,
+    "lic": "CC BY-SA 4.0",
+    "art": "Albertoflg1",
+    "desc": "Exposiciones culturales por el día de muertos 2017 en Naolinco, Veracruz"
+   },
+   {
+    "f": "Huejutla_de_Reyes,_corazón_de_la_Huasteca.jpg",
+    "w": 3172,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Ximenantsin",
+    "desc": "Ciudad ubicada en Hidalgo, en la práctica una zona sin fronteras donde conviven indígenas nahuas, tenek y otomies. Aquí se lleva a cabo una de las fiestas más g"
+   },
+   {
+    "f": "ReyesMagos01.JPG",
+    "w": 6016,
+    "h": 4000,
     "lic": "CC BY-SA 3.0",
-    "art": "Heartoftheworld",
-    "desc": "島原城天守"
+    "art": "Thelmadatter",
+    "desc": "Balloons for sale for the day before Día de Reyes Magos (Day of the Three Kings, Jan 6). Children use these balloons to tie notes asking the kings what to bring"
    },
    {
-    "f": "Shimabara_castle_02_r_2004.jpg",
-    "w": 1600,
-    "h": 1200,
+    "f": "ReyesMagos02.JPG",
+    "w": 4000,
+    "h": 6016,
     "lic": "CC BY-SA 3.0",
-    "art": "Image taken by Chris 73 in December 2004",
-    "desc": "Shimabara castle. The lines hanging from the roof are the new year decoration (illumination)."
+    "art": "Thelmadatter",
+    "desc": "Balloons for sale for the day before Día de Reyes Magos (Day of the Three Kings, Jan 6). Children use these balloons to tie notes asking the kings what to bring"
    },
    {
-    "f": "Shimabara_Bay_from_Shimabara_Castle_2.jpg",
-    "w": 4017,
-    "h": 3013,
+    "f": "José_Reyes_de_Wikimedia_México_durante_el_3er_Encuentro_Wikieducación_01.jpg",
+    "w": 4000,
+    "h": 3000,
     "lic": "CC BY-SA 4.0",
-    "art": "そらみみ",
-    "desc": "島原城本丸より望む島原湾"
-   },
-   {
-    "f": "Shimabara_Castle_from_east_side.jpg",
-    "w": 3976,
-    "h": 2982,
-    "lic": "CC BY-SA 4.0",
-    "art": "そらみみ",
-    "desc": "七万石坂より望む島原城"
-   },
-   {
-    "f": "View_from_Tenshu_of_Shimabara_Castle_(north).jpg",
-    "w": 4026,
-    "h": 3020,
-    "lic": "CC BY-SA 4.0",
-    "art": "そらみみ",
-    "desc": "島原城の天守閣より望む二の丸方面"
-   },
-   {
-    "f": "140321_Shimabara_Castle_Shimabara_Nagasaki_pref_Japan12s3.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY 2.5",
-    "art": "663highland",
-    "desc": "Shimabara Culture Hall on Shimabara Castle in Shimabara, Nagasaki prefecture, Japan."
-   },
-   {
-    "f": "Tenshu_and_Southeast_Turret_of_Shimabara_Castle_2.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "そらみみ",
-    "desc": "島原城の天守閣と巽の櫓"
-   },
-   {
-    "f": "140321_Shimabara_Castle_Shimabara_Nagasaki_pref_Japan13s3.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY 2.5",
-    "art": "663highland",
-    "desc": "Shimabara Culture Hall on Shimabara Castle in Shimabara, Nagasaki prefecture, Japan."
-   },
-   {
-    "f": "140321_Shimabara_Castle_Shimabara_Nagasaki_pref_Japan05s3.jpg",
-    "w": 6000,
-    "h": 4000,
-    "lic": "CC BY 2.5",
-    "art": "663highland",
-    "desc": "Shimabara Culture Hall on Shimabara Castle in Shimabara, Nagasaki prefecture, Japan."
-   },
-   {
-    "f": "Moat_of_Shimabara_Castle_4.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "そらみみ",
-    "desc": "島原城の水堀"
+    "art": "Luis Alvaz",
+    "desc": "José Reyes de Wikimedia México durante el 3er Encuentro Wikieducación"
    }
   ]
  },
- "kyushu2-1": {
-  "q": "Hara Castle ruins",
+ "rosca-2": {
+  "q": "Reyes Magos Mexico",
   "c": [
    {
-    "f": "Holy_cross_of_Hara_Castle.jpg",
+    "f": "Los_Reyes_Magos,_de_Ángel_Zárraga.jpg",
+    "w": 2816,
+    "h": 2112,
+    "lic": "CC BY-SA 4.0",
+    "art": "Luis Alvaz",
+    "desc": "Los Reyes Magos, de Ángel Zárraga"
+   },
+   {
+    "f": "Ficha_de_Los_Reyes_Magos,_de_Ángel_Zárraga.jpg",
+    "w": 2816,
+    "h": 2112,
+    "lic": "CC BY-SA 4.0",
+    "art": "Luis Alvaz",
+    "desc": "Ficha de Los Reyes Magos, de Ángel Zárraga"
+   },
+   {
+    "f": "Detalle_de_Los_Reyes_Magos,_de_Ángel_Zárraga.jpg",
+    "w": 2816,
+    "h": 2112,
+    "lic": "CC BY-SA 4.0",
+    "art": "Luis Alvaz",
+    "desc": "Detalle de Los Reyes Magos, de Ángel Zárraga"
+   },
+   {
+    "f": "Tizimin_yucatán_(iglesia_de_los_tres_reyes_magos)_-_panoramio.jpg",
     "w": 1944,
     "h": 2592,
-    "lic": "CC BY-SA 4.0",
-    "art": "STA3816",
-    "desc": "Holy cross of the Hara Castle ruins, Minamishimabara, Nagasaki, Japan"
+    "lic": "CC BY-SA 3.0",
+    "art": "Misael Lavadores",
+    "desc": "tizimin yucatán (iglesia de los tres reyes magos)"
    },
    {
-    "f": "Japan_National_Route_251_near_Hara_castle_ruins.JPG",
-    "w": 4608,
-    "h": 3456,
+    "f": "Capilla_de_los_Reyes_Magos_02.JPG",
+    "w": 6000,
+    "h": 4000,
     "lic": "CC BY-SA 4.0",
-    "art": "Twilight2640",
-    "desc": "国道251号（長崎県南島原市、原城前バス停付近）"
+    "art": "Francisco Julián Isida Gutiérrez",
+    "desc": "This is a photo of a monument in Mexico, identified by ID"
+   },
+   {
+    "f": "Capilla_de_los_Reyes_Magos_01.JPG",
+    "w": 5776,
+    "h": 3768,
+    "lic": "CC BY-SA 4.0",
+    "art": "Francisco Julián Isida Gutiérrez",
+    "desc": "This is a photo of a monument in Mexico, identified by ID"
+   },
+   {
+    "f": "REYES_MAGOS_EN_MEXICO.jpg",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC BY 2.5",
+    "art": "No machine-readable author provided. JEDIKNIGHT1970 assumed (based on copyright ",
+    "desc": "REYES MAGOS EN MEXICO"
+   },
+   {
+    "f": "Rosca_de_Reyes,_casera,_México_04.jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "Petrvs III",
+    "desc": "It is a very styled bread in Mexico around Christmas time, it is eaten on January 6, prepared with wheat flour, sugar, vegetable shortening (or oil and butter),"
+   },
+   {
+    "f": "Rosca_de_Reyes,_casera,_México_01.jpg",
+    "w": 1936,
+    "h": 2420,
+    "lic": "CC BY-SA 4.0",
+    "art": "Petrvs III",
+    "desc": "It is a very styled bread in Mexico around Christmas time, it is eaten on January 6, prepared with wheat flour, sugar, vegetable shortening (or oil and butter),"
+   },
+   {
+    "f": "Rosca_de_Reyes,_casera,_México_02.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Petrvs III",
+    "desc": "It is a very styled bread in Mexico around Christmas time, it is eaten on January 6, prepared with wheat flour, sugar, vegetable shortening (or oil and butter),"
+   },
+   {
+    "f": "Rosca_de_Reyes,_casera,_México_03.jpg",
+    "w": 1536,
+    "h": 1536,
+    "lic": "CC BY-SA 4.0",
+    "art": "Petrvs III",
+    "desc": "It is a very styled bread in Mexico around Christmas time, it is eaten on January 6, prepared with wheat flour, sugar, vegetable shortening (or oil and butter),"
+   },
+   {
+    "f": "Roscas_de_reyes_mini,_caseras,_México_01.jpg",
+    "w": 2448,
+    "h": 3264,
+    "lic": "CC BY-SA 4.0",
+    "art": "Petrvs III",
+    "desc": "It is a very styled bread in Mexico around Christmas time, it is eaten on January 6, prepared with wheat flour, sugar, vegetable shortening (or oil and butter),"
    }
   ]
  },
- "kyushu2-2": {
-  "q": "Sengan-en Kagoshima",
+ "rosca-3": {
+  "q": "Tamales Candelaria",
   "c": [
    {
-    "f": "Neko_Shrine_Sengan-en_(Yoshino-chō,_Kagoshima)_VLux5_hdsr_03.jpg",
-    "w": 4864,
-    "h": 3648,
-    "lic": "CC BY 4.0",
-    "art": "Hyppolyte de Saint-Rambert",
-    "desc": "sanctuaire des chats au jardin Sengan-en de kagoshima"
+    "f": "Tamales_el_Día_de_la_Candelaria.jpg",
+    "w": 720,
+    "h": 960,
+    "lic": "CC BY-SA 4.0",
+    "art": "Angypeim",
+    "desc": "In this picture you can see how tamales are prepared in México are for the “Día de la Candelaria” which is celebrated on February 2."
    },
    {
-    "f": "Sengan-en_bogakuro_pavillon_(Yoshino-chō,_Kagoshima)_VLux5_hdsr_03.jpg",
-    "w": 4864,
-    "h": 3648,
-    "lic": "CC BY 4.0",
-    "art": "Hyppolyte de Saint-Rambert",
-    "desc": "jardin Sengan-en bogakuro pavillon (Yoshino-chō, Kagoshima)"
+    "f": "Día_de_la_Candelaria_2015.jpg",
+    "w": 960,
+    "h": 540,
+    "lic": "CC BY-SA 4.0",
+    "art": "Grisell.21",
+    "desc": "In this photo you can see the variety of tamales; for example, there are either sweet or salty flavors."
    },
    {
-    "f": "Sakon_taro_Sengan-en_(Yoshino-chō,_Kagoshima)_VLux5_hdsr_02.jpg",
-    "w": 3648,
-    "h": 4864,
-    "lic": "CC BY 4.0",
-    "art": "Hyppolyte de Saint-Rambert",
-    "desc": "Sakon taro Sengan-en (Yoshino-chō, Kagoshima)"
+    "f": "Día_de_la_candelaria_en_Delegación_Iztacalco_2015.jpg",
+    "w": 960,
+    "h": 540,
+    "lic": "CC BY-SA 4.0",
+    "art": "Grisell.21",
+    "desc": "In this picture you can see the \"fair of tamale\" that took place in Delegacion Iztacalco because of the celebration of \"Dia de la Candelaria\""
    },
    {
-    "f": "Neko_Shrine_Sengan-en_(Yoshino-chō,_Kagoshima)_VLux5_hdsr_13.jpg",
-    "w": 4864,
-    "h": 3648,
-    "lic": "CC BY 4.0",
-    "art": "Hyppolyte de Saint-Rambert",
-    "desc": "sanctuaire des chats au jardin Sengan-en de kagoshima"
+    "f": "Día_de_la_Candelaria-_México_D.F.jpg",
+    "w": 4320,
+    "h": 2432,
+    "lic": "CC BY-SA 3.0",
+    "art": "Cuauh34",
+    "desc": "This is a picture about a Mexican tradition, \"Candelaria's Day\", in which people celebrate the presentation to god they use to dress the baby with gowns and flo"
    },
    {
-    "f": "Neko_Shrine_Sengan-en_(Yoshino-chō,_Kagoshima)_VLux5_hdsr_02.jpg",
-    "w": 4864,
-    "h": 3648,
-    "lic": "CC BY 4.0",
-    "art": "Hyppolyte de Saint-Rambert",
-    "desc": "sanctuaire des chats au jardin Sengan-en de kagoshima"
+    "f": "Día_de_la_Candelaria.jpg",
+    "w": 852,
+    "h": 640,
+    "lic": "CC BY-SA 4.0",
+    "art": "Angypeim",
+    "desc": "This is a photo that shows the tradition in México of “Día de la candelaria” where the mexicans eat tamales and drink atole to celebrate this day with their fam"
    },
    {
-    "f": "Sengan-en_ginkgo_biloba_(Yoshino-chō,_Kagoshima)_VLux5.jpg",
-    "w": 4864,
-    "h": 3648,
-    "lic": "CC BY 4.0",
-    "art": "Hyppolyte de Saint-Rambert",
-    "desc": "Sengan-en ginkgo biloba (Yoshino-chō, Kagoshima)"
+    "f": "Colorful_Día_de_la_Candelaria.jpg",
+    "w": 2760,
+    "h": 4912,
+    "lic": "CC BY-SA 4.0",
+    "art": "Luzangelica453",
+    "desc": "This photograph was taken at Museo de Culturas Populares located in Coyoacán. The reason is to capture the essence of the celebration of “Día de la Candelaria”,"
    },
    {
-    "f": "Sakon_taro_Sengan-en_(Yoshino-chō,_Kagoshima)_VLux5_hdsr_03.jpg",
-    "w": 4864,
-    "h": 3648,
-    "lic": "CC BY 4.0",
-    "art": "Hyppolyte de Saint-Rambert",
-    "desc": "Sakon taro Sengan-en (Yoshino-chō, Kagoshima)"
-   },
-   {
-    "f": "Neko_Shrine_Sengan-en_(Yoshino-chō,_Kagoshima)_VLux5_hdsr_08.jpg",
-    "w": 4864,
-    "h": 3648,
-    "lic": "CC BY 4.0",
-    "art": "Hyppolyte de Saint-Rambert",
-    "desc": "sanctuaire des chats au jardin Sengan-en de kagoshima"
-   },
-   {
-    "f": "Neko_Shrine_Sengan-en_(Yoshino-chō,_Kagoshima)_VLux5_hdsr_06.jpg",
-    "w": 3648,
-    "h": 4864,
-    "lic": "CC BY 4.0",
-    "art": "Hyppolyte de Saint-Rambert",
-    "desc": "sanctuaire des chats au jardin Sengan-en de kagoshima"
-   },
-   {
-    "f": "Neko_Shrine_Sengan-en_(Yoshino-chō,_Kagoshima)_VLux5_hdsr_12.jpg",
-    "w": 4864,
-    "h": 3648,
-    "lic": "CC BY 4.0",
-    "art": "Hyppolyte de Saint-Rambert",
-    "desc": "sanctuaire des chats au jardin Sengan-en de kagoshima"
-   },
-   {
-    "f": "Sengan-en_bogakuro_pavillon_(Yoshino-chō,_Kagoshima)_VLux5_hdsr_01.jpg",
-    "w": 4864,
-    "h": 3648,
-    "lic": "CC BY 4.0",
-    "art": "Hyppolyte de Saint-Rambert",
-    "desc": "jardin Sengan-en bogakuro pavillon (Yoshino-chō, Kagoshima)"
-   },
-   {
-    "f": "Hydroelectric_dam_ruins_Sengan-en_(Yoshino-chō,_Kagoshima)_VLux5_hdsr_03.jpg",
-    "w": 3470,
-    "h": 4627,
-    "lic": "CC BY 4.0",
-    "art": "Hyppolyte de Saint-Rambert",
-    "desc": "Hydroelectric dam ruins Sengan-en (Yoshino-chō, Kagoshima)"
+    "f": "Tamal_de_rajas_con_queso.jpg",
+    "w": 3455,
+    "h": 5184,
+    "lic": "CC BY-SA 4.0",
+    "art": "Selmma Ledry",
+    "desc": "En México, es una tradición celebrar el Día de la Candelaria con tamales y atole."
    }
   ]
  },
- "kyushu2-3": {
-  "q": "Kagoshima New Year",
+ "rosca-4": {
+  "q": "Roscón de Reyes",
   "c": [
    {
-    "f": "Ibusukijinja_(Ibusuki,_Kagoshima)_VLux5_hdsr_om02.jpg",
-    "w": 4864,
-    "h": 3648,
-    "lic": "CC BY 4.0",
-    "art": "Hyppolyte de Saint-Rambert",
-    "desc": "Wooden pyre with items prepared for ritual burning (otakiage) at Ibusuki Shrine (Ibusuki-jinja) in Ibusuki, Kagoshima Prefecture, Japan, on New Year's Eve. Shid"
-   },
-   {
-    "f": "Flour_park_Kagoshima_on_22th_Jan._2023.jpg",
-    "w": 4160,
-    "h": 1970,
+    "f": "Galette_Frangipane_2021.jpg",
+    "w": 6000,
+    "h": 4000,
     "lic": "CC BY-SA 4.0",
-    "art": "Bio06940",
-    "desc": "2023年の干支である「うさぎ」を描いた花壇と開聞岳"
+    "art": "Benh LIEU SONG (Flickr)",
+    "desc": "Galette à la frangipane (crème d'amande et crème pâtissière)."
    },
    {
-    "f": "NDL-DC_1112066_0017_0011crd-Dai1Kojo.jpg",
-    "w": 1297,
-    "h": 840,
-    "lic": "Public domain",
+    "f": "Roscón_de_Reyes_Magos.jpg",
+    "w": 5184,
+    "h": 3888,
+    "lic": "CC BY 4.0",
+    "art": "Juan Emilio Prades Bel",
+    "desc": "Roscón de Reyes Magos."
+   },
+   {
+    "f": "Típico_Roscón_de_Reyes_(Castellón,_España).jpg",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY-SA 4.0",
+    "art": "Juan Emilio Prades Bel",
+    "desc": "El Roscón de Reyes es un postre dulce tradicional que forma parte de la repostería típica de España, está elaborado con una masa dulce a la que se da una forma "
+   },
+   {
+    "f": "Roscón_de_Reyes_de_trufa_de_chocolate_y_nata_(España).jpg",
+    "w": 5184,
+    "h": 3888,
+    "lic": "CC BY-SA 4.0",
+    "art": "Juan Emilio Prades Bel",
+    "desc": "Roscón de Reyes de trufa de chocolate y nata (España)"
+   },
+   {
+    "f": "Roscón_de_Reyes_-_Mallorquina.jpg",
+    "w": 3888,
+    "h": 2592,
+    "lic": "CC BY 3.0",
+    "art": "Tamorlan",
+    "desc": "Roscón de Reyes"
+   },
+   {
+    "f": "Roscón_de_Reyes_-_002.jpg",
+    "w": 3888,
+    "h": 2592,
+    "lic": "CC BY 3.0",
+    "art": "Mpeinado",
+    "desc": "Típico roscón de Reyes"
+   },
+   {
+    "f": "Rosca_de_reyes_México_01.jpg",
+    "w": 1200,
+    "h": 795,
+    "lic": "CC BY-SA 3.0",
+    "art": "ProtoplasmaKid",
+    "desc": "A king cake (sometimes rendered as kingcake, kings' cake, king's cake, or three kings cake) is a type of cake associated with the festival of Epiphany in the Ch"
+   },
+   {
+    "f": "Roscón_de_reyes_de_nata.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Artistosteles",
+    "desc": "Roscón de reyes de nata"
+   },
+   {
+    "f": "Roscón_de_reyes_Mallorca.jpg",
+    "w": 4032,
+    "h": 2644,
+    "lic": "CC BY-SA 4.0",
+    "art": "MallorcaPast",
+    "desc": "Roscón de reyes de la pastelería \"Mallorca\"."
+   },
+   {
+    "f": "Roscón.jpg",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY-SA 4.0",
+    "art": "Juan Emilio Prades Bel",
+    "desc": "Roscón de Reyes (Castellón)."
+   },
+   {
+    "f": "Roscón_de_Reyes_(con_Crema).jpg",
+    "w": 3888,
+    "h": 2592,
+    "lic": "CC BY 3.0",
+    "art": "Tamorlan",
+    "desc": "Roscón de Reyes (con nata) - El Riojano - MAdrid"
+   },
+   {
+    "f": "Roscón_de_Reyes_2024,_en_algún_lugar_de_España.jpg",
+    "w": 2680,
+    "h": 2325,
+    "lic": "CC0",
+    "art": "Zarateman",
+    "desc": "Roscón de Reyes 2024, en algún lugar de España"
+   }
+  ]
+ },
+ "cesnica-0": {
+  "q": "Česnica",
+  "c": [
+   {
+    "f": "Božićna_Česnica_u_severnoj_Srbiji.jpg",
+    "w": 3968,
+    "h": 2976,
+    "lic": "CC BY-SA 4.0",
+    "art": "VojinDaut",
+    "desc": "Tipična božićna česnica u Severnoj srbiji, Vojvodini je suva pita od oraha, limuna i suvog voca sa mednim ili šećernim prelivom, slično baklavi"
+   },
+   {
+    "f": "Christmas-Serbian_Ortodox_Česnica.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY 4.0",
+    "art": "Laslovarga",
+    "desc": "Česnica, Traditional Bread for Christmas"
+   },
+   {
+    "f": "Božićna_česnica.jpg",
+    "w": 4320,
+    "h": 3240,
+    "lic": "CC BY 2.0",
+    "art": "Ivana Sokolović",
+    "desc": "Božićna česnica"
+   },
+   {
+    "f": "Soda_bread.jpg",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC BY 2.0",
+    "art": "Heather \"Moria\"",
+    "desc": "Whole wheat soda bread."
+   },
+   {
+    "f": "Irish_brown_soda_bread.JPG",
+    "w": 2560,
+    "h": 1920,
+    "lic": "CC BY-SA 4.0",
+    "art": "O'Dea",
+    "desc": "Home-made Irish brown soda bread. The basic ingredients were white flour, wholemeal flour, bread soda, a pinch of salt, buttermilk, and an egg. Optional ingredi"
+   },
+   {
+    "f": "Christmas-Serbian_Ortodox_Golden_Coin.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY 4.0",
+    "art": "Laslovarga",
+    "desc": "Traditional Bread for Christmas Česnica with Dukat (Golden Coin)"
+   },
+   {
+    "f": "NovcicUCesnici.jpg",
+    "w": 2094,
+    "h": 2094,
+    "lic": "CC BY-SA 4.0",
+    "art": "Nikolastaverna",
+    "desc": "A coin in a traditional serbian bread Cesnica"
+   },
+   {
+    "f": "Česnica_bread_2.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC0",
+    "art": "Roozitaa",
+    "desc": "نان سسنیکا"
+   },
+   {
+    "f": "Česnica_bread.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC0",
+    "art": "Roozitaa",
+    "desc": "نان سسنیکا"
+   },
+   {
+    "f": "Vojvođanska_česnica_1.jpg",
+    "w": 4272,
+    "h": 2856,
+    "lic": "CC BY 4.0",
+    "art": "Sara Bogdanov",
+    "desc": "Domaća vojvođanska česnica"
+   },
+   {
+    "f": "Wiki_loves_folklore_Irish_soda_bread.png",
+    "w": 3508,
+    "h": 2480,
+    "lic": "CC BY 4.0",
+    "art": "Aoife Cawley",
+    "desc": "Illustration of traditional Irish soda bread."
+   },
+   {
+    "f": "Irish_Breakfast_with_boxty.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC0",
+    "art": "さえぼー",
+    "desc": "Irish breakfast at Bewley's Grafton Street"
+   }
+  ]
+ },
+ "cesnica-1": {
+  "q": "Badnjak Serbia",
+  "c": [
+   {
+    "f": "Table_for_Badnjak_celebration_(2026_Christmas_Eve,_Serbian_Christmas_celebrations).jpg",
+    "w": 8160,
+    "h": 6120,
+    "lic": "CC BY 4.0",
+    "art": "Petar Milošević",
+    "desc": "Celebrating Badnjak (Christmas Eve); Badnjak tree branch collected in the Serbian Orthodox Church, surrounded with candles, Icon \"Our Lady of Kazan\", Serbian ce"
+   },
+   {
+    "f": "Badnjak_2026_2.jpg",
+    "w": 3877,
+    "h": 4000,
+    "lic": "CC BY 4.0",
+    "art": "MikyM",
+    "desc": "Бадњак, жито и сушено воће"
+   },
+   {
+    "f": "Badnjak_2026_1.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY 4.0",
+    "art": "MikyM",
+    "desc": "Бадњак"
+   },
+   {
+    "f": "RNK_4320_Badnjak_Jablanica.jpg",
+    "w": 1402,
+    "h": 2000,
+    "lic": "CC BY-SA 3.0 rs",
+    "art": "Original uploader was Ranko at sr.wikipedia",
+    "desc": "Паљење Бадњака у селу Јабланица код Горњег Милановца, 2009."
+   },
+   {
+    "f": "Badnjak_saleswoman.jpg",
+    "w": 2032,
+    "h": 1524,
+    "lic": "CC BY-SA 3.0",
+    "art": "Nikola Smolenski",
+    "desc": "Badnjak saleswoman at Kalenić Marketplace, Belgrade, Serbia"
+   },
+   {
+    "f": "Badnjak_sales.jpg",
+    "w": 2032,
+    "h": 1524,
+    "lic": "CC BY-SA 3.0",
+    "art": "Nikola Smolenski",
+    "desc": "Badnjak sale at Kalenić Marketplace, Belgrade, Serbia"
+   },
+   {
+    "f": "Божићна_вечера_(traditional_Christmas_dinner;_Folklore_of_Serbia).jpg",
+    "w": 5332,
+    "h": 3986,
+    "lic": "CC BY-SA 4.0",
+    "art": "Petar Milošević",
+    "desc": "Christmas dinner with the candles. Cooked&amp;grilled potato with chicken, cooked vegetables and Gurabije cookies. Decorated with Icon \"Our Lady of Kazan\" and B"
+   },
+   {
+    "f": "Badnjak.jpg",
+    "w": 573,
+    "h": 764,
+    "lic": "CC BY-SA 4.0",
+    "art": "MarinaSimic",
+    "desc": "Badnjak is a tree branch or young tree brought into the house and placed on the fire on the evening of Christmas Eve, a central tradition in Serbian Christmas c"
+   },
+   {
+    "f": "Бадњак_01.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY 4.0",
+    "art": "MikyM",
+    "desc": "Бадњак, у неким крајевима зван и весељак, грана је дрвета или младо дрво која се код православних Срба обредно налаже на ватру домаћег огњишта на Бадње вече."
+   },
+   {
+    "f": "Бадњак_03.jpg",
+    "w": 4000,
+    "h": 6000,
+    "lic": "CC BY 4.0",
+    "art": "MikyM",
+    "desc": "Бадњак, у неким крајевима зван и весељак, грана је дрвета или младо дрво која се код православних Срба обредно налаже на ватру домаћег огњишта на Бадње вече."
+   },
+   {
+    "f": "Бадњак_13.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY 4.0",
+    "art": "MikyM",
+    "desc": "Бадњак, у неким крајевима зван и весељак, грана је дрвета или младо дрво која се код православних Срба обредно налаже на ватру домаћег огњишта на Бадње вече."
+   },
+   {
+    "f": "Бадњак_10.jpg",
+    "w": 4000,
+    "h": 6000,
+    "lic": "CC BY 4.0",
+    "art": "MikyM",
+    "desc": "Бадњак, у неким крајевима зван и весељак, грана је дрвета или младо дрво која се код православних Срба обредно налаже на ватру домаћег огњишта на Бадње вече."
+   }
+  ]
+ },
+ "cesnica-2": {
+  "q": "Serbian Christmas",
+  "c": [
+   {
+    "f": "Table_for_Badnjak_celebration_(2026_Christmas_Eve,_Serbian_Christmas_celebrations).jpg",
+    "w": 8160,
+    "h": 6120,
+    "lic": "CC BY 4.0",
+    "art": "Petar Milošević",
+    "desc": "Celebrating Badnjak (Christmas Eve); Badnjak tree branch collected in the Serbian Orthodox Church, surrounded with candles, Icon \"Our Lady of Kazan\", Serbian ce"
+   },
+   {
+    "f": "Christmas_table_(Serbian_cuisine).jpg",
+    "w": 4592,
+    "h": 3320,
+    "lic": "CC BY-SA 4.0",
+    "art": "Petar Milošević",
+    "desc": "Christmas table (Cuisine of Serbia); grilled pork, Olivier salad (also called Russian salad), tzatziki salad, red wine Vranac, kifli and strudel sweets."
+   },
+   {
+    "f": "Serbian_Christmas_meal.jpg",
+    "w": 4581,
+    "h": 3448,
+    "lic": "CC BY-SA 3.0",
+    "art": "Petar Milošević",
+    "desc": "Typical Christmas table in Serbia. Grilled pork, Olivier salad (also called Russian salade), dzadziki salade, red wine and Bajadera sweets."
+   },
+   {
+    "f": "Божићна_вечера_(traditional_Christmas_dinner;_Folklore_of_Serbia).jpg",
+    "w": 5332,
+    "h": 3986,
+    "lic": "CC BY-SA 4.0",
+    "art": "Petar Milošević",
+    "desc": "Christmas dinner with the candles. Cooked&amp;grilled potato with chicken, cooked vegetables and Gurabije cookies. Decorated with Icon \"Our Lady of Kazan\" and B"
+   },
+   {
+    "f": "Kifli_made_with_spelt_flour_(Serbian_cuisine).jpg",
+    "w": 4352,
+    "h": 3176,
+    "lic": "CC BY-SA 4.0",
+    "art": "Petar Milošević",
+    "desc": "Kifli made with spelt flour, filled with sheep's cheese, topped with sesame seeds. Made for Christmas (January 7) 2018. In Serbian, singular is kifla, plural is"
+   },
+   {
+    "f": "Christmas-Serbian_Ortodox_Česnica.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY 4.0",
+    "art": "Laslovarga",
+    "desc": "Česnica, Traditional Bread for Christmas"
+   },
+   {
+    "f": "Christmas-Serbian-Ortodox_Meze.jpg",
+    "w": 1183,
+    "h": 794,
+    "lic": "CC BY-SA 3.0",
+    "art": "Laslovarga",
+    "desc": "Traditional Christmas food"
+   },
+   {
+    "f": "Christmas-Serbian_Ortodox_Food.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 3.0",
+    "art": "Laslovarga",
+    "desc": "Traditional Christmas food"
+   },
+   {
+    "f": "Christmas-Serbian_Ortodox_Meze.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 3.0",
+    "art": "Laslovarga",
+    "desc": "Traditional food for Christmas, smoken meet and cheese"
+   },
+   {
+    "f": "Christmas-Serbian-Ortodox_Table.jpg",
+    "w": 1184,
+    "h": 800,
+    "lic": "CC BY-SA 3.0",
+    "art": "Laslovarga",
+    "desc": "Traditional Christmas food"
+   },
+   {
+    "f": "Christmas-Serbian_Ortodox_Golden_Coin.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY 4.0",
+    "art": "Laslovarga",
+    "desc": "Traditional Bread for Christmas Česnica with Dukat (Golden Coin)"
+   },
+   {
+    "f": "Gurabija_(гурабија,Qurabiya;_Cuisine_of_Serbia).jpg",
+    "w": 5176,
+    "h": 3880,
+    "lic": "CC BY-SA 4.0",
+    "art": "Petar Milošević",
+    "desc": "Gurabija biscuit (a.k.a. Qurabiya) as a part of Christmas dinner. Cuisine of Serbia. Dish of mixed gurabijas; walnut, honig, sugar, hazelnuts."
+   }
+  ]
+ },
+ "cesnica-3": {
+  "q": "Pogača Serbia",
+  "c": []
+ },
+ "cesnica-4": {
+  "q": "Studenica monastery",
+  "c": [
+   {
+    "f": "Studenica_monastery_(Manastir_Studenica)_-_by_Pudelek.jpg",
+    "w": 3935,
+    "h": 1873,
+    "lic": "CC BY-SA 3.0",
+    "art": "Pudelek (Marcin Szala)",
+    "desc": "Studenica monastery, Serbia"
+   },
+   {
+    "f": "Monastery_Studenica,_St._Nicholas_church.JPG",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 3.0",
+    "art": "Cornelius Bechtler",
+    "desc": "Studenica monastery, Church of St. Nicolas"
+   },
+   {
+    "f": "Monastir_Studenica_I.JPG",
+    "w": 2006,
+    "h": 1536,
+    "lic": "CC BY-SA 3.0",
+    "art": "Cornelius Bechtler",
+    "desc": "Klášter Studenica v Srbsku, nedaleko od Kraljeva"
+   },
+   {
+    "f": "Studenica_monastery,_08.jpg",
+    "w": 3672,
+    "h": 4896,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mickey Mystique",
+    "desc": "This is a photo of Cultural Heritage site of Serbia number СК 158"
+   },
+   {
+    "f": "Studenica_monastery,_01.jpg",
+    "w": 4896,
+    "h": 3672,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mickey Mystique",
+    "desc": "This is a photo of Cultural Heritage site of Serbia number СК 158"
+   },
+   {
+    "f": "Studenica_monastery,_07.jpg",
+    "w": 3672,
+    "h": 4896,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mickey Mystique",
+    "desc": "This is a photo of Cultural Heritage site of Serbia number СК 158"
+   },
+   {
+    "f": "Studenica_monastery,_09.jpg",
+    "w": 4896,
+    "h": 3672,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mickey Mystique",
+    "desc": "This is a photo of Cultural Heritage site of Serbia number СК 158"
+   },
+   {
+    "f": "Studenica_monastery,_06.jpg",
+    "w": 3672,
+    "h": 4896,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mickey Mystique",
+    "desc": "This is a photo of Cultural Heritage site of Serbia number СК 158"
+   },
+   {
+    "f": "Studenica_monastery,_05.jpg",
+    "w": 4896,
+    "h": 3672,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mickey Mystique",
+    "desc": "This is a photo of Cultural Heritage site of Serbia number СК 158"
+   },
+   {
+    "f": "Studenica_monastery,_03.jpg",
+    "w": 4896,
+    "h": 3672,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mickey Mystique",
+    "desc": "This is a photo of Cultural Heritage site of Serbia number СК 158"
+   },
+   {
+    "f": "Studenica_monastery,_04.jpg",
+    "w": 4896,
+    "h": 3672,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mickey Mystique",
+    "desc": "This is a photo of Cultural Heritage site of Serbia number СК 158"
+   },
+   {
+    "f": "Studenica_monastery,_02.jpg",
+    "w": 4896,
+    "h": 3672,
+    "lic": "CC BY-SA 4.0",
+    "art": "Mickey Mystique",
+    "desc": "This is a photo of Cultural Heritage site of Serbia number СК 158"
+   }
+  ]
+ },
+ "dorowat-0": {
+  "q": "Doro wat",
+  "c": [
+   {
+    "f": "Ethiopian_wat.jpg",
+    "w": 3008,
+    "h": 2000,
+    "lic": "CC BY-SA 2.0",
+    "art": "stu_spivack",
+    "desc": "Wat or wet, known as tsebhi in Tigrinya (also wot; Amharic ወጥ weṭ, Tigrinya ጸብሒ ṣebḥī) is an Eritrean and Ethiopian stew which may be prepared with chicken, bee"
+   },
+   {
+    "f": "Injera_and_doro_wat.jpg",
+    "w": 6550,
+    "h": 4917,
+    "lic": "CC BY-SA 2.0",
+    "art": "Edsel Little",
+    "desc": "Injera and doro wat"
+   },
+   {
+    "f": "Injera_and_doro_wat_-_49337093131.jpg",
+    "w": 7952,
+    "h": 5304,
+    "lic": "CC BY-SA 2.0",
+    "art": "Edsel Little",
+    "desc": "Injera"
+   },
+   {
+    "f": "Misir_Wot_and_Gomen_Besiga_-_Abyssinia,_Brighton.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC0",
+    "art": "Andy Li",
+    "desc": "Items and their description on menu: Misir Wot - \"Split lentils in red pepper sauce seasoned with spices\". Gomen Besiga - \"Lamb on the bone cooked with collard "
+   },
+   {
+    "f": "A_formal_serving_of_wat_atop_injera_in_Brussels,_Belgium.jpg",
+    "w": 2920,
+    "h": 2268,
+    "lic": "CC BY-SA 2.0",
+    "art": "Miguel Discart",
+    "desc": "A formal serving of wat atop injera in Brussels, Belgium"
+   },
+   {
+    "f": "Three_Muses_Doro_Wat_New_Orleans_June_2018_2.jpg",
+    "w": 3888,
+    "h": 5184,
+    "lic": "CC BY-SA 4.0",
+    "art": "Infrogmation of New Orleans",
+    "desc": "New Orleans. Three Muses, Frenchmen Street. Doro Wat Jazz Band. Photo by Infrogmation of New Orleans, June 2018. Free reuse with author attribution in accordanc"
+   },
+   {
+    "f": "Doro_Wat_at_Three_Muses_New_Orleans_June_2018_1.jpg",
+    "w": 5184,
+    "h": 3888,
+    "lic": "CC BY-SA 4.0",
+    "art": "Infrogmation of New Orleans",
+    "desc": "New Orleans. Three Muses, Frenchmen Street; Doro Wat Jazz Band. Photo by Infrogmation of New Orleans, June 2018. Free reuse with author attribution in accordanc"
+   },
+   {
+    "f": "Doro_Wat_Jazz_Band_Three_Muses_New_Orleans_June_2018_2.jpg",
+    "w": 5184,
+    "h": 3888,
+    "lic": "CC BY-SA 4.0",
+    "art": "Infrogmation of New Orleans",
+    "desc": "New Orleans. Three Muses, Frenchmen Street. Doro Wat Jazz Band. Photo by Infrogmation of New Orleans, June 2018. Free reuse with author attribution in accordanc"
+   },
+   {
+    "f": "Ethiopian_food.jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC BY 2.0",
+    "art": "Richard from kansas city, united states",
+    "desc": "this is the beauty of eating ethiopian food...just grab it and put it in ur mouth...no cutting or mixing"
+   },
+   {
+    "f": "Arn_Chorn-Pond,_Bob_Simon,_60_Minutes_crew_on_Wat_Ek_bridge_1999-04.jpg",
+    "w": 3000,
+    "h": 4448,
+    "lic": "CC BY-SA 4.0",
+    "art": "Acme66",
+    "desc": "Wat Ek, Battambang, Cambodia. April, 1999. Arn Chorn-Pond points out locations to reporter Bob Simon and the 60 Minutes film crew. Arn spent years of his childh"
+   },
+   {
+    "f": "Pha_dan.jpg",
+    "w": 1440,
+    "h": 1080,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kimmie023",
+    "desc": "Tham pha dan"
+   },
+   {
+    "f": "Queen_of_Sheba.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY 2.0",
+    "art": "Jeff Gunn",
+    "desc": "Vegi Special (Miser Wot, Yekik Alich, Yegomen Wot, Tikel Gomen, Shiro, Azifa, Yshimbra Wot, Seljo, Yesuf Fitfit, Yetimatim Fitfit, Karia and Selata) plus Tofu T"
+   }
+  ]
+ },
+ "dorowat-1": {
+  "q": "Injera",
+  "c": [
+   {
+    "f": "Injera_from_ivory_teff.jpg",
+    "w": 7952,
+    "h": 5304,
+    "lic": "CC BY-SA 2.0",
+    "art": "Edsel Little",
+    "desc": "Injera"
+   },
+   {
+    "f": "Injera_is_served_without_meat_on_fasting_days,_Ethiopia.jpg",
+    "w": 1913,
+    "h": 701,
+    "lic": "CC BY 4.0",
+    "art": "Dr. Ondřej Havelka (cestovatel)",
+    "desc": "Injera is served without meat on fasting days, Ethiopia, Africa"
+   },
+   {
+    "f": "Injera_with_eight_kinds_of_stew.jpg",
+    "w": 2969,
+    "h": 2909,
+    "lic": "CC BY-SA 4.0",
+    "art": "Artem.G",
+    "desc": "Injera with eight kinds of stew in an Ethiopian restaurant in Rehovot, Israel"
+   },
+   {
+    "f": "Injera_1.jpg",
+    "w": 1200,
+    "h": 675,
+    "lic": "CC BY-SA 2.0",
+    "art": "Edsel Little",
+    "desc": "Injera"
+   },
+   {
+    "f": "Misir_Wot_and_Gomen_Besiga_-_Abyssinia,_Brighton.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC0",
+    "art": "Andy Li",
+    "desc": "Items and their description on menu: Misir Wot - \"Split lentils in red pepper sauce seasoned with spices\". Gomen Besiga - \"Lamb on the bone cooked with collard "
+   },
+   {
+    "f": "Injera_Texture.jpg",
+    "w": 1920,
+    "h": 1200,
+    "lic": "CC BY-SA 4.0",
+    "art": "Lukasz Nowak",
+    "desc": "Spongy texture of Somali Canjeelo"
+   },
+   {
+    "f": "Injera_Lunch,_Sth_Ethiopia_(52863781280).jpg",
+    "w": 6140,
+    "h": 4912,
+    "lic": "CC BY-SA 2.0",
+    "art": "Rod Waddington from Kergunyah, Australia",
+    "desc": "Dassanech Tribe, Omorate"
+   },
+   {
+    "f": "Collins_Injera_Rio_2016.jpg",
+    "w": 596,
+    "h": 823,
+    "lic": "CC BY-SA 2.0",
+    "art": "Jonas de Carvalho from Rio de Janeiro, Brasil",
+    "desc": "Rio 2016. Rugby 80"
+   },
+   {
+    "f": "Injera_Basket_(37677646162).jpg",
+    "w": 3189,
+    "h": 4916,
+    "lic": "CC BY-SA 2.0",
+    "art": "Rod Waddington from Kergunyah, Australia",
+    "desc": "Ethiopia"
+   },
+   {
+    "f": "With_a_jug_pouring_the_injera_dough_4.JPG",
+    "w": 2272,
+    "h": 1704,
+    "lic": "CC BY-SA 4.0",
+    "art": "Visio",
+    "desc": "it needs an experienced hand"
+   },
+   {
+    "f": "The_injera_is_now_ready_to_be_taken_out.JPG",
+    "w": 2272,
+    "h": 1704,
+    "lic": "CC BY-SA 4.0",
+    "art": "Visio",
+    "desc": "opening the stove. the dough stays on the closed stove just for 1 minute or even less."
+   },
+   {
+    "f": "Ethiopie-Injera_grillé.jpg",
+    "w": 4320,
+    "h": 3240,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ji-Elle",
+    "desc": "Ethiopie (Lalibela) : morceaux d'injera grillé"
+   }
+  ]
+ },
+ "dorowat-2": {
+  "q": "Berbere spice",
+  "c": [
+   {
+    "f": "Berberespice.jpg",
+    "w": 1964,
+    "h": 1396,
+    "lic": "CC BY 3.0",
+    "art": "Badagnani",
+    "desc": "Ethiopian berbere. Photo taken in Kent, Ohio with a Panasonic Lumix digital camera (model DMC-LS75)."
+   },
+   {
+    "f": "BerbereRedPeppers.JPG",
+    "w": 2816,
+    "h": 1872,
+    "lic": "CC BY-SA 3.0",
+    "art": "Gyrofrog",
+    "desc": "Red peppers drying, in preparation for making berbere. \"Berbere\" is the name of both the spice mixture and the chili pepper."
+   },
+   {
+    "f": "BerbereChoppedRedPeppers.jpg",
+    "w": 2816,
+    "h": 1872,
+    "lic": "CC BY-SA 3.0",
+    "art": "Gyrofrog",
+    "desc": "Dried red peppers, chopped and laid out for further drying, in preparation for making berbere. \"Berbere\" is the name of both the spice mixture and the chili pep"
+   },
+   {
+    "f": "BerbereOtherIngredients.JPG",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 3.0",
+    "art": "Joe Castleman (Gyrofrog)",
+    "desc": "Spices in preparation for making berbere. Clockwise from top left: nej asmud (\"white pepper;\" ajwain or possibly radhuni), korarima, tikur asmud (\"black pepper;"
+   },
+   {
+    "f": "Berbere_Ethiopien.jpg",
+    "w": 1280,
+    "h": 1023,
+    "lic": "CC BY-SA 4.0",
+    "art": "Kamava1971",
+    "desc": "Mélange Traditionnel d'Ethiopie"
+   },
+   {
+    "f": "Kitcha_fit_fit.png",
+    "w": 828,
+    "h": 868,
+    "lic": "CC BY-SA 2.5",
     "art": "",
-    "desc": "The building of Kagoshima Prefectural First Girls' High School, completed in 1935 and now the main building and auditorium of Kagoshima-Chūō High School. During"
+    "desc": ""
    },
    {
-    "f": "Women_training_battle_by_bambu_runcings_-_Shibushi,_Kagoshima_prefecture_-_March_1945_-_Kikuchi_Shunkichi.png",
-    "w": 7861,
-    "h": 5295,
-    "lic": "Public domain",
-    "art": "Kikuchi Shunkichi",
-    "desc": "竹槍訓練"
+    "f": "Misir_Wat_in_Pot.jpg",
+    "w": 600,
+    "h": 800,
+    "lic": "CC BY 4.0",
+    "art": "Omnipc",
+    "desc": "Sudanese homemade Misir Wat made with mekelesha, berbere, onion, ginger, garlic, nigella seeds, and red lentils. Inspiration from cookbook \"Ethiopia: Recipes an"
    },
    {
-    "f": "Kanasugi_Tomotoshi_-_Tsuba_with_New_Year's_Decorations_-_Walters_51360.jpg",
-    "w": 1657,
-    "h": 1800,
-    "lic": "Public domain",
-    "art": "Kanasugi Tomotoshi",
-    "desc": "The objects on the tsuba are part of the decoration and celebration of New Years. On the right, three rice cakes are stacked on a stand with a branch of floweri"
+    "f": "Kuno_Brinks,_Les_bijoux_berbères,_1937,_gravure,_326_x_220_mm,_Kersten_74.jpg",
+    "w": 1482,
+    "h": 2196,
+    "lic": "CC BY-SA 4.0",
+    "art": "Farbenklang | Erven Kuno Brinks",
+    "desc": "Kuno Brinks, Les bijoux berbères, 1937, gravure, 326 x 220 mm, Kersten 74"
+   },
+   {
+    "f": "Making_Berbere_(8352530036).jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC BY 2.0",
+    "art": "David Stanley from Nanaimo, Canada",
+    "desc": "Women crushing red chili peppers to make berbere, a spice commonly used in Ethiopian and Eritrean cooking."
+   },
+   {
+    "f": "PXL_20230825_130949704.jpg",
+    "w": 4032,
+    "h": 2268,
+    "lic": "CC BY-SA 4.0",
+    "art": "Arthuro3.0",
+    "desc": "Thizmarines vue latérale"
+   },
+   {
+    "f": "PXL_20230828_091427157~3.jpg",
+    "w": 3423,
+    "h": 2268,
+    "lic": "CC BY-SA 4.0",
+    "art": "Arthuro3.0",
+    "desc": "Tizmarines ⵜⵉⵣⵎⴰⵔⵉⵏⴻⵙ du village d'Ibdassen, Kabylie"
+   },
+   {
+    "f": "Bijouxtraditionnel.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "BENAISSAAMINE",
+    "desc": "bijoux traditionnels algeriennes 12/06/2021"
    }
   ]
  },
- "kyushu2-4": {
-  "q": "Hakata Dontaku",
+ "dorowat-3": {
+  "q": "Genna Ethiopia",
   "c": [
    {
-    "f": "Hakata_Dontaku_78338697_org.jpg",
-    "w": 2304,
-    "h": 1536,
-    "lic": "CC BY-SA 2.1 jp",
-    "art": "フェレス",
-    "desc": "Hakata Dontaku Festival Parade 2011-05-04"
+    "f": "NMAfA-D20020015.jpg",
+    "w": 1299,
+    "h": 1500,
+    "lic": "CC0",
+    "art": "Ethiopian Orthodox",
+    "desc": "The diptych's composition of registers containing depictions of multiple events is complex. Particularly appealing are the artist's references to Ethiopian life"
    },
    {
-    "f": "Hakata_Riverain_Mall_and_Hakata_Dontaku_Festival.jpg",
-    "w": 3970,
-    "h": 2977,
+    "f": "AdamaEthiopia03.jpg",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 3.0",
+    "art": "Gyrofrog",
+    "desc": "This file was uploaded with Commonist. The (normally) busy Addis Ababa-Dire Dawa Road in Adama, Ethiopia. (This photo was taken on Genna, or Ethiopian Christmas"
+   }
+  ]
+ },
+ "dorowat-4": {
+  "q": "Lalibela church",
+  "c": [
+   {
+    "f": "Ethiopia_-_sunset_at_Church_of_Saint_George,_Lalibela_01.jpg",
+    "w": 6718,
+    "h": 4478,
     "lic": "CC BY-SA 4.0",
-    "art": "そらみみ",
-    "desc": "博多どんたくと博多リバレイン"
+    "art": "Thomas Fuhrmann",
+    "desc": "the sunset at Church of Saint George, Lalibela - taken during an overlanding trip to Ethiopia in 2019 - taken by Thomas Fuhrmann, SnowmanStudios - see more pict"
    },
    {
-    "f": "Hakataza_Theater_and_Hakata_Dontaku_Festival.jpg",
-    "w": 2983,
-    "h": 3978,
+    "f": "Lalibela,_san_giorgio,_esterno_24.jpg",
+    "w": 6748,
+    "h": 5848,
+    "lic": "CC BY 3.0",
+    "art": "Sailko",
+    "desc": "Biete Ghiorgis"
+   },
+   {
+    "f": "Ethiopia_-_sunset_at_Church_of_Saint_George,_Lalibela_02.jpg",
+    "w": 4478,
+    "h": 6718,
     "lic": "CC BY-SA 4.0",
-    "art": "そらみみ",
-    "desc": "博多どんたくと博多座"
+    "art": "Thomas Fuhrmann",
+    "desc": "the sunset at Church of Saint George, Lalibela - taken during an overlanding trip to Ethiopia in 2019 - taken by Thomas Fuhrmann, SnowmanStudios - see more pict"
    },
    {
-    "f": "Hakata_Dontaku_78339681_org.jpg",
-    "w": 2304,
-    "h": 1536,
-    "lic": "CC BY-SA 2.1 jp",
-    "art": "フェレス",
-    "desc": "Hakata Dontaku Festival Parade 2011-05-04"
+    "f": "1_Ethiopian_Orthodox_Priest.tif",
+    "w": 1662,
+    "h": 3324,
+    "lic": "CC BY-SA 4.0",
+    "art": "Dr. Ondřej Havelka (cestovatel)",
+    "desc": "Ethiopian Orthodox Priest, Lalibela, Ethiopia, Africa"
    },
    {
-    "f": "Hakata_Dontaku_78339924_org.jpg",
-    "w": 2304,
-    "h": 1536,
-    "lic": "CC BY-SA 2.1 jp",
-    "art": "フェレス",
-    "desc": "Hakata Dontaku Festival Parade 2011-05-04"
+    "f": "Bete_Giyorgis_01.jpg",
+    "w": 3297,
+    "h": 2326,
+    "lic": "CC BY-SA 3.0",
+    "art": "Bernard Gagnon",
+    "desc": "Bete Giyorgis (Church of St. George), Lalibela, Ethiopia"
    },
    {
-    "f": "Hakata_Dontaku_78341325_org.jpg",
-    "w": 2304,
-    "h": 1536,
-    "lic": "CC BY-SA 2.1 jp",
-    "art": "フェレス",
-    "desc": "Hakata Dontaku Festival Parade 2011-05-04"
+    "f": "Interior_of_Bet_Debre_Sina_(Bet_Mikael)_Rock-Hewn_Church_-_Lalibela_-_Ethiopia_-_01_(8724852519).jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 2.0",
+    "art": "Adam Jones from Kelowna, BC, Canada",
+    "desc": "Interior of Bet Debre Sina (Bet Mikael) Rock-Hewn Church - Lalibela - Ethiopia - 01"
    },
    {
-    "f": "Hakata_Dontaku_78334699_org.jpg",
-    "w": 2304,
-    "h": 1536,
-    "lic": "CC BY-SA 2.1 jp",
-    "art": "フェレス",
-    "desc": "Hakata Dontaku Festival Parade 2011-05-03"
+    "f": "Detail_of_Facade_of_Bet_Giyorgis_Rock-Hewn_Church_-_Lalibela_-_Ethiopia_-_02_(8730989211).jpg",
+    "w": 2736,
+    "h": 3648,
+    "lic": "CC BY-SA 2.0",
+    "art": "Adam Jones from Kelowna, BC, Canada",
+    "desc": "Detail of Facade of Bet Giyorgis Rock-Hewn Church - Lalibela - Ethiopia - 02"
    },
    {
-    "f": "Hakata_Dontaku_78341177_org.jpg",
-    "w": 2304,
-    "h": 1536,
-    "lic": "CC BY-SA 2.1 jp",
-    "art": "フェレス",
-    "desc": "Hakata Dontaku Festival Parade 2011-05-04"
+    "f": "Lalibela_churches.jpg",
+    "w": 720,
+    "h": 1560,
+    "lic": "CC BY-SA 4.0",
+    "art": "Weldetensay",
+    "desc": "Ethiopian wisdom and true Christianity."
    },
    {
-    "f": "Hakata_Dontaku_78340327_org.jpg",
-    "w": 2304,
-    "h": 1536,
-    "lic": "CC BY-SA 2.1 jp",
-    "art": "フェレス",
-    "desc": "Hakata Dontaku Festival Parade 2011-05-04"
+    "f": "Mapa_de_las_iglesias_excavadas_en_la_roca_de_Lalibela_(Etiopía),_en_español.png",
+    "w": 700,
+    "h": 600,
+    "lic": "CC0",
+    "art": "Basquetteur, adapted from original in English",
+    "desc": "Map (rough) of Lalibela, Etiopia, in Spanish, adapted from version in English"
    },
    {
-    "f": "Hakata_Dontaku_78335417_org.jpg",
-    "w": 2304,
-    "h": 1536,
-    "lic": "CC BY-SA 2.1 jp",
-    "art": "フェレス",
-    "desc": "Hakata Dontaku Festival Parade 2011-05-03"
+    "f": "Outside_Bet_Gebriel-Rafael_Rock-Hewn_Church_-_Southeastern_Cluster_-_Lalibela_-_Ethiopia_-_03_(8729941307).jpg",
+    "w": 2736,
+    "h": 3648,
+    "lic": "CC BY-SA 2.0",
+    "art": "Adam Jones from Kelowna, BC, Canada",
+    "desc": "Outside Bet Gebriel-Rafael Rock-Hewn Church - Southeastern Cluster - Lalibela - Ethiopia - 03"
    },
    {
-    "f": "Hakata_Dontaku_78338935_org.jpg",
-    "w": 2304,
-    "h": 1536,
-    "lic": "CC BY-SA 2.1 jp",
-    "art": "フェレス",
-    "desc": "Hakata Dontaku Festival Parade 2011-05-04"
+    "f": "Detail_of_Door_of_Bet_Debre_Sina_(Bet_Mikael)_Rock-Hewn_Church_-_Lalibela_-_Ethiopia_-_01_(8725996220).jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 2.0",
+    "art": "Adam Jones from Kelowna, BC, Canada",
+    "desc": "Detail of Door of Bet Debre Sina (Bet Mikael) Rock-Hewn Church - Lalibela - Ethiopia - 01"
    },
    {
-    "f": "Hakata_Dontaku_78335881_org.jpg",
-    "w": 2304,
-    "h": 1536,
-    "lic": "CC BY-SA 2.1 jp",
-    "art": "フェレス",
-    "desc": "Hakata Dontaku Festival Parade 2011-05-03"
+    "f": "Worshippers_outside_Bet_Giyorgis_Rock-Hewn_Church_-_Lalibela_-_Ethiopia_(8730945269).jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 2.0",
+    "art": "Adam Jones from Kelowna, BC, Canada",
+    "desc": "Worshippers outside Bet Giyorgis Rock-Hewn Church - Lalibela - Ethiopia"
    }
   ]
  }
