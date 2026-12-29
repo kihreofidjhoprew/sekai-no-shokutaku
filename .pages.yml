@@ -164,6 +164,7 @@ content:
             - { value: daraba, label: "ダラバ(チャド)" }
             - { value: dalbhat, label: "ダルバート(ネパール)" }
             - { value: damper, label: "ダンパー(オーストラリア)" }
+            - { value: cesnica, label: "チェスニツァ(セルビア)" }
             - { value: thieboudienne, label: "チェブジェン(セネガル)" }
             - { value: cevapi, label: "チェヴァピ(ボスニア・ヘルツェゴビナ)" }
             - { value: chivito, label: "チビート(ウルグアイ)" }
@@ -191,6 +192,7 @@ content:
             - { value: to, label: "トー(ブルキナファソ)" }
             - { value: domoda, label: "ドモダ(ガンビア)" }
             - { value: draniki, label: "ドラニキ(ベラルーシ)" }
+            - { value: dorowat, label: "ドロ・ワット(エチオピア)" }
             - { value: dhollpuri, label: "ドールプリ(モーリシャス)" }
             - { value: nakjibokkeum, label: "ナクチポックム(韓国)" }
             - { value: nasigoreng, label: "ナシゴレン(インドネシア)" }
@@ -360,6 +362,7 @@ content:
             - { value: locro, label: "ロクロ(アルゼンチン)" }
             - { value: rocoto, label: "ロコト・レジェーノ(ペルー(アレキパ))" }
             - { value: locomoco, label: "ロコモコ(アメリカ(ハワイ))" }
+            - { value: roscadereyes, label: "ロスカ・デ・レジェス(メキシコ)" }
             - { value: ropavieja, label: "ロパ・ビエハ(キューバ)" }
             - { value: lobio, label: "ロビオ(ジョージア)" }
             - { value: romazava, label: "ロマザヴァ(マダガスカル)" }
