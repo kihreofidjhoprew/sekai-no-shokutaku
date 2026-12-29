@@ -42,6 +42,7 @@ content:
             - { value: osechi, label: "おせち料理(祝い肴三種)(日本)" }
             - { value: zoni, label: "お雑煮(日本)" }
             - { value: kujirajiru, label: "くじら汁(道南)(日本(北海道・道南))" }
+            - { value: ebizoni, label: "さつまえび雑煮(日本(鹿児島))" }
             - { value: tessa, label: "てっさ(ふぐ刺し)(日本(山口・大阪))" }
             - { value: irishstew, label: "アイリッシュシチュー(アイルランド)" }
             - { value: ackee, label: "アキーとソルトフィッシュ(ジャマイカ)" }
@@ -371,7 +372,10 @@ content:
             - { value: vasilopita, label: "ヴァシロピタ(ギリシャ)" }
             - { value: vindaloo, label: "ヴィンダルー(インド(ゴア))" }
             - { value: nanakusagayu, label: "七草粥(日本)" }
+            - { value: nakamijiru, label: "中身汁(日本(沖縄))" }
             - { value: datemaki, label: "伊達巻(日本)" }
+            - { value: guzoni, label: "具雑煮(島原)(日本(長崎・島原))" }
+            - { value: hakatazoni, label: "博多雑煮(日本(福岡・博多))" }
             - { value: xiaolongbao, label: "小籠包(中国(上海))" }
             - { value: naengmyeon, label: "平壌冷麺(北朝鮮(平壌))" }
             - { value: toshikoshisoba, label: "年越しそば(日本)" }
