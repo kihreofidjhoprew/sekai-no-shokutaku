@@ -10,6 +10,8 @@
   gsc/daily/YYYY-MM-DD.json … その日のページ別・検索語別の数字(取得できた最新日)
   gsc/pages.json            … 直近28日の料理ページごとの表示回数・クリック・CTR・平均掲載順位と上位の検索語
   gsc/summary.json          … 直近28日・日別のサイト全体の合計
+  gsc/queries.json          … 直近28日の検索語×ページ
+  gsc/query_days.json       … 直近28日の検索語×日
   gsc/hourly.json           … 昨日と今日の1時間ごとのサイト全体の数字
 数字は速報値(dataState=all)なので、2〜3日後に確定するまで少し変わることがある。
 """
@@ -104,6 +106,14 @@ json.dump({"site": SITE, "from": S, "to": E, "pages": dict(sorted(out.items(), k
           open(f"{OUT}/pages.json", "w"), ensure_ascii=False, indent=1)
 
 # 4) 直近2日の1時間ごとのサイト全体(速報。数字はあとで少し変わることがある)
+# 検索語ごとの28日間の数字(どのページに出たか)と、日ごとの推移。新しく載せる料理を選ぶ手がかりにする(tools/ideas.py)
+qp = query(S, E, ["query", "page"])
+json.dump({"from": S, "to": E, "rows": [{"query": r["keys"][0], "page": r["keys"][1].rsplit("/", 1)[-1].replace(".html", ""),
+           "clicks": r["clicks"], "impressions": r["impressions"], "position": r1(r["position"])} for r in qp]},
+          open(f"{OUT}/queries.json", "w"), ensure_ascii=False, indent=0)
+qd = query(S, E, ["query", "date"])
+json.dump({"from": S, "to": E, "rows": [[r["keys"][0], r["keys"][1], r["impressions"], r["clicks"]] for r in qd]},
+          open(f"{OUT}/query_days.json", "w"), ensure_ascii=False, separators=(",", ":"))
 hr = query((today - dt.timedelta(days=1)).isoformat(), today.isoformat(), ["hour"], state="hourly_all")
 json.dump({"site": SITE, "hours": [{"hour": r["keys"][0], "clicks": r["clicks"], "impressions": r["impressions"],
                                     "position": r1(r["position"])} for r in hr]},
