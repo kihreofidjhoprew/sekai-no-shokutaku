@@ -370,12 +370,17 @@ content:
             - { value: ndole, label: "ンドレ(カメルーン)" }
             - { value: vasilopita, label: "ヴァシロピタ(ギリシャ)" }
             - { value: vindaloo, label: "ヴィンダルー(インド(ゴア))" }
+            - { value: nanakusagayu, label: "七草粥(日本)" }
+            - { value: datemaki, label: "伊達巻(日本)" }
             - { value: xiaolongbao, label: "小籠包(中国(上海))" }
             - { value: naengmyeon, label: "平壌冷麺(北朝鮮(平壌))" }
             - { value: toshikoshisoba, label: "年越しそば(日本)" }
+            - { value: kurikinton, label: "栗きんとん(日本)" }
             - { value: chickenrice, label: "海南鶏飯(チキンライス)(シンガポール)" }
             - { value: tangyuan, label: "湯圓(タンユエン)(中国(寧波))" }
             - { value: zhajiangmian, label: "炸醤麺(ジャージャー麺)(中国(北京))" }
+            - { value: chikuzenni, label: "筑前煮(がめ煮)(日本(福岡))" }
+            - { value: namasu, label: "紅白なます(日本)" }
             - { value: luroufan, label: "魯肉飯(ルーローファン)(台湾)" }
             - { value: morilles, label: "鶏のヴァン・ジョーヌとモリーユ茸煮(フランス(ジュラ))" }
             - { value: mapotofu, label: "麻婆豆腐(四川式)(中国(四川))" }
