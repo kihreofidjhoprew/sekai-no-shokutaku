@@ -102,12 +102,42 @@ ${BASE?`<meta property="og:url" content="${url}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap" rel="stylesheet">`;
 
+
+// 関連する料理: 同じ特集・同じ国・同じ地域・同じジャンル・共通の材料で点数をつけて上位6皿を選ぶ
+const REL=(()=>{
+  const grp={};
+  for(const f of ['xmas.inc.js','newyear.inc.js','slavery.inc.js']){
+    const t=fs.readFileSync(path.join(__dirname,f),'utf8');let k=0;
+    for(const m of t.matchAll(/\[((?:\s*'[a-z0-9]+'\s*,?)+)\]/g)){k++;for(const id of m[1].match(/[a-z0-9]+/g)){(grp[id]=grp[id]||new Set()).add(f+k);(grp[id]).add(f)}}
+  }
+  const tags=d=>{const t=new Set(grp[d.id]||[]);const s=(d.n||'')+(d.d||'')+(d.sd||'')+(d.st||'');
+    if(/正月|新年|年越し|大みそか|元日/.test(s))t.add('newyear.inc.js');if(/クリスマス/.test(s))t.add('xmas.inc.js');if(/奴隷/.test(s))t.add('slavery.inc.js');return t};
+  const ing=d=>new Set((d.i||[]).flatMap(x=>x.split(/[・、\/()()]/)).map(x=>x.trim()).filter(x=>x.length>=2));
+  const fl=d=>new Set((FLG[d.id]||[]).map(x=>x[0]));
+  const P=D.map(d=>({d,t:tags(d),i:ing(d),f:fl(d),g:new Set(d.g||[])}));
+  const out={};
+  for(const a of P){
+    const sc=[];
+    for(const b of P){ if(a===b)continue;
+      let s=0;
+      for(const x of a.t) if(b.t.has(x)) s+= x.endsWith('.js')?6:4;
+      for(const x of a.f) if(b.f.has(x)){s+=5;break}
+      if(a.d.sb&&a.d.sb===b.d.sb)s+=3; else if(a.d.r===b.d.r)s+=1;
+      for(const x of a.g) if(b.g.has(x)) s+=2;
+      for(const x of a.i) if(b.i.has(x)) s+=1.5;
+      if(s>0)sc.push([s,b.d]);
+    }
+    sc.sort((x,y)=>y[0]-x[0]||(x[1].id<y[1].id?-1:1));
+    out[a.d.id]=sc.slice(0,6).map(x=>x[1]);
+  }
+  return out;
+})();
 D.forEach((d,i)=>{
   const url=abs(`dishes/${d.id}.html`), img=abs(`img/${d.id}.jpg`);
   const title=d.st?`${d.n}の作り方|${d.st}`:`${d.n}の作り方と歴史|${d.c}の本格レシピ - ${SITE}`;
   const desc=d.sd||(d.st?`${d.x||d.d} ${d.n}の材料と作り方(${d.sv})と、知られざる歴史の小話を写真付きで紹介します。`:`${d.c}の${d.n}を本格レシピで。${d.d} 材料と分量(${d.sv})、作り方の手順、料理の歴史と背景を写真付きで紹介します。`).slice(0,160);
   const ingRows=d.ing.map(x=>Array.isArray(x)?`<tr><td>${esc(x[0])}${glLink(x[0],'../')}</td><td>${esc(x[1])}</td></tr>`:`<tr><th colspan="2">${esc(x)}</th></tr>`).join('');
-  const rel=D.filter(x=>x.r===d.r&&x.id!==d.id).slice(0,6);
+  const rel=REL[d.id];
   const prev=D[(i-1+D.length)%D.length],next=D[(i+1)%D.length];
   const c=cred[d.id];
   const shareText=encodeURIComponent(`${d.n}(${d.c})の本格レシピと歴史|${SITE}`);
@@ -156,7 +186,7 @@ ${BASE?`<a class="sh sh-line" href="https://social-plugins.line.me/lineit/share?
 <a class="sh sh-ig" href="https://www.instagram.com/" data-url="${esc(url)}" data-title="${esc(d.n)}" role="button">${ICO('ig')}<span>インスタに貼る</span></a>`:''}
 </div></section>
 </article><aside class="auth" aria-label="この記事を書いた人"><img src="/author.jpg" alt="異国飯おじさんの似顔絵" width="120" height="120" loading="lazy"><p class="al">この記事を書いた人</p><p class="an">異国飯おじさん</p><p class="ab">輸入食料品店めぐりと、見たことのない料理を食べるのが楽しみなおじさん。国内で手に入る材料で、本場の味にどこまで近づけられるか、今日も台所で世界の料理を作り続ける。最近は南アジア料理に熱中気味。</p></aside></div>
-<section data-nosnippet><h2>${esc(REG[d.r][0])}のほかの料理</h2><div class="rel">${rel.map(x=>`<a href="${x.id}.html"><img src="../img/th/${x.id}.jpg" alt="${esc(x.n)}の写真" loading="lazy" width="240" height="240"><span>${esc(x.n)}</span><small>${flagH(x.id,'../')}${esc(x.c)}</small></a>`).join('')}</div></section>
+<section data-nosnippet><h2>${esc(d.n)}と一緒に読みたい料理</h2><div class="rel">${rel.map(x=>`<a href="${x.id}.html"><img src="../img/th/${x.id}.jpg" alt="${esc(x.n)}の写真" loading="lazy" width="240" height="240"><span>${esc(x.n)}</span><small>${flagH(x.id,'../')}${esc(x.c)}</small></a>`).join('')}</div></section>
 <nav class="pn"><a href="${prev.id}.html">← ${esc(prev.n)}</a><a href="${next.id}.html">${esc(next.n)} →</a></nav>
 <section class="pcred"><h2>写真のクレジット</h2><ul>${c?'':(d.ai?'<li><b>料理の写真</b>:生成AIで作ったイメージ画像です。実際の料理とは盛り付けや見た目が異なる場合があります。</li>':'<li><b>料理の写真</b>:サイト運営者が用意した画像</li>')}${[c?[ '料理の写真',c,'正方形に切り抜き']:null,H[d.id]&&HAS('hist',d.id+'.jpg')?[H[d.id].cap,H[d.id],'切り抜き']:null,...[1,2,3,4].map(k=>INL[d.id+'-'+k]&&HAS('inl',d.id+'-'+k+'.jpg')?[INL[d.id+'-'+k].cap,INL[d.id+'-'+k],'切り抜き']:null)].filter(Boolean).map(([t,x,m])=>x.own?`<li><b>${esc(t)}</b>:サイト運営者が生成AIで作ったイメージ画像</li>`:`<li><b>${esc(t)}</b>:${esc(x.art||'作者不明')} / ${licH(x.lic)} / <a href="${fileUrl(x.f)}">Wikimedia Commons</a>(${m})</li>`).join('')}</ul><p>レシピは現地の伝統的な作り方をもとに独自にまとめたものです。分量や時間は目安です。<a href="../credits.html">サイト内の画像の著作権表示一覧</a></p></section>
 </main>
