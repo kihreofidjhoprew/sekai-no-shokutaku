@@ -1,873 +1,1040 @@
 {
- "frybread-0": {
-  "q": "Navajo fry bread",
+ "malatang-0": {
+  "q": "Malatang",
   "c": [
    {
-    "f": "Navajo_Fry_Bread.jpg",
-    "w": 1974,
-    "h": 1692,
-    "lic": "CC BY 2.0",
-    "art": "tinyfroglet",
-    "desc": "Arizona"
-   },
-   {
-    "f": "Classic_Navajo_Taco_in_Cortez.jpg",
-    "w": 3570,
-    "h": 2676,
-    "lic": "CC BY 2.0",
-    "art": "Alan Levine",
-    "desc": "I was hoping to find some street food, and was not disappointed to find this taco style (served on Indian Fry Bread) at a flea market in Cortez, CO"
-   },
-   {
-    "f": "Navajo_Taco!.jpg",
-    "w": 612,
-    "h": 612,
-    "lic": "CC BY 2.0",
-    "art": "Regina Rioux",
-    "desc": "fry bread"
-   },
-   {
-    "f": "FourCorners_(4017069700).jpg",
-    "w": 2160,
-    "h": 1429,
-    "lic": "CC BY 2.0",
-    "art": "John Fowler from Placitas, NM, USA",
-    "desc": "The four corners marker is placed where the states of Colorado, Arizona, New Mexico, and Utah meet at a point. Or so they say, but Google Earth shows the point "
-   }
-  ]
- },
- "frybread-1": {
-  "q": "Indian taco fry bread",
-  "c": [
-   {
-    "f": "Indian_Taco_with_Fry_Bread.jpg",
-    "w": 4928,
-    "h": 3264,
-    "lic": "CC BY 2.0",
-    "art": "m01229",
-    "desc": "Indian Taco with Fry Bread"
-   },
-   {
-    "f": "Indian_Fry_Bread_Chicken_Taco.jpg",
-    "w": 3648,
-    "h": 2736,
-    "lic": "CC BY 2.0",
-    "art": "Kate Ter Haar",
-    "desc": "Lunch at Tocabe in Denver."
-   },
-   {
-    "f": "Indian_Fry_Bread_Taco.jpg",
-    "w": 2500,
-    "h": 1667,
-    "lic": "CC BY 2.0",
-    "art": "Kate Ter Haar",
-    "desc": "Oh my, delicious. At Tocabe in Denver."
-   },
-   {
-    "f": "An_Indian_Taco_with_its_beans_could_almost_be_considered_healthy_eating_if_not_for_the_delicious_fry_bread._(e65f8d8f-155d-451f-670c-b6518e600962).jpg",
-    "w": 2576,
-    "h": 1932,
+    "f": "MaLaTang.JPG",
+    "w": 2592,
+    "h": 1944,
     "lic": "Public domain",
-    "art": "NPS",
-    "desc": "fry bread topped with beans, lettuce, cheese, and tomato served up on a napkin An Indian Taco with its beans could almost be considered healthy eating if not fo"
+    "art": "linan0827",
+    "desc": "一张关于麻辣烫的照片,摄于西安"
    },
    {
-    "f": "Classic_Navajo_Taco_in_Cortez.jpg",
-    "w": 3570,
-    "h": 2676,
-    "lic": "CC BY 2.0",
-    "art": "Alan Levine",
-    "desc": "I was hoping to find some street food, and was not disappointed to find this taco style (served on Indian Fry Bread) at a flea market in Cortez, CO"
-   }
-  ]
- },
- "frybread-2": {
-  "q": "Navajo Nation Window Rock",
-  "c": [
-   {
-    "f": "Navajo_Nation_Museum_in_Window_Rock,_Arizona.jpg",
-    "w": 1861,
-    "h": 2090,
-    "lic": "Public domain",
-    "art": "Road Travel America",
-    "desc": "Navajo Nation Museum in Window Rock, Arizona"
-   },
-   {
-    "f": "Window_Rock,_AZ-Navajo_Nation_Museum,_2010_-_panoramio_(cropped).jpg",
-    "w": 1406,
-    "h": 1119,
-    "lic": "CC BY-SA 3.0",
-    "art": "Chris English",
-    "desc": "Window Rock, AZ:Navajo Nation Museum, 2010"
-   },
-   {
-    "f": "Navajo_Code_Talker_statue_in_Window_Rock_park,_January_2019.jpg",
-    "w": 4000,
-    "h": 6000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Steven Baltakatei Sandoval",
-    "desc": "A statue of a World War II Navajo Code Talker located within the Window Rock Navajo Tribal Park. A metal plaque mounted onto the base of the statue contains the"
-   },
-   {
-    "f": "Window_Rock,_Navajo_Nation_Capitol,_Window_Rock,_Arizona.jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 4.0",
-    "art": "Gmbgall",
-    "desc": "This natural formation is located at the capitol of Navajo Nation in Window Rock, AZ."
-   },
-   {
-    "f": "Window_Rock,_AZ-Navajo_Nation_Museum,_2010_-_panoramio.jpg",
-    "w": 2560,
-    "h": 1920,
-    "lic": "CC BY-SA 3.0",
-    "art": "Chris English",
-    "desc": "Window Rock, AZ:Navajo Nation Museum, 2010"
-   },
-   {
-    "f": "Window_Rock,_AZ-Navajo_Nation_Museum_Grounds,_2010_-_panoramio.jpg",
-    "w": 3648,
-    "h": 2736,
-    "lic": "CC BY-SA 3.0",
-    "art": "Chris English",
-    "desc": "Window Rock, AZ:Navajo Nation Museum Grounds, 2010"
-   },
-   {
-    "f": "Navajo_Memorial_Park,_Window_Rock,_Navajo_Nation.jpg",
-    "w": 2416,
-    "h": 1796,
-    "lic": "CC BY-SA 4.0",
-    "art": "Justjeffaz (Jeff Brunton)",
-    "desc": "Day before Veteran's Day-Navajo Code Talker Memorial"
-   },
-   {
-    "f": "Window_Rock,_AZ-Navajo_Nation_Museum_Grounds,_2010_-_panoramio_(1).jpg",
-    "w": 2560,
-    "h": 1920,
-    "lic": "CC BY-SA 3.0",
-    "art": "Chris English",
-    "desc": "Window Rock, AZ:Navajo Nation Museum Grounds, 2010"
-   },
-   {
-    "f": "Navajo_Nation_Council_Chambers_6809.jpg",
-    "w": 3100,
-    "h": 2325,
-    "lic": "CC BY-SA 3.0",
-    "art": "William Nakai https://www.flickr.com/photos/nihihiro/ (shihiro &amp; nihihiro)",
-    "desc": "Navajo Nation Council Chambers, Window Rock, AZ"
-   },
-   {
-    "f": "Veteran's_Memorial_Cemetery,_Window_Rock,_Navajo_Nation.jpg",
-    "w": 2560,
-    "h": 1920,
-    "lic": "CC BY-SA 4.0",
-    "art": "Justjeffaz (Jeff Brunton)",
-    "desc": "Day before Veteran's Day"
-   },
-   {
-    "f": "Mable_Burnside_(Myers)_at_Navajo_fairgrounds.jpg",
-    "w": 4959,
-    "h": 3487,
-    "lic": "Public domain",
-    "art": "Milton Snow, for the U.S. Government",
-    "desc": "Mabel Burnside, On Right, at Navajo Fairgrounds, Window Rock, Arizona"
-   },
-   {
-    "f": "Window_Rock,_AZ-Navajo_Veteran's_Memorial,_2010_-_panoramio.jpg",
-    "w": 2560,
-    "h": 1920,
-    "lic": "CC BY-SA 3.0",
-    "art": "Chris English",
-    "desc": "Window Rock, AZ:Navajo Veteran's Memorial, 2010"
-   }
-  ]
- },
- "frybread-3": {
-  "q": "Bosque Redondo Fort Sumner",
-  "c": [
-   {
-    "f": "FORT_SUMNER_RUINS.jpg",
-    "w": 5295,
-    "h": 3580,
-    "lic": "CC BY-SA 3.0",
-    "art": "JERRYE &amp; ROY KLOTZ MD",
-    "desc": "FORT ESTABLISHED IN 1860'S TO GUARD THE BOSQUE REDONDO INDIAN RESERVATION. ABANDONED IN 1868 AND SOLD TO LUCIEN BONAPARTE MAXWELL. IN THE FORMER OFFICER'S QUART"
-   },
-   {
-    "f": "Bosque_Redondo_Memorial.jpg",
-    "w": 751,
-    "h": 1116,
-    "lic": "CC BY-SA 2.0",
-    "art": "Pattie",
-    "desc": "Bosque Redondo Memorial - Fort Sumner - New Mexico."
-   },
-   {
-    "f": "BosqueRedondoByPhilKonstantin.jpg",
-    "w": 800,
-    "h": 548,
-    "lic": "Public domain",
-    "art": "Philkon Phil Konstantin",
-    "desc": "Photo of a marker at Bosque Redondo, Fort Sumner, in New Mexico"
-   },
-   {
-    "f": "The_Finale_-_The_Kid_killed_by_the_Sheriff_at_Fort_Sumner,_1881.jpg",
-    "w": 2096,
-    "h": 1102,
-    "lic": "Public domain",
-    "art": "Unknown authorUnknown author",
-    "desc": "The Finale - The Kid killed by the Sheriff Pat Garrett at Fort Sumner, 1881"
-   },
-   {
-    "f": "Fort_Sumner_Cemetery_entry.jpg",
-    "w": 5162,
-    "h": 3441,
-    "lic": "CC BY-SA 4.0",
-    "art": "MRobison",
-    "desc": "Fort Sumner Cemetery Wall and Entry"
-   },
-   {
-    "f": "U.S._Route_60_Fort_Sumner,_NM_(24579212466).jpg",
-    "w": 3720,
-    "h": 2976,
-    "lic": "CC BY-SA 2.0",
-    "art": "Mobilus In Mobili",
-    "desc": "Billy the Kid, famous American outlaw, buried here (maybe)"
-   },
-   {
-    "f": "Old-Fort-Sumner-Cemetery.jpg",
+    "f": "Malatang_in_Sanlitun,_Beijing.jpg",
     "w": 2048,
     "h": 1536,
-    "lic": "Public domain",
-    "art": "Sam Vast",
-    "desc": "The Old Fort Sumner Cemetery with Billy The Kid's tumbstone."
+    "lic": "CC BY-SA 3.0",
+    "art": "Azylber",
+    "desc": "Malatang in Sanlitun, Beijing"
    },
    {
-    "f": "Cage_around_the_graves.jpg",
-    "w": 5184,
-    "h": 3456,
+    "f": "Malatang_shop_ingredients.jpg",
+    "w": 3024,
+    "h": 4032,
     "lic": "CC BY-SA 4.0",
-    "art": "Asagan",
-    "desc": "Cage around the graves of Billy the Kid etc. in Fort Sumner"
+    "art": "Jpatokal",
+    "desc": "The selection of ingredients at Yang Guo Fu Ma La Tang (杨国福麻辣烫), Burwood, Sydney, Australia."
    },
    {
-    "f": "Billy_the_Kid_Headstone.jpg",
+    "f": "Malatang_bowl.jpg",
+    "w": 3024,
+    "h": 4032,
+    "lic": "CC BY-SA 4.0",
+    "art": "Jpatokal",
+    "desc": "A ready bowl of malatang soup at Yang Guo Fu Ma La Tang (杨国福麻辣烫), Burwood, Sydney, Australia."
+   },
+   {
+    "f": "Beijing,_China_(24358326348).jpg",
+    "w": 1024,
+    "h": 683,
+    "lic": "CC BY 2.0",
+    "art": "Andrey Filippov 安德烈 from Moscow, Russia",
+    "desc": "Beijing, China"
+   },
+   {
+    "f": "Beijing,_China_(24358326258).jpg",
+    "w": 1024,
+    "h": 683,
+    "lic": "CC BY 2.0",
+    "art": "Andrey Filippov 安德烈 from Moscow, Russia",
+    "desc": "Beijing, China"
+   },
+   {
+    "f": "Beijing,_China_(24358326308).jpg",
+    "w": 1024,
+    "h": 683,
+    "lic": "CC BY 2.0",
+    "art": "Andrey Filippov 安德烈 from Moscow, Russia",
+    "desc": "Beijing, China"
+   },
+   {
+    "f": "Beijing,_China_(24358326178).jpg",
+    "w": 1024,
+    "h": 683,
+    "lic": "CC BY 2.0",
+    "art": "Andrey Filippov 安德烈 from Moscow, Russia",
+    "desc": "Beijing, China"
+   },
+   {
+    "f": "Beijing,_China_(37500103364).jpg",
+    "w": 1024,
+    "h": 683,
+    "lic": "CC BY 2.0",
+    "art": "Andrey Filippov 安德烈 from Moscow, Russia",
+    "desc": "Beijing, China"
+   },
+   {
+    "f": "Ma_La_Tang_Malatang_Chinese_hot_soup_noodle_Shinjuku_Tokyo_麻辣烫.jpg",
+    "w": 2448,
+    "h": 2448,
+    "lic": "Public domain",
+    "art": "ウィキ太郎 ( Wiki Taro )",
+    "desc": "This photo was taken at a Chinese food shop, XIAO WEI YA BO, Hyakunincho, Shinjuku City, Tokyo. Public domainPublic domainfalsefalse I, the copyright holder of "
+   },
+   {
+    "f": "Malatang_from_Hope_Tree_(20220226172344).jpg",
+    "w": 4032,
+    "h": 2688,
+    "lic": "CC BY-SA 4.0",
+    "art": "N509FZ",
+    "desc": "Bowl of malatang."
+   },
+   {
+    "f": "Malatang_ingredient_selection_counter_at_Xiaogu_Spicy_Hot_Pot_(20220216141919).jpg",
+    "w": 4032,
+    "h": 2688,
+    "lic": "CC BY-SA 4.0",
+    "art": "N509FZ",
+    "desc": "Choose by yourself."
+   }
+  ]
+ },
+ "malatang-1": {
+  "q": "Mala tang hot pot skewers",
+  "c": []
+ },
+ "malatang-2": {
+  "q": "Sichuan pepper",
+  "c": [
+   {
+    "f": "Poivre_fond_blanc.jpg",
+    "w": 5947,
+    "h": 3617,
+    "lic": "CC BY-SA 4.0",
+    "art": "Didier Descouens",
+    "desc": "Sichuan pepper (Zanthoxylum piperitum) fruits"
+   },
+   {
+    "f": "Sichuan_pepper_oil.jpg",
+    "w": 2921,
+    "h": 3653,
+    "lic": "CC BY-SA 4.0",
+    "art": "Anieyo",
+    "desc": "Máyóu (Sichuan pepper oil)"
+   },
+   {
+    "f": "Japanese_pepper_at_supermarket.jpg",
+    "w": 1365,
+    "h": 1536,
+    "lic": "CC BY-SA 3.0",
+    "art": "Laitr Keiows",
+    "desc": "Japanese pepper (Zanthoxylum piperitum) harvested in Okayama Prefecture and sold at supermarket in Osaka, Japan."
+   },
+   {
+    "f": "Sichuan_pepper,_including_husks,_seeds_and_stems.jpg",
+    "w": 2956,
+    "h": 2359,
+    "lic": "CC BY-SA 3.0",
+    "art": "Ragesoss",
+    "desc": "Sichuan pepper (Zanthoxylum), including the spicy husks as well as stems and seeds."
+   },
+   {
+    "f": "Sichuan_pepper.jpg",
+    "w": 4032,
+    "h": 3024,
+    "lic": "CC BY-SA 4.0",
+    "art": "Matt K",
+    "desc": "Sichuan pepper from Qingxi, Hanyuan, Sichuan, also known as Tribute Pepper"
+   },
+   {
+    "f": "Pollastre_amb_Guindilles.jpg",
+    "w": 3550,
+    "h": 2080,
+    "lic": "CC BY-SA 4.0",
+    "art": "Francesc Fort",
+    "desc": "Pollastre Chongqing"
+   },
+   {
+    "f": "5813-Linxia-City-north-plateau-Sichuan-pepper-shrub.jpg",
+    "w": 1536,
+    "h": 2048,
+    "lic": "CC BY-SA 3.0",
+    "art": "User:Vmenkov",
+    "desc": "Sichuan pepper shrubs grown near eroding edges of the loess plateau north of Linxia city. It is probably planted there either in order to slow down erosion, or "
+   },
+   {
+    "f": "5814-Linxia-City-north-plateau-Sichuan-pepper-along-the-gulch-edge.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 3.0",
+    "art": "User:Vmenkov",
+    "desc": "Sichuan pepper shrubs grown near eroding edges of the loess plateau north of Linxia city. It is probably planted there either in order to slow down erosion, or "
+   },
+   {
+    "f": "2017_0102_Sichuan_pepper.jpg",
+    "w": 2560,
+    "h": 2560,
+    "lic": "CC BY-SA 4.0",
+    "art": "Takeaway",
+    "desc": "Sichuan pepper that were store-bought in the Netherlands, next to a metric ruler."
+   },
+   {
+    "f": "Timbur.jpg",
+    "w": 3072,
+    "h": 4080,
+    "lic": "CC BY 4.0",
+    "art": "Laluttam",
+    "desc": "Sichuan / Nepali pepper from Kalimpong. Himalayan spice growing in wild."
+   },
+   {
+    "f": "Zanthoxylum_piperitum_Fruits_et_graines.jpg",
+    "w": 6056,
+    "h": 4036,
+    "lic": "CC BY-SA 4.0",
+    "art": "Didier Descouens",
+    "desc": "Japanese pepper , fruits and seeds"
+   },
+   {
+    "f": "Japanese_sansho_pepper_(powder).jpg",
+    "w": 2102,
+    "h": 1942,
+    "lic": "CC BY-SA 4.0",
+    "art": "Susan Slater",
+    "desc": "Japanese sansho pepper (powder)"
+   }
+  ]
+ },
+ "malatang-3": {
+  "q": "Leshan Sichuan street",
+  "c": []
+ },
+ "malatang-4": {
+  "q": "Dried chili peppers Sichuan",
+  "c": []
+ },
+ "zoni-0": {
+  "q": "Zoni",
+  "c": [
+   {
+    "f": "Osechi_and_Zoni_by_ulysses_powers.jpg",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC BY-SA 2.0",
+    "art": "ulysses_powers",
+    "desc": "我が家のお正月料理です。お雑煮&amp;御節"
+   },
+   {
+    "f": "Zoni_by_m-louis_in_Tokyo.jpg",
+    "w": 2760,
+    "h": 1840,
+    "lic": "CC BY-SA 2.0",
+    "art": "m-louis from Tokyo",
+    "desc": "Jan 1, 2007 at 13:53 JST (自宅・食卓)zoni*雑煮"
+   },
+   {
+    "f": "Zoni_by_kazuh.jpg",
+    "w": 1024,
+    "h": 768,
+    "lic": "CC BY 2.0",
+    "art": "kazuh",
+    "desc": "2007年元日お雑煮 / Japanese New Year's hotchpotch"
+   },
+   {
+    "f": "Zoni_by_atmo_in_Nagoya,_with_rice_cake.jpg",
+    "w": 3008,
+    "h": 2000,
+    "lic": "CC BY 2.0",
+    "art": "atmo",
+    "desc": "雑煮の餅（名古屋）"
+   },
+   {
+    "f": "Zoni_by_m-louis_in_Tokyo,_eating_mochi.jpg",
+    "w": 2000,
+    "h": 3008,
+    "lic": "CC BY-SA 2.0",
+    "art": "m-louis from Osaka, Japan",
+    "desc": "雑煮の餅を食べる"
+   },
+   {
+    "f": "Zoni_001.jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "CC0",
+    "art": "Ocdp",
+    "desc": "Zōni from Kanto region"
+   },
+   {
+    "f": "Zoni_002.jpg",
+    "w": 4288,
+    "h": 2848,
+    "lic": "CC0",
+    "art": "Ocdp",
+    "desc": "Zōni from Kanto region"
+   },
+   {
+    "f": "Ozoni2.jpg",
     "w": 5184,
     "h": 3456,
     "lic": "CC BY-SA 3.0",
-    "art": "Asagan",
-    "desc": "William H Bonney, aka Billy the Kid, Tombstone"
-   },
-   {
-    "f": "Billy_the_Kids-grave_texas.jpg",
-    "w": 595,
-    "h": 710,
-    "lic": "Public domain",
-    "art": "",
+    "art": "Japanexperterna.se",
     "desc": ""
    },
    {
-    "f": "Sumter,_61_LCCN2004661086.jpg",
-    "w": 5884,
-    "h": 3883,
+    "f": "110111-N-9999O-036_(5349073095).jpg",
+    "w": 5616,
+    "h": 3744,
     "lic": "Public domain",
-    "art": "Waud, Alfred R. (Alfred Rudolph), 1828-1891, artist",
-    "desc": "Title: Sumter, 61 Abstract/medium: 1 drawing on cream paper : pencil ; 9.3 x 14.3 cm. (sheet)."
+    "art": "U.S. Department of Defense Current Photos",
+    "desc": "From left, John Goodhart, the vice commander of Naval Supply Systems Command; U.S. Navy Cmdr. Karen Little, the regional services director of Fleet and Industri"
    },
    {
-    "f": "Grave_and_Grave_Marker_.jpg",
-    "w": 5184,
-    "h": 3456,
+    "f": "Japanese_zoni_and_roasted_fish.jpg",
+    "w": 3072,
+    "h": 2304,
     "lic": "CC BY-SA 4.0",
-    "art": "Asagan",
-    "desc": "PALS William H Bonney and Tom O'Folliard Tombstone at Fort Sumner"
+    "art": "サフィル",
+    "desc": "雑煮と鯛の姿焼き"
+   },
+   {
+    "f": "Japanese_zoni_and_osechi.jpg",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY-SA 4.0",
+    "art": "サフィル",
+    "desc": "雑煮と御節料理"
+   },
+   {
+    "f": "Shiromiso_zouni.jpg",
+    "w": 2016,
+    "h": 1512,
+    "lic": "CC0",
+    "art": "Kykk wiki",
+    "desc": "銀閣寺 㐂み家の京風白味噌雑煮"
    }
   ]
  },
- "frybread-4": {
-  "q": "Navajo blue corn",
+ "zoni-1": {
+  "q": "Ozoni mochi soup",
   "c": [
    {
-    "f": "Mutton_Stew_with_Blue_Corn_and_Dry_Bread.jpg",
-    "w": 1280,
-    "h": 960,
-    "lic": "CC BY 2.0",
-    "art": "Neeta Lind",
-    "desc": "My version Navajo Mutton Stew: Lean lamb chunks roasted with chopped onions, deglazed with good ole water, seasoned with Tibetan Pink salt and black pepper, dri"
-   },
-   {
-    "f": "Navajo_Nation_flag_(4910586306).jpg",
-    "w": 4380,
-    "h": 2814,
-    "lic": "CC BY 2.0",
-    "art": "David from Washington, DC",
-    "desc": "The Navajo Nation flag, adopted on May 21, 1968 by the Navajo Tribal Council in Window Rock, Arizona, by Resolution CMY-55-68, was designed by Jay R. DeGroat, a"
+    "f": "110111-N-9999O-036_(5349073095).jpg",
+    "w": 5616,
+    "h": 3744,
+    "lic": "Public domain",
+    "art": "U.S. Department of Defense Current Photos",
+    "desc": "From left, John Goodhart, the vice commander of Naval Supply Systems Command; U.S. Navy Cmdr. Karen Little, the regional services director of Fleet and Industri"
    }
   ]
  },
- "spammusubi-0": {
-  "q": "Spam musubi",
+ "zoni-2": {
+  "q": "Mochitsuki",
   "c": [
    {
-    "f": "Spam_musubi_001.jpg",
-    "w": 3712,
-    "h": 2784,
+    "f": "Mochi_002.jpg",
+    "w": 2157,
+    "h": 1488,
+    "lic": "CC BY-SA 3.0",
+    "art": "Kropsoq",
+    "desc": "Mochi (ja:餅、Image:Mochi_001.jpgの包装を取った物)"
+   },
+   {
+    "f": "Mochi_pounding_ceremony_(mochitsuki).jpg",
+    "w": 3072,
+    "h": 2304,
+    "lic": "CC BY 2.0",
+    "art": "JoshBerglund19",
+    "desc": "Mochi is a Japanese rice cake made of rice pounded into paste and molded into shapes. Mochitsuki is the traditional mochi-pounding ceremony in Japan."
+   },
+   {
+    "f": "Steaming_rice_for_Mochitsuki_at_Chozen-ji.jpg",
+    "w": 1936,
+    "h": 2592,
+    "lic": "CC BY 2.0",
+    "art": "Bytemarks",
+    "desc": "Mochitsuki at Chozen-ji on Dec 26, 2010. After a little bit of morning rain, it cleared and was awesome."
+   },
+   {
+    "f": "Stacking_steamers_for_Mochitsuki_at_Chozen-ji.jpg",
+    "w": 1936,
+    "h": 2592,
+    "lic": "CC BY 2.0",
+    "art": "Bytemarks",
+    "desc": "Mochitsuki at Chozen-ji on Dec 26, 2010. After a little bit of morning rain, it cleared and was awesome."
+   },
+   {
+    "f": "Mochis_-_Tora_taverna_japonesa.jpg",
+    "w": 3652,
+    "h": 2365,
+    "lic": "CC BY-SA 4.0",
+    "art": "Francesc Fort",
+    "desc": "Motxis"
+   },
+   {
+    "f": "Mochi_from_Toyama.jpg",
+    "w": 4951,
+    "h": 3300,
+    "lic": "CC BY 2.0",
+    "art": "Jun Seita",
+    "desc": "Two pieces of grilled mochi"
+   },
+   {
+    "f": "Handmade_mochi.jpg",
+    "w": 4000,
+    "h": 3000,
     "lic": "CC0",
-    "art": "Ocdp",
-    "desc": "Reference image of Spam Musubi"
+    "art": "Fumikas Sagisavas",
+    "desc": "Handmade mochi"
    },
    {
-    "f": "Spam_and_egg_musubi.jpg",
-    "w": 4428,
-    "h": 2948,
-    "lic": "CC BY-SA 4.0",
-    "art": "Dllu",
-    "desc": "Spam musubi variant which includes egg. Spam musubi may take many forms, either with the spam on top of rice, or sandwiched between rice. Other possible additio"
+    "f": "Hand_pounded_Mochi.jpg",
+    "w": 6016,
+    "h": 4016,
+    "lic": "CC BY 2.0",
+    "art": "Jun Seita",
+    "desc": "Hand pounded Mochi"
    },
    {
-    "f": "Pork_and_tamago_onigiri_001.jpg",
-    "w": 3499,
-    "h": 2624,
-    "lic": "CC0",
-    "art": "Ocdp",
-    "desc": "Sautéed spam luncheon meat and egg rice balls, a local dish from Okinawa Prefecture."
+    "f": "Steaming_rice_for_mochitsuki.jpg",
+    "w": 1944,
+    "h": 2592,
+    "lic": "CC BY 2.0",
+    "art": "Bytemarks",
+    "desc": "Rice steamers"
    },
    {
-    "f": "Spam_musubi_dllu.jpg",
-    "w": 5544,
-    "h": 4092,
-    "lic": "CC BY-SA 4.0",
-    "art": "Dllu",
-    "desc": "I made some spam musubi today. They were delicious."
+    "f": "Mochitsuki_by_Bernardo_Mayer.jpg",
+    "w": 680,
+    "h": 1024,
+    "lic": "CC BY 2.0",
+    "art": "Bernardo Mayer",
+    "desc": "Photo by Bernardo Mayer on Flickr"
    },
    {
-    "f": "Homemade_Spam_Musubi.jpg",
-    "w": 4769,
-    "h": 3406,
-    "lic": "CC BY-SA 4.0",
-    "art": "Chris Hackmann",
-    "desc": "A plate of freshly made Spam musubi."
-   },
-   {
-    "f": "Spam_musubi_at_Ninja_Sushi.jpg",
+    "f": "Mochitsuki_(346378209).jpg",
     "w": 2048,
     "h": 1536,
+    "lic": "CC BY-SA 2.0",
+    "art": "ivva from Tokyo, Japan",
+    "desc": "会社での始業日。餅つきを行いました。臼と杵はレンタル。結構疲れた。 &lt;a href=\"http://maps.google.com?q=35.665172,139.71255(Mochitsuki)&amp;t=h\" rel=\"noreferrer nofollow\"&gt;Japan, Tokyo, Minat"
+   },
+   {
+    "f": "Mochitsuki_(346378441).jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 2.0",
+    "art": "ivva from Tokyo, Japan",
+    "desc": "会社での始業日。餅つきを行いました。臼と杵はレンタル。結構疲れた。 &lt;a href=\"http://maps.google.com?q=35.665172,139.71255(Mochitsuki)&amp;t=h\" rel=\"noreferrer nofollow\"&gt;Japan, Tokyo, Minat"
+   }
+  ]
+ },
+ "zoni-3": {
+  "q": "Kagami mochi",
+  "c": [
+   {
+    "f": "Kagami_mochi_(Japanese_New_Year_decoration);_January_2020.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC0",
+    "art": "clvs7",
+    "desc": "Kagami mochi (Japanese New Year decoration)."
+   },
+   {
+    "f": "Kagami-mochi.jpg",
+    "w": 800,
+    "h": 1067,
     "lic": "CC BY 2.0",
-    "art": "Janine from Mililani, Hawaii, United States",
-    "desc": "Taken with my iPhone"
+    "art": "Flickr.com user \"tanakawho\"",
+    "desc": "Kagami mochi (鏡餅), literally mirror rice cake, a traditional Japanese New Year decoration."
    },
    {
-    "f": "Spam_musubi_ready_to_eatCNE_03.jpg",
-    "w": 3356,
-    "h": 1566,
-    "lic": "CC BY-SA 4.0",
-    "art": "CNEcija12345",
-    "desc": "Spam musubi is made of SPAM Classic, white rice, and nori."
+    "f": "Kagami_mochi_Yahata_Royal.JPG",
+    "w": 2816,
+    "h": 2112,
+    "lic": "CC BY-SA 3.0",
+    "art": "Nissy-KITAQ",
+    "desc": "Kagami mochi, decorated at Kitakyushu Yahata Royal Hotel in Kitakyushu, Fukuoka, Japan."
    },
    {
-    "f": "Spam_musubi_with_clear_packsCNE_02.jpg",
-    "w": 3741,
-    "h": 2673,
-    "lic": "CC BY-SA 4.0",
-    "art": "CNEcija12345",
-    "desc": "Spam musubi is made of SPAM Classic, white rice, and nori."
-   },
-   {
-    "f": "Spam_musubi_(3915187982).jpg",
-    "w": 1280,
-    "h": 857,
+    "f": "Kagami_mochi_by_tamakisono.jpg",
+    "w": 2132,
+    "h": 1600,
     "lic": "CC BY 2.0",
-    "art": "Janine from South Korea, United States",
-    "desc": "spam musubi"
+    "art": "tamakisono",
+    "desc": "みかんを載せた鏡餅071230"
    },
    {
-    "f": "Spam_musubiCNE_01.jpg",
-    "w": 2970,
-    "h": 1759,
+    "f": "Kagami_mochi_(24323490125).jpg",
+    "w": 3456,
+    "h": 5184,
+    "lic": "CC BY 2.0",
+    "art": "whity",
+    "desc": "IMG_7075"
+   },
+   {
+    "f": "Kagami_mochi_by_ivva.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 2.0",
+    "art": "ivva",
+    "desc": "Kagami mochiKagami-mochi"
+   },
+   {
+    "f": "Kagami_mochi_and_Sittiparus_varius.JPG",
+    "w": 3200,
+    "h": 2048,
+    "lic": "CC BY-SA 3.0",
+    "art": "Alpsdake",
+    "desc": "Kagami mochi and Varied Tit (Sittiparus varius or Parus varius or Poecile varius) in Mount Miroku, Tajimi, Gifu prefecture, Japan."
+   },
+   {
+    "f": "Packed_kagami_mochi_by_torus.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY 2.0",
+    "art": "torus",
+    "desc": "year-end sales at a discount priceもち。"
+   },
+   {
+    "f": "Kagami_mochi_by_Bernat.jpg",
+    "w": 1704,
+    "h": 2272,
+    "lic": "CC BY-SA 2.0",
+    "art": "Bernat",
+    "desc": "IMG_8439"
+   },
+   {
+    "f": "Kagami_mochi_display_at_Nijiya_Market.jpg",
+    "w": 3024,
+    "h": 4032,
     "lic": "CC BY-SA 4.0",
-    "art": "CNEcija12345",
-    "desc": "Spam musubi is made of SPAM Classic, white rice, and nori."
+    "art": "Mark Yasuda",
+    "desc": "A kagami mochi display at Nijiya Market in San Diego, California in late November, 2016."
    },
    {
-    "f": "Spam-musubi-hawaii-oct2015.jpg",
-    "w": 1931,
-    "h": 1932,
-    "lic": "CC BY 3.0",
+    "f": "Simple_kagami_mochi_for_sale_-_Tokyo_area_-_2019_Dec_2.jpeg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC0",
     "art": "Nesnad",
-    "desc": "SPAM Musubi for sale in Hawaii"
+    "desc": "鏡餅 (Kagami mochi)"
    },
    {
-    "f": "Homemade_SPAM_Musubi_(16185782444).jpg",
+    "f": "Big_Kagami_mochi_of_Konomiya_Hadaka_Matsuri_-_2.jpg",
+    "w": 2000,
+    "h": 1500,
+    "lic": "CC BY-SA 4.0",
+    "art": "KKPCW",
+    "desc": "国府宮はだか祭の際、尾張大国霊神社に奉納された大鏡餅。"
+   }
+  ]
+ },
+ "zoni-4": {
+  "q": "Hatsumode shrine New Year",
+  "c": [
+   {
+    "f": "富士森浅間神社初詣(Sengen_Shrine_New_Year)_-_panoramio.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 3.0",
+    "art": "skydog OIZ9",
+    "desc": "富士森浅間神社初詣(Sengen Shrine New Year)"
+   },
+   {
+    "f": "Meiji_shrine_saisenbako_(New_Year).jpg",
+    "w": 2816,
+    "h": 2112,
+    "lic": "CC BY 3.0",
+    "art": "おむこさん志望",
+    "desc": "Meiji Shrine Saisenbako on January 1."
+   },
+   {
+    "f": "Astuta_Shrine_on_the_2nd_day_of_the_New_Year_-_2.jpg",
+    "w": 2048,
+    "h": 1200,
+    "lic": "CC BY-SA 4.0",
+    "art": "KKPCW（Kyu3）",
+    "desc": "正月2日目の熱田神宮。"
+   },
+   {
+    "f": "Meiji_Shrine_Sando_and_Torii_New_Year_Worship.jpg",
+    "w": 2768,
+    "h": 2056,
+    "lic": "CC BY 3.0",
+    "art": "おむこさん志望",
+    "desc": "Meiji Shrine Sando and Torii New Year Worship on January 1."
+   },
+   {
+    "f": "Astuta_Shrine_on_the_2nd_day_of_the_New_Year_-_6.jpg",
+    "w": 1536,
+    "h": 2048,
+    "lic": "CC BY-SA 4.0",
+    "art": "KKPCW（Kyu3）",
+    "desc": "正月2日目の熱田神宮。"
+   },
+   {
+    "f": "Astuta_Shrine_on_the_2nd_day_of_the_New_Year_-_9.jpg",
+    "w": 1536,
+    "h": 2048,
+    "lic": "CC BY-SA 4.0",
+    "art": "KKPCW（Kyu3）",
+    "desc": "正月2日目の熱田神宮。初詣客のお賽銭。"
+   },
+   {
+    "f": "Astuta_Shrine_on_the_2nd_day_of_the_New_Year_-_13.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 4.0",
+    "art": "KKPCW（Kyu3）",
+    "desc": "正月2日目の熱田神宮。"
+   },
+   {
+    "f": "Astuta_Shrine_on_the_2nd_day_of_the_New_Year_-_7.jpg",
+    "w": 2048,
+    "h": 1202,
+    "lic": "CC BY-SA 4.0",
+    "art": "KKPCW（Kyu3）",
+    "desc": "正月2日目の熱田神宮。"
+   },
+   {
+    "f": "Astuta_Shrine_on_the_2nd_day_of_the_New_Year_-_5.jpg",
+    "w": 2048,
+    "h": 1535,
+    "lic": "CC BY-SA 4.0",
+    "art": "KKPCW（Kyu3）",
+    "desc": "正月2日目の熱田神宮。"
+   },
+   {
+    "f": "Astuta_Shrine_on_the_2nd_day_of_the_New_Year_-_3.jpg",
+    "w": 2048,
+    "h": 1535,
+    "lic": "CC BY-SA 4.0",
+    "art": "KKPCW（Kyu3）",
+    "desc": "正月2日目の熱田神宮。"
+   },
+   {
+    "f": "Astuta_Shrine_on_the_2nd_day_of_the_New_Year_-_15.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 4.0",
+    "art": "KKPCW（Kyu3）",
+    "desc": "正月2日目の熱田神宮。"
+   },
+   {
+    "f": "Astuta_Shrine_on_the_2nd_day_of_the_New_Year_-_14.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 4.0",
+    "art": "KKPCW（Kyu3）",
+    "desc": "正月2日目の熱田神宮。"
+   }
+  ]
+ },
+ "galettedesrois-0": {
+  "q": "Galette des rois",
+  "c": [
+   {
+    "f": "Galette_Frangipane_2021.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Benh LIEU SONG (Flickr)",
+    "desc": "Galette à la frangipane (crème d'amande et crème pâtissière)."
+   },
+   {
+    "f": "Galette_des_rois_dllu.jpg",
+    "w": 11648,
+    "h": 8736,
+    "lic": "CC BY 4.0",
+    "art": "Dllu",
+    "desc": "A homemade French-style galette des rois made by my friend. It is filled with frangipane with a flaky crust and is extremely delicious."
+   },
+   {
+    "f": "Galette_des_rois,_made_by_French_people_in_Tokyo.jpg",
+    "w": 4080,
+    "h": 3072,
+    "lic": "CC0",
+    "art": "Syced",
+    "desc": "Galette des rois, made by French people in Tokyo"
+   },
+   {
+    "f": "Galette_des_rois,_made_by_French_people_in_Tokyo_(92538).jpg",
+    "w": 4080,
+    "h": 3072,
+    "lic": "CC0",
+    "art": "Syced",
+    "desc": "Galette des rois, made by French people in Tokyo"
+   },
+   {
+    "f": "Galette_des_rois,_made_by_French_people_in_Tokyo_(53350).jpg",
+    "w": 4080,
+    "h": 3072,
+    "lic": "CC0",
+    "art": "Syced",
+    "desc": "Galette des rois, made by French people in Tokyo"
+   },
+   {
+    "f": "Galette_des_rois_2013.jpg",
+    "w": 4411,
+    "h": 3456,
+    "lic": "CC BY-SA 3.0",
+    "art": "Lionel Allorge",
+    "desc": "This document was produced using the photo studio lent by Wikimedia France."
+   },
+   {
+    "f": "Galette_des_Rois.png",
+    "w": 1035,
+    "h": 766,
+    "lic": "CC BY-SA 3.0",
+    "art": "Gorrk",
+    "desc": "Galette des Rois Parisienne"
+   },
+   {
+    "f": "Galette_des_rois_en_forme_de_renard.jpg",
+    "w": 2048,
+    "h": 2048,
+    "lic": "CC BY-SA 4.0",
+    "art": "L3 G4ll-05",
+    "desc": "Galette des rois en forme de renard"
+   },
+   {
+    "f": "Part_de_galette_des_rois_faite_maison_(qui_a_la_fève_en_plus).jpg",
+    "w": 3941,
+    "h": 2240,
+    "lic": "CC0",
+    "art": "Benoît Prieur",
+    "desc": "Part de galette des rois faite maison (qui a la fève en plus)."
+   },
+   {
+    "f": "10_janvier_2009,_galette_fait-maison_à_Thouars.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC0",
+    "art": "Syced",
+    "desc": "10 janvier 2009, galette fait-maison à Thouars"
+   },
+   {
+    "f": "10_janvier_2009,_galette_fait-maison_à_Thouars_2.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC0",
+    "art": "Syced",
+    "desc": "10 janvier 2009, galette fait-maison à Thouars"
+   },
+   {
+    "f": "Galette_de_Rois_-King's_Cake_with_Red_Bean_Paste_and_Chestnut_(15446872943).jpg",
     "w": 640,
     "h": 640,
     "lic": "CC BY 2.0",
     "art": "Arnold Gatilao from Oakland, CA, USA",
-    "desc": "Homemade SPAM Musubi"
+    "desc": "Galette de Rois -King's Cake with Red Bean Paste and Chestnut"
    }
   ]
  },
- "spammusubi-1": {
-  "q": "Spam Hawaii",
-  "c": []
- },
- "spammusubi-2": {
-  "q": "Honolulu 1940s",
-  "c": []
- },
- "spammusubi-3": {
-  "q": "Spam Jam Waikiki",
-  "c": []
- },
- "spammusubi-4": {
-  "q": "Plate lunch Hawaii",
+ "galettedesrois-1": {
+  "q": "Fève galette des rois",
   "c": [
    {
-    "f": "Wardsplatelunch.jpg",
-    "w": 1024,
-    "h": 768,
-    "lic": "CC BY-SA 2.0",
-    "art": "christian razukas from Honolulu, Hawaii",
-    "desc": "A plate lunch from the Ward Farmer's Market: ahi poke (raw ahi tuna marinated in shoyu soy sauce, similar to ceviche), lomi lomi salmon, kalua pork and pork lau"
+    "f": "Porcelain_Feves_et_Galette_des_Rois_foto2.JPG",
+    "w": 2556,
+    "h": 3447,
+    "lic": "CC0",
+    "art": "Alf van Beem",
+    "desc": "La Fève, une petite figurine."
    },
    {
-    "f": "L&L_Hawaiian_BBQ_beef_curry_meal.JPG",
-    "w": 3264,
-    "h": 2448,
+    "f": "Porcelain_Feves_et_Galette_des_Rois_foto1.JPG",
+    "w": 2212,
+    "h": 3169,
+    "lic": "CC0",
+    "art": "Alf van Beem",
+    "desc": "La Fève, une petite figurine."
+   },
+   {
+    "f": "Strange_animal,_Porcelain_Feves_et_Galette_des_Rois_photo1.JPG",
+    "w": 2450,
+    "h": 2090,
+    "lic": "CC0",
+    "art": "Alf van Beem",
+    "desc": "La Fève, une petite figurine."
+   },
+   {
+    "f": "Strange_animal,_Porcelain_Feves_et_Galette_des_Rois_photo2.JPG",
+    "w": 2471,
+    "h": 2117,
+    "lic": "CC0",
+    "art": "Alf van Beem",
+    "desc": "La Fève, une petite figurine."
+   },
+   {
+    "f": "Banette_le_Fou,_Porcelain_Feves_et_Galette_des_Rois_photo2.JPG",
+    "w": 1863,
+    "h": 2780,
+    "lic": "CC0",
+    "art": "Alf van Beem",
+    "desc": "La Fève, une petite figurine."
+   },
+   {
+    "f": "Banette_le_Fou,_Porcelain_Feves_et_Galette_des_Rois_photo1.JPG",
+    "w": 1796,
+    "h": 2828,
+    "lic": "CC0",
+    "art": "Alf van Beem",
+    "desc": "La Fève, une petite figurine."
+   },
+   {
+    "f": "Banette,_Porcelain_Feves_et_Galette_des_Rois.JPG",
+    "w": 1720,
+    "h": 2288,
+    "lic": "CC0",
+    "art": "Alf van Beem",
+    "desc": "La Fève, une petite figurine."
+   },
+   {
+    "f": "Est,_Porcelain_Feves_et_Galette_des_Rois.JPG",
+    "w": 2137,
+    "h": 1598,
+    "lic": "CC0",
+    "art": "Alf van Beem",
+    "desc": "La Fève, une petite figurine."
+   },
+   {
+    "f": "Fèves_de_galette_des_rois.JPG",
+    "w": 4608,
+    "h": 3072,
     "lic": "CC BY-SA 3.0",
-    "art": "BrokenSphere",
-    "desc": "An L&amp;L Hawaiian Barbecue beef curry meal."
+    "art": "Marianne Casamance",
+    "desc": "fève en faïence et fève légume sec, de galette et gâteau des rois"
    },
    {
-    "f": "L&L_Hawaiian_BBQ_beef_curry_meal_2.JPG",
-    "w": 2272,
-    "h": 1704,
-    "lic": "CC BY-SA 3.0",
-    "art": "BrokenSphere",
-    "desc": "An L&amp;L Hawaiian Barbecue beef curry meal."
+    "f": "Mr_Loyal,_Porcelain_Feves_et_Galette_des_Rois.JPG",
+    "w": 1918,
+    "h": 2561,
+    "lic": "CC0",
+    "art": "Alf van Beem",
+    "desc": "La Fève, une petite figurine."
    },
    {
-    "f": "Lukoki_Hawaiian_BBQ,_Mt._View_seafood_&_kalua_pork_combo.JPG",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 3.0",
-    "art": "BrokenSphere",
-    "desc": "A combination seafood and kalua pork meal from Lukoki Hawaiian BBQ in Mountain View, California."
+    "f": "Les_Volrigeurs,_Porcelain_Feves_et_Galette_des_Rois.JPG",
+    "w": 1748,
+    "h": 2610,
+    "lic": "CC0",
+    "art": "Alf van Beem",
+    "desc": "La Fève, une petite figurine."
    },
    {
-    "f": "Haleiwa,_Hawaii_(27852269065).jpg",
+    "f": "Bouchon_en_Fête,_Porcelain_Feves_et_Galette_des_Rois.JPG",
+    "w": 1912,
+    "h": 2076,
+    "lic": "CC0",
+    "art": "Alf van Beem",
+    "desc": "La Fève, une petite figurine."
+   }
+  ]
+ },
+ "galettedesrois-2": {
+  "q": "Couronne galette des rois",
+  "c": []
+ },
+ "galettedesrois-3": {
+  "q": "Frangipane",
+  "c": [
+   {
+    "f": "Frari_(Venice)_-_Sacristy_-_Descent_from_the_Cross_by_Niccolò_Frangipane.jpg",
+    "w": 2766,
+    "h": 4174,
+    "lic": "CC BY-SA 4.0",
+    "art": "Didier Descouens",
+    "desc": ""
+   },
+   {
+    "f": "Galette_Frangipane_2021.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "Benh LIEU SONG (Flickr)",
+    "desc": "Galette à la frangipane (crème d'amande et crème pâtissière)."
+   },
+   {
+    "f": "Niccolò_Frangipane_Penitent.jpg",
+    "w": 2500,
+    "h": 2495,
+    "lic": "Public domain",
+    "art": "Niccolò Frangipane",
+    "desc": "Christ carrying the cross"
+   },
+   {
+    "f": "Frangipane_Christ_carrying_the_cross.jpg",
+    "w": 1404,
+    "h": 1484,
+    "lic": "Public domain",
+    "art": "Niccolò Frangipane",
+    "desc": "Christ carrying the cross"
+   },
+   {
+    "f": "Frangipane_tart.jpg",
     "w": 4032,
     "h": 3024,
-    "lic": "CC BY-SA 2.0",
-    "art": "Thomas Woodtli from Zürich, Switzerland",
-    "desc": "Fatboy's Hawaiian Style Plate Lunch, a restaurant in Hale'iwa, O'ahu, Hawaii"
-   },
-   {
-    "f": "Lahaina_Lunch_-_Hula_Pie.jpg",
-    "w": 4272,
-    "h": 2848,
     "lic": "CC BY 2.0",
-    "art": "Aussie Assault",
-    "desc": "Lahaina Lunch - Hula Pie"
+    "art": "lazy fri13th",
+    "desc": "Frangipane tart"
    },
    {
-    "f": "Lahaina_Lunch_-_Burger_&_fries.jpg",
-    "w": 4272,
-    "h": 2848,
-    "lic": "CC BY 2.0",
-    "art": "Aussie Assault",
-    "desc": "Lahaina Lunch - Burger &amp; fries"
-   },
-   {
-    "f": "Hawaiian_plate_lunch_lau-lau,_Kalua_pork,_lomi-lomi_salmon,_rice,_noodles._(9667786041).jpg",
-    "w": 612,
-    "h": 612,
-    "lic": "CC BY 2.0",
-    "art": "Neil Conway from Oakland, USA",
-    "desc": "Hawaiian plate lunch: lau-lau, Kalua pork, lomi-lomi salmon, rice, noodles."
-   },
-   {
-    "f": "Buffet_lunch_with_Hawaiian_schnitzel_at_Wanda's_in_December_2025.jpg",
-    "w": 4608,
-    "h": 3456,
+    "f": "Le_chat_emmailloté_-_Niccolò_Frangipane.jpg",
+    "w": 3694,
+    "h": 2914,
     "lic": "CC BY-SA 4.0",
-    "art": "JIP",
-    "desc": "Buffet lunch with a Hawaiian schnitzel with a slice of pineapple served at restaurant Wanda's in Myyrmäki, Vantaa, Finland in December 2025."
+    "art": "Unknow",
+    "desc": "Le chat emmailloté attribué à Niccolò Frangipane - Musée d'arts de Nantes"
    },
    {
-    "f": "Loco_Moco.jpg",
-    "w": 2048,
-    "h": 1536,
-    "lic": "CC BY-SA 2.0",
-    "art": "christian razukas from Honolulu, Hawaii",
-    "desc": "Loco moco, Hawaii's well-known food, at Nico's Restuarant at Pier 38 in Honolulu: two fried eggs over two exquisite hamburger patties, two scoops rice, gravy, m"
-   },
-   {
-    "f": "David's_lunch.jpg",
-    "w": 1060,
-    "h": 1886,
+    "f": "Busto_Muzio_Frangipane_Algardi.jpg",
+    "w": 1477,
+    "h": 1481,
     "lic": "CC BY-SA 4.0",
-    "art": "GoodguyDavid",
-    "desc": "A photo of the Poke bowl I bought for lunch"
+    "art": "Alessandro Algardi",
+    "desc": "Marble portrait of Muzio Frangipane by Algardi in San Marcello al Corso, Roma"
    },
    {
-    "f": "Curry_and_naporitan_at_pancho,_kichijoji_(24482948598).jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 2.0",
-    "art": "nakashi from Chofu, Tokyo, JAPAN",
-    "desc": "カレー、ナポリタン スパゲッティーのパンチョ 吉祥寺店 0422-23-4775 東京都武蔵野市吉祥寺本町1-25-10 河田ビル 1F tabelog.com/tokyo/A1320/A132001/13124429/"
+    "f": "Busto_Roberto_Frangipane_Algardi.jpg",
+    "w": 1436,
+    "h": 1538,
+    "lic": "CC BY-SA 4.0",
+    "art": "Alessandro Algardi",
+    "desc": "Marble portrait of Roberto Frangipane by Algardi in San Marcello al Corso, Roma"
+   },
+   {
+    "f": "Niccolo_Frangipane_(c._1540-45-(97)_-_Venus_and_a_Satyr_-_RCIN_402673_-_Royal_Collection.jpg",
+    "w": 1291,
+    "h": 1650,
+    "lic": "Public domain",
+    "art": "Niccolò Frangipane",
+    "desc": ""
+   },
+   {
+    "f": "Niccoò_Frangipane_(attr)_Bacchanal.jpg",
+    "w": 4000,
+    "h": 3132,
+    "lic": "Public domain",
+    "art": "Attributed to Niccolò Frangipane",
+    "desc": "A Bacchanal. Oil on canvas, 186.2 x 232.4 cm."
+   },
+   {
+    "f": "Niccolò_Frangipane_(Nachfolger)_Katze_als_Wickelkind.jpg",
+    "w": 4432,
+    "h": 3407,
+    "lic": "Public domain",
+    "art": "Follower of Niccolò Frangipane",
+    "desc": "Die Katze als Wickelkind, Öl auf Leinwand, 94 x 122,5 cm Das Gemälde beruht auf einer verwandten Komposition mit einer Zuschreibung an Niccolò Frangipane im Mus"
+   },
+   {
+    "f": "Niccolò_frangipane,_baccanale,_1570-90_ca.jpg",
+    "w": 2808,
+    "h": 3216,
+    "lic": "CC BY 3.0",
+    "art": "Sailko",
+    "desc": ""
    }
   ]
  },
- "churchkhela-0": {
-  "q": "Churchkhela",
+ "galettedesrois-4": {
+  "q": "Epiphany Three Kings painting",
   "c": [
    {
-    "f": "Churchkhela.jpg",
-    "w": 686,
-    "h": 1024,
-    "lic": "CC BY 2.0",
-    "art": "Nino Ozbetelashvili from Georgia",
-    "desc": "Churchkhela"
-   },
-   {
-    "f": "Churchkhela_(1).jpg",
-    "w": 686,
-    "h": 1024,
-    "lic": "CC BY 2.0",
-    "art": "Nino Ozbetelashvili from Georgia",
-    "desc": "Churchkhela"
-   },
-   {
-    "f": "Churchkhela_(2).jpg",
-    "w": 1932,
-    "h": 2576,
-    "lic": "CC BY 2.0",
-    "art": "rugbyxm",
-    "desc": "Churchkhela"
-   },
-   {
-    "f": "Churchkhela_(4).jpg",
-    "w": 2576,
-    "h": 1932,
-    "lic": "CC BY 2.0",
-    "art": "rugbyxm",
-    "desc": "A tasty snack made from nuts (walnuts or hazelnuts, ususally) dipped in grape syrup."
-   },
-   {
-    "f": "Churchkhela_(5).jpg",
-    "w": 3072,
-    "h": 2048,
-    "lic": "CC BY 2.0",
-    "art": "jb from denver and/or boston",
-    "desc": "churchkhela. it doesn't stay good forever. see here for the early stages of making the stuff."
-   },
-   {
-    "f": "\"Dr-george_laboratories\"_churchkhelas_in_supermarket.jpg",
-    "w": 1280,
-    "h": 960,
-    "lic": "CC BY-SA 3.0",
-    "art": "Flameboy94",
-    "desc": "\"Dr-george laboratories\" churchkhelas (a kind of almond candy) in supermarket"
-   },
-   {
-    "f": "Churchxela.jpg",
-    "w": 960,
-    "h": 720,
-    "lic": "CC BY-SA 3.0",
-    "art": "Georgi1",
-    "desc": "différents sortes de tchurtchkhéla."
-   },
-   {
-    "f": "Georgian_Snickers_-_preparation_(9458160929).jpg",
-    "w": 3008,
-    "h": 2000,
-    "lic": "CC BY-SA 2.0",
-    "art": "Andrzej Wójtowicz from Poznań, Poland",
-    "desc": "Georgian Snickers - preparation Georgia - Sakartvelo"
-   },
-   {
-    "f": "Georgian_food_in_Poznan,_Toursalon_2014.JPG",
-    "w": 1596,
-    "h": 1107,
-    "lic": "CC BY-SA 4.0",
-    "art": "MOs810",
-    "desc": "Gruzińskie przysmaki na Tour Salonie w Poznaniu - 2014r."
-   },
-   {
-    "f": "4ur4hela.jpg",
-    "w": 1600,
-    "h": 1066,
-    "lic": "CC BY-SA 4.0",
-    "art": "GKMastergood",
-    "desc": "Чурчхела, приготована в \"Чачапурі\". Майстер-клас"
-   },
-   {
-    "f": "Georgia_P6250090_(35764671805).jpg",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC BY 2.0",
-    "art": "Peyman Zehtab Fard",
-    "desc": "OLYMPUS DIGITAL CAMERA"
-   },
-   {
-    "f": "Georgia_P6250093_(35723535966).jpg",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC BY 2.0",
-    "art": "Peyman Zehtab Fard",
-    "desc": "OLYMPUS DIGITAL CAMERA"
-   }
-  ]
- },
- "churchkhela-1": {
-  "q": "Churchkhela making",
-  "c": [
-   {
-    "f": "Making_of_Churchkhela_(6253776040).jpg",
-    "w": 578,
-    "h": 900,
-    "lic": "CC BY-SA 2.0",
-    "art": "Levan Gokadze from Tbilisi, Georgia",
-    "desc": "Making of Churchkhela"
-   },
-   {
-    "f": "Making_of_Churchkhela_(8066179998).jpg",
-    "w": 571,
-    "h": 900,
-    "lic": "CC BY-SA 2.0",
-    "art": "Levan Gokadze from Tbilisi, Georgia",
-    "desc": "Making of Churchkhela"
-   },
-   {
-    "f": "Churchkhela_(5).jpg",
-    "w": 3072,
-    "h": 2048,
-    "lic": "CC BY 2.0",
-    "art": "jb from denver and/or boston",
-    "desc": "churchkhela. it doesn't stay good forever. see here for the early stages of making the stuff."
-   },
-   {
-    "f": "Keeper_of_Tradition.jpg",
-    "w": 560,
-    "h": 796,
-    "lic": "CC BY-SA 4.0",
-    "art": "Tazo Sopromadze",
-    "desc": "This photo captures the making of Churchkhela—a vital marker of Georgian culture. The woman represents generations of women who, as guardians of identity, prese"
-   }
-  ]
- },
- "churchkhela-2": {
-  "q": "Kakheti vineyard Georgia",
-  "c": [
-   {
-    "f": "Kakheti,_Georgia_—_Georgian_vineyards.jpg",
-    "w": 900,
-    "h": 584,
-    "lic": "CC BY-SA 2.0",
-    "art": "Levan Gokadze (uploaded by Giorgi Balakhadze)",
-    "desc": "Kakheti, Georgia — Georgian vineyards"
-   },
-   {
-    "f": "Kakheti,_Georgia_—_Vines.jpg",
-    "w": 900,
-    "h": 576,
-    "lic": "CC BY-SA 2.0",
-    "art": "Levan Gokadze (uploaded by Giorgi Balakhadze)",
-    "desc": "Kakheti, Georgia — Vines"
-   },
-   {
-    "f": "Kakheti_(10065023153).jpg",
-    "w": 900,
-    "h": 584,
-    "lic": "CC BY-SA 2.0",
-    "art": "Levan Gokadze from Tbilisi, Georgia",
-    "desc": "Kakheti"
-   },
-   {
-    "f": "Kakheti_(10064888364).jpg",
-    "w": 900,
-    "h": 573,
-    "lic": "CC BY-SA 2.0",
-    "art": "Levan Gokadze from Tbilisi, Georgia",
-    "desc": "Kakheti"
-   },
-   {
-    "f": "Rtveli--Vintage_in_Kakheti.jpg",
-    "w": 2576,
-    "h": 1932,
-    "lic": "CC BY 2.0",
-    "art": "rugbyxm",
-    "desc": "Vineyard in Kakheti"
-   },
-   {
-    "f": "Rainbow_in_Kakheti.jpg",
-    "w": 4833,
-    "h": 3222,
-    "lic": "CC BY-SA 4.0",
-    "art": "Vladimir Pankratov",
-    "desc": "Радуга в Алазанской долине на фоне виноградников в районе Сигнахи"
-   },
-   {
-    "f": "Vendanges_en_Kakhetie_(A).jpg",
-    "w": 738,
-    "h": 565,
+    "f": "Circle_of_Ferrer_i_Arnau_Bassa_-_Annunciation_and_Three_Kings_of_the_Epiphany_-_Google_Art_Project.jpg",
+    "w": 2683,
+    "h": 5012,
     "lic": "Public domain",
-    "art": "Grigory Gagarin",
-    "desc": "Georgie. Vendanges en Kakhetie."
+    "art": "Circle of Ferrer i Arnau Bassa Details on Google Art Project",
+    "desc": "adoration of the Magi"
    },
    {
-    "f": "Vendanges_en_Kakhetie.jpg",
-    "w": 760,
-    "h": 627,
+    "f": "Cathedral_Fribourg_vitrail_Dreikönig_01.jpg",
+    "w": 2128,
+    "h": 4016,
     "lic": "Public domain",
-    "art": "Grigory Gagarin",
-    "desc": "Georgie. Vendanges en Kakhetie."
+    "art": "Józef Mehoffer",
+    "desc": "In this stained glass window, Józef Mehoffer depicts the Adoration of the Magi under the vault of a starry sky. The three kings fall on their knees before Our L"
    },
    {
-    "f": "Vendanges_en_Kakhetie_(B).jpg",
-    "w": 2008,
-    "h": 1556,
+    "f": "Pieter_Brueghel_the_Younger_-_The_king_drinks.jpg",
+    "w": 6048,
+    "h": 4158,
     "lic": "Public domain",
-    "art": "Grigory Gagarin",
-    "desc": "Georgie. Vendanges en Kakhetie."
+    "art": "Pieter Brueghel the Younger",
+    "desc": ""
    },
    {
-    "f": "Chateau_Zegaani_Vineyards.jpg",
-    "w": 5760,
-    "h": 3534,
-    "lic": "CC BY-SA 2.0",
-    "art": "Chateau Zegaani",
-    "desc": "Chateau Zegaani Vineyards in Akhasheni, Gurjaani,Kakheti"
-   }
-  ]
- },
- "churchkhela-3": {
-  "q": "Tbilisi market churchkhela",
-  "c": [
-   {
-    "f": "Traditional_Georgian_sweets_-_Churchkhela_and_Tklapi.jpg",
-    "w": 744,
-    "h": 905,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ekkatterrinna",
-    "desc": "Traditional Georgian sweets at the old market in Tbilisi"
-   },
-   {
-    "f": "Street_market_with_Georgian_sweets.jpg",
-    "w": 1905,
-    "h": 1680,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ekkatterrinna",
-    "desc": "Street market with Georgian sweets in old part of Tbilisi"
-   },
-   {
-    "f": "Tradiční_gruzínské_stánky_s_ovocem_-_panoramio.jpg",
-    "w": 3000,
-    "h": 2000,
-    "lic": "CC BY-SA 3.0",
-    "art": "Martin Cígler",
-    "desc": "Tradiční gruzínské stánky s ovocem"
-   }
-  ]
- },
- "churchkhela-4": {
-  "q": "Georgian New Year table",
-  "c": [
-   {
-    "f": "Monophonic_Georgian_Chant_for_Vespers_–_title_and_contents_(Tiflis,_1907).jpg",
-    "w": 1726,
-    "h": 2633,
+    "f": "Triptych_Painting.jpg",
+    "w": 1024,
+    "h": 890,
     "lic": "Public domain",
-    "art": "Cover designer uncredited.",
-    "desc": "1,726 × 2,633 pixels. Georgian title and two-column table of contents of the 1907 Vespers collection. The central credit names the priest Filimon Karbelashvili "
+    "art": "Unknown authorUnknown author",
+    "desc": "a) Adoration of the Magi; center panel, Virgin Mary sitting beneath roof of ruined stable, holding nude Christ Child on lap; before her, three bare-headed Magi,"
    },
    {
-    "f": "Lashkruli,_Georgian_military_song_(Kote_Potskhverashvili,_Kutaisi,_1918,_original_library_cover).jpg",
-    "w": 1976,
-    "h": 2713,
+    "f": "Cathedral_Fribourg_vitrail_Dreikönig_01a.png",
+    "w": 1812,
+    "h": 1791,
     "lic": "Public domain",
-    "art": "The cover credits Kote Potskhverashvili (died 1959) with the words and music of ",
-    "desc": "1,976 × 2,713 pixels. Original library JPEG of the front cover of Lashkruli (ლაშქრული), a Georgian military song credited to Kote Potskhverashvili, published in"
+    "art": "Józef Mehoffer",
+    "desc": "In this stained glass window, Józef Mehoffer depicts the Adoration of the Magi under the vault of a starry sky. The three kings fall on their knees before Our L"
    },
    {
-    "f": "Collection_of_Georgian_Folk_Songs_by_Zakaria_Paliashvili_–_phonograph_collection_title_page_(Tiflis,_1909).jpg",
-    "w": 1891,
-    "h": 2686,
+    "f": "Cathedral_Fribourg_vitrail_Dreikönig_02A.jpg",
+    "w": 2748,
+    "h": 2748,
     "lic": "Public domain",
-    "art": "Cover designer uncredited.",
-    "desc": "1,891 × 2,686 pixels. Bilingual title for the Georgian Philharmonic Society’s publication no. 5, naming Imeretian, Gurian, Rachan, Svan and Kartli-Kakhetian son"
+    "art": "Józef Mehoffer",
+    "desc": "In this stained glass window, Józef Mehoffer depicts the Adoration of the Magi under the vault of a starry sky. The three kings fall on their knees before Our L"
    },
    {
-    "f": "Georgian_Church_Chants_for_the_Liturgy_of_St_John_Chrysostom_–_bilingual_title_page_(Tiflis,_1909).jpg",
-    "w": 1672,
-    "h": 2387,
+    "f": "Cathedral_Fribourg_vitrail_Dreikönig_02.jpg",
+    "w": 1812,
+    "h": 2766,
     "lic": "Public domain",
-    "art": "Cover designer uncredited.",
-    "desc": "Georgian and Russian typographic title page of the Georgian Philharmonic Society’s publication no. 3, naming Zakaria Paliashvili and the mixed-choir arrangement"
+    "art": "Józef Mehoffer",
+    "desc": "In this stained glass window, Józef Mehoffer depicts the Adoration of the Magi under the vault of a starry sky. The three kings fall on their knees before Our L"
    },
    {
-    "f": "Georgian_primer_of_musical_notation,_cover_with_instruments_and_grapevines_(Tiflis,_1890).jpg",
-    "w": 1551,
-    "h": 2285,
-    "lic": "Public domain",
-    "art": "The cover designer is unidentified. Archdeacon Ioseb Sharabidze (იოსებ შარაბიძე)",
-    "desc": "1,551 × 2,285 pixels. Illustrated cover of Ioseb Sharabidze’s primer. A lyre, frame drum, plucked string instruments, wind instruments, open and rolled scores, "
+    "f": "Austria,_Salzburg,_15th_century_-_St._Peter_and_St._Paul;_St._George_and_St._James_the_Greater_-_1941.68.b_-_Cleveland_Museum_of_Art.tif",
+    "w": 2401,
+    "h": 5952,
+    "lic": "CC0",
+    "art": "anonymous",
+    "desc": "This small winged altarpiece, called a triptych, was undoubtedly made for private use. The donor and his wife are shown in the lower central scene kneeling befo"
    },
    {
-    "f": "Two_Georgian_Romances_by_Zakaria_Paliashvili_–_series_cover_for_Akhal_aghnago_sulo_(Tiflis,_1904).jpg",
-    "w": 2236,
-    "h": 3018,
-    "lic": "Public domain",
-    "art": "Cover designer uncredited.",
-    "desc": "Georgian and Russian cover for the second printed title, a solo romance. It lists both songs in the series inside an ornamental frame. The surviving copy shows "
+    "f": "Clevelandart_1941.68.jpg",
+    "w": 3400,
+    "h": 2164,
+    "lic": "CC0",
+    "art": "anonymous",
+    "desc": "This small winged altarpiece, called a triptych, was undoubtedly made for private use. The donor and his wife are shown in the lower central scene kneeling befo"
    },
    {
-    "f": "Georgian_folk_songs_for_Red_Army_soldiers_(Shalva_Taktakishvili,_Tiflis,_1927,_original_library_cover).jpg",
-    "w": 1666,
-    "h": 2420,
-    "lic": "Public domain",
-    "art": "Cover designer not credited. Shalva Taktakishvili (შალვა თაქთაქიშვილი, 1900–1965",
-    "desc": "1,666 × 2,420 pixels. Original cover JPEG for the National Library of Georgia's copy of Georgian folk songs for Red Army soldiers, issued under Shalva Taktakish"
+    "f": "Clevelandart_1941.68.b.jpg",
+    "w": 1372,
+    "h": 3400,
+    "lic": "CC0",
+    "art": "anonymous",
+    "desc": "This small winged altarpiece, called a triptych, was undoubtedly made for private use. The donor and his wife are shown in the lower central scene kneeling befo"
    },
    {
-    "f": "Georgian_Easter_Chants,_full_score_no._4_–_illustrated_cover_(Tiflis,_1904).jpg",
-    "w": 1835,
-    "h": 2541,
-    "lic": "Public domain",
-    "art": "Cover designer uncredited.",
-    "desc": "1,835 × 2,541 pixels. Red printed cover of full score no. 4 in Filimon Koridze’s chant series. The Georgian title identifies the Easter chants. The repeated eng"
+    "f": "Clevelandart_1941.68.a.jpg",
+    "w": 2688,
+    "h": 3400,
+    "lic": "CC0",
+    "art": "anonymous",
+    "desc": "This small winged altarpiece, called a triptych, was undoubtedly made for private use. The donor and his wife are shown in the lower central scene kneeling befo"
    },
    {
-    "f": "Bilingual_price_list_of_the_Tiflis_Georgian_Philharmonic_Society,_five_publications_by_Zakaria_Paliashvili_(Tiflis,_1909).jpg",
-    "w": 1672,
-    "h": 2387,
-    "lic": "Public domain",
-    "art": "Tiflis Georgian Philharmonic Society, publisher. The catalogue names Zakaria Pal",
-    "desc": "1,672 × 2,387 pixels. The Tiflis Georgian Philharmonic Society advertises five numbered publications by Zakaria Paliashvili on the back cover of the third, a co"
-   },
-   {
-    "f": "Georgian_and_Russian_catalogue_of_42_musical_works,_back_cover_of_Mestviruli_(Sakhelgami,_Tiflis,_1929).jpg",
-    "w": 2450,
-    "h": 3314,
-    "lic": "Public domain",
-    "art": "სახელგამი",
-    "desc": "2,450 × 3,314 pixels. The State Publishing House of Georgia printed a catalogue of 42 works by six composers on the back cover of Niko Sulkhanishvili’s Mestviru"
-   },
-   {
-    "f": "Georgian_and_Russian_catalogue_of_43_musical_works,_back_cover_of_God,_God!_(Sakhelgami,_Tiflis,_1928).jpg",
-    "w": 2382,
-    "h": 3185,
-    "lic": "Public domain",
-    "art": "სახელგამი",
-    "desc": "2,382 × 3,185 pixels. The State Publishing House of Georgia printed this catalogue in green on the back cover of Niko Sulkhanishvili’s choral work God, God! Eac"
-   },
-   {
-    "f": "Georgian_Chant_for_the_Departed,_full_score_no._3_–_illustrated_title_page_(Tiflis,_1899).jpg",
-    "w": 1923,
-    "h": 2647,
-    "lic": "Public domain",
-    "art": "Cover designer uncredited.",
-    "desc": "1,923 × 2,647 pixels. Decorated title page of full score no. 3 of Filimon Koridze’s Georgian chant series. The repeated engraving depicts a haloed woman standin"
+    "f": "Clevelandart_1941.68.c.jpg",
+    "w": 1356,
+    "h": 3400,
+    "lic": "CC0",
+    "art": "anonymous",
+    "desc": "This small winged altarpiece, called a triptych, was undoubtedly made for private use. The donor and his wife are shown in the lower central scene kneeling befo"
    }
   ]
  }
