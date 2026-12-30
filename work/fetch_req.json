@@ -1,126 +1,126 @@
 [
  {
-  "f": "Rosca_de_Reyes,_casera,_México_01.jpg",
-  "out": "img/roscadereyes.jpg",
+  "f": "Shiruko(Zenzai)1.JPG",
+  "out": "img/zenzai.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "REYES_MAGOS_EN_MEXICO.jpg",
-  "out": "img/hist/roscadereyes.jpg",
+  "f": "Izumo-taisha_Garden_pond.jpg",
+  "out": "img/hist/zenzai.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Rosca_de_Reyes,_casera,_México_04.jpg",
-  "out": "img/inl/roscadereyes-1.jpg",
+  "f": "Zenzai_and_tea_set_at_Shirasagido,_Himeji.jpg",
+  "out": "img/inl/zenzai-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Rosca_de_Reyes,_casera,_México_03.jpg",
-  "out": "img/inl/roscadereyes-2.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.35
- },
- {
-  "f": "ReyesMagos01.JPG",
-  "out": "img/inl/roscadereyes-3.jpg",
+  "f": "Izumo_Taisha_in_2013-12-29_No,11.JPG",
+  "out": "img/inl/zenzai-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Día_de_la_Candelaria.jpg",
-  "out": "img/inl/roscadereyes-4.jpg",
+  "f": "Kagami_mochi_(Japanese_New_Year_decoration);_January_2020.jpg",
+  "out": "img/inl/zenzai-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Christmas-Serbian_Ortodox_Česnica.jpg",
-  "out": "img/cesnica.jpg",
+  "f": "Zenzai_of_Yaeyama_Islands.JPG",
+  "out": "img/inl/zenzai-4.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Bowl_of_menudo_stew.jpg",
+  "out": "img/menudo.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Badnjak_saleswoman.jpg",
-  "out": "img/hist/cesnica.jpg",
+  "f": "Mercado_de_Xochimilco_-_Pancita.jpg",
+  "out": "img/hist/menudo.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Božićna_česnica.jpg",
-  "out": "img/inl/cesnica-1.jpg",
+  "f": "Menudo_estilo_Jalisco.JPG",
+  "out": "img/inl/menudo-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "NovcicUCesnici.jpg",
-  "out": "img/inl/cesnica-2.jpg",
+  "f": "Pancita_en_mercado.jpg",
+  "out": "img/inl/menudo-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "RNK_4320_Badnjak_Jablanica.jpg",
-  "out": "img/inl/cesnica-3.jpg",
+  "f": "Hominy_(maize).JPG",
+  "out": "img/inl/menudo-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Božićna_Česnica_u_severnoj_Srbiji.jpg",
-  "out": "img/inl/cesnica-4.jpg",
+  "f": "Capsicum_annuum_(Guajillo)_-_dried.jpg",
+  "out": "img/inl/menudo-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Ethiopian_wat.jpg",
-  "out": "img/dorowat.jpg",
+  "f": "Cranachan_(4332953688).jpg",
+  "out": "img/cranachan.jpg",
   "mode": "square",
   "fx": 0.5,
-  "fy": 0.5
+  "fy": 0.7
  },
  {
-  "f": "Bete_Giyorgis_01.jpg",
-  "out": "img/hist/dorowat.jpg",
+  "f": "Cutting_the_haggis.jpg",
+  "out": "img/hist/cranachan.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Injera_and_doro_wat.jpg",
-  "out": "img/inl/dorowat-1.jpg",
+  "f": "Raspberries_in_Strathmore_-_geograph.org.uk_-_7522634.jpg",
+  "out": "img/inl/cranachan-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Injera_is_served_without_meat_on_fasting_days,_Ethiopia.jpg",
-  "out": "img/inl/dorowat-2.jpg",
+  "f": "\"Baking_Oatcake,_Yorkshire\"_by_Alfred_Walter_Bayes.png",
+  "out": "img/inl/cranachan-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "A_formal_serving_of_wat_atop_injera_in_Brussels,_Belgium.jpg",
-  "out": "img/inl/dorowat-3.jpg",
+  "f": "Burns_Supper_-_January_25th_2024.jpg",
+  "out": "img/inl/cranachan-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Worshippers_outside_Bet_Giyorgis_Rock-Hewn_Church_-_Lalibela_-_Ethiopia_(8730945269).jpg",
-  "out": "img/inl/dorowat-4.jpg",
+  "f": "Raspberry_cultivation_in_Strathmore_-_geograph.org.uk_-_7522553.jpg",
+  "out": "img/inl/cranachan-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
