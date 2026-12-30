@@ -43,6 +43,7 @@ content:
             - { value: zoni, label: "お雑煮(日本)" }
             - { value: kujirajiru, label: "くじら汁(道南)(日本(北海道・道南))" }
             - { value: ebizoni, label: "さつまえび雑煮(日本(鹿児島))" }
+            - { value: zenzai, label: "ぜんざい(日本)" }
             - { value: tessa, label: "てっさ(ふぐ刺し)(日本(山口・大阪))" }
             - { value: irishstew, label: "アイリッシュシチュー(アイルランド)" }
             - { value: ackee, label: "アキーとソルトフィッシュ(ジャマイカ)" }
@@ -98,6 +99,7 @@ content:
             - { value: couscous, label: "クスクス(アルジェリア・モロッコほか北アフリカ)" }
             - { value: qutab, label: "クタブ(アゼルバイジャン)" }
             - { value: kutia, label: "クティア(ウクライナ)" }
+            - { value: cranachan, label: "クラナカン(イギリス(スコットランド))" }
             - { value: curanto, label: "クラント(チリ(チロエ島))" }
             - { value: xmaspudding, label: "クリスマス・プディング(イギリス)" }
             - { value: qurutob, label: "クルトブ(タジキスタン)" }
@@ -327,6 +329,7 @@ content:
             - { value: mumu, label: "ムームー(パプアニューギニア)" }
             - { value: moulesfrites, label: "ムール・フリット(ベルギー)" }
             - { value: mechoui, label: "メシュイ(モーリタニア)" }
+            - { value: menudo, label: "メヌード(メキシコ)" }
             - { value: menemen, label: "メネメン(トルコ)" }
             - { value: melomakarona, label: "メロマカロナ(ギリシャ)" }
             - { value: mohinga, label: "モヒンガー(ミャンマー)" }
