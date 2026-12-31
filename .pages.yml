@@ -96,6 +96,7 @@ content:
             - { value: kisra, label: "キスラ(スーダン)" }
             - { value: kibbeh, label: "キッベ(レバノン)" }
             - { value: kilishi, label: "キリシ(ニジェール)" }
+            - { value: kingcake, label: "キングケーキ(アメリカ(ニューオーリンズ))" }
             - { value: couscous, label: "クスクス(アルジェリア・モロッコほか北アフリカ)" }
             - { value: qutab, label: "クタブ(アゼルバイジャン)" }
             - { value: kutia, label: "クティア(ウクライナ)" }
@@ -117,6 +118,7 @@ content:
             - { value: kombo, label: "コンボ(南スーダン)" }
             - { value: gozinaki, label: "ゴジナキ(ジョージア)" }
             - { value: sadza, label: "サザ(ジンバブエ)" }
+            - { value: sakkaraipongal, label: "サッカライ・ポンガル(インド(タミル・ナードゥ))" }
             - { value: satay, label: "サテ・アヤム(インドネシア)" }
             - { value: sabzipolo, label: "サブズィ・ポロ・マーヒー(イラン)" }
             - { value: samgyetang, label: "サムゲタン(韓国)" }
@@ -391,6 +393,7 @@ content:
             - { value: zhajiangmian, label: "炸醤麺(ジャージャー麺)(中国(北京))" }
             - { value: chikuzenni, label: "筑前煮(がめ煮)(日本(福岡))" }
             - { value: namasu, label: "紅白なます(日本)" }
+            - { value: labazhou, label: "臘八粥(ラーパージョウ)(中国)" }
             - { value: luroufan, label: "魯肉飯(ルーローファン)(台湾)" }
             - { value: morilles, label: "鶏のヴァン・ジョーヌとモリーユ茸煮(フランス(ジュラ))" }
             - { value: mapotofu, label: "麻婆豆腐(四川式)(中国(四川))" }
