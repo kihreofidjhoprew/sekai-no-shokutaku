@@ -1,126 +1,126 @@
 [
  {
-  "f": "Shiruko(Zenzai)1.JPG",
-  "out": "img/zenzai.jpg",
+  "f": "King_Cake_with_Baby_-_Mid-City_New_Orleans_February_2021.jpg",
+  "out": "img/kingcake.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Izumo_Grand_Shrine_-scenes-2019_1_2.webm",
-  "out": "img/hist/zenzai.jpg",
+  "f": "Cars_in_Mardi_Gras_parade,_New_Orleans,_1986.jpg",
+  "out": "img/hist/kingcake.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Zenzai_and_tea_set_at_Shirasagido,_Himeji.jpg",
-  "out": "img/inl/zenzai-1.jpg",
+  "f": "Goat_cheese_and_apple_king_cake,_New_Orleans_2021_-_Slice.jpg",
+  "out": "img/inl/kingcake-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Izumo_Taisha_Kagura.jpg",
-  "out": "img/inl/zenzai-2.jpg",
+  "f": "King_cake_with_figurine.jpg",
+  "out": "img/inl/kingcake-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Kagami_mochi_(Japanese_New_Year_decoration);_January_2020.jpg",
-  "out": "img/inl/zenzai-3.jpg",
+  "f": "Crows_in_Council_-Twelfth_Night_Revelers_1873_Carnival_float_design_by_Charles_Briton.png",
+  "out": "img/inl/kingcake-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Zenzai_of_Yaeyama_Islands.JPG",
-  "out": "img/inl/zenzai-4.jpg",
+  "f": "Maskers_Making_Merry_-_Street_costumers,_New_Orleans_Mardi_Gras,_1906.png",
+  "out": "img/inl/kingcake-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Bowl_of_menudo_stew.jpg",
-  "out": "img/menudo.jpg",
+  "f": "Sakkarai_pongal_in_banana_leaf.jpg",
+  "out": "img/sakkaraipongal.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Mercado_de_Xochimilco_-_Pancita.jpg",
-  "out": "img/hist/menudo.jpg",
+  "f": "2015_Tai_Pongal_festival_week,_a_woman_cooking_Pongal_dish.jpg",
+  "out": "img/hist/sakkaraipongal.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Menudo_estilo_Jalisco.JPG",
-  "out": "img/inl/menudo-1.jpg",
+  "f": "Sakkarai_pongal_in_a_pot.jpg",
+  "out": "img/inl/sakkaraipongal-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Pancita_en_mercado.jpg",
-  "out": "img/inl/menudo-2.jpg",
+  "f": "Pongal_fest.jpg",
+  "out": "img/inl/sakkaraipongal-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Hominy_(maize).JPG",
-  "out": "img/inl/menudo-3.jpg",
+  "f": "Kolam_Pongal_ThiruViKa_Uthandi_Jan23_A7C_04890.jpg",
+  "out": "img/inl/sakkaraipongal-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Capsicum_annuum_(Guajillo)_-_dried.jpg",
-  "out": "img/inl/menudo-4.jpg",
+  "f": "Ven_pongal_with_sambar_and_chutney.jpg",
+  "out": "img/inl/sakkaraipongal-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Cranachan_(4332953688).jpg",
-  "out": "img/cranachan.jpg",
+  "f": "Laba_Congee._After.jpg",
+  "out": "img/labazhou.jpg",
   "mode": "square",
   "fx": 0.5,
-  "fy": 0.7
+  "fy": 0.5
  },
  {
-  "f": "Cutting_the_haggis.jpg",
-  "out": "img/hist/cranachan.jpg",
+  "f": "Peking_Jonghe_Tempel_-20071022-RM-093428.jpg",
+  "out": "img/hist/labazhou.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Raspberries_in_Strathmore_-_geograph.org.uk_-_7522634.jpg",
-  "out": "img/inl/cranachan-1.jpg",
+  "f": "Laba_Congee._Before.jpg",
+  "out": "img/inl/labazhou-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "\"Baking_Oatcake,_Yorkshire\"_by_Alfred_Walter_Bayes.png",
-  "out": "img/inl/cranachan-2.jpg",
+  "f": "Yonghe_temple_僧人.jpg",
+  "out": "img/inl/labazhou-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Burns_Supper_-_January_25th_2024.jpg",
-  "out": "img/inl/cranachan-3.jpg",
+  "f": "Yonghui_laba_congee_(1).jpg",
+  "out": "img/inl/labazhou-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Raspberry_cultivation_in_Strathmore_-_geograph.org.uk_-_7522553.jpg",
-  "out": "img/inl/cranachan-4.jpg",
+  "f": "Laba_Garlic_at_Hongzhuangyuan,_Shangdi_(20220110173643).jpg",
+  "out": "img/inl/labazhou-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
