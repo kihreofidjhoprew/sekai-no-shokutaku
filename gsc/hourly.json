@@ -2,82 +2,88 @@
  "site": "https://tabisurukitchen.com/",
  "hours": [
   {
-   "hour": "2026-12-29T00:00:00-08:00",
-   "clicks": 1,
-   "impressions": 84,
-   "position": 9.2619
+   "hour": "2026-12-30T00:00:00-08:00",
+   "clicks": 11,
+   "impressions": 281,
+   "position": 3.4306
   },
   {
-   "hour": "2026-12-29T01:00:00-08:00",
-   "clicks": 3,
-   "impressions": 94,
-   "position": 4.6277
+   "hour": "2026-12-30T01:00:00-08:00",
+   "clicks": 12,
+   "impressions": 333,
+   "position": 3.8348
   },
   {
-   "hour": "2026-12-29T02:00:00-08:00",
-   "clicks": 4,
-   "impressions": 112,
-   "position": 7.3929
+   "hour": "2026-12-30T02:00:00-08:00",
+   "clicks": 15,
+   "impressions": 332,
+   "position": 3.2861
   },
   {
-   "hour": "2026-12-29T03:00:00-08:00",
-   "clicks": 3,
-   "impressions": 97,
-   "position": 5.6701
+   "hour": "2026-12-30T03:00:00-08:00",
+   "clicks": 19,
+   "impressions": 345,
+   "position": 3.8406
   },
   {
-   "hour": "2026-12-29T04:00:00-08:00",
-   "clicks": 0,
-   "impressions": 111,
-   "position": 8.5045
+   "hour": "2026-12-30T04:00:00-08:00",
+   "clicks": 10,
+   "impressions": 276,
+   "position": 3.1775
   },
   {
-   "hour": "2026-12-29T05:00:00-08:00",
+   "hour": "2026-12-30T05:00:00-08:00",
+   "clicks": 14,
+   "impressions": 285,
+   "position": 3.4737
+  },
+  {
+   "hour": "2026-12-30T06:00:00-08:00",
+   "clicks": 15,
+   "impressions": 262,
+   "position": 3.6679
+  },
+  {
+   "hour": "2026-12-30T07:00:00-08:00",
+   "clicks": 6,
+   "impressions": 181,
+   "position": 4.1105
+  },
+  {
+   "hour": "2026-12-30T08:00:00-08:00",
+   "clicks": 8,
+   "impressions": 123,
+   "position": 7.2439
+  },
+  {
+   "hour": "2026-12-30T09:00:00-08:00",
    "clicks": 2,
-   "impressions": 88,
-   "position": 6.3523
+   "impressions": 81,
+   "position": 8.037
   },
   {
-   "hour": "2026-12-29T06:00:00-08:00",
+   "hour": "2026-12-30T10:00:00-08:00",
+   "clicks": 6,
+   "impressions": 80,
+   "position": 4.65
+  },
+  {
+   "hour": "2026-12-30T11:00:00-08:00",
    "clicks": 2,
-   "impressions": 73,
-   "position": 4.3151
+   "impressions": 54,
+   "position": 4.0741
   },
   {
-   "hour": "2026-12-29T07:00:00-08:00",
-   "clicks": 1,
-   "impressions": 52,
-   "position": 7.8269
-  },
-  {
-   "hour": "2026-12-29T08:00:00-08:00",
+   "hour": "2026-12-30T12:00:00-08:00",
    "clicks": 2,
-   "impressions": 53,
-   "position": 8.4528
+   "impressions": 28,
+   "position": 4.5714
   },
   {
-   "hour": "2026-12-29T09:00:00-08:00",
-   "clicks": 1,
-   "impressions": 38,
-   "position": 7
-  },
-  {
-   "hour": "2026-12-29T10:00:00-08:00",
+   "hour": "2026-12-30T13:00:00-08:00",
    "clicks": 0,
-   "impressions": 14,
-   "position": 9.5714
-  },
-  {
-   "hour": "2026-12-29T11:00:00-08:00",
-   "clicks": 0,
-   "impressions": 15,
-   "position": 17.2
-  },
-  {
-   "hour": "2026-12-29T12:00:00-08:00",
-   "clicks": 0,
-   "impressions": 5,
-   "position": 30.6
+   "impressions": 1,
+   "position": 1
   }
  ]
 }
