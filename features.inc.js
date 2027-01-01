@@ -14,6 +14,12 @@ const BIG=[
   p:'日本のおせち、韓国のトックク、中国の水餃子、オランダのオリボーレン、ギリシャの硬貨入りケーキ。1月1日の新年と旧正月、春分の新年に食べる料理を紹介します。',
   pics:['osechi','tteokguk','jiaozi','oliebollen'],col:'#2b3a55'}
 ];
+// 特集記事(articles/)も、特集と同じ大きなカードで並べる。すでに上にあるものは出さない。新しい順で、既存の特集の後ろに続ける
+{const have=new Set(BIG.map(b=>b.h));
+ const ai=a=>{const out=[];const cov=String(a.cover||'').split('/').pop();for(const m of String(a.body||'').matchAll(/\/?articles\/img\/([^)\s"']+\.(?:jpe?g|webp))/gi)){const f=decodeURIComponent(m[1]);if(f===cov||out.includes(f))continue;out.push(f);if(out.length>=4)break}
+   const src=out.map(f=>'art-'+f.replace(/\//g,'-'));for(const id of a.dishes||[]){if(src.length>=4)break;src.push(`img/${id}.jpg`)}return src};
+ for(const a of ART){if(have.has(a.file))continue;const pics=ai(a);if(pics.length<4&&a.coverSrc)while(pics.length<4)pics.push(a.coverSrc);
+  BIG.push({h:a.file,bgimg:a.coverSrc||'',kick:'特集記事',t:a.title,go:'記事を読む',p:String(a.desc||'').replace(/\s*\n\s*/g,''),picsrc:pics.slice(0,4),col:'#3a2a1e'})}}
 const SMALL=[
  ['glossary.html','biryani','食材・スパイス辞典',`${GLN}語`,'レシピに出てくる見慣れない食材やスパイスを、写真つきで解説しています。'],
  ['index.html#pick','pho','人気ランキング','','よく読まれている料理を順位で紹介します。'],
@@ -63,7 +69,6 @@ ${jsonld(ld)}
 <p class="crumb" style="font-size:13px;margin:14px 0"><a href="index.html">${SITE}</a> › 特集</p>
 <div class="fth"><h1>特集</h1><p>季節の行事やテーマごとに、世界の料理をまとめています。</p></div>
 ${BIG.map(b=>`<a class="ftb" href="${b.h}"><div class="tx" style="background-image:linear-gradient(90deg,rgba(18,12,8,.82),rgba(18,12,8,.6)),url(${b.bgimg||`img/hist/${b.bg}.jpg`});background-color:${b.col}"><span class="kick">${b.kick}</span><h2>${b.t}</h2><p>${b.p}</p><span class="go">${b.go||b.n+'を見る'} →</span></div><div class="pics">${b.picsrc?b.picsrc.map(u=>`<img src="${u}" alt="" width="300" height="300" loading="lazy">`).join(''):pic(b.pics)}</div></a>`).join('\n')}
-${ART.length?`<section class="fs2"><h2>特集記事</h2><div class="fta">${ART.map(a=>`<a class="ftac" href="${a.file}">${a.coverSrc?`<img src="${a.coverSrc}" alt="" loading="lazy">`:'<i></i>'}<span>${a.date?`<time>${a.date.replace(/-/g,'.')}</time>`:''}<b>${esc(a.title)}</b>${a.desc?`<small>${esc(a.desc)}</small>`:''}</span></a>`).join('')}</div></section>`:''}
 <section class="fs2"><h2>テーマから探す</h2><div class="ftg">${SMALL.map(s=>`<a class="ftc" href="${s[0]}"><img src="img/${s[1]}.jpg" alt="" width="84" height="84" loading="lazy"><div><b>${s[2]}${s[3]?`<small>${s[3]}</small>`:''}</b><span>${s[4]}</span></div></a>`).join('')}</div></section>
 </main>
 <footer><div class="wrap"><a href="index.html">${SITE}</a> | <a href="features.html">特集</a> | <a href="christmas.html">クリスマス特集</a> | <a href="newyear.html">世界の正月料理</a> | <a href="credits.html">画像の著作権表示</a></div></footer>
