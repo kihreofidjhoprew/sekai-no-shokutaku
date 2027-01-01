@@ -1,42 +1,126 @@
 [
  {
-  "f": "Suki_kombu_-_Japan_-_may_24_2020.jpeg",
-  "out": "img/kubuirichi.jpg",
+  "f": "Houtou.jpg",
+  "out": "img/houtou.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Kitamaebune_by_Iida_Yonezo_1.jpg",
-  "out": "img/hist/kubuirichi.jpg",
+  "f": "Fujiyoshida_-_Fujiyoshida6774.jpg",
+  "out": "img/hist/houtou.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "A_set_of_typical_Okinawa_dishes_(46833682).jpg",
-  "out": "img/inl/kubuirichi-1.jpg",
+  "f": "Hōtō_udon_(2),_20161225.jpg",
+  "out": "img/inl/houtou-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Fushiki_Kitamaebune_Museum_ac_(1).jpg",
-  "out": "img/inl/kubuirichi-2.jpg",
+  "f": "Takeda_Shingen_Edo_period.jpg",
+  "out": "img/inl/houtou-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Kuroshima_Kitamaebune_Museum_ac.jpg",
-  "out": "img/inl/kubuirichi-3.jpg",
+  "f": "Hōtō_noodles.jpg",
+  "out": "img/inl/houtou-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Dried_kombu_in_a_supermarket.jpg",
-  "out": "img/inl/kubuirichi-4.jpg",
+  "f": "Azuki_Houtou_Udon.jpg",
+  "out": "img/inl/houtou-4.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Traditionnal_nabe_dish_from_the_region_of_Akita_in_Japan.jpg",
+  "out": "img/kiritanpo.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Odate_Shinmeisha_Festival_01.jpg",
+  "out": "img/hist/kiritanpo.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Grilling_kiritanpo.jpg",
+  "out": "img/inl/kiritanpo-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "きりたんぽPC303413.jpg",
+  "out": "img/inl/kiritanpo-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Hinai-dori_(Hinai_chicken)_photographed_in_Odate_City_20210505a.jpg",
+  "out": "img/inl/kiritanpo-3.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Akita_Dog_Visitor_Center_20200613.jpg",
+  "out": "img/inl/kiritanpo-4.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Imoni_Sendai_Miyagi_Style.jpg",
+  "out": "img/imoni.jpg",
+  "mode": "square",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Tozawa_Mogami_Gorge_Of_Mogami_River_1.JPG",
+  "out": "img/hist/imoni.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Imoni-kai.JPG",
+  "out": "img/inl/imoni-1.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Mogami_River_Basho_Line_disembarkation_point.jpg",
+  "out": "img/inl/imoni-2.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "2015年_日本一の芋煮会.jpg",
+  "out": "img/inl/imoni-3.jpg",
+  "mode": "wide",
+  "fx": 0.5,
+  "fy": 0.5
+ },
+ {
+  "f": "Yamagataimoni.JPG",
+  "out": "img/inl/imoni-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
