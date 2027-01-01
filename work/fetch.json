@@ -1,110 +1,38 @@
 [
  {
-  "out": "img/kingcake.jpg",
-  "f": "King_Cake_with_Baby_-_Mid-City_New_Orleans_February_2021.jpg",
-  "lic": "CC BY 2.0",
-  "art": "Bart Everson"
+  "out": "img/kubuirichi.jpg",
+  "f": "Suki_kombu_-_Japan_-_may_24_2020.jpeg",
+  "lic": "CC BY 4.0",
+  "art": "Nesnad"
  },
  {
-  "out": "img/hist/kingcake.jpg",
-  "f": "Cars_in_Mardi_Gras_parade,_New_Orleans,_1986.jpg",
+  "out": "img/hist/kubuirichi.jpg",
+  "f": "Kitamaebune_by_Iida_Yonezo_1.jpg",
   "lic": "Public domain",
-  "art": "Sydney Byrd, for US National Park Service"
+  "art": "Iida Yonezō 井田米蔵 (1887∼1968) (photographer)"
  },
  {
-  "out": "img/inl/kingcake-1.jpg",
-  "f": "Goat_cheese_and_apple_king_cake,_New_Orleans_2021_-_Slice.jpg",
+  "out": "img/inl/kubuirichi-1.jpg",
+  "f": "A_set_of_typical_Okinawa_dishes_(46833682).jpg",
+  "lic": "CC BY-SA 2.0",
+  "art": "pelican from Tokyo, Japan"
+ },
+ {
+  "out": "img/inl/kubuirichi-2.jpg",
+  "f": "Fushiki_Kitamaebune_Museum_ac_(1).jpg",
   "lic": "CC BY-SA 4.0",
-  "art": "Infrogmation of New Orleans"
+  "art": "Asturio Cantabrio"
  },
  {
-  "out": "img/inl/kingcake-2.jpg",
-  "f": "King_cake_with_figurine.jpg",
-  "lic": "CC BY 2.0",
-  "art": "John W. Schulze"
- },
- {
-  "out": "img/inl/kingcake-3.jpg",
-  "f": "Crows_in_Council_-Twelfth_Night_Revelers_1873_Carnival_float_design_by_Charles_Briton.png",
-  "lic": "Public domain",
-  "art": "Charles Briton (d. 1884)"
- },
- {
-  "out": "img/inl/kingcake-4.jpg",
-  "f": "Maskers_Making_Merry_-_Street_costumers,_New_Orleans_Mardi_Gras,_1906.png",
-  "lic": "Public domain",
-  "art": "Not credited."
- },
- {
-  "out": "img/sakkaraipongal.jpg",
-  "f": "Sakkarai_pongal_in_banana_leaf.jpg",
+  "out": "img/inl/kubuirichi-3.jpg",
+  "f": "Kuroshima_Kitamaebune_Museum_ac.jpg",
   "lic": "CC BY-SA 4.0",
-  "art": "Shafana jasmine"
+  "art": "Asturio Cantabrio"
  },
  {
-  "out": "img/hist/sakkaraipongal.jpg",
-  "f": "2015_Tai_Pongal_festival_week,_a_woman_cooking_Pongal_dish.jpg",
-  "lic": "CC BY 2.0",
-  "art": "Nithi Anand"
- },
- {
-  "out": "img/inl/sakkaraipongal-1.jpg",
-  "f": "Sakkarai_pongal_in_a_pot.jpg",
+  "out": "img/inl/kubuirichi-4.jpg",
+  "f": "Dried_kombu_in_a_supermarket.jpg",
   "lic": "CC BY-SA 4.0",
-  "art": "Shafana jasmine"
- },
- {
-  "out": "img/inl/sakkaraipongal-2.jpg",
-  "f": "Pongal_fest.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Saral Shots"
- },
- {
-  "out": "img/inl/sakkaraipongal-3.jpg",
-  "f": "Kolam_Pongal_ThiruViKa_Uthandi_Jan23_A7C_04890.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would much appreciate if you send me an email tagooty@yahoo.com or write on my talk page, for my information. Please contact me before commercial use. Please do not upload an edited image here without consulting me. I would like to make corrections only at my own source to ensure that the changes improve the image and are preserved.Otherwise you may upload an edited image with a new name. Please use one of the templates derivative or extract."
- },
- {
-  "out": "img/inl/sakkaraipongal-4.jpg",
-  "f": "Ven_pongal_with_sambar_and_chutney.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Shafana jasmine"
- },
- {
-  "out": "img/labazhou.jpg",
-  "f": "Laba_Congee._After.jpg",
-  "lic": "CC BY 2.0",
-  "art": "bfishadow from Beijing, China"
- },
- {
-  "out": "img/hist/labazhou.jpg",
-  "f": "Peking_Jonghe_Tempel_-20071022-RM-093428.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Ermell"
- },
- {
-  "out": "img/inl/labazhou-1.jpg",
-  "f": "Laba_Congee._Before.jpg",
-  "lic": "CC BY 2.0",
-  "art": "bfishadow from Beijing, China"
- },
- {
-  "out": "img/inl/labazhou-2.jpg",
-  "f": "Yonghe_temple_僧人.jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "Sandykkzk"
- },
- {
-  "out": "img/inl/labazhou-3.jpg",
-  "f": "Yonghui_laba_congee_(1).jpg",
-  "lic": "CC0",
-  "art": "Fumikas Sagisavas"
- },
- {
-  "out": "img/inl/labazhou-4.jpg",
-  "f": "Laba_Garlic_at_Hongzhuangyuan,_Shangdi_(20220110173643).jpg",
-  "lic": "CC BY-SA 4.0",
-  "art": "N509FZ"
+  "art": "Froggieboy"
  }
 ]
