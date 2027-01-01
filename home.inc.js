@@ -18,7 +18,7 @@ const row=(d,i,x)=>`<li><a href="dishes/${d.id}.html" data-id="${d.id}"><span cl
 const hot=[...D].sort((a,b)=>b.s-a.s||D.indexOf(a)-D.indexOf(b)).slice(0,5);
 {const _rh=document.getElementById('rkHot');if(_rh)_rh.innerHTML=hot.map((d,i)=>row(d,i,d=>`<span class="chili">${spice(d.s)}${tox(d)}</span>`)).join('')};
 const q=D.filter(d=>d.tm==='約30分').slice(0,5);
-document.getElementById('rkQuick').innerHTML=q.map((d,i)=>row(d,i,d=>d.tm)).join('');
+document.getElementById('rkQuick').innerHTML=q.map((d,i)=>row(d,i,d=>d.tm).replace(/<span class="no">\d+<\/span>/,'')).join('');
 document.getElementById('nw').innerHTML=[...D].sort((x,y)=>(y.no||0)-(x.no||0)).slice(0,6).map(d=>`<a class="nc" href="dishes/${d.id}.html" data-id="${d.id}">${img(d,240)}<span><span class="rg2">${REG[d.r][0]}・${d.c}</span><b>${d.n}</b><small>${d.k||d.d}</small></span></a>`).join('');
 document.querySelector('main').addEventListener('click',e=>{
   const g=e.target.closest('.gt');if(g){SEL={t:'g',v:g.dataset.g};query='';qi.value='';renderTabs();render();toList();return}

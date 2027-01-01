@@ -456,7 +456,7 @@ fs.writeFileSync(path.join(OUT,'list.html'),L);
 fs.writeFileSync(path.join(OUT,'index.html'),s);
 
 if(BASE){
-  const urls=['','list.html','features.html','ranking.html','christmas.html','slavery.html','newyear.html','glossary.html','credits.html',...ART.map(a=>a.file),...D.map(d=>`dishes/${d.id}.html`)];
+  const urls=['','list.html','features.html','ranking.html','quick.html','christmas.html','slavery.html','newyear.html','glossary.html','credits.html',...ART.map(a=>a.file),...D.map(d=>`dishes/${d.id}.html`)];
   fs.writeFileSync(path.join(OUT,'sitemap.xml'),`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u=>{const dd=D.find(x=>u==='dishes/'+x.id+'.html');const lm=dd?([dd.ad,dd.up].filter(Boolean).sort().pop()||new Date().toISOString().slice(0,10)):new Date().toISOString().slice(0,10);return`<url><loc>${abs(u)}</loc><lastmod>${lm}</lastmod></url>`}).join('\n')}\n</urlset>\n`);
   fs.writeFileSync(path.join(OUT,'robots.txt'),`User-agent: *\nAllow: /\nDisallow: /count.php\nDisallow: /rank.php\nSitemap: ${abs('sitemap.xml')}\n`);
 }
