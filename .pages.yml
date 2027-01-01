@@ -41,10 +41,12 @@ content:
           values:
             - { value: osechi, label: "おせち料理(祝い肴三種)(日本)" }
             - { value: zoni, label: "お雑煮(日本)" }
+            - { value: kiritanpo, label: "きりたんぽ鍋(日本(秋田))" }
             - { value: kujirajiru, label: "くじら汁(道南)(日本(北海道・道南))" }
             - { value: ebizoni, label: "さつまえび雑煮(日本(鹿児島))" }
             - { value: zenzai, label: "ぜんざい(日本)" }
             - { value: tessa, label: "てっさ(ふぐ刺し)(日本(山口・大阪))" }
+            - { value: houtou, label: "ほうとう(日本(山梨))" }
             - { value: irishstew, label: "アイリッシュシチュー(アイルランド)" }
             - { value: ackee, label: "アキーとソルトフィッシュ(ジャマイカ)" }
             - { value: aguachile, label: "アグアチレ(メキシコ(シナロア))" }
@@ -395,6 +397,7 @@ content:
             - { value: chikuzenni, label: "筑前煮(がめ煮)(日本(福岡))" }
             - { value: namasu, label: "紅白なます(日本)" }
             - { value: labazhou, label: "臘八粥(ラーパージョウ)(中国)" }
+            - { value: imoni, label: "芋煮(日本(山形・宮城))" }
             - { value: luroufan, label: "魯肉飯(ルーローファン)(台湾)" }
             - { value: morilles, label: "鶏のヴァン・ジョーヌとモリーユ茸煮(フランス(ジュラ))" }
             - { value: mapotofu, label: "麻婆豆腐(四川式)(中国(四川))" }
