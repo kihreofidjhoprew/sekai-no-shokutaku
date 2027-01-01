@@ -104,6 +104,7 @@ content:
             - { value: curanto, label: "クラント(チリ(チロエ島))" }
             - { value: xmaspudding, label: "クリスマス・プディング(イギリス)" }
             - { value: qurutob, label: "クルトブ(タジキスタン)" }
+            - { value: kubuirichi, label: "クーブイリチー(日本(沖縄))" }
             - { value: goulash, label: "グヤーシュ(ハンガリー)" }
             - { value: griot, label: "グリオ(ハイチ)" }
             - { value: quesadilla, label: "ケサディーヤ(メキシコ)" }
