@@ -1,126 +1,42 @@
 [
  {
-  "f": "King_Cake_with_Baby_-_Mid-City_New_Orleans_February_2021.jpg",
-  "out": "img/kingcake.jpg",
+  "f": "Suki_kombu_-_Japan_-_may_24_2020.jpeg",
+  "out": "img/kubuirichi.jpg",
   "mode": "square",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Cars_in_Mardi_Gras_parade,_New_Orleans,_1986.jpg",
-  "out": "img/hist/kingcake.jpg",
+  "f": "Kitamaebune_by_Iida_Yonezo_1.jpg",
+  "out": "img/hist/kubuirichi.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Goat_cheese_and_apple_king_cake,_New_Orleans_2021_-_Slice.jpg",
-  "out": "img/inl/kingcake-1.jpg",
+  "f": "A_set_of_typical_Okinawa_dishes_(46833682).jpg",
+  "out": "img/inl/kubuirichi-1.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "King_cake_with_figurine.jpg",
-  "out": "img/inl/kingcake-2.jpg",
+  "f": "Fushiki_Kitamaebune_Museum_ac_(1).jpg",
+  "out": "img/inl/kubuirichi-2.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Crows_in_Council_-Twelfth_Night_Revelers_1873_Carnival_float_design_by_Charles_Briton.png",
-  "out": "img/inl/kingcake-3.jpg",
+  "f": "Kuroshima_Kitamaebune_Museum_ac.jpg",
+  "out": "img/inl/kubuirichi-3.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
  },
  {
-  "f": "Maskers_Making_Merry_-_Street_costumers,_New_Orleans_Mardi_Gras,_1906.png",
-  "out": "img/inl/kingcake-4.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Sakkarai_pongal_in_banana_leaf.jpg",
-  "out": "img/sakkaraipongal.jpg",
-  "mode": "square",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "2015_Tai_Pongal_festival_week,_a_woman_cooking_Pongal_dish.jpg",
-  "out": "img/hist/sakkaraipongal.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Sakkarai_pongal_in_a_pot.jpg",
-  "out": "img/inl/sakkaraipongal-1.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Pongal_fest.jpg",
-  "out": "img/inl/sakkaraipongal-2.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Kolam_Pongal_ThiruViKa_Uthandi_Jan23_A7C_04890.jpg",
-  "out": "img/inl/sakkaraipongal-3.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Ven_pongal_with_sambar_and_chutney.jpg",
-  "out": "img/inl/sakkaraipongal-4.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Laba_Congee._After.jpg",
-  "out": "img/labazhou.jpg",
-  "mode": "square",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Peking_Jonghe_Tempel_-20071022-RM-093428.jpg",
-  "out": "img/hist/labazhou.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Laba_Congee._Before.jpg",
-  "out": "img/inl/labazhou-1.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Yonghe_temple_僧人.jpg",
-  "out": "img/inl/labazhou-2.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Yonghui_laba_congee_(1).jpg",
-  "out": "img/inl/labazhou-3.jpg",
-  "mode": "wide",
-  "fx": 0.5,
-  "fy": 0.5
- },
- {
-  "f": "Laba_Garlic_at_Hongzhuangyuan,_Shangdi_(20220110173643).jpg",
-  "out": "img/inl/labazhou-4.jpg",
+  "f": "Dried_kombu_in_a_supermarket.jpg",
+  "out": "img/inl/kubuirichi-4.jpg",
   "mode": "wide",
   "fx": 0.5,
   "fy": 0.5
