@@ -88,10 +88,10 @@ let jsv=null,jpOn=false,jsel=null;
 const jdish=()=>(CT.jp?CT.jp.ds:[]);
 const jcount=()=>{const m={};for(const d of jdish())for(const p of (PF[d.id]||[]))(m[p]=m[p]||[]).push(d);return m};
 const jlist=(f)=>{const ds=jdish(),m=jcount();const sel=f==null?ds:f==='all'?ds.filter(d=>!(PF[d.id]||[]).length):(m[f]||[]);
-  const chips=`<div class="jchips"><button type="button" data-f="" aria-pressed="${f==null}">すべて ${ds.length}</button>${Object.keys(m).sort().map(k=>`<button type="button" data-f="${k}" aria-pressed="${f===k}">${PN[+k-1]} ${m[k].length}</button>`).join('')}${ds.some(d=>!(PF[d.id]||[]).length)?`<button type="button" data-f="all" aria-pressed="${f==='all'}">全国 ${ds.filter(d=>!(PF[d.id]||[]).length).length}</button>`:''}</div>`;
+  const chips=`<div class="jchips"><button type="button" data-f="" aria-pressed="${f==null}">すべて</button>${Object.keys(m).sort().map(k=>`<button type="button" data-f="${k}" aria-pressed="${f===k}">${PN[+k-1]}</button>`).join('')}${ds.some(d=>!(PF[d.id]||[]).length)?`<button type="button" data-f="all" aria-pressed="${f==='all'}">全国</button>`:''}</div>`;
   const ttl=f==null?'日本の料理':f==='all'?'全国で食べられる料理':`${pname(f)}の料理`;
   wlist.hidden=false;
-  wlist.innerHTML=`<div class="wlh"><b>${ttl}</b><small>${sel.length}皿</small></div>${chips}<div class="wls">${sel.length?sel.map(d=>`<a class="wpi" href="dishes/${d.id}.html"><img src="img/${d.id}.jpg" alt="" loading="lazy" width="112" height="112"><span><b>${d.n}</b><small>${d.k||d.d}</small><em><span class="chili">${spice(d.s)}</span>${d.tm}</em></span></a>`).join(''):`<p class="jnone">${pname(f)}の料理はまだありません。</p>`}</div>`;
+  wlist.innerHTML=`<div class="wlh"><b>${ttl}</b></div>${chips}<div class="wls">${sel.length?sel.map(d=>`<a class="wpi" href="dishes/${d.id}.html"><img src="img/${d.id}.jpg" alt="" loading="lazy" width="112" height="112"><span><b>${d.n}</b><small>${d.k||d.d}</small><em><span class="chili">${spice(d.s)}</span>${d.tm}</em></span></a>`).join(''):`<p class="jnone">${pname(f)}の料理はまだありません。</p>`}</div>`;
   wlist.querySelector('.jchips').onclick=e=>{const b=e.target.closest('button');if(!b)return;jpick(b.dataset.f||null)};
   wlist.querySelector('.wls').scrollTop=0};
 const jpick=f=>{jsel=f;if(jsv)jsv.querySelectorAll('.pf').forEach(e=>e.classList.toggle('sel',e.dataset.p===f));jlist(f)};
@@ -99,14 +99,14 @@ const jbuild=()=>{const m=jcount();
   jsv=mk('svg',{class:'jsv',viewBox:`0 0 ${JM.w} ${JM.h}`,role:'img','aria-label':'都道府県ごとの日本地図'});
   const b=JM.box;jsv.append(mk('rect',{x:b[0],y:b[1],width:b[2],height:b[3],class:'jbox',rx:6}));
   const gp=mk('g',{}),gn=mk('g',{});jsv.append(gp,gn);
-  for(const p of JM.p){const n=(m[p.id]||[]).length;const e=mk('path',{d:p.d,class:'pf'+(n?' on':''),tabindex:n?'0':'-1',role:'button','aria-label':`${pname(p.id)}${n?` ${n}皿`:''}`});e.dataset.p=p.id;
-    const t=mk('title',{});t.textContent=pname(p.id)+(n?`(${n}皿)`:'');e.append(t);gp.append(e);
-    if(n){const c=mk('circle',{cx:p.c[0],cy:p.c[1],r:9,class:'jn'});const tx=mk('text',{x:p.c[0],y:p.c[1]+3.6,class:'jnt'});tx.textContent=n;gn.append(c,tx)}}
+  for(const p of JM.p){const n=(m[p.id]||[]).length;const e=mk('path',n?{d:p.d,class:'pf on',tabindex:'0',role:'button','aria-label':`${pname(p.id)}の料理`}:{d:p.d,class:'pf'});e.dataset.p=p.id;
+    const t=mk('title',{});t.textContent=pname(p.id);e.append(t);gp.append(e);
+  }
   const bk=document.createElement('button');bk.type='button';bk.className='jback';bk.textContent='← 世界地図に戻る';bk.onclick=()=>{empty();wz.querySelector('[data-z=all]').click()};
   const cr=document.createElement('small');cr.className='jcr';cr.textContent='地図：国土地理院「地球地図日本」を加工して作成';
   wmap.append(jsv,bk,cr);
-  jsv.addEventListener('click',e=>{const t=e.target.closest('.pf');if(!t)return;jpick(t.dataset.p===jsel?null:t.dataset.p)});
-  jsv.addEventListener('keydown',e=>{const t=e.target.closest&&e.target.closest('.pf');if(t&&(e.key==='Enter'||e.key===' ')){e.preventDefault();jpick(t.dataset.p)}})};
+  jsv.addEventListener('click',e=>{const t=e.target.closest('.pf.on');if(!t)return;jpick(t.dataset.p===jsel?null:t.dataset.p)});
+  jsv.addEventListener('keydown',e=>{const t=e.target.closest&&e.target.closest('.pf.on');if(t&&(e.key==='Enter'||e.key===' ')){e.preventDefault();jpick(t.dataset.p)}})};
 const jpShow=()=>{if(!jsv)jbuild();jpOn=true;wmap.classList.add('jp');jpick(null)};
 const jpHide=()=>{if(!jpOn)return;jpOn=false;wmap.classList.remove('jp')};
 

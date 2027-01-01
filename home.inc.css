@@ -151,8 +151,9 @@ header.band.hero{padding-top:10px}
 .wmap.jp .jback{display:block;position:absolute;left:14px;bottom:14px;z-index:3;min-height:40px;padding:0 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit;font-weight:700;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.12)}
 .wmap.jp .jback:hover{border-color:var(--red);color:var(--red)}
 .jsv .pf{fill:light-dark(#ddd3c8,#3b312b);stroke:light-dark(#fff,#14202a);stroke-width:.8;vector-effect:non-scaling-stroke}
-.jsv .pf.on{fill:#e4572e;fill-opacity:.55;cursor:pointer}.jsv .pf.on:hover,.jsv .pf.on:focus-visible{fill-opacity:.8;outline:none}
-.jsv .pf.sel{fill-opacity:1;stroke:var(--ink);stroke-width:2}
+.jsv{-webkit-tap-highlight-color:transparent}.jsv .pf{outline:none;transition:fill .2s,fill-opacity .2s}
+.jsv .pf.on{fill:#e4572e;fill-opacity:.55;cursor:pointer}.jsv .pf.on:hover{fill-opacity:.75}.jsv .pf.on:focus-visible{fill-opacity:.75;stroke:#fff;stroke-width:2}
+.jsv .pf.on.sel{fill:#c2401c;fill-opacity:1;stroke:#fff;stroke-width:1.2;filter:drop-shadow(0 1px 2px rgba(80,30,10,.35))}
 .jsv .jbox{fill:none;stroke:light-dark(#b9ad9f,#5a4c42);stroke-dasharray:4 3}
 .jsv .jn{fill:#fff;stroke:#e4572e;stroke-width:2;pointer-events:none}
 .jsv .jnt{font-size:11px;font-weight:800;text-anchor:middle;fill:#c2401c;pointer-events:none}
