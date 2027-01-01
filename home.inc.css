@@ -142,3 +142,24 @@ header.band.hero{padding-top:10px}
 .tm-t{display:block}.tm-t span{display:block;font-weight:400;font-size:12px;color:var(--mute)}
 .hc p,.nc small,.card p{-webkit-line-clamp:3}
 @media(max-width:900px){.tl{grid-template-columns:1fr}.tl-main{grid-template-columns:1fr}.tl-img{min-height:0;aspect-ratio:16/10}}
+
+/* 日本の都道府県地図 */
+.wmap .jsv,.wmap .jback,.wmap .jcr{display:none}
+.wmap.jp .jcr{display:block;position:absolute;right:10px;bottom:6px;font-size:10px;color:var(--mute);z-index:2}
+.wmap.jp>svg:not(.jsv),.wmap.jp .wctl{display:none}
+.wmap.jp .jsv{display:block;width:100%;height:auto;aspect-ratio:2/1}
+.wmap.jp .jback{display:block;position:absolute;left:14px;bottom:14px;z-index:3;min-height:40px;padding:0 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit;font-weight:700;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.wmap.jp .jback:hover{border-color:var(--red);color:var(--red)}
+.jsv .pf{fill:light-dark(#ddd3c8,#3b312b);stroke:light-dark(#fff,#14202a);stroke-width:.8;vector-effect:non-scaling-stroke}
+.jsv .pf.on{fill:#e4572e;fill-opacity:.55;cursor:pointer}.jsv .pf.on:hover,.jsv .pf.on:focus-visible{fill-opacity:.8;outline:none}
+.jsv .pf.sel{fill-opacity:1;stroke:var(--ink);stroke-width:2}
+.jsv .jbox{fill:none;stroke:light-dark(#b9ad9f,#5a4c42);stroke-dasharray:4 3}
+.jsv .jn{fill:#fff;stroke:#e4572e;stroke-width:2;pointer-events:none}
+.jsv .jnt{font-size:11px;font-weight:800;text-anchor:middle;fill:#c2401c;pointer-events:none}
+.jchips{display:flex;flex-wrap:wrap;gap:6px;padding:0 10px 8px}
+.jchips button{min-height:34px;padding:0 10px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);font:inherit;font-size:13px;cursor:pointer}
+.jchips button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.jnone{color:var(--mute);font-size:14px;padding:8px}
+@media(min-width:901px){.wmap.jp .jsv{padding-right:330px;box-sizing:border-box}.jchips{padding:0 4px 8px}}
+@media(max-width:900px){.wmap.jp .jsv{aspect-ratio:auto}.wmap.jp .jback{left:auto;right:10px;top:10px;bottom:auto;min-height:36px;font-size:13px}}
+@media(min-width:901px){.wmap.jp .jcr{right:auto;left:250px;bottom:10px}}
