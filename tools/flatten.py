@@ -107,3 +107,44 @@ for name in os.listdir(dst):
                 f.write(t)
 
 print(f"{len(os.listdir(dst))} files -> {dst}")
+
+# すべてのページの一番下のメニュー(フッター)を同じものにそろえる
+FOOT = """<footer class="sf"><style>
+footer.sf{background:#2a211b;color:#e9dfd3;padding:40px 0 28px;margin-top:48px;font-size:15px;line-height:1.7}
+footer.sf .wrap{display:block!important;max-width:1140px;margin:0 auto;padding:0 20px;box-sizing:border-box}
+footer.sf a{color:#f3ebe1;text-decoration:none}
+footer.sf a:hover{color:#fff;text-decoration:underline}
+.sf-top{display:grid;grid-template-columns:1.3fr repeat(3,1fr);gap:28px}
+.sf-brand .sf-logo{font-family:"Dela Gothic One",sans-serif;font-size:22px;color:#fff;display:inline-block;margin-bottom:8px}
+.sf-brand p{margin:0;color:#c9bcad;font-size:14px}
+.sf-col{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:0!important;flex-wrap:nowrap!important}
+.sf-col b{display:block;color:#fff;font-size:14px;letter-spacing:.06em;margin-bottom:6px;padding-bottom:6px;border-bottom:1px solid rgba(255,255,255,.15)}
+.sf-col a{display:flex!important;align-items:center;min-height:40px;padding:0!important;margin:0!important;font-size:15px}
+.sf-bottom{margin-top:28px;padding-top:16px;border-top:1px solid rgba(255,255,255,.15);display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between;color:#b3a594;font-size:13px}
+.sf-bottom a{color:#d8ccbe}
+footer.sf .slcr{color:#b3a594;font-size:12px;margin:14px 0 0}
+@media(max-width:900px){.sf-top{grid-template-columns:1fr 1fr}.sf-brand{grid-column:1/-1}}
+@media(max-width:520px){footer.sf{padding:32px 0 24px}.sf-top{gap:22px 16px}.sf-col a{min-height:44px}}
+</style><div class="wrap">
+<div class="sf-top">
+<div class="sf-brand"><a class="sf-logo" href="index.html">旅するキッチン</a><p>知らない国の料理は、その土地への一番近い入口です。世界の料理を、本格レシピと歴史の小話で紹介しています。</p></div>
+<nav class="sf-col" aria-label="料理を探す"><b>料理を探す</b><a href="list.html">料理一覧</a><a href="ranking.html">人気ランキング</a><a href="quick.html">30分で作れる料理</a><a href="glossary.html">食材・スパイス辞典</a></nav>
+<nav class="sf-col" aria-label="特集"><b>特集</b><a href="features.html">特集一覧</a><a href="newyear.html">世界の正月料理</a><a href="christmas.html">クリスマス特集</a><a href="slavery.html">世界の奴隷ごはん</a></nav>
+<nav class="sf-col" aria-label="このサイトについて"><b>このサイトについて</b><a href="about.html">運営者情報</a><a href="contact.html">お問い合わせ</a><a href="privacy.html">プライバシーポリシー</a><a href="disclaimer.html">免責事項</a><a href="credits.html">画像の著作権表示</a></nav>
+</div>
+__SLCR__<div class="sf-bottom"><span>© 旅するキッチン</span><a href="#top" onclick="scrollTo({top:0,behavior:'smooth'});return false">ページの先頭へ ↑</a></div>
+</div></footer>"""
+FRX = re.compile(r"<footer\b[^>]*>.*?</footer>", re.S)
+for name in os.listdir(dst):
+    if not name.endswith(".html") or name.startswith("google"):
+        continue
+    fp = os.path.join(dst, name)
+    with open(fp, encoding="utf-8") as f:
+        s = f.read()
+    m = FRX.search(s)
+    if not m:
+        continue
+    sl = re.search(r'<p class="slcr"[^>]*>.*?</p>', m.group(0), re.S)
+    s = s[:m.start()] + FOOT.replace("__SLCR__", sl.group(0) if sl else "") + s[m.end():]
+    with open(fp, "w", encoding="utf-8") as f:
+        f.write(s)

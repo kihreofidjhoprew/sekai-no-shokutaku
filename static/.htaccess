@@ -19,3 +19,6 @@
     Header set Cache-Control "max-age=604800"
   </FilesMatch>
 </IfModule>
+
+# 存在しないページは案内ページを表示する
+ErrorDocument 404 /404.html
