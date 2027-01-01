@@ -62,7 +62,7 @@ page('about.html','運営者情報・このサイトについて',`${SITE}の運
 <dl>
 <dt>サイト名</dt><dd>${SITE}</dd>
 <dt>URL</dt><dd>https://tabisurukitchen.com/</dd>
-<dt>運営者</dt><dd>${SITE} 管理人(個人運営)</dd>
+<dt>運営者</dt><dd>異国飯おじさん(個人運営)</dd>
 <dt>開設</dt><dd>2026年12月</dd>
 <dt>掲載数</dt><dd>${D.length}皿(毎日少しずつ追加しています)</dd>
 <dt>お問い合わせ</dt><dd><a href="contact.html">お問い合わせフォーム</a></dd>
