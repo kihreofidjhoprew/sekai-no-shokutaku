@@ -1,7 +1,7 @@
 {
  "site": "https://tabisurukitchen.com/",
- "from": "2026-12-03",
- "to": "2026-12-30",
+ "from": "2026-12-04",
+ "to": "2026-12-31",
  "days": [
   {
    "date": "2026-12-08",
@@ -159,10 +159,17 @@
   },
   {
    "date": "2026-12-30",
-   "clicks": 122,
-   "impressions": 2662,
-   "ctr": 0.0458,
-   "position": 3.9414
+   "clicks": 350,
+   "impressions": 7806,
+   "ctr": 0.0448,
+   "position": 3.5284
+  },
+  {
+   "date": "2026-12-31",
+   "clicks": 117,
+   "impressions": 3786,
+   "ctr": 0.0309,
+   "position": 4.317
   }
  ]
 }
