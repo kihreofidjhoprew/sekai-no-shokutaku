@@ -1,216 +1,266 @@
 {
- "kubuirichi-0": {
-  "q": "Kubu irichi",
-  "c": []
- },
- "kubuirichi-1": {
-  "q": "Kombu",
+ "kubu3-0": {
+  "q": "Okinawan food",
   "c": [
    {
-    "f": "Kombu.jpg",
-    "w": 700,
-    "h": 639,
-    "lic": "CC BY-SA 3.0",
-    "art": "Alice Wiegand, (Lyzzy)",
-    "desc": "en:Kombu, a kelp used in japanese cuisine"
+    "f": "Okinawan_cuisine_set.jpg",
+    "w": 3845,
+    "h": 2305,
+    "lic": "CC BY-SA 4.0",
+    "art": "Yuet Man Lee",
+    "desc": "An Okinawan cuisine set. From left to right, first row then second: mozuku, sakurazuke (pickled raddish), Okinawa spinach, jimami tofu, Okinawa seasoned rice, g"
    },
    {
-    "f": "Kumbu.jpg",
-    "w": 2928,
-    "h": 3904,
-    "lic": "CC BY-SA 2.0",
-    "art": "Dumphasizer",
-    "desc": "Kerala 2014"
+    "f": "Dwuruten,_an_Okinawan_food_that_consists_of_deep-fried_paste_of_field-potato_01.jpg",
+    "w": 1027,
+    "h": 958,
+    "lic": "Public domain",
+    "art": "ウィキ太郎(WikiTaro)",
+    "desc": "Dwuruten, an Okinawan food that consists of deep-fried paste of field-potato. This photo was taken at Okinawa-sakaba SABANI, Suginami City, Tokyo. Public domain"
    },
    {
-    "f": "Kombu_in_Pudukottai_museum.jpg",
-    "w": 798,
-    "h": 600,
-    "lic": "CC BY-SA 3.0",
-    "art": "Thamizhpparithi Maari",
-    "desc": "A Horn instrument in Pudukottai museum"
-   },
-   {
-    "f": "Kombu_Musical_Instrument.jpg",
-    "w": 3082,
-    "h": 2848,
-    "lic": "CC BY-SA 3.0",
-    "art": "Hirumon",
-    "desc": "Kombu is a traditional musical instrument used in kerala"
-   },
-   {
-    "f": "Kombu_(instrument).jpg",
-    "w": 4288,
-    "h": 2848,
+    "f": "Goya_chanpuru_-_Okinawan_food_-_June_14_2015.jpg",
+    "w": 3648,
+    "h": 2432,
     "lic": "CC BY 3.0",
-    "art": "Sauravkrishnan",
-    "desc": "Kombu is a wind instrument (a kind of Natural Horn) usually played along with Panchavadyam, Pandi Melam, Panchari melam etc. This musical instrument is usually "
+    "art": "Nesnad",
+    "desc": "ゴーヤーチャンプルー (goya chanpuru)"
    },
    {
-    "f": "Dried_kombu_in_a_supermarket.jpg",
-    "w": 1500,
-    "h": 1125,
+    "f": "Okinawan_sweet_potato_pancakes_with_coconut_ube_sauce.jpg",
+    "w": 3264,
+    "h": 2448,
+    "lic": "CC BY 2.0",
+    "art": "Adventure Girl Horizons",
+    "desc": "Oahu."
+   },
+   {
+    "f": "Okinawan_chili_peppers_by_titanium22.jpg",
+    "w": 3008,
+    "h": 2000,
+    "lic": "CC BY-SA 2.0",
+    "art": "titanium22",
+    "desc": "沖縄の島唐辛子"
+   },
+   {
+    "f": "沖縄酒場SABANI_Okinawa-sakaba_SABANI_沖縄そば_Okinawa_Soba.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "Public domain",
+    "art": "ウィキ太郎(WikiTaro)",
+    "desc": "Okinawa Soba or Okinawan Noodle, a dish served at Okinawa-sakaba SABANI, Suginami City, Tokyo. Public domainPublic domainfalsefalse I, the copyright holder of t"
+   },
+   {
+    "f": "18th_CES_Airmen_and_3DMEDBN_Sailors_handle_Okinawan_snakes_(8764796).jpg",
+    "w": 3962,
+    "h": 2453,
+    "lic": "Public domain",
+    "art": "U.S. Air Force photo by Airman 1st Class Catherine Daniel",
+    "desc": "U.S. Navy Lt. Riley Tedrow, left, 3d Medical Battalion preventative medicine technician, lowers a Taiwanese Beauty into a box during a subject matter expert exc"
+   },
+   {
+    "f": "18th_CES_Airmen_and_3DMEDBN_Sailors_handle_Okinawan_snakes_(8764795).jpg",
+    "w": 6012,
+    "h": 4011,
+    "lic": "Public domain",
+    "art": "U.S. Air Force photo by Airman 1st Class Catherine Daniel",
+    "desc": "U.S. Air Force Airman 1st Class Jose Lopez Loya, left, 18th Civil Engineer Squadron pest management journeyman, trains U.S. Navy 3d Medical Battalion Seamen, to"
+   },
+   {
+    "f": "JP_沖繩_Okinawa_那霸市_Naha_City_國際通_Kokusai-dori_shop_沖繩自家製生麵_Yunami_Sakashita-ten_板下店_Restaurant_food_tickets_February_2026_N13P.jpg",
+    "w": 3060,
+    "h": 4080,
+    "lic": "CC0",
+    "art": "NORTLAUKAU 26088 JP",
+    "desc": "JP 沖繩 Okinawa 那霸市 Naha City 國際通 Kokusai-dori shop 沖繩自家製生麵 Yunami Sakashita-ten 板下店 Restaurant in February 2026 日本〒902-0062 Okinawa, Naha, Matsugawa, 301-15 テラス坂"
+   },
+   {
+    "f": "18th_Munitions_Squadron_honors_Okinawan_heritage_with_tomb_clean-up_(9589478).jpg",
+    "w": 3232,
+    "h": 2159,
+    "lic": "Public domain",
+    "art": "U.S. Air Force photo by Senior Airman Catherine Daniel",
+    "desc": "U.S. Air Force Airman 1st Class Long Le, 18th Munitions Squadron precision guided munitions technician, clears overgrown vegetation from an ancestral tomb in pr"
+   },
+   {
+    "f": "2015-12-16_Goya_champru_in_Ishigakijima_ゴーヤチャンプルー（石垣島）DSCF2191.jpg",
+    "w": 2304,
+    "h": 1536,
     "lic": "CC BY-SA 4.0",
-    "art": "Froggieboy",
-    "desc": "Dried kombu in a supermarket."
+    "art": "松岡明芳",
+    "desc": "2015-12-16 Goya champru in Ishigakijima ゴーヤチャンプルー（石垣島）"
    },
    {
-    "f": "Kouhara_Kelp_Aeon_Town_Moriguchi.jpg",
-    "w": 4032,
-    "h": 2268,
-    "lic": "CC BY-SA 4.0",
-    "art": "Mr.ちゅらさん",
-    "desc": "Kouhara Kelp Aeon Town Moriguchi"
+    "f": "Asa_chahan_by_ayustety_in_Naha,_Okinawa.jpg",
+    "w": 2272,
+    "h": 1704,
+    "lic": "CC BY-SA 2.0",
+    "art": "ayustety",
+    "desc": "Fried rice dish at “Naby to Kamado”, an Okinawan cuisine restaurant in Naha, Okinawa"
+   }
+  ]
+ },
+ "kubu3-1": {
+  "q": "Okinawa dish",
+  "c": [
+   {
+    "f": "沖縄酒場SABANI_Okinawa-sakaba_SABANI_沖縄そば_Okinawa_Soba.jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "Public domain",
+    "art": "ウィキ太郎(WikiTaro)",
+    "desc": "Okinawa Soba or Okinawan Noodle, a dish served at Okinawa-sakaba SABANI, Suginami City, Tokyo. Public domainPublic domainfalsefalse I, the copyright holder of t"
    },
    {
-    "f": "Kombu_at_District_Heritage_Museum,_Palakkad_DSC_3751.jpg",
+    "f": "沖縄酒場SABANI_Okinawa-sakaba_SABANI_黒アワビ茸の天ぷら.jpg",
+    "w": 1706,
+    "h": 1228,
+    "lic": "Public domain",
+    "art": "ウィキ太郎(WikiTaro)",
+    "desc": "Tempra of Black Abalone Mushroom(Pleurotuscystidiosus subsp. abalonus), a dish served at Okinawa-sakaba SABANI, Suginami City, Tokyo. Public domainPublic domain"
+   },
+   {
+    "f": "A_set_of_typical_Okinawa_dishes_(46833682).jpg",
+    "w": 2048,
+    "h": 1536,
+    "lic": "CC BY-SA 2.0",
+    "art": "pelican from Tokyo, Japan",
+    "desc": "Makishi-Shokudo is a small Okinawa cuisine restaurant in the back street near the Kokusai-Dori street in Naha, Okinawa, Japan. Every dish and bowl on the tray w"
+   },
+   {
+    "f": "Pork_and_tamago_001.jpg",
+    "w": 3792,
+    "h": 2844,
+    "lic": "CC0",
+    "art": "Ocdp",
+    "desc": "Sautéed spam luncheon meat and eggs. A local dish from Okinawa Prefecture."
+   },
+   {
+    "f": "Pork_and_tamago_onigiri_001.jpg",
+    "w": 3499,
+    "h": 2624,
+    "lic": "CC0",
+    "art": "Ocdp",
+    "desc": "Sautéed spam luncheon meat and egg rice balls, a local dish from Okinawa Prefecture."
+   },
+   {
+    "f": "Asa_chahan_by_ayustety_in_Naha,_Okinawa.jpg",
+    "w": 2272,
+    "h": 1704,
+    "lic": "CC BY-SA 2.0",
+    "art": "ayustety",
+    "desc": "Fried rice dish at “Naby to Kamado”, an Okinawan cuisine restaurant in Naha, Okinawa"
+   },
+   {
+    "f": "U.S._Air_Force_AIRMAN_1ST_Class_Tony_Dentice,_18th_Medical_Support_Squadron,_Kadena_Air_Base,_Japan,_removes_bacteria_from_a_dish_for_testing_purposes_on_Sept._20,_2004._(U.S._Air_F_-_DPLA_-_f4a99150badc426efa7572fd961bd6b2.jpeg",
+    "w": 1312,
+    "h": 2000,
+    "lic": "Public domain",
+    "art": "Department of Defense. American Forces Information Service. Defense Visual Infor",
+    "desc": "The original finding aid described this photograph as: Base: Kadena Air Base State: Okinawa Country: Japan (JPN) Scene Camera Operator: A1C Heather L Tower, USA"
+   },
+   {
+    "f": "Fried_Gurukun_at_Yumenoya.jpg",
+    "w": 4928,
+    "h": 3264,
+    "lic": "CC BY-SA 3.0",
+    "art": "Jpatokal",
+    "desc": "Deep-fried gurukun fish at Yumenoya, Ishigaki, Okinawa, Japan."
+   },
+   {
+    "f": "MWCS-18_Marines_set_up_communication_equipment_(9841735).jpg",
+    "w": 5640,
+    "h": 3760,
+    "lic": "Public domain",
+    "art": "U.S. Marine Corps photo by Cpl. Jeremiah Barksdale",
+    "desc": "U.S. Marines with Marine Wing Communications Squadron 18, Marine Air Control Group 18, 1st Marine Aircraft Wing set up a Multi-Mission Terminal satellite dish a"
+   },
+   {
+    "f": "MWCS-18_tests_tactical_communications_during_readiness_evaluation_(9848160).jpg",
     "w": 6000,
     "h": 4000,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ranjithsiji",
-    "desc": "Kombu at District Heritage Museum, Palakkad"
+    "lic": "Public domain",
+    "art": "U.S. Marine Corps photo by Cpl. Jeremiah Barksdale",
+    "desc": "U.S. Marines with Marine Wing Communications Squadron 18, Marine Air Control Group 18, 1st Marine Aircraft Wing set up a Multi-Mission Terminal satellite dish a"
    },
    {
-    "f": "Peruvanam_Kuttan_Mararar_-_at_Melam.JPG",
-    "w": 3883,
-    "h": 1614,
-    "lic": "CC BY 3.0",
-    "art": "Mahesh.menon09",
-    "desc": "Peruvanam Kuttan Maarar perfoming melam @ Poornthrayeesa Temple, Tripunithura, Kerala, India"
+    "f": "3rd_Intelligence_Battalion_Maritime_Sensor_Team_supports_Resolute_Dragon_25_(9340659).jpg",
+    "w": 3648,
+    "h": 5472,
+    "lic": "Public domain",
+    "art": "U.S. Marine Corps photo by Lance Cpl. Diana Garcia",
+    "desc": "A U.S Marine Corps High Bandwidth Special Intelligence Mobility Pack SATCOM dish with the 12th Marine Littoral Regiment, 3rd Marine Division, transmits maritime"
    },
    {
-    "f": "Suki_kombu_-_Japan_-_may_24_2020.jpeg",
-    "w": 3931,
-    "h": 3013,
-    "lic": "CC BY 4.0",
-    "art": "Nesnad",
-    "desc": "すき昆布 (kombu)"
-   },
-   {
-    "f": "Thaarai_Thappattai.jpeg",
-    "w": 4595,
-    "h": 3061,
-    "lic": "CC BY-SA 3.0",
-    "art": "Ravindraboopathi",
-    "desc": "thappattai, thaarai used in Mullai regions as musical instruments."
-   },
-   {
-    "f": "പഞ്ചവാദ്യം.jpg",
-    "w": 1098,
-    "h": 773,
-    "lic": "CC BY-SA 2.5",
-    "art": "Challiyan at ml.wikipedia",
-    "desc": "പഞ്ചവാദ്യം"
+    "f": "MCAS_Futenma_hosts_the_3rd_Quarter_Chef_of_the_Quarter_Completion_(9644596).jpg",
+    "w": 4748,
+    "h": 3165,
+    "lic": "Public domain",
+    "art": "U.S. Marine Corps photo by Lance Cpl. Joseph Kreis",
+    "desc": "U.S. Marines assigned to Marine Corps Base Camp Butler prepare to present their dish to the judges during the 3rd Quarter Chef of the Quarter Competition at Mar"
    }
   ]
  },
- "kubuirichi-2": {
-  "q": "Okinawan cuisine",
+ "kubu3-2": {
+  "q": "Kelp stir fry",
   "c": []
  },
- "kubuirichi-3": {
-  "q": "Kitamaebune",
+ "kubu3-3": {
+  "q": "Shredded kelp",
   "c": [
    {
-    "f": "Kitamaebune_by_Iida_Yonezo_2.jpg",
-    "w": 1024,
-    "h": 768,
-    "lic": "Public domain",
-    "art": "Iida Yonezō 井田米蔵 (1887∼1968) (photographer)",
-    "desc": "Kitamaebune, photograph by Iida Yonezō, Wakasa History Museum, Obama, Fukui, Japan"
-   },
-   {
-    "f": "Kitamaebune_by_Iida_Yonezo_1.jpg",
-    "w": 4000,
-    "h": 2839,
-    "lic": "Public domain",
-    "art": "Iida Yonezō 井田米蔵 (1887∼1968) (photographer)",
-    "desc": "Kitamaebune, photograph by Iida Yonezō, Wakasa History Museum, Obama, Fukui, Japan"
-   },
-   {
-    "f": "Fushiki_Kitamaebune_Museum_ac_(1).jpg",
-    "w": 5749,
-    "h": 3823,
-    "lic": "CC BY-SA 4.0",
-    "art": "Asturio Cantabrio",
-    "desc": "富山県高岡市伏木古国府にある高岡市伏木北前船資料館。旧秋元家住宅。"
-   },
-   {
-    "f": "Fushiki_Kitamaebune_Museum_ac_(3).jpg",
-    "w": 5863,
-    "h": 3899,
-    "lic": "CC BY-SA 4.0",
-    "art": "Asturio Cantabrio",
-    "desc": "富山県高岡市伏木古国府にある高岡市伏木北前船資料館。旧秋元家住宅。"
-   },
-   {
-    "f": "Fushiki_Kitamaebune_Museum_ac_(2).jpg",
-    "w": 5863,
-    "h": 3899,
-    "lic": "CC BY-SA 4.0",
-    "art": "Asturio Cantabrio",
-    "desc": "富山県高岡市伏木古国府にある高岡市伏木北前船資料館。旧秋元家住宅。"
-   },
-   {
-    "f": "Fushiki_Kitamaebune_Museum_ac_(4).jpg",
-    "w": 5837,
-    "h": 3881,
-    "lic": "CC BY-SA 4.0",
-    "art": "Asturio Cantabrio",
-    "desc": "富山県高岡市伏木古国府にある高岡市伏木北前船資料館。旧秋元家住宅。"
-   },
-   {
-    "f": "Fushiki_Kitamaebune_Museum（Former_Residence_of_Akimoto_Family）.jpg",
-    "w": 4123,
-    "h": 3092,
-    "lic": "CC BY-SA 4.0",
-    "art": "Suikotei",
-    "desc": "高岡市伏木北前船資料館（旧秋元家住宅、高岡市伏木古国府）"
-   },
-   {
-    "f": "Restored_Kitamaebune_SHIN-ETSU-MARU's_memorial_of_the_10th_anniversary_of_the_round_trip(Inscription_on_the_back_of_the_monument).jpg",
-    "w": 2774,
-    "h": 3697,
-    "lic": "CC BY-SA 4.0",
-    "art": "DONANENTHUSIAST",
-    "desc": "復元北前船「辰悦丸」回航10周年の記念碑（碑裏面・碑文）"
-   },
-   {
-    "f": "Kuroshima_Kitamaebune_Museum_ac.jpg",
-    "w": 5749,
-    "h": 3823,
-    "lic": "CC BY-SA 4.0",
-    "art": "Asturio Cantabrio",
-    "desc": "石川県輪島市門前町黒島町にある「輪島市黒島天領 北前船資料館」。重要伝統的建造物群保存地区「輪島市黒島地区」。"
-   },
-   {
-    "f": "Tango_Yura_Kitamaebune_Museum_2020-05_ac.jpg",
-    "w": 5956,
-    "h": 3960,
-    "lic": "CC BY-SA 4.0",
-    "art": "Asturio Cantabrio",
-    "desc": "京都府宮津市由良762にある北前船資料館。"
-   },
-   {
-    "f": "Michino-Eki_Kitamaebune-Matsumae.jpg",
-    "w": 5357,
-    "h": 3571,
+    "f": "Grilled_kelp_shreds.jpg",
+    "w": 3000,
+    "h": 3000,
     "lic": "CC0",
-    "art": "MaedaAkihiko",
-    "desc": "The exterior of the roadside station \"Kitamaebune Matsumae\" located along National Route 228 in Matsumae Town, Matsumae County, Hokkaido."
+    "art": "Fumikas Sagisavas",
+    "desc": "Grilled kelp shreds"
    },
    {
-    "f": "Kitamaebune_owner_mansion_ZorokuEn.jpg",
-    "w": 5024,
-    "h": 3348,
-    "lic": "CC BY-SA 4.0",
-    "art": "藤谷良秀",
-    "desc": "北前船船主屋敷「蔵六園」"
+    "f": "FMIB_41737_Views_at_an_Osaka_Kombu_Factory_-_Dyed_Kelp_drying_on_poles-_shredded_kombu_drying_on_mats_and_ready_for_baling.jpeg",
+    "w": 1063,
+    "h": 797,
+    "lic": "Public domain",
+    "art": "Hugh McCormick Smith",
+    "desc": "Views at an Osaka Kombu Factory : Dyed Kelp drying on poles: shredded kombu drying on mats and ready for baling Subject: Marine algae industry, Kelps--Drying, O"
+   },
+   {
+    "f": "Sanxia_Renjia,_Fitzrovia,_London_(5560999810).jpg",
+    "w": 3468,
+    "h": 2312,
+    "lic": "CC BY-SA 2.0",
+    "art": "Ewan Munro from London, UK",
+    "desc": "Shredded kelp, also very tasty. At Sanxia Renjia, Goodge Street."
    }
   ]
  },
- "kubuirichi-4": {
-  "q": "Makishi Public Market",
-  "c": []
+ "kubu3-4": {
+  "q": "Ryukyu cuisine",
+  "c": [
+   {
+    "f": "Ryukyu_don.JPG",
+    "w": 2816,
+    "h": 2112,
+    "lic": "CC BY-SA 3.0",
+    "art": "Nissy-KITAQ",
+    "desc": "Ryukyu don(a kind of donburi), famous local cuisine of Oita prefecture."
+   },
+   {
+    "f": "Oita_ryukyu.jpg",
+    "w": 1600,
+    "h": 1200,
+    "lic": "CC BY-SA 4.0",
+    "art": "大分帰省中",
+    "desc": "りゅうきゅう（大分県の郷土料理）"
+   },
+   {
+    "f": "玉陵_Tamaudun_Royal_Mausoleum.jpg",
+    "w": 2560,
+    "h": 1623,
+    "lic": "CC BY 2.0",
+    "art": "xiquinhosilva",
+    "desc": "Naha, the vibrant capital city of Okinawa Prefecture in Japan, is steeped in history and culture. As the political, economic, and educational hub of the region,"
+   }
+  ]
  }
 }
