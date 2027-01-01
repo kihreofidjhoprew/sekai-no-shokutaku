@@ -42,7 +42,7 @@ h2{color:var(--ink)}
 .more,.bn a{color:var(--red)}
 .facts li{background:var(--card);border:1px solid var(--line);border-radius:3px}
 .rkn{border-radius:3px;box-shadow:none;border:0;width:30px;height:30px;font-size:16px}
-.rkn.rn1{background:#c9971c}.rkn.rn2{background:#8a939c}.rkn.rn3{background:#a8622c}.rkn.rn4,.rkn.rn5{background:#5c5047}
+.rkn.rn1{background:#c9971c}.rkn.rn2{background:#8a939c}.rkn.rn3{background:#a8622c}.rkn.rn4,.rkn.rn5,.rkn.rn6,.rkn.rn7,.rkn.rn8,.rkn.rn9,.rkn.rn10{background:#5c5047}
 .toxw{background:#fff1ef;border-radius:6px}
 #moreBtn{background:var(--ink)!important;color:#fff!important;border-color:var(--ink)!important;border-radius:4px!important;box-shadow:none!important}
 dialog{border-radius:8px}
