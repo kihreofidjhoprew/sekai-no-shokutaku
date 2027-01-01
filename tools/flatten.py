@@ -143,16 +143,16 @@ if os.path.exists(os.path.join(dst, "_fnav.json")):
     os.remove(os.path.join(dst, "_fnav.json"))
 
 # すべてのページの上のメニューを同じものにそろえる
-GN_ITEMS = [("list.html", "料理一覧"), ("index.html#area", "地域から探す"), ("ranking.html", "人気ランキング"), ("features.html", "特集"), ("quick.html", "30分で作れる"), ("glossary.html", "食材・スパイス辞典")]
+GN_ITEMS = [("list.html", "料理一覧"), ("index.html#area", "地域"), ("ranking.html", "ランキング"), ("features.html", "特集"), ("quick.html", "30分"), ("glossary.html", "辞典")]
 GN_CSS = """<style>
-.gn{display:flex;gap:6px;align-items:center;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.gn{display:flex;gap:clamp(14px,2.4vw,30px);align-items:flex-end;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
 .gn::-webkit-scrollbar{display:none}
-header .gn a,.gn a{flex:none;display:inline-flex!important;align-items:center;min-height:38px;padding:0 14px!important;margin:0!important;border-radius:999px;font-size:14.5px!important;font-weight:700;letter-spacing:.02em;color:#3a2e26!important;background:rgba(255,255,255,.55);border:1px solid rgba(58,46,38,.14);text-decoration:none!important;white-space:nowrap;box-shadow:none!important}
-header .gn a::after,.gn a::after,header .gn a::before,.gn a::before{display:none!important}
-.gn a:hover{border-color:#b5432a;color:#b5432a!important;background:#fff}
-.gn a[aria-current=page]{background:#b5432a;border-color:#b5432a;color:#fff!important}
-@media(max-width:760px){.gn{width:calc(100% + 40px);margin:10px -20px 0!important;padding:2px 20px 4px;mask-image:linear-gradient(90deg,#000 88%,transparent);-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent)}
- header .gn a,.gn a{min-height:40px;font-size:14px!important;padding:0 13px!important}}
+header .gn a,.gn a{flex:none;display:inline-block!important;position:relative;padding:10px 0 9px!important;margin:0!important;background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;font-size:15px!important;font-weight:700;letter-spacing:.04em;color:#3a2e26!important;text-decoration:none!important;white-space:nowrap}
+header .gn a::before,.gn a::before{display:none!important}
+header .gn a::after,.gn a::after{content:"";display:block!important;position:absolute;left:0;right:0;bottom:0;height:3px;border-radius:2px;background:#b5432a;transform:scaleX(0);transition:transform .2s;opacity:1!important;width:auto!important}
+.gn a:hover{color:#b5432a!important}.gn a:hover::after{transform:scaleX(1);opacity:.35!important}
+.gn a[aria-current=page]{color:#b5432a!important}.gn a[aria-current=page]::after{transform:scaleX(1);opacity:1!important}
+@media(max-width:760px){.gn{margin-top:6px!important;justify-content:space-between;gap:12px}header .gn a,.gn a{font-size:14.5px!important;padding:10px 0 9px!important}}
 </style>"""
 def gn_html(name, tag):
     out = []
