@@ -145,21 +145,21 @@ if os.path.exists(os.path.join(dst, "_fnav.json")):
 # すべてのページの上のメニューを同じものにそろえる
 GN_ITEMS = [("list.html", "料理一覧"), ("index.html#area", "地域"), ("ranking.html", "ランキング"), ("features.html", "特集"), ("quick.html", "30分"), ("glossary.html", "辞典")]
 GN_CSS = """<style>
-.gn{display:flex;gap:clamp(14px,2.4vw,30px);align-items:flex-end;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
-.gn::-webkit-scrollbar{display:none}
-header .gn a,.gn a{flex:none;display:inline-block!important;position:relative;padding:10px 0 9px!important;margin:0!important;background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;font-size:15px!important;font-weight:700;letter-spacing:.04em;color:#3a2e26!important;text-decoration:none!important;white-space:nowrap}
-header .gn a::before,.gn a::before{display:none!important}
-header .gn a::after,.gn a::after{content:"";display:block!important;position:absolute;left:0;right:0;bottom:0;height:3px;border-radius:2px;background:#b5432a;transform:scaleX(0);transition:transform .2s;opacity:1!important;width:auto!important}
-.gn a:hover{color:#b5432a!important}.gn a:hover::after{transform:scaleX(1);opacity:.35!important}
-.gn a[aria-current=page]{color:#b5432a!important}.gn a[aria-current=page]::after{transform:scaleX(1);opacity:1!important}
-@media(max-width:760px){.gn{margin-top:6px!important;justify-content:space-between;gap:12px}header .gn a,.gn a{font-size:14.5px!important;padding:10px 0 9px!important}}
+.gnav{display:flex;gap:clamp(14px,2.4vw,30px);align-items:flex-end;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+.gnav::-webkit-scrollbar{display:none}
+header .gnav a,.gnav a{flex:none;display:inline-block!important;position:relative;padding:10px 0 9px!important;margin:0!important;background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;font-size:15px!important;font-weight:700;letter-spacing:.04em;color:#3a2e26!important;text-decoration:none!important;white-space:nowrap}
+header .gnav a::before,.gnav a::before{display:none!important}
+header .gnav a::after,.gnav a::after{content:"";display:block!important;position:absolute;left:0;right:0;bottom:0;height:3px;border-radius:2px;background:#b5432a;transform:scaleX(0);transition:transform .2s;opacity:1!important;width:auto!important}
+.gnav a:hover{color:#b5432a!important}.gnav a:hover::after{transform:scaleX(1);opacity:.35!important}
+.gnav a[aria-current=page]{color:#b5432a!important}.gnav a[aria-current=page]::after{transform:scaleX(1);opacity:1!important}
+@media(max-width:760px){.gnav{margin-top:6px!important;justify-content:space-between;gap:12px}header .gnav a,.gnav a{font-size:14.5px!important;padding:10px 0 9px!important}}
 </style>"""
 def gn_html(name, tag):
     out = []
     for h, t in GN_ITEMS:
         cur = ' aria-current="page"' if (h == name) else ""
         out.append('<a href="%s"%s>%s</a>' % (h, cur, t))
-    return '<%s class="gn" aria-label="サイトメニュー">%s</%s>' % (tag, "".join(out), tag)
+    return '<%s class="gnav" aria-label="サイトメニュー">%s</%s>' % (tag, "".join(out), tag)
 HRX = re.compile(r"<header\b[^>]*>.*?</header>", re.S)
 for name in os.listdir(dst):
     if not name.endswith(".html") or name.startswith("google"):
