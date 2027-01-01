@@ -129,18 +129,53 @@ footer.sf .slcr{color:#b3a594;font-size:12px;margin:14px 0 0}
 <div class="sf-top">
 <div class="sf-brand"><a class="sf-logo" href="index.html">旅するキッチン</a><p>知らない国の料理は、その土地への一番近い入口です。世界の料理を、本格レシピと歴史の小話で紹介しています。</p></div>
 <nav class="sf-col" aria-label="料理を探す"><b>料理を探す</b><a href="list.html">料理一覧</a><a href="ranking.html">人気ランキング</a><a href="quick.html">30分で作れる料理</a><a href="glossary.html">食材・スパイス辞典</a></nav>
-<nav class="sf-col" aria-label="特集"><b>特集</b><a href="features.html">特集一覧</a><a href="newyear.html">世界の正月料理</a><a href="christmas.html">クリスマス特集</a><a href="slavery.html">世界の奴隷ごはん</a></nav>
+<nav class="sf-col" aria-label="特集"><b>特集</b>__FNAV__<a href="features.html">特集をすべて見る →</a></nav>
 <nav class="sf-col" aria-label="このサイトについて"><b>このサイトについて</b><a href="about.html">運営者情報</a><a href="contact.html">お問い合わせ</a><a href="privacy.html">プライバシーポリシー</a><a href="disclaimer.html">免責事項</a><a href="credits.html">画像の著作権表示</a></nav>
 </div>
 __SLCR__<div class="sf-bottom"><span>© 旅するキッチン</span><a href="#top" onclick="scrollTo({top:0,behavior:'smooth'});return false">ページの先頭へ ↑</a></div>
 </div></footer>"""
 FRX = re.compile(r"<footer\b[^>]*>.*?</footer>", re.S)
+import json as _json
+_fp = os.path.join(src, "_fnav.json")
+_fn = _json.load(open(_fp, encoding="utf-8")) if os.path.exists(_fp) else []
+FOOT = FOOT.replace("__FNAV__", "".join('<a href="%s">%s</a>' % (x["h"], x["t"]) for x in _fn[:6]))
+if os.path.exists(os.path.join(dst, "_fnav.json")):
+    os.remove(os.path.join(dst, "_fnav.json"))
+
+# すべてのページの上のメニューを同じものにそろえる
+GN_ITEMS = [("list.html", "料理一覧"), ("index.html#area", "地域から探す"), ("ranking.html", "人気ランキング"), ("features.html", "特集"), ("quick.html", "30分で作れる"), ("glossary.html", "食材・スパイス辞典")]
+GN_CSS = """<style>
+.gn{display:flex;gap:6px;align-items:center;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.gn::-webkit-scrollbar{display:none}
+header .gn a,.gn a{flex:none;display:inline-flex!important;align-items:center;min-height:38px;padding:0 14px!important;margin:0!important;border-radius:999px;font-size:14.5px!important;font-weight:700;letter-spacing:.02em;color:#3a2e26!important;background:rgba(255,255,255,.55);border:1px solid rgba(58,46,38,.14);text-decoration:none!important;white-space:nowrap;box-shadow:none!important}
+header .gn a::after,.gn a::after,header .gn a::before,.gn a::before{display:none!important}
+.gn a:hover{border-color:#b5432a;color:#b5432a!important;background:#fff}
+.gn a[aria-current=page]{background:#b5432a;border-color:#b5432a;color:#fff!important}
+@media(max-width:760px){.gn{width:calc(100% + 40px);margin:10px -20px 0!important;padding:2px 20px 4px;mask-image:linear-gradient(90deg,#000 88%,transparent);-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent)}
+ header .gn a,.gn a{min-height:40px;font-size:14px!important;padding:0 13px!important}}
+</style>"""
+def gn_html(name, tag):
+    out = []
+    for h, t in GN_ITEMS:
+        cur = ' aria-current="page"' if (h == name) else ""
+        out.append('<a href="%s"%s>%s</a>' % (h, cur, t))
+    return '<%s class="gn" aria-label="サイトメニュー">%s</%s>' % (tag, "".join(out), tag)
+HRX = re.compile(r"<header\b[^>]*>.*?</header>", re.S)
 for name in os.listdir(dst):
     if not name.endswith(".html") or name.startswith("google"):
         continue
     fp = os.path.join(dst, name)
     with open(fp, encoding="utf-8") as f:
         s = f.read()
+    hm = HRX.search(s)
+    if hm:
+        hd = hm.group(0)
+        if '<div class="links">' in hd:
+            hd2 = re.sub(r'<div class="links">.*?</div>', gn_html(name, "div"), hd, count=1, flags=re.S)
+        else:
+            hd2 = re.sub(r"<nav\b[^>]*>.*?</nav>", gn_html(name, "nav"), hd, count=1, flags=re.S)
+        s = s[:hm.start()] + hd2 + s[hm.end():]
+        s = s.replace("</head>", GN_CSS + "</head>", 1)
     m = FRX.search(s)
     if not m:
         continue

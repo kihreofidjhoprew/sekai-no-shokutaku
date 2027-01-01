@@ -75,4 +75,6 @@ ${BIG.map(b=>`<a class="ftb" href="${b.h}"><div class="tx" style="background-ima
 <script src="dishes/side.js?v=${SV}" defer></script>
 </body></html>`;
 fs.writeFileSync(path.join(OUT,'features.html'),html);
+// 一番下のメニューの「特集」欄に使う一覧(flatten.py が読む)
+fs.writeFileSync(path.join(OUT,'_fnav.json'),JSON.stringify(BIG.map(b=>({h:b.h,t:String(b.t).split(/[ 　]/)[0]}))));
 };
