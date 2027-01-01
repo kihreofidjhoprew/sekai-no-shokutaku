@@ -16,7 +16,7 @@ function rli(h,t,x,k){return '<li><a class="rg" href="'+h+'"><img class="rgi" sr
 function li(h,t,x){return '<li><a href="'+h+'"'+(h===here?' aria-current="page"':'')+'>'+t+(x?'<small>'+x+'</small>':'')+'</a></li>'}
 var L=document.createElement('nav');L.id='sidel';L.className='side-col';L.setAttribute('aria-label','サイドメニュー');
 L.innerHTML='<p class="sh2">特集</p><ul>'+li('features.html','特集一覧')+(XM?li('christmas.html','世界のクリスマス料理'):'')+(NY?li('newyear.html','世界の正月料理'):'')+li('slavery.html','世界の奴隷ごはん')+li('glossary.html','食材・スパイス辞典')+'</ul>'
-+'<p class="sh2">探す</p><ul>'+li('index.html#area','地図から探す')+li('index.html#genre','ジャンルから探す')+li('ranking.html','人気ランキング')+li('index.html#rank','激辛・30分の料理')+li('index.html#new','新着の料理')+li('list.html','料理一覧')+'</ul>'
++'<p class="sh2">探す</p><ul>'+li('index.html#area','地図から探す')+li('index.html#genre','ジャンルから探す')+li('ranking.html','人気ランキング')+li('index.html#rank','30分で作れる料理')+li('index.html#new','新着の料理')+li('list.html','料理一覧')+'</ul>'
 +'<p class="sh2">地域・国から探す</p><ul class="sreg">'+'<li><a class="rg" href="list.html"><span class="rgi rgall">🌏</span><b>すべての料理</b><small>'+A.length+'皿</small></a></li>'+REG.map(function(r){return rli('list.html?st='+encodeURIComponent(JSON.stringify({sel:{t:'r',v:r[0]},opn:[r[0]]})),r[1],r[2]+'皿',r[0])}).join('')+'</ul>';
 function item(id){var a=by[id];if(!a)return '';return '<li><a href="'+a[0]+'.html"><img src="img/'+a[0]+'.jpg" alt="" width="56" height="56" loading="lazy"><span><b>'+a[1]+'</b><small>'+a[2]+'</small></span></a></li>'}
 function ban(h,id,t){return '<a class="sban" href="'+h+'"><img src="img/'+id+'.jpg" alt="" width="200" height="200" loading="lazy"><span>'+t+'</span></a>'}

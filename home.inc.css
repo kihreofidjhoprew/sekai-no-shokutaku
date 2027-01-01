@@ -164,3 +164,5 @@ header.band.hero{padding-top:10px}
 @media(min-width:901px){.wmap.jp .jsv{padding-right:330px;box-sizing:border-box}.jchips{padding:0 4px 8px}}
 @media(max-width:900px){.wmap.jp .jsv{aspect-ratio:auto}.wmap.jp .jback{left:auto;right:10px;top:10px;bottom:auto;min-height:36px;font-size:13px}}
 @media(min-width:901px){.wmap.jp .jcr{right:auto;left:250px;bottom:10px}}
+
+.rk2.rk1{grid-template-columns:1fr!important}
