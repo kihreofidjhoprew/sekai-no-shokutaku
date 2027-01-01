@@ -1,1114 +1,345 @@
 {
- "houtou-0": {
-  "q": "Houtou",
+ "imoni-0": {
+  "q": "Imoni",
   "c": [
    {
-    "f": "Houtou.jpg",
-    "w": 1600,
-    "h": 1269,
-    "lic": "CC BY-SA 3.0",
-    "art": "No machine-readable author provided. Jungle assumed (based on copyright claims).",
-    "desc": "الهوتو هو طبق ياباني تقليدي تشتهر به محافظة ياماناشي، ويُحضَّر من المعكرونة العريضة ومجموعة متنوعة من الخضروات وقطع اللحم"
-   },
-   {
-    "f": "Houtou_by_yoppy.jpg",
-    "w": 3264,
-    "h": 2176,
-    "lic": "CC BY 2.0",
-    "art": "yoppy",
-    "desc": "小作のほうとう（生めん・お土産用）"
-   },
-   {
-    "f": "Azuki_Houtou_Udon.jpg",
-    "w": 1944,
-    "h": 2592,
-    "lic": "CC BY-SA 4.0",
-    "art": "Togabi",
-    "desc": "小豆入りのほうとう"
-   },
-   {
-    "f": "La_Billardière_Jacques-Julien_Houtou_de_1755-1834.jpg",
-    "w": 714,
-    "h": 1077,
+    "f": "Imoni-kai.JPG",
+    "w": 1824,
+    "h": 1368,
     "lic": "Public domain",
-    "art": "",
-    "desc": ""
+    "art": "Haseyu-",
+    "desc": "仙台市青葉区を流れる広瀬川での芋煮会の様子"
    },
    {
-    "f": "Plaque_commemorating_Jacques_Labillardière's_December_1792_landing,_Esperance,_January_2024.jpg",
-    "w": 4608,
-    "h": 3456,
+    "f": "Imoni_Sendai_Miyagi_Style.jpg",
+    "w": 4592,
+    "h": 3448,
     "lic": "CC BY-SA 4.0",
-    "art": "Calistemon",
-    "desc": "A plaque commemorating Jacques Labillardière's December 1792 landing, Dalyup, Esperance, Western Australia. The plaque is located on the rocks, between the sout"
+    "art": "Mizu basyo",
+    "desc": "\"Imoni\" Sendai City - Miyagi Pref Style."
    },
    {
-    "f": "Père-Lachaise_-_Division_41_-_Houtou_de_La_Billardière_02.jpg",
-    "w": 2642,
-    "h": 3963,
-    "lic": "CC BY-SA 4.0",
-    "art": "Pierre-Yves Beaudouin",
-    "desc": ""
+    "f": "Immanuel_Ilmoni.jpg",
+    "w": 1194,
+    "h": 1554,
+    "lic": "Public domain",
+    "art": "Photographed by Psychris. Artist Johan Erik Lind.",
+    "desc": "Foto av porträtt"
    },
    {
-    "f": "Père-Lachaise_-_Division_41_-_Houtou_de_La_Billardière_01.jpg",
-    "w": 3456,
-    "h": 5184,
-    "lic": "CC BY-SA 4.0",
-    "art": "Pierre-Yves Beaudouin",
-    "desc": ""
-   },
-   {
-    "f": "Père-Lachaise_-_Division_41_-_Houtou_de_La_Billardière_04.jpg",
-    "w": 5760,
-    "h": 3840,
-    "lic": "CC BY-SA 4.0",
-    "art": "Pierre-Yves Beaudouin",
-    "desc": ""
-   },
-   {
-    "f": "Père-Lachaise_-_Division_41_-_Houtou_de_La_Billardière_03.jpg",
-    "w": 5760,
-    "h": 3840,
-    "lic": "CC BY-SA 4.0",
-    "art": "Pierre-Yves Beaudouin",
-    "desc": ""
-   },
-   {
-    "f": "Hōtō_noodles.jpg",
-    "w": 3468,
-    "h": 4624,
-    "lic": "CC0",
-    "art": "GiveMeMollusks",
-    "desc": "Hōtō noodles in Fujikawaguchiko, Japan with a side of sashimi horse"
-   },
-   {
-    "f": "Hōtō_udon_(2),_20161225.jpg",
+    "f": "2015年_日本一の芋煮会.jpg",
     "w": 3264,
     "h": 2448,
     "lic": "CC BY-SA 4.0",
-    "art": "Tail furry",
-    "desc": "日常食として食べられているほうとう"
+    "art": "U-D.I.E.",
+    "desc": "2015年9月20日開催の、日本一の芋煮会の会場の様子です。"
    },
    {
-    "f": "Houtou_-_Ankokuron-ji.jpg",
-    "w": 2466,
-    "h": 3684,
-    "lic": "CC BY-SA 3.0",
-    "art": "Urashimataro",
-    "desc": "A pagoda (hōtō) at Ankokuron-ji, Kamakura"
-   }
-  ]
- },
- "houtou-1": {
-  "q": "Hoto noodles",
-  "c": [
-   {
-    "f": "Hōtō_noodles.jpg",
-    "w": 3468,
-    "h": 4624,
-    "lic": "CC0",
-    "art": "GiveMeMollusks",
-    "desc": "Hōtō noodles in Fujikawaguchiko, Japan with a side of sashimi horse"
-   },
-   {
-    "f": "Houtou.jpg",
-    "w": 1600,
-    "h": 1269,
-    "lic": "CC BY-SA 3.0",
-    "art": "No machine-readable author provided. Jungle assumed (based on copyright claims).",
-    "desc": "الهوتو هو طبق ياباني تقليدي تشتهر به محافظة ياماناشي، ويُحضَّر من المعكرونة العريضة ومجموعة متنوعة من الخضروات وقطع اللحم"
-   },
-   {
-    "f": "Okirikomi.jpg",
-    "w": 2240,
-    "h": 1680,
-    "lic": "CC BY-SA 3.0",
-    "art": "禁樹なずな",
-    "desc": "A regional cuisine in Gunma prefecture, Japan. It contains wide noodle. Served by \"NIttanoshō Bekkan Kanzantei\" as \"Jōshū Hōtō Okirikomi\"."
-   }
-  ]
- },
- "houtou-2": {
-  "q": "Kofu",
-  "c": [
-   {
-    "f": "Kofu_montage.jpg",
-    "w": 1186,
-    "h": 1568,
-    "lic": "CC BY-SA 3.0",
-    "art": "Halowand",
-    "desc": "File:Minami-Alps and Kofu town.jpg File:Sakaorimiya zenkei.jpg File:Kai-Zenkoji-temple Kofu-city Yamanashi Japan.JPG File:Kakuenpou in autumn.jpg File:躑躅ヶ崎館.jpg"
-   },
-   {
-    "f": "Ventforet_Kofu_Supporters_2026-09_at_Takebishi_Stadium_Kyoto.jpg",
-    "w": 4320,
-    "h": 3240,
-    "lic": "CC BY 4.0",
-    "art": "Mr.ちゅらさん",
-    "desc": "Ventforet Kofu Supporters 2026-09 at Takebishi Stadium Kyoto"
-   },
-   {
-    "f": "Kofu_bus_terminal.JPG",
-    "w": 800,
-    "h": 600,
-    "lic": "Public domain",
-    "art": "kaidog",
-    "desc": "甲府駅バスターミナル"
-   },
-   {
-    "f": "Kofu_-_vue_depuis_Vie_de_France_(1471240800).jpg",
-    "w": 1280,
-    "h": 960,
-    "lic": "CC BY-SA 2.0",
-    "art": "Charlotte Marillet from Tokyo, Japan",
-    "desc": "Vue du café."
-   },
-   {
-    "f": "Kofu_Castle_201904h.jpg",
-    "w": 4496,
-    "h": 3000,
-    "lic": "CC BY-SA 4.0",
-    "art": "江戸村のとくぞう",
-    "desc": "甲府市 甲府城"
-   },
-   {
-    "f": "Kofu_station(Fujikyuu).jpg",
-    "w": 4000,
-    "h": 2250,
-    "lic": "CC0",
-    "art": "Drivephotographer",
-    "desc": "Kofu station(Fujikyuu)"
-   },
-   {
-    "f": "Kofu_Castle_and_Kofu_Station.JPG",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 3.0",
-    "art": "さかおり (talk)",
-    "desc": "Kofu Castle and Kofu Station"
-   },
-   {
-    "f": "Interaction_between_architecture_and_electricity_in_Kofu,_Yamanashi,_Japan.jpg",
-    "w": 3223,
-    "h": 4860,
-    "lic": "CC BY-SA 4.0",
-    "art": "Odd Roar Aalborg",
-    "desc": "This scanned image from a slide was originally taken with Olympus OM-2 in June 1977 outside the Yamanashi Press and Broadcasting Center in the city of Kofu near"
-   },
-   {
-    "f": "Kitaguchi,_Kofu,_September_2023.jpg",
-    "w": 5472,
-    "h": 3648,
-    "lic": "CC BY-SA 4.0",
-    "art": "Uraniwa",
-    "desc": "甲府城天守台から撮影した甲府市北口。山梨県立図書館、山梨文化会館などが見える。"
-   },
-   {
-    "f": "Fairy_Land_(Unsplash).jpg",
-    "w": 5983,
-    "h": 3989,
-    "lic": "CC0",
-    "art": "Joseph Chan yulokchan",
-    "desc": "Chiyoda Lake, Kofu, Japan"
-   },
-   {
-    "f": "Kofu_Town_Kofu_junior_high_school.jpg",
-    "w": 800,
-    "h": 600,
-    "lic": "CC BY 3.0",
-    "art": "",
-    "desc": ""
-   },
-   {
-    "f": "2026-27_J.League_Yamazaki_Biscuit_Co.Ltd_Cup_FC_Osaka_vs_Ventforet_Kofu_at_Takebishi_Stadium_Kyoto_2026-09.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY 4.0",
-    "art": "Mr.ちゅらさん",
-    "desc": "2026-27 J.League Yamazaki Biscuit Co.Ltd Cup FC Osaka vs Ventforet Kofu at Takebishi Stadium Kyoto 2026-09"
-   }
-  ]
- },
- "houtou-3": {
-  "q": "Takeda Shingen",
-  "c": [
-   {
-    "f": "Takeda_Shingen.jpg",
-    "w": 1601,
-    "h": 2362,
-    "lic": "Public domain",
-    "art": "Utagawa Kuniyoshi",
-    "desc": ""
-   },
-   {
-    "f": "Takeda_Shingen_Edo_period.jpg",
-    "w": 920,
-    "h": 1380,
-    "lic": "Public domain",
-    "art": "Unknown authorUnknown author",
-    "desc": "Takeda Shingen"
-   },
-   {
-    "f": "Takeda_Shingen_portrait_scroll_(detail).jpg",
-    "w": 901,
-    "h": 1200,
-    "lic": "Public domain",
-    "art": "Unknown authorUnknown author",
-    "desc": "Takeda Shingen portrait scroll Edo period"
-   },
-   {
-    "f": "Takeda_Harunobu.jpg",
-    "w": 1400,
-    "h": 1707,
-    "lic": "Public domain",
-    "art": "Unknown",
-    "desc": ""
-   },
-   {
-    "f": "Takeda_Shingen-1.jpg",
-    "w": 3216,
-    "h": 2136,
-    "lic": "CC BY-SA 4.0",
-    "art": "江戸村のとくぞう",
-    "desc": "武田信玄公墓所"
-   },
-   {
-    "f": "Stele_for_Takeda_Shingen_birthplace_at_Yogaisan_Castle.jpg",
-    "w": 5116,
-    "h": 3411,
-    "lic": "CC BY-SA 3.0",
-    "art": "Yasu (talk)",
-    "desc": "Stele for Takeda Shingen birthplace, inscribed by Heihachiro Togo, at the site of Yogaisan Castle in Kofu City, Yamanashi Prefecture, Japan"
-   },
-   {
-    "f": "Grave_of_Takeda_Shingen_in_Erinji.JPG",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 3.0",
-    "art": "さかおり (talk",
-    "desc": "Grave of Takeda Shingen in Erinji"
-   },
-   {
-    "f": "Grave_of_Takeda_Shingen_in_Kofu_city.JPG",
-    "w": 4000,
-    "h": 3000,
-    "lic": "CC BY-SA 3.0",
-    "art": "さかおり (talk)",
-    "desc": "Grave of Takeda Shingen in Kofu city"
-   },
-   {
-    "f": "Takeda_Shingen_hata-jirushi;_Nagao_(Uesugi)_Kenshin_hata-jirushi.png",
-    "w": 1243,
-    "h": 872,
-    "lic": "Public domain",
-    "art": "Tozawa Morinori 戸澤盛徳 (dates unknown)",
-    "desc": "Right to left: -Takeda Shingen, hata-jirushi, \"Tenjou tenge yuiga dokuson;\" \"In heaven and earth there is none greater than I\" -Hata-jirushi, black ground with "
-   },
-   {
-    "f": "TakedaShingenLetter.png",
-    "w": 879,
-    "h": 660,
-    "lic": "Public domain",
-    "art": "Takeda Shingen",
-    "desc": "letter written by feudal warlord Takeda Shingen. (Photography by Nagano Prefectural Museum of History)"
-   },
-   {
-    "f": "Takeda_Shingen,_pintado_por_Tosa_Mitsuoki.jpg",
-    "w": 1258,
-    "h": 1661,
-    "lic": "CC0",
-    "art": "Marcos Rezende Honorio",
-    "desc": "Takeda Shingen, pintado por Tosa Mitsuoki"
-   },
-   {
-    "f": "Shingen_Takeda_armor.jpg",
-    "w": 2848,
-    "h": 4288,
-    "lic": "CC BY 2.0",
-    "art": "Anthony Turba from Tokyo, Japon",
-    "desc": "Koei Tecmo booth with a small exhibition of samurai armors. This was Shingen Takeda's armor"
-   }
-  ]
- },
- "houtou-4": {
-  "q": "Fujiyoshida",
-  "c": [
-   {
-    "f": "Fujiyoshida_montage.jpg",
-    "w": 2870,
-    "h": 3168,
-    "lic": "CC BY-SA 4.0",
-    "art": "Halowand",
-    "desc": "File:Fuji-Q Highland (44614891025).jpg File:Chuurei-tou Fujiyoshida 17025277650 c59733d6ba o.jpg File:Mount Fuji Radar Dome Museum s2.JPG File:Wonderful Fuji @ "
-   },
-   {
-    "f": "Street_towards_Fuji_in_Shimoyoshida_3_in_Fujiyoshida,_Yamanashi,_Japan,_2024_May_-_3.jpg",
-    "w": 5000,
-    "h": 3333,
-    "lic": "CC BY-SA 4.0",
-    "art": "Ximonic (Simo Räsänen)",
-    "desc": "A street in Shimoyoshida 3 in Fujiyoshida, Yamanashi, Japan in 2024 May. The mountain above is Mount Fuji."
-   },
-   {
-    "f": "Fujiyoshida_Interchange.jpg",
-    "w": 4288,
-    "h": 2416,
-    "lic": "CC BY-SA 3.0",
-    "art": "KΛNΛTΛ",
-    "desc": "Fujiyoshida Interchange on the Higashi-Fujigoko Road in Fujiyoshida City, Yamanashi Prefecture, Japan"
-   },
-   {
-    "f": "Street_Scene_in_2_Chome_Matsuyama,_Fujiyoshida-shi,_Yamanashi-ken_20130813_5.jpg",
-    "w": 4652,
-    "h": 3081,
-    "lic": "CC BY-SA 3.0",
-    "art": "DXR",
-    "desc": "A street scene close to the Fujisan station in Fujiyoshida, looking west"
-   },
-   {
-    "f": "Fujiyoshida_in_Yamanashi_Prefecture.png",
-    "w": 1001,
-    "h": 801,
-    "lic": "Public domain",
-    "art": "user:alberth2",
-    "desc": "Location Map of Fujiyoshida in Yamanashi Prefecture, Japan"
-   },
-   {
-    "f": "Fujiyoshida-Nishikatsura_SIC.jpg",
-    "w": 2432,
-    "h": 1824,
-    "lic": "CC BY-SA 4.0",
-    "art": "運動会プロテインパワー",
-    "desc": "富士吉田西桂スマートインターチェンジ（山梨県富士吉田市）"
-   },
-   {
-    "f": "Higashi-Fujigoko_Road_Fujiyoshida_Interchange.jpg",
-    "w": 3754,
-    "h": 1877,
-    "lic": "CC BY-SA 3.0",
-    "art": "Yasu (talk)",
-    "desc": "Fujiyoshida Interchange on the Higashi-Fujigoko Road in Fujiyoshida City, Yamanashi Prefecture, Japan"
-   },
-   {
-    "f": "Michinoeki_Fujiyoshida_s2.JPG",
-    "w": 5184,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "Alpsdake",
-    "desc": "Michinoeki Fujiyoshida in Fujiyoshida, Yamanashi prefecture, Japan."
-   },
-   {
-    "f": "Fujiyoshida_-_Fujiyoshida6774.jpg",
-    "w": 5065,
-    "h": 3377,
-    "lic": "CC0",
-    "art": "lumoplank",
-    "desc": "View of Fujiyoshida city with Mount Fuji rising behind it, seen from an elevated viewpoint during autumn foliage season."
-   },
-   {
-    "f": "Fujiyoshida_Summary_Court01.JPG",
-    "w": 2560,
-    "h": 1920,
-    "lic": "CC0",
-    "art": "On-chan",
-    "desc": "Fujiyoshida Summary court in Fujiyoshida-city, Yamanashi-pref, JAPAN."
-   },
-   {
-    "f": "Syoutokusan_Hukugen_temple.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Yatukiyurei",
-    "desc": "聖徳山福源寺 本堂"
-   },
-   {
-    "f": "Fujiyoshida_20190126125144_(48314941741).jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY 2.0",
-    "art": "inunami",
-    "desc": "fujiyoshida_20190126125144"
-   }
-  ]
- },
- "kiritanpo-0": {
-  "q": "Kiritanpo",
-  "c": [
-   {
-    "f": "Kiritanpo_soup.jpg",
-    "w": 2400,
-    "h": 1800,
-    "lic": "CC BY-SA 3.0",
-    "art": "Douglas P Perkins",
-    "desc": "Kiritanpo served in broth with green onions in traditional Akita style."
-   },
-   {
-    "f": "Grilled_kiritanpo_2.jpg",
-    "w": 3648,
-    "h": 2736,
-    "lic": "CC BY-SA 3.0",
-    "art": "Douglas P Perkins",
-    "desc": "Grilled kiritanpo from a side angle."
-   },
-   {
-    "f": "Kiritanpo_hotpot_(7006567432).jpg",
-    "w": 3648,
-    "h": 2736,
-    "lic": "CC BY-SA 2.0",
-    "art": "pelican from Tokyo, Japan",
-    "desc": "Kiritanpo hotpot"
-   },
-   {
-    "f": "Grilled_kiritanpo_1.jpg",
-    "w": 2400,
-    "h": 1800,
-    "lic": "CC BY-SA 3.0",
-    "art": "Douglas P Perkins",
-    "desc": "A plate of grilled kiritanpo."
-   },
-   {
-    "f": "Kiritanpo_nabe_z.JPG",
-    "w": 3264,
-    "h": 1840,
-    "lic": "CC BY-SA 4.0",
-    "art": "Chensiyuan",
-    "desc": "kiritanpo nabe, akita"
-   },
-   {
-    "f": "Kiritanpo_in_Akita_2024_Mar_27_07-33PM.jpeg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY 4.0",
-    "art": "Nesnad",
-    "desc": "きりたんぽ (Kiritanpo)"
-   },
-   {
-    "f": "Kiritanpo_etc_in_Akita_2024_Mar_27_02-28PM.jpeg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY 4.0",
-    "art": "Nesnad",
-    "desc": "Kiritanpo (きりたんぽ)"
-   },
-   {
-    "f": "Grilling_kiritanpo.jpg",
-    "w": 3648,
-    "h": 2736,
-    "lic": "CC BY-SA 3.0",
-    "art": "Douglas P Perkins",
-    "desc": "Kiritanpo on the grill."
-   },
-   {
-    "f": "パック詰めきりたんぽ.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Kyu3a",
-    "desc": "真空パック詰めされたきりたんぽ。"
-   },
-   {
-    "f": "Traditionnal_nabe_dish_from_the_region_of_Akita_in_Japan.jpg",
-    "w": 4896,
-    "h": 3672,
-    "lic": "CC BY-SA 4.0",
-    "art": "WorldContributor",
-    "desc": "Traditionnal nabe dish from the region of Akita (kiritampo-nabe) in Japan."
-   },
-   {
-    "f": "Kiri_Tampo_(Skewered_Rice_Cake)_(6639211679).jpg",
-    "w": 3648,
-    "h": 2432,
-    "lic": "CC BY 2.0",
-    "art": "Naotake Murayama from San Francisco, CA, USA",
-    "desc": "Kiri Tampo (Skewered Rice Cake)"
-   },
-   {
-    "f": "きりたんぽPC303413.jpg",
-    "w": 1280,
-    "h": 960,
-    "lic": "CC BY-SA 3.0",
-    "art": "蛇使いの工藤",
-    "desc": "きりたんぽ"
-   }
-  ]
- },
- "kiritanpo-1": {
-  "q": "Kiritanpo nabe",
-  "c": [
-   {
-    "f": "Kiritanpo_nabe_z.JPG",
-    "w": 3264,
-    "h": 1840,
-    "lic": "CC BY-SA 4.0",
-    "art": "Chensiyuan",
-    "desc": "kiritanpo nabe, akita"
-   },
-   {
-    "f": "Traditionnal_nabe_dish_from_the_region_of_Akita_in_Japan.jpg",
-    "w": 4896,
-    "h": 3672,
-    "lic": "CC BY-SA 4.0",
-    "art": "WorldContributor",
-    "desc": "Traditionnal nabe dish from the region of Akita (kiritampo-nabe) in Japan."
-   }
-  ]
- },
- "kiritanpo-2": {
-  "q": "Hinai chicken",
-  "c": [
-   {
-    "f": "Hinai-dori_(Hinai_chicken)_photographed_in_Odate_City_20210505a.jpg",
-    "w": 1024,
-    "h": 768,
-    "lic": "CC BY-SA 4.0",
-    "art": "掬茶",
-    "desc": "比内鶏（比内地鶏とは異なる）。大館市、比内鶏／金八鶏展覧会にて"
-   },
-   {
-    "f": "Hinai-dori_(Hinai_chicken)_photographed_in_Odate_City_20210505b.jpg",
-    "w": 1024,
-    "h": 768,
-    "lic": "CC BY-SA 4.0",
-    "art": "掬茶",
-    "desc": "比内鶏（比内地鶏とは異なる）。大館市、比内鶏／金八鶏展覧会にて"
-   },
-   {
-    "f": "Nigou_(Soy_Sauce)_Ramen_-_100%_Hinai_Chicken_from_Akita_Prefecture_x_Special_Blended_Syouyu_x_R.O._Pure_Water_(12282609383).jpg",
-    "w": 4104,
-    "h": 2736,
-    "lic": "CC BY 2.0",
-    "art": "City Foodsters",
-    "desc": "Ramenya 69'N'Roll One, Tokyo, JPN Date Visited: December 23, 2013"
-   },
-   {
-    "f": "Nigou_(Soy_Sauce)_Ramen_-_100%_Hinai_Chicken_from_Akita_Prefecture_x_Special_Blended_Syouyu_x_R.O._Pure_Water_(12282884974).jpg",
+    "f": "本日の配布は終了しました。_(2835698865).jpg",
     "w": 2736,
-    "h": 4104,
+    "h": 3648,
     "lic": "CC BY 2.0",
-    "art": "City Foodsters",
-    "desc": "Ramenya 69'N'Roll One, Tokyo, JPN Date Visited: December 23, 2013"
+    "art": "punimoe",
+    "desc": "日本一の芋煮会フェスティバル 2008"
    },
    {
-    "f": "Nigou_(Soy_Sauce)_Ramen_-_100%_Hinai_Chicken_from_Akita_Prefecture_x_Special_Blended_Syouyu_x_R.O._Pure_Water_(12282462345).jpg",
-    "w": 4104,
-    "h": 2736,
-    "lic": "CC BY 2.0",
-    "art": "City Foodsters",
-    "desc": "Ramenya 69'N'Roll One, Tokyo, JPN Date Visited: December 23, 2013"
+    "f": "Yamagataimoni.JPG",
+    "w": 2592,
+    "h": 1944,
+    "lic": "CC BY-SA 3.0",
+    "art": "クリオネサラダ",
+    "desc": "yamagata_imoni_festival"
+   },
+   {
+    "f": "日本一の芋煮会_-_panoramio.jpg",
+    "w": 3392,
+    "h": 704,
+    "lic": "CC BY-SA 3.0",
+    "art": "purivve",
+    "desc": "日本一の芋煮会"
+   },
+   {
+    "f": "Hand‑picked_to_lead-_Capt_McMurrin_builds_“Demon”_Battery_and_brings_UAS_capability_to_the_2nd_Cavalry_Regiment_(9681531).jpg",
+    "w": 5916,
+    "h": 3944,
+    "lic": "Public domain",
+    "art": "U.S. Army Reserve photo by Staff Sgt. Emilie Lenglain",
+    "desc": "U.S. Army Capt. Harold McMurrin, commander, left, “Demon” Battery, Field Artillery Squadron, 2nd Cavalry Regiment, speaks of unmanned aerial systems movements a"
+   },
+   {
+    "f": "CenterPullCaliperBrake_SinglePivot_RodOperation.jpg",
+    "w": 768,
+    "h": 1024,
+    "lic": "Public domain",
+    "art": "Imoni",
+    "desc": "CenterPullCaliperBrake SinglePivot RodOperation"
+   },
+   {
+    "f": "Japanese_Tricycle_BRIDGESTONE_WAGON.jpg",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC BY-SA 3.0",
+    "art": "imoni",
+    "desc": "JapaneseTricycle BRIDGESTONE WAGON"
+   },
+   {
+    "f": "Japanese_Tricycle_BRIDGESTONE_MINNA.jpg",
+    "w": 1280,
+    "h": 960,
+    "lic": "CC BY-SA 3.0",
+    "art": "imoni",
+    "desc": "日本の3輪自転車 ブリヂストン・ミンナ"
+   },
+   {
+    "f": "Japanese_CityCycle_FashionableType.jpg",
+    "w": 1280,
+    "h": 961,
+    "lic": "Public domain",
+    "art": "imoni",
+    "desc": "日本のシティサイクル（ファッションサイクル）"
    }
   ]
  },
- "kiritanpo-3": {
-  "q": "Odate",
+ "imoni-1": {
+  "q": "Imonikai",
+  "c": []
+ },
+ "imoni-2": {
+  "q": "Imoni festival Yamagata",
   "c": [
    {
-    "f": "Odate_City_Hall_new_building.jpg",
-    "w": 5400,
-    "h": 3600,
+    "f": "2015年_日本一の芋煮会.jpg",
+    "w": 3264,
+    "h": 2448,
     "lic": "CC BY-SA 4.0",
-    "art": "掬茶",
-    "desc": "2021年5月より業務を開始する大館市役所の新庁舎。現庁舎の北隣に建設され、隣接する桂城公園との一体性を強めたランドスケープとなっている。建物躯体は2020年12月に竣工した。"
+    "art": "U-D.I.E.",
+    "desc": "2015年9月20日開催の、日本一の芋煮会の会場の様子です。"
    },
    {
-    "f": "Odate_City_Hall_20200606.jpg",
-    "w": 4800,
-    "h": 2700,
-    "lic": "CC BY-SA 4.0",
-    "art": "掬茶",
-    "desc": "大館市役所。現庁舎北東では2021年の完成を目指し新庁舎の建設工事中である。"
-   },
-   {
-    "f": "Odate_city_area_202005.jpg",
-    "w": 4512,
-    "h": 3008,
-    "lic": "CC BY-SA 4.0",
-    "art": "Wc018",
-    "desc": "大館市中心市街地 （大町地区とその周辺）"
-   },
-   {
-    "f": "Odate_Shinmeisha_Festival_01.jpg",
-    "w": 5823,
-    "h": 3882,
-    "lic": "CC BY-SA 4.0",
-    "art": "Aoiwaaki",
-    "desc": "大館神明社祭典 山車合同運行"
-   },
-   {
-    "f": "ABS_Odate_radio_station3.JPG",
-    "w": 5248,
-    "h": 3936,
+    "f": "Yamagataimoni.JPG",
+    "w": 2592,
+    "h": 1944,
     "lic": "CC BY-SA 3.0",
-    "art": "カスタヌー",
-    "desc": "ABS大館放送局3"
+    "art": "クリオネサラダ",
+    "desc": "yamagata_imoni_festival"
    },
    {
-    "f": "NHK_odate_radio_station2.JPG",
-    "w": 5248,
-    "h": 3936,
+    "f": "日本一の芋煮会_-_panoramio.jpg",
+    "w": 3392,
+    "h": 704,
     "lic": "CC BY-SA 3.0",
-    "art": "カスタヌー",
-    "desc": "NHK大館ラジオ中継放送所2"
+    "art": "purivve",
+    "desc": "日本一の芋煮会"
    },
    {
-    "f": "Odate_Shinmeisha_Festival_02.jpg",
+    "f": "本日の配布は終了しました。_(2835698865).jpg",
+    "w": 2736,
+    "h": 3648,
+    "lic": "CC BY 2.0",
+    "art": "punimoe",
+    "desc": "日本一の芋煮会フェスティバル 2008"
+   }
+  ]
+ },
+ "imoni-3": {
+  "q": "Mogami River",
+  "c": [
+   {
+    "f": "Rapids_Rafting_on_the_Mogami_River.jpg",
+    "w": 4896,
+    "h": 3672,
+    "lic": "CC BY 4.0",
+    "art": "ブルーノ・プラス",
+    "desc": "最上川三難所舟下りの船外風景。川に架かる橋は国道347号線の「三ヶ瀬橋」"
+   },
+   {
+    "f": "Mogami_River_Basho_Line_disembarkation_point.jpg",
     "w": 6000,
     "h": 4000,
     "lic": "CC BY-SA 4.0",
-    "art": "Aoiwaaki",
-    "desc": "大館神明社祭典 田乃坂越え"
+    "art": "さかおり",
+    "desc": "Mogami River Basho Line disembarkation point"
    },
    {
-    "f": "ABS_Odate_radio_station2.JPG",
-    "w": 5248,
-    "h": 3936,
+    "f": "Mogami_River_Kusanagi_Port.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "さかおり",
+    "desc": "Mogami River Kusanagi Port"
+   },
+   {
+    "f": "Mogami_River_Basho_Line_embarkation_point_A.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "さかおり",
+    "desc": "Mogami River Basho Line embarkation point"
+   },
+   {
+    "f": "Mogamigawa-kawakudari.jpg",
+    "w": 2304,
+    "h": 1728,
     "lic": "CC BY-SA 3.0",
-    "art": "カスタヌー",
-    "desc": "ABS大館放送局2"
+    "art": "Yen80 at Japanese Wikipedia",
+    "desc": "Vue de fleuve Mogami depuis le village de fr:Tozawa."
    },
    {
-    "f": "NHK_odate_radio_station3.JPG",
-    "w": 5248,
-    "h": 3936,
+    "f": "Mogami_River_Basho_Line_embarkation_point_B.jpg",
+    "w": 6000,
+    "h": 4000,
+    "lic": "CC BY-SA 4.0",
+    "art": "さかおり",
+    "desc": "Mogami River Basho Line embarkation point"
+   },
+   {
+    "f": "Tozawa_Mogami_Gorge_Of_Mogami_River_1.JPG",
+    "w": 2387,
+    "h": 1591,
     "lic": "CC BY-SA 3.0",
-    "art": "カスタヌー",
-    "desc": "NHK大館ラジオ中継放送所3"
+    "art": "京浜にけ (Keihin Nike)",
+    "desc": "最上川の最上峡（仙人堂付近）（山形県最上郡戸沢村）"
    },
    {
-    "f": "ABS_Odate_radio_station1.JPG",
-    "w": 3936,
-    "h": 5248,
-    "lic": "CC BY-SA 3.0",
-    "art": "カスタヌー",
-    "desc": "ABS大館放送局1"
+    "f": "Mogami_river_Basho_Line.jpg",
+    "w": 4896,
+    "h": 3672,
+    "lic": "CC BY 4.0",
+    "art": "ブルーノ・プラス",
+    "desc": "最上川舟下り乗船場（最上川芭蕉ライン）"
    },
    {
-    "f": "NHK_odate_radio_station1.JPG",
-    "w": 3936,
-    "h": 5248,
-    "lic": "CC BY-SA 3.0",
-    "art": "カスタヌー",
-    "desc": "NHK大館ラジオ中継放送所1"
+    "f": "Mogami_river_(2596480063).jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 2.0",
+    "art": "contri from Yonezawa-Shi, Yamagata, Japan",
+    "desc": "Mogami river"
    },
    {
-    "f": "Odate_20220813071218_(52653052428).jpg",
-    "w": 4032,
-    "h": 2268,
-    "lic": "CC BY 2.0",
-    "art": "inunami",
-    "desc": "odate_20220813071218"
+    "f": "Mogami_river_three_difficult_place.jpg",
+    "w": 3648,
+    "h": 2736,
+    "lic": "CC BY-SA 4.0",
+    "art": "ブルーノ・プラス",
+    "desc": "最上川三難所舟下り乗船場"
+   },
+   {
+    "f": "Mogami_river_(2597305302).jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 2.0",
+    "art": "contri from Yonezawa-Shi, Yamagata, Japan",
+    "desc": "Mogami river"
+   },
+   {
+    "f": "Mogami_river_(2597313608).jpg",
+    "w": 4000,
+    "h": 3000,
+    "lic": "CC BY-SA 2.0",
+    "art": "contri from Yonezawa-Shi, Yamagata, Japan",
+    "desc": "Mogami river"
    }
   ]
  },
- "kiritanpo-4": {
-  "q": "Akita dog",
+ "imoni-4": {
+  "q": "Yamagata city",
   "c": [
    {
-    "f": "Akita_Inu_dog.jpg",
-    "w": 6016,
-    "h": 4016,
-    "lic": "CC BY-SA 4.0",
-    "art": "Biser Yanev",
-    "desc": "Порода куче Акита ину"
-   },
-   {
-    "f": "Akita_dog_circa_1907.jpg",
-    "w": 817,
-    "h": 985,
-    "lic": "Public domain",
-    "art": "北山氏 (Kitayama)",
-    "desc": "Akita dog owned by Mr. Kitayama, photographed around 1907 in Odate City (then Odate Town), Akita Prefecture"
-   },
-   {
-    "f": "Akita_dog_Bukemaru_in_Kakunodate,_April_2023_02.jpg",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "Calistemon",
-    "desc": "The Akita dog Bukemaru in Kakunodate, Japan."
-   },
-   {
-    "f": "Akita_dog_Bukemaru_in_Kakunodate,_April_2023_01.jpg",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "Calistemon",
-    "desc": "The Akita dog Bukemaru in Kakunodate, Japan."
-   },
-   {
-    "f": "Akita_dog_Bukemaru_in_Kakunodate,_April_2023_03.jpg",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "Calistemon",
-    "desc": "The Akita dog Bukemaru in Kakunodate, Japan."
-   },
-   {
-    "f": "Akita_dog_Bukemaru_in_Kakunodate,_April_2023_04.jpg",
-    "w": 4608,
-    "h": 3456,
-    "lic": "CC BY-SA 4.0",
-    "art": "Calistemon",
-    "desc": "The Akita dog Bukemaru in Kakunodate, Japan."
-   },
-   {
-    "f": "Akita_inu_in_hat.jpg",
-    "w": 3024,
-    "h": 4032,
-    "lic": "CC BY-SA 4.0",
-    "art": "Keiko don95",
-    "desc": "Japanese Akita in beanie"
-   },
-   {
-    "f": "Akita_Dog.jpg",
-    "w": 2640,
-    "h": 1980,
-    "lic": "CC BY-SA 4.0",
-    "art": "掬茶",
-    "desc": "大館アメッコ市、秋田犬パレード会場にて"
-   },
-   {
-    "f": "Interior_of_the_Akita_Dog_Visitor_Center.jpg",
-    "w": 5400,
-    "h": 3600,
-    "lic": "CC BY-SA 4.0",
-    "art": "掬茶",
-    "desc": "秋田県大館市の観光交流施設「秋田犬の里」"
-   },
-   {
-    "f": "Akita_Dog_Visitor_Center_20200613.jpg",
-    "w": 5400,
-    "h": 3600,
-    "lic": "CC BY-SA 4.0",
-    "art": "掬茶",
-    "desc": "大館市観光交流施設、秋田犬の里。かつての渋谷駅舎をイメージした三角屋根の建物で、秋田犬を見学できる展示室が用意されている。"
-   },
-   {
-    "f": "Akita_inu.jpeg",
-    "w": 1151,
-    "h": 702,
+    "f": "Yamagata-City_Library.jpg",
+    "w": 2560,
+    "h": 1920,
     "lic": "CC BY-SA 3.0",
-    "art": "B@rt",
-    "desc": "Japanese Akita-Inu."
+    "art": "Suz-b",
+    "desc": "山形市立図書館（山形市小荷駄町）"
    },
    {
-    "f": "Akita_Inu_Brindle.jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 4.0",
-    "art": "掬茶",
-    "desc": "大館アメッコ市、秋田犬パレード会場にて"
-   }
-  ]
- },
- "noppei-0": {
-  "q": "Noppei",
-  "c": []
- },
- "noppei-1": {
-  "q": "Noppei-jiru",
-  "c": []
- },
- "noppei-2": {
-  "q": "Niigata cuisine",
-  "c": [
-   {
-    "f": "Hikozen_(Local_cuisine),_Sanjo,_Niigata,_Japan.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Tail furry",
-    "desc": "Hikozen, a local cuisine from the Shimoda district (formerly Shimoda Village) of Sanjo City, Niigata Prefecture. Hikozen is served at the farmhouse restaurant \""
-   },
-   {
-    "f": "Croffle,_Muuni,_Niigata,_Niigata,_Japan,_March_2023.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Tail furry",
-    "desc": "Croffle at \"muuni.\" on Furumachi-dori, Chuo ward, Niigata City, Niigata Prefecture, Japan. Photographed in March 2023."
-   },
-   {
-    "f": "Chūka-soba,_Sankichiya_Nishibori-Honten,_Niigata,_Niigata,_Japan,_April_2020.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Tail furry",
-    "desc": "Chūka-soba, Sankichiya Nishibori-Honten, Niigata city, Niigata, Japan. Tooki photo in April 2020."
-   },
-   {
-    "f": "Niboshi_Shoyu_Ramen,_Nishimaki-ryu,_Niigata,_Niigata,_Japan,_November_2021.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Tail furry",
-    "desc": "Niboshi Shoyu Ramen at Chuka Soba Nishimaki-ryu in Niigata City's Nishi Ward, taken in November 2021."
-   },
-   {
-    "f": "Kujira-jiru_(Whale_soup),_Niigata,_Niigata,_Japan,_November_2021.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Tail furry",
-    "desc": "Whale soup in Kaetsu region, Niigata Prefecture. Whale meat, bottle gourd and pumpkin, photographed in November 2021."
-   },
-   {
-    "f": "Mābō-men,_Rāmen-Kōbō_Marushin,_Niigata,_Niigata,_Japan,_May_2020.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Tail furry",
-    "desc": "Mapo doufu ramen of ramen shop \"Rāmen-Kōbō Marushin\" in Kōnan-ku, Niigata city, Niigata, Japan. Took photo in May 2020."
-   },
-   {
-    "f": "Irokanten,_The_colourful_agar_jelly_within_the_New_Year's_dishes,_Niigata,_Japan,_January_2026.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Tail furry",
-    "desc": "Irokanten, The colourful agar jelly within the New Year's dishes. It is a sweet dish characteristic of Niigata Prefecture's osechi cuisine. It is said to be ser"
-   },
-   {
-    "f": "Miso_ramen,_Komadori,_Niigata,_Japan.jpg",
+    "f": "Yamagata_City_Hall_in_Gifu.jpg",
     "w": 1280,
     "h": 960,
     "lic": "CC BY-SA 3.0",
-    "art": "tail_furry",
-    "desc": "Miso ramen of ramen shop \"Komadori\" in Nishikan-ku, Niigata, Niigata, Japan."
+    "art": "ja:user:Monami",
+    "desc": "Yamagata City Hall in Gifu Preferture, Japan"
    },
    {
-    "f": "Niigata_sake_no_jin_04.JPG",
-    "w": 1600,
-    "h": 1200,
-    "lic": "CC BY-SA 3.0",
-    "art": "DAI-nk",
-    "desc": "酒の陣、フードコートの様子。"
-   },
-   {
-    "f": "Momotaro_(ice_pops),_Niigata,_Japan,_20170726.jpg",
+    "f": "Yamagata_City_General_Gymnasium_1.JPG",
     "w": 3264,
     "h": 2448,
-    "lic": "CC BY-SA 4.0",
-    "art": "Tail furry",
-    "desc": "もも太郎アイス"
-   },
-   {
-    "f": "Sara-occhahoi,_Shibata,_Niigata,_Japan,_April,_2015.jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 4.0",
-    "art": "Tail furry",
-    "desc": "皿オッチャホイ"
-   },
-   {
-    "f": "Shiru-occhahoi,_Shibata,_Niigata,_Japan,_April,_2015.jpg",
-    "w": 3264,
-    "h": 2448,
-    "lic": "CC BY-SA 4.0",
-    "art": "Tail furry",
-    "desc": "汁オッチャホイ"
-   }
-  ]
- },
- "noppei-3": {
-  "q": "Satoimo",
-  "c": [
-   {
-    "f": "(MHNT)_Colocasia_esculenta_-_Les_Martels,_Giroussens_Tarn.jpg",
-    "w": 7720,
-    "h": 5198,
-    "lic": "CC BY-SA 4.0",
-    "art": "Didier Descouens",
-    "desc": "Colocasia esculenta - Taro"
-   },
-   {
-    "f": "Taro_leaf_underside,_backlit_by_sun_-_edit.jpg",
-    "w": 3072,
-    "h": 2238,
     "lic": "CC BY-SA 3.0",
-    "art": "Taro_leaf_underside,_backlit_by_sun.jpg: Avenue Derivative work: Avenue (talk)",
-    "desc": "Underside of taro leaf (Colocasia esculenta), backlit by direct sunlight. Growing in a backyard in Auckland, New Zealand."
+    "art": "Hide-sp",
+    "desc": "Yamagata City General Gymnasium（w:ja:山県市総合運動場#山県市総合体育館）,Gifu,Gifu,Japan（岐阜県岐阜市）で撮影。"
    },
    {
-    "f": "Satoimo_taro_potato_with_plant_growing_in_the_background_LCCN2009630033.jpg",
-    "w": 3605,
-    "h": 5352,
-    "lic": "Public domain",
-    "art": "Japanese fine prints, pre-1915",
-    "desc": "Title: Satoimo taro potato with plant growing in the background Abstract/medium: 1 drawing : watercolor ; 10.9 x 10.9 cm (sheet)"
-   },
-   {
-    "f": "Colocasia_esculenta_dsc07801.jpg",
-    "w": 2592,
-    "h": 1944,
-    "lic": "CC BY-SA 3.0",
-    "art": "",
-    "desc": ""
-   },
-   {
-    "f": "Songe-Réunion.JPG",
-    "w": 2592,
-    "h": 1944,
-    "lic": "CC BY-SA 2.5",
-    "art": "No machine-readable author provided. Thierry Caro assumed (based on copyright cl",
-    "desc": "Description: Songe, Colocasia esculenta, novembre 2004, La Réunion Source: Bouba"
-   },
-   {
-    "f": "Colocasia_FR_2012.jpg",
-    "w": 3264,
-    "h": 4928,
-    "lic": "CC BY-SA 3.0",
-    "art": "JLPC",
-    "desc": "Taro (Colocasia esculenta), in a public garden, France."
-   },
-   {
-    "f": "Dragonfly_on_Taro_Plant_Leaf_2.jpg",
+    "f": "Yamagata_city_library.jpg",
     "w": 4000,
-    "h": 2250,
+    "h": 3000,
     "lic": "CC BY-SA 4.0",
-    "art": "Sankar 1995",
-    "desc": "Dragonfly on Taro Plant Leaf 2"
+    "art": "Opqr",
+    "desc": "山県市図書館"
    },
    {
-    "f": "Cultivated_Colocasia_esculenta.jpg",
-    "w": 1417,
-    "h": 962,
-    "lic": "CC0",
-    "art": "Kostka Martin",
-    "desc": "Colocasia esculenta cultivated in a field culture. Photo taken in southern China (Yangshuo county) in july 2005."
-   },
-   {
-    "f": "Forêt_de_Missahoè_Kloto_04.jpg",
-    "w": 3968,
-    "h": 2976,
+    "f": "Yamagata_city_hanasaki_hall.jpg",
+    "w": 4000,
+    "h": 3000,
     "lic": "CC BY-SA 4.0",
-    "art": "AMETOVENA Kodjo Elom Ezéchiel",
-    "desc": "Forêt de Missahoè est une des plus grandes forêts du Togo. A son entrée se trouve une espèce de taro non consommable."
+    "art": "Opqr",
+    "desc": "山県市文化の里花咲きホール"
    },
    {
-    "f": "ক'লা_কচু.jpg",
-    "w": 2103,
-    "h": 2657,
+    "f": "Yamagata_Montage.jpg",
+    "w": 1024,
+    "h": 1178,
     "lic": "CC BY-SA 4.0",
-    "art": "Chiring chandan",
-    "desc": "Black Taro"
+    "art": "水だらけのプール",
+    "desc": "山形県山形市のモンタージュ画像。"
    },
    {
-    "f": "Taro_dans_la_forêt_classée_d'_Agou_au_Togo_36.jpg",
-    "w": 3968,
-    "h": 2976,
-    "lic": "CC BY-SA 4.0",
-    "art": "AMETOVENA Kodjo Elom Ezéchiel",
-    "desc": "Taro dans la forêt classée d' Agou au Togo"
-   },
-   {
-    "f": "Taro_leaf_underside,_backlit_by_sun.jpg",
-    "w": 3072,
-    "h": 2238,
-    "lic": "CC BY-SA 3.0",
-    "art": "Avenue",
-    "desc": "Underside of taro (Colocasia esculenta) leaf, backlit by direct sunlight. Growing in a backyard in Auckland, New Zealand."
-   }
-  ]
- },
- "noppei-4": {
-  "q": "Salmon roe",
-  "c": [
-   {
-    "f": "Salmon_roe_in_Vladivostok.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC0",
-    "art": "Syced",
-    "desc": "Salmon roe in Vladivostok"
-   },
-   {
-    "f": "Lachskaviar,_Salmon_roe,_Red_caviar,_Красная_икра_006.JPG",
-    "w": 4272,
-    "h": 2848,
-    "lic": "CC BY-SA 3.0",
-    "art": "Puschinka",
-    "desc": "Lachskaviar, Salmon roe, Red caviar, Красная икра"
-   },
-   {
-    "f": "Lachskaviar,_Salmon_roe,_Red_caviar,_Красная_икра_005.JPG",
-    "w": 4272,
-    "h": 2848,
-    "lic": "CC BY-SA 3.0",
-    "art": "Puschinka",
-    "desc": "Lachskaviar, Salmon roe, Red caviar, Красная икра"
-   },
-   {
-    "f": "Lachskaviar,_Salmon_roe,_Red_caviar,_Красная_икра_003.JPG",
-    "w": 4272,
-    "h": 2848,
-    "lic": "CC BY-SA 3.0",
-    "art": "Puschinka",
-    "desc": "Lachskaviar, Salmon roe, Red caviar, Красная икра"
-   },
-   {
-    "f": "Lachskaviar,_Salmon_roe,_Red_caviar,_Красная_икра_002.JPG",
-    "w": 4272,
-    "h": 2848,
-    "lic": "CC BY-SA 3.0",
-    "art": "Puschinka",
-    "desc": "Lachskaviar, Salmon roe, Red caviar, Красная икра"
-   },
-   {
-    "f": "Lachskaviar,_Salmon_roe,_Red_caviar,_Красная_икра_004.JPG",
-    "w": 4272,
-    "h": 2848,
-    "lic": "CC BY-SA 3.0",
-    "art": "Puschinka",
-    "desc": "Lachskaviar, Salmon roe, Red caviar, Красная икра"
-   },
-   {
-    "f": "Красная_икра.jpg",
-    "w": 4280,
-    "h": 3264,
-    "lic": "CC BY-SA 4.0",
-    "art": "Pannet",
-    "desc": "Красная икра"
-   },
-   {
-    "f": "Salmon_roe_in_Japanese_supermarket_-_Aug_19_2021.jpeg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Nesnad",
-    "desc": "生すじこ (salmon roe)"
-   },
-   {
-    "f": "Lachskaviar,_Salmon_roe,_Red_caviar,_Красная_икра_001.JPG",
-    "w": 4272,
-    "h": 2848,
-    "lic": "CC BY-SA 3.0",
-    "art": "Puschinka",
-    "desc": "Lachskaviar, Salmon roe, Red caviar, Красная икра"
-   },
-   {
-    "f": "Ikura_(salmon_roe)_Gunkanmaki.jpg",
-    "w": 4032,
-    "h": 3024,
-    "lic": "CC BY-SA 4.0",
-    "art": "Zheng Zhou",
-    "desc": "Ikura (salmon roe) Gunkanmaki"
-   },
-   {
-    "f": "Ikura_temaki_zushi_by_Adonis_Chen_in_Taipei.jpg",
+    "f": "Tendō_City,_Yamagata_Prefecture.jpg",
     "w": 2048,
     "h": 1536,
-    "lic": "CC BY 2.0",
-    "art": "Adonis Chen from Taipei",
-    "desc": "Ikura (salmon roe) sushi"
+    "lic": "Public domain",
+    "art": "ウィキ太郎 (Wiki Taro)",
+    "desc": "View from a hotel in Tendō City, Yamagata Prefecture, Japan. 3rd August, 2019. Public domainPublic domainfalsefalse I, the copyright holder of this work, releas"
    },
    {
-    "f": "Avocado_Salmon_roe_dish.jpg",
-    "w": 1532,
-    "h": 1456,
+    "f": "Views_of_Yamagata_City_by_Takahashi_Yuichi.jpg",
+    "w": 2440,
+    "h": 1660,
+    "lic": "Public domain",
+    "art": "Takahashi Yuichi",
+    "desc": "Views of the center of Yamagata City in Yamagata Prefecture, Japan in 1881. This is an oil painting called \"Yamagata City Map\" by Takahashi Yuichi."
+   },
+   {
+    "f": "220430_Yamagata_City_Hall_Yamagata_Yamagata_pref_Japan01s3.jpg",
+    "w": 6000,
+    "h": 4000,
     "lic": "CC BY-SA 4.0",
-    "art": "Paasikivi",
-    "desc": "Avocado Salmon roe dish"
+    "art": "663highland",
+    "desc": "Yamagata City Hall in Yamagata, Yamagata prefecture, Japan"
+   },
+   {
+    "f": "JP_Yamagata_Yamagata_City_Location.png",
+    "w": 1496,
+    "h": 1040,
+    "lic": "CC BY-SA 4.0",
+    "art": "Tatata",
+    "desc": "JP_Yamagata_Yamagata_City_Location.png"
+   },
+   {
+    "f": "Yamagata_City_Hall_2006.jpg",
+    "w": 1180,
+    "h": 750,
+    "lic": "Public domain",
+    "art": "吾",
+    "desc": "山形市役所庁舎"
+   },
+   {
+    "f": "Yamagata_city_downtown.jpg",
+    "w": 5184,
+    "h": 3456,
+    "lic": "CC BY-SA 3.0",
+    "art": "Japanexperterna.se",
+    "desc": "Downtown Yamagata city, an early summer night."
    }
   ]
  }
