@@ -27,7 +27,7 @@ ${BASE?`<link rel="canonical" href="${abs('ranking.html')}">`:''}
 .tkc .tkm{display:flex;justify-content:space-between;gap:6px;font-size:13px;color:var(--mute)}.tkc .tkm .flag{vertical-align:-2px;margin-right:4px}
 .tkc p{font-size:13.5px;line-height:1.75;color:var(--mute);margin:6px 0 0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .rnote{font-size:13px;color:var(--mute);margin:-10px 0 30px}
-.rks{font-family:"Dela Gothic One",sans-serif;font-size:clamp(20px,5.6vw,30px);margin:10px 0 18px;white-space:nowrap}
+.rks{scroll-margin-top:12px;font-family:"Dela Gothic One",sans-serif;font-size:clamp(20px,5.6vw,30px);margin:10px 0 18px;white-space:nowrap}
 .rkj{display:flex;gap:18px;margin:-6px 0 26px}.rkj a{font-weight:700;color:var(--red)}
 .tkc .tkm span:last-child{white-space:nowrap;flex:none}
 @media(max-width:1100px){.rgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
@@ -51,7 +51,8 @@ ${BASE?`<link rel="canonical" href="${abs('ranking.html')}">`:''}
 const show=rk=>G.forEach(([g,by])=>{const seen=new Set();const L=[];for(const r of rk){const a=by[r.id];if(a&&!seen.has(r.id)){seen.add(r.id);L.push([a,r.n])}if(L.length>=50)break}
 for(const id in by){if(L.length>=50)break;if(!seen.has(id)){seen.add(id);L.push([by[id],0])}}
 L.forEach(([a,n],i)=>{a.querySelector('.tkn').textContent=i+1;if(i<3)a.classList.add('r'+(i+1));a.querySelector('.pv').textContent=n?n.toLocaleString('ja-JP')+' PV':'';a.hidden=false;g.appendChild(a)})});
-fetch('/rank.php?n=400',{cache:'no-store'}).then(r=>r.ok?r.json():[]).then(j=>show(Array.isArray(j)?j:[])).catch(()=>show([]));})();
+const go=()=>{const h=location.hash&&document.getElementById(location.hash.slice(1));if(h)h.scrollIntoView()};
+fetch('/rank.php?n=400',{cache:'no-store'}).then(r=>r.ok?r.json():[]).then(j=>{show(Array.isArray(j)?j:[]);go()}).catch(()=>{show([]);go()});})();
 </script>
 <script src="dishes/side.js?v=${SV}" defer></script>
 </body></html>`;
