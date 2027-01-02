@@ -21,6 +21,7 @@ jobs:
 
       - name: サイトを組み立てる
         run: |
+          pip install -q pillow
           node gen.js out https://tabisurukitchen.com
           python3 tools/flatten.py out site https://tabisurukitchen.com
           cp -a static/. site/
