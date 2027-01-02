@@ -402,7 +402,7 @@ R('.steps{','.upd{display:inline-flex;align-items:center;gap:8px;background:var(
 R('    </form>\n  </div>','    </form>\n    <p class="slcap" id="slcap"></p>\n  </div>');
 R('.steps{','.slcap{font-size:clamp(14px,1.4vw,16px);font-weight:700;opacity:.92;margin:14px 0 0;min-height:1.6em;text-shadow:0 1px 4px rgba(0,0,0,.6)}\n.steps{');
 {
-const SUBS={asia:['東アジア','東南アジア','南アジア'],mideast:['中東'],centralasia:['中央アジア諸国','コーカサス'],europe:['北ヨーロッパ','西ヨーロッパ','南ヨーロッパ','東ヨーロッパ'],africa:['北アフリカ','西アフリカ','中部アフリカ','東アフリカ','南部アフリカ'],namerica:['北アメリカ'],camerica:['メキシコ','中米','カリブ海'],samerica:['南アメリカ'],oceania:['オーストラリア・NZ','太平洋の島々']};
+const SUBS={asia:['東アジア','東南アジア','南アジア','中央アジア','コーカサス'],mideast:['中東'],europe:['北ヨーロッパ','西ヨーロッパ','南ヨーロッパ','東ヨーロッパ'],africa:['北アフリカ','西アフリカ','中部アフリカ','東アフリカ','南部アフリカ'],namerica:['北アメリカ'],camerica:['メキシコ','中米','カリブ海'],samerica:['南アメリカ'],oceania:['オーストラリア・NZ','太平洋の島々']};
 const SUB=Object.fromEntries(D.map(d=>[d.id,d.sb]));
 s=s.replace(/const REG=\{[^\n]*?\};/,()=>'const REG='+JSON.stringify(REG)+';');
 for(const d of D){if(!SUB[d.id])throw new Error('nosub '+d.id);if(!SUBS[d.r].includes(SUB[d.id]))throw new Error('badsub '+d.id)}

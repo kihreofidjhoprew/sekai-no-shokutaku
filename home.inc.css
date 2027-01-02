@@ -173,3 +173,5 @@ header.band.hero{padding-top:10px}
 #pick .pkw-h{margin-top:44px}
 /* 人気ランキングの見出しをスマホで1行に収める */
 @media(max-width:760px){#pick .hh h2{white-space:nowrap;font-size:min(6.2vw,30px)!important;letter-spacing:0}}
+/* 地域ごとに見る: パソコンでも1列に並べて横スクロール */
+@media(min-width:901px){.ar6{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;padding-bottom:10px}.ar6>.rc{flex:0 0 270px;scroll-snap-align:start}}
