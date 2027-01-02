@@ -175,3 +175,8 @@ header.band.hero{padding-top:10px}
 @media(max-width:760px){#pick .hh h2{white-space:nowrap;font-size:min(6.2vw,30px)!important;letter-spacing:0}}
 /* 地域ごとに見る: パソコンでも1列に並べて横スクロール */
 @media(min-width:901px){.ar6{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;padding-bottom:10px}.ar6>.rc{flex:0 0 270px;scroll-snap-align:start}}
+/* 地図の料理一覧を閉じるボタン */
+@media(max-width:900px){.wlist{position:relative!important;top:0!important;bottom:auto!important;right:auto!important;left:auto!important}}
+.wlx{position:absolute;top:6px;right:6px;z-index:5;width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:20px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 6px rgba(0,0,0,.15)}
+.wlx:hover{border-color:var(--red);color:var(--red)}
+@media(min-width:901px){.wlist{position:absolute}}

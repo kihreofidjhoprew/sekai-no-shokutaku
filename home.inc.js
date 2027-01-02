@@ -66,6 +66,7 @@ wz.onclick=e=>{const b=e.target.closest('button');if(!b)return;if(wmap.classList
 const EN=__EN__;
 const loc=c=>{if(EN[c])return EN[c];try{return new Intl.DisplayNames(['en'],{type:'region'}).of(c.toUpperCase())}catch(_){return''}};
 const wcard=document.getElementById('wcard'),wlist=document.getElementById('wlist');
+wlist.addEventListener('click',e=>{if(e.target.closest('.wlx')){e.preventDefault();wlist.hidden=true}});
 const empty=()=>{typeof jpHide==='function'&&jpHide();svg.querySelectorAll('.sel').forEach(e=>e.classList.remove('sel'));
   wcard.className='wcard wce';wcard.innerHTML=`<div class="wpe"><b>${Object.keys(CT).length}</b> の国と地域から <b>${D.length}</b> 皿<br>地図の印をクリックすると、その国の料理が出ます。</div>`;
   wlist.hidden=true;wlist.innerHTML=''};
@@ -76,7 +77,7 @@ const show=c=>{const ct=CT[c];if(!ct)return;if(c!=='jp')jpHide();
   wcard.className='wcard';
   wcard.innerHTML=`${FD[c]?`<img class="wcf" src="${FD[c]}" alt="${ct.n}の国旗">`:''}<div class="wcn"><b>${ct.n}</b>${ln&&ln!==ct.n?`<span dir="auto">${esc(ln)}</span>`:''}</div><button type="button" class="wx" aria-label="選択を解除">×</button>`;
   wlist.hidden=false;
-  wlist.innerHTML=`<div class="wlh"><b>${ct.n}の料理</b><small>${ct.ds.length}皿</small></div><div class="wls">${ct.ds.map(d=>`<a class="wpi" href="dishes/${d.id}.html"><img src="img/${d.id}.jpg" alt="" loading="lazy" width="112" height="112"><span><b>${d.n}</b><small>${d.k||d.d}</small><em><span class="chili">${spice(d.s)}</span>${d.tm}</em></span></a>`).join('')}</div>`;
+  wlist.innerHTML=`<button type="button" class="wlx" aria-label="料理の一覧を閉じる" title="閉じる">×</button><div class="wlh"><b>${ct.n}の料理</b><small>${ct.ds.length}皿</small></div><div class="wls">${ct.ds.map(d=>`<a class="wpi" href="dishes/${d.id}.html"><img src="img/${d.id}.jpg" alt="" loading="lazy" width="112" height="112"><span><b>${d.n}</b><small>${d.k||d.d}</small><em><span class="chili">${spice(d.s)}</span>${d.tm}</em></span></a>`).join('')}</div>`;
   wlist.querySelector('.wls').scrollTop=0;
   wcard.querySelector('.wx').onclick=empty;
   if(c==='jp'){jpShow()}
@@ -93,7 +94,7 @@ const jlist=(f)=>{const ds=jdish(),m=jcount();const sel=f==null?ds:f==='all'?ds.
   const chips=`<div class="jchips"><button type="button" data-f="" aria-pressed="${f==null}">すべて</button>${Object.keys(m).sort().map(k=>`<button type="button" data-f="${k}" aria-pressed="${f===k}">${PN[+k-1]}</button>`).join('')}${ds.some(d=>!(PF[d.id]||[]).length)?`<button type="button" data-f="all" aria-pressed="${f==='all'}">全国</button>`:''}</div>`;
   const ttl=f==null?'日本の料理':f==='all'?'全国で食べられる料理':`${pname(f)}の料理`;
   wlist.hidden=false;
-  wlist.innerHTML=`<div class="wlh"><b>${ttl}</b></div>${chips}<div class="wls">${sel.length?sel.map(d=>`<a class="wpi" href="dishes/${d.id}.html"><img src="img/${d.id}.jpg" alt="" loading="lazy" width="112" height="112"><span><b>${d.n}</b><small>${d.k||d.d}</small><em><span class="chili">${spice(d.s)}</span>${d.tm}</em></span></a>`).join(''):`<p class="jnone">${pname(f)}の料理はまだありません。</p>`}</div>`;
+  wlist.innerHTML=`<button type="button" class="wlx" aria-label="料理の一覧を閉じる" title="閉じる">×</button><div class="wlh"><b>${ttl}</b></div>${chips}<div class="wls">${sel.length?sel.map(d=>`<a class="wpi" href="dishes/${d.id}.html"><img src="img/${d.id}.jpg" alt="" loading="lazy" width="112" height="112"><span><b>${d.n}</b><small>${d.k||d.d}</small><em><span class="chili">${spice(d.s)}</span>${d.tm}</em></span></a>`).join(''):`<p class="jnone">${pname(f)}の料理はまだありません。</p>`}</div>`;
   wlist.querySelector('.jchips').onclick=e=>{const b=e.target.closest('button');if(!b)return;jpick(b.dataset.f||null)};
   wlist.querySelector('.wls').scrollTop=0};
 const jpick=f=>{jsel=f;if(jsv)jsv.querySelectorAll('.pf').forEach(e=>e.classList.toggle('sel',e.dataset.p===f));jlist(f)};
