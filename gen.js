@@ -149,7 +149,7 @@ D.forEach((d,i)=>{
     recipeIngredient:d.ing.filter(Array.isArray).map(x=>`${x[0]} ${x[1]}`),
     recipeInstructions:d.h.map((t,k)=>({'@type':'HowToStep',position:k+1,text:t})),
     author:{'@type':'Person',name:'異国飯おじさん'},inLanguage:'ja'};
-  if(BASE){ld.image=[img,...(HAS('hist',d.id+'.jpg')?[abs('img/hist/'+d.id+'.jpg')]:[])];ld.url=url}
+  if(BASE){ld.image=[img,`${BASE}/rx43-${d.id}.jpg`,`${BASE}/rx169-${d.id}.jpg`];ld.url=url}
   const crumbs={'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[
     {'@type':'ListItem',position:1,name:SITE,...(BASE?{item:abs('')}:{})},
     {'@type':'ListItem',position:2,name:REG[d.r][0],...(BASE?{item:abs('#list')}:{})},
@@ -458,7 +458,7 @@ fs.writeFileSync(path.join(OUT,'index.html'),s);
 
 if(BASE){
   const urls=['','list.html','features.html','ranking.html','quick.html','about.html','contact.html','privacy.html','disclaimer.html','christmas.html','slavery.html','newyear.html','glossary.html','credits.html',...ART.map(a=>a.file),...D.map(d=>`dishes/${d.id}.html`)];
-  fs.writeFileSync(path.join(OUT,'sitemap.xml'),`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u=>{const dd=D.find(x=>u==='dishes/'+x.id+'.html');const lm=dd?([dd.ad,dd.up].filter(Boolean).sort().pop()||new Date().toISOString().slice(0,10)):new Date().toISOString().slice(0,10);return`<url><loc>${abs(u)}</loc><lastmod>${lm}</lastmod></url>`}).join('\n')}\n</urlset>\n`);
+  fs.writeFileSync(path.join(OUT,'sitemap.xml'),`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${urls.map(u=>{const dd=D.find(x=>u==='dishes/'+x.id+'.html');const lm=dd?([dd.ad,dd.up].filter(Boolean).sort().pop()||new Date().toISOString().slice(0,10)):new Date().toISOString().slice(0,10);return`<url><loc>${abs(u)}</loc><lastmod>${lm}</lastmod>${dd?`<image:image><image:loc>${BASE}/${dd.id}.jpg</image:loc></image:image>`:''}</url>`}).join('\n')}\n</urlset>\n`);
   fs.writeFileSync(path.join(OUT,'robots.txt'),`User-agent: *\nAllow: /\nDisallow: /count.php\nDisallow: /rank.php\nDisallow: /contact.php\nSitemap: ${abs('sitemap.xml')}\n`);
 }
 console.log('done',OUT,BASE||'(no base)');

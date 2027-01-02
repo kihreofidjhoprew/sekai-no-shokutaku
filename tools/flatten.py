@@ -183,3 +183,29 @@ for name in os.listdir(dst):
     s = s[:m.start()] + FOOT.replace("__SLCR__", sl.group(0) if sl else "") + s[m.end():]
     with open(fp, "w", encoding="utf-8") as f:
         f.write(s)
+
+# 検索結果(レシピのリッチリザルト)用に、料理写真を 4:3 と 16:9 に切り抜いた画像を作る
+from PIL import Image as _Im
+_RXC = os.environ.get("RX_CACHE", "")
+for name in os.listdir(os.path.join(src, "img")):
+    if not name.endswith(".jpg"):
+        continue
+    k = name[:-4]
+    if not os.path.exists(os.path.join(dst, k + ".html")):
+        continue
+    srcp = os.path.join(src, "img", name)
+    for tag, (rw, rh) in (("rx43", (4, 3)), ("rx169", (16, 9))):
+        out = os.path.join(dst, "%s-%s.jpg" % (tag, k))
+        if os.path.exists(out):
+            continue
+        im = _Im.open(srcp).convert("RGB")
+        w, h = im.size
+        nh = int(w * rh / rw)
+        if nh <= h:
+            top = int((h - nh) * 0.45)
+            im = im.crop((0, top, w, top + nh))
+        else:
+            nw = int(h * rw / rh)
+            left = (w - nw) // 2
+            im = im.crop((left, 0, left + nw, h))
+        im.save(out, "JPEG", quality=84, optimize=True, progressive=True)
